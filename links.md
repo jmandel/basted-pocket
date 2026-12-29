@@ -3,6 +3,7 @@
 
 ## 2026
 
+- https://cooking.nytimes.com/recipes/797622091-pear-pancake-cake?art=100000011262864 #brunch #cake
 - https://cooking.nytimes.com/recipes/757537928-smashed-chicken-meatballs-with-suya-and-charred-corn #dinner #nuts
 - https://www.americastestkitchen.com/recipes/17178-gateau-invisible-with-brown-sugar-cinnamon-whipped-cream #cake #dessert
 - https://cooking.nytimes.com/recipes/793370928-chocolate-tahini-mousse-cake #cake #dessert
