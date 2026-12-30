@@ -1,0 +1,135 @@
+{
+  "id": "524befa6ae6407e7",
+  "sourceHash": "66278f954b84",
+  "misfits": [
+    {
+      "source": "4 Tbsp. (or more) extra-virgin olive oil … ¼ cup (or more) … flour",
+      "problem": "An amount with \"or more\" cannot be written as an amount, so the shopping list shows only the least you need.",
+      "did": "Kept the plain amount, with \"or more\" in the note, and said how much more in the step when the source does."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Lentil Burgers",
+      "yield": "Makes 6",
+      "equipment": [
+        {"item": "large nonstick skillet", "note": "nonstick is essential"},
+        {"item": "large saucepan"},
+        {"item": "fine-mesh sieve"},
+        {"item": "baking sheet", "note": "to help the lentils cool faster"},
+        {"item": "potato masher", "note": "or the back of a spoon"}
+      ],
+      "before": [
+        {
+          "title": "Make ahead",
+          "text": "You can make the patties up to 4 days ahead, to cut down on the work on the day. Wrap them tightly in plastic and chill.",
+          "source": ["6.1", "6.2", "intro.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "cook-lentils",
+          "part": "Patties",
+          "title": "Cook the lentils",
+          "instruction": "Put the lentils in a large saucepan and pour in enough water to cover them by 4 inches. Bring to a boil, reduce the heat to medium, and simmer, stirring occasionally, until the lentils are tender but not mushy, about 10 minutes from the time the water reaches a boil.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"qty": "1 cup", "item": "dried lentils", "note": "green or brown"},
+            {"item": "water", "note": "to cover the lentils by 4 inches"}
+          ],
+          "makes": "hot lentils",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "cool-lentils",
+          "part": "Patties",
+          "title": "Drain the lentils and cool at least 10 minutes",
+          "instruction": "Drain the lentils very well in a fine-mesh sieve, then let them cool for at least 10 minutes. Spreading them out on a baking sheet will help them cool faster.",
+          "minutes": {"wait": 10, "atLeast": true},
+          "ingredients": [{"from": "hot lentils"}],
+          "makes": "cooked lentils",
+          "source": ["1.3"]
+        },
+        {
+          "id": "make-sauce",
+          "during": "cool-lentils",
+          "part": "Yogurt sauce",
+          "title": "Make the yogurt sauce",
+          "instruction": "While the lentils cook and cool, combine the yogurt, lemon zest, lemon juice and garlic in a small bowl. Season with salt and set aside.",
+          "ingredients": [
+            {"qty": "1/2 cup", "item": "whole-milk Greek yogurt"},
+            {"qty": "1/4 teaspoon", "item": "lemon zest", "note": "finely grated"},
+            {"qty": "1 tablespoon", "item": "lemon juice", "note": "fresh"},
+            {"qty": "1 clove", "item": "garlic", "note": "finely grated"},
+            {"item": "kosher salt", "note": "to taste"}
+          ],
+          "makes": "yogurt sauce",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "mix-patties",
+          "part": "Patties",
+          "title": "Mix and mash the burger mixture",
+          "instruction": "Finely chop the mushrooms and put them in a medium bowl. Add the miso, paprika, olive oil and garlic. Add the lentils; you should have {2 cups} cooked. Stir and mash them with the back of a spoon or a potato masher until they are partly mashed, but with lots of whole lentils still remaining. Vigorously stir in the flour until the mixture holds together when you squeeze it. If it doesn’t, keep mashing until it does, and add {1 to 2 tablespoons} more flour if needed.",
+          "ingredients": [
+            {"qty": "6 ounces", "item": "cremini mushrooms", "note": "stems trimmed"},
+            {"qty": "2 tablespoons", "item": "white miso"},
+            {"qty": "1/4 teaspoon", "item": "smoked paprika"},
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1 clove", "item": "garlic", "note": "finely grated"},
+            {"from": "cooked lentils"},
+            {
+              "or": [
+                {"qty": "1/4 cup", "item": "oat flour"},
+                {"qty": "1/4 cup", "item": "gluten-free flour", "note": "a 1:1 blend"},
+                {"qty": "1/4 cup", "item": "all-purpose flour"}
+              ],
+              "note": "or more, as needed"
+            }
+          ],
+          "makes": "burger mixture",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "form-patties",
+          "part": "Patties",
+          "title": "Form {6} patties",
+          "instruction": "Form the mixture into {6} patties, each about 3/4 inch thick.",
+          "ingredients": [{"from": "burger mixture"}],
+          "makes": "lentil patties",
+          "source": ["3.5"]
+        },
+        {
+          "id": "fry-patties",
+          "part": "Patties",
+          "title": "Fry the patties in {2} batches",
+          "instruction": "Use a large nonstick skillet. Nonstick is essential, because these will definitely stick to a regular one. For the first batch, heat {=1 tablespoon} of the olive oil in the skillet over medium heat. Add half of the patties and cook until they are deeply browned and very crisp on the bottom, about 3 minutes. Turn them carefully and cook the second side until it is deeply browned and very crisp too, about 3 minutes. Add more oil as needed to keep a light coating around the patties in the skillet.",
+          "minutes": {"active": 3, "per": "side"},
+          "ingredients": [
+            {"from": "lentil patties"},
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil", "note": "or more, as needed"}
+          ],
+          "asides": [
+            {"kind": "repeat", "text": "Heat another {=1 tablespoon} of oil and cook the rest of the patties."}
+          ],
+          "makes": "lentil burgers",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Build the burgers",
+          "instruction": "Spread the yogurt sauce on the buns. Top with the burgers, the sprouts or lettuce, and the pickles.",
+          "ingredients": [
+            {"from": "yogurt sauce"},
+            {"item": "whole wheat buns", "note": "for serving"},
+            {"from": "lentil burgers"},
+            {"or": [{"item": "sprouts"}, {"item": "lettuce"}], "note": "either or both, for serving"},
+            {"item": "pickles", "note": "sliced, for serving"}
+          ],
+          "source": ["5.1", "5.2"]
+        }
+      ]
+    }
+  ]
+}

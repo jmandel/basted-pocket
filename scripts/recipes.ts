@@ -98,6 +98,8 @@ const digits = (s: string) => s
   .replace(/\bthree[- ]quarters of an? /gi, '3/4 ')
   .replace(/\b(?:the|an) (?:remaining|extra|additional|other) (?=(?:teaspoon|tablespoon|cup)\b)/gi, '1 ')
   .replace(/⁄/g, '/')
+  .replace(/℉/g, '°F').replace(/℃/g, '°C').replace(/[- ]degrees? ?([CF])\b/g, '°$1')
+  .replace(/^(\d\S*) (\w+) ([^(]*)\(up to (\d\S*) \2\)/, '$1 to $4 $2 $3')
   .replace(/[’'′]{2}/g, '”')
   .replace(/\b(?:an|1|one) hour and a half\b/gi, '1 1/2 hours')
   .replace(/\b(one|two|three|four|five|six|\d+)[ -]and[ -](a[ -]|one[ -])?(half|quarter|third|three[ -]quarters?|two[ -]thirds?)s?(?=[ -])/gi, (m, n, _, f) => `${n} ${({ half: '1/2', quarter: '1/4', third: '1/3', 'three quarter': '3/4', 'two third': '2/3' } as Record<string, string>)[f.toLowerCase().replace('-', ' ').replace(/s$/, '')] ?? m}`)
@@ -198,7 +200,7 @@ function check(overlay: Overlay, id: string): Result {
   const amountsOf = (i: { qty?: string; also?: string | string[]; note?: string }, where: string, share?: RegExp) => {
     for (const a of [i.qty ?? [], i.also ?? []].flat()) if (!readAmount(a) && !share?.test(a)) errors.push(`${where}: "${a}" is not an amount the site can read`);
     if (/\bor \d/.test(i.note ?? '')) errors.push(`${where}: "${i.note}" has another amount in a note; use "also" for the same food, "or" for a different one`);
-    else if (/\d ?-?(?:teaspoons?|tablespoons?|cups?|ounces?|pounds?|g|kg|ml|liters?)\b/.test(i.note ?? '')) errors.push(`${where}: "${i.note}" has an amount in a note; put it in "also"`);
+    else if (/\d ?-?(?:teaspoons?|tablespoons?|cups?|ounces?|pounds?|g|kg|ml|liters?)\b(?! (?:per|for each|for every)\b)/.test(i.note ?? '')) errors.push(`${where}: "${i.note}" has an amount in a note; put it in "also"`);
   };
   /** Volumes and weights in a sentence are marked, so the site knows whether they scale. */
   const marked = (text: string, where: string) => {
@@ -358,7 +360,7 @@ function check(overlay: Overlay, id: string): Result {
       const split = rows.filter(r => findFood(r.b.item) === food).map(r => r.b);
       if (lost.length && !(split.length > 1 && leadingAmount(item) && totalsAgree([item], split))) errors.push(`${lost.join(' and ')} is missing or changed: "${item}"`);
     }
-    for (const [whole, from] of boughtFrom) if (totalsAgree(from, [whole]) === false) ((overlay.corrections ?? []).some(c => c.toLowerCase().includes(whole.item)) ? look : errors).push(`"buy" says ${whole.qty} ${whole.item}, but the source says ${from.map(l => `"${l}"`).join(' and ')}`);
+    for (const [whole, from] of boughtFrom) if (totalsAgree(from, [whole]) === false) ((overlay.corrections ?? []).some(c => names(whole.item).some(n => c.toLowerCase().includes(n))) ? look : errors).push(`"buy" says ${whole.qty} ${whole.item}, but the source says ${from.map(l => `"${l}"`).join(' and ')}`);
     for (const [food, lines] of linesOf) {
       const mine = rows.filter(r => (findFood(r.b.item) ?? r.b.item) === food).map(r => r.b);
       // A second amount may be left out, but when it is given it has to be this food's.
@@ -470,7 +472,7 @@ function check(overlay: Overlay, id: string): Result {
     if (!ownNames(b.item).some(n => everything.includes(n))) look.push(`is "${b.item}" what the source means? It never uses that name`);
   }
   const pageNumbers = numbers([...original.values()].join(' ') + ' ' + scraped.flatMap(r => [r.yield, r.totalMinutes, ...r.lines!.map(l => l.item)]).join(' '));
-  for (const c of overlay.corrections ?? []) for (const n of numbers(c)) if (!pageNumbers.has(n)) look.push(`a correction says ${Number(n)}, which is nowhere in the source: "${c.slice(0, 120)}"`);
+  for (const c of overlay.corrections ?? []) for (const n of numbers(c.replace(/\d{4}-\d{2}-\d{2}/g, ''))) if (!pageNumbers.has(n)) look.push(`a correction says ${Number(n)}, which is nowhere in the source: "${c.slice(0, 120)}"`);
   const pointer = [...original.values()].concat(scraped.flatMap(r => r.lines!.map(l => l.item))).find(t => /\bsee (?:the )?(?:tips?|notes?)\b/i.test(t));
   if (pointer && ![...carried].some(n => n.startsWith('live.')) && !/\b(?:tip|note)s?\b/i.test([...(overlay.corrections ?? []), ...(overlay.recipes.flatMap(r => [...(r.notes ?? []), ...(r.before ?? [])]).map(n => n.text))].join(' '))) look.push(`the source points to a tip or note ("${pointer.slice(0, 90)}"); if it was not saved, say so in corrections`);
   // Paragraphs around the recipe that no step or note uses, leaving out those that only repeat the recipe itself.
@@ -520,7 +522,7 @@ function check(overlay: Overlay, id: string): Result {
       if (f.change?.some(c => c.replace && [...measured(c.replace[1])].some(m => /minute|hour/.test(m.n) && !measured(c.replace![0]).some(x => x.n === m.n))) && !f.change.some(c => c.minutes || c.recipe)) look.push(`${where} changes a time in the words but not "minutes"`);
       for (const c of f.change ?? []) fields(c, 'change', where);
       const quoted = (n: number | string) => (typeof n === 'number' ? comments[n - 1]?.text : original.get(n)) ?? '';
-      for (const n of f.tried ?? []) if (typeof n === 'number' && !/\b(?:I|we|my|our|I['’]\w+|we['’]\w+|made|used|added|was|were|turned|came|did|didn['’]?t|subbed|substituted|swapped|doubled|cooked|baked|tried|skipped|loved|served|tasted|took|had|got|threw|went|put|cut|left|omitted|replaced|roasted|worked|needed|followed)\b/i.test(quoted(n))) look.push(`${where}: comment ${n} is counted as having tried it, but only tells others what to do or what it is: "${quoted(n).slice(0, 120)}"`);
+      for (const n of f.tried ?? []) if (typeof n === 'number' && !/\b(?:I|we|my|our|I['’]\w+|we['’]\w+|made|used|added|was|were|turned|came|did|didn['’]?t|subbed|substituted|swapped|doubled|cooked|baked|tried|skipped|loved|served|tasted|took|had|got|threw|went|put|cut|left|omitted|replaced|roasted|worked|needed|followed)\b/i.test(quoted(n))) look.push(`comment ${n} is counted as having tried it; does it say so, or only tell others what to do? "${quoted(n).slice(0, 120)}"`);
       // An amount in a change has to be the reader's own, or come from the row it changes.
       const spoken = citedNotes(f).map(quoted).join(' ');
       // A straight swap keeps the amount of a row in that step, and half or double is worked out from it.
@@ -529,7 +531,7 @@ function check(overlay: Overlay, id: string): Result {
       for (const c of f.change ?? []) {
         for (const b of c.add && !isMade(c.add) ? eachBought(c.add) : []) {
           if (!b.qty && !b.note) errors.push(`${where} adds ${b.item} with no amount; say "amount not given" in its note`);
-          for (const n of numbers(b.qty ?? '')) if (!theirs.has(n)) look.push(`${where} adds ${b.qty} of ${b.item}, an amount its comments do not say`);
+          for (const n of numbers(b.qty ?? '')) if (!theirs.has(n) && !scaled) look.push(`${where} adds ${b.qty} of ${b.item}, an amount its comments do not say`);
         }
         if (typeof c.set?.qty === 'string' && !scaled) for (const n of numbers(c.set.qty)) if (!theirs.has(n)) look.push(`${where} sets ${c.item} to ${c.set.qty}, an amount its comments do not say; is it worked out from what they do say?`);
       }
