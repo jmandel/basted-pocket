@@ -4,52 +4,30 @@
   "basis": "maangchi.com, read on 2026-12-30",
   "title": "Steamed Pork Buns (Jjinppang-mandu, 찐빵만두)",
   "description": "Yeasted buns filled with ground pork, zucchini, mushrooms and scallions, steamed and served with a soy dipping sauce.",
-  "corrections": [
-    "The saved copy had no ingredients or steps. Both were read again from the original page."
-  ],
-  "misfits": [
-    {
-      "source": "put them on a floured cutting board",
-      "problem": "The page’s list does not mention this flour, and the guide says what to do about unlisted water, salt and oil only when a step measures them.",
-      "did": "Added a row of flour without an amount, \"for the cutting board\"."
-    },
-    {
-      "source": "set aside in warm place until the dough doubles in size",
-      "problem": "This is a long wait with no stated time, so \"minutes\" shows only 3 active minutes and the step looks short.",
-      "did": "Put \"let it double\" in the title."
-    },
-    {
-      "source": "Serve with the dipping sauce",
-      "problem": "Shaping, steaming and serving bring components together. The guide says a part is never a stage, but a step without a part shows up under the part above it.",
-      "did": "Used the parts \"Buns\" and \"To serve\"."
-    },
-    {
-      "source": "watch the video to see how you can make your dough rise faster!",
-      "problem": "The advice itself is only in the video.",
-      "did": "Told the reader that the video shows it."
-    },
-    {
-      "source": "Yes, you can. … Yes, you could use beef or chicken. … Use the same amount as the recipe calls for.",
-      "problem": "The author’s own answers in the comments are advice about her recipe, but the guide does not say whether comments count as the source, and allows only storage and make-ahead advice in \"notes\".",
-      "did": "Put the three answers in \"notes\", with the question each one answers."
-    },
-    {
-      "source": "60.1 to 88.1, out of about 200 numbered lines",
-      "problem": "The numbers run over the whole page: menus, ingredient lines, comments and \"Ms.\" / \"Bong.\" split in two. check cannot tell which sentences matter here, so it does not report any that are left out.",
-      "did": "Went through the directions by hand and listed every line except the headings."
-    }
-  ],
+  "corrections": ["The saved copy had no ingredients or steps. Both were read again from the original page."],
   "recipes": [
     {
       "name": "Steamed Pork Buns",
       "yield": "Makes 16 (6 to 8 servings)",
+      "equipment": [
+        {"item": "large steamer with a rack"},
+        {"item": "rolling pin"},
+        {"item": "cheesecloth or cotton cloth", "note": "to line the rack and squeeze the vegetables; baking cups also work well for the rack"}
+      ],
+      "before": [
+        {
+          "title": "Three rises",
+          "text": "The dough rises until doubled, then for 30 minutes more, and the shaped buns rise for another 20 minutes before they are steamed.",
+          "source": ["62.1", "64.2", "84.1"]
+        }
+      ],
       "steps": [
         {
           "id": "make-dough",
           "part": "Dough",
           "title": "Make the dough and let it double",
-          "instruction": "Combine everything except the flour in a large bowl and mix well until the yeast is fully dissolved. Add the flour and mix with a wooden spoon for 1 minute, then knead by hand for 2 to 3 minutes. Cover and set aside in a warm place until the dough doubles in size. The video on Maangchi’s page shows how to make it rise faster.",
-          "minutes": {"active": 3},
+          "instruction": "Combine everything except the flour in a large bowl and mix well until the yeast is fully dissolved. Add the flour and mix with a wooden spoon for 1 minute, then knead by hand for 2 to 3 minutes. Cover and set aside in a warm place until the dough doubles in size.",
+          "minutes": {"active": 3, "wait": "until ready"},
           "ingredients": [
             {"qty": "1 cup", "item": "water", "note": "warm, under 100°F (40°C)"},
             {"qty": "1 teaspoon", "item": "sugar"},
@@ -58,8 +36,9 @@
             {"qty": "1 tablespoon", "item": "vegetable oil"},
             {"qty": "3 cups", "item": "all-purpose flour"}
           ],
+          "asides": [{"kind": "know", "text": "The video on Maangchi’s page shows how to make the dough rise faster."}],
           "makes": "doubled dough",
-          "source": ["60.1", "61.1", "62.1", "63.1"]
+          "source": ["31.1", "32.1", "33.1", "34.1", "35.1", "36.1", "60.1", "61.1", "62.1", "63.1"]
         },
         {
           "id": "second-rise",
@@ -87,7 +66,7 @@
             {"qty": "1 teaspoon", "item": "kosher salt"}
           ],
           "makes": "squeezed vegetables",
-          "source": ["66.1", "67.1", "67.2", "68.1", "69.1", "69.2"]
+          "source": ["38.1", "39.1", "40.1", "41.1", "42.1", "43.1", "66.1", "67.1", "67.2", "68.1", "69.1", "69.2"]
         },
         {
           "id": "season-pork",
@@ -104,24 +83,29 @@
             {"qty": "1/2 teaspoon", "item": "black pepper", "note": "ground"}
           ],
           "makes": "seasoned pork",
-          "source": ["70.1", "70.2"]
+          "source": ["44.1", "45.1", "46.1", "47.1", "48.1", "49.1", "70.1", "70.2"]
         },
         {
           "id": "cook-filling",
+          "during": "second-rise",
           "part": "Filling",
-          "title": "Cook the filling",
+          "title": "Cook the vegetables and pork",
           "instruction": "Heat a large pan over medium-high heat. Add the oil and sauté the vegetables for 2 to 3 minutes, then transfer them to a large bowl. Heat the pan again and cook the seasoned pork for 3 minutes, until fully cooked. Put the pork in the bowl with the vegetables and mix it all up.",
           "minutes": {"active": 5},
           "ingredients": [{"qty": "1 tablespoon", "item": "vegetable oil"}, {"from": "squeezed vegetables"}, {"from": "seasoned pork"}],
           "makes": "filling",
-          "source": ["72.1", "72.2", "72.3", "73.1", "74.1"]
+          "source": ["50.1", "72.1", "72.2", "72.3", "73.1", "74.1"]
         },
         {
           "id": "shape-buns",
           "part": "Buns",
           "title": "Shape {16} buns",
-          "instruction": "Split the dough into {16} pieces. Put a few of them on a floured cutting board and keep the rest in the bowl with the lid closed, so they do not dry out. Roll each piece into a disk 4 inches (10 cm) in diameter. Place a disk in your palm and put {=2 to 3 tablespoons} of filling in the center. Lift the edges of the disk up around the filling, then press them together to seal the filling snugly inside. Repeat with the rest of the dough and filling until you have made {16} buns.",
+          "instruction": "Split the dough into {16} smaller pieces. Put a few of them on a floured cutting board. Roll each one into a disk 4 inches (10 cm) in diameter. Place a disk in your palm and put {=2 to 3 tablespoons} of filling in the center. Lift the edges of the disk up around the filling, then press them together to seal the filling snugly inside.",
           "ingredients": [{"from": "risen dough"}, {"from": "filling"}, {"item": "all-purpose flour", "note": "for the cutting board"}],
+          "asides": [
+            {"kind": "careful", "text": "Keep the rest of the dough in the bowl with the lid closed while you work, so it does not dry out."},
+            {"kind": "repeat", "text": "Roll and fill a few at a time until you have used all the dough and filling and made {16} buns."}
+          ],
           "makes": "shaped buns",
           "source": ["76.1", "77.1", "77.2", "78.1", "79.1", "80.1", "81.1"]
         },
@@ -129,9 +113,10 @@
           "id": "rise-in-steamer",
           "part": "Buns",
           "title": "Let the buns rise in the steamer 20 minutes",
-          "instruction": "Put the water in the bottom of a large steamer. Line the rack with cheesecloth or cotton cloth; baking cups also work well. Place the buns on the rack with a 1-inch gap between them, because they will get bigger as they steam. Wait 20 minutes to let the dough rise even more.",
+          "instruction": "Put the water in the bottom of a large steamer. Line the rack with cheesecloth or cotton cloth; baking cups also work well. Place the buns on the rack and wait 20 minutes to let the dough rise even more.",
           "minutes": {"wait": 20},
           "ingredients": [{"qty": "6 to 7 cups", "fixed": true, "item": "water"}, {"from": "shaped buns"}],
+          "asides": [{"kind": "careful", "text": "Leave a 1-inch gap between the buns, because they get bigger when steamed."}],
           "makes": "risen buns",
           "source": ["82.1", "83.1", "83.2", "83.3", "84.1"]
         },
@@ -160,7 +145,7 @@
             {"qty": "1 teaspoon", "item": "toasted sesame seeds"}
           ],
           "makes": "dipping sauce",
-          "source": ["87.1", "87.2"]
+          "source": ["52.1", "53.1", "54.1", "55.1", "56.1", "57.1", "87.1", "87.2"]
         },
         {
           "id": "serve",
@@ -172,10 +157,136 @@
         }
       ],
       "notes": [
-        {"text": "In the comments, Maangchi says the buns can be frozen.", "source": ["116.1", "120.1"]},
-        {"text": "She also says you can use beef or chicken in place of the pork.", "source": ["147.1", "150.1", "150.2"]},
-        {"text": "Instant yeast works too. Use the same amount.", "source": ["165.1", "168.1"]}
+        {
+          "title": "Freezing",
+          "text": "Maangchi learned these buns from her friend Ms. Bong, who told her they used to make enough at once for a whole winter. They kept hundreds of steamed buns in earthenware pots in the yard, where the cold kept them frozen. They thawed the buns, steamed them again and ate them as a meal, usually with rice porridge.",
+          "source": ["21.1", "21.2", "23.1", "23.2", "23.3", "23.5", "23.6", "24.4", "24.5"]
+        },
+        {
+          "title": "The filling",
+          "text": "Maangchi changed the filling to be more like a Korean one. The Chinese buns it comes from use ground pork, dried shrimp, chives and blanched napa cabbage.",
+          "source": ["26.1", "26.2"]
+        }
+      ],
+      "readers": [
+        {"says": "The buns can be frozen, Maangchi, the author, says.", "said": [4, "120.1"]},
+        {"says": "One reader takes the buns to work and heats them very briefly in the microwave.", "tried": [26], "said": [10]},
+        {
+          "says": "Three readers’ buns went wrong. One could not get the dough to rise, and the buns were always hard and yellow after steaming. One’s went flat each time. One’s dough was very hard to knead and turned a dull yellow or gray-brown when steamed; they had used olive oil and British plain flour. Maangchi told that last reader that plain flour is right, that the dough had probably not risen properly, and to check that the yeast is still active.",
+          "tried": [6, 21, 29],
+          "said": [30]
+        },
+        {
+          "says": "Maangchi says the water you mix with the yeast should not be too hot: less than 30°C. That is cooler than the limit in her recipe.",
+          "said": [30, 31],
+          "change": [{"step": "make-dough", "item": "water", "set": {"note": "warm, less than 30°C"}}]
+        },
+        {
+          "says": "One reader, who has not always had luck with yeast doughs, found these soft and fluffy the first time. Maangchi says they are not easy for a beginner.",
+          "tried": [19],
+          "said": [49]
+        },
+        {
+          "says": "Do not roll the dough too thin, one reader warns, or it becomes like a wet paper bag when the buns rise for the last time. Keep the center of each disk, which becomes the bottom, thick and the edges thin, for nice, even buns.",
+          "tried": [25],
+          "change": [
+            {
+              "step": "shape-buns",
+              "replace": [
+                "Roll each one into a disk 4 inches (10 cm) in diameter.",
+                "Roll each one into a disk 4 inches (10 cm) in diameter, thick in the center and thin at the edges. Do not roll it too thin, or the dough can become like a wet paper bag when the buns rise for the last time."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Get as much water out of the filling as you can, one reader says, by cooking it out, or by waiting if your filling is vegetarian, as theirs was. Otherwise it soaks the bottoms of the buns, especially when you steam in batches in a small steamer.",
+          "tried": [25]
+        },
+        {
+          "says": "With a small steamer, you can steam in batches. One reader steamed 4 buns at a time and kept the rest in the fridge, taking them out in time to rise while the batch before them cooked. The buns came out fluffy. Another says a small steamer took a while but was well worth it.",
+          "tried": [42, 7],
+          "change": [
+            {
+              "step": "rise-in-steamer",
+              "replace": [
+                "wait 20 minutes to let the dough rise even more.",
+                "wait 20 minutes to let the dough rise even more. If they do not all fit, keep the rest in the fridge, and take them out in time to rise while the batch before them steams."
+              ]
+            }
+          ]
+        },
+        {"says": "One reader’s buns were rather flat, perhaps because they steamed too many at once.", "tried": [32]},
+        {
+          "says": "Yellow spots: one reader’s buns grew well in the steamer both times but came out with rough, hard yellowish spots. Opening the lid quickly, covering the lid with a cloth, laying a dry cloth on the buns, and putting parchment over them with a cloth around the lid all failed to help. Another had read that water dripping onto the buns causes the spots, which does not happen in a traditional steamer, and suggests a tea towel inside the lid.",
+          "tried": [35],
+          "said": [36]
+        },
+        {"says": "A bamboo steamer works. One reader who uses one for buns all the time says they come out just the same.", "said": [28, 27]},
+        {"says": "One reader found that an electric steamer made it a lot easier.", "tried": [32]},
+        {"says": "To buy a steamer, Maangchi suggests your local Asian grocery or kitchenware store. She found hers in Toronto’s Chinatown.", "said": [16, 15, 34]},
+        {
+          "says": "Instant yeast works, and Maangchi says to use the same amount.",
+          "said": [18, 17],
+          "change": [{"step": "make-dough", "item": "dry yeast", "set": {"item": "instant yeast"}}]
+        },
+        {
+          "says": "You can use whole-wheat flour, Maangchi says, and some of her readers have done it with great results. One reader asked whether the amounts have to change, but nobody answered.",
+          "said": [53, 52, 5, 37]
+        },
+        {
+          "says": "For a wheat allergy, nobody reports a dough that works. One reader says that gluten-free flour does not taste the same in these buns. Readers wonder about rice flour or sweet rice flour, and one saw a dough on a show that was made from dried corn, which needed long kneading.",
+          "said": [22, 47, 46, 23]
+        },
+        {
+          "says": "You can use beef or chicken in place of the pork, and Maangchi says it will turn out delicious. One reader who hopes to make the buns would try tofu for vegetarians.",
+          "said": [12, 39, 11, 38, 55]
+        },
+        {
+          "says": "One reader made them with ground turkey, which tasted great.",
+          "tried": [32],
+          "change": [
+            {"step": "season-pork", "item": "ground pork", "set": {"item": "ground turkey"}},
+            {"step": "season-pork", "replace": ["Season the pork", "Season the turkey"]},
+            {"step": "season-pork", "replace": ["Combine the pork", "Combine the turkey"]},
+            {"step": "cook-filling", "replace": ["Cook the vegetables and pork", "Cook the vegetables and turkey"]},
+            {"step": "cook-filling", "replace": ["cook the seasoned pork", "cook the seasoned turkey"]},
+            {"step": "cook-filling", "replace": ["Put the pork", "Put the turkey"]}
+          ]
+        },
+        {
+          "says": "One reader added a tablespoon of Worcestershire sauce when seasoning the meat.",
+          "tried": [32],
+          "change": [{"step": "season-pork", "add": {"qty": "1 tablespoon", "item": "Worcestershire sauce"}}]
+        },
+        {"says": "One reader used less salt, and bamboo salt in place of regular salt. With less salt, the vegetables gave off no juice to squeeze out.", "tried": [32]},
+        {
+          "says": "One reader used 16 ounces of pork in place of 14. It did not make a big difference, and all the flavor was still there.",
+          "tried": [40],
+          "change": [{"step": "season-pork", "item": "ground pork", "set": {"qty": "16 ounces", "also": null}}]
+        },
+        {
+          "says": "Chicken fillings work in this dough. One reader mixed chicken, ginger, Chinese cabbage, mushrooms, a little onion and sweet spring cabbage, and another’s mother used a chicken filling she had left over.",
+          "tried": [42, 48]
+        },
+        {
+          "says": "Readers also suggest other fillings. One makes these often, sometimes with different ones. Another, who makes many kinds of steamed buns, is asked most for barbecue pork, and a third would like to try red bean or black sesame.",
+          "tried": [14],
+          "said": [24, 19]
+        },
+        {"says": "One reader leaves the vegetables out of the buns and serves them on the side.", "tried": [33]},
+        {
+          "says": "One reader chops the onion and chiles for the dipping sauce more finely, so that they spread more evenly over each bun.",
+          "tried": [3],
+          "change": [
+            {"step": "make-dipping-sauce", "item": "onion", "set": {"note": "finely chopped"}},
+            {"step": "make-dipping-sauce", "item": "green chiles", "set": {"note": "finely chopped"}}
+          ]
+        },
+        {"says": "Do not skimp on the dipping sauce, one reader says. The buns have a lot of bread for their filling, and the sauce is what seasons them.", "tried": [25]},
+        {"says": "One reader got 13 buns out of the recipe, not 16.", "tried": [50]}
       ]
     }
-  ]
+  ],
+  "readersSkipped": [1, 2, 8, 9, 13, 20, 41, 43, 44, 45, 51, 54]
 }

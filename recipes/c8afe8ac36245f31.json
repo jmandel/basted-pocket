@@ -4,11 +4,6 @@
   "description": "Like many versions, this Philippine rice porridge is topped with crisp garlic chips for crunch. A mix of regular and sticky rice gives the dish just the right thickness and texture.",
   "misfits": [
     {
-      "source": "6 hard-boiled eggs, peeled and halved",
-      "problem": "They must be cooked before the last step, but the source never says when.",
-      "did": "Listed them in the last step as already boiled."
-    },
-    {
       "source": "1.7 kg (3 lb 12 oz) whole chicken, jointed into 4 pieces",
       "problem": "The source gives only a weight for something bought whole, so doubling reads \"3.4 kg whole chicken\" instead of two chickens.",
       "did": "Used the weight, as the first amount given."
@@ -22,27 +17,20 @@
       "source": "8 kalamansi or lime wedges, to serve",
       "problem": "It is not clear whether the kalamansi are whole or also cut into wedges, and each option has to say one or the other.",
       "did": "Wrote 8 kalamansi, or 8 wedges of lime."
-    },
-    {
-      "source": "Divide three-quarters of the chicken among serving bowls … Top with the remaining chicken",
-      "problem": "One step uses something in two portions, and a row can only name it once.",
-      "did": "Listed all of the chicken and left \"three-quarters\" in the sentence."
-    },
-    {
-      "source": "200 g (7 oz / 1 cup) white glutinous rice",
-      "problem": "Every row leads with grams or milliliters because the source does, although it also gives cups.",
-      "did": "Followed the \"first amount\" rule."
-    },
-    {
-      "source": "simmer for 40 minutes, or until the juices run clear",
-      "problem": "The house style puts the sign first and the minutes after. \"Until the juices run clear, 40 minutes\" does not read as English.",
-      "did": "Added \"about\" to the five times written \"for N minutes, or until\"."
     }
   ],
   "recipes": [
     {
       "name": "Arroz Caldo (Chicken Rice Porridge)",
       "yield": "Serves 6",
+      "equipment": [{"item": "large saucepan or stockpot", "qty": "1", "note": "for the chicken and its stock"}, {"item": "large saucepan", "qty": "1", "note": "for the porridge"}],
+      "before": [
+        {
+          "title": "Hard-boiled eggs",
+          "text": "You will need {6} hard-boiled eggs, peeled and halved, when you serve. The recipe lists them ready-boiled and has no step for boiling them.",
+          "source": ["page.12"]
+        }
+      ],
       "steps": [
         {
           "id": "soak-rice",
@@ -57,8 +45,9 @@
               ]
             }
           ],
+          "asides": [{"kind": "know", "text": "The mix of regular and sticky rice gives the porridge just the right thickness and texture."}],
           "makes": "soaked rice",
-          "source": ["1.1"]
+          "source": ["1.1", "page.2.3"]
         },
         {
           "id": "simmer-chicken",
@@ -124,8 +113,9 @@
           "title": "Serve",
           "instruction": "Divide three-quarters of the chicken among serving bowls, then ladle the porridge over it. Top with the remaining chicken and scatter on the garlic chips and scallions. Serve with the eggs, the kalamansi or lime, and the sesame oil, if using.",
           "ingredients": [
-            {"from": "shredded chicken"},
+            {"from": "shredded chicken", "qty": "three-quarters"},
             {"from": "rice porridge"},
+            {"from": "shredded chicken", "qty": "the rest"},
             {"from": "garlic chips"},
             {"qty": "2", "item": "scallions", "note": "very thinly sliced"},
             {"qty": "6", "item": "eggs", "note": "hard-boiled, peeled and halved"},
@@ -133,6 +123,18 @@
             {"or": [{"qty": "8", "item": "kalamansi"}, {"qty": "8 wedges", "item": "lime"}]}
           ],
           "source": ["4.2", "4.3", "4.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "When to make it",
+          "text": "Arroz caldo was just the thing for someone who was sick when the author’s mother was a child: rice was known to soothe an upset stomach, and nourishing chicken broth to remedy a cold. It was also for cool days, mainly in the rainy season, when it was eaten warm and thick, spiked with ginger, as merienda.",
+          "source": ["page.1.1", "page.1.2", "page.1.3"]
+        },
+        {
+          "title": "Other versions",
+          "text": "Arroz caldo is known by other names too, including lugaw, pospas and goto, each with slightly different ingredients. The one the author’s mother ate was scattered with safflower. Like many versions, this one is topped with crisp garlic chips for crunch.",
+          "source": ["page.2.1", "page.2.2"]
         }
       ]
     }

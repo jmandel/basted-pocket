@@ -3,16 +3,6 @@
   "sourceHash": "47f13541d746",
   "misfits": [
     {
-      "source": "Bring a kettle of water to a boil … until water comes about 3/4 of the way up ramekin sides",
-      "problem": "The water has no amount, only a level to reach, and it is not something to buy.",
-      "did": "The first step makes \"boiling water\" without a row for the water."
-    },
-    {
-      "source": "4 (4- or 6-ounce) ramekins, fine-mesh strainer, flexible rubber or silicone spatula, instant-read thermometer",
-      "problem": "The page lists special equipment, and there is no place for it, so a cook finds out about each tool mid-recipe.",
-      "did": "Named each in the step that uses it."
-    },
-    {
       "source": "12 ounces heavy cream (1 1/2 cups; 355ml) … top it up to 1 1/2 cups total",
       "problem": "The \"first amount\" rule makes the row lead with ounces, while the next step measures the same cream in cups.",
       "did": "Followed the rule. The cups are in \"also\"."
@@ -23,11 +13,21 @@
       "name": "Roasted-Buckwheat Custards (Soba-Cha Puddings)",
       "yield": "Serves 4",
       "totalMinutes": 310,
+      "equipment": [
+        {"item": "ramekins, 4- or 6-ounce", "qty": "4", "grows": true},
+        {"item": "baking dish that holds the ramekins"},
+        {"item": "fine-mesh strainer"},
+        {"item": "flexible rubber or silicone spatula"},
+        {"item": "instant-read thermometer"},
+        {"item": "heatproof measuring cup"}
+      ],
+      "before": [{"title": "Plan ahead", "text": "The baked custards need about 1 hour to cool and at least 3 hours to chill before you serve them.", "source": ["5.1", "5.2"]}],
       "steps": [
         {
           "id": "heat-oven",
           "title": "Heat the oven and boil a kettle",
-          "instruction": "Heat the oven to 300°F (150°C). Bring a kettle of water to a boil, for the water bath.",
+          "instruction": "Heat the oven to 300°F (150°C). Bring a kettle of water to a boil.",
+          "ingredients": [{"item": "water", "note": "for the water bath"}],
           "makes": "boiling water",
           "source": ["1.1", "1.2"]
         },
@@ -38,12 +38,7 @@
           "minutes": {"wait": 5},
           "ingredients": [
             {"qty": "12 ounces", "also": ["1 1/2 cups", "355 ml"], "item": "heavy cream"},
-            {
-              "qty": "1 1/2 ounces",
-              "also": ["1/4 cup", "45 g"],
-              "item": "soba-cha",
-              "note": "roasted-buckwheat tea"
-            }
+            {"qty": "1 1/2 ounces", "also": ["1/4 cup", "45 g"], "item": "soba-cha", "note": "roasted-buckwheat tea"}
           ],
           "makes": "steeped cream",
           "source": ["1.3", "1.4"]
@@ -59,11 +54,17 @@
         {
           "id": "cook-custard",
           "title": "Cook the custard to 140°F",
-          "instruction": "Take a clean medium saucier or saucepan, or use the same one again if it has cooled enough not to cook the yolks. Whisk the egg yolks with the sugar in it. Pour in the hot infused cream, whisking constantly. Set the pan over medium-low heat and cook, stirring and scraping the bottom and sides with a rubber or silicone spatula, until the custard reaches 140°F (60°C) on an instant-read thermometer. Take the pan off the heat. Tempering the yolks with the hot cream, and straining the custard in the next step, make sure the texture is smooth and silky.",
+          "instruction": "Take a clean medium saucier or saucepan, or use the same one again if it has cooled enough not to cook the yolks. Whisk the egg yolks with the sugar in it. Pour in the hot infused cream, whisking constantly. Set the pan over medium-low heat and cook, stirring and scraping the bottom and sides with a rubber or silicone spatula, until the custard reaches 140°F (60°C) on an instant-read thermometer. Take the pan off the heat.",
           "ingredients": [
             {"qty": "6 large", "also": ["about 4 ounces", "115 g"], "item": "egg yolks"},
             {"qty": "3 ounces", "also": ["7 tablespoons", "85 g"], "item": "sugar"},
             {"from": "hot infused cream"}
+          ],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "Tempering the yolks with the hot cream, and later straining the custard through a fine mesh, guarantees a smooth and silky texture."
+            }
           ],
           "makes": "custard",
           "source": ["3.1", "3.2", "3.3", "page.8"]
@@ -89,7 +90,7 @@
           "id": "cool-and-chill",
           "title": "Cool about 1 hour, then chill at least 3 hours",
           "instruction": "Carefully take the baking dish out of the oven, making sure not to slosh the water. Let the custards cool in the water bath for about 1 hour. Take the ramekins out of the water, cover them with plastic wrap and refrigerate until fully chilled, at least 3 hours.",
-          "minutes": {"wait": 240},
+          "minutes": {"wait": 240, "atLeast": true},
           "ingredients": [{"from": "baked custards"}],
           "makes": "chilled custards",
           "source": ["5.1", "5.2"]
@@ -103,24 +104,29 @@
         }
       ],
       "notes": [
-        {"text": "The custards can be refrigerated for up to 5 days.", "source": ["6.1"]},
-        {"text": "Soba-cha is Japanese roasted buckwheat, typically used for making tea. Look for it in well-stocked tea shops or online.", "source": ["page.25"]}
+        {"title": "Storing", "text": "The custards can be refrigerated for up to 5 days.", "source": ["6.1"]},
+        {
+          "title": "Soba-cha",
+          "text": "Soba-cha is Japanese roasted buckwheat seeds, typically used for making tea. Look for it in well-stocked tea shops or online. It gives the custards a deeply nutty, toasted flavor, somewhat like chestnuts.",
+          "source": ["intro.3", "page.3", "page.7", "page.25"]
+        }
       ],
       "readers": [
         {
-          "says": "One reader cut the sugar to 2 tablespoons. They also roasted their own buckwheat and cooked the custards sous vide, and called it the best dessert they had ever eaten.",
-          "said": [5],
+          "says": "One reader cut the sugar to 2 tablespoons, and called this the best dessert they had ever eaten.",
+          "tried": [5],
           "change": [{"step": "cook-custard", "item": "sugar", "set": {"qty": "2 tablespoons", "also": null}}]
         },
         {
           "says": "One reader left out 1 tablespoon of the sugar and still wanted it less sweet. They thought half the sugar might suit them, but had not tried it. Another used all of it and did not find the custards too sweet.",
-          "said": [4],
+          "tried": [4],
           "against": [1],
           "change": [{"step": "cook-custard", "item": "sugar", "set": {"qty": "6 tablespoons", "also": null}}]
         },
+        {"says": "Two readers thought the custard needed more salt than the recipe calls for, and used more.", "tried": [1, 4]},
         {
-          "says": "Two readers used more salt than the recipe calls for. One of them tasted the custard before baking, found it a little flat, and added extra salt and a few drops of vanilla extract.",
-          "said": [1, 4],
+          "says": "One reader, who used boricha in place of the soba-cha, tasted the custard before baking it and found it a little flat. They added extra salt and a few drops of vanilla extract.",
+          "tried": [1],
           "change": [
             {"step": "cook-custard", "add": {"item": "kosher salt", "note": "a little extra"}},
             {"step": "cook-custard", "add": {"item": "vanilla extract", "note": "a few drops"}},
@@ -129,14 +135,13 @@
         },
         {
           "says": "Two readers found the custards very rich. One was happy with half a ramekin at a time. The other would replace some of the cream with a little milk, as they usually do for pots de crème, but had not tried it here.",
-          "said": [1, 4]
+          "tried": [1, 4]
         },
+        {"says": "One reader made this with Korean boricha in place of the soba-cha. They do not say how much they used.", "tried": [1]},
+        {"says": "One reader roasted their own buckwheat.", "tried": [5]},
+        {"says": "One reader cooked the custards sous vide. They do not give a time or temperature.", "tried": [5]},
         {
-          "says": "One reader made this with boricha, a Korean tea, in place of the soba-cha. They did not say how much they used.",
-          "said": [1]
-        },
-        {
-          "says": "One reader asked whether these can be turned out onto a plate, or would be firm enough if baked at 350°F. Another says that custards like this can’t be taken out of their molds and that a hotter oven would only overcook them. A custard that unmolds, such as flan, needs more whole eggs and less cream.",
+          "says": "One reader asked whether these can be turned out onto a plate, or would be firm enough if baked at 350°F. Another says that custards like this can’t be taken out of their molds, and that a hotter oven would only overcook them. A custard that unmolds, such as flan, needs more whole eggs and less cream.",
           "said": [2, 3]
         }
       ]

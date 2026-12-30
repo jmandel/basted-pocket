@@ -8,24 +8,9 @@
   ],
   "misfits": [
     {
-      "source": "Galettes are savoury crepes … Both the batter and cooked galettes keep well … If making the batter early … if cooking the galettes ahead …",
-      "problem": "The paragraphs around a recipe are numbered whole, not by sentence. One paragraph here holds what the dish is, advice about the batter and advice about the cooked galettes, so two steps and a note all cite the whole of it, and each shows all of it in the original wording.",
-      "did": "Cited the paragraph in all three."
-    },
-    {
       "source": "Repeat with the remaining batter … Meanwhile, put the mushrooms … in a large baking tray",
       "problem": "The mushrooms roast while the galettes are cooked. The roasting is the unattended job, but it comes second in the source, and \"during\" can only point at an earlier step.",
       "did": "Kept the source’s order and put \"during\" on the mushrooms."
-    },
-    {
-      "source": "Cook for a minute or two … then flip, cook for 10 seconds more; Cook for 30 seconds … 20 to 30 seconds on the other side; cook for three minutes … a minute more",
-      "problem": "These times are for one pancake of six, eight or ten, and \"minutes\" has no way to say that.",
-      "did": "Left \"minutes\" off those steps."
-    },
-    {
-      "source": "2tsp aleppo chilli or 1 tsp regular chilli flakes … a teaspoon of aleppo chilli … the remaining teaspoon",
-      "problem": "The steps divide only the first option. The second has to be divided by the writer.",
-      "did": "Gave half of the chile flakes to each step."
     },
     {
       "source": "1tbsp lemon juice … Squeeze whatever is left of the lemons into the same bowl, to get an extra tablespoon of juice",
@@ -36,11 +21,6 @@
       "source": "70g unsalted butter melted … 20g melted butter … brush the surface with a little butter … Keep the remaining tablespoon or so",
       "problem": "One amount is shared between greasing a pan, as much as needed, and a leftover spoonful.",
       "did": "Listed the other 50 g with the crepes, and made the leftover something that step makes."
-    },
-    {
-      "source": "The batter makes eight crepes, so either double up on the filling quantities or save the remaining crepes for another day",
-      "problem": "Half of what a step makes goes unused, and nothing can say that leftovers are expected.",
-      "did": "Said so in the crepe step, and used {4} crepes in the later one."
     },
     {
       "source": "First make the batter … Meanwhile, [make] the tahini chocolate sauce … Set up your dorayaki station",
@@ -58,6 +38,14 @@
       "name": "Buckwheat galettes with creamy mushrooms and eggs",
       "yield": "Serves 6",
       "totalMinutes": 60,
+      "equipment": [{"item": "20 cm nonstick crepe pan or frying pan", "qty": "1"}, {"item": "large sauté pan", "qty": "1"}, {"item": "large baking tray", "qty": "1", "grows": true}],
+      "before": [
+        {
+          "title": "Make ahead",
+          "text": "Both the batter and the cooked galettes keep well if made the day before. If you make the batter early, you may need to add a splash of water to loosen it before cooking. If you cook the galettes ahead, wrap them tightly, with a sheet of parchment paper between them to keep each one separate.",
+          "source": ["page.5.3", "page.5.4"]
+        }
+      ],
       "steps": [
         {
           "id": "heat-oven",
@@ -70,7 +58,7 @@
           "id": "make-batter",
           "part": "Galettes",
           "title": "Make the batter and rest it 10 minutes",
-          "instruction": "Put the milk and egg in a medium bowl and whisk with a fork. Add the butter, buckwheat flour and salt and whisk until completely smooth. Cover the bowl with a plate and set it aside for 10 minutes. The batter keeps well if made the day before. If you do that, you may need to add a splash of water to loosen it before cooking.",
+          "instruction": "Put the milk and egg in a medium bowl and whisk with a fork. Add the butter, buckwheat flour and salt and whisk until completely smooth. Cover the bowl with a plate and set it aside for 10 minutes.",
           "minutes": {"wait": 10},
           "ingredients": [
             {"qty": "250 ml", "item": "milk"},
@@ -80,16 +68,21 @@
             {"qty": "3/4 teaspoon", "item": "salt"}
           ],
           "makes": "galette batter",
-          "source": ["1.2", "1.3", "1.4", "page.5"]
+          "source": ["1.2", "1.3", "1.4"]
         },
         {
           "id": "cook-galettes",
           "part": "Galettes",
           "title": "Cook the galettes",
-          "instruction": "Put a 20 cm nonstick crepe pan or frying pan over medium-high heat. Once it is hot, brush it lightly with olive oil. Don’t be tempted to add too much, or it will create holes in the galette and the filling will seep out. Ladle {=100 ml} of batter into the hot pan and swirl it so it covers the base. Cook until the edges have set and the underside is lightly golden, 1 to 2 minutes. Flip the galette, cook it for 10 seconds more on the other side, then transfer it to a tray. Repeat with the rest of the batter to make {6} galettes in total. They should be soft and pliable, not overly browned or crisp, so they are easier to shape later. You can cook them the day before: wrap them tightly, with a sheet of parchment paper between them to keep each one separate.",
+          "instruction": "Put a 20 cm nonstick crepe pan or frying pan over medium-high heat. Once it is hot, brush it lightly with olive oil. Ladle {=100 ml} of batter into the hot pan and swirl it so it covers the base. Cook until the edges have set and the underside is lightly golden, 1 to 2 minutes. Flip the galette, cook it for 10 seconds more on the other side, then transfer it to a tray. The galettes should be soft and pliable, not overly browned or crisp, so they are easier to shape later.",
+          "minutes": {"active": 1, "per": "galette"},
           "ingredients": [{"qty": "1 teaspoon", "item": "olive oil"}, {"from": "galette batter"}],
+          "asides": [
+            {"kind": "careful", "text": "Don’t be tempted to brush on too much oil, or it will create holes in the galette and the filling will seep out."},
+            {"kind": "repeat", "text": "Cook the rest of the batter the same way, to make {6} galettes in total."}
+          ],
           "makes": "galettes",
-          "source": ["2.1", "2.2", "3.1", "3.2", "4.1", "page.5"]
+          "source": ["2.1", "2.2", "3.1", "3.2", "4.1"]
         },
         {
           "id": "roast-mushrooms",
@@ -130,8 +123,9 @@
           "id": "fill-galettes",
           "part": "To assemble",
           "title": "Fill and fold the galettes",
-          "instruction": "Lay one galette on a cutting board with its palest side up. Spread {=1/2 teaspoon} of mustard all over the top, leaving a 3 cm gap around the edges. Spoon {=100 g} of the mushroom filling on top, still leaving the border. Fold over all four of the edges so the mushrooms are half covered and the galette is square. Press down on the edges slightly so they stay folded, using extra mustard as glue if need be. Move the galette to a large baking tray with a spatula, then repeat with the rest of the galettes and filling.",
+          "instruction": "Lay one galette on a cutting board with its palest side up. Spread {=1/2 teaspoon} of mustard all over the top, leaving a 3 cm gap around the edges. Spoon {=100 g} of the mushroom filling on top, still leaving the border. Fold over all four of the edges so the mushrooms are half covered and the galette is square. Press down on the edges slightly so they stay folded, using extra mustard as glue if need be. Move the galette to a large baking tray with a spatula.",
           "ingredients": [{"from": "galettes"}, {"qty": "2 1/2 teaspoons", "item": "Dijon mustard", "note": "plus extra if needed"}, {"from": "mushroom filling"}],
+          "asides": [{"kind": "repeat", "text": "Fill and fold the rest of the galettes the same way, with the rest of the filling."}],
           "makes": "filled galettes",
           "source": ["8.1", "9.1", "9.2", "10.1"]
         },
@@ -141,12 +135,7 @@
           "title": "Add the eggs and bake",
           "instruction": "Using a teaspoon, gently make a well in the center of the exposed mushrooms on each galette and crack an egg into each. Sprinkle with the salt and pepper. Bake until the egg whites have set but the yolks are still runny, 10 to 12 minutes.",
           "minutes": {"wait": 10},
-          "ingredients": [
-            {"from": "filled galettes"},
-            {"qty": "6 medium", "item": "eggs"},
-            {"qty": "1 pinch", "item": "salt"},
-            {"item": "black pepper", "note": "a good grind"}
-          ],
+          "ingredients": [{"from": "filled galettes"}, {"qty": "6 medium", "item": "eggs"}, {"qty": "1 pinch", "item": "salt"}, {"item": "black pepper", "note": "a good grind"}],
           "makes": "baked galettes",
           "source": ["11.1", "11.2"]
         },
@@ -159,12 +148,31 @@
           "source": ["12.1"]
         }
       ],
-      "notes": [{"text": "Galettes are savory crepes made from buckwheat flour, which also means they are gluten-free. They are a soft yet robust vehicle for all sorts of fillings. Here the mushrooms and runny egg yolk make them a hearty option for breakfast or brunch.", "source": ["page.5"]}]
+      "notes": [
+        {
+          "title": "About galettes",
+          "text": "Galettes are savory crepes made from buckwheat flour, which also means they are gluten-free. They are a soft yet robust vehicle for all sorts of fillings. Here the mushrooms and runny egg yolk make them a hearty option for breakfast or brunch.",
+          "source": ["page.5.1", "page.5.2"]
+        }
+      ]
     },
     {
       "name": "Dorayaki with coffee cream and tahini chocolate sauce",
       "yield": "Makes 5",
       "totalMinutes": 50,
+      "equipment": [
+        {"item": "large nonstick frying pan or large crepe pan", "qty": "1"},
+        {"item": "cooling rack", "qty": "1"},
+        {"item": "pastry brush", "qty": "1"},
+        {"item": "ice-cream scoop", "qty": "1", "note": "if you have one"}
+      ],
+      "before": [
+        {
+          "title": "Make ahead",
+          "text": "If you would like to get ahead, make the pancakes the day before, wrap them up tightly in plastic wrap and keep them in the fridge. However you make them, assemble them only just before eating.",
+          "source": ["page.24.3", "page.24.4"]
+        }
+      ],
       "steps": [
         {
           "id": "make-dorayaki-batter",
@@ -189,7 +197,7 @@
           "during": "make-dorayaki-batter",
           "part": "Tahini chocolate sauce",
           "title": "Make the tahini chocolate sauce",
-          "instruction": "Put everything in a small bowl and mix until smooth. The sauce will thicken as it sits, so add a splash more water later if need be. It needs to be pourable.",
+          "instruction": "Put everything in a small bowl and mix until smooth.",
           "ingredients": [
             {"qty": "90 g", "item": "tahini"},
             {"qty": "60 ml", "item": "honey", "note": "runny"},
@@ -198,6 +206,7 @@
             {"qty": "1 teaspoon", "item": "vanilla bean paste"},
             {"qty": "3 tablespoons", "item": "water"}
           ],
+          "asides": [{"kind": "know", "text": "The sauce will thicken as it sits, so add a splash more water later if need be. It needs to be pourable."}],
           "makes": "tahini chocolate sauce",
           "source": ["14.1", "14.2"]
         },
@@ -214,8 +223,13 @@
           "id": "cook-dorayaki",
           "part": "Dorayaki",
           "title": "Cook the dorayaki",
-          "instruction": "Put a large nonstick frying pan or large crepe pan over medium-low heat and brush it very lightly with the oil. Don’t be tempted to turn up the heat, because you don’t want the pancakes to color too quickly. Blot any excess oil off the surface of the pan, because large droplets will prevent the dorayaki’s signature smooth top from forming. Using an ice-cream scoop if you have one, or a tablespoon if not, weigh out {=40 g} of batter and drop it into the hot pan. Leave it to cook until the sides have set and small bubbles start to appear, about 3 minutes. Flip it with a spatula and cook the other side until lightly golden, about 1 minute more, then transfer it to the cooling rack. Repeat with the rest of the batter, cooking {=2 or 3} at a time once you are more confident. You should end up with {10} in total.",
+          "instruction": "Put a large nonstick frying pan or large crepe pan over medium-low heat and brush it very lightly with the oil. Blot any excess oil off the surface of the pan, because large droplets will prevent the dorayaki’s signature smooth top from forming. Using an ice-cream scoop if you have one, or a tablespoon if not, weigh out {=40 g} of batter and drop it into the hot pan. Leave it to cook until the sides have set and small bubbles start to appear, about 3 minutes. Flip it with a spatula and cook the other side until lightly golden, about 1 minute more, then transfer it to the cooling rack.",
+          "minutes": {"active": 4, "per": "dorayaki"},
           "ingredients": [{"from": "dorayaki batter"}, {"from": "oil for the pan"}],
+          "asides": [
+            {"kind": "careful", "text": "Don’t be tempted to turn up the heat, because you don’t want the pancakes to color too quickly."},
+            {"kind": "repeat", "text": "Cook the rest of the batter the same way, {=2 or 3} at a time once you are more confident. You should end up with {10} in total."}
+          ],
           "makes": "warm dorayaki",
           "source": ["16.1", "16.2", "16.3", "17.1", "18.1", "19.1"]
         },
@@ -223,11 +237,11 @@
           "id": "cool-dorayaki",
           "part": "Dorayaki",
           "title": "Cool the dorayaki 10 to 15 minutes",
-          "instruction": "Leave the dorayaki on the rack to cool for 10 to 15 minutes. If you would like to get ahead, make them the day before, wrap them up tightly in plastic wrap and keep them in the fridge.",
+          "instruction": "Leave the dorayaki on the rack to cool for 10 to 15 minutes.",
           "minutes": {"wait": 10},
           "ingredients": [{"from": "warm dorayaki"}],
           "makes": "cooled dorayaki",
-          "source": ["19.2", "page.24"]
+          "source": ["19.2"]
         },
         {
           "id": "whip-coffee-cream",
@@ -250,15 +264,35 @@
           "title": "Sandwich the dorayaki and serve",
           "instruction": "Assemble these only just before eating. Spoon {=30 g} of coffee cream onto a dorayaki, leaving a 5 mm border all around the edge, then lay a second one on top to sandwich them together. Repeat with the rest of the dorayaki and cream, so you have {5} sandwiches. Arrange them on a platter and serve with the bowl of tahini chocolate sauce alongside, for dipping.",
           "ingredients": [{"from": "cooled dorayaki"}, {"from": "coffee cream"}, {"from": "tahini chocolate sauce"}],
-          "source": ["21.1", "22.1", "page.24"]
+          "source": ["page.24.4", "21.1", "22.1"]
         }
       ],
-      "notes": [{"text": "Dorayaki, also known as mikasa, is a sweet Japanese pancake usually filled with red bean paste, or a mix of red bean paste and cream. Here it is filled with coffee cream, and a dipping sauce is added.", "source": ["page.24"]}]
+      "notes": [
+        {
+          "title": "About dorayaki",
+          "text": "Dorayaki, also known as mikasa, is a sweet Japanese pancake usually filled with red bean paste, or a mix of red bean paste and cream. Here it is filled with coffee cream, and a dipping sauce is added.",
+          "source": ["page.24.1", "page.24.2"]
+        }
+      ]
     },
     {
       "name": "Skillet blintzes with lemon, mascarpone and thyme",
       "yield": "Makes 4",
       "totalMinutes": 45,
+      "equipment": [
+        {"item": "blender", "qty": "1"},
+        {"item": "20 cm nonstick crepe pan or frying pan", "qty": "1"},
+        {"item": "small saucepan", "qty": "1"},
+        {"item": "sieve", "qty": "1"},
+        {"item": "round, shallow 26 cm baking dish", "qty": "1", "grows": true}
+      ],
+      "before": [
+        {
+          "title": "Crepes to spare",
+          "text": "The batter makes {8} crepes and the filling is enough for {4}, so either double the filling or save the other crepes for another day.",
+          "source": ["23.1"]
+        }
+      ],
       "steps": [
         {
           "id": "blend-crepe-batter",
@@ -279,8 +313,15 @@
           "id": "cook-crepes",
           "part": "Crepes",
           "title": "Cook the crepes",
-          "instruction": "Put a 20 cm nonstick crepe pan or frying pan over medium heat. When it is hot, brush the surface with a little of the butter. As soon as the butter sizzles, pour {=60 ml} of batter into the center of the pan and swirl it around into a thin, even layer. Cook until lightly golden brown, about 30 seconds, then flip and cook the other side for 20 to 30 seconds. Transfer the crepe to a plate and repeat with the rest of the batter. Keep the {1 tablespoon} or so of melted butter that is left for later. The batter makes {8} crepes and the filling is enough for {4}, so either double the filling or save the other crepes for another day.",
+          "instruction": "Put a 20 cm nonstick crepe pan or frying pan over medium heat. When it is hot, brush the surface with a little of the butter. As soon as the butter sizzles, pour {=60 ml} of batter into the center of the pan and swirl it around into a thin, even layer. Cook until lightly golden brown, about 30 seconds, then flip and cook the other side for 20 to 30 seconds. Transfer the crepe to a plate.",
+          "minutes": {"active": 1, "per": "crepe"},
           "ingredients": [{"from": "crepe batter"}, {"qty": "50 g", "item": "unsalted butter", "note": "melted"}],
+          "asides": [
+            {
+              "kind": "repeat",
+              "text": "Cook the rest of the batter the same way, to make {8} crepes. Keep the {1 tablespoon} or so of melted butter that is left for later."
+            }
+          ],
           "makes": ["crepes", "leftover melted butter"],
           "source": ["23.1", "25.1", "25.2", "26.1", "26.2", "26.3"]
         },
@@ -297,7 +338,7 @@
           "id": "make-syrup",
           "part": "Lemon thyme syrup",
           "title": "Make the lemon thyme syrup",
-          "instruction": "Put the sugar in a small saucepan over medium-high heat and cook, swirling the pan gently, until it melts and turns to an amber caramel. Take the pan off the heat and add the lemon juice. Be careful: it will splutter! Add the water, salt and thyme sprigs and whisk until smooth and melted. Add the vanilla, then pour the syrup over the lemon segments and stir to combine.",
+          "instruction": "Put the sugar in a small saucepan over medium-high heat and cook, swirling the pan gently, until it melts and turns to an amber caramel. Take the pan off the heat and add the lemon juice. Add the water, salt and thyme sprigs and whisk until smooth and melted. Add the vanilla, then pour the syrup over the lemon segments and stir to combine.",
           "ingredients": [
             {"qty": "75 g", "item": "superfine sugar"},
             {"qty": "1 tablespoon", "item": "lemon juice", "note": "squeezed from the same lemons"},
@@ -307,6 +348,7 @@
             {"qty": "1/2 teaspoon", "item": "vanilla bean paste"},
             {"from": "lemon segments"}
           ],
+          "asides": [{"kind": "careful", "text": "The caramel will splutter when you add the lemon juice!"}],
           "makes": "lemon thyme syrup",
           "source": ["29.1", "29.2", "30.1"]
         },
@@ -363,7 +405,13 @@
           "source": ["34.1"]
         }
       ],
-      "notes": [{"text": "Blintzes are filled and rolled pancakes of Ashkenazi-Jewish origin. Here the cheesecake mix that would normally fill them is the base, which melts into a pool of warm, lemony, creamy sauce once broiled.", "source": ["page.39"]}]
+      "notes": [
+        {
+          "title": "About blintzes",
+          "text": "Blintzes are filled and rolled pancakes of Ashkenazi-Jewish origin. Here the cheesecake mix that would normally fill them is the base, which melts into a pool of warm, lemony, creamy sauce once broiled.",
+          "source": ["page.39.1", "page.39.2"]
+        }
+      ]
     }
   ]
 }

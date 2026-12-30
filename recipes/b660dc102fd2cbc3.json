@@ -34,12 +34,15 @@
       "name": "Yam Khai Dao (Thai Fried Egg Salad)",
       "yield": "Serves 1 to 2",
       "totalMinutes": 10,
+      "equipment": [
+        {"item": "wok, or 8-inch carbon steel or cast iron skillet", "qty": "1", "note": "a 10-inch skillet also works, with more oil"}
+      ],
       "steps": [
         {
           "id": "make-dressing",
           "part": "Dressing and fresh aromatics",
           "title": "Make the dressing",
-          "instruction": "Palm sugar is a solid mass at room temperature, so soften it first or it will not mix in. You can microwave it at full power in a microwave-safe bowl for about 15 seconds, warm it with the fish sauce in a small saucepan over low heat until it dissolves, or pound it with a mortar and pestle, gradually adding the lime juice and fish sauce until it dissolves. In a small mixing bowl, stir together the lime juice, fish sauce and sugar until the sugar is fully dissolved, about 15 seconds.",
+          "instruction": "Palm sugar is a solid mass at room temperature, so soften it first or it will not mix in. Microwave it at full power in a microwave-safe bowl for about 15 seconds. In a small mixing bowl, stir together the lime juice, fish sauce and sugar until the sugar is fully dissolved, about 15 seconds.",
           "ingredients": [
             {"qty": "3 tablespoons", "also": "45 ml", "item": "lime juice", "note": "fresh, from 2 limes"},
             {"qty": "2 tablespoons", "also": "30 ml", "item": "fish sauce"},
@@ -48,14 +51,18 @@
               {"qty": "1 teaspoon", "also": "4 g", "item": "white sugar", "note": "if you can’t find palm sugar"}
             ]}
           ],
+          "asides": [
+            {"kind": "or", "text": "Soften the palm sugar by warming it with the fish sauce in a small saucepan over low heat until it dissolves."},
+            {"kind": "or", "text": "Pound the palm sugar with a mortar and pestle, gradually adding the lime juice and fish sauce until it dissolves."}
+          ],
           "makes": "dressing",
-          "source": ["1.1", "page.34"]
+          "source": ["page.34.2", "page.34.3", "page.34.4", "1.1"]
         },
         {
           "id": "add-aromatics",
           "part": "Dressing and fresh aromatics",
           "title": "Stir in the aromatics and herbs",
-          "instruction": "Slice the shallot from pole to pole, as you would an onion. That damages fewer cell walls and keeps down the pungent aroma. Add the shallot, garlic, lemongrass, chiles, cilantro and scallion to the dressing. Stir gently to combine, until everything is evenly coated. Set aside while you fry the eggs. The time in the dressing softens the raw bite of the aromatics without costing them their crispness or fresh aroma.",
+          "instruction": "Slice the shallot from pole to pole, as you would an onion. That damages fewer cell walls and keeps down the pungent aroma. Add the shallot, garlic, lemongrass, chiles, cilantro and scallion to the dressing. Stir gently to combine, until everything is evenly coated. Set aside while you fry the eggs.",
           "ingredients": [
             {"from": "dressing"},
             {"qty": "1 small", "also": "15 g", "item": "shallot", "note": "thinly sliced; use a smaller, round Thai shallot if possible"},
@@ -65,8 +72,11 @@
             {"qty": "3 sprigs", "also": "5 g", "item": "cilantro", "note": "with stems, cut into 1/2-inch pieces"},
             {"qty": "1", "also": "about 5 g", "item": "scallion", "note": "green part only, sliced into 1/8-inch-thick rings"}
           ],
+          "asides": [
+            {"kind": "know", "text": "The time in the dressing softens the raw bite of the aromatics and herbs without costing them their crispness or fresh aroma."}
+          ],
           "makes": "dressed aromatics",
-          "source": ["2.1", "2.2", "2.3", "page.11", "page.29", "page.30"]
+          "source": ["page.35", "page.36", "2.1", "2.2", "2.3", "page.11"]
         },
         {
           "id": "crack-eggs",
@@ -81,48 +91,54 @@
           "id": "fry-eggs",
           "part": "Fried eggs",
           "title": "Fry the eggs",
-          "instruction": "Shallow-frying in very hot oil makes the whites crisp and lacy at the edges and keeps the yolks soft and runny, so there has to be enough oil for the pan. The amount here is right for a wok or an 8-inch carbon steel or cast iron skillet. In a 10-inch skillet, use {=6 tablespoons} ({=90 ml}) instead. Heat the oil over high heat until it just begins to smoke. Hold the bowl close above the oil and carefully slip the eggs in with one swift, smooth motion, so that the oil does not splatter. The whites should puff and bubble around the edges right away. Cook undisturbed for 20 seconds, then begin swirling the pan to keep the eggs from sticking. Keep swirling constantly, so the whites cook evenly, until the inner part of the whites close to the yolks is fully set and the edges are wispy, golden brown and crisp, about 1 minute. With a large spoon or wok spatula, baste the yolks 2 to 4 times with hot oil, until they just turn opaque and look like the yolks of American-style over-easy eggs. With a slotted spatula or wok spatula, carefully lift the eggs out, draining off as much oil as you can, and transfer them to the lined plate.",
+          "instruction": "It is important to have enough oil to shallow-fry the eggs properly. The amount here is right for a wok or an 8-inch carbon steel or cast iron skillet. For a 10-inch skillet, use {=6 tablespoons} ({=90 ml}). Heat the oil in the pan over high heat until it just begins to smoke. Hold the bowl close above the oil and carefully slip the eggs in with one swift, smooth motion, so that the oil does not splatter. The whites should puff and bubble around the edges right away. Cook undisturbed for 20 seconds, then begin swirling the pan to keep the eggs from sticking. Keep swirling constantly, so the whites cook evenly, until the inner part of the whites close to the yolks is fully set and the edges are wispy, golden brown and crisp, about 1 minute. With a large spoon or wok spatula, baste the yolks 2 to 4 times with hot oil, until they just turn opaque and look like the yolks of American-style over-easy eggs. With a slotted spatula or wok spatula, carefully lift the eggs out, draining off as much oil as you can, and transfer them to the lined plate.",
           "minutes": {"active": 1},
-          "ingredients": [
-            {"from": "cracked eggs"},
-            {"qty": "5 tablespoons", "also": "75 ml", "fixed": true, "item": "vegetable oil"}
+          "ingredients": [{"from": "cracked eggs"}, {"qty": "5 tablespoons", "also": "75 ml", "fixed": true, "item": "vegetable oil"}],
+          "asides": [
+            {"kind": "know", "text": "Shallow-frying in hot oil gives the whites a crispy, lacy edge and keeps the yolks soft and runny."}
           ],
           "makes": "fried eggs",
-          "source": ["3.3", "3.4", "3.5", "3.6", "3.7", "3.8", "page.9", "page.31"]
+          "source": ["page.37.1", "page.37.2", "page.37.3", "3.3", "3.4", "3.5", "3.6", "3.7", "3.8", "page.9"]
         },
         {
           "id": "serve",
           "part": "To serve",
           "title": "Serve right away",
-          "instruction": "Gently transfer the fried eggs to a serving plate. Spoon the aromatics, herbs and dressing over them and garnish with cilantro leaves. Serve immediately, with the rice on the side. When you cut into the eggs, the runny yolk mixes with the dressing, giving it body and balancing its sour, savory punch.",
+          "instruction": "Gently transfer the fried eggs to a serving plate. Spoon the aromatics, herbs and dressing over them and garnish with cilantro leaves. Serve immediately, with the rice on the side.",
           "ingredients": [
             {"from": "fried eggs"},
             {"from": "dressed aromatics"},
             {"item": "cilantro", "note": "leaves, for garnish"},
             {"item": "jasmine rice", "note": "cooked, for serving"}
           ],
-          "source": ["4.1", "4.2", "4.3", "page.10", "page.32"]
+          "asides": [
+            {"kind": "know", "text": "When you cut into the eggs, the runny yolk mixes with the dressing, giving it body and balancing its sour, savory punch."}
+          ],
+          "source": ["4.1", "4.2", "4.3", "page.39", "page.10"]
         }
       ],
       "notes": [
-        {"text": "Look for palm sugar in Thai markets, in some nationwide supermarkets such as HMart, or online.", "source": ["page.34"]},
-        {"text": "You can save the leftover oil for frying more eggs. Let it cool, strain it through a fine-mesh strainer and refrigerate it in an airtight container.", "source": ["page.37"]},
-        {"text": "Raw lemongrass is not often found in yam khai dao, but it is common in many Thai salads. It adds a tender crispness and a floral aroma.", "source": ["page.13"]},
-        {"text": "You will also often find a rather different version, with eggs fried until well done, cut into pieces and mixed with ingredients such as tomatoes, white onion and Chinese celery.", "source": ["page.14"]}
+        {"title": "Palm sugar", "text": "Look for palm sugar in Thai markets, in some nationwide supermarkets such as HMart, or online.", "source": ["page.34.1"]},
+        {"title": "Leftover oil", "text": "You can save the leftover oil for frying more eggs. Let it cool, strain it through a fine-mesh strainer and refrigerate it in an airtight container.", "source": ["page.37.4"]},
+        {"title": "What to serve with it", "text": "In a Thai meal, a salad like this is usually served alongside relishes, curries or soups, a few sides, and jasmine or sticky rice.", "source": ["page.12.1", "page.12.2"]},
+        {"title": "Lemongrass", "text": "Raw lemongrass is not often found in yam khai dao, but it is common in many Thai salads. It adds a tender crispness and a floral aroma.", "source": ["page.13.2"]},
+        {"title": "Another version", "text": "You will also often find a rather different version, with eggs fried until well done, cut into pieces and mixed with ingredients such as tomatoes, white onion and Chinese celery.", "source": ["page.14.3"]}
       ],
       "readers": [
         {
           "says": "One reader used three chiles. The topping was very spicy, and they loved it that way.",
-          "said": [3],
-          "change": [{"step": "add-aromatics", "item": "Thai chiles", "set": {"qty": "3", "also": null, "note": "fresh, stemmed and thinly sliced into rounds"}}]
+          "tried": [3],
+          "change": [
+            {"step": "add-aromatics", "item": "Thai chiles", "set": {"qty": "3", "also": null, "note": "fresh, stemmed and thinly sliced into rounds"}}
+          ]
         },
         {
-          "says": "One reader had never fried eggs this way or in this much oil. They found the directions easy to follow, and the eggs came out perfectly, puffed and crisp around the edges.",
-          "said": [3]
+          "says": "One reader had never fried eggs this way or in this much oil. It was fun to watch the whites puff up and turn crisp around the edges, and the eggs came out perfect.",
+          "tried": [3]
         },
         {
           "says": "One reader had no lemongrass or scallion and left both out. It still turned out superb.",
-          "said": [4],
+          "tried": [4],
           "change": [
             {"step": "add-aromatics", "item": "lemongrass", "remove": true},
             {"step": "add-aromatics", "item": "scallion", "remove": true},
@@ -131,7 +147,7 @@
         },
         {
           "says": "One reader found the rice just right with it, because the dressing is so intensely flavored.",
-          "said": [1]
+          "tried": [1]
         }
       ]
     }

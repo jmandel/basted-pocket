@@ -1,46 +1,12 @@
 {
   "id": "34f3f8b7b7e3dbc5",
   "sourceHash": "f8c9bd962f4d",
+  "corrections": ["The ingredient list points to a tip about the flour that was not saved. The original page has it."],
   "misfits": [
-    {
-      "source": "Proceed until the skillet is full … (it will take 2 to 3 batches to fry all the chicken)",
-      "problem": "Coating, frying and blotting repeat for every batch, but steps can only run once, in order.",
-      "did": "Wrote the coating step for one batch, and told the cook in the frying step to turn the heat down while coating the next."
-    },
     {
       "source": "While the oil is heating up and when it reaches 275 degrees, add the sage leaves",
       "problem": "The sage goes into the oil partway through heating. \"during\" cannot say when, and \"from\" lists oil the earlier step has not finished making.",
       "did": "Put the temperature first in the sage step and called the oil \"frying oil\" instead of \"hot oil\"."
-    },
-    {
-      "source": "Drizzle ¼ cup of chicken brine into the flour",
-      "problem": "The brine is taken back out after the chicken has soaked in it, but it can only be listed as part of what the brine step made.",
-      "did": "Listed it from \"brine\", with a note that it comes from the chicken’s container."
-    },
-    {
-      "source": "7 to 9 minutes per side",
-      "problem": "\"minutes\" has no way to say a time per side or per batch.",
-      "did": "Left \"minutes\" off the frying step."
-    },
-    {
-      "source": "As each piece of chicken has turned golden brown … blot on the paper towel-lined sheet tray",
-      "problem": "The tray was lined in an earlier step, and there is no place for equipment, so nothing at the top says a clip-on thermometer, two sheet trays and a rack are needed.",
-      "did": "Named each in the step that uses it."
-    },
-    {
-      "source": "5 cups all-purpose flour or Italian 00 flour (see Tip)",
-      "problem": "The source points to a tip that was not saved, and the guide does not say what to do with advice that is known to be missing.",
-      "did": "Left the pointer out. The page does not tell the reader there was a tip."
-    },
-    {
-      "source": "(Once the chicken is added to the oil, the temperature will drop … (6.7 to 6.11)",
-      "problem": "Five sentences sit inside one pair of brackets, so sentence 6.7 opens a bracket that 6.11 closes, and sentence 1.2 is a whole bracket.",
-      "did": "Listed them together and in order, so the brackets match when the original is shown."
-    },
-    {
-      "source": "As each piece … has an internal temperature of at least 175 degrees, remove from oil to briefly blot",
-      "problem": "One sentence holds the sign that ends the frying and the first action of the next step.",
-      "did": "Listed 7.1 with both steps, so the original shows it twice."
     },
     {
       "source": "a large container with at least 6-quart capacity, combine 2 quarts water",
@@ -53,18 +19,34 @@
       "name": "Crispy Sage Fried Chicken",
       "yield": "Serves 6 to 8",
       "totalMinutes": 1545,
+      "equipment": [
+        {"item": "container that holds at least 6 quarts, or two that hold at least 3 quarts each"},
+        {"item": "large Dutch oven"},
+        {"item": "clip-on thermometer"},
+        {"item": "sheet trays", "qty": "2"},
+        {"item": "wire rack that fits in a sheet tray"},
+        {"item": "instant-read thermometer", "note": "helpful, but you can judge by color and time"}
+      ],
+      "before": [
+        {
+          "title": "Start the day before",
+          "text": "The chicken has to sit in its brine for at least 24 hours, and up to 36. This is one of the steps that keep it juicy and full of flavor.",
+          "source": ["2.3", "intro.2"]
+        }
+      ],
       "steps": [
         {
           "id": "mix-brine",
           "part": "Brine",
           "title": "Mix the brine",
-          "instruction": "In a large container that holds at least {=6 quarts}, combine the water, salt, sugar and MSG, if using. Whisk until dissolved. Or mix the brine in a bowl and divide it between two containers that hold at least {=3 quarts} each.",
+          "instruction": "In a large container that holds at least {=6 quarts}, combine the water, salt, sugar and MSG, if using. Whisk until dissolved.",
           "ingredients": [
             {"qty": "2 quarts", "item": "water"},
             {"or": [{"qty": "3 tablespoons", "item": "kosher salt", "note": "such as Diamond Crystal"}, {"qty": "1 1/2 tablespoons", "item": "fine salt"}]},
             {"qty": "3 tablespoons", "item": "granulated sugar"},
             {"qty": "1 1/2 teaspoons", "item": "MSG", "optional": true}
           ],
+          "asides": [{"kind": "or", "text": "Mix the brine in a bowl and divide it between two containers that hold at least {=3 quarts} each."}],
           "makes": "brine",
           "source": ["1.1", "1.2"]
         },
@@ -73,7 +55,7 @@
           "part": "Brine",
           "title": "Brine the chicken 24 to 36 hours",
           "instruction": "If you have whole legs, divide them into drumsticks and thighs by slicing through the knee joint along the white fat line. Trim away any excess fat and put the pieces in the brine as you work. Cover and refrigerate for at least 24 hours and up to 36 hours.",
-          "minutes": {"wait": 1440},
+          "minutes": {"wait": 1440, "atLeast": true},
           "ingredients": [
             {
               "or": [{"qty": "8 whole", "item": "chicken legs"}, [{"qty": "8", "item": "chicken drumsticks"}, {"qty": "8", "item": "chicken thighs"}]],
@@ -123,8 +105,14 @@
             {"or": [{"qty": "2 teaspoons", "item": "kosher salt", "note": "such as Diamond Crystal"}, {"qty": "1 teaspoon", "item": "fine salt"}]},
             {"from": "brine", "qty": "1/4 cup", "note": "taken from the container the chicken is in"}
           ],
+          "asides": [
+            {
+              "kind": "or",
+              "text": "You can use Italian 00 flour in place of all-purpose. Its ultra-fine texture makes the crust extra crispy and less greasy at the same time."
+            }
+          ],
           "makes": "seasoned flour",
-          "source": ["4.4", "4.5"]
+          "source": ["4.4", "4.5", "intro.3"]
         },
         {
           "id": "fry-sage",
@@ -140,7 +128,7 @@
         {
           "id": "coat-chicken",
           "part": "Chicken",
-          "title": "Coat the chicken, one batch at a time",
+          "title": "Coat the first batch of chicken",
           "instruction": "Take the chicken out of the fridge. Work with one piece at a time, keeping one hand wet and the other dry. With your wet hand, lift a piece from the brine and place it straight into the flour. With your dry hand, bury the chicken and press flour into all sides, packing tightly to form large clumps of coating. Lift it out, shake off any loose flour and place it in the hot oil. Keep going until the pot is full of pieces resting closely together.",
           "ingredients": [{"from": "brined chicken"}, {"from": "seasoned flour"}, {"from": "frying oil"}],
           "makes": "coated chicken",
@@ -150,30 +138,128 @@
           "id": "fry-chicken",
           "part": "Chicken",
           "title": "Fry in {2 to 3} batches, 7 to 9 minutes per side",
-          "instruction": "Fry the pieces, flipping once, until golden brown all over and at least 175°F inside, 7 to 9 minutes per side. The oil will drop to between 250 and 275°F once the chicken is in. Do not raise the heat to make up for it; let the oil climb gradually back to 325°F as the chicken cooks. It should be up to 300°F after 10 minutes. If it is not, raise the heat. Once the oil is back at 325°F, lower the heat to keep it there. If the oil temperature is well managed, crust color and cooking time are good signs of doneness when you have no instant-read thermometer. Between batches, while you coat and add the next pieces, drop the heat to low, because an empty pot of oil heats up quickly.",
+          "instruction": "Fry the pieces, flipping once, until golden brown all over and at least 175°F inside, 7 to 9 minutes per side. The oil will drop to between 250 and 275°F once the chicken is in. Do not raise the heat to make up for it; let the oil climb gradually back to 325°F as the chicken cooks. It should be up to 300°F after 10 minutes. If it is not, raise the heat. Once the oil is back at 325°F, lower the heat to keep it there. As each piece is done, take it out of the oil and blot it briefly on the tray lined with paper towels.",
+          "minutes": {"active": 7, "per": "side"},
           "ingredients": [{"from": "coated chicken"}, {"from": "frying oil"}],
+          "asides": [
+            {
+              "kind": "repeat",
+              "text": "It takes {2 to 3} batches to fry all the chicken. For each one, lift the pieces straight from the brine into the flour with your wet hand, pack the flour tightly onto all sides with your dry hand, and shake off any loose flour. Fill the pot again until the pieces rest closely together, then fry and blot them."
+            },
+            {
+              "kind": "careful",
+              "text": "Between batches, while you coat and add the next pieces, drop the heat to low. An empty pot of oil quickly climbs in temperature."
+            },
+            {
+              "kind": "know",
+              "text": "If the oil temperature is well managed, crust color and cooking time are good signs of doneness when you have no instant-read thermometer. Frying low and slow lets all the fat and connective tissue render."
+            }
+          ],
           "makes": "fried chicken",
-          "source": ["6.5", "6.6", "6.7", "6.8", "6.9", "6.10", "6.11", "7.1", "7.2"]
+          "source": ["6.5", "6.6", "6.7", "6.8", "6.9", "6.10", "6.11", "7.1", "7.2", "intro.2"]
         },
         {
           "id": "season-and-rest",
           "part": "Chicken",
-          "title": "Season and rest",
-          "instruction": "As each piece is done, take it out of the oil and blot it briefly on the tray lined with paper towels. Transfer it to the wire rack and season it generously all over with the herb seasoning. Let it rest for at least 5 minutes and up to 1 hour. Fried chicken is great at room temperature.",
-          "minutes": {"wait": 5},
+          "title": "Season, then rest at least 5 minutes",
+          "instruction": "Transfer the chicken to the wire rack and season it generously all over with the herb seasoning. Let it rest for at least 5 minutes and up to 1 hour. Fried chicken is great at room temperature.",
+          "minutes": {"wait": 5, "atLeast": true},
           "ingredients": [{"from": "fried chicken"}, {"from": "herb seasoning"}],
           "makes": "seasoned chicken",
-          "source": ["7.1", "8.1"]
+          "source": ["8.1"]
         },
         {
           "id": "serve",
-          "part": "Chicken",
+          "part": "To serve",
           "title": "Serve",
           "instruction": "Crumble the fried sage leaves over the chicken and finely grate the lemon zest on top. Cut the lemons into wedges and tuck them alongside, for guests to squeeze.",
           "ingredients": [{"from": "seasoned chicken"}, {"from": "fried sage"}, {"qty": "2", "item": "lemons"}],
           "source": ["8.2", "8.3"]
         }
+      ],
+      "readers": [
+        {
+          "says": "Frying for the first time went well. One reader had never fried anything, one had never fried chicken and one had never deep-fried. Four readers say the video on the recipe page helped: one set up the frying station just as it shows, and another learned from it how to anticipate and respond to the oil temperature.",
+          "tried": [6, 7, 12, 13, 15, 16]
+        },
+        {
+          "says": "Watching the oil temperature works. One reader started at 325°F and never let the oil get below 275°F, and the chicken cooked perfectly. Another found that the temperatures and times worked out exactly as written.",
+          "tried": [1, 6]
+        },
+        {"says": "An induction cooktop kept the oil at a steady temperature for one reader.", "tried": [11]},
+        {
+          "says": "One reader used the Italian 00 flour, and the chicken stayed crisp for hours.",
+          "tried": [1],
+          "change": [{"step": "prepare-flour", "item": "all-purpose flour", "remove": true}, {"step": "prepare-flour", "add": {"qty": "5 cups", "item": "Italian 00 flour"}}]
+        },
+        {
+          "says": "You can leave out the MSG. Two readers did and loved the chicken; one calls it the best they have ever made. A third left it out and could not tell that the chicken had been brined. They blamed the small amount of salt in the brine, and asked for a different amount when the MSG is left out.",
+          "tried": [12, 29],
+          "against": [3],
+          "change": [
+            {"step": "mix-brine", "item": "MSG", "remove": true},
+            {"step": "mix-brine", "replace": ["the water, salt, sugar and MSG, if using.", "the water, salt and sugar."]},
+            {"step": "mix-seasoning", "item": "MSG", "remove": true},
+            {"step": "mix-seasoning", "replace": ["Stir in everything else, including the MSG if using.", "Stir in everything else."]}
+          ]
+        },
+        {"says": "To find MSG, look in the spice aisle for the brand Accent.", "said": [28]},
+        {"says": "One reader used salt in place of the chicken bouillon powder. They do not say how much.", "tried": [29]},
+        {
+          "says": "One reader brined the chicken for 48 hours, because they had to cook it a day late, and it was still the best fried chicken they had ever made.",
+          "tried": [29],
+          "change": [
+            {"step": "brine-chicken", "replace": ["24 to 36 hours", "48 hours"]},
+            {"step": "brine-chicken", "replace": ["for at least 24 hours and up to 36 hours", "for 48 hours"]},
+            {"step": "brine-chicken", "minutes": {"wait": 2880}},
+            {"recipe": {"totalMinutes": 2985}}
+          ]
+        },
+        {"says": "One reader used only thighs.", "tried": [29]},
+        {
+          "says": "One reader used buttermilk in place of the salt water brine. The chicken was very juicy, with crispy, crunchy skin. They do not say how much they used, or what they mixed into the flour in place of the brine.",
+          "tried": [4]
+        },
+        {
+          "says": "Sunflower oil works for the frying, one reader found.",
+          "tried": [4],
+          "change": [{"step": "heat-oil", "item": "peanut oil", "remove": true}, {"step": "heat-oil", "add": {"qty": "5 to 8 cups", "fixed": true, "item": "sunflower oil"}}]
+        },
+        {
+          "says": "One reader also made this with skinless chicken breasts, cut and pounded so they were all about the same size, and it was a total success. They do not give a frying time. Two others had asked about using breasts.",
+          "tried": [7],
+          "said": [19, 23]
+        },
+        {"says": "One reader made some chicken tenders as well.", "tried": [14]},
+        {
+          "says": "One reader finds that skin makes the chicken juicier. Without skin it is less fatty and has a slightly more delicate flavor, which they prefer.",
+          "said": [10]
+        },
+        {"says": "Kosher chicken has already been soaked and salted, one reader points out, which would save a lot of time.", "said": [26]},
+        {"says": "The cayenne may be too strong for children or for adults who avoid spice, one reader warns, though they loved it.", "tried": [12]},
+        {"says": "One reader will use less sugar in the brine next time.", "said": [5]},
+        {
+          "says": "One reader would not put brine that has held raw chicken into the flour. They suggest setting some aside before the chicken goes in.",
+          "said": [31],
+          "change": [
+            {"step": "mix-brine", "replace": ["Whisk until dissolved.", "Whisk until dissolved. Set aside {1/4 cup} for the flour before any chicken goes in."]},
+            {"step": "prepare-flour", "item": "brine", "remove": true},
+            {"step": "prepare-flour", "add": {"from": "brine", "qty": "1/4 cup", "note": "set aside before the chicken went in"}}
+          ]
+        },
+        {
+          "says": "One reader says that baking powder in the flour makes a huge difference to the crust, and that leaving it out is a big mistake. For years they have combined Samin Nosrat’s buttermilk turkey with the Serious Eats fried chicken, which they highly recommend. They do not say they have made this recipe.",
+          "said": [9]
+        },
+        {"says": "One reader thinks the recipe would still be great without the fresh sage to fry, though for them the sage completes it.", "said": [2]},
+        {"says": "One reader made half the recipe for two people.", "tried": [2]},
+        {"says": "One reader plans to change the herb seasoning to fit the mood.", "said": [5]},
+        {
+          "says": "What to do with the oil afterward: one reader would clean it, return it to its container and reuse it, and links to a Serious Eats method that uses gelatin. To throw it away, others pour the cooled oil back into its bottle and cap it, take it to a local toxic-waste site, or mix a plant-based product called Fry Away into the hot oil, which turns solid as it cools and can go in the garbage. A restaurant may also let you use its oil bin, if you ask the manager first.",
+          "said": [18, 20, 27, 8, 25, 30]
+        }
       ]
     }
-  ]
+  ],
+  "readersSkipped": [17, 21, 22, 24]
 }

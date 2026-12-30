@@ -3,19 +3,9 @@
   "sourceHash": "ab2619f89749",
   "misfits": [
     {
-      "source": "Put some oil and butter in cast iron skillet and placed in oven while it heated (reader note 27)",
-      "problem": "Two findings that belong together, heating the skillet first and using cast iron, change the same words. Whichever is ticked second no longer fits, and neither can say what to do when the other is on.",
-      "did": "Kept them apart. With both ticked, the cast-iron change is not made."
-    },
-    {
       "source": "3/4 cup grated Gruyère cheese (about 3 ounces)",
       "problem": "Two readers found that the two amounts disagree: 3 ounces is far more than 3/4 cup, and that much cheese stops the puff. \"also\" shows them as the same amount, and the site takes its grams from the ounces, the figure readers warn about.",
       "did": "Kept both, as the source has them. A reader finding warns about it, and its change drops the ounces."
-    },
-    {
-      "source": "Add a dash of tobasco and a tad of Dijon … A pinch of HDP rounds it out (reader note 2)",
-      "problem": "\"A tad\" is not an amount the site can read, and \"HDP\" has to be guessed.",
-      "did": "Used the note \"a little\", and wrote in the finding that HDP is probably herbes de Provence."
     }
   ],
   "recipes": [
@@ -23,6 +13,7 @@
       "name": "Gruyère Puff",
       "yield": "Serves 4",
       "totalMinutes": 45,
+      "equipment": [{"item": "9-inch ovenproof skillet", "qty": "1", "grows": true}],
       "steps": [
         {
           "id": "heat-oven",
@@ -63,64 +54,87 @@
         }
       ],
       "notes": [
-        {"text": "It makes an unexpected side dish to roasted meat or fish. With a green salad, it is a simple and elegant first course or light lunch.", "source": ["intro.1", "intro.2"]}
+        {"title": "What to serve it with", "text": "It makes an unexpected side dish to roasted meat or fish. With a green salad, it is a simple and elegant first course or light lunch.", "source": ["intro.1", "intro.2"]}
       ],
       "readers": [
         {
-          "says": "The puff may not puff. It stayed flat for five readers, one of whom had followed the recipe precisely and another who had read the other comments first. Three of them say it was delicious all the same.",
-          "said": [8, 9, 10, 14, 23]
+          "says": "The puff may not puff. It stayed flat for five readers, one of whom had followed the recipe precisely and another who had read the other comments first. Three of them say it was delicious all the same. It did puff for others.",
+          "tried": [8, 9, 10, 14, 23],
+          "against": [16, 22]
         },
         {
-          "says": "Too much cheese keeps it from puffing. Two readers found that 3 ounces is far more than 3/4 cup, and theirs did not puff, so they say to measure by the cup. Another, who has made it many times, says even 3/4 cup is too much and to use less.",
-          "said": [23, 10, 1],
+          "says": "Measure the cheese by the cup, not by weight. Two readers found that 3 ounces is far more than 3/4 cup, and with that much cheese theirs did not puff.",
+          "tried": [23, 10],
           "change": [{"step": "make-batter", "item": "Gruyère", "set": {"also": null}}]
         },
         {
-          "says": "Heat the skillet in the oven while the oven heats, so the batter goes into a very hot pan. Two readers call this the step the recipe leaves out, and one says it matters most for a good puff. Some melt the butter in the pan as it heats, and one of them warns not to let it burn. Two add the butter only once the pan is hot. One heated the pan on the stovetop, and that worked too.",
-          "said": [16, 11, 15, 27, 6, 5, 2],
+          "says": "Even 3/4 cup of cheese is too much for it to puff, says one reader who has made this many times. They use less, without saying how much.",
+          "tried": [1]
+        },
+        {
+          "says": "Heat the skillet in the oven while the oven heats, so the batter goes into a very hot pan. Two readers call this the step the recipe leaves out, and one says it matters most for a good puff. Some melt the butter in the pan as it heats, and one who does so for a similar pancake warns not to let it burn. Two add the butter only once the pan is hot. Another heated the pan on the stovetop, and that turned out great too.",
+          "tried": [16, 11, 15, 27],
+          "said": [6, 5, 2, 10],
           "against": [12],
           "change": [
-            {"step": "heat-oven", "replace": ["Heat the oven to 400°F.", "Put a 9-inch ovenproof skillet in the oven and heat the oven to 400°F."]},
-            {"step": "bake", "replace": ["Melt the butter in a 9-inch ovenproof skillet and swirl it", "Take the hot skillet out of the oven. Melt the butter in it and swirl it"]}
+            {"step": "heat-oven", "replace": ["Heat the oven to 400°F.", "Put the 9-inch skillet you will bake in into the oven, and heat the oven to 400°F."]},
+            {"step": "bake", "replace": ["Melt the butter in a 9-inch", "Take the hot skillet out of the oven. Melt the butter in this 9-inch"]}
           ]
         },
         {
-          "says": "Let the batter rest at room temperature while the oven heats. Several readers do this, and one explains that it lets the flour absorb the liquid. One thinks it puffs up more.",
-          "said": [16, 18, 27, 12, 2],
-          "change": [{"step": "make-batter", "replace": ["Stir in the cheese.", "Stir in the cheese. Let the batter rest at room temperature while the oven heats."]}]
+          "says": "Let the batter rest at room temperature while the oven heats. Four readers do this. One explains that it lets the flour absorb the liquid, and another thinks the batter puffs up more.",
+          "tried": [16, 18, 27, 12],
+          "said": [2, 10],
+          "change": [
+            {"step": "make-batter", "replace": ["Stir in the cheese.", "Stir in the cheese. Let the batter rest at room temperature while the oven heats."]}
+          ]
         },
         {
-          "says": "Mix everything but the cheese in a blender, to get more air into the batter for a higher puff. Two readers do, and a third, who does so for a similar pancake, recommends it here. Another agrees that it helps, but whisked by hand and it turned out fine.",
-          "said": [16, 27, 6, 5],
+          "says": "Mix everything but the cheese in a blender, to get more air into the batter. Two readers do, and a third, who does so for a similar pancake, recommends it here. Another is sure that it helps the puff, but whisked by hand and it turned out fine.",
+          "tried": [16, 27],
+          "said": [6, 5],
           "against": [12],
-          "change": [{"step": "make-batter", "replace": ["Whisk everything except the cheese together in a bowl until smooth.", "Mix everything except the cheese in a blender until smooth and full of air."]}]
+          "change": [
+            {"step": "make-batter", "replace": ["Whisk everything except the cheese together in a bowl until smooth.", "Mix everything except the cheese in a blender until smooth and full of air."]}
+          ]
         },
         {
           "says": "One reader whisks by hand in this order: first the milk and flour, briefly, until smooth, then the eggs and salt.",
-          "said": [15],
-          "change": [{"step": "make-batter", "replace": ["Whisk everything except the cheese together in a bowl until smooth.", "Whisk the milk and flour together in a bowl, briefly, until smooth. Add the eggs, salt and pepper and whisk again."]}]
+          "tried": [15],
+          "change": [
+            {"step": "make-batter", "replace": ["Whisk everything except the cheese together in a bowl until smooth.", "Whisk the milk and flour together in a bowl, briefly, until smooth. Add the eggs, salt and pepper and whisk again."]}
+          ]
         },
         {
           "says": "The same reader sprinkles the cheese over the batter in the pan, in place of stirring it in.",
-          "said": [15],
+          "tried": [15],
           "change": [
-            {"step": "make-batter", "replace": ["Stir in the cheese.", "Leave the cheese for the next step."]},
+            {"step": "make-batter", "replace": ["Stir in the cheese.", "The cheese goes on once the batter is in the pan."]},
             {"step": "make-batter", "item": "Gruyère", "remove": true},
             {"step": "bake", "replace": ["Pour in the batter and transfer", "Pour in the batter, sprinkle it with the cheese and transfer"]},
             {"step": "bake", "add": {"qty": "3/4 cup", "also": "about 3 ounces", "item": "Gruyère", "note": "grated"}}
           ]
         },
         {
-          "says": "For a better puff, start with eggs at room temperature and milk warmed a little past it, 20 to 40 seconds in the microwave, says one reader who does the same for a similar pancake. Another says to bring all the ingredients to room temperature.",
-          "said": [6, 5, 24],
+          "says": "For a better puff, start with eggs at room temperature and milk that is a little warmer than that, after 20 to 40 seconds in the microwave. This comes from one reader, who does it for a similar pancake and made this one as written.",
+          "said": [6, 5],
           "change": [
             {"step": "make-batter", "item": "eggs", "set": {"note": "at room temperature"}},
             {"step": "make-batter", "item": "whole milk", "set": {"note": "warmed in the microwave for 20 to 40 seconds, until a bit warmer than room temperature"}}
           ]
         },
         {
-          "says": "30 minutes can be too long. One reader’s edges got a bit dark, and they say 20 to 25 at most. Another found 25 minutes perfect. A third was done in about 20, in a convection oven at 400°F.",
-          "said": [7, 11, 27],
+          "says": "Bring all the ingredients to room temperature first and it should puff nicely, another reader says.",
+          "said": [24],
+          "change": [
+            {"step": "make-batter", "item": "eggs", "set": {"note": "at room temperature"}},
+            {"step": "make-batter", "item": "whole milk", "set": {"note": "at room temperature"}},
+            {"step": "make-batter", "item": "Gruyère", "set": {"note": "grated, at room temperature"}}
+          ]
+        },
+        {
+          "says": "30 minutes can be too long. One reader, who used a preheated cast-iron pan, found the edges a bit dark and says 20 to 25 minutes at most. Another found 25 minutes perfect. A third was done in about 20, in a convection oven at 400°F.",
+          "tried": [7, 11, 27],
           "change": [
             {"step": "bake", "replace": ["Bake the puff 30 minutes", "Bake the puff 20 to 25 minutes"]},
             {"step": "bake", "replace": ["dark golden, 30 minutes", "dark golden, 20 to 25 minutes"]},
@@ -129,28 +143,29 @@
         },
         {
           "says": "The pan makes a difference. One reader baked two, and the one in cast iron was much quicker, puffier and browner than the one in stainless steel.",
-          "said": [22],
-          "change": [{"step": "bake", "replace": ["9-inch ovenproof skillet", "9-inch cast-iron skillet"]}]
+          "tried": [22],
+          "change": [{"step": "bake", "replace": ["ovenproof skillet", "cast-iron skillet"]}]
         },
         {
           "says": "For one reader it stuck terribly to the pan, even though the butter was hot when the batter went in. They wonder whether heating the pan in the oven first would prevent it.",
-          "said": [4]
+          "tried": [4]
         },
         {
           "says": "One reader found it a bit greasy and will use less butter next time.",
-          "said": [11]
+          "tried": [11]
         },
         {
           "says": "One reader melts some oil along with the butter in the skillet.",
-          "said": [27]
+          "tried": [27]
         },
         {
           "says": "Cheddar works, says one reader who had no Gruyère. Two others say any cheese you can grate will do.",
-          "said": [28, 12, 16],
+          "tried": [28],
+          "said": [12, 16],
           "change": [{"step": "make-batter", "item": "Gruyère", "set": {"item": "cheddar", "also": null}}]
         },
         {
-          "says": "To make it taste cheesier, one reader adds a dash of Tabasco and a little Dijon mustard, and rounds it out with a pinch of “HDP”, probably herbes de Provence.",
+          "says": "To make it taste cheesier, one reader says to add a dash of Tabasco and a little Dijon mustard, rounded out with a pinch of “HDP”, probably herbes de Provence.",
           "said": [2],
           "change": [
             {"step": "make-batter", "add": {"qty": "1 dash", "item": "Tabasco"}},
@@ -176,23 +191,25 @@
         },
         {
           "says": "What to expect: flaky golden edges and a custardy, cheesy center. Readers compare it to a giant Yorkshire pudding with cheese, a cheesy Dutch baby, or quiche.",
-          "said": [7, 8, 12, 28, 30, 6]
+          "tried": [7, 8, 12, 28, 6],
+          "said": [30]
         },
         {
-          "says": "It can be made smaller. One reader made a third of the recipe for one person, in a small baking dish.",
-          "said": [13]
+          "says": "It can be made smaller. One reader made a third of the recipe for one person, in a small baking dish. With no 1/6 cup measure for the milk and flour, they half-filled a 1/3 cup one by eye.",
+          "tried": [13]
         },
         {
           "says": "One reader made two of these, with a light salad, for a family of four.",
-          "said": [22]
+          "tried": [22]
         },
         {
-          "says": "Readers have served it with Guinness pie or Guinness stew, with baked salmon and green beans, and with a green salad and rosemary olives. For breakfast, one suggests mixed berries and maybe coffee cake or muffins.",
-          "said": [20, 28, 11, 9, 3]
+          "says": "Readers have served it with Guinness pie or Guinness stew, with baked salmon and green beans, and with a green salad and rosemary olives. One suggests it for breakfast, with mixed berries and maybe coffee cake or muffins.",
+          "tried": [20, 28, 11, 9],
+          "said": [3]
         },
         {
           "says": "Leftovers make lunch the next day, says one reader who has made it for years.",
-          "said": [20]
+          "tried": [20]
         }
       ]
     }

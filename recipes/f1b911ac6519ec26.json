@@ -3,24 +3,9 @@
   "sourceHash": "c7d49bd1110b",
   "misfits": [
     {
-      "source": "Bring a large pot of salted water to a boil",
-      "problem": "No amount is given for the salt or the water.",
-      "did": "Listed the salt \"for the water\", without an amount, and left out a row for the water."
-    },
-    {
-      "source": "unsweetened nondairy milk (such as soy or oat) or water",
-      "problem": "The note belongs to one option, but when the amounts agree the page runs the options together: \"nondairy milk or water, unsweetened, such as soy or oat\".",
-      "did": "Put the note on the milk only. The page still shows it after both, and does the same to the corn: \"corn kernels or canned corn kernels, fresh, or thawed from frozen\"."
-    },
-    {
       "source": "2 tablespoons chile oil or chile crisp, plus more for serving … a few drops of chile oil",
       "problem": "The list lets the cook choose, but the last step names only one of the choices. A later step cannot say \"whichever you chose\".",
       "did": "Repeated the choice in the last step."
-    },
-    {
-      "source": "cook until al dente according to packet directions",
-      "problem": "The time is on the packet, so \"minutes\" is empty for the longest job in the recipe.",
-      "did": "Left \"minutes\" out."
     },
     {
       "source": "Slice the white parts into thick pieces. Place in a colander and rinse well",
@@ -33,11 +18,30 @@
       "name": "Dan Dan Noodle Salad",
       "yield": "Serves 4",
       "totalMinutes": 25,
+      "equipment": [{"item": "large pot", "qty": "1"}, {"item": "colander", "qty": "1"}],
+      "before": [
+        {
+          "title": "Make ahead",
+          "text": "The dressing can be made up to 2 days ahead and kept in the fridge in a sealed jar or airtight container. It will thicken up, so add a splash or two of milk or water to loosen it before adding it to the noodles.",
+          "source": ["4.4", "4.5"]
+        },
+        {
+          "title": "Other noodles",
+          "text": "Curly, chewy ramen noodles cling perfectly to the sauce, but you could really use any noodle you like, including instant noodles, udon or thick rice noodles.",
+          "source": ["intro.2"]
+        },
+        {
+          "title": "Other vegetables",
+          "text": "Adapt this salad through the year by adding seasonal vegetables, such as mushrooms, broccoli, cauliflower, sugar snap peas, snow peas, spinach or green beans.",
+          "source": ["intro.3"]
+        }
+      ],
       "steps": [
         {
           "id": "boil-water",
           "title": "Boil the salted water",
           "instruction": "Bring a large pot of salted water to a boil, for the noodles and vegetables.",
+          "minutes": {"wait": "until ready"},
           "ingredients": [{"item": "sea salt", "note": "for the water"}],
           "makes": "boiling salted water",
           "source": ["1.1"]
@@ -59,9 +63,9 @@
             {"qty": "10 ounces", "item": "fresh ramen noodles", "note": "fresh or frozen"},
             {
               "or": [
-                {"qty": "2 cups", "also": "10 ounces", "item": "fresh corn"},
+                {"qty": "2 cups", "also": "10 ounces", "item": "fresh corn", "note": "kernels"},
                 {"qty": "2 cups", "also": "10 ounces", "item": "canned corn kernels"},
-                {"qty": "2 cups", "also": "10 ounces", "item": "frozen corn", "note": "thawed"}
+                {"qty": "2 cups", "also": "10 ounces", "item": "frozen corn", "note": "kernels, thawed"}
               ]
             },
             {"from": "boiling salted water"},
@@ -102,12 +106,218 @@
           "source": ["5.1", "5.2", "5.3", "5.4", "5.5"]
         }
       ],
-      "notes": [
+      "readers": [
         {
-          "text": "The dressing can be made up to 2 days ahead and kept in the fridge in a sealed jar or airtight container. It will thicken up, so add a splash or two of milk or water to loosen it before adding it to the noodles.",
-          "source": ["4.4", "4.5"]
+          "says": "Four readers thinned the dressing with water, and it worked. One did not miss any creaminess from the milk, and another thinks the water is what really made it work. A fifth would probably just use water too.",
+          "tried": [1, 20, 21, 25],
+          "said": [32],
+          "change": [
+            {"step": "make-dressing", "item": "nondairy milk", "remove": true},
+            {"step": "make-dressing", "add": {"qty": "2 to 3 tablespoons", "item": "water"}},
+            {"step": "make-dressing", "replace": ["except the milk or water", "except the water"]},
+            {"step": "make-dressing", "replace": ["of the milk or water", "of the water"]}
+          ]
+        },
+        {
+          "says": "Thin the dressing with the water from cooking the noodles in place of milk, as you would for pasta, one reader suggests. They say dan dan noodle sauce does not have milk in it.",
+          "said": [11],
+          "change": [
+            {"step": "make-dressing", "item": "nondairy milk", "remove": true},
+            {"step": "make-dressing", "add": {"qty": "2 to 3 tablespoons", "item": "water", "note": "from cooking the noodles"}},
+            {"step": "make-dressing", "replace": ["except the milk or water", "except the cooking water"]},
+            {"step": "make-dressing", "replace": ["of the milk or water", "of the cooking water"]},
+            {"step": "cook-noodles", "replace": ["Drain immediately,", "Scoop out a little of the cooking water for the dressing, then drain immediately,"]}
+          ]
+        },
+        {
+          "says": "Can you use regular milk, and why does it have to be nondairy? Three readers asked. One answers that nondairy milk is better for the planet and kind to animals. For the salad it probably makes no difference if you eat it right away, but nondairy milk is less likely to spoil if it sits at room temperature for a while, as in a packed lunch or at a potluck. They will probably try soy milk, for the protein. None of them says they had tried any of this.",
+          "said": [19, 26, 30, 31],
+          "change": [{"step": "make-dressing", "item": "nondairy milk", "set": {"item": "milk", "note": null}}]
+        },
+        {
+          "says": "One reader used oat milk for the liquid.",
+          "tried": [5],
+          "change": [
+            {"step": "make-dressing", "item": "nondairy milk", "remove": true},
+            {"step": "make-dressing", "add": {"qty": "2 to 3 tablespoons", "item": "oat milk"}},
+            {"step": "make-dressing", "replace": ["except the milk or water", "except the oat milk"]},
+            {"step": "make-dressing", "replace": ["of the milk or water", "of the oat milk"]}
+          ]
+        },
+        {"says": "A coconut and oat milk half-and-half was perfect for one reader.", "tried": [22]},
+        {
+          "says": "Two readers have doubts about nondairy milk. One warns that it is not necessarily better, because it often has added preservatives, oils, fats, emulsifiers and artificial stabilizers, and sometimes sugar. Another says that oat milk can spike blood glucose.",
+          "said": [6, 29]
+        },
+        {
+          "says": "To avoid the additives in bought nondairy milk, one reader makes their own oat milk. They blend 1/2 cup oats, 2 tablespoons maple syrup, 1/2 teaspoon vanilla, 3 cups water and a little salt (“1/4”, with no unit) for about 70 seconds, then strain it twice through a sieve to get rid of most of the solids. It does not stay mixed as well as the bought kind, so they shake it before using it. For this recipe they would probably just use water.",
+          "said": [32]
+        },
+        {
+          "says": "One reader made 1 1/2 times the dressing, because they always like extra sauce.",
+          "tried": [20],
+          "change": [
+            {"step": "make-dressing", "item": "Chinese sesame paste", "set": {"qty": "3 tablespoons"}},
+            {"step": "make-dressing", "item": "tahini", "set": {"qty": "3 tablespoons"}},
+            {"step": "make-dressing", "item": "chile oil", "set": {"qty": "3 tablespoons"}},
+            {"step": "make-dressing", "item": "chile crisp", "set": {"qty": "3 tablespoons"}},
+            {"step": "make-dressing", "item": "soy sauce", "set": {"qty": "1 1/2 tablespoons"}},
+            {"step": "make-dressing", "item": "tamari", "set": {"qty": "1 1/2 tablespoons"}},
+            {"step": "make-dressing", "item": "black vinegar", "set": {"qty": "1 tablespoon"}},
+            {"step": "make-dressing", "item": "rice vinegar", "set": {"qty": "1 tablespoon"}},
+            {"step": "make-dressing", "item": "sugar", "set": {"qty": "1 tablespoon"}},
+            {"step": "make-dressing", "item": "garlic", "set": {"qty": "1 1/2 cloves"}},
+            {"step": "make-dressing", "item": "nondairy milk", "set": {"qty": "3 to 4 1/2 tablespoons"}},
+            {"step": "make-dressing", "item": "water", "set": {"qty": "3 to 4 1/2 tablespoons"}},
+            {"step": "make-dressing", "replace": ["Add {2 tablespoons} of", "Add {3 tablespoons} of"]},
+            {"step": "make-dressing", "replace": ["adding {1 tablespoon} more", "adding {1 1/2 tablespoons} more"]}
+          ]
+        },
+        {
+          "says": "One reader doubled the dressing, keeping the proportions as written, and found it perfect for 8 ounces of dried ramen noodles (not instant). Another doubled it because of extra noodles and vegetables, and did not need that much.",
+          "tried": [23],
+          "against": [25],
+          "change": [
+            {"step": "make-dressing", "item": "Chinese sesame paste", "set": {"qty": "1/4 cup"}},
+            {"step": "make-dressing", "item": "tahini", "set": {"qty": "1/4 cup"}},
+            {"step": "make-dressing", "item": "chile oil", "set": {"qty": "1/4 cup"}},
+            {"step": "make-dressing", "item": "chile crisp", "set": {"qty": "1/4 cup"}},
+            {"step": "make-dressing", "item": "soy sauce", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-dressing", "item": "tamari", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-dressing", "item": "black vinegar", "set": {"qty": "4 teaspoons"}},
+            {"step": "make-dressing", "item": "rice vinegar", "set": {"qty": "4 teaspoons"}},
+            {"step": "make-dressing", "item": "sugar", "set": {"qty": "4 teaspoons"}},
+            {"step": "make-dressing", "item": "garlic", "set": {"qty": "2 cloves"}},
+            {"step": "make-dressing", "item": "nondairy milk", "set": {"qty": "4 to 6 tablespoons"}},
+            {"step": "make-dressing", "item": "water", "set": {"qty": "4 to 6 tablespoons"}},
+            {"step": "make-dressing", "replace": ["Add {2 tablespoons} of", "Add {4 tablespoons} of"]},
+            {"step": "make-dressing", "replace": ["adding {1 tablespoon} more", "adding {2 tablespoons} more"]},
+            {"step": "cook-noodles", "item": "fresh ramen noodles", "set": {"qty": "8 ounces", "item": "dried ramen noodles", "note": "not instant"}}
+          ]
+        },
+        {
+          "says": "With 1 packet of ramen split between 2 bowls, one reader did not use all the dressing, but would have run out if they had really been serving 4.",
+          "tried": [5]
+        },
+        {
+          "says": "Half the chile oil was spicy enough for one reader, who was glad not to have added it all.",
+          "tried": [22],
+          "change": [
+            {"step": "make-dressing", "item": "chile oil", "set": {"qty": "1 tablespoon"}},
+            {"step": "make-dressing", "item": "chile crisp", "set": {"qty": "1 tablespoon"}}
+          ]
+        },
+        {
+          "says": "One reader used chile crisp and Sichuan peppercorns, and says you can adapt the dressing to suit your taste.",
+          "tried": [23],
+          "change": [
+            {"step": "make-dressing", "item": "chile oil", "remove": true},
+            {"step": "make-dressing", "add": {"qty": "2 tablespoons", "item": "chile crisp"}},
+            {"step": "make-dressing", "add": {"item": "Sichuan peppercorns", "note": "for the dressing"}}
+          ]
+        },
+        {"says": "Finding out midway that there was no chile oil, one reader mixed some oil with Korean pepper powder. The crowd was happy.", "tried": [2]},
+        {"says": "One reader who does not like chile asked whether to use more of the other ingredients instead. Another says no: this recipe needs the chile oil, so look for one for cold sesame noodles.", "said": [7, 8]},
+        {
+          "says": "One reader cut the sugar in half.",
+          "tried": [5],
+          "change": [{"step": "make-dressing", "item": "sugar", "set": {"qty": "1 teaspoon"}}]
+        },
+        {
+          "says": "Just a pinch of sugar was enough for another reader.",
+          "tried": [22],
+          "change": [{"step": "make-dressing", "item": "sugar", "set": {"qty": "1 pinch"}}]
+        },
+        {
+          "says": "Maple syrup worked in place of the sugar for one reader.",
+          "tried": [2],
+          "change": [{"step": "make-dressing", "item": "sugar", "set": {"item": "maple syrup"}}]
+        },
+        {
+          "says": "Creamy peanut butter, of the homogenized kind such as Skippy or Jif, is an easy stand-in for the sesame paste, one reader says.",
+          "said": [11],
+          "change": [
+            {"step": "make-dressing", "item": "Chinese sesame paste", "remove": true},
+            {"step": "make-dressing", "add": {"qty": "2 tablespoons", "item": "peanut butter", "note": "creamy, homogenized"}}
+          ]
+        },
+        {"says": "Tahini is getting expensive, one reader has noticed.", "said": [3]},
+        {
+          "says": "One reader put the dressing in a blender, with water, a few almonds and some dried coconut flakes, and loved it. Next time they plan to add miso, sesame oil, whole peppercorns, egg yolk and fresh ginger to it, and diced fresh tomatoes at the end.",
+          "tried": [1]
+        },
+        {"says": "One reader did not like the salad as written, but it went down fine with some plum sauce on it.", "tried": [14]},
+        {
+          "says": "One reader finished the salad with lime juice.",
+          "tried": [2],
+          "change": [
+            {"step": "toss-and-serve", "add": {"item": "lime juice", "note": "for topping"}},
+            {"step": "toss-and-serve", "replace": ["Taste and season with salt if needed.", "Add the lime juice. Taste and season with salt if needed."]}
+          ]
+        },
+        {
+          "says": "Other noodles worked too. One reader used a straight Chinese ramen, one did not have enough dried ramen and substituted dried soba, and one used a packet of Trader Joe’s ramen. Another used rice flour pasta. One more asked how the soba worked, wanting to use it for all of the ramen, and got no answer.",
+          "tried": [1, 2, 5, 22],
+          "said": [27]
+        },
+        {
+          "says": "If you cannot find or afford fresh or frozen ramen, any supermarket should have packets of dried Top Ramen, usually for under $1, one reader tells another.",
+          "said": [9, 10]
+        },
+        {
+          "says": "Asked about the sodium in ramen, one reader says that fresh or frozen ramen is not as salty as the packaged dry kind. Check the ingredient list. An Asian grocery store will have the biggest selection.",
+          "said": [12, 13]
+        },
+        {"says": "One reader thinks the noodles should be dry ones, but not ramen.", "said": [11]},
+        {
+          "says": "Mushrooms in place of the corn worked for one reader, who did not miss the pork at all and says that is saying something.",
+          "tried": [21],
+          "change": [
+            {"step": "cook-noodles", "item": "fresh corn", "remove": true},
+            {"step": "cook-noodles", "add": {"item": "fresh mushrooms"}},
+            {"step": "cook-noodles", "replace": ["and the corn", "and the mushrooms"]},
+            {"step": "toss-and-serve", "replace": ["greens and corn", "greens and mushrooms"]}
+          ]
+        },
+        {
+          "says": "One reader left out the corn and used the full amount of bok choy. Another has never had dan dan noodles with corn in a restaurant.",
+          "tried": [5],
+          "change": [
+            {"step": "cook-noodles", "item": "fresh corn", "remove": true},
+            {"step": "cook-noodles", "replace": ["add the white parts of the bok choy and the corn", "add the white parts of the bok choy"]},
+            {"step": "toss-and-serve", "replace": ["noodles, greens and corn", "noodles and greens"]}
+          ],
+          "said": [18]
+        },
+        {"says": "One reader added zucchini ribbons and baby spinach, and plans to top it with enoki mushrooms next time.", "tried": [4]},
+        {
+          "says": "Two readers added tofu, one of them for protein and the other dry-frying it first. Three more like the idea, and one of those would add mushrooms too.",
+          "tried": [2, 20],
+          "said": [22, 24, 33]
+        },
+        {
+          "says": "One reader added a few dumplings for something meatier.",
+          "tried": [5],
+          "change": [
+            {"step": "toss-and-serve", "add": {"item": "dumplings", "note": "a few"}},
+            {"step": "toss-and-serve", "replace": ["Top with the sesame seeds", "Add the dumplings. Top with the sesame seeds"]}
+          ]
+        },
+        {
+          "says": "Asked which meat to add, one reader thinks of ground meat with dan dan noodles, but sees no reason not to use diced chicken breast or shrimp. They had not tried it here.",
+          "said": [16, 17]
+        },
+        {
+          "says": "Leftovers held up well. Two readers had them for lunch the next day, one of them pleased that they need no heating, and another’s wife ate them an hour after the meal.",
+          "tried": [2, 21, 25]
+        },
+        {"says": "It was easy to scale down to serve one, with lunch for the next day.", "tried": [21]},
+        {
+          "says": "One reader marinated chicken thighs in the leftover dressing and barbecued them the next day. Two of the family thought it the best chicken ever.",
+          "tried": [28]
         }
       ]
     }
-  ]
+  ],
+  "readersSkipped": [15]
 }

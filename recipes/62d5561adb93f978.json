@@ -6,27 +6,15 @@
       "source": "1⁄3 cup parsley … Stir in ½ of the parsley … Garnish with remaining parsley",
       "problem": "Nobody measures half of 1/3 cup. A bought food can be split only by amount, while something an earlier step made can be \"half\" and \"the rest\".",
       "did": "Gave each step 1/6 cup."
-    },
-    {
-      "source": "Kosher salt; freshly ground pepper",
-      "problem": "The source lists them without an amount and without \"to taste\". The guide asks for what an ingredient is for, which here is only seasoning.",
-      "did": "Noted them \"for seasoning\"."
-    },
-    {
-      "source": "seasoned to the hilt with bahar asfar, yellow curry powder",
-      "problem": "Only the introduction gives the spice’s Iraqi name. An ingredient has no place for another name.",
-      "did": "Put it in \"notes\"."
-    },
-    {
-      "source": "Heat oven to 400°.",
-      "problem": "Heating the oven runs on its own while the lamb cooks, so the \"during\" rule could apply, but the finished examples do not use it for an oven.",
-      "did": "Followed the examples and left \"during\" off."
     }
   ],
   "recipes": [
     {
       "name": "Makhlama Lahm (Iraqi Eggs with Lamb and Tomatoes)",
       "yield": "Serves 4",
+      "equipment": [
+        {"item": "12-inch ovenproof skillet", "qty": "1", "grows": true}
+      ],
       "steps": [
         {
           "id": "heat-oven",
@@ -85,7 +73,9 @@
           "source": ["2.3"]
         }
       ],
-      "notes": [{"text": "The yellow curry powder in this dish is called bahar asfar.", "source": ["intro.1"]}]
+      "notes": [
+        {"title": "Bahar asfar", "text": "Bahar asfar is the yellow curry powder in this dish.", "source": ["intro.1"]}
+      ]
     }
   ]
 }

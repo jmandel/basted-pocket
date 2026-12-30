@@ -137,7 +137,7 @@ function Origin({ data: d }: { data: RecipeData }) {
   return (
     <>
       <div className="origin">
-        {d.structured && <p>An AI rewrote these steps from {d.basis ?? d.source} so that each one lists its own ingredients.</p>}
+        {d.structured && <p>An AI rewrote these steps from {readOn(d.basis) ?? d.source} so that each one lists its own ingredients.</p>}
         {d.corrections.length > 0 && <><h3>About this version</h3><ul>{d.corrections.map((c, k) => <li key={k}>{c}</li>)}</ul></>}
       </div>
       {d.sourceLines.length > 0 && (
@@ -155,6 +155,9 @@ function Choice<T extends string | number>({ label, options, value, onChange, cl
 }
 
 /** How amounts read at the moment: scaled, and in grams when asked for and known. */
+/** "smittenkitchen.com, read on 2026-12-30" with the date in words, set off by commas. */
+const readOn = (basis?: string) => basis?.replace(/(\d{4})-(\d{2})-(\d{2})$/, (_, y, m, d) => `${['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][+m - 1]} ${+d}, ${y},`);
+
 interface Reading { factor: number; grams: boolean }
 const inGrams = (q: Quantity | undefined, how: Reading) => how.grams && !!q?.grams;
 function say(q: Quantity, how: Reading): string {

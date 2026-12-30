@@ -167,6 +167,8 @@ export interface Change {
   /** A new step to put after this one. */
   addStep?: Step;
   removeStep?: boolean;
+  /** A new name for what the step makes. */
+  makes?: Step['makes'];
   /** Words in the title or instruction, and what to put in their place. */
   replace?: [string, string];
   item?: string;
@@ -190,6 +192,7 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
     const at = step?.ingredients?.findIndex(named) ?? -1;
     if (!step) failed.push(c);
     else if (c.minutes) step.minutes = c.minutes;
+    else if (c.makes) step.makes = c.makes;
     else if (c.addStep) copy.steps.splice(copy.steps.indexOf(step) + 1, 0, c.addStep);
     else if (c.removeStep) copy.steps.splice(copy.steps.indexOf(step), 1);
     else if (c.replace) {

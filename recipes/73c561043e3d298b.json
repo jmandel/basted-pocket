@@ -4,55 +4,25 @@
   "basis": "maangchi.com, read on 2026-12-30",
   "title": "Dumpling Soup (Mandu-guk, 만두국)",
   "description": "Dumplings in a garlicky beef brisket broth, finished with egg, scallions and sesame oil.",
-  "corrections": [
-    "The saved copy had no ingredients or steps. Both were read again from the original page."
-  ],
+  "corrections": ["The saved copy had no ingredients or steps. Both were read again from the original page."],
   "misfits": [
-    {
-      "source": "Egg garnish (Gyeran-jidan) … This traditional Korean garnish takes a little time",
-      "problem": "The garnish is optional and has to be ready before the soup is served, but a page is only a list of separate recipes. One cannot be marked optional, or used by a step of another.",
-      "did": "Put it second, and mentioned it in the soup’s last step."
-    },
     {
       "source": "a few pinches of kosher salt … Mix with a pinch of salt … Mix the whites with a pinch of salt",
       "problem": "The list and the steps give different amounts, and \"a few pinches\" cannot scale.",
       "did": "Gave the list’s amount in the row and \"a pinch\" for each bowl in the instruction."
-    },
-    {
-      "source": "serve right away with kimchi and a few more side dishes",
-      "problem": "The page’s list leaves out the kimchi, and the guide does not say whether to list food that only a step mentions.",
-      "did": "Listed kimchi \"for serving\" and left the side dishes in the sentence."
-    },
-    {
-      "source": "14 homemade shrimp & Asian chive dumplings (or any store bought frozen dumplings)",
-      "problem": "This is a choice between a named food and its broader kind. The guide covers different foods and \"such as\", but not this.",
-      "did": "Put the second option in a note."
-    },
-    {
-      "source": "You can make gyeran-jidan with the egg white and yolk mixed together, or separate them … if you can’t get ahold of any beef … store-bought mandu",
-      "problem": "Choices of method and ingredient, and what things are called, have no place. The guide allows only storage and make-ahead advice in \"notes\".",
-      "did": "Put them in \"notes\" anyway."
-    },
-    {
-      "source": "Make egg white paper with the same method as egg yolk paper and slice it thinly",
-      "problem": "One sentence stands for eight others. When a reader switches this step to the original they see only \"the same method\".",
-      "did": "Wrote the whole method out again in our words, and listed only the sentence itself."
-    },
-    {
-      "source": "you can use that recipe if you can’t get ahold of any beef",
-      "problem": "It points to an older recipe with anchovy stock that is not on the page.",
-      "did": "Left it out."
-    },
-    {
-      "source": "35.1 to 56.1, out of about 120 numbered lines",
-      "problem": "The numbers run over menus, ingredient lines and comments. check cannot tell which sentences matter here, so it does not report any that are left out.",
-      "did": "Went through both sets of directions by hand and listed every line."
     }
   ],
   "recipes": [
     {
       "name": "Dumpling Soup",
       "yield": "Serves 2",
+      "before": [
+        {
+          "title": "Egg garnish",
+          "text": "You can top the soup with ribbons of egg, a traditional Korean garnish. The recipe follows this one. Make it before the soup, which is served as soon as it is done.",
+          "source": ["42.1", "43.1", "44.1", "44.2"]
+        }
+      ],
       "steps": [
         {
           "id": "make-stock",
@@ -65,56 +35,111 @@
             {"qty": "3 cloves", "item": "garlic", "note": "minced"}
           ],
           "makes": "beef stock",
-          "source": ["35.1", "36.1", "36.2", "37.1", "37.2", "37.3"]
+          "source": ["25.1", "26.1", "27.1", "35.1", "36.1", "36.2", "37.1", "37.2", "37.3"]
         },
         {
           "id": "cook-dumplings",
           "title": "Cook the dumplings",
           "instruction": "Add the dumplings and turn the heat up to medium-high. Cook until all of them are floating and have turned translucent. Freshly made dumplings take about 7 minutes. Frozen dumplings straight out of the freezer take longer, 10 to 12 minutes.",
           "minutes": {"wait": 7},
-          "ingredients": [{"qty": "14", "item": "shrimp and Asian chive dumplings", "note": "homemade, or any store-bought frozen dumplings"}, {"from": "beef stock"}],
+          "ingredients": [
+            {
+              "or": [{"qty": "14", "item": "shrimp and Asian chive dumplings", "note": "homemade"}, {"qty": "14", "item": "dumplings", "note": "any store-bought frozen ones"}]
+            },
+            {"from": "beef stock"}
+          ],
           "makes": "dumpling soup",
-          "source": ["38.1", "38.2", "38.3"]
+          "source": ["29.1", "38.1", "38.2", "38.3"]
         },
         {
           "id": "season",
           "title": "Add the fish sauce and scallions",
-          "instruction": "Add the fish sauce and scallions, stir gently and let the soup cook for 1 minute.",
+          "instruction": "Add the fish sauce and the scallions or large green onion, stir gently and let the soup cook for 1 minute.",
           "minutes": {"active": 1},
           "ingredients": [
             {"from": "dumpling soup"},
             {"qty": "1 tablespoon", "item": "fish sauce"},
             {"or": [{"qty": "2", "item": "scallions", "note": "sliced"}, {"qty": "1/2 cup", "item": "large green onion (dae-pa)", "note": "sliced"}]}
           ],
-          "source": ["39.1"]
+          "source": ["28.1", "30.1", "39.1"]
         },
         {
           "id": "add-egg",
           "title": "Add the egg",
           "instruction": "Pour the beaten egg over the top of the soup and let it cook for about 20 seconds, then stir gently.",
+          "minutes": {"active": 1},
           "ingredients": [{"from": "dumpling soup"}, {"qty": "1", "item": "egg", "note": "beaten"}],
-          "source": ["40.1", "40.2"]
+          "source": ["31.1", "40.1", "40.2"]
         },
         {
           "id": "finish",
           "title": "Finish and serve",
-          "instruction": "Add the sesame oil and pepper. Take the pot off the heat and serve right away, with the kimchi and a few more side dishes. If you made the egg garnish, below, put some on top.",
+          "instruction": "Add the sesame oil and pepper. Take the pot off the heat and serve right away, with the kimchi and a few more side dishes. If you made the egg garnish, put some on top.",
           "ingredients": [
             {"from": "dumpling soup"},
             {"qty": "1 teaspoon", "item": "toasted sesame oil"},
             {"qty": "1/2 teaspoon", "item": "black pepper", "note": "ground"},
             {"item": "kimchi", "note": "for serving"}
           ],
-          "source": ["41.1", "42.1", "44.1"]
+          "source": ["32.1", "33.1", "41.1", "42.1"]
         }
       ],
       "notes": [
-        {"text": "If you are too busy to make dumplings, use store-bought ones. Look in the freezer section of any Korean grocery store.", "source": ["22.3", "22.4"]},
-        {"text": "If you leave out the beef, Maangchi says to make another good stock, or to use a can of beef or chicken broth.", "source": ["93.1", "96.1", "96.2"]}
+        {
+          "title": "The dumplings",
+          "text": "Maangchi calls homemade shrimp and chive dumplings a fantastic match for this soup, and it is a good use for any you have in the freezer. If you are too busy to make them, look for store-bought ones in the freezer section of any Korean grocery store.",
+          "source": ["21.1", "21.2", "22.3", "22.4"]
+        },
+        {
+          "title": "Without beef",
+          "text": "If you cannot get beef, Maangchi also has an older recipe for this soup with anchovy stock. It is part of her first mandu recipe, which is not saved here.",
+          "source": ["22.1", "22.2"]
+        }
+      ],
+      "readers": [
+        {"says": "If you leave out the beef, Maangchi, the author, says to make another good stock, or to use a can of beef or chicken broth.", "said": [8, 7]},
+        {
+          "says": "One reader used beef broth in place of the water, and the soup came out delicious.",
+          "tried": [2],
+          "change": [
+            {"step": "make-stock", "item": "water", "set": {"item": "beef broth"}},
+            {"step": "make-stock", "replace": ["Bring the water to a boil", "Bring the beef broth to a boil"]},
+            {"step": "make-stock", "replace": ["add more water", "add more liquid"]}
+          ]
+        },
+        {
+          "says": "One reader used cubed chuck roast in place of the brisket, and it came out great.",
+          "tried": [5],
+          "change": [
+            {"step": "make-stock", "item": "beef brisket", "set": {"item": "beef chuck roast", "note": "cubed"}},
+            {"step": "make-stock", "replace": ["Add the brisket", "Add the chuck roast"]},
+            {"step": "make-stock", "replace": ["a piece of brisket", "a piece of chuck roast"]}
+          ]
+        },
+        {
+          "says": "Other dumplings are delicious in this soup too. One reader used pork and vegetable ones, and another made Maangchi’s kimchi-wangmandu.",
+          "tried": [2, 6]
+        },
+        {"says": "One reader made the dumpling skins from Maangchi’s recipe and found the dough very easy to work with.", "tried": [6]},
+        {"says": "One reader added some chopped baby bok choy. They do not say when it went in.", "tried": [9]},
+        {"says": "One reader especially liked the soup with kimchi.", "tried": [5]}
       ]
     },
     {
       "name": "Egg Garnish (Gyeran-jidan)",
+      "equipment": [{"item": "nonstick pan"}],
+      "before": [
+        {
+          "title": "About this garnish",
+          "text": "This traditional Korean garnish is a paper made from eggs, lightly fried and cut into thin ribbons. It takes a little time and care to make, but it makes a dish special and colorful.",
+          "source": ["44.1", "44.2"]
+        },
+        {
+          "title": "Two ways to make it",
+          "text": "Gyeran-jidan, also called dalgyal-jidan (달걀지단), can be made with the whites and yolks mixed together, or with each fried separately, as here. Separating them takes more work but is more spectacular. The white is then called gyeran heenja jidan (계란 흰자 지단) and the yellow gyeran noreunja jidan (계란 노른자 지단).",
+          "source": ["45.1", "45.2", "45.3"]
+        }
+      ],
       "steps": [
         {
           "id": "separate-eggs",
@@ -122,14 +147,15 @@
           "instruction": "Separate the yolks from the whites and put them in 2 bowls. Remove the white stringy bits from the yolks. Mix a pinch of the salt into each bowl.",
           "ingredients": [{"qty": "2", "item": "eggs"}, {"qty": "a few pinches", "item": "kosher salt"}],
           "makes": ["egg yolks", "egg whites"],
-          "source": ["51.1", "52.1", "52.2", "53.1"]
+          "source": ["47.1", "48.1", "51.1", "52.1", "52.2", "53.1"]
         },
         {
           "id": "cook-yolks",
           "title": "Cook the yolks",
-          "instruction": "The key is to fry carefully on low heat with very little oil, so the garnish comes out pure yellow. Heat a nonstick pan over low heat and add the oil. Swirl it around so it covers the pan, then wipe off the excess with a paper towel so only a thin layer remains. Turn off the heat. Pour in the yolks and tilt the pan so they spread thinly. Let them cook for about 1 minute. Flip the sheet over and let it sit in the pan for 1 more minute, then put it on a cutting board.",
+          "instruction": "Heat a nonstick pan over low heat and add the oil. Swirl it around so it covers the pan, then wipe off the excess with a paper towel so only a thin layer remains. Turn off the heat. Pour in the yolks and tilt the pan so they spread thinly. Let them cook for about 1 minute. Flip the sheet over and let it sit in the pan for 1 more minute, then put it on a cutting board.",
           "minutes": {"active": 2},
           "ingredients": [{"qty": "1 teaspoon", "item": "vegetable oil"}, {"from": "egg yolks"}],
+          "asides": [{"kind": "know", "text": "The key is to fry carefully on low heat with very little oil, so the garnish comes out pure yellow, or pure white."}],
           "makes": "yolk sheet",
           "source": ["45.4", "54.1", "54.2", "55.1", "55.2", "55.3", "55.4", "55.5"]
         },
@@ -140,7 +166,7 @@
           "minutes": {"active": 2},
           "ingredients": [{"qty": "1 teaspoon", "item": "vegetable oil"}, {"from": "egg whites"}],
           "makes": "white sheet",
-          "source": ["45.4", "56.1", "55.1", "55.2", "55.3", "55.4", "55.5"]
+          "source": ["45.4", "56.1", "54.1", "54.2", "55.1", "55.2", "55.3", "55.4", "55.5"]
         },
         {
           "id": "slice",
@@ -149,14 +175,8 @@
           "ingredients": [{"from": "yolk sheet"}, {"from": "white sheet"}],
           "source": ["44.2", "55.6", "56.1"]
         }
-      ],
-      "notes": [
-        {"text": "This traditional garnish takes a little time and care to make, but it makes a dish special and colorful.", "source": ["44.1"]},
-        {
-          "text": "You can also make it with the whites and yolks mixed together. Frying them separately takes more work but is more spectacular. The white is then called gyeran heenja jidan (계란 흰자 지단) and the yellow gyeran noreunja jidan (계란 노른자 지단).",
-          "source": ["45.1", "45.2", "45.3"]
-        }
       ]
     }
-  ]
+  ],
+  "readersSkipped": [1, 3, 4]
 }

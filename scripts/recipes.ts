@@ -87,7 +87,7 @@ function problems(id: string): string[] {
 }
 
 const AMOUNT = /\d+\s*[½¼¾⅓⅔⅛⅜⅝⅞]|[½¼¾⅓⅔⅛⅜⅝⅞]|\d+\s+\d+\/\d+|\d+\/\d+|\d*\.\d+|\d+/g;
-const UNIT = /^[\s-]*(teaspoons?|tsp|tablespoons?|tbsp|tbs|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kg|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|["”″]|cm|mm|[°º]\s?[CF]?|[CF]|degrees|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
+const UNIT = /^[\s-]*(teaspoons?|tsp|tablespoons?|tbsp|tbs|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kg|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|["”″]|cm|mm|(?:[°º]|degrees)\s?(?:celsius|fahrenheit|[CF](?![a-z]))|[°º]|[CF]|degrees|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
 const NUMBER_WORDS: Record<string, number> = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, 'forty-five': 45 };
 
 /** "two and a half hours" and "an hour" as digits, so times written in words are compared too. */
@@ -107,8 +107,8 @@ const numbers = (s: string) => new Set((digits(s).match(AMOUNT) ?? []).map(key))
 const TIMES: Record<string, string> = { min: 'minute', hr: 'hour', sec: 'second' };
 /** One name per unit. A bare "degrees" is Fahrenheit, and Celsius is a different unit. */
 function unitName(text: string): string {
-  if (/^[°º]?\s?C$/i.test(text)) return '°C';
-  if (/^(?:[°º]\s?F?|F|degrees)$/i.test(text)) return '°F';
+  if (/^(?:[°º]|degrees)?\s?C(?:elsius)?$/i.test(text)) return '°C';
+  if (/^(?:(?:[°º]|degrees)\s?(?:F(?:ahrenheit)?)?|F)$/i.test(text)) return '°F';
   if (/^fl/i.test(text)) return 'fluid ounce';
   if (/^["”″]$/.test(text)) return 'inch';
   const one = text.toLowerCase().replace(/s$/, '');
@@ -161,7 +161,7 @@ const FIELDS = {
   file: ['id', 'sourceHash', 'basis', 'title', 'description', 'totalMinutes', 'yield', 'corrections', 'incomplete', 'misfits', 'readersSkipped', 'recipes'],
   recipe: ['name', 'yield', 'totalMinutes', 'steps', 'equipment', 'before', 'notes', 'readers'],
   tool: ['item', 'qty', 'grows', 'note'],
-  finding: ['says', 'tried', 'said', 'against', 'change'], change: ['step', 'recipe', 'minutes', 'addStep', 'removeStep', 'replace', 'item', 'set', 'remove', 'add'],
+  finding: ['says', 'tried', 'said', 'against', 'change'], change: ['step', 'recipe', 'minutes', 'addStep', 'removeStep', 'makes', 'replace', 'item', 'set', 'remove', 'add'],
   step: ['id', 'part', 'title', 'instruction', 'during', 'minutes', 'ingredients', 'asides', 'makes', 'source'],
   advice: ['title', 'text', 'source'], aside: ['kind', 'text'],
   misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait', 'atLeast', 'per'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional', 'unclear'], choice: ['or', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note'],
@@ -310,7 +310,7 @@ function check(overlay: Overlay, id: string): Result {
     for (const [food, lines] of linesOf) {
       const mine = rows.filter(r => (findFood(r.b.item) ?? r.b.item) === food).map(r => r.b);
       // A second amount may be left out, but when it is given it has to be this food's.
-      const inLines = numbers(lines.join(' '));
+      const inLines = numbers([...lines, ...[...sourceSentences(id, scraped)].filter(([n]) => n.startsWith('page.')).map(([, t]) => t)].join(' '));
       for (const b of mine) for (const n of numbers([b.also ?? []].flat().join(' '))) if (!inLines.has(n) && mine.length <= lines.length) errors.push(`${[b.also].flat().join(', ')} of ${b.item} is not in: ${lines.map(l => `"${l}"`).join(', ')}`);
       const inChoice = rows.some(r => r.choice && mine.includes(r.b));
       // Water or oil that only a step mentions is a row too, but not part of the listed amount.
@@ -384,14 +384,17 @@ function check(overlay: Overlay, id: string): Result {
     const counts = numbers(cited.join(' '));
     for (const p of sentence(words)) for (const n of p.amount ? numbers(p.amount.text) : []) if (!counts.has(n)) look.push(`${where} has {${p.amount!.text}}, a number its source sentences do not have`);
     for (const p of sentence(words)) {
-      const bare = p.text?.match(/\b(?:\d+|two|three|four|five|six|eight|ten|twelve) (?!(?:minutes?|hours?|seconds?|days?|weeks?|inch|cm|mm|to|or|more|percent|months?|by|sides?|times|bowls?|and|long|inches|°F)\b)[a-z]+/i);
+      const bare = p.text?.match(/\b(?:\d+|two|three|four|five|six|eight|ten|twelve) (?!(?:minutes?|hours?|seconds?|days?|weeks?|flour|inch|cm|mm|to|or|more|percent|months?|by|sides?|times|bowls?|and|long|inches|°F)\b)[a-z]+/i);
       if (bare) look.push(`${where}: should "${bare[0]}" scale? If so, mark it {…}`);
     }
   }
   for (const [n, sentenceText] of original) {
     // An ingredient line that says "divided" has its amount spread over several steps.
     if (/^(intro|page)\./.test(n) || !carried.has(n) || /\bdivided\b/i.test(sentenceText)) continue;
-    const by = units(parts.filter(x => x.source?.includes(n)).map(({ source, ...x }) => x));
+    const citing = parts.filter(x => x.source?.includes(n));
+    // So is one that two steps share; the totals are compared with the source lines above.
+    if (citing.length > 1 && !scraped.length && leadingAmount(sentenceText)) { look.push(`${n} "${sentenceText}" is shared by ${citing.length} steps; do their amounts add up?`); continue; }
+    const by = units(citing.map(({ source, ...x }) => x));
     for (const m of measured(stepText(sentenceText))) if (!by.has(m.n)) errors.push(`sentence ${n} says ${m.text}, but the step that cites it does not`);
   }
   for (const { b } of overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => ({ b }))))) {
@@ -409,8 +412,15 @@ function check(overlay: Overlay, id: string): Result {
     if (own.length > 5 && own.filter(w => !said.has(w)).length / own.length > 0.35) look.push(`not used: ${n} "${paragraph.slice(0, 160)}"`);
   }
 
-  // Every reader note is cited or deliberately skipped, and every change can be made and leaves a recipe the site can read.
   const findings = overlay.recipes.flatMap(r => (r.readers ?? []).map(f => ({ r, f })));
+  // A page read live has no list of what is recipe and what is not, so show what was passed over among the sentences that were used.
+  if (!scraped.length) {
+    const order = [...original];
+    const used = order.map(([n], i) => (carried.has(n) ? i : -1)).filter(i => i >= 0);
+    for (const [n, t] of order.slice(used[0] ?? 0, (used.at(-1) ?? -1) + 1)) if (!/^(intro|page)\./.test(n) && !carried.has(n) && t.split(/\s+/).length > 4 && !findings.some(({ f }) => citedNotes(f).includes(n))) look.push(`not used: ${n} "${t.slice(0, 160)}"`);
+  }
+
+  // Every reader note is cited or deliberately skipped, and every change can be made and leaves a recipe the site can read.
   const comments = buildEntry(links.find(l => l.id === id)!, 0).notes;
   const count = comments.length;
   if (count || findings.length || overlay.readersSkipped) {
@@ -427,7 +437,7 @@ function check(overlay: Overlay, id: string): Result {
         const twice = names.find((x, k) => names.indexOf(x) !== k);
         if (twice) look.push(`${where}: two of these comments are by ${twice}, so that is one person`);
       }
-      if (f.change?.some(c => c.replace && /\d+ (?:minutes?|hours?)/.test(c.replace.join(' '))) && !f.change.some(c => c.minutes || c.recipe)) look.push(`${where} changes a time in the words but not "minutes"`);
+      if (f.change?.some(c => c.replace && [...measured(c.replace[1])].some(m => /minute|hour/.test(m.n) && !measured(c.replace![0]).some(x => x.n === m.n))) && !f.change.some(c => c.minutes || c.recipe)) look.push(`${where} changes a time in the words but not "minutes"`);
       for (const c of f.change ?? []) fields(c, 'change', where);
       const { recipe: changed, failed } = applyChanges(r, f.change ?? []);
       for (const c of failed) errors.push(`${where}: this change does not fit the recipe: ${JSON.stringify(c)}`);
@@ -467,7 +477,7 @@ const [command, ...args] = process.argv.slice(2);
 if (command === 'source' && args[0]) {
   await source(args[0], args.includes('--live'));
 } else if (command === 'check') {
-  const ids = args.length ? args : readdirSync('recipes').filter(f => f.endsWith('.json')).map(f => f.replace('.json', ''));
+  const ids = args.length ? args : readdirSync('recipes').filter(f => /^[0-9a-f]{16}\.json$/.test(f)).map(f => f.replace('.json', ''));
   let failed = 0;
   const unknown = new Map<string, string[]>();
   // Questions are only worth printing when someone is working on particular files.
@@ -498,7 +508,7 @@ if (command === 'source' && args[0]) {
 } else if (command === 'weights') {
   let total = 0;
   const missing = new Map<string, Set<string>>();
-  for (const file of readdirSync('recipes').filter(f => f.endsWith('.json'))) {
+  for (const file of readdirSync('recipes').filter(f => /^[0-9a-f]{16}\.json$/.test(f))) {
     for (const i of (loadOverlay(file.replace('.json', ''))!.recipes ?? []).flatMap(r => r.steps).flatMap(s => s.ingredients ?? [])) {
       for (const b of isMade(i) ? [] : eachBought(i)) {
         if (!b.qty) continue;
@@ -520,15 +530,18 @@ if (command === 'source' && args[0]) {
   const held: Record<string, string> = existsSync('recipes/held.json') ? JSON.parse(readFileSync('recipes/held.json', 'utf8')) : {};
   const ids = [...new Set(links.map(l => l.id))];
   const done = ids.filter(id => existsSync(`recipes/${id}.json`));
+  const reread: string[] = existsSync('recipes/reread.json') ? JSON.parse(readFileSync('recipes/reread.json', 'utf8')) : [];
+  const unread = done.filter(id => !reread.includes(id));
   const both = done.filter(id => held[id]);
   const left = ids.filter(id => !done.includes(id) && !held[id]);
   if (args.includes('--left')) for (const id of left) { const e = buildEntry(links.find(l => l.id === id)!, 0); console.log([id, e.source, e.title, `${e.scraped.reduce((n, r) => n + r.lines!.length, 0)} ingredients`, `${e.scraped.reduce((n, r) => n + r.steps.length, 0)} steps`, `${e.notes.length} comments`, e.tags.join(' ')].join(' | ')); }
-  console.log(`${done.length} finished, ${Object.keys(held).length} held, ${left.length} to do, ${ids.length} links in all`);
+  console.log(`${done.length - unread.length} finished, ${unread.length} written but not compared by a second agent, ${Object.keys(held).length} held, ${left.length} to do, ${ids.length} links in all`);
+  if (args.includes('--unread')) console.log(unread.join(' '));
   for (const id of both) console.log(`${id} is both finished and held`);
   for (const id of Object.keys(held)) if (!ids.includes(id)) console.log(`held.json has ${id}, which is not a link`);
 } else if (command === 'misfits') {
   let count = 0;
-  for (const file of readdirSync('recipes').filter(f => f.endsWith('.json'))) {
+  for (const file of readdirSync('recipes').filter(f => /^[0-9a-f]{16}\.json$/.test(f))) {
     const overlay = loadOverlay(file.replace('.json', ''))!;
     if (!overlay.misfits?.length) continue;
     count += overlay.misfits.length;

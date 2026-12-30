@@ -5,34 +5,24 @@
   "description": "Some of the corn is left whole and cooked with the farro, and stays lightly crunchy and sweet while the farro softens. The rest is blended with butter to make a creamy sauce you stir in at the end, giving the farro a risotto-like decadence, but not heaviness.",
   "misfits": [
     {
-      "source": "I definitely had a lot of leftover liquid … next time I’ll reduce the amount of liquid (comments 185, 187, 189 and 201)",
-      "problem": "The copy of the live page holds about 100 comments, with useful findings: too much liquid, frozen corn, barley, brown rice, corn stock from the cobs, an immersion blender. Findings can only cite numbered reader notes, and a page without recipe data has none. The guide makes the author’s own answers reader findings too, and they cannot be for the same reason. The copy also stops partway through the comments.",
-      "did": "Used only the author’s own answers, as notes, and left the other comments out."
-    },
-    {
       "source": "3 to 4 tablespoons (45 to 60 grams) unsalted butter, divided",
       "problem": "The grams belong to the whole amount, and there is nowhere to put them once the butter is divided between two steps.",
       "did": "Left the grams out."
     },
     {
-      "source": "season this well at each stage with salt, black pepper, and red pepper flakes too",
-      "problem": "This advice is for the whole recipe. In a note it comes after the cooking, and in a step it belongs only to that step.",
-      "did": "Put it at the start of the first step."
-    },
-    {
-      "source": "3 to 4 cobs",
-      "problem": "\"Cob\" is not a unit the site can read.",
-      "did": "Wrote \"3 to 4 ears\"."
-    },
-    {
       "source": "cook for 30 minutes [or whatever cooking time the package of farro suggests] … be it 10-minute or 60-minute farro",
       "problem": "The time depends on the farro, but \"minutes\" and the title show one number.",
-      "did": "Used 30 in both, and explained it in the instruction."
+      "did": "Used 30 in both, and explained it in the instruction and in \"before\"."
     },
     {
       "source": "Time: 15 prep, 45 minutes to cook",
       "problem": "The page gives two times and no total, and the guide says only not to add up the steps.",
       "did": "Added the page’s two times: 60 minutes."
+    },
+    {
+      "source": "I agree, I used 2 cups today … I made this again tonight … I used pearled – also all I could find (Carrie, lines 231, 245, 276 and others)",
+      "problem": "On a page read live, the page counts every cited line as a person, because the lines are not tied to names. Some comments also seem to have lost their author’s name when the page was saved.",
+      "did": "Cited one line for each person in each finding."
     }
   ],
   "recipes": [
@@ -40,20 +30,26 @@
       "name": "Corn Butter Farro",
       "yield": "Serves 4",
       "totalMinutes": 60,
+      "equipment": [{"item": "3-quart saucepan", "note": "with a lid"}, {"item": "food processor or blender"}],
+      "before": [
+        {"title": "Season at each stage", "text": "The one thing the author asks you to promise is that you will season this well at each stage with salt and black pepper, and red pepper flakes too if you’d like more of a kick. With so few ingredients, the right level of seasoning makes an even bigger impact.", "source": ["11.1", "11.2"]},
+        {"title": "Farro", "text": "Cooking times vary between brands. When in doubt, use the time on the package, be it 10-minute or 60-minute farro.", "source": ["11.4"]},
+        {"title": "Water or broth", "text": "You can use broth in place of the water, but the author used water each time and didn’t feel that any flavor was missing.", "source": ["11.3"]}
+      ],
       "steps": [
         {
           "id": "saute-corn",
           "title": "Sauté the corn and set half aside",
-          "instruction": "Season this well at each stage with salt and black pepper, and red pepper flakes too if you’d like more of a kick. It is the one thing the author asks you to promise, because the right level of seasoning makes an even bigger impact when there are so few ingredients. Heat a medium (3-quart) saucepan over medium-high heat for about 1 minute. Once it is hot, add the butter and olive oil and let them warm. Add the corn and salt and sauté just until the corn softens a bit, 4 to 5 minutes. Scoop half of the corn into a food processor or blender and set it aside.",
+          "instruction": "Heat a medium (3-quart) saucepan over medium-high heat for 1 minute. Once it is hot, add the butter and olive oil and let them warm. Add the corn and salt and sauté just until the corn softens a bit, 4 to 5 minutes. Scoop half of the corn into a food processor or blender and set it aside.",
           "minutes": {"active": 5},
           "ingredients": [
             {"qty": "1 tablespoon", "item": "unsalted butter"},
             {"qty": "1 tablespoon", "also": "15 g", "item": "olive oil"},
-            {"qty": "3 cups", "also": "3 to 4 ears", "item": "fresh corn", "note": "kernels cut from the cobs"},
+            {"qty": "3 cups", "also": "3 to 4 cobs", "item": "fresh corn", "note": "kernels cut from the cobs"},
             {"qty": "1 teaspoon", "item": "kosher salt"}
           ],
-          "makes": ["corn in the pot", "corn in the blender"],
-          "source": ["11.1", "11.2", "12.1", "13.1", "14.1", "15.1", "24.1", "24.2", "24.3", "24.4"]
+          "makes": ["corn for the farro", "corn for the butter"],
+          "source": ["12.1", "13.1", "14.1", "15.1", "24.1", "24.2", "24.3", "24.4"]
         },
         {
           "id": "start-farro",
@@ -61,7 +57,7 @@
           "instruction": "Add everything to the corn in the pot and cook, stirring, for 1 to 2 minutes, just to start softening the ingredients.",
           "minutes": {"active": 1},
           "ingredients": [
-            {"from": "corn in the pot"},
+            {"from": "corn for the farro"},
             {"qty": "1 medium", "item": "onion", "note": "halved and thinly sliced"},
             {"qty": "2 cloves", "item": "garlic", "note": "thinly sliced"},
             {"qty": "1 cup", "also": "205 g", "item": "farro", "note": "semi-pearled"},
@@ -74,7 +70,7 @@
         {
           "id": "simmer-farro",
           "title": "Simmer the farro 30 minutes",
-          "instruction": "Add the water or broth, the salt and more black pepper and bring to a boil. Reduce the heat to a low simmer, cover, and cook until the farro is tender with a slight chew and the water has mostly absorbed, about 30 minutes. Cooking times vary between brands, so when in doubt, use the time on the package, be it 10-minute or 60-minute farro. If you’re getting a lead on dinner, this is a great time to pause: let it sit with the lid on for 1 to 2 hours, until needed, and rewarm it before going on.",
+          "instruction": "Add the water or broth, the salt and more black pepper and bring to a boil. Reduce the heat to a low simmer, cover, and cook until the farro is tender with a slight chew and the water has mostly absorbed, 30 minutes, or whatever cooking time the package suggests.",
           "minutes": {"wait": 30},
           "ingredients": [
             {"from": "pot of corn and farro"},
@@ -82,8 +78,11 @@
             {"qty": "1 teaspoon", "item": "kosher salt"},
             {"item": "black pepper", "note": "freshly ground"}
           ],
+          "asides": [
+            {"kind": "know", "text": "If you’re getting a lead on dinner, this is a great time to pause. Let it sit with the lid on for an hour or two, until needed, and rewarm it before going on."}
+          ],
           "makes": "cooked farro",
-          "source": ["11.4", "16.1", "24.6", "24.7", "25.1", "25.2", "25.3"]
+          "source": ["16.1", "24.6", "24.7", "25.1", "25.2", "25.3"]
         },
         {
           "id": "blend-corn-butter",
@@ -91,7 +90,7 @@
           "title": "Blend the corn butter",
           "instruction": "Add the butter to the corn in the food processor or blender. The correct amount of butter is whatever is in your heart that day; both levels work. Blend until absolutely smooth. Taste and add more salt, blending to mix it in. The author usually adds the amount listed here.",
           "ingredients": [
-            {"from": "corn in the blender"},
+            {"from": "corn for the butter"},
             {"qty": "2 to 3 tablespoons", "item": "unsalted butter"},
             {"qty": "1/2 teaspoon", "item": "kosher salt", "note": "or to taste"}
           ],
@@ -125,13 +124,348 @@
         }
       ],
       "notes": [
-        {"text": "You can use broth in place of the water, but the author used water each time and didn’t feel that any flavor was missing.", "source": ["11.3"]},
-        {"text": "The bowl may look semi-beige, lumpy and questionable, but trust the author that every single person who has tried this, or at least every other person, has scraped the plate clean.", "source": ["5.1"]},
-        {"text": "The author had this as a main dish in mind. You can also have it with grilled sausages, or with an egg on top.", "source": ["100.1"]},
-        {"text": "Asked in the comments about barley, the author says to use the same amount. It cooks up a little softer. Check the cooking time on the package, but it is probably similar.", "source": ["81.1", "85.1", "85.2", "85.3"]},
-        {"text": "Asked in the comments for a gluten-free swap for the farro, the author says you might use short-grain brown rice, and that quinoa could work too.", "source": ["53.1", "60.1", "144.1"]},
-        {"text": "Asked in the comments about frozen corn, another reader thought it would be fine, since corn thaws quickly and easily, and the author agreed.", "source": ["66.1", "68.1", "68.2", "70.1"]},
-        {"text": "Asked in the comments about using this to fill stuffed tomatoes, the author is sure it would be delicious.", "source": ["128.1", "130.1"]}
+        {"title": "How it looks", "text": "The bowl may look semi-beige, lumpy and questionable, but trust the author that every single person who has tried this, or at least every other person, has scraped the plate clean.", "source": ["5.1"]}
+      ],
+      "readers": [
+        {
+          "says": "There is often a lot of liquid left over. Nine readers had some, from about 1/4 cup to over 1 cup, and poured it off. One of them suspects their quick-cooking farro. For another it was still a little soupy even after draining. It can look too wet and then come right once the corn butter goes in, one says. One reader had nothing to drain.",
+          "tried": ["185.2", "187.1", "189.1", "201.5", "230.1", "236.1", "303.3", "348.2", "366.1"],
+          "against": ["325.2"]
+        },
+        {
+          "says": "Use 2 1/2 cups of liquid. Three readers did, one of them with chicken stock, and were happy with it.",
+          "tried": ["218.4", "342.3", "132.4"],
+          "change": [
+            {"step": "simmer-farro", "item": "water", "set": {"qty": "2 1/2 cups", "also": null}},
+            {"step": "simmer-farro", "item": "broth", "set": {"qty": "2 1/2 cups"}}
+          ]
+        },
+        {
+          "says": "Use only 2 cups of liquid, twice as much as farro. Two readers did, and one says there was none to pour off. Another suggests this or slightly less.",
+          "tried": ["232.1", "353.1"],
+          "said": ["228.2"],
+          "change": [
+            {"step": "simmer-farro", "item": "water", "set": {"qty": "2 cups", "also": null}},
+            {"step": "simmer-farro", "item": "broth", "set": {"qty": "2 cups"}}
+          ]
+        },
+        {
+          "says": "Use the amount of water on the farro’s package. Two readers did and were pleased, and for one, who used an Instant Pot, 2 1/4 cups was perfect. A third recommends it after having to drain theirs.",
+          "tried": ["250.3", "364.2"],
+          "said": ["185.3"]
+        },
+        {
+          "says": "One reader boils down the extra liquid and stirs it back in, and calls it a good addition.",
+          "tried": ["350.1"],
+          "change": [
+            {"step": "stir-in-corn-butter", "replace": ["pour or ladle some off.", "pour or ladle some off, boil it down and stir it back in."]}
+          ]
+        },
+        {
+          "says": "One reader uncovers the pan for the last 10 minutes, so there is no water to worry about.",
+          "tried": ["242.1"],
+          "change": [
+            {"step": "simmer-farro", "replace": ["the package suggests.", "the package suggests. Uncover the pan for the last 10 minutes, so there is no extra water."]}
+          ]
+        },
+        {
+          "says": "The liquid you pour off has flavor. One reader kept it to use as broth. Another stirred it back into the leftover farro, and it was perfect on the second day.",
+          "tried": ["230.1", "366.3"]
+        },
+        {
+          "says": "Cook the bare corn cobs in the water with the farro, for more corn flavor. Six readers did, two of them in an Instant Pot, and one more suggests it.",
+          "tried": ["108.2", "214.2", "364.2", "333.2", "289.1", "246.2"],
+          "said": ["261.1"],
+          "change": [
+            {"step": "simmer-farro", "replace": ["and more black pepper and bring", "and more black pepper, put in the bare corn cobs and bring"]},
+            {"step": "stir-in-corn-butter", "replace": [", taste the mixture", ", take out the corn cobs, then taste the mixture"]}
+          ]
+        },
+        {
+          "says": "Or make corn stock first and use it in place of the water, as three readers did. One simmers the cobs in water with a pinch of salt and pepper for 30 minutes.",
+          "tried": ["112.2", "159.5", "216.4"],
+          "said": ["102.2"]
+        },
+        {
+          "says": "After cutting off the kernels, scrape the cobs with the back of a spoon for extra pulp. One reader adds it to the corn that gets blended, so it is not lost when the farro is drained.",
+          "tried": ["74.2"],
+          "change": [
+            {"step": "blend-corn-butter", "replace": ["Add the butter to the corn", "Scrape the bare cobs with the back of a spoon, and add the pulp and the butter to the corn"]}
+          ]
+        },
+        {
+          "says": "To keep the whole kernels crisp, two readers left all the corn out while the farro cooked and stirred the unblended half in at the end. One of them had found the kernels a little chewy when cooked as written. Two others cooked them with the grain and still found them crisp or crunchy.",
+          "tried": ["112.2", "246.7"],
+          "against": ["166.3", "237.1"],
+          "change": [
+            {"step": "saute-corn", "replace": ["blender and set it aside.", "blender and the rest into a bowl, and set both aside."]},
+            {"step": "start-farro", "replace": ["to the corn in the pot", "to the pot"]},
+            {"step": "start-farro", "item": "corn for the farro", "remove": true},
+            {"step": "stir-in-corn-butter", "replace": ["stir in the corn butter", "stir in the rest of the corn and the corn butter"]},
+            {"step": "stir-in-corn-butter", "add": {"from": "corn for the farro"}}
+          ]
+        },
+        {
+          "says": "Frozen corn works. Six readers used it, one of them a frozen roasted corn, and the author agrees with a reader who thought it would be fine.",
+          "tried": ["175.2", "290.1", "380.2", "400.3", "407.4", "431.10"],
+          "said": ["68.1", "70.1"],
+          "change": [{"step": "saute-corn", "item": "fresh corn", "set": {"item": "frozen corn", "also": null, "note": null}}]
+        },
+        {
+          "says": "One reader who could not find corn on the cob used 2 cans of corn, and is obsessed with the dish.",
+          "tried": ["429.4"],
+          "change": [{"step": "saute-corn", "item": "fresh corn", "set": {"qty": "2 cans", "item": "canned corn", "also": null, "note": null}}]
+        },
+        {
+          "says": "Use the freshest, sweetest corn you can get, one reader says. Another found it delicious with corn that was less than the best.",
+          "tried": ["132.7"],
+          "against": ["402.1"]
+        },
+        {
+          "says": "An immersion blender can make the corn butter, with less to wash. Three readers used one. For one of them it was not completely smooth, but it tasted good.",
+          "tried": ["176.1", "357.3", "413.1"],
+          "said": ["285.4"],
+          "change": [
+            {"step": "saute-corn", "replace": ["a food processor or blender", "a bowl or cup"]},
+            {"step": "blend-corn-butter", "replace": ["to the corn in the food processor or blender", "to the corn in the bowl or cup"]},
+            {"step": "blend-corn-butter", "replace": ["Blend until", "Blend with an immersion blender until"]}
+          ]
+        },
+        {
+          "says": "A food processor may do better than a blender. Two readers’ blenders did not manage the corn butter well, and one of them had to add some water and olive oil to get it moving.",
+          "tried": ["289.3", "342.3"],
+          "change": [
+            {"step": "saute-corn", "replace": ["a food processor or blender", "a food processor"]},
+            {"step": "blend-corn-butter", "replace": ["the food processor or blender", "the food processor"]}
+          ]
+        },
+        {
+          "says": "Without a blender, the author says to mince the corn with a knife. One reader blended none of the corn, left it all as kernels, and calls this a new favorite.",
+          "tried": ["431.5"],
+          "said": ["331.1"]
+        },
+        {
+          "says": "The salt divides readers. One used half the amount and still found it very salty. Three others say it was right: one worried about oversalting and still added another 1/2 teaspoon at the end, and one used what seemed an indecent amount and found it perfect.",
+          "tried": ["376.1"],
+          "against": ["290.5", "445.4", "132.5"]
+        },
+        {
+          "says": "How much red pepper to use depends on the jar. The author says 1/4 teaspoon can give a nice kick when it is fresh and good quality, and that you could go to a full teaspoon with an older or less spicy one. One reader dumped in half a jar by accident, and it still turned out good.",
+          "tried": ["235.1"],
+          "said": ["388.2"],
+          "change": [
+            {"step": "start-farro", "item": "red pepper flakes", "set": {"qty": "1/4 teaspoon", "note": "or up to a full teaspoon if the jar is older or less spicy"}}
+          ]
+        },
+        {
+          "says": "Korean gochugaru worked for one reader as the red pepper. Another suggests mild Aleppo pepper, which lets you add heat gradually.",
+          "tried": ["370.2"],
+          "said": ["390.1"],
+          "change": [
+            {"step": "start-farro", "item": "red pepper flakes", "set": {"item": "gochugaru"}},
+            {"step": "stir-in-corn-butter", "item": "red pepper flakes", "set": {"item": "gochugaru"}},
+            {"step": "stir-in-corn-butter", "replace": ["red pepper flakes", "gochugaru"]}
+          ]
+        },
+        {
+          "says": "Broth is not needed, readers agree with the author. One used vegetable broth and was not sure it mattered. Another found the flavor great with just water.",
+          "tried": ["95.4", "177.1"],
+          "said": ["106.2"]
+        },
+        {
+          "says": "Salted butter works too, two readers found.",
+          "tried": ["214.4", "290.5"]
+        },
+        {
+          "says": "Do not have the heat too high when you add the onion, garlic and farro. One reader’s began to scorch. A dash of white wine cleaned it up, and did the dish no harm.",
+          "tried": ["372.2"]
+        },
+        {
+          "says": "One reader chops the onion and garlic in the food processor, so that they disappear into the dish.",
+          "tried": ["241.1"],
+          "change": [
+            {"step": "start-farro", "item": "onion", "set": {"note": "chopped in the food processor"}},
+            {"step": "start-farro", "item": "garlic", "set": {"note": "chopped in the food processor"}}
+          ]
+        },
+        {
+          "says": "Pearled farro works, says a reader who could find nothing else. It took a bit longer than the package says and needed less water. The author says the kind does not matter: use your usual cooking time, and farro that takes 30 to 45 minutes is probably semi-pearled. Another reader’s semi-pearled farro took only 10 minutes.",
+          "tried": ["277.1", "132.3"],
+          "said": ["323.1"]
+        },
+        {
+          "says": "One reader had cooked farro on hand and used that.",
+          "tried": ["431.5"]
+        },
+        {
+          "says": "Barley works in place of the farro. Three readers made this with it. One used 1 cup to 3 cups of chicken broth and found 30 minutes spot on. Another used 1 1/2 cups of water, as the barley’s directions say, and it took 45 minutes. The author says to use the same amount, and that it cooks up a little softer. Buy pearl barley, one reader says, because pot barley takes longer. Another points out that barley is not gluten-free.",
+          "tried": ["112.1", "166.2", "290.1"],
+          "said": ["85.1", "87.2", "91.1"],
+          "change": [
+            {"step": "start-farro", "item": "farro", "set": {"item": "pearl barley", "also": null, "note": null}},
+            {"step": "start-farro", "replace": ["Start the onion and farro", "Start the onion and barley"]},
+            {"step": "simmer-farro", "replace": ["Simmer the farro", "Simmer the barley"]},
+            {"step": "simmer-farro", "replace": ["until the farro is tender", "until the barley is tender"]},
+            {"step": "stir-in-corn-butter", "replace": ["When the farro is tender", "When the barley is tender"]},
+            {"step": "serve", "replace": ["Transfer the farro", "Transfer the barley"]},
+            {"step": "serve", "replace": ["the farro is plenty amazing", "the dish is plenty amazing"]},
+            {"step": "simmer-farro", "makes": "cooked barley"},
+            {"step": "stir-in-corn-butter", "item": "cooked farro", "remove": true},
+            {"step": "stir-in-corn-butter", "add": {"from": "cooked barley"}}
+          ]
+        },
+        {
+          "says": "Risotto rice, such as Arborio, works in place of the farro. Three readers used it, and one says it turned out perfect.",
+          "tried": ["110.3", "175.2", "257.3"],
+          "said": ["56.1"],
+          "change": [
+            {"step": "start-farro", "item": "farro", "set": {"item": "Arborio rice", "also": null, "note": null}},
+            {"step": "start-farro", "replace": ["Start the onion and farro", "Start the onion and rice"]},
+            {"step": "simmer-farro", "replace": ["Simmer the farro", "Simmer the rice"]},
+            {"step": "simmer-farro", "replace": ["until the farro is tender", "until the rice is tender"]},
+            {"step": "stir-in-corn-butter", "replace": ["When the farro is tender", "When the rice is tender"]},
+            {"step": "serve", "replace": ["Transfer the farro", "Transfer the rice"]},
+            {"step": "serve", "replace": ["the farro is plenty amazing", "the dish is plenty amazing"]},
+            {"step": "simmer-farro", "makes": "cooked rice"},
+            {"step": "stir-in-corn-butter", "item": "cooked farro", "remove": true},
+            {"step": "stir-in-corn-butter", "add": {"from": "cooked rice"}}
+          ]
+        },
+        {
+          "says": "Brown rice works too, for a gluten-free version. One reader’s brown jasmine rice was lovely. Another used a little extra broth, simmered the rice for 55 minutes, then let it sit to absorb the rest. The author suggests short-grain brown rice, or quinoa.",
+          "tried": ["64.1", "417.2"],
+          "said": ["60.1", "144.1", "453.1"]
+        },
+        {
+          "says": "Other grains readers used and liked: jasmine rice, millet, and wild rice cooked for 50 to 55 minutes.",
+          "tried": ["423.1", "273.2", "288.2"]
+        },
+        {
+          "says": "One reader used couscous. They cooked the corn and onion for 15 minutes, then added the couscous and some spinach and simmered for another 5.",
+          "tried": ["384.3"]
+        },
+        {
+          "says": "It works in an Instant Pot. Three readers cooked the farro there with the corn cobs, two of them giving the time as 8 minutes at high pressure. One explains how: sauté the farro, onion and garlic in the pot for a few minutes, add 2 cups of water and the cobs, and cook. Meanwhile sauté the corn in a small saucepan, blend half of it with the butter, and add the rest of the kernels to that. Just before eating, take out the cobs and stir in the corn. They took the closed pot to a party that way.",
+          "tried": ["246.2", "250.2", "289.1"]
+        },
+        {
+          "says": "Most readers who left out the Parmesan did not miss it, and one thinks they would prefer the dish without. Two others wanted plenty of it.",
+          "tried": ["95.5", "134.3", "159.6", "218.3", "234.3", "285.3", "357.4"],
+          "against": ["417.4", "243.1"]
+        },
+        {
+          "says": "Other cheeses work on top: cotija for one reader, and Asiago for two.",
+          "tried": ["199.2", "214.5", "281.2"]
+        },
+        {
+          "says": "Basil is good in place of the scallions or chives. Four readers topped it with basil, and four more used basil along with something else.",
+          "tried": ["166.4", "268.1", "283.2", "292.3", "132.6", "218.3", "139.2", "64.2"],
+          "change": [
+            {"step": "serve", "item": "scallions", "remove": true},
+            {"step": "serve", "add": {"item": "fresh basil", "note": "for garnish"}},
+            {"step": "serve", "replace": ["the scallions or chives", "the basil"]}
+          ]
+        },
+        {
+          "says": "Other toppings readers liked: cilantro, parsley with the scallions, and fried shallots.",
+          "tried": ["137.1", "290.3", "139.1"]
+        },
+        {
+          "says": "Do put something green on top, one reader says, because farro looks like oatmeal and is not the prettiest.",
+          "tried": ["317.4"]
+        },
+        {
+          "says": "Something crisp and salty goes on top well. One reader used bacon, and one crisped-up prosciutto. Another thinks bacon would be good.",
+          "tried": ["159.5", "429.4"],
+          "said": ["135.5"]
+        },
+        {
+          "says": "One reader used bacon fat in place of the olive oil.",
+          "tried": ["170.1"],
+          "change": [
+            {"step": "saute-corn", "item": "olive oil", "set": {"item": "bacon fat", "also": null}},
+            {"step": "saute-corn", "replace": ["olive oil", "bacon fat"]}
+          ]
+        },
+        {
+          "says": "Something sharp cuts the richness. Readers served it with arugula and pickled jalapeños, with a salad of cherry tomatoes and balsamic vinegar, and with a ripe tomato. Others suggest roasted cherry tomatoes, diced jalapeño or pickled shallots.",
+          "tried": ["370.3", "421.3", "64.2"],
+          "said": ["344.2", "135.4", "137.3", "357.5"]
+        },
+        {
+          "says": "One reader folded in a bag of baby kale at the very end. It wilts immediately, and has no tough stems.",
+          "tried": ["267.1"],
+          "change": [
+            {"step": "stir-in-corn-butter", "add": {"qty": "1 bag", "item": "baby kale"}},
+            {"step": "stir-in-corn-butter", "replace": ["the corn butter.", "the corn butter. Fold in the baby kale, which wilts immediately."]}
+          ]
+        },
+        {
+          "says": "Readers have added poblano and bell peppers, shrimp and tomatoes, grilled zucchini and pesto chicken, spinach with a small red chile, or white beans with spinach and basil.",
+          "tried": ["214.3", "255.2", "220.2", "222.1", "218.2", "423.2", "289.2"]
+        },
+        {
+          "says": "A fried egg on top is a favorite, for breakfast too. Four readers had one, and the author suggests it.",
+          "tried": ["234.4", "273.3", "429.5", "169.2"],
+          "said": ["100.1", "132.8"],
+          "change": [
+            {"step": "serve", "replace": ["if you wish.", "if you wish. Put a fried egg on top."]},
+            {"step": "serve", "add": {"item": "eggs", "note": "fried, for topping"}}
+          ]
+        },
+        {
+          "says": "Is it a main dish or a side? The author was thinking of a main dish for four, or serves it with grilled sausages. One reader missed some protein and added beef sliders. Another thinks they would have been happier with it as a side.",
+          "tried": ["402.4", "269.5"],
+          "said": ["100.1"]
+        },
+        {
+          "says": "As a side, readers served it with grilled pork tenderloin, sausages, salmon or baked chicken.",
+          "tried": ["108.1", "169.2", "185.5", "303.2", "372.3", "445.3"]
+        },
+        {
+          "says": "A few were not won over. One found it like baby food with some bite, whatever the seasoning. One lost the taste of the corn butter once it was mixed in, and found the dish bland and one-note. One wanted more variety in texture and color. Others say the corn flavor really comes through.",
+          "tried": ["197.2", "271.3", "269.4"],
+          "against": ["234.2", "273.5"]
+        },
+        {
+          "says": "The corn butter is good on its own. Readers suggest it on pancakes, biscuits or toast, with scrambled eggs, or under seared scallops.",
+          "said": ["271.2", "307.1", "210.2"]
+        },
+        {
+          "says": "Children ate it happily, including picky eaters, say several readers.",
+          "tried": ["157.4", "175.3", "255.3", "370.5", "380.1", "438.1"]
+        },
+        {
+          "says": "Leftovers are good, several readers say. One thinks it is best freshly cooked, when the farro is chewy against the crunchy corn, but still eats it cold.",
+          "tried": ["64.4", "195.1", "257.1", "366.3", "382.2", "237.1"]
+        },
+        {
+          "says": "It freezes well, one reader found. The author has not tried, but would press all the air out. Two others froze some in vacuum bags or planned to, and had not eaten it yet.",
+          "tried": ["442.1"],
+          "said": ["313.1", "315.1", "427.2"]
+        },
+        {
+          "says": "One reader halved the recipe and changed nothing else, and it was delicious.",
+          "tried": ["317.2"]
+        },
+        {
+          "says": "A 12-inch skillet was just large enough to cook it in, one reader found.",
+          "tried": ["166.1"]
+        },
+        {
+          "says": "To make it vegan, one reader would use vegan butter and leave out the Parmesan.",
+          "said": ["120.1"],
+          "change": [
+            {"step": "saute-corn", "item": "unsalted butter", "set": {"item": "vegan butter"}},
+            {"step": "blend-corn-butter", "item": "unsalted butter", "set": {"item": "vegan butter"}},
+            {"step": "serve", "item": "Parmesan", "remove": true},
+            {"step": "serve", "replace": [", and Parmesan if you wish. You could skip the Parmesan; the farro is plenty amazing without it.", "."]}
+          ]
+        },
+        {
+          "says": "Ideas not tried yet: polenta or masa in place of the farro, a tablespoon of sweet corn powder for more corn flavor, and Mexican seasoning with cilantro, jalapeño and queso fresco. The author is sure it would be delicious as a filling for stuffed tomatoes.",
+          "said": ["146.1", "148.1", "327.1", "431.7", "130.1"]
+        }
       ]
     }
   ]

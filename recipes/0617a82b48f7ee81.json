@@ -3,43 +3,14 @@
   "sourceHash": "4275ac7f299f",
   "corrections": [
     "The page gives a total time of 2 hours 15 minutes, but the dough has to rest for at least 4 hours. The total is given as written, so it probably leaves the rest out.",
-    "The recipe points to a tip about using store-bought wrappers in place of the dough. The tip was not saved; the original page has it."
+    "The recipe points to a tip about using store-bought wrappers in place of the dough. The tip was not saved; the original page has it.",
+    "The introduction mentions steamed dumplings and cooking them from frozen, but the steps only boil or fry them and say nothing about frozen ones. Nothing was added."
   ],
   "misfits": [
-    {
-      "source": "To boil the dumplings … To fry the dumplings …",
-      "problem": "These are two ways to do the same job, and a cook picks one, but steps can only run one after the other. Both lists of ingredients count, and nothing marks the second as an alternative.",
-      "did": "Titled them \"Boil the dumplings\" and \"Or fry the dumplings\", and gave each the dumplings from the step before."
-    },
     {
       "source": "heat 2 tablespoons vegetable oil in a large skillet … Add 1/4 cup water to the pan",
       "problem": "These amounts are for one panful. They grow with the number of batches, which the source does not give, so neither scaling them nor \"fixed\" is right.",
       "did": "Marked them \"fixed\", with \"for each panful\" in the note."
-    },
-    {
-      "source": "repeat with a few more pieces, then proceed to make some dumplings",
-      "problem": "Rolling and folding take turns until the dough runs out, but a step runs once, from start to finish.",
-      "did": "Told the cook in the rolling step to go on to the folding step and come back, and wrote the folding step for one dumpling."
-    },
-    {
-      "source": "1 (2-ounce) ball/bundle of dried mung bean noodles",
-      "problem": "\"Ball\" and \"bundle\" are not units the site can read.",
-      "did": "Wrote \"1 (2-ounce)\" with \"a dried ball or bundle\" in the note, so the row reads oddly."
-    },
-    {
-      "source": "Special equipment: a wooden dowel (8 to 9 inches long) for rolling dumpling skin",
-      "problem": "The page lists a tool among the ingredients, and there is no place for equipment.",
-      "did": "Named the dowel and its length in the rolling step."
-    },
-    {
-      "source": "see Tip to use store-bought wrappers",
-      "problem": "The tip was not saved. Reader note 10 repeats part of it, but a reader finding is presented as something a cook found, not as the recipe’s own advice.",
-      "did": "Said in the corrections that the tip is missing, left the pointer out of the step, and put what the note says in a reader finding that credits the recipe’s tip."
-    },
-    {
-      "source": "Making dumplings from scratch is a project, but they freeze well (frozen dumplings have no cooking time)",
-      "problem": "The recipe never says how to cook them from frozen, or how to steam them, though it mentions both. There is no way to tell a cook that something is missing except in corrections.",
-      "did": "Left it out."
     }
   ],
   "recipes": [
@@ -47,6 +18,20 @@
       "name": "Vegetable Dumplings",
       "yield": "Makes 72 dumplings",
       "totalMinutes": 135,
+      "equipment": [
+        {"item": "wooden dowel", "note": "8 to 9 inches long, for rolling the wrappers"},
+        {"item": "stand mixer", "note": "with a dough hook"},
+        {"item": "food processor"},
+        {"item": "large pot"},
+        {"item": "colander"},
+        {"item": "spider", "note": "or tongs, for the greens"},
+        {"item": "large skillet with a fitted lid", "note": "if you fry the dumplings"}
+      ],
+      "before": [
+        {"title": "Rest the dough", "text": "The dough needs at least 4 hours in the refrigerator, or overnight. The longer it rests, the easier it is to work with.", "source": ["1.6", "1.7"]},
+        {"title": "Make ahead", "text": "Making dumplings from scratch is a project, but they freeze well. With a supply in the freezer you can have steamed or fried dumplings on a weeknight with little effort.", "source": ["intro.4"]},
+        {"title": "Store-bought wrappers", "text": "You can use store-bought wrappers in place of the dough. The recipe points to a tip about this, which was not saved; the original page has it.", "source": ["1.1"]}
+      ],
       "steps": [
         {
           "id": "mix-dough",
@@ -65,7 +50,7 @@
           "part": "Wrappers",
           "title": "Rest the dough at least 4 hours",
           "instruction": "Transfer the dough to a bowl, cover it with plastic wrap and refrigerate it for at least 4 hours, or overnight if you have the foresight to make it ahead. The longer it rests, the more pliable the dough becomes and the easier it is to work with.",
-          "minutes": {"wait": 240},
+          "minutes": {"wait": 240, "atLeast": true},
           "ingredients": [{"from": "dough"}],
           "makes": "rested dough",
           "source": ["1.6", "1.7"]
@@ -76,7 +61,7 @@
           "part": "Filling",
           "title": "Soak the noodles",
           "instruction": "Put the noodles in a large bowl of cold tap water to soak, and set them aside while you prepare the rest of the filling.",
-          "ingredients": [{"qty": "1 (2-ounce)", "item": "mung bean noodles", "note": "a dried ball or bundle"}],
+          "ingredients": [{"qty": "1 (2-ounce) ball", "item": "mung bean noodles", "note": "dried; also sold as a bundle"}],
           "makes": "soaked noodles",
           "source": ["2.1", "2.2"]
         },
@@ -86,7 +71,7 @@
           "part": "Filling",
           "title": "Blanch the greens",
           "instruction": "Bring a large pot of water to a boil. Add the broccoli rabe and blanch it for 1 minute. The water temperature will drop when it goes in. Do not wait for the water to come back to a boil; just let the broccoli rabe sit in the pot for one whole minute. Then, with tongs or a spider, move it to a colander set in a large metal bowl. Do the same with the mustard greens: blanch them for one whole minute, then move them to the colander.",
-          "minutes": {"active": 2},
+          "minutes": {"active": 1, "per": "bunch"},
           "ingredients": [
             {"qty": "1 bunch", "also": "about 10 ounces", "item": "broccoli rabe", "note": "ends trimmed"},
             {"or": [{"qty": "1 bunch", "also": "about 12 ounces", "item": "mustard greens", "note": "ends trimmed"}, {"qty": "9 ounces", "item": "Chinese mustard greens"}]}
@@ -145,43 +130,48 @@
           "id": "roll-wrappers",
           "part": "Dumplings",
           "title": "Roll out the wrappers, a few at a time",
-          "instruction": "Work with one piece of dough at a time. Press it down onto the work surface with the palm of your hand into a small circle, 1 to 2 inches across. With a wooden dowel, 8 to 9 inches long, start at the edge of the dough and roll to the center and back out. Rotate the dough and repeat all around the circle until it is about 3 1/2 to 4 inches in diameter. If the dough sticks too much, it may need more flour: dust the cut pieces in the bowl again and toss to coat. Set the wrapper aside on a floured plate and roll a few more, then go on to “Fold the dumplings” before coming back to roll the next few. If you like, keep half of the dough in the fridge while you fold, as it is slightly easier to work with when chilled.",
+          "instruction": "Work with one piece of dough at a time. Press it down onto the work surface with the palm of your hand into a small circle, 1 to 2 inches across. With the wooden dowel, start at the edge of the dough and roll to the center and back out. Rotate the dough and repeat all around the circle until it is about 3 1/2 to 4 inches in diameter. Set the wrapper aside on a floured plate and roll a few more.",
           "ingredients": [{"from": "dough pieces"}, {"item": "all-purpose flour", "note": "for the plate, and for dough that sticks"}],
+          "asides": [
+            {"kind": "repeat", "text": "Roll a few, then fold a few: go on to “Fold the dumplings” with these wrappers, then come back and roll the next few."},
+            {"kind": "know", "text": "If the dough sticks too much, it may need more flour. Dust the cut pieces in the bowl again and toss to coat."},
+            {"kind": "know", "text": "If you like, keep half of the dough in the fridge while you fold. It is slightly easier to work with when chilled."}
+          ],
           "makes": "wrappers",
-          "source": ["8.1", "8.2", "8.3", "8.4", "8.5", "8.6", "8.7", "8.8"]
+          "source": ["8.1", "8.2", "8.3", "8.4", "8.7", "8.5", "8.6", "8.8"]
         },
         {
           "id": "fold-dumplings",
           "part": "Dumplings",
           "title": "Fold the dumplings",
-          "instruction": "Spoon about {=1 tablespoon} of filling into the center of a wrapper. Fold the wrapper in half around the filling to make a half-moon, with about 1/4 inch of space around the filling at the edge. Using your fingertips, make pleats to seal the filling inside the dough. There are no right or wrong ways to pleat a dumpling. An easy way to start is to press the edges together at the top center of the seam to seal them, then make small folds on either side of that point until the entire seam is pleated. Put each dumpling on a flour-dusted plate or tray, and drape them with a sheet of plastic wrap to keep them from drying out. Repeat with the rest of the wrappers and filling.",
-          "ingredients": [{"from": "wrappers"}, {"from": "filling"}, {"item": "all-purpose flour", "note": "for the plate or tray"}],
-          "makes": "dumplings",
-          "source": ["9.1", "9.2", "9.3", "9.4", "9.5", "9.6", "9.7"]
-        },
-        {
-          "id": "boil-dumplings",
-          "part": "Dumplings",
-          "title": "Boil the dumplings",
-          "instruction": "You can boil the dumplings or fry them. To fry them, skip to “Or fry the dumplings.” To boil them, bring a large pot of water to a boil over high heat. Add the dumplings in batches and boil until the dough is slightly translucent around the edges, about 5 minutes, stirring occasionally so they do not stick to the bottom of the pot. Take them out with a spider and serve them immediately.",
-          "minutes": {"active": 5},
-          "ingredients": [{"from": "dumplings"}],
-          "makes": "boiled dumplings",
-          "source": ["10.1", "10.2", "10.3"]
-        },
-        {
-          "id": "fry-dumplings",
-          "part": "Dumplings",
-          "title": "Or fry the dumplings",
-          "instruction": "Heat the oil over medium-high heat in a large skillet that has a fitted lid. Place the dumplings in the skillet about 1/2 inch apart and cover it with the lid. Immediately lower the heat to medium-low and cook until the bottoms are golden brown, about 5 minutes. Add the water to the skillet and close the lid again. Steam-fry the dumplings until they are cooked through, another 2 to 3 minutes. Serve them immediately.",
-          "minutes": {"active": 7},
+          "instruction": "Spoon about {=1 tablespoon} of filling into the center of a wrapper. Fold the wrapper in half around the filling to make a half-moon, with about 1/4 inch of space around the filling at the edge. Using your fingertips, make pleats to seal the filling inside the dough. There are no right or wrong ways to pleat a dumpling. An easy way to start is to press the edges together at the top center of the seam to seal them, then make small folds on either side of that point until the entire seam is pleated. Put each dumpling on a flour-dusted plate or tray, and drape the finished ones with a sheet of plastic wrap to keep them from drying out.",
           "ingredients": [
-            {"qty": "2 tablespoons", "fixed": true, "item": "vegetable oil", "note": "for each panful"},
-            {"from": "dumplings"},
-            {"qty": "1/4 cup", "fixed": true, "item": "water", "note": "for each panful"}
+            {"from": "wrappers"},
+            {"from": "filling"},
+            {"item": "all-purpose flour", "note": "for the plate or tray"}
           ],
-          "makes": "fried dumplings",
-          "source": ["11.1", "11.2", "11.3", "11.4", "11.5", "12.1"]
+          "asides": [
+            {"kind": "repeat", "text": "Do the same with the rest of the wrappers and filling, going back to “Roll out the wrappers, a few at a time” whenever you run out of wrappers."}
+          ],
+          "makes": "dumplings",
+          "source": ["9.1", "9.2", "9.3", "9.4", "9.5", "9.6", "9.7", "8.7"]
+        },
+        {
+          "id": "cook-dumplings",
+          "part": "Dumplings",
+          "title": "Boil the dumplings, or fry them",
+          "instruction": "Bring a large pot of water to a boil over high heat. Add the dumplings in batches and boil until the dough is slightly translucent around the edges, about 5 minutes, stirring occasionally so they do not stick to the bottom of the pot. Take them out with a spider and serve them immediately.",
+          "minutes": {"active": 5, "per": "batch"},
+          "ingredients": [
+            {"from": "dumplings"},
+            {"qty": "2 tablespoons", "fixed": true, "item": "vegetable oil", "note": "only if frying, for each panful"},
+            {"qty": "1/4 cup", "fixed": true, "item": "water", "note": "only if frying, for each panful"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "To fry the dumplings, heat the oil over medium-high heat in a large skillet with a fitted lid. Place the dumplings in the skillet about 1/2 inch apart and cover it. Immediately lower the heat to medium-low and cook until the bottoms are golden brown, about 5 minutes. Add the water and close the lid again. Steam-fry until the dumplings are cooked through, another 2 to 3 minutes. Serve them immediately."}
+          ],
+          "makes": "cooked dumplings",
+          "source": ["10.1", "10.2", "10.3", "11.1", "11.2", "11.3", "11.4", "11.5", "12.1"]
         },
         {
           "id": "serve",
@@ -189,8 +179,7 @@
           "title": "Serve with vinegar and soy sauce",
           "instruction": "Serve the dumplings immediately, with rice vinegar and light soy sauce for dipping. Don’t rush to dress them. First savor a few bites unadorned, to taste the filling, then make your own ideal blend of vinegar and soy. A ratio of {=3} parts rice vinegar to {=1} part soy sauce is recommended. Add chile oil if you like, but do try the dumplings with just the vinegar and soy sauce first.",
           "ingredients": [
-            {"from": "boiled dumplings", "note": "if you boiled them"},
-            {"from": "fried dumplings", "note": "if you fried them"},
+            {"from": "cooked dumplings"},
             {"item": "rice vinegar", "note": "for dipping"},
             {"item": "light soy sauce", "note": "for dipping"},
             {"item": "chile oil", "note": "if you must"}
@@ -199,19 +188,19 @@
         }
       ],
       "notes": [
-        {"text": "To freeze the dumplings, lay them in a single layer on a large plate or small tray, cover them with plastic wrap and freeze for about 1 hour. Once they have started to firm up, move them to a zip-top freezer bag. Freeze them until you are ready to cook them, or for up to 3 months.", "source": ["9.8", "9.9"]},
-        {"text": "Making dumplings from scratch is a project, but with a supply in the freezer you can have steamed or fried dumplings on a weeknight with little effort.", "source": ["intro.4"]},
-        {"text": "At Din Tai Fung in Taipei, whose dumplings inspired these, you might see your neighbors enjoying them with a glug of clear, light-brown rice vinegar and just a few drops of light soy sauce.", "source": ["intro.1", "intro.5"]}
+        {"title": "Freezing", "text": "To freeze the dumplings, lay them in a single layer on a large plate or small tray, cover them with plastic wrap and freeze for about 1 hour. Once they have started to firm up, move them to a zip-top freezer bag. Freeze them until you are ready to cook them, or for up to 3 months.", "source": ["9.8", "9.9"]},
+        {"title": "The filling", "text": "The firm tofu binds the filling, the broccoli rabe and mustard greens balance bitter and mild, and the mung bean noodles help absorb any excess liquid.", "source": ["intro.3"]},
+        {"title": "Din Tai Fung", "text": "At Din Tai Fung in Taipei, whose dumplings inspired these, you might see your neighbors enjoying them with a glug of clear, light-brown rice vinegar and just a few drops of light soy sauce.", "source": ["intro.1", "intro.5"]}
       ],
       "readers": [
         {
           "says": "The filling can taste bland. Two readers thought so after a lot of work. One of them had used green kale in place of the mustard greens and wondered whether that was why, and the other really needed the chile oil. Two others liked it a lot, with ginger, scallions or garlic added.",
-          "said": [6, 7],
+          "tried": [6, 7],
           "against": [3, 4]
         },
         {
           "says": "About 2 teaspoons of grated fresh ginger and some lightly sautéed scallions gave the filling just the right lift for one reader.",
-          "said": [3],
+          "tried": [3],
           "change": [
             {"step": "fold-in-noodles", "add": {"qty": "2 teaspoons", "item": "fresh ginger", "note": "grated"}},
             {"step": "fold-in-noodles", "add": {"item": "scallions", "note": "lightly sautéed"}},
@@ -220,7 +209,7 @@
         },
         {
           "says": "One reader added thinly sliced scallions, and minced garlic to taste, and really liked the dumplings.",
-          "said": [4],
+          "tried": [4],
           "change": [
             {"step": "fold-in-noodles", "add": {"item": "scallions", "note": "thinly sliced"}},
             {"step": "fold-in-noodles", "add": {"item": "garlic", "note": "minced, to taste"}},
@@ -232,8 +221,8 @@
           "said": [8]
         },
         {
-          "says": "After a first batch, one reader changed to seasoned pressed tofu (doufu gan, 豆腐干), which adds flavor but no water, and added 1 tablespoon of ginger. They think this really improves the dumplings.",
-          "said": [1],
+          "says": "After a first batch, one reader changed to seasoned pressed tofu (doufu gan, 豆腐干), which adds flavor but no water, and added 1 tablespoon of ginger. They think this really improves the dumplings. They do not say how much of the tofu they used.",
+          "tried": [1],
           "change": [
             {"step": "blend-tofu", "item": "firm tofu", "set": {"item": "pressed tofu", "note": "seasoned (doufu gan)", "qty": null}},
             {"step": "blend-tofu", "replace": ["Pat the tofu dry and squeeze it over the sink or a colander to release as much liquid as possible. Add it", "Add the pressed tofu"]},
@@ -242,7 +231,7 @@
         },
         {
           "says": "The same reader uses 4 ounces of garlic chives in place of the mung bean noodles, and thinks this improves the dumplings too.",
-          "said": [1],
+          "tried": [1],
           "change": [
             {"step": "soak-noodles", "removeStep": true},
             {"step": "fold-in-noodles", "item": "soaked noodles", "remove": true},
@@ -253,25 +242,25 @@
         },
         {
           "says": "Cut the noodles as small as you can, one reader says. That keeps stray bits from sticking out when you crimp the edges.",
-          "said": [3],
+          "tried": [3],
           "change": [{"step": "fold-in-noodles", "replace": ["into 1/4- to 1/2-inch pieces", "into the smallest pieces you can"]}]
         },
         {
-          "says": "The dough is easy to work with, and one reader had no wrappers split when steaming or pan-frying them.",
-          "said": [3]
+          "says": "The wrappers are easy to work with, and one reader had none split open when steaming and pan-frying them.",
+          "tried": [3]
         },
         {
           "says": "A pasta machine can roll the wrappers. One reader weighs small balls of dough and runs them through, and says resting the dough is essential. Another uses the KitchenAid pasta roller, at settings 8, 4, 2 and 1, and dusts the wrappers with flour on one side.",
-          "said": [13, 1]
+          "tried": [13, 1]
         },
         {
-          "says": "Store-bought wrappers save work. One reader would only make wrappers for boiled dumplings, and another expects an Asian market to have ready-made ones. A tip on the recipe’s page says that store-bought wrappers may be slightly smaller and so need less filling, a third points out.",
+          "says": "Store-bought wrappers save work. One reader would only make wrappers for boiled dumplings, and another expects an Asian market to have ready-made ones. A third points out that the tip on the recipe’s page says they may be slightly smaller, and so need less filling.",
           "said": [1, 9, 10]
         },
         {
           "says": "Do not boil the dumplings too hard, one reader says, or they will break up.",
-          "said": [1],
-          "change": [{"step": "boil-dumplings", "replace": ["and boil until", "and boil gently until"]}]
+          "tried": [1],
+          "change": [{"step": "cook-dumplings", "replace": ["and boil until", "and boil gently until"]}]
         },
         {
           "says": "One reader who thought these looked very complicated to make recommends the vegan Thai vegetable gyoza from Trader Joe’s.",

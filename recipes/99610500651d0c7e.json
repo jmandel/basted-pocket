@@ -7,49 +7,9 @@
   ],
   "misfits": [
     {
-      "source": "400g Greek yoghurt or 300g ready-made labneh",
-      "problem": "One option skips the whole step, which also takes away its salt and 24 hours from the total time.",
-      "did": "Wrote \"Skip this step if you have ready-made labneh\" in the instruction."
-    },
-    {
       "source": "110ml olive oil … two tablespoons of oil … the remaining 75ml oil … a large oiled [bowl]",
-      "problem": "The list’s total is lost because the steps split it into tablespoons and milliliters, which do not add up. The oil for the bowl has no amount.",
-      "did": "Gave each step its own amount, so the shopping list says \"2 tablespoons + 75 ml\". The word \"oiled\" is all that is left of the oil for the bowl."
-    },
-    {
-      "source": "spoon some of the za’atar oil on top … serve with any remaining za’atar oil",
-      "problem": "\"some\" is allowed as an amount but reads badly in front of a name with a note, and nothing links it to \"the rest\" two steps later.",
-      "did": "Used a note, \"some; keep the rest for serving\"."
-    },
-    {
-      "source": "if need be, add a splash of water to soften the dough",
-      "problem": "Water that may not be needed and has no amount could be a row or not.",
-      "did": "Left it in the sentence."
-    },
-    {
-      "source": "Divide the pastries and yoghurt sauce between bowls",
-      "problem": "Shaping, baking and serving bring components together. The guide says a part is never a stage, but a step without a part shows up under the part above it.",
-      "did": "Used the parts \"Pastries\" and \"To serve\"."
-    },
-    {
-      "source": "the filling stays juicier; these pastries freeze well; you can buy it ready-made from Middle Eastern food shops",
-      "problem": "This advice is in the page’s introductions, which have no sentence numbers, so the steps that carry it cannot name it and the original wording does not show it.",
-      "did": "Kept each one in the step or ingredient it belongs to, without a source number."
-    },
-    {
-      "source": "First, make the dough. … Meanwhile, make the yoghurt sauce. … Now for the pine nut oil.",
-      "problem": "These are headings written as sentences, but each needs a step.",
-      "did": "Listed each with the step it introduces."
-    },
-    {
-      "source": "Remove, leave to rest and cool for five minutes, then serve with any remaining za’atar oil spooned on top",
-      "problem": "One sentence covers the end of baking and the serving step.",
-      "did": "Listed it with both, so the original shows it twice."
-    },
-    {
-      "source": "240C (220C fan)/425F/gas 7",
-      "problem": "The guide writes Fahrenheit first and leaves out the fan setting. Here the Fahrenheit is wrong for an ordinary oven and matches the fan setting, so the rule leads with the doubtful number and drops the one that explains it.",
-      "did": "Followed the rule and explained it in corrections, which a cook may not see at the oven."
+      "problem": "The list’s total is lost because the steps split it into tablespoons and milliliters, which do not add up neatly. The oil for the bowl has no amount.",
+      "did": "Gave each step its own amount, so the shopping list says \"2 tablespoons + 75 ml\", and listed the oil for the bowl without an amount."
     }
   ],
   "recipes": [
@@ -57,6 +17,7 @@
       "name": "Shish barak with pine nut oil",
       "yield": "Serves 4 to 6",
       "totalMinutes": 80,
+      "equipment": [{"item": "sauté pan", "qty": "1"}, {"item": "large oven tray", "qty": "1", "grows": true}, {"item": "parchment paper", "note": "to line the tray"}],
       "steps": [
         {
           "id": "make-dough",
@@ -78,7 +39,7 @@
           "part": "Filling",
           "title": "Cook the onions 20 minutes, then cool",
           "instruction": "Put a sauté pan over medium heat. Once it is hot, add everything and cook for 20 minutes, stirring often, until the onions are soft and translucent. Take the pan off the heat and leave it to cool.",
-          "minutes": {"active": 20},
+          "minutes": {"active": 20, "wait": "until ready"},
           "ingredients": [
             {"qty": "1 tablespoon", "item": "olive oil"},
             {"qty": "1", "also": "150 g", "item": "onion", "note": "peeled and finely chopped"},
@@ -93,7 +54,7 @@
           "id": "roll-meatballs",
           "part": "Filling",
           "title": "Mix the filling and roll {40} meatballs",
-          "instruction": "Once the onion mix is cool, stir in the lamb, parsley, mint and salt. The lamb goes into the pastries uncooked, because the filling stays juicier. Divide the mix into {40} pieces of roughly {=10 g} each, roll them into little balls and put them on a tray.",
+          "instruction": "Once the onion mix is cool, stir in the lamb, parsley, mint and salt. Divide the mix into {40} pieces of roughly {=10 g} each, roll them into little balls and put them on a tray.",
           "ingredients": [
             {"from": "cooled onion mix"},
             {"qty": "250 g", "item": "ground lamb"},
@@ -101,8 +62,14 @@
             {"qty": "10 g", "item": "fresh mint", "note": "leaves, finely chopped"},
             {"qty": "1/2 teaspoon", "item": "fine sea salt"}
           ],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "The lamb goes into the pastries uncooked. Opinions are divided on whether to cook it first, so the author tried both, and the whole test kitchen preferred it uncooked, because the filling stays juicier."
+            }
+          ],
           "makes": "meatballs",
-          "source": ["4.1", "4.2"]
+          "source": ["4.1", "4.2", "page.5.2"]
         },
         {
           "id": "cut-circles",
@@ -117,10 +84,14 @@
           "id": "shape-pastries",
           "part": "Pastries",
           "title": "Fill and shape the pastries",
-          "instruction": "Line a large oven tray with parchment paper. Put a meatball in the center of a pastry circle. Stretch the dough and fold it over the meatball to make a crescent shape, then pinch well around the edges to seal. Carefully gather the two pointed ends, fold them over so they overlap and meet, then pinch them together into a tortellini shape. Put the pastry on the tray, rounded side up. Repeat until the meatballs and circles are all used up. Once assembled, the pastries freeze well, so any you do not bake can be kept for another meal.",
+          "instruction": "Line a large oven tray with parchment paper. Put a meatball in the center of a pastry circle. Stretch the dough and fold it over the meatball to make a crescent shape, then pinch well around the edges to seal. Carefully gather the two pointed ends, fold them over so they overlap and meet, then pinch them together into a tortellini shape. Put the pastry on the tray, rounded side up.",
           "ingredients": [{"from": "meatballs"}, {"from": "pastry circles"}],
+          "asides": [
+            {"kind": "repeat", "text": "Fill and shape the rest, until the meatballs and circles are all used up."},
+            {"kind": "know", "text": "Once assembled, the pastries freeze well. Any you do not bake and eat today will make a handy future meal or snack."}
+          ],
           "makes": "filled pastries",
-          "source": ["6.1", "7.1", "8.1"]
+          "source": ["6.1", "7.1", "8.1", "page.5.3"]
         },
         {
           "id": "bake-pastries",
@@ -137,7 +108,7 @@
           "during": "bake-pastries",
           "part": "Yogurt sauce",
           "title": "Make the yogurt sauce",
-          "instruction": "Put the cornstarch in a saucepan and whisk in the cold water and the salt, then stir in the yogurt. Take care not to let the mix get too hot, or the sauce will split. Put the pan over medium heat and cook for 4 to 5 minutes, just to warm it through. Set aside and keep warm, or reheat later, as necessary.",
+          "instruction": "Put the cornstarch in a saucepan and whisk in the cold water and the salt, then stir in the yogurt. Put the pan over medium heat and cook for 4 to 5 minutes, just to warm it through. Set aside and keep warm, or reheat later, as necessary.",
           "minutes": {"active": 4},
           "ingredients": [
             {"qty": "1 teaspoon", "item": "cornstarch"},
@@ -145,6 +116,7 @@
             {"qty": "1/2 teaspoon", "item": "fine sea salt"},
             {"qty": "400 g", "item": "plain yogurt"}
           ],
+          "asides": [{"kind": "careful", "text": "Do not let the mix get too hot, or the sauce will split."}],
           "makes": "yogurt sauce",
           "source": ["10.1", "10.2", "11.1", "11.2"]
         },
@@ -179,19 +151,34 @@
       "name": "Manakish (flatbreads topped with labneh)",
       "yield": "Makes 12",
       "totalMinutes": 2195,
+      "equipment": [
+        {"item": "cheesecloth or a clean kitchen towel", "note": "to strain the labneh"},
+        {"item": "string", "note": "to tie it"},
+        {"item": "mixer with a dough hook", "qty": "1"},
+        {"item": "large baking trays", "qty": "2", "grows": true},
+        {"item": "parchment paper"}
+      ],
+      "before": [
+        {
+          "title": "Start a day ahead",
+          "text": "The author likes to top these with homemade labneh, which is essentially strained yogurt. It takes at least a day to make, but there is not much hands-on work involved. If need be, to save yourself the effort, you can buy it ready-made from Middle Eastern food shops.",
+          "source": ["page.22.2", "page.22.3"]
+        }
+      ],
       "steps": [
         {
           "id": "strain-labneh",
           "part": "Labneh",
           "title": "Strain the labneh 24 to 36 hours",
-          "instruction": "Skip this step if you have ready-made labneh. Whisk the salt into the yogurt. Line a deep bowl with cheesecloth or a clean kitchen towel and spoon in the yogurt. Draw the corners of the cloth together to make a tight bundle, then tie it firmly with string. Hang the bundle on a wooden spoon suspended over a pitcher or bowl and put it in the fridge for 24 to 36 hours. By then the yogurt will have drained and turned thick and quite dry, though the center may still be a bit creamy.",
+          "instruction": "Whisk the salt into the yogurt. Line a deep bowl with cheesecloth or a clean kitchen towel and spoon in the yogurt. Draw the corners of the cloth together to make a tight bundle, then tie it firmly with string. Hang the bundle on a wooden spoon suspended over a pitcher or bowl and put it in the fridge for 24 to 36 hours. By then the yogurt will have drained and turned thick and quite dry, though the center may still be a bit creamy.",
           "minutes": {"wait": 1440},
           "ingredients": [
-            {"or": [{"qty": "400 g", "item": "Greek yogurt"}, {"qty": "300 g", "item": "labneh", "note": "ready-made, from a Middle Eastern food shop"}]},
+            {"or": [{"qty": "400 g", "item": "Greek yogurt"}, {"qty": "300 g", "item": "labneh", "note": "ready-made"}]},
             {"qty": "1/2 teaspoon", "item": "flaky sea salt"}
           ],
+          "asides": [{"kind": "or", "text": "If you have bought ready-made labneh, skip this step."}],
           "makes": "labneh",
-          "source": ["14.1", "14.2", "15.1"]
+          "source": ["14.1", "14.2", "15.1", "page.22.3"]
         },
         {
           "id": "start-yeast",
@@ -213,6 +200,7 @@
             {"qty": "500 g", "item": "bread flour", "note": "white"},
             {"qty": "2 teaspoons", "item": "flaky sea salt"},
             {"qty": "2 tablespoons", "item": "olive oil"},
+            {"item": "olive oil", "note": "for the bowl"},
             {"from": "yeast mix"}
           ],
           "makes": "risen dough",
@@ -232,7 +220,7 @@
           "id": "press-breads",
           "part": "Breads",
           "title": "Press out the breads",
-          "instruction": "Cut {2} sheets of parchment paper, each 30 cm square. Working with one ball at a time, use your fingertips to press the dough out into a circle 10 to 12 cm wide, much as you might when making focaccia. Put it on a sheet of parchment and repeat with the rest of the dough. You should be able to fit {=6} breads on each sheet.",
+          "instruction": "Cut {2} sheets of parchment paper, each 30 cm square. Working with one ball at a time, use your fingertips to press the dough out into a circle 10 to 12 cm wide, much as you might when making focaccia. Put it on a sheet of parchment and repeat with the rest. You should be able to fit {=6} breads on each sheet.",
           "ingredients": [{"from": "dough balls"}],
           "makes": "shaped breads",
           "source": ["20.1", "20.2"]
@@ -242,6 +230,7 @@
           "part": "Breads",
           "title": "Heat the oven and trays",
           "instruction": "Heat the oven to 425°F (240°C), with {2} large baking trays inside to heat up.",
+          "asides": [{"kind": "know", "text": "The page’s 425°F matches its setting for a fan oven, 220°C. For an ordinary oven it gives 240°C, which is hotter than 425°F."}],
           "makes": "hot trays",
           "source": ["21.1"]
         },
@@ -260,12 +249,7 @@
           "part": "Breads",
           "title": "Top the breads",
           "instruction": "Spread the labneh all over each bread, going right up to the edges. Spoon some of the za’atar oil on top and keep the rest for serving. Sprinkle the salt all over the tops of the breads.",
-          "ingredients": [
-            {"from": "shaped breads"},
-            {"from": "labneh"},
-            {"from": "za’atar oil", "note": "some; keep the rest for serving"},
-            {"qty": "1/2 teaspoon", "item": "flaky sea salt"}
-          ],
+          "ingredients": [{"from": "shaped breads"}, {"from": "labneh"}, {"from": "za’atar oil", "qty": "some"}, {"qty": "1/2 teaspoon", "item": "flaky sea salt"}],
           "makes": "topped breads",
           "source": ["23.1"]
         },
@@ -276,18 +260,25 @@
           "instruction": "Take the hot trays out of the oven and carefully slide one sheet of topped breads, still on its parchment, onto each. Turn the oven down to 390°F (220°C) and put the trays back in. Bake until golden brown both on top and underneath, 11 to 12 minutes. Take the breads out and leave them to rest and cool for 5 minutes.",
           "minutes": {"wait": 16},
           "ingredients": [{"from": "topped breads"}, {"from": "hot trays"}],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "Here too, the page’s 390°F matches its setting for a fan oven, 200°C. For an ordinary oven it gives 220°C, which is hotter than 390°F."
+            }
+          ],
           "makes": "manakish",
           "source": ["24.1", "25.1", "26.1"]
         },
         {
           "id": "serve",
-          "part": "Breads",
+          "part": "To serve",
           "title": "Serve",
           "instruction": "Spoon any remaining za’atar oil on top and serve.",
-          "ingredients": [{"from": "manakish"}, {"from": "za’atar oil"}],
+          "ingredients": [{"from": "manakish"}, {"from": "za’atar oil", "qty": "the rest"}],
           "source": ["26.1"]
         }
-      ]
+      ],
+      "notes": [{"title": "Serving", "text": "These Levantine flatbreads work both as a snack and as part of a meze spread.", "source": ["page.22.1"]}]
     }
   ]
 }

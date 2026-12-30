@@ -8,11 +8,6 @@
       "did": "Used \"during\", as the source does."
     },
     {
-      "source": "just-boiled water",
-      "problem": "The water has to be boiled separately and be ready at the moment the sauce is made, and no field says to have something on hand before a step starts.",
-      "did": "Put it in the row’s note."
-    },
-    {
       "source": "add another tablespoon or two of just-boiled water (if the sauce is very thick)",
       "problem": "The amount may not be needed. \"optional\" would clash with the 1/2 cup that is needed, because the checker reads one source line for both.",
       "did": "Gave it its own row with the condition in the note. The shopping list adds it to the 1/2 cup."
@@ -23,6 +18,15 @@
       "name": "Spicy Mushroom and Tofu Mazemen",
       "yield": "Serves 4",
       "totalMinutes": 30,
+      "equipment": [
+        {"item": "large skillet"},
+        {"item": "large pot"},
+        {"item": "colander"}
+      ],
+      "before": [
+        {"title": "Just-boiled water", "text": "The sauce is made with just-boiled water, and you may need a little more to loosen up the noodles.", "source": ["5.1", "6.3"]},
+        {"title": "Egg topping", "text": "The recipe is vegan, but an egg yolk or an onsen tamago (a soft-cooked egg) is a common mazemen topping. It falls apart as it is tossed through the noodles and leaves a silky, creamy finish.", "source": ["intro.5"]}
+      ],
       "steps": [
         {
           "id": "cook-mushrooms",
@@ -67,6 +71,7 @@
           "id": "boil-noodles",
           "title": "Boil the noodles",
           "instruction": "Add the ramen noodles to the same pot of water and cook them according to the packet instructions, until just tender.",
+          "minutes": {"wait": "until ready"},
           "ingredients": [{"qty": "12 ounces", "item": "dried ramen noodles"}, {"from": "pot of hot water"}],
           "makes": "noodles",
           "source": ["4.1"]
@@ -113,71 +118,92 @@
         }
       ],
       "notes": [
-        {"text": "The recipe is vegan, but an egg yolk or an onsen tamago (a soft-cooked egg) is a common mazemen topping. It falls apart as it is tossed through the noodles and leaves a silky, creamy finish.", "source": ["intro.5"]},
-        {"text": "Mazemen means mixed noodles in Japanese, and is also known as mazesoba or abura soba. It is a ramen dish without broth, believed to come from Nagoya, Japan. Here the soup is replaced with an intensely savory sauce, inspired by punchier, spicier Taiwanese flavors.", "source": ["intro.1", "intro.2", "intro.4"]}
+        {"title": "What mazemen is", "text": "Mazemen means mixed noodles in Japanese, and is also known as mazesoba or abura soba. It is a ramen dish without broth, believed to come from Nagoya, Japan. Here the soup is replaced with an intensely savory sauce, inspired by punchier, spicier Taiwanese flavors.", "source": ["intro.1", "intro.2", "intro.4"]}
       ],
       "readers": [
         {
-          "says": "Many readers find this very salty, one of them with lower-sodium soy sauce and miso. Two used 3 teaspoons (1 tablespoon) each of soy sauce and miso in place of 4. One of those still found it plenty salty and might use less next time. Another means to cut back on both and keep the soy sauce handy for serving. One reader works out the sodium as fine for most people and does not find the recipe overly salty.",
-          "said": [10, 12, 16, 17, 23, 25, 26],
-          "against": [21],
+          "says": "Many readers find this very salty. One of them likes salty food and often cooks Chinese dishes, and still calls it another level of saltiness. Another could not justify the sodium even with lower-sodium soy sauce and miso. One reader works out the sodium as fine for most people and does not call the recipe overly salty.",
+          "tried": [10, 12, 17, 23, 25, 26],
+          "said": [21]
+        },
+        {
+          "says": "Two readers used 3 teaspoons (1 tablespoon) each of soy sauce and miso in place of 4. One of them still found it plenty salty and might use less next time. Another means to cut back on both and keep the soy sauce handy for serving.",
+          "tried": [16, 25],
+          "said": [12],
           "change": [
             {"step": "make-sauce", "item": "soy sauce", "set": {"qty": "3 teaspoons"}},
             {"step": "make-sauce", "item": "white miso", "set": {"qty": "3 teaspoons"}}
           ]
         },
         {
+          "says": "To manage the salt, one of those readers also added 2 teaspoons of honey and 2 teaspoons of rice vinegar to the 3 teaspoons each of soy sauce and miso, and found the dish perfect otherwise. Any sweet and sour liquid would do, they say.",
+          "tried": [16],
+          "change": [
+            {"step": "make-sauce", "item": "soy sauce", "set": {"qty": "3 teaspoons"}},
+            {"step": "make-sauce", "item": "white miso", "set": {"qty": "3 teaspoons"}},
+            {"step": "make-sauce", "add": {"qty": "2 teaspoons", "item": "honey"}},
+            {"step": "make-sauce", "add": {"qty": "2 teaspoons", "item": "rice vinegar"}}
+          ]
+        },
+        {
           "says": "Another way to cut the salt is to leave it out of the noodle water. Two readers did, and a third suggests little or none.",
-          "said": [5, 22, 8],
+          "tried": [5, 22],
+          "said": [8],
           "change": [
             {"step": "boil-bok-choy", "replace": ["a large pot of salted water", "a large pot of water, without salt,"]},
             {"step": "boil-bok-choy", "item": "salt", "remove": true}
           ]
         },
         {
-          "says": "A reader who has made this almost a dozen times uses reduced-sodium soy sauce and unsalted noodle water, and does not find it too salty.",
-          "said": [22],
+          "says": "Reduced-sodium soy sauce is what one reader uses, who has made this almost a dozen times. With no salt in the noodle water either, they do not find it too salty. For another, lower-sodium soy sauce and miso were not enough.",
+          "tried": [22],
+          "against": [17],
           "change": [{"step": "make-sauce", "item": "soy sauce", "set": {"item": "low-sodium soy sauce"}}]
         },
         {
-          "says": "To manage the salt, one reader who had cut the soy sauce and miso to 3 teaspoons each also added 2 teaspoons of honey and 2 teaspoons of rice vinegar, and says any sweet and sour liquid would do.",
-          "said": [16],
-          "change": [
-            {"step": "make-sauce", "add": {"qty": "2 teaspoons", "item": "honey"}},
-            {"step": "make-sauce", "add": {"qty": "2 teaspoons", "item": "rice vinegar"}}
-          ]
-        },
-        {
           "says": "Extra tofu helped with the saltiness, one reader found.",
-          "said": [26]
+          "tried": [26]
         },
         {
-          "says": "Others also wanted something sweet or sour in the sauce. One added some mirin, and one a bit of brown sugar and some grated ginger. Another suggests a splash of mirin or rice vinegar. A reader whose husband hated the dish made exactly as written thinks mirin and vinegar would have helped.",
-          "said": [24, 1, 8, 11]
+          "says": "Some readers want something sweet or sour in the sauce. One added some mirin, and one a bit of brown sugar and some grated ginger. Another suggests a splash of mirin or rice vinegar. A reader whose husband hated the dish made exactly as written thinks a bit of mirin and some vinegar would have helped.",
+          "tried": [24, 1],
+          "said": [8, 11]
         },
         {
           "says": "The sauce has some kick. One reader says to use half the chile. Another adds a bit more chile crisp, and more tahini with it, and calls that just spicy enough.",
-          "said": [7, 13],
+          "tried": [7],
+          "said": [13],
           "against": [22],
           "change": [{"step": "make-sauce", "item": "chile crisp", "set": {"qty": "4 teaspoons"}}]
         },
         {
-          "says": "The noodles can swamp the toppings. One reader had far more noodles than anything else on each plate and would add more mushrooms, scallions and bok choy. Three others doubled the mushrooms, and one doubled the bok choy.",
-          "said": [30, 5, 12, 22, 27],
+          "says": "The noodles can swamp the toppings. One reader had far more noodles than anything else on each plate, even with slightly less ramen, and would add more mushrooms, scallions and bok choy. Another always uses lots of chopped scallions.",
+          "tried": [30, 22]
+        },
+        {
+          "says": "Double the mushrooms, as three readers did.",
+          "tried": [5, 12, 22],
           "change": [{"step": "cook-mushrooms", "item": "fresh mushrooms", "set": {"qty": "16 ounces"}}]
         },
         {
+          "says": "One reader doubled the bok choy.",
+          "tried": [27],
+          "change": [{"step": "boil-bok-choy", "item": "baby bok choy", "set": {"qty": "8", "also": "about 24 ounces"}}]
+        },
+        {
           "says": "The bok choy is easier to eat chopped, says one reader. Another chops it into big chunks.",
-          "said": [30, 22],
+          "tried": [22],
+          "said": [30],
           "change": [{"step": "boil-bok-choy", "item": "baby bok choy", "set": {"note": "trimmed and chopped into big chunks"}}]
         },
         {
-          "says": "The tofu does not come out crisp, and for one reader a lot of it stuck to the bottom of the skillet. Three readers are thinking of air-frying it. A fourth would press it, cut it into small cubes, toss them in a bit of oil and cook them on a sheet pan, to be crunchier and less oily. None had tried these yet.",
-          "said": [15, 12, 25, 30]
+          "says": "The tofu does not come out crisp, and for one reader a lot of it stuck to the bottom of the skillet. Three readers are thinking of air-frying it. A fourth would press it, cut it into small cubes, toss them in a bit of oil and cook them on a sheet pan, to be crunchier and less oily. None of them had tried these yet.",
+          "tried": [15],
+          "said": [12, 25, 30]
         },
         {
           "says": "One reader tossed the ramen’s seasoning packet with the tofu and found it delicious.",
-          "said": [2],
+          "tried": [2],
           "change": [
             {"step": "cook-tofu", "replace": ["add the tofu and cook", "add the tofu, toss it with the ramen seasoning and cook"]},
             {"step": "cook-tofu", "add": {"item": "ramen seasoning", "note": "the packet that comes with the noodles"}}
@@ -185,7 +211,8 @@
         },
         {
           "says": "One reader cooked half a pound of ground pork in with the tofu, and another also suggests adding ground pork.",
-          "said": [27, 8],
+          "tried": [27],
+          "said": [8],
           "change": [
             {"step": "cook-tofu", "replace": ["add the tofu and cook", "add the tofu and ground pork and cook"]},
             {"step": "cook-tofu", "add": {"qty": "1/2 pound", "item": "ground pork"}}
@@ -193,15 +220,20 @@
         },
         {
           "says": "In place of the tofu and bok choy, one reader used chunks of leftover pork loin and spinach, added to the mushrooms after about 5 minutes. Another suggests chicken, mild fish or perhaps egg for anyone who does not like tofu.",
-          "said": [7, 1]
+          "tried": [7],
+          "said": [1]
         },
         {
-          "says": "Other green vegetables work. Readers added broccolini to the bok choy or used it in its place, added a cup of sautéed zucchini or broccolini, or added half a green cabbage, thinly shredded. One used napa cabbage and roasted it at 425°F, because it is less exciting than bok choy when boiled.",
-          "said": [5, 23, 22, 27, 25]
+          "says": "Other green vegetables work. Readers added broccolini to the bok choy or used it in its place, added a cup of sautéed zucchini or broccolini, or cooked half a green cabbage, thinly shredded, with the tofu.",
+          "tried": [5, 23, 22, 27]
+        },
+        {
+          "says": "One reader used napa cabbage in place of the bok choy, and roasted it at 425°F because it is less exciting than bok choy when boiled. They call that a good move.",
+          "tried": [25]
         },
         {
           "says": "Frozen udon works in place of the ramen, says one reader, who used fresh shiitakes with it.",
-          "said": [4],
+          "tried": [4],
           "change": [
             {"step": "boil-noodles", "item": "dried ramen noodles", "set": {"item": "udon", "qty": null, "note": "frozen"}},
             {"step": "boil-noodles", "replace": ["ramen noodles", "udon noodles"]}
@@ -209,7 +241,7 @@
         },
         {
           "says": "Soft yakisoba noodles from the refrigerated section work too, one reader found.",
-          "said": [23],
+          "tried": [23],
           "change": [
             {"step": "boil-noodles", "item": "dried ramen noodles", "set": {"item": "yakisoba noodles", "qty": null, "note": "soft, from the refrigerated section"}},
             {"step": "boil-noodles", "replace": ["ramen noodles", "yakisoba noodles"]}
@@ -217,19 +249,23 @@
         },
         {
           "says": "One reader used gluten-free spaghetti for the noodles and liked it.",
-          "said": [9],
+          "tried": [9],
           "change": [
             {"step": "boil-noodles", "item": "dried ramen noodles", "set": {"item": "gluten-free spaghetti"}},
             {"step": "boil-noodles", "replace": ["ramen noodles to the same pot of water and cook them", "gluten-free spaghetti to the same pot of water and cook it"]}
           ]
         },
         {
-          "says": "One reader suggests peanut butter in place of the tahini. Another left the tahini out, and found the dish better than good but not amazing, and very salty.",
-          "said": [8, 26],
+          "says": "One reader suggests peanut butter in place of the tahini.",
+          "said": [8],
           "change": [
             {"step": "make-sauce", "item": "tahini", "remove": true},
             {"step": "make-sauce", "add": {"qty": "1/4 cup", "item": "peanut butter"}}
           ]
+        },
+        {
+          "says": "One reader had no tahini and left it out. They found the dish better than good but not amazing, and very salty.",
+          "tried": [26]
         },
         {
           "says": "One reader suggests peanut or sesame oil for the cooking oil.",
@@ -243,11 +279,12 @@
         },
         {
           "says": "One reader used a bit less oil than the recipe says and found it delicious.",
-          "said": [5]
+          "tried": [5]
         },
         {
           "says": "A soft-cooked egg on top really helped the flavor and texture for one reader. Another is counting on a soft-boiled egg to make the leftovers less salty.",
-          "said": [23, 26],
+          "tried": [23],
+          "said": [26],
           "change": [
             {"step": "serve", "replace": ["Top with the scallions.", "Top with the scallions and a soft-cooked egg."]},
             {"step": "serve", "add": {"item": "egg", "note": "soft-cooked, for topping"}}
@@ -255,19 +292,19 @@
         },
         {
           "says": "By the time everything was done, the tofu, mushrooms and bok choy were fairly cold, one reader found.",
-          "said": [14]
+          "tried": [14]
         },
         {
           "says": "One reader cooked everything in a wok and added the sauce and ramen to it, and found that much easier.",
-          "said": [24]
+          "tried": [24]
         },
         {
           "says": "It can be prepared ahead. One reader makes the sauce, cuts the bok choy and cooks the mushrooms on the weekend, and divides them into portions. On the day, they boil the noodles, add the bok choy at the end, and heat the mushrooms, sauce and tofu in the empty pot while the noodles drain.",
-          "said": [6]
+          "tried": [6]
         },
         {
           "says": "The leftovers are fabulous, says a reader who has made this almost a dozen times.",
-          "said": [22]
+          "tried": [22]
         },
         {
           "says": "Chile crisp is a condiment of red chile flakes, salt, sugar and dehydrated onion, all sizzled in oil, one reader explains. They make their own from the NYT Cooking recipe and keep it on the counter.",

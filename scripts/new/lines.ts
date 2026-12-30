@@ -85,11 +85,15 @@ export function plain(i: Bought | Choice): string {
   return [v.amount?.text, v.also && `(${v.also.text})`, v.food].filter(Boolean).join(' ') + (v.note ? `, ${plainSentence(v.note)}` : '');
 }
 
+const GLYPHS: Record<string, string> = { '1/2': '½', '1/4': '¼', '3/4': '¾', '1/3': '⅓', '2/3': '⅔', '1/8': '⅛', '3/8': '⅜', '5/8': '⅝', '7/8': '⅞' };
+/** "16 1/2 by 12 1/4 inches" with real fractions. */
+const fractions = (s: string) => s.replace(/(?:(\d+) )?(?<![\d/])(\d\/\d)(?![\d/])/g, (m, whole, f) => (GLYPHS[f] ? `${whole ?? ''}${GLYPHS[f]}` : m));
+
 /** A sentence split at its marked amounts: {16} and {1 1/2 cups} scale, {=100 ml} does not. */
 export function sentence(text: string): Piece[] {
   return text.split(/(\{[^{}]*\})/).filter(Boolean).map(s => {
     const m = s.match(/^\{(=?)([^{}]*)\}$/);
-    return m ? { amount: { text: tidy(m[2]!), fixed: !!m[1] } } : { text: s };
+    return m ? { amount: { text: tidy(m[2]!), fixed: !!m[1] } } : { text: fractions(s) };
   });
 }
 export const plainSentence = (text: string) => sentence(text).map(p => p.text ?? p.amount!.text).join('');

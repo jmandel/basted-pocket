@@ -1,33 +1,25 @@
 {
   "id": "24e556f34395d9ce",
   "sourceHash": "9ac350b69426",
-  "misfits": [
-    {
-      "source": "black cocoa powder (see Tips); orange blossom water (see Tips); tahini (made with sesame only; see Tips)",
-      "problem": "The source points to a tip that was not saved, and the guide does not say what to do with advice that is known to be missing.",
-      "did": "Left the pointer out. The page does not tell the reader there was a tip."
-    },
-    {
-      "source": "Prepare the chocolate ganache (the page’s heading over unmolding, glazing, chilling and slicing)",
-      "problem": "These steps put components together and belong to none. The guide says a part has its own ingredients, but a step without a part shows up under the part above it.",
-      "did": "Kept them in the part \"Ganache\", as the page does."
-    },
-    {
-      "source": "a 9-inch springform pan; a 9-inch round of parchment; an offset spatula",
-      "problem": "There is no place for equipment, and a pan size does not follow the servings when the recipe is doubled.",
-      "did": "Named it in the steps that use it."
-    },
-    {
-      "source": "cool for at least 20 minutes, then … chill for at least 30 minutes; at least 6 hours, or overnight",
-      "problem": "\"minutes\" holds one number, so a minimum looks like an exact time, and baking, cooling and chilling are added together.",
-      "did": "Used the minimum, and wrote \"at least\" in the instruction."
-    }
-  ],
+  "corrections": ["The ingredient list points to tips about the black cocoa powder, the orange blossom water and the tahini that were not saved. The original page has them."],
   "recipes": [
     {
       "name": "Chocolate Tahini Mousse Cake",
       "yield": "Serves 8 to 12",
       "totalMinutes": 535,
+      "equipment": [
+        {"item": "9-inch springform pan", "qty": "1", "grows": true},
+        {"item": "handheld electric beater, or a stand mixer with the whisk attachment"},
+        {"item": "parchment paper"},
+        {"item": "aluminum foil"}
+      ],
+      "before": [
+        {
+          "title": "Plan ahead",
+          "text": "The cake has to chill with its mousse for at least 6 hours, or overnight, before you glaze it, and then for at least 30 minutes more before you slice it.",
+          "source": ["5.6", "9.1"]
+        }
+      ],
       "steps": [
         {
           "id": "prepare-pan",
@@ -70,14 +62,25 @@
           "source": ["2.3", "2.4"]
         },
         {
-          "id": "bake-and-chill",
+          "id": "bake-cake",
           "part": "Cake",
-          "title": "Bake 30 minutes, then cool and chill",
-          "instruction": "Pour the batter into the pan. Bake, being careful not to overbake, until the surface is no longer sticky to the touch and a toothpick comes out with a few moist crumbs, 30 to 35 minutes. Take the pan out and let the cake cool for at least 20 minutes, then move the pan to the fridge to chill for at least 30 minutes.",
-          "minutes": {"wait": 80},
+          "title": "Bake 30 to 35 minutes",
+          "instruction": "Pour the batter into the pan. Bake until the surface is no longer sticky to the touch and a toothpick comes out with a few moist crumbs, 30 to 35 minutes.",
+          "minutes": {"wait": 30},
           "ingredients": [{"from": "batter"}],
+          "asides": [{"kind": "careful", "text": "Do not overbake the cake."}],
+          "makes": "baked cake",
+          "source": ["3.1"]
+        },
+        {
+          "id": "cool-and-chill",
+          "part": "Cake",
+          "title": "Cool at least 20 minutes, then chill at least 30",
+          "instruction": "Take the cake out of the oven and let it cool in its pan for at least 20 minutes. Move the pan to the fridge to chill for at least 30 minutes.",
+          "minutes": {"wait": 50, "atLeast": true},
+          "ingredients": [{"from": "baked cake"}],
           "makes": "chilled cake",
-          "source": ["3.1", "3.2"]
+          "source": ["3.2"]
         },
         {
           "id": "mix-tahini-base",
@@ -100,9 +103,10 @@
           "id": "fold-mousse",
           "part": "Tahini mousse",
           "title": "Whip the cream and fold it in",
-          "instruction": "Put the cream in another large mixing bowl if you have a handheld electric beater, or in the bowl of a stand mixer fitted with the whisk attachment. Beat on high speed until stiff, about 2 minutes. Fold about a third of the whipped cream into the tahini base to lighten it. Gently fold in the rest in 2 additions until combined. Be careful not to overmix; a few small streaks are fine.",
+          "instruction": "Put the cream in another large mixing bowl if you have a handheld electric beater, or in the bowl of a stand mixer fitted with the whisk attachment. Beat on high speed until stiff, about 2 minutes. Fold about a third of the whipped cream into the tahini base to lighten it. Gently fold in the rest in 2 additions until combined.",
           "minutes": {"active": 2},
           "ingredients": [{"qty": "2 cups", "also": "480 g", "item": "heavy cream", "note": "cold"}, {"from": "tahini base"}],
+          "asides": [{"kind": "careful", "text": "Do not overmix. A few small streaks are fine."}],
           "makes": "tahini mousse",
           "source": ["5.1", "5.2", "5.3"]
         },
@@ -111,7 +115,7 @@
           "part": "Tahini mousse",
           "title": "Top the cake and chill at least 6 hours",
           "instruction": "Spread the mousse evenly over the chilled cake, still in its pan, smoothing it to the edges. To flatten the top, place a 9-inch round of parchment directly over the mousse. Press down gently and evenly with your palm or the bottom of a flat measuring cup until level. Refrigerate with the parchment on for at least 6 hours, or overnight.",
-          "minutes": {"wait": 360},
+          "minutes": {"wait": 360, "atLeast": true},
           "ingredients": [{"from": "chilled cake"}, {"from": "tahini mousse"}],
           "makes": "mousse cake",
           "source": ["5.4", "5.5", "5.6"]
@@ -132,7 +136,7 @@
         },
         {
           "id": "unmold",
-          "part": "Ganache",
+          "part": "To finish",
           "title": "Unmold the cake",
           "instruction": "On your serving plate, overlap 3 long strips of parchment to make a triangle. This will help catch any extra ganache. Take the cake out of the fridge and remove the top piece of parchment. Carefully run a small knife around the edge of the cake to help release it from the sides of the pan, then unlatch the side. Slide a spatula between the bottom of the pan and the parchment under the cake. Carefully transfer the cake to the serving plate, over the strips of parchment.",
           "ingredients": [{"from": "mousse cake"}],
@@ -141,7 +145,7 @@
         },
         {
           "id": "glaze",
-          "part": "Ganache",
+          "part": "To finish",
           "title": "Glaze the cake",
           "instruction": "Give the ganache a final stir, then pour it over the center of the cake. Gently spread it to the edges with an offset spatula or the back of a spoon, letting the extra drip evenly down the sides. Working quickly, gently guide the ganache over any bare areas until the cake is completely covered. Let the ganache settle. Before it fully hardens, slide the strips of parchment out from underneath and discard them.",
           "ingredients": [{"from": "unmolded cake"}, {"from": "ganache"}],
@@ -150,14 +154,92 @@
         },
         {
           "id": "set-and-slice",
-          "part": "Ganache",
+          "part": "To finish",
           "title": "Chill at least 30 minutes, then slice",
           "instruction": "Refrigerate the cake until the ganache is set, at least 30 minutes. Cut it into wedges with a sharp knife, wiping the knife clean between cuts, and serve.",
-          "minutes": {"wait": 30},
+          "minutes": {"wait": 30, "atLeast": true},
           "ingredients": [{"from": "glazed cake"}],
           "source": ["9.1", "9.2", "9.3"]
         }
+      ],
+      "notes": [
+        {
+          "title": "Black cocoa",
+          "text": "Black cocoa is an ultra-alkalized version of Dutch-process cocoa, with a distinct flavor. Together with the brown sugar it makes the cake taste like an Oreo cookie. The salt accentuates the dark chocolate and brings everything into balance.",
+          "source": ["intro.5"]
+        },
+        {
+          "title": "The mousse",
+          "text": "The mascarpone stabilizes the whipped cream, in place of gelatin. The mousse is light and not too sweet, with maple syrup as its only sweetener. The toasted sesame oil and orange blossom water stay in the background and bring out the nutty tahini.",
+          "source": ["intro.3", "intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The ganache can go on the night before. One reader chilled the mousse only briefly, poured on the ganache that night, and cut the cake the next morning. It worked beautifully. Another had asked whether this could be done the day before Thanksgiving.",
+          "tried": [5, 6],
+          "said": [10]
+        },
+        {
+          "says": "One reader cut the maple syrup by a third, because they like their sweets less sweet, and the cake was still delicious.",
+          "tried": [1],
+          "change": [{"step": "mix-tahini-base", "item": "maple syrup", "set": {"qty": "1/3 cup", "also": null}}]
+        },
+        {
+          "says": "One reader used cacao powder in place of the black cocoa.",
+          "tried": [1],
+          "change": [{"step": "mix-dry", "item": "black cocoa powder", "set": {"item": "cacao powder", "also": null}}]
+        },
+        {
+          "says": "One reader skipped the ganache, afraid of it going awry, and served the cake out of its springform pan. They thought ganache would have looked snazzier, but the cake was delicious.",
+          "tried": [1],
+          "change": [
+            {"step": "make-ganache", "removeStep": true},
+            {"step": "unmold", "removeStep": true},
+            {"step": "glaze", "removeStep": true},
+            {"step": "set-and-slice", "replace": ["Chill at least 30 minutes, then slice", "Slice"]},
+            {
+              "step": "set-and-slice",
+              "replace": [
+                "Refrigerate the cake until the ganache is set, at least 30 minutes. Cut it",
+                "Take the cake out of the fridge and remove the top piece of parchment. Serve it out of the springform pan. Cut it"
+              ]
+            },
+            {"step": "set-and-slice", "replace": ["between cuts, and serve.", "between cuts."]},
+            {"step": "set-and-slice", "minutes": {}},
+            {"step": "set-and-slice", "item": "glazed cake", "remove": true},
+            {"step": "set-and-slice", "add": {"from": "mousse cake"}}
+          ]
+        },
+        {
+          "says": "One reader left out the orange blossom water, and the texture of the mousse was perfect.",
+          "tried": [5],
+          "change": [{"step": "make-batter", "item": "orange blossom water", "remove": true}, {"step": "mix-tahini-base", "item": "orange blossom water", "remove": true}]
+        },
+        {
+          "says": "A 9-inch square pan works too. One reader used one and cut the cake into squares. They do not say how they lined it or got the cake out.",
+          "tried": [5, 6]
+        },
+        {
+          "says": "One reader warmed the knife before cutting the cake.",
+          "tried": [6],
+          "change": [{"step": "set-and-slice", "replace": ["with a sharp knife,", "with a warmed sharp knife,"]}]
+        },
+        {
+          "says": "For a gluten-free cake, one reader finds that recipes with a cup of flour or less work with Bob’s Red Mill 1-to-1 flour. Another regularly swaps in gluten-free flour and finds it best to go by weight, not cups. A third plans to use a gluten-free all-purpose flour. None of them says they have made this cake with it.",
+          "said": [15, 16, 7, 17],
+          "change": [{"step": "mix-dry", "item": "all-purpose flour", "set": {"item": "gluten-free flour", "qty": "126 g", "also": null}}]
+        },
+        {
+          "says": "In place of the tahini, one reader suggests peanut, hazelnut or pistachio butter. The nut butters are easy to make yourself with a food processor or a decent blender. They had not tried it.",
+          "said": [2, 3]
+        },
+        {
+          "says": "One reader wondered whether freezing the mousse cake would make it easier to glaze evenly, or would spoil the mousse. Another thinks the 6 hours or more in the fridge do the same job. Neither says they have tried it.",
+          "said": [14, 13]
+        }
       ]
     }
-  ]
+  ],
+  "readersSkipped": [4, 8, 9, 11, 12]
 }

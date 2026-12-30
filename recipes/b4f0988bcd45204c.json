@@ -1,66 +1,31 @@
 {
   "id": "b4f0988bcd45204c",
   "sourceHash": "71a4ff691b9b",
-  "corrections": [
-    "The page serves the soup with a yogurt sauce but does not list it or say how to make it."
-  ],
+  "corrections": ["The page serves the soup with a yogurt sauce but does not list it or say how to make it."],
   "misfits": [
-    {"source": "no servings in the saved page", "problem": "The live page seemed to give 8 servings and 85 minutes, but it can no longer be read and no copy was kept.", "did": "Used the saved page's 50 minutes and left the servings out."},
-    {
-      "source": "Serve topped with green onions, yogurt sauce and parsley or cilantro",
-      "problem": "The source never lists the sauce or says how to make it, and the guide does not say whether to list food that only a step mentions.",
-      "did": "Listed it \"for serving\" and said so in corrections."
-    },
-    {
-      "source": "1 tbsp coriander; 1 tbsp cumin; 2 tsp turmeric",
-      "problem": "The source does not say ground or whole. The catalog has only the ground forms and warns against plain \"coriander\".",
-      "did": "Used the ground names. The page lists cilantro separately and calls these spices, so coriander is not the leaf."
-    },
-    {
-      "source": "cover with water. There should be about 3 inches of water over the lentils",
-      "problem": "The water is measured by depth, so it has no row.",
-      "did": "Left it in the sentence."
-    },
     {
       "source": "cover with 4-6 cups of water depending on the size of your cooker or instant pot",
       "problem": "The amount depends partly on the pot and partly on the servings, so neither scaling it nor \"fixed\" is right.",
       "did": "Let it scale, and said in the instruction that it depends on the cooker."
     },
     {
-      "source": "50 minutes (saved copy); 85 minutes and 8 servings (live page)",
-      "problem": "The live page was read for two facts, but no copy was kept in recipes/sources, and the page now turns away automated reading. \"basis\" is a claim nobody can check.",
-      "did": "Left the basis and the correction as they were."
-    },
-    {
-      "source": "Rinse and drain the barley or cracked wheat (4.1)",
-      "problem": "The source rinses the barley five steps before it is used. Moving it means the original wording of our step jumps from sentence 4.1 to 9.1.",
-      "did": "Put it in the step that uses the barley."
-    },
-    {
-      "source": "Add the tomatoes and cook until they begin to break down. Once the tomatoes have broken down …",
-      "problem": "The source’s sign for one step is completed by the first words of the next step’s sentence.",
-      "did": "Listed 9.1 with both steps and used the later sign, \"have broken down\"."
-    },
-    {
       "source": "1 cup kidney beans (dried or canned) … any dried beans you may be using … Add the canned beans",
       "problem": "The choice decides which step the beans go in. \"or\" sits in one step, so the barley step lists canned beans it does not use, and the last step uses canned beans it does not list.",
-      "did": "Listed the choice in the barley step, and said in both steps which kind goes in."
-    },
-    {
-      "source": "2 large tomatoes or 4 small",
-      "problem": "\"also\" shows it as \"2 large tomatoes, 4 small\", which can read as both together. \"also\" is for the same amount said another way, and this is another way to shop.",
-      "did": "Followed the guide’s own example."
-    },
-    {
-      "source": "1 tbsp dill",
-      "problem": "Fresh and dried dill are now separate foods, but the source does not say which it means.",
-      "did": "Used plain \"dill\"."
+      "did": "Listed the choice in the barley step, and said in an aside there, and in the last step, when the canned ones go in."
     }
   ],
   "recipes": [
     {
       "name": "Mashawa Soup (Afghan Vegetable and Barley Soup)",
       "totalMinutes": 50,
+      "equipment": [{"item": "pressure cooker or Instant Pot", "qty": "1"}, {"item": "medium pot", "qty": "1", "note": "for the lentils"}],
+      "before": [
+        {
+          "title": "Make it yours",
+          "text": "This is a template that you can adapt to your taste and to what you have around the house. If you are new to cooking, start by following the recipe exactly. Then, when you feel more comfortable, change it up.",
+          "source": ["intro.2", "intro.3", "intro.4"]
+        }
+      ],
       "steps": [
         {
           "id": "cook-lentils",
@@ -70,6 +35,15 @@
           "ingredients": [{"qty": "1 1/2 cups", "item": "dried lentils"}],
           "makes": "cooked lentils",
           "source": ["1.1", "2.1", "2.2", "2.3", "2.4", "2.5", "2.6", "3.1"]
+        },
+        {
+          "id": "rinse-barley",
+          "during": "cook-lentils",
+          "title": "Rinse the barley",
+          "instruction": "Rinse and drain the barley or cracked wheat.",
+          "ingredients": [{"or": [{"qty": "1 cup", "item": "barley"}, {"qty": "1 cup", "item": "cracked wheat"}]}],
+          "makes": "rinsed barley",
+          "source": ["4.1"]
         },
         {
           "id": "fry-onion",
@@ -91,7 +65,7 @@
         {
           "id": "make-tomato-base",
           "title": "Make the spiced tomato base",
-          "instruction": "Add the tomato paste and all of the seasonings to the onion. Stir and cook until the tomato paste is a dark red color. Add the tomatoes and cook until they have broken down.",
+          "instruction": "Add the tomato paste and all of the spices to the onion. Keep the dill for the end. Stir and cook until the tomato paste is a dark red color. Add the tomatoes and cook until they have broken down.",
           "ingredients": [
             {"from": "fried onion"},
             {"qty": "2 tablespoons", "item": "tomato paste"},
@@ -109,22 +83,23 @@
         {
           "id": "cook-barley",
           "title": "Pressure-cook the barley about 20 minutes",
-          "instruction": "Rinse and drain the barley or cracked wheat and put it in the cooker. If your kidney beans or chickpeas are dried, add them now too. Save canned ones for the next step. Cover with the water; how much depends on the size of your cooker. The barley will take about 20 minutes to cook. The barley and beans are done when they have a give to them as you bite into them, but they should not be mushy. The cooking liquid will be thick. If it needs more water, add more now and stir. Check for salt, and add more spices if you feel it is lacking. Remember, this is your recipe.",
+          "instruction": "Add the barley or cracked wheat to the tomato base in the cooker, with any dried beans or chickpeas you are using. Cover with the water; how much depends on the size of your cooker. The barley will take about 20 minutes to cook. The barley and beans are done when they have a give to them as you bite into them, but they should not be mushy. The cooking liquid will be thick. If it needs more water, add more now and stir. Check for salt, and add more spices if you feel it is lacking. Remember, this is your recipe.",
           "minutes": {"wait": 20},
           "ingredients": [
             {"from": "spiced tomato base"},
-            {"or": [{"qty": "1 cup", "item": "barley"}, {"qty": "1 cup", "item": "cracked wheat"}]},
+            {"from": "rinsed barley"},
             {"or": [{"qty": "1 cup", "item": "dried kidney beans"}, {"qty": "1 cup", "item": "canned kidney beans"}]},
             {"or": [{"qty": "1 cup", "item": "dried chickpeas"}, {"qty": "1 cup", "item": "canned chickpeas"}]},
             {"qty": "4 to 6 cups", "item": "water"}
           ],
+          "asides": [{"kind": "know", "text": "Canned kidney beans and chickpeas do not go in now. Keep them for “Add the lentils and warm through.”"}],
           "makes": "barley soup",
-          "source": ["4.1", "9.1", "9.2", "10.1", "10.2", "10.3", "10.4", "10.5", "10.6", "10.7"]
+          "source": ["9.1", "9.2", "10.1", "10.2", "10.3", "10.4", "10.5", "10.6", "10.7"]
         },
         {
           "id": "warm-through",
           "title": "Add the lentils and warm through",
-          "instruction": "Add the lentils and dill. If your kidney beans or chickpeas are canned, add them now too. Let everything warm thoroughly. This should only take about 5 minutes.",
+          "instruction": "If your kidney beans or chickpeas are canned, add them now, with the dill and the lentils. Let everything warm thoroughly. This should only take about 5 minutes.",
           "minutes": {"wait": 5},
           "ingredients": [{"from": "barley soup"}, {"from": "cooked lentils"}, {"qty": "1 tablespoon", "item": "dill", "unclear": true}],
           "makes": "mashawa",
@@ -142,7 +117,8 @@
           ],
           "source": ["12.1"]
         }
-      ]
+      ],
+      "readers": [{"says": "One reader finds it so hearty that you do not need any meat.", "tried": [1]}]
     }
   ]
 }
