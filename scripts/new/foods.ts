@@ -4,8 +4,16 @@ import { readFileSync } from 'fs';
 export interface Food {
   name: string;
   plural?: string;
-  /** Key of the broader food this is a kind of: fine-sea-salt is a kind of salt. */
+  /** Key of the food this is a variety of, one that could often stand in for it: kosher salt is a kind of salt. */
   kind?: string;
+  /** Key of the food this is a form or a part of, which could not: dried thyme, lemon zest. */
+  of?: string;
+  /** dried, canned, frozen, ground, and so on. On the plain food it says what the plain name means: thyme is fresh. */
+  form?: string;
+  /** zest, juice, yolk, and so on. */
+  part?: string;
+  /** The plain name does not say what to buy, so a recipe has to use one of these: "chickpeas" are dried or canned. */
+  choose?: string[];
   aisle: string;
   aka?: string[];
   contains?: string[];
@@ -27,7 +35,10 @@ const byName = new Map<string, string>();
 /** Mistakes in the catalog itself, for `recipes check`. */
 export const catalogErrors: string[] = [];
 for (const [key, food] of Object.entries(FOODS)) {
-  if (food.kind && !FOODS[food.kind]) catalogErrors.push(`"${key}" is a kind of "${food.kind}", which is not in the catalog`);
+  for (const other of [food.kind, food.of, ...(food.choose ?? [])]) if (other && !FOODS[other]) catalogErrors.push(`"${key}" refers to "${other}", which is not in the catalog`);
+  if (food.kind && food.of) catalogErrors.push(`"${key}" is both a kind of ${food.kind} and a form or part of ${food.of}; keep one`);
+  if (food.of && !food.form === !food.part) catalogErrors.push(`"${key}" is of "${food.of}", so it needs either a form or a part`);
+  if (food.of && food.form && !FOODS[food.of]?.form && !FOODS[food.of]?.choose) catalogErrors.push(`"${food.of}" comes in other forms, so it needs a form of its own, or choose`);
   for (const name of new Set(names(food))) {
     if (byName.has(name)) catalogErrors.push(`"${name}" names both "${byName.get(name)}" and "${key}"`);
     byName.set(name, key);
@@ -58,6 +69,6 @@ export function foodsIn(line: string): string[] {
 /** The food's key followed by every broader food above it. */
 export function lineage(key: string): string[] {
   const keys: string[] = [];
-  for (let k: string | undefined = key; k && FOODS[k] && !keys.includes(k); k = FOODS[k]!.kind) keys.push(k);
+  for (let k: string | undefined = key; k && FOODS[k] && !keys.includes(k); k = FOODS[k]!.kind ?? FOODS[k]!.of) keys.push(k);
   return keys;
 }

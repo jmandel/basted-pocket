@@ -123,7 +123,14 @@ Record it whenever you had to bend something: an amount left in a sentence, a no
 
 ## Foods
 
-`config/foods.json` says what each food is, apart from how a recipe words it. `kind` ties varieties together: kosher salt and fine salt are kinds of salt. `aka` holds other names, and `aisle`, `contains` (allergens) and `staple` serve shopping. Parts get their own entry with a `kind`: lemon juice is a kind of lemon, egg yolk a kind of egg. Avoid a name that means two things: "coriander" is a leaf in Britain and a seed in America.
+`config/foods.json` says what each food is, apart from how a recipe words it. Every entry is one thing you could put in a basket.
+
+- **`kind`** is for varieties that could often stand in for each other: kosher salt is a kind of salt, basmati a kind of rice.
+- **`of`** is for the same food in another state, with **`form`** ("dried", "canned", "frozen", "ground") or **`part`** ("zest", "juice", "yolk"): dried thyme is `of` thyme, `form` dried. These cannot stand in for each other, and weigh and cost differently.
+- The plain food says what its plain name means: thyme has `form` "fresh". When the plain name could mean several things, it has **`choose`** instead, listing them: chickpeas are dried or canned, coriander is a leaf or a seed. Searching still finds it, but a recipe has to use one of the choices.
+- **`aka`** holds other names, never one that means two things. **`aisle`**, **`contains`** (allergens) and **`staple`** serve shopping.
+
+In a recipe, decide which form the source means from its words and how it is used: "coriander, leaves picked" is cilantro, and "1 tablespoon coriander" among the spices is ground. If nothing settles it, keep the plain name and record a misfit that quotes it. Never pick one quietly.
 
 Two reference tables in the same file turn amounts into weights:
 

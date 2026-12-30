@@ -15,7 +15,7 @@ import {
 } from './new/data.ts';
 import { catalogErrors, findFood, FOODS, foodsIn, lineage } from './new/foods.ts';
 import { findUnit, readAll, readAmount, readNumber } from './new/amount.ts';
-import { CUP, grams } from './new/weights.ts';
+import { CUP, grams, unclearForms } from './new/weights.ts';
 import { plainSentence, sentence } from './new/lines.ts';
 import { parseLinksMarkdown } from './parseLinks.ts';
 
@@ -225,6 +225,11 @@ function check(overlay: Overlay, id: string): Result {
           amountsOf(b, where);
           if (!b.item) errors.push(`${where} has an ingredient without an item`);
           else if (!findFood(b.item)) unknown.add(b.item);
+          const choices = FOODS[findFood(b.item ?? '') ?? '']?.choose;
+          // If the source really does not say, a misfit that quotes the name lets it stand.
+          if (choices && !overlay.misfits?.some(m => m.source.toLowerCase().includes(b.item.toLowerCase()))) errors.push(`${where}: "${b.item}" could be ${choices.map(c => FOODS[c]!.name).join(' or ')}; use the one the source means`);
+          const forms = unclearForms(b);
+          if (forms.length) errors.push(`${where}: a cup of ${b.item} depends on how it is cut or packed; say which in the note: ${forms.join(', ')}`);
           if (/^\d/.test(b.item ?? '')) errors.push(`${where}: put the amount of "${b.item}" in qty`);
         }
       }

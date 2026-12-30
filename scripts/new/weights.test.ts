@@ -1,6 +1,6 @@
 import { expect, test } from 'bun:test';
 import { FOODS } from './foods.ts';
-import { grams } from './weights.ts';
+import { grams, unclearForms } from './weights.ts';
 
 const table = { name: 'testfood', aisle: 'none', density: { chopped: 0.5, sliced: 0.25 }, weights: { medium: 110, large: 150, clove: 3 } };
 
@@ -23,5 +23,8 @@ test('grams', () => {
   expect(o('2 (15-ounce) cans')).toEqual([851, 851, 'recipe']);
   expect(o('1 cup + 1 large')).toEqual([268, 268, 'table']);
   expect(o('1 sprig')).toBeUndefined();
+  expect(unclearForms({ qty: '1 cup', item: 'onion' })).toEqual(['chopped', 'sliced']);
+  expect(unclearForms({ qty: '1 cup', item: 'onion', note: 'finely chopped' })).toEqual([]);
+  expect(unclearForms({ qty: '2 large', item: 'onion' })).toEqual([]);
   Object.assign(FOODS, { onion });
 });
