@@ -225,11 +225,15 @@ export function sourceSentences(id: string, scraped: Recipe[]): Map<string, stri
   // Tips, questions and storage advice around a recipe card: "page.12" is the twelfth paragraph saved from the page.
   const saved = loadScraped(id);
   const page = scraped.length && saved?.main_html_content ? readableText(saved.main_html_content).filter(t => t.length > 20).slice(0, 250) : [];
+  // The scraper kept only the first 50,000 characters of a page. When the page has been read again, "live.N" is what it has beyond that.
+  const had = page.join('\n').toLowerCase();
+  const again = scraped.length ? [...new Set((loadLive(id)?.text ?? '').split('\n').map(t => t.trim()))].filter(t => t.length > 40 && !had.includes(t.toLowerCase())).slice(0, 250) : [];
+  const beyond = again.map((t, k) => [`live.${k + 1}`, t] as const);
   return new Map([...steps, ...[...first].map(([n, s]) => [n.replace(/^1\./, 'intro.'), s] as const), ...page.flatMap((t, k) => {
     // A whole paragraph, or one sentence of it: "page.12" and "page.12.2".
     const parts = [...sentences([{ name: '', steps: [{ instruction: t }] }]).values()];
     return [[`page.${k + 1}`, t] as const, ...(parts.length > 1 ? parts.map((p, m) => [`page.${k + 1}.${m + 1}`, p] as const) : [])];
-  })]);
+  }), ...beyond]);
 }
 
 export const hashRecipes = (recipes: Recipe[]) =>

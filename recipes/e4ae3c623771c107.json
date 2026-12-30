@@ -1,0 +1,420 @@
+{
+  "id": "e4ae3c623771c107",
+  "sourceHash": "d3cc0f489bb4",
+  "corrections": [
+    "Lumpia: the page lists black pepper with the salt for the sauce, but no step uses it.",
+    "Custard: the page says to bring a custard made the day before to room temperature before serving, but its last step says to serve cold. Both are given as written."
+  ],
+  "misfits": [
+    {
+      "source": "1 large butternut squash about 1.2kg … about 900g net",
+      "problem": "One weight is what to buy and the other is what is left after peeling. \"also\" cannot say which is which.",
+      "did": "Put both in \"also\", and explained them in the note."
+    },
+    {
+      "source": "12 shell-on, head-on raw tiger prawns peeled and deveined, shells and heads reserved … Put the prawn shells (not the heads) and sunflower oil in a medium saucepan",
+      "problem": "The shells and heads are used long before the prawns, but the page never makes the peeling a step.",
+      "did": "Added a first step for peeling them, which names the ingredient line."
+    },
+    {
+      "source": "5 cardamom pods bashed in a mortar, empty pods reserved and seeds ground to get ¼ tsp",
+      "problem": "The quarter teaspoon is only the ground seeds, not the pods said another way.",
+      "did": "Put it in \"also\" and explained it in the note."
+    },
+    {
+      "source": "2 limes 1 juiced, to get 1½ tsp, the other cut into 4 wedges",
+      "problem": "What to buy is 2 limes, but one of them is listed as its juice, and nothing adds the two together.",
+      "did": "Listed the juice, with \"from 1 lime\" in the note, and the other lime in its own row."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Ginataang kalabasa with ginger and shrimp oil",
+      "yield": "Serves 4",
+      "totalMinutes": 85,
+      "equipment": [
+        {"item": "large baking sheet", "qty": "1", "grows": true},
+        {"item": "large sauté pan with a lid", "qty": "1", "grows": true},
+        {"item": "sieve"}
+      ],
+      "steps": [
+        {
+          "id": "peel-shrimp",
+          "part": "Squash and shrimp",
+          "title": "Peel the shrimp",
+          "instruction": "Peel and devein the shrimp, keeping the shells and the heads.",
+          "ingredients": [{"qty": "12", "item": "shrimp", "note": "raw tiger shrimp, with shells and heads on"}],
+          "makes": ["peeled shrimp", "shrimp shells", "shrimp heads"],
+          "source": ["page.9"]
+        },
+        {
+          "id": "heat-oven",
+          "part": "Squash and shrimp",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 475°F (240°C).",
+          "source": ["1.1"]
+        },
+        {
+          "id": "roast-squash",
+          "part": "Squash and shrimp",
+          "title": "Roast the squash and shallots",
+          "instruction": "Put the squash, shallots, oil, salt and pepper on a large baking sheet and toss to coat. Roast for 10 minutes. Remove the shallots, which will have softened but not darkened, and set them aside. Return the sheet to the oven and roast the squash for 10 minutes more, until soft and lightly colored at the edges.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"qty": "1 large", "also": ["about 1.2 kg", "about 900 g"], "item": "butternut squash", "note": "halved, seeds removed, peeled and cut into 3 1/2 cm cubes; the first weight is the whole squash, the second is what is left"},
+            {"qty": "4", "also": "about 200 g", "item": "shallots", "note": "peeled and cut into quarters"},
+            {"qty": "1 tablespoon", "item": "olive oil"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "roast squash and shallots",
+          "source": ["1.2", "2.1"]
+        },
+        {
+          "id": "make-shrimp-oil",
+          "part": "Ginger and shrimp oil",
+          "during": "roast-squash",
+          "title": "Make the shrimp oil",
+          "instruction": "Put the shrimp shells, but not the heads, in a medium saucepan with the sunflower oil. Set over medium-low heat and simmer, stirring occasionally, for 15 minutes, until the shells are pink and the oil is fragrant. Pass through a sieve set over a small bowl, then discard the spent shells.",
+          "minutes": {"active": 15},
+          "ingredients": [{"from": "shrimp shells"}, {"qty": "120 ml", "item": "sunflower oil"}],
+          "makes": "shrimp oil",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "flavor-oil",
+          "part": "Ginger and shrimp oil",
+          "title": "Flavor the oil with the ginger",
+          "instruction": "Set aside {2 tablespoons} of the shrimp oil for the stew. Pour the rest back into the saucepan and stir in the ginger, Aleppo pepper and salt. Bring to a simmer over low heat and cook gently for 15 minutes, then set aside.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"from": "shrimp oil", "note": "all but the spoonfuls set aside for the stew"},
+            {"qty": "20 g", "item": "fresh ginger", "note": "peeled and finely grated"},
+            {"qty": "2 teaspoons", "item": "Aleppo pepper"},
+            {"qty": "1/4 teaspoon", "item": "salt"}
+          ],
+          "makes": "ginger and shrimp oil",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "make-stock",
+          "part": "Shrimp stock",
+          "during": "flavor-oil",
+          "title": "Make the shrimp stock",
+          "instruction": "Put a large sauté pan that has a lid over medium-high heat. Once it is hot, add the olive oil and shrimp heads and fry for 5 minutes, until pink and fragrant. Add the water, cover and simmer for 10 minutes. Strain into a large bowl, using the back of a spoon to squeeze as much liquid from the heads as possible, then discard the heads.",
+          "minutes": {"active": 5, "wait": 10},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"from": "shrimp heads"},
+            {"qty": "500 ml", "item": "water"}
+          ],
+          "makes": "shrimp stock",
+          "source": ["5.1", "5.2", "5.3", "6.1", "6.2"]
+        },
+        {
+          "id": "simmer-stew",
+          "part": "Stew",
+          "title": "Simmer the stew",
+          "instruction": "Wipe the sauté pan dry and set it over medium-high heat. Add the plain shrimp oil you set aside and the garlic and cook, stirring frequently, for 1 minute, until fragrant and starting to color. Pour in the shrimp stock and coconut milk and add the roast shallots and squash. Cover and cook for 5 minutes. Stir in the green beans, lower the heat to medium, put the lid back on and cook for 15 minutes, until the beans are tender.",
+          "minutes": {"active": 1, "wait": 20},
+          "ingredients": [
+            {"from": "shrimp oil", "qty": "2 tablespoons"},
+            {"qty": "5 cloves", "item": "garlic", "note": "peeled and finely sliced"},
+            {"from": "shrimp stock"},
+            {"qty": "200 ml", "item": "coconut milk"},
+            {"from": "roast squash and shallots"},
+            {"qty": "200 g", "item": "green beans", "note": "trimmed and cut in half"}
+          ],
+          "makes": "squash stew",
+          "source": ["7.1", "7.2", "7.3", "8.1"]
+        },
+        {
+          "id": "cook-shrimp",
+          "part": "Stew",
+          "title": "Cook the shrimp in the stew",
+          "instruction": "Stir in the shrimp, cover again and cook until the shrimp are cooked and pink, 2 or 3 minutes more. Off the heat, stir in the fish sauce, lime juice and cilantro.",
+          "minutes": {"wait": 2},
+          "ingredients": [
+            {"from": "squash stew"},
+            {"from": "peeled shrimp"},
+            {"qty": "1 1/2 teaspoons", "item": "fish sauce"},
+            {"qty": "1 1/2 teaspoons", "item": "lime juice", "note": "from {1} lime"},
+            {"qty": "20 g", "item": "cilantro", "note": "leaves and soft stems"}
+          ],
+          "makes": "finished stew",
+          "source": ["9.1", "9.2"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve",
+          "instruction": "Drizzle the coconut milk over the stew and spoon over half of the ginger and shrimp oil. Serve the rest of the oil and the lime wedges alongside.",
+          "ingredients": [
+            {"from": "finished stew"},
+            {"qty": "2 tablespoons", "item": "coconut milk"},
+            {"from": "ginger and shrimp oil", "note": "half over the stew, the rest alongside"},
+            {"qty": "1", "item": "lime", "note": "cut into {4} wedges"}
+          ],
+          "source": ["10.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Ginataang", "text": "In the Philippines, ginataang refers to any dish cooked in coconut milk or cream. This stew-type dish is usually served with a generous helping of bagoong, a condiment made with fermented fish or shrimp.", "source": ["intro.1", "intro.2"]},
+        {"title": "All of the shrimp", "text": "To get as much flavor from the shrimp as possible, the flesh goes in the stew, the heads in the stock and the shells in the oil to pour on top.", "source": ["page.5.3"]},
+        {"title": "Serving", "text": "Serve with rice.", "source": ["page.5.4"]}
+      ]
+    },
+    {
+      "name": "Pork and fennel lumpia with fennel sweet chile sauce",
+      "yield": "Makes 28",
+      "totalMinutes": 95,
+      "equipment": [
+        {"item": "pastry brush"},
+        {"item": "large sauté pan", "qty": "1", "grows": true}
+      ],
+      "before": [
+        {"title": "Make ahead", "text": "You can fill the rolls the day before, if you like. Keep them in the fridge, spread out on a tray and well wrapped, ready to be fried. They also freeze well for up to a month.", "source": ["page.22.4"]}
+      ],
+      "steps": [
+        {
+          "id": "simmer-sauce",
+          "part": "Fennel sweet chile sauce",
+          "title": "Simmer the chile sauce",
+          "instruction": "Put everything for the sauce in a small saucepan. Set over medium-high heat and cook, stirring occasionally, for 20 minutes, until the chiles have softened and the liquid has reduced by three-quarters.",
+          "minutes": {"active": 20},
+          "ingredients": [
+            {"qty": "6", "also": "about 60 g", "item": "red chiles", "note": "finely chopped, seeds and all"},
+            {"qty": "150 ml", "item": "apple cider vinegar"},
+            {"qty": "100 g", "item": "superfine sugar"},
+            {"qty": "1 1/2 teaspoons", "item": "fish sauce"},
+            {"qty": "3 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "1/2 teaspoon", "item": "fennel seeds", "note": "toasted and lightly crushed in a mortar"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"qty": "150 ml", "item": "water"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page also lists black pepper with the salt, but never says when to use it."}
+          ],
+          "makes": "reduced chile sauce",
+          "source": ["11.1", "11.2"]
+        },
+        {
+          "id": "thicken-sauce",
+          "part": "Fennel sweet chile sauce",
+          "title": "Thicken and cool the sauce",
+          "instruction": "In a small bowl, whisk the cornstarch with the cold water to dissolve it. Stir into the pan and cook until the sauce thickens slightly, a minute or two. Take off the heat and leave to cool.",
+          "minutes": {"active": 1, "wait": "until ready"},
+          "ingredients": [
+            {"qty": "1 teaspoon", "item": "cornstarch"},
+            {"qty": "2 teaspoons", "item": "water", "note": "cold"},
+            {"from": "reduced chile sauce"}
+          ],
+          "makes": "sweet chile sauce",
+          "source": ["12.1", "12.2"]
+        },
+        {
+          "id": "cook-pork",
+          "part": "Lumpia",
+          "title": "Cook the pork and vegetables",
+          "instruction": "Heat the oil in a large sauté pan over medium-high heat. Add the ginger and garlic and cook, stirring, until lightly colored and fragrant, a minute or two. Stir in the pork, using the spoon to break it up, and cook for 15 minutes, until lightly golden. Stir in the carrot, fennel and fennel seeds and cook, stirring occasionally, for 10 minutes, until the vegetables have softened.",
+          "minutes": {"active": 26},
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "40 g", "item": "fresh ginger", "note": "peeled and roughly grated"},
+            {"qty": "4 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "500 g", "item": "ground pork"},
+            {"qty": "1 large", "also": "about 200 g", "item": "carrot", "note": "peeled and roughly grated"},
+            {"qty": "1 large bulb", "also": "about 300 g", "item": "fennel", "note": "trimmed, halved, cored and cut into 1/2 cm-thick slices"},
+            {"qty": "1 1/2 teaspoons", "item": "fennel seeds", "note": "toasted and lightly crushed in a mortar"}
+          ],
+          "makes": "pork and vegetables",
+          "source": ["13.1", "13.2", "14.1", "14.2"]
+        },
+        {
+          "id": "finish-filling",
+          "part": "Lumpia",
+          "title": "Finish and cool the filling",
+          "instruction": "In a small bowl, mix the soy sauce, oyster sauce and cornstarch with the water. Stir this into the pork and vegetables and cook for 2 minutes, until glossy. Stir in the cilantro and scallions and leave to cool. You should have about {830 g} of filling.",
+          "minutes": {"active": 2, "wait": "until ready"},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "soy sauce"},
+            {"qty": "1 tablespoon", "item": "oyster sauce"},
+            {"qty": "2 teaspoons", "item": "cornstarch"},
+            {"qty": "1 tablespoon", "item": "water"},
+            {"from": "pork and vegetables"},
+            {"qty": "50 g", "item": "cilantro", "note": "finely chopped, stems and all"},
+            {"qty": "5", "also": "about 50 g", "item": "scallions", "note": "trimmed and finely sliced"}
+          ],
+          "makes": "lumpia filling",
+          "source": ["15.1", "15.2", "15.3"]
+        },
+        {
+          "id": "roll-lumpia",
+          "part": "Lumpia",
+          "title": "Fill and roll {28} lumpia",
+          "instruction": "Have ready a small bowl of water. Put two spring roll wrappers on top of each other on a work surface, with one pointed end facing you, so that they look a bit like a diamond. Use a pastry brush to lightly wet the edges of the top wrapper with water. Spoon {=30 g} of the filling, or about {=1 3/4 tablespoons}, into the middle. Fold the right and left pointed ends into the middle; they shouldn’t meet. Roll the pointed end nearest you up over the folded-in ends, to cover the filling. Tightly tuck and roll up the wrappers to encase the filling.",
+          "ingredients": [
+            {"item": "water", "note": "a small bowl, for sealing the wrappers"},
+            {"qty": "56", "item": "spring roll wrappers", "note": "wheat-based, 12 cm x 12 cm, defrosted"},
+            {"from": "lumpia filling"}
+          ],
+          "asides": [
+            {"kind": "repeat", "text": "Cover each finished roll with a damp kitchen towel and repeat with the remaining wrappers and filling, to make {28} lumpia in total."},
+            {"kind": "know", "text": "The wrappers come in all sorts of sizes. If need be, trim them to a rough 12 cm x 12 cm square."}
+          ],
+          "makes": "uncooked lumpia",
+          "source": ["16.1", "16.2", "17.1", "18.1", "19.1", "page.22.3"]
+        },
+        {
+          "id": "fry-lumpia",
+          "part": "Lumpia",
+          "title": "Fry the lumpia and serve",
+          "instruction": "Line a tray with paper towels. Put the oil in a sauté pan over medium-high heat. Once it is hot, fry the lumpia {=4 or 5} at a time until golden and crisp, 3 to 5 minutes per batch. Use a slotted spoon to transfer them to the lined tray, and repeat with the rest. Serve hot, with the sweet chile sauce in a bowl for dipping.",
+          "minutes": {"active": 3, "per": "batch"},
+          "ingredients": [
+            {"qty": "1 liter", "item": "sunflower oil", "note": "for frying", "fixed": true},
+            {"from": "uncooked lumpia"},
+            {"from": "sweet chile sauce"}
+          ],
+          "source": ["20.1", "20.2", "21.1", "21.2"]
+        }
+      ],
+      "notes": [
+        {"title": "Lumpia", "text": "Lumpia is a skinny version of the spring roll, usually filled with ground pork and vegetables, or with a sweet stuffing made with bananas. The fennel here is a twist on the Filipino classic.", "source": ["page.22.1", "page.22.2"]},
+        {"title": "Wrappers", "text": "You can find spring roll wrappers in the frozen food aisle of most supermarkets. Use the wheat-based ones here, not the rice paper wrappers.", "source": ["page.22.3"]}
+      ]
+    },
+    {
+      "name": "Custard with pandan tapioca and cardamom syrup",
+      "yield": "Serves 4",
+      "totalMinutes": 115,
+      "equipment": [
+        {"item": "small shallow bowls or ramekins", "qty": "4", "grows": true, "note": "each holding about 170 ml"},
+        {"item": "sieve"}
+      ],
+      "before": [
+        {"title": "Get ahead", "text": "You can make the custard and syrup the day before. Make sure to bring the custard to room temperature before serving.", "source": ["page.45.2"]}
+      ],
+      "steps": [
+        {
+          "id": "soak-gelatin",
+          "part": "Custard",
+          "title": "Soak the gelatin",
+          "instruction": "Put the gelatin in a small bowl and add cold water to cover. Leave to soak until softened, 10 to 15 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "4 leaves", "item": "leaf gelatin"},
+            {"item": "water", "note": "cold, to cover the gelatin"}
+          ],
+          "makes": "softened gelatin",
+          "source": ["22.1", "22.2"]
+        },
+        {
+          "id": "cook-custard",
+          "part": "Custard",
+          "during": "soak-gelatin",
+          "title": "Cook the custard",
+          "instruction": "In a large, heatproof bowl, whisk the egg yolks and sugar until completely smooth and slightly pale, about 2 minutes. Pour the milk, cream and vanilla into a small saucepan over medium-high heat and cook for 5 minutes, until simmering gently. Take off the heat, then slowly pour a quarter of the warm milk mixture into the egg yolks, whisking continuously so that they don’t curdle. Pour this back into the pan with the rest of the milk mixture and return it to medium-low heat. Cook gently, stirring continuously with a spatula, for 5 minutes, until slightly thickened. Take off the heat.",
+          "minutes": {"active": 12},
+          "ingredients": [
+            {"qty": "4", "item": "egg yolks"},
+            {"qty": "100 g", "item": "superfine sugar"},
+            {"qty": "450 ml", "item": "whole milk"},
+            {"qty": "200 ml", "item": "heavy cream"},
+            {"or": [
+              {"qty": "2 teaspoons", "item": "vanilla bean paste"},
+              {"qty": "2 teaspoons", "item": "vanilla extract"}
+            ]}
+          ],
+          "makes": "warm custard",
+          "source": ["23.1", "24.1", "25.1", "26.1", "26.2"]
+        },
+        {
+          "id": "add-gelatin",
+          "part": "Custard",
+          "title": "Stir in the gelatin and strain",
+          "instruction": "Lift the softened gelatin from its soaking water and squeeze out any excess water. Stir the gelatin into the warm custard until it dissolves, then strain through a sieve set over a pitcher.",
+          "ingredients": [{"from": "softened gelatin"}, {"from": "warm custard"}],
+          "makes": "strained custard",
+          "source": ["27.1", "27.2"]
+        },
+        {
+          "id": "chill-custard",
+          "part": "Custard",
+          "title": "Cool the custard, then chill for at least 1 hour",
+          "instruction": "Divide the custard between {4} small shallow bowls or ramekins, each holding about {=170 ml}. Cover tightly, ideally with reusable wrap, to prevent a skin from forming, and set aside to cool. Once cool, put in the fridge to set for at least 1 hour, or overnight.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [{"from": "strained custard"}],
+          "makes": "set custards",
+          "source": ["28.1", "28.2"]
+        },
+        {
+          "id": "make-syrup",
+          "part": "Cardamom syrup",
+          "during": "chill-custard",
+          "title": "Make the syrup",
+          "instruction": "Put the sugar, salt, cardamom pods and ground seeds in a small saucepan with the water. Bring to a boil and cook vigorously until thickened to the consistency of a thin syrup, 7 or 8 minutes. Set aside; it will thicken more as it sits. Once it is cool, pick out and discard the cardamom pods.",
+          "minutes": {"active": 7, "wait": "until ready"},
+          "ingredients": [
+            {"qty": "115 g", "item": "dark muscovado sugar"},
+            {"qty": "3/8 teaspoon", "item": "salt"},
+            {"qty": "5", "also": "1/4 teaspoon", "item": "green cardamom pods", "note": "bashed in a mortar, empty pods kept, seeds ground; the teaspoon amount is the ground seeds"},
+            {"qty": "200 ml", "item": "water"}
+          ],
+          "makes": "cardamom syrup",
+          "source": ["29.1", "29.2"]
+        },
+        {
+          "id": "boil-tapioca",
+          "part": "Pandan tapioca",
+          "during": "chill-custard",
+          "title": "Boil and rinse the tapioca",
+          "instruction": "Bring the water to a boil in a saucepan, then add the tapioca and boil for 17 minutes, until the pearls are translucent. Strain, then rinse the tapioca under cold running water until all the starch is washed away and the pearls are no longer sticky.",
+          "minutes": {"wait": 17},
+          "ingredients": [
+            {"qty": "500 ml", "item": "water"},
+            {"qty": "50 g", "item": "tapioca pearls"}
+          ],
+          "makes": "rinsed tapioca",
+          "source": ["30.1", "31.1"]
+        },
+        {
+          "id": "flavor-tapioca",
+          "part": "Pandan tapioca",
+          "during": "chill-custard",
+          "title": "Cook the tapioca with the pandan",
+          "instruction": "Return the tapioca to the saucepan and add the pandan leaves and fresh water. Put over medium-high heat and cook for 10 minutes, until most of the water has been absorbed. Lift out and discard the pandan. Set the tapioca aside to cool for 15 minutes, then stir in the lime juice.",
+          "minutes": {"wait": 25},
+          "ingredients": [
+            {"from": "rinsed tapioca"},
+            {"qty": "2", "item": "pandan leaves", "note": "tied in a small knot"},
+            {"qty": "250 ml", "item": "water", "note": "fresh"},
+            {"qty": "2 teaspoons", "item": "lime juice"}
+          ],
+          "makes": "pandan tapioca",
+          "source": ["32.1", "32.2"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Top the custards and serve cold",
+          "instruction": "Divide the tapioca and syrup between the {4} bowls of custard and sprinkle over the almonds. Serve cold.",
+          "ingredients": [
+            {"from": "set custards"},
+            {"from": "pandan tapioca"},
+            {"from": "cardamom syrup"},
+            {"qty": "20 g", "item": "sliced almonds", "note": "well toasted"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page says here to serve this cold, but elsewhere to bring a custard made the day before to room temperature first."}
+          ],
+          "source": ["33.1", "page.45.2"]
+        }
+      ],
+      "notes": [
+        {"title": "What it is", "text": "This is a twist on taho, a Filipino dessert made with silken tofu and tapioca pearls. Here the tapioca is combined with a set custard and a dark muscovado syrup reminiscent of leche flan, another Filipino favorite.", "source": ["page.45.1"]},
+        {"title": "Pandan leaves", "text": "You can buy pandan leaves at specialist Asian food stores.", "source": ["page.50"]}
+      ]
+    }
+  ]
+}

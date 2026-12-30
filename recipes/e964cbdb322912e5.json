@@ -142,6 +142,9 @@
                 {"qty": "2 cups", "also": ["about 11 ounces", "310 g"], "item": "short-grain rice", "note": "plain white rice, cooked"}
               ]}
             },
+            {"step": "boil-yogurt", "makes": "simmered rice"},
+            {"step": "simmer-yogurt", "item": "boiling yogurt", "remove": true},
+            {"step": "simmer-yogurt", "add": {"from": "simmered rice"}},
             {"step": "simmer-yogurt", "replace": ["Simmer and season the yogurt", "Add the yogurt and season"]},
             {
               "step": "simmer-yogurt",

@@ -1,0 +1,358 @@
+{
+  "id": "a0d51c4552967336",
+  "sourceHash": "9ab23e347353",
+  "corrections": [
+    "The saved recipe data for the chickpeas gives 1 lemon and 1 tablespoon parsley. The page gives 1 to 2 of each, which is used here."
+  ],
+  "misfits": [
+    {
+      "source": "1 jalapeño chilli, cut in half lengthways (or 2 if you like heat)",
+      "problem": "A second amount for people who want more heat. \"also\" is for the same amount said another way.",
+      "did": "Put {2} in the note."
+    },
+    {
+      "source": "If you can’t find paccheri, use tortiglioni or rigatoni instead.",
+      "problem": "This is a fallback, but \"or\" makes every option equal.",
+      "did": "Used \"or\", with a note on the two that stand in."
+    },
+    {
+      "source": "Omit the jalapeño and substitute paprika for the chipotle to make this more child friendly",
+      "problem": "An alternative by the author that changes two ingredients together. Only reader findings can carry a change.",
+      "did": "Put it in \"before\"."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Spicy Chicken and Split-Pea Tray Bake",
+      "yield": "Serves 4",
+      "totalMinutes": 120,
+      "equipment": [{"item": "30 cm x 35 cm baking dish", "qty": "1", "grows": true}, {"item": "foil"}],
+      "before": [
+        {"title": "For children", "text": "To make this more child-friendly, leave out the jalapeño and use paprika in place of the chipotle.", "source": ["intro.2"]}
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 425°F (220°C).",
+          "source": ["1.1"]
+        },
+        {
+          "id": "coat-chicken",
+          "title": "Coat the chicken",
+          "instruction": "Put everything in a large bowl and toss with your hands until the chicken is well coated.",
+          "ingredients": [
+            {"qty": "4", "also": "1.1 kg", "item": "chicken legs", "note": "skin on"},
+            {"qty": "1", "item": "orange", "note": "quartered"},
+            {"qty": "1", "item": "jalapeño", "note": "cut in half lengthwise; use {2} if you like heat"},
+            {"qty": "1 head", "item": "garlic", "note": "cut in half across the middle"},
+            {"qty": "4", "item": "shallots", "note": "long banana shallots, peeled and quartered lengthwise"},
+            {"qty": "1 teaspoon", "item": "chipotle flakes"},
+            {"qty": "2 teaspoons", "item": "coriander seeds"},
+            {"qty": "2 teaspoons", "item": "cumin seeds"},
+            {"qty": "50 ml", "item": "olive oil"},
+            {"qty": "20 ml", "item": "maple syrup"},
+            {"qty": "1 1/2 teaspoons", "item": "salt"}
+          ],
+          "makes": "chicken in its marinade",
+          "source": ["2.1", "page.29", "page.30"]
+        },
+        {
+          "id": "mix-peas",
+          "title": "Mix the split peas and stock",
+          "instruction": "In a separate bowl, combine the stock, water, split peas and salt.",
+          "ingredients": [
+            {"qty": "500 ml", "item": "chicken stock"},
+            {"qty": "150 ml", "item": "water"},
+            {"qty": "200 g", "item": "green split peas", "note": "dried, rinsed"},
+            {"qty": "1/2 teaspoon", "item": "salt"}
+          ],
+          "makes": "split peas in stock",
+          "source": ["3.1"]
+        },
+        {
+          "id": "bake-covered",
+          "title": "Bake, covered, for 1 hour",
+          "instruction": "Pour the split peas and stock into a 30 cm x 35 cm baking dish. Top with the chicken and its marinade, arranging the legs skin side up and spaced apart. Cover the dish tightly with foil and bake for 1 hour.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "split peas in stock"}, {"from": "chicken in its marinade"}],
+          "makes": "tender chicken and peas",
+          "source": ["4.1", "5.1"]
+        },
+        {
+          "id": "crisp-skin",
+          "title": "Bake uncovered to crisp the skin",
+          "instruction": "Remove the foil. Brush the chicken with the oil and maple syrup and sprinkle the salt over. Return the dish to the oven, uncovered, for 20 minutes, or until the skin is golden brown and crisp and the peas are cooked through but still have a little bite.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"from": "tender chicken and peas"},
+            {"qty": "10 ml", "item": "olive oil"},
+            {"qty": "10 ml", "item": "maple syrup"},
+            {"qty": "1/8 teaspoon", "item": "salt"}
+          ],
+          "makes": "crisp chicken and peas",
+          "source": ["5.1", "6.1"]
+        },
+        {
+          "id": "finish-chicken",
+          "title": "Add the garlic and lime, and serve",
+          "instruction": "When the garlic is cool enough to handle, squeeze the cloves out of their papery skins and stir them into the peas. Pour the lime juice evenly over the top, finish with a scattering of cilantro and serve hot.",
+          "ingredients": [
+            {"from": "crisp chicken and peas"},
+            {"qty": "1 tablespoon", "item": "lime juice"},
+            {"qty": "1 to 2 tablespoons", "item": "cilantro", "note": "leaves, roughly chopped"}
+          ],
+          "source": ["7.1", "8.1", "page.36"]
+        }
+      ]
+    },
+    {
+      "name": "One-Tray Pork and Mushroom Pasta",
+      "yield": "Serves 6",
+      "totalMinutes": 135,
+      "equipment": [
+        {"item": "large roasting tray, about 32 cm x 26 cm", "qty": "1", "grows": true},
+        {"item": "food processor"}
+      ],
+      "before": [
+        {"title": "Dry pasta", "text": "There’s no mistake here: the dry pasta really does go into the sauce uncooked. Just be sure to stir it in well, so it cooks evenly.", "source": ["page.42.1"]}
+      ],
+      "steps": [
+        {
+          "id": "heat-oven-stock",
+          "part": "Pasta",
+          "title": "Heat the oven and steep the porcini",
+          "instruction": "Heat the oven to 465°F (240°C). Put the stock and porcini in a saucepan and bring to a boil. Turn off the heat and leave to cool slightly.",
+          "ingredients": [{"qty": "1 liter", "item": "chicken stock"}, {"qty": "30 g", "item": "dried porcini"}],
+          "makes": "stock with porcini",
+          "source": ["9.1", "9.2"]
+        },
+        {
+          "id": "mix-meat",
+          "part": "Pasta",
+          "title": "Mix the meat in the tray",
+          "instruction": "In a large roasting tray, about 32 cm x 26 cm, mix the pork, sausage meat, Worcestershire sauce, tomato paste, chile flakes, fennel seeds, sage, oil, Parmesan, salt and plenty of pepper. Blitz the celery, onion and garlic in a food processor until finely chopped, then tip them into the tray and mix together.",
+          "ingredients": [
+            {"qty": "750 g", "item": "ground pork"},
+            {"qty": "350 g", "also": "about 5", "item": "Cumberland sausages", "note": "casings discarded"},
+            {"qty": "2 tablespoons", "item": "Worcestershire sauce"},
+            {"qty": "3 tablespoons", "item": "tomato paste"},
+            {"qty": "1/3 teaspoon", "item": "chile flakes"},
+            {"qty": "1 tablespoon", "item": "fennel seeds", "note": "roughly crushed"},
+            {"qty": "15 g", "item": "fresh sage", "note": "leaves, roughly chopped"},
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "30 g", "item": "Parmesan", "note": "finely grated"},
+            {"qty": "1 3/4 teaspoons", "item": "salt"},
+            {"item": "black pepper", "note": "plenty"},
+            {"qty": "3 stalks", "also": "180 g", "item": "celery", "note": "roughly chopped"},
+            {"qty": "1", "item": "onion", "note": "peeled and roughly chopped"},
+            {"qty": "4 cloves", "item": "garlic", "note": "peeled and roughly chopped"}
+          ],
+          "makes": "seasoned meat",
+          "source": ["10.1", "10.2"]
+        },
+        {
+          "id": "bake-meat",
+          "part": "Pasta",
+          "title": "Bake the meat",
+          "instruction": "Bake on the middle shelf of the oven until golden brown and sizzling, 30 minutes. Turn the oven down to 390°F (200°C).",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "seasoned meat"}],
+          "makes": "baked meat",
+          "source": ["10.3"]
+        },
+        {
+          "id": "add-pasta",
+          "part": "Pasta",
+          "title": "Stir in the mushrooms, stock and dry pasta",
+          "instruction": "Break the meat apart with a fork; you don’t want any big clumps. Stir in the oyster mushrooms, the stock and porcini, the cream, pasta and oil. Stir the pasta into the sauce, pushing as much of it under the surface as possible. You might not be able to submerge it all.",
+          "ingredients": [
+            {"from": "baked meat"},
+            {"qty": "500 g", "item": "oyster mushrooms", "note": "left whole or roughly torn into large pieces"},
+            {"from": "stock with porcini"},
+            {"qty": "100 ml", "item": "heavy cream"},
+            {"or": [
+              {"qty": "250 g", "item": "paccheri"},
+              {"qty": "250 g", "item": "tortiglioni", "note": "if you can’t find paccheri"},
+              {"qty": "250 g", "item": "rigatoni", "note": "if you can’t find paccheri"}
+            ]},
+            {"qty": "2 tablespoons", "item": "olive oil"}
+          ],
+          "makes": "unbaked pasta",
+          "source": ["11.1", "11.2", "page.42.3"]
+        },
+        {
+          "id": "bake-pasta",
+          "part": "Pasta",
+          "title": "Bake the pasta",
+          "instruction": "Return the tray to the oven for 45 minutes, stirring the pasta twice in that time. Make sure you stir it all into the sauce, to wet it all over. That will help prevent it from going too brown.",
+          "minutes": {"wait": 45},
+          "ingredients": [{"from": "unbaked pasta"}],
+          "makes": "baked pasta",
+          "source": ["11.3"]
+        },
+        {
+          "id": "make-caper-salsa",
+          "part": "Caper salsa",
+          "during": "bake-pasta",
+          "title": "Make the caper salsa",
+          "instruction": "Combine all the ingredients for the salsa in a small bowl.",
+          "ingredients": [
+            {"qty": "35 g", "item": "capers", "note": "roughly chopped"},
+            {"qty": "15 g", "item": "fresh parsley", "note": "finely chopped"},
+            {"qty": "1 1/2 teaspoons", "item": "lemon zest", "note": "finely grated, from 1 lemon"},
+            {"qty": "1 1/2 tablespoons", "item": "lemon juice", "note": "from the same lemon"},
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "caper salsa",
+          "source": ["12.1"]
+        },
+        {
+          "id": "finish-pasta",
+          "part": "To serve",
+          "title": "Finish, cool for 10 minutes and serve",
+          "instruction": "Stir the arugula and grated Parmesan through the pasta. Spoon the salsa over the top and leave to cool for 10 minutes. Serve with a sprinkling of Parmesan shavings.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "baked pasta"},
+            {"qty": "70 g", "item": "arugula"},
+            {"qty": "30 g", "item": "Parmesan", "note": "finely grated"},
+            {"from": "caper salsa"},
+            {"item": "Parmesan", "note": "extra, in shavings, to sprinkle on top"}
+          ],
+          "source": ["13.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Paccheri", "text": "Paccheri are wide pasta tubes, sold in some supermarkets. Failing that, try a good Italian deli.", "source": ["page.42.2"]}
+      ]
+    },
+    {
+      "name": "Braised Chickpeas with Carrots, Dates and Feta",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 655,
+      "equipment": [{"item": "large, heavy-based cast-iron pot with a lid"}, {"item": "food processor"}],
+      "before": [
+        {"title": "Start the night before", "text": "Soaking the chickpeas is necessary to cook them to the right degree, so don’t be tempted to skip it.", "source": ["page.6.2", "page.7"]}
+      ],
+      "steps": [
+        {
+          "id": "soak-chickpeas",
+          "part": "Chickpeas",
+          "title": "Soak the chickpeas overnight",
+          "instruction": "Soak the chickpeas overnight in plenty of cold water with the baking soda.",
+          "ingredients": [
+            {"qty": "300 g", "item": "dried chickpeas"},
+            {"item": "water", "note": "cold, plenty for soaking"},
+            {"qty": "1 teaspoon", "item": "baking soda"}
+          ],
+          "makes": "soaked chickpeas",
+          "source": ["page.7"]
+        },
+        {
+          "id": "heat-oven-drain",
+          "part": "Chickpeas",
+          "title": "Heat the oven and drain the chickpeas",
+          "instruction": "Heat the oven to 350°F (180°C). Drain the soaked chickpeas and set aside.",
+          "ingredients": [{"from": "soaked chickpeas"}],
+          "makes": "drained chickpeas",
+          "source": ["14.1", "14.2"]
+        },
+        {
+          "id": "chop-onion-mix",
+          "part": "Chickpeas",
+          "title": "Chop the onion mixture",
+          "instruction": "Put the onion, garlic, ginger and chile in a food processor. Pulse a few times until very finely chopped but not puréed, scraping down the sides of the bowl as you go. Add the cilantro and pulse a couple of times more, just to mix it through.",
+          "ingredients": [
+            {"qty": "1", "item": "onion", "note": "peeled and roughly chopped"},
+            {"qty": "6 cloves", "item": "garlic", "note": "roughly chopped"},
+            {"qty": "2 cm", "item": "fresh ginger", "note": "in one piece, peeled and roughly chopped"},
+            {"qty": "1 large", "item": "green chile", "note": "roughly chopped, seeds and all"},
+            {"qty": "15 g", "item": "cilantro", "note": "leaves, roughly chopped"}
+          ],
+          "makes": "onion mixture",
+          "source": ["15.1", "15.2"]
+        },
+        {
+          "id": "fry-onion-mix",
+          "part": "Chickpeas",
+          "title": "Fry the onion mixture and spices",
+          "instruction": "Heat the oil over medium-high heat in a large, heavy-based cast-iron pot that has a lid. Add the onion mixture and cook for about 4 minutes, stirring occasionally. Stir in the cumin, cinnamon, dates and tomato paste and cook for 1 minute more, or until fragrant.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"from": "onion mixture"},
+            {"qty": "1 1/2 teaspoons", "item": "ground cumin"},
+            {"qty": "1 1/2 teaspoons", "item": "ground cinnamon"},
+            {"qty": "2", "item": "Medjool dates", "note": "pitted and roughly chopped"},
+            {"qty": "1 tablespoon", "item": "tomato paste"}
+          ],
+          "makes": "spiced base",
+          "source": ["16.1", "16.2"]
+        },
+        {
+          "id": "boil-chickpeas",
+          "part": "Chickpeas",
+          "title": "Add the chickpeas and bring to a boil",
+          "instruction": "Add the drained chickpeas, carrots, bay leaves, baking soda, water and a good grind of pepper. Bring to a boil, skimming off any froth that comes to the surface.",
+          "ingredients": [
+            {"from": "spiced base"},
+            {"from": "drained chickpeas"},
+            {"qty": "4", "also": "450 g", "item": "carrots", "note": "peeled and each cut at an angle into two or three large chunks"},
+            {"qty": "2", "item": "bay leaves", "unclear": true},
+            {"qty": "1/4 teaspoon", "item": "baking soda"},
+            {"qty": "1.2 liters", "item": "water"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "boiling chickpeas",
+          "source": ["16.3"]
+        },
+        {
+          "id": "bake-chickpeas",
+          "part": "Chickpeas",
+          "title": "Bake for 2 hours",
+          "instruction": "Cover the pot, put it in the oven and bake for 2 hours, or until the chickpeas are very soft and the sauce has turned thick and rich.",
+          "minutes": {"wait": 120},
+          "ingredients": [{"from": "boiling chickpeas"}],
+          "makes": "braised chickpeas",
+          "source": ["16.4"]
+        },
+        {
+          "id": "marinate-feta",
+          "part": "Marinated feta",
+          "during": "bake-chickpeas",
+          "title": "Marinate the feta",
+          "instruction": "Put the feta in a small bowl with the caraway, lemon zest, parsley and oil and leave to marinate.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"qty": "120 g", "item": "feta", "note": "roughly crumbled"},
+            {"qty": "1 teaspoon", "item": "caraway seeds", "note": "toasted and roughly crushed"},
+            {"qty": "1 1/2 teaspoons", "item": "lemon zest", "note": "finely grated, from 1 to 2 lemons"},
+            {"qty": "1 to 2 tablespoons", "item": "fresh parsley", "note": "leaves, roughly chopped"},
+            {"qty": "3 tablespoons", "item": "olive oil"}
+          ],
+          "makes": "marinated feta",
+          "source": ["17.1", "page.18", "page.21"]
+        },
+        {
+          "id": "season-chickpeas",
+          "part": "To serve",
+          "title": "Season, cool a little and serve",
+          "instruction": "Stir the lemon juice and salt into the chickpeas and leave to cool for about 10 minutes. Spoon the feta mixture over and serve straight from the pot.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "braised chickpeas"},
+            {"qty": "2 tablespoons", "item": "lemon juice", "note": "from the same lemons"},
+            {"qty": "2 teaspoons", "item": "salt"},
+            {"from": "marinated feta"}
+          ],
+          "source": ["16.5", "18.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Serving", "text": "Serve with rice or flatbreads for a vegetarian main course. Leave out the feta for a vegan version.", "source": ["page.6.1"]}
+      ]
+    }
+  ]
+}

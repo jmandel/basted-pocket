@@ -1,0 +1,400 @@
+{
+  "id": "0953c33b88b2564f",
+  "sourceHash": "cd4e47c79f52",
+  "corrections": [
+    "Pita: the page gives no oven temperature for roasting the tomatoes and pepper. It heats the oven to 425°F (220°C) only later, for the pita.",
+    "Pineapple: the page asks for 1 teaspoon of vanilla bean paste, but its saved recipe data says 1/4 teaspoon. The page’s amount is used.",
+    "Pineapple: the page cuts one of the 2 limes into wedges, but no step uses them. They are listed with the last step so they are not lost.",
+    "Rougaille: the page does not say how to prepare the garlic."
+  ],
+  "misfits": [
+    {
+      "source": "Divide into seven roughly 55-60g pieces … roll five of the balls into 15cm-diameter discs and the other two into larger, 17cm-diameter discs … cut it lengthways into four strips",
+      "problem": "Doubling this makes a second stack of dough, so the counts grow, but halving it would leave three and a half pieces. A mark can only say that a number scales or does not.",
+      "did": "Marked the pieces as scaling, and described one stack."
+    },
+    {
+      "source": "60g unsalted butter, melted … (you’ll use up about two-thirds of the melted butter while stacking the discs) … some of the remaining melted butter",
+      "problem": "One amount is brushed on in two steps, with only \"about two-thirds\" to say how it splits.",
+      "did": "Listed all of it in the first of the two, and made what is left something that step makes."
+    },
+    {
+      "source": "2 limes, 1 juiced, to get 1 tbsp, the other cut into wedges",
+      "problem": "What to buy is 2 limes, but one of them is listed as its juice, and nothing adds the two together.",
+      "did": "Listed the juice, with \"from 1 lime\" in the note, and the other lime in its own row."
+    },
+    {
+      "source": "30g coriander, leaves picked and stalks finely chopped … stir in the coriander leaves",
+      "problem": "One amount covers two parts of the plant that go in at different steps.",
+      "did": "Listed all of it where the stems go in, and made the leaves something that step leaves."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Leek and cheese pita with roasted pepper and tomato dip",
+      "yield": "Serves 4",
+      "totalMinutes": 255,
+      "equipment": [
+        {"item": "stand mixer with a dough hook"},
+        {"item": "small baking sheet", "qty": "1", "grows": true},
+        {"item": "large baking sheet", "qty": "1", "grows": true}
+      ],
+      "before": [
+        {"title": "Get ahead", "text": "The pita are best served on the day they are baked, but you can get ahead by making the dip and filling in advance.", "source": ["intro.2"]}
+      ],
+      "steps": [
+        {
+          "id": "start-yeast",
+          "part": "Dough",
+          "title": "Start the yeast",
+          "instruction": "In a small bowl, mix the yeast, sugar and water. Set aside until frothy, 5 to 10 minutes.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"qty": "1 1/2 teaspoons", "item": "instant yeast"},
+            {"qty": "1 1/2 teaspoons", "item": "superfine sugar"},
+            {"qty": "150 ml", "item": "water", "note": "lukewarm"}
+          ],
+          "makes": "yeast mixture",
+          "source": ["1.1"]
+        },
+        {
+          "id": "knead-dough",
+          "part": "Dough",
+          "title": "Knead the dough",
+          "instruction": "Sift the flour and salt into the bowl of a stand mixer with the dough hook in place. Add the yeast mixture and beat on medium-high speed for 8 minutes, scraping down the sides as you go if need be, until the mixture comes together into a smooth, shiny and elastic ball of dough that springs back to the touch.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"qty": "250 g", "item": "bread flour"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"from": "yeast mixture"}
+          ],
+          "makes": "dough",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "raise-dough",
+          "part": "Dough",
+          "title": "Let the dough rise for at least 1 hour",
+          "instruction": "Oil a large bowl well and transfer the dough to it. Cover tightly, with reusable food wrap if you have it, and leave in a warm place to rise until doubled in size, at least 1 hour.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [
+            {"qty": "1/2 teaspoon", "item": "olive oil", "note": "for the bowl"},
+            {"from": "dough"}
+          ],
+          "makes": "risen dough",
+          "source": ["2.3"]
+        },
+        {
+          "id": "roast-pepper",
+          "part": "Roasted pepper and tomato dip",
+          "during": "raise-dough",
+          "title": "Roast the tomatoes and pepper for 45 minutes",
+          "instruction": "Line a small baking sheet with parchment paper. Put the tomatoes and pepper on it and roast for 45 minutes, until blistered and slightly blackened. Leave until cool enough to handle.",
+          "minutes": {"wait": 45},
+          "ingredients": [
+            {"qty": "1 to 2", "also": "150 g", "item": "plum tomatoes"},
+            {"qty": "1", "also": "100 g", "item": "romano pepper", "note": "red"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page gives no oven temperature here. It heats the oven to 425°F (220°C) later, for the pita."}
+          ],
+          "makes": "roasted tomatoes and pepper",
+          "source": ["3.1", "3.2", "3.3", "7.1"]
+        },
+        {
+          "id": "make-dip",
+          "part": "Roasted pepper and tomato dip",
+          "during": "raise-dough",
+          "title": "Make the dip",
+          "instruction": "Peel the tomatoes and pepper and discard the skins. Pull out and discard the pith and seeds from inside the pepper, then finely chop the flesh of both. Put it in a small bowl and mix with the walnuts, parsley, oil, vinegar, salt and pepper.",
+          "ingredients": [
+            {"from": "roasted tomatoes and pepper"},
+            {"qty": "15 g", "item": "walnuts", "note": "shelled, lightly toasted and finely chopped"},
+            {"qty": "1 1/3 to 1 1/2 tablespoons", "also": "5 g", "item": "fresh parsley", "note": "finely chopped"},
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "2 tablespoons", "item": "red wine vinegar"},
+            {"qty": "1 generous pinch", "item": "salt"},
+            {"qty": "1 generous pinch", "item": "black pepper"}
+          ],
+          "makes": "pepper and tomato dip",
+          "source": ["3.3", "3.4"]
+        },
+        {
+          "id": "make-filling",
+          "part": "Leek and cheese filling",
+          "during": "raise-dough",
+          "title": "Make the filling",
+          "instruction": "Heat the oil in a medium sauté pan over medium heat. Add the leek and salt and fry, stirring occasionally, for 15 minutes, until soft and jammy but not browned. Transfer to a small bowl, then stir in the feta, parsley and black pepper.",
+          "minutes": {"active": 15},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "1 to 2", "also": "200 g", "item": "leeks", "note": "trimmed, white and light green parts finely chopped; the weight is after trimming"},
+            {"qty": "1/4 teaspoon", "item": "salt"},
+            {"qty": "200 g", "item": "feta", "note": "finely crumbled"},
+            {"qty": "1 1/3 to 1 1/2 tablespoons", "also": "5 g", "item": "fresh parsley", "note": "finely chopped"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "leek and cheese filling",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "roll-discs",
+          "part": "Pita",
+          "title": "Roll the dough into discs",
+          "instruction": "Lightly flour the work surface and transfer the risen dough to it. Divide it into {7} pieces of roughly {=55 to 60 g} and shape each one into a ball. Using a floured rolling pin, roll {5} of the balls into discs 15 cm across and the other {2} into larger discs, 17 cm across.",
+          "ingredients": [
+            {"from": "risen dough"},
+            {"item": "bread flour", "note": "extra, for dusting the work surface and rolling pin"}
+          ],
+          "makes": "dough discs",
+          "source": ["5.1", "5.2", "5.3"]
+        },
+        {
+          "id": "stack-discs",
+          "part": "Pita",
+          "title": "Butter and stack the discs",
+          "instruction": "Lay one of the two large discs on a lightly floured surface and brush the top with melted butter. You will use about two-thirds of the butter while stacking the discs. Stack a smaller disc on top, brush it with butter and repeat with the remaining four small discs. Lay the second large disc on top, but do not butter the top of it. Stretch out the edges of the top and bottom discs, then pinch them together all around, so that they encase the smaller discs.",
+          "ingredients": [
+            {"from": "dough discs"},
+            {"qty": "60 g", "item": "unsalted butter", "note": "melted, then cooled to room temperature"}
+          ],
+          "makes": ["dough stack", "remaining melted butter"],
+          "source": ["6.1", "6.2", "6.3", "6.4"]
+        },
+        {
+          "id": "heat-oven",
+          "part": "Pita",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 425°F (220°C).",
+          "source": ["7.1"]
+        },
+        {
+          "id": "fill-pita",
+          "part": "Pita",
+          "title": "Roll out the dough and fill it",
+          "instruction": "Flour the work surface and rolling pin again. Slowly roll out the stack of dough into a rectangle of roughly 48 cm x 32 cm, then cut it lengthwise into four strips. Working with one strip at a time, brush the middle of the strip with some of the melted butter, then top evenly with a quarter of the filling. Fold the dough over to encase the filling, then pinch together the seam and both ends to seal. Repeat with the remaining strips.",
+          "ingredients": [
+            {"from": "dough stack"},
+            {"from": "remaining melted butter"},
+            {"from": "leek and cheese filling"}
+          ],
+          "makes": "filled strips",
+          "source": ["7.2", "7.3", "7.4", "7.5"]
+        },
+        {
+          "id": "bake-pita",
+          "part": "Pita",
+          "title": "Shape and bake the pita",
+          "instruction": "Line a large baking sheet with parchment paper. Gently twist each strip, seam side down, around itself into a spiral, then tuck the end under to make a swirl. Place the swirls on the baking sheet and brush the tops with the beaten egg. Bake for 30 minutes, rotating the sheet once halfway, until golden and cooked through. Take them out and leave to cool for about 10 minutes.",
+          "minutes": {"wait": 40},
+          "ingredients": [
+            {"from": "filled strips"},
+            {"qty": "1", "item": "egg", "note": "lightly beaten"}
+          ],
+          "makes": "baked pita",
+          "source": ["8.1", "8.2", "8.3"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve with the dip",
+          "instruction": "Serve the pita warm or at room temperature, with the dip in a bowl on the side.",
+          "ingredients": [{"from": "baked pita"}, {"from": "pepper and tomato dip"}],
+          "source": ["8.3"]
+        }
+      ],
+      "notes": [
+        {"title": "Pita", "text": "Across the Balkans, “pita” is a broad term for the family of leaf pastry that is usually layered or rolled with all sorts of fillings. It is not to be confused with the Middle Eastern pita bread, and goes by lots of other names, too: borek, spanakopita and so on.", "source": ["intro.1"]},
+        {"title": "Freezing", "text": "If you have any unbaked pita left over, wrap them well, then freeze. Bake them from frozen, giving them a little more baking time.", "source": ["page.19.3"]},
+        {"title": "Whose recipe", "text": "Yotam Ottolenghi thanks Irina Janakievska for this recipe.", "source": ["page.19.4"]}
+      ]
+    },
+    {
+      "name": "Grilled pineapple with maple lime dressing and chile salt",
+      "yield": "Serves 4",
+      "totalMinutes": 55,
+      "equipment": [{"item": "ridged grill pan", "qty": "1"}, {"item": "mortar and pestle"}],
+      "before": [
+        {"title": "Get ahead", "text": "If you would like to get ahead, you can grill the pineapple the day before and leave it to marinate overnight.", "source": ["page.42.3"]}
+      ],
+      "steps": [
+        {
+          "id": "cut-pineapple",
+          "part": "Grilled pineapple",
+          "title": "Heat the pan and cut the pineapple",
+          "instruction": "Put a ridged grill pan over high heat. While it is heating up, cut the crown and tail off the pineapple, then cut off all the skin and cut out all the “eyes”. Cut the pineapple into four lengthwise, then cut away and discard the core. You should be left with about {900 g} of pineapple wedges. Cut the wedges in half lengthwise, so that you now have {8} wedges, each roughly 2 cm thick.",
+          "ingredients": [{"qty": "1 large", "also": "1.8 kg", "item": "pineapple"}],
+          "makes": "pineapple wedges",
+          "source": ["9.1", "9.2", "9.3", "9.4", "9.5"]
+        },
+        {
+          "id": "grill-pineapple",
+          "part": "Grilled pineapple",
+          "title": "Grill the pineapple",
+          "instruction": "Grill the pineapple in {2} batches for about 2 minutes on each side, until nicely charred. Transfer to a large bowl and add the lime juice.",
+          "minutes": {"active": 2, "per": "side"},
+          "ingredients": [
+            {"from": "pineapple wedges"},
+            {"qty": "1 tablespoon", "item": "lime juice", "note": "from {1} lime"}
+          ],
+          "makes": "grilled pineapple",
+          "source": ["10.1"]
+        },
+        {
+          "id": "warm-syrup",
+          "part": "Maple lime dressing",
+          "during": "grill-pineapple",
+          "title": "Warm the maple syrup",
+          "instruction": "In a small saucepan over medium-high heat, gently warm the maple syrup with the lime leaves and vanilla for 2 minutes.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"qty": "80 ml", "item": "maple syrup"},
+            {"qty": "3", "item": "makrut lime leaves", "note": "fresh, finely chopped"},
+            {"or": [
+              {"qty": "1 teaspoon", "item": "vanilla bean paste"},
+              {"qty": "1/4", "item": "vanilla bean", "note": "scraped seeds only"}
+            ]}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page and its saved recipe data give different amounts of vanilla bean paste. The amount here is the page’s."}
+          ],
+          "makes": "warm maple syrup",
+          "source": ["11.1", "page.46"]
+        },
+        {
+          "id": "marinate-pineapple",
+          "part": "Grilled pineapple",
+          "title": "Marinate the pineapple for at least 30 minutes",
+          "instruction": "Pour the warm maple syrup mixture over the pineapple in the bowl and mix together gently. Leave to marinate for at least 30 minutes.",
+          "minutes": {"wait": 30, "atLeast": true},
+          "ingredients": [{"from": "warm maple syrup"}, {"from": "grilled pineapple"}],
+          "makes": "marinated pineapple",
+          "source": ["11.2"]
+        },
+        {
+          "id": "make-chile-salt",
+          "part": "Chile salt",
+          "during": "marinate-pineapple",
+          "title": "Make the chile salt",
+          "instruction": "Grind the Aleppo pepper or chile flakes with the salt in a mortar until well combined.",
+          "ingredients": [
+            {"or": [
+              {"qty": "1 tablespoon", "item": "Aleppo pepper"},
+              {"qty": "1 1/2 teaspoons", "item": "chile flakes", "note": "mild"}
+            ]},
+            {"qty": "1 1/2 teaspoons", "item": "flaky sea salt"}
+          ],
+          "makes": "chile salt",
+          "source": ["11.3"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve",
+          "instruction": "Arrange the pineapple pieces on a large, lipped platter and spoon the syrup and juices from the bowl over the top. Sprinkle with some of the chile salt. Serve with extra chile salt and the coconut yogurt, if using, in bowls alongside.",
+          "ingredients": [
+            {"from": "marinated pineapple"},
+            {"from": "chile salt", "note": "some to sprinkle, more to serve; you will have some left over"},
+            {"item": "coconut yogurt", "note": "to serve", "optional": true},
+            {"qty": "1", "item": "lime", "note": "cut into wedges"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page lists the lime wedges but never says when to use them."}
+          ],
+          "source": ["12.1", "12.2"]
+        }
+      ],
+      "notes": [
+        {"title": "Leftover chile salt", "text": "This makes more chile salt than you need here, but it keeps very well in a small, airtight jar. Sprinkle it liberally on fruit salads or eat it with slices of fridge-cold cucumber.", "source": ["page.42.1", "page.42.2"]}
+      ]
+    },
+    {
+      "name": "Egg rougaille",
+      "yield": "Serves 4",
+      "totalMinutes": 40,
+      "equipment": [{"item": "large sauté pan", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "make-pickle",
+          "part": "Green chile pickle",
+          "title": "Make the chile pickle",
+          "instruction": "Mix the lemon juice, chiles and salt in a small bowl. Set aside to pickle gently while you get on with everything else.",
+          "ingredients": [
+            {"qty": "1 1/2 tablespoons", "item": "lemon juice"},
+            {"qty": "2", "also": "20 g", "item": "green chiles", "note": "thinly sliced on an angle"},
+            {"qty": "1/8 teaspoon", "item": "salt"}
+          ],
+          "makes": "green chile pickle",
+          "source": ["13.1"]
+        },
+        {
+          "id": "cook-eggs",
+          "part": "Eggs and tomatoes",
+          "title": "Cook the eggs in two batches",
+          "instruction": "In a medium bowl, whisk the eggs with the salt and pepper. Put {1 tablespoon} of the oil in a large sauté pan over medium-high heat. When it is hot, pour in half of the egg mixture and swirl to coat the base of the pan. Leave to cook undisturbed for about 2 minutes, until the underside is golden and the egg is fluffy and has set on top. Using a spoon, break up the egg into large chunks of 3 to 5 cm and tip them out into a bowl. Add another {1 tablespoon} of oil to the pan, cook the rest of the egg mixture in the same way and add it to the bowl.",
+          "minutes": {"active": 2, "per": "batch"},
+          "ingredients": [
+            {"qty": "6 large", "item": "eggs"},
+            {"qty": "1/8 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"},
+            {"qty": "2 tablespoons", "item": "olive oil", "note": "half for each batch"}
+          ],
+          "makes": "cooked egg",
+          "source": ["14.1", "14.2", "14.3", "14.4", "14.5"]
+        },
+        {
+          "id": "fry-onions",
+          "part": "Eggs and tomatoes",
+          "title": "Fry the onions",
+          "instruction": "Return the pan to medium-high heat and add the oil. When it is hot, add the onions, garlic, thyme and salt and sauté, stirring occasionally, for 10 minutes, until the onions are soft and golden. Transfer half of the onions to a bowl and set aside.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"qty": "4 tablespoons", "item": "olive oil"},
+            {"qty": "2", "also": "360 g", "item": "onions", "note": "peeled and finely chopped"},
+            {"qty": "3 cloves", "item": "garlic", "note": "the page does not say how to prepare it"},
+            {"qty": "1 tablespoon", "item": "fresh thyme", "note": "leaves picked"},
+            {"qty": "1/8 teaspoon", "item": "salt"}
+          ],
+          "makes": ["fried onions in the pan", "reserved onions"],
+          "source": ["15.1", "15.2"]
+        },
+        {
+          "id": "cook-tomatoes",
+          "part": "Eggs and tomatoes",
+          "title": "Cook the tomato sauce",
+          "instruction": "Add the chopped cilantro stems and tomato paste to the onions in the pan and cook, stirring occasionally, for 2 minutes, until nicely colored. Stir in the canned tomatoes and black pepper and cook, stirring from time to time, until the tomato mixture is thick and starting to stick to the bottom of the pan, about 10 minutes. Pour in the boiling water, stir to combine, then bring up to a simmer.",
+          "minutes": {"active": 12},
+          "ingredients": [
+            {"from": "fried onions in the pan"},
+            {"qty": "30 g", "item": "cilantro", "note": "leaves picked and kept to finish, stems finely chopped"},
+            {"qty": "1 tablespoon", "item": "tomato paste"},
+            {"qty": "1 (400-gram) can", "item": "canned diced tomatoes"},
+            {"item": "black pepper", "note": "a good grind"},
+            {"qty": "150 ml", "item": "water", "note": "boiling"}
+          ],
+          "makes": ["tomato sauce", "cilantro leaves"],
+          "source": ["16.1", "16.2", "16.3"]
+        },
+        {
+          "id": "finish-rougaille",
+          "part": "Eggs and tomatoes",
+          "title": "Add the eggs and serve",
+          "instruction": "Return the eggs to the pan and leave to cook until the sauce has thickened and been absorbed by the eggs, 3 to 5 minutes. Off the heat, stir in the cilantro leaves, then top with the reserved onions and half of the chile pickle. Serve warm, straight from the pan, with the rest of the pickle on the side.",
+          "minutes": {"wait": 3},
+          "ingredients": [
+            {"from": "tomato sauce"},
+            {"from": "cooked egg"},
+            {"from": "cilantro leaves"},
+            {"from": "reserved onions"},
+            {"from": "green chile pickle", "note": "half on top, the rest on the side"}
+          ],
+          "source": ["17.1", "17.2", "18.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Rougaille", "text": "Rougaille is a Mauritian Creole sauce that is often paired with shrimp, chicken and frankfurters.", "source": ["page.5.1"]},
+        {"title": "Serving", "text": "Serve this with a big green salad. Ottolenghi’s Mauritian colleague Chaya likes hers for breakfast, preferably in a warm, sesame-seed-crusted baguette.", "source": ["page.5.2", "page.5.3"]}
+      ]
+    }
+  ]
+}

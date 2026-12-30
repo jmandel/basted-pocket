@@ -206,7 +206,7 @@
           "tried": [2]
         },
         {
-          "says": "Two readers were surprised that they could make the noodles, and by how well they turned out or how easy it was.",
+          "says": "One reader didn’t think they could make the noodles, but they turned out so well. Another had never realized that making your own would be this easy.",
           "tried": [12, 28]
         },
         {"says": "Two readers loved how chewy the noodles are.", "tried": [15, 18]},
@@ -291,7 +291,7 @@
           "tried": [13]
         },
         {
-          "says": "One reader found the soup quite bland and rescued it with gochujang, regular soy sauce, chili sauce and flakes, which turned it dark, and two chicken broth cubes. These really added a lot of flavor, and next time they would add them much earlier.",
+          "says": "One reader found the soup quite bland and rescued it with gochujang, chili sauce and flakes, two chicken broth cubes, and regular soy sauce, because they had no soup soy sauce. The soup turned dark, but the additions gave it a lot of flavor, and next time they would add them much earlier.",
           "tried": [40]
         },
         {
@@ -316,6 +316,7 @@
           "says": "In place of the zucchini, one reader used a slaw of broccoli, carrot and cabbage, also stir-fried briefly.",
           "tried": [50],
           "change": [
+            {"step": "boil-broth", "replace": ["Make the noodle dough and the zucchini", "Make the noodle dough and the slaw"]},
             {"step": "prepare-zucchini", "removeStep": true},
             {
               "step": "make-dough",
@@ -355,7 +356,7 @@
           ]
         },
         {
-          "says": "Three readers made it spicy. One of them calls the chile and sesame oil topping genius.",
+          "says": "Two readers made it spicy. Another calls the chile and sesame oil trick for spicing it up genius.",
           "tried": [43, 6, 13]
         },
         {
@@ -368,7 +369,7 @@
         },
         {"says": "One reader served it with rice and homemade kimchi. Another also recommends homemade kimchi with it, and says the soup suits the winter months best.", "tried": [27], "said": [8]},
         {
-          "says": "It goes down well with the family. It is the favorite food of one reader’s young daughter, and another’s hesitant American family left nothing in the pot.",
+          "says": "This has become the favorite food of one reader’s young daughter, and their husband adores it. Another’s hesitant American family absolutely loved it and left nothing in the pot.",
           "tried": [47, 16]
         }
       ]

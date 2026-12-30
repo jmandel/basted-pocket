@@ -13,7 +13,7 @@ export const UNITS: Unit[] = [
   u('ounce', 'ounces', { g: 28.35, aka: ['oz'] }), u('pound', 'pounds', { g: 453.592, aka: ['lb'] }),
   u('g', 'g', { g: 1, decimal: true, aka: ['gram'] }), u('kg', 'kg', { g: 1000, decimal: true, aka: ['kilogram'] }),
   ...[
-    'pinch/pinches', 'dash/dashes', 'splash/splashes', 'drop', 'handful', 'clove', 'bulb', 'head', 'stalk', 'sprig', 'bunch/bunches', 'leaf/leaves', 'ear',
+    'pinch/pinches', 'dash/dashes', 'splash/splashes', 'drop', 'handful', 'clove', 'bulb', 'head', 'stalk', 'stem', 'sprig', 'bunch/bunches', 'leaf/leaves', 'ear',
     'slice', 'wedge', 'strip', 'piece', 'fillet', 'block', 'stick', 'sheet', 'round', 'loaf/loaves', 'link', 'rib', 'cube', 'scoop',
     'batch/batches', 'ball', 'bundle', 'cob', 'can', 'jar', 'bottle', 'tube', 'box/boxes', 'bag', 'package', 'packet', 'envelope', 'container', 'carton', 'tub', 'tea bag', 'dozen/dozen',
     'inch/inches',

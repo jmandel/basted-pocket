@@ -1,0 +1,328 @@
+{
+  "id": "ab37f62634a98991",
+  "sourceHash": "9b4ac728bd11",
+  "misfits": [
+    {
+      "source": "Omit the anchovies and use vegetarian parmesan to make this vegetarian.",
+      "problem": "An alternative by the author that changes two ingredients together. Only reader findings can carry a change.",
+      "did": "Put it in \"before\"."
+    },
+    {
+      "source": "1 lemon, zest finely grated, to get 2 tsp, then juiced, to get 1 tbsp",
+      "problem": "One lemon gives two foods used in three steps, and nothing says that one lemon is enough for all of them.",
+      "did": "Said \"from 1 lemon\" on the zest and \"from the same lemon\" on the juice."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Fried Broccoli Florets and Pickled Stems",
+      "yield": "Serves 4 as a side",
+      "totalMinutes": 95,
+      "equipment": [
+        {"item": "mandoline", "note": "ideally, for shaving the stems"},
+        {"item": "medium saucepan for frying"},
+        {"item": "slotted spoon"},
+        {"item": "tray lined with paper towels"}
+      ],
+      "steps": [
+        {
+          "id": "salt-stems",
+          "part": "Pickled stems",
+          "title": "Cut and salt the stems, and leave for 1 hour",
+          "instruction": "Cut the broccoli into bite-sized florets and {2} stems. Set the florets aside. Trim the stems so they are roughly rectangular; they don’t need to be perfect. Shave them lengthwise into thin strips, ideally with a mandoline. Stack a few strips on top of each other at a time and cut them into fine julienne sticks. Put the sticks in a bowl, add the salt, toss to combine and leave to sit for 1 hour.",
+          "minutes": {"wait": 60},
+          "ingredients": [
+            {"qty": "700 g", "also": "2 heads", "item": "broccoli"},
+            {"qty": "1/2 teaspoon", "item": "salt"}
+          ],
+          "makes": ["salted stems", "broccoli florets"],
+          "source": ["1.1", "1.2", "2.1", "page.6"]
+        },
+        {
+          "id": "pickle-stems",
+          "part": "Pickled stems",
+          "title": "Pickle the stems",
+          "instruction": "Squeeze out some of the salty liquid with your hands. Transfer the stems to a clean bowl, toss them with the vinegar and chile, and leave to pickle while you get on with the rest of the dish.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"from": "salted stems"},
+            {"qty": "2 tablespoons", "item": "apple cider vinegar"},
+            {"qty": "1/2", "item": "red chile", "note": "thinly sliced"}
+          ],
+          "makes": "pickled stems",
+          "source": ["3.1"]
+        },
+        {
+          "id": "make-soy-sauce",
+          "part": "Fried florets",
+          "during": "pickle-stems",
+          "title": "Make the sweetened soy sauce",
+          "instruction": "Put the soy sauce, sugar and vinegar in a small saucepan over medium-high heat. Bring to a boil, turn down to a simmer for 2 minutes, then take off the heat. The sauce will thicken as it cools.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"qty": "35 ml", "item": "light soy sauce"},
+            {"qty": "2 teaspoons", "item": "superfine sugar"},
+            {"qty": "1 tablespoon", "item": "apple cider vinegar"}
+          ],
+          "makes": "sweetened soy sauce",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "fry-florets",
+          "part": "Fried florets",
+          "during": "pickle-stems",
+          "title": "Fry the florets in batches",
+          "instruction": "Put the oil in a medium saucepan over medium-high heat. Once it is very hot, fry a handful of florets until softened and golden in places, about 45 seconds. Lift them out with a slotted spoon onto a tray lined with paper towels. Fry the rest the same way, a handful at a time; there will be {6} batches in all. Make sure the oil comes back up to temperature before you add each new batch.",
+          "minutes": {"active": 1, "per": "batch"},
+          "ingredients": [
+            {"qty": "500 ml", "fixed": true, "item": "sunflower oil", "note": "for frying"},
+            {"from": "broccoli florets"}
+          ],
+          "makes": "fried florets",
+          "source": ["5.1", "5.2", "6.1", "7.1"]
+        },
+        {
+          "id": "dress-and-serve",
+          "part": "To serve",
+          "title": "Dress the florets and serve",
+          "instruction": "Move the fried florets to a large bowl and toss them in the sweetened soy sauce. Spread half the pickled stems on a large, round plate and arrange the florets on top. Top with the remaining pickle, the basil and the cumin, and serve.",
+          "ingredients": [
+            {"from": "fried florets"},
+            {"from": "sweetened soy sauce"},
+            {"from": "pickled stems"},
+            {"qty": "5 g", "item": "basil", "note": "leaves, roughly torn"},
+            {"qty": "1/3 teaspoon", "item": "cumin seeds", "note": "toasted and roughly crushed in a mortar"}
+          ],
+          "source": ["7.1", "8.1", "8.2"]
+        }
+      ],
+      "notes": [
+        {"title": "As a main course", "text": "Double the quantity if you want to serve this as a vegan main course, with some sticky rice alongside.", "source": ["page.5.3"]},
+        {"title": "What to expect", "text": "The florets, tossed in sweetened soy, may remind you of certain Chinese dishes. The light acidity of the quick-pickled stems balances their richness.", "source": ["page.5.1", "page.5.2"]}
+      ]
+    },
+    {
+      "name": "Orecchiette with Broccoli and Arugula",
+      "yield": "Serves 4",
+      "totalMinutes": 60,
+      "equipment": [{"item": "large sauté pan with a lid"}],
+      "before": [
+        {"title": "To make it vegetarian", "text": "Leave out the anchovies and use a vegetarian Parmesan.", "source": ["page.16.3"]}
+      ],
+      "steps": [
+        {
+          "id": "fry-garlic",
+          "title": "Fry the garlic",
+          "instruction": "Heat the oil over medium heat in a large sauté pan that has a lid. Gently fry the sliced garlic until golden and fragrant, about 5 minutes, stirring often.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "70 ml", "item": "olive oil"},
+            {"qty": "5 cloves", "item": "garlic", "note": "peeled and finely sliced"}
+          ],
+          "makes": "garlic in its oil",
+          "source": ["9.1"]
+        },
+        {
+          "id": "cook-broccoli",
+          "title": "Cook the broccoli",
+          "instruction": "Add the anchovies, broccoli, lemon zest, salt and plenty of pepper. Cook for 4 minutes, stirring often.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"from": "garlic in its oil"},
+            {"qty": "2", "item": "anchovies", "note": "salted, roughly chopped"},
+            {"qty": "2 heads", "also": "500 g", "item": "broccoli", "note": "broken into 2 cm florets, stalks saved for another use; the weight is of the florets"},
+            {"qty": "1 teaspoon", "item": "lemon zest", "note": "finely grated, from 1 lemon"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "plenty"}
+          ],
+          "makes": "fried broccoli",
+          "source": ["10.1"]
+        },
+        {
+          "id": "add-liquids",
+          "title": "Add the liquids and simmer",
+          "instruction": "Add the stock, wine, butter and water and bring to a simmer. Cook for 5 minutes more, or until the broccoli begins to soften.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"from": "fried broccoli"},
+            {"qty": "500 ml", "item": "vegetable stock"},
+            {"qty": "100 ml", "item": "white wine"},
+            {"qty": "30 g", "item": "unsalted butter"},
+            {"qty": "300 ml", "item": "water"}
+          ],
+          "makes": "broccoli in its broth",
+          "source": ["11.1"]
+        },
+        {
+          "id": "cook-orecchiette",
+          "title": "Cook the pasta in the sauce",
+          "instruction": "Stir in the pasta, Parmesan and salt. Turn the heat down to medium, cover the pan and leave to cook until the pasta is al dente and the broccoli is soft and breaking down into the sauce, 12 to 15 minutes.",
+          "minutes": {"wait": 12},
+          "ingredients": [
+            {"from": "broccoli in its broth"},
+            {"qty": "250 g", "item": "orecchiette", "note": "dried"},
+            {"qty": "15 g", "item": "Parmesan", "note": "finely grated"},
+            {"qty": "1 teaspoon", "item": "salt"}
+          ],
+          "makes": "cooked pasta",
+          "source": ["11.1", "11.2"]
+        },
+        {
+          "id": "add-herbs",
+          "title": "Stir in the herbs",
+          "instruction": "In a small bowl, combine the basil, parsley, arugula, crushed garlic and the rest of the lemon zest, then stir them into the pasta.",
+          "ingredients": [
+            {"qty": "20 g", "item": "basil", "note": "leaves, finely chopped"},
+            {"qty": "20 g", "item": "fresh parsley", "note": "finely chopped"},
+            {"qty": "25 g", "item": "arugula", "note": "finely chopped"},
+            {"qty": "1 clove", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "1 teaspoon", "item": "lemon zest", "note": "finely grated"},
+            {"from": "cooked pasta"}
+          ],
+          "makes": "herbed pasta",
+          "source": ["12.1"]
+        },
+        {
+          "id": "finish-pasta",
+          "title": "Finish and serve",
+          "instruction": "Scatter the remaining Parmesan over the pasta and drizzle the remaining oil on top. Finish with the lemon juice and the Aleppo pepper or chile flakes.",
+          "ingredients": [
+            {"from": "herbed pasta"},
+            {"qty": "15 g", "item": "Parmesan", "note": "finely grated"},
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "1 tablespoon", "item": "lemon juice", "note": "from the same lemon"},
+            {"or": [{"qty": "1/2 teaspoon", "item": "Aleppo pepper"}, {"qty": "1/4 teaspoon", "item": "chile flakes"}]}
+          ],
+          "source": ["13.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "The idea",
+          "text": "This is a take on a classic Puglian dish, traditionally made with broccoli rabe, or cime di rapa. The pasta and broccoli cook together, and the broccoli eventually melds slightly into the sauce.",
+          "source": ["page.16.1", "page.16.2"]
+        }
+      ]
+    },
+    {
+      "name": "Purple Sprouting Broccoli with Mushroom Ketchup",
+      "yield": "Serves 4 as a side",
+      "totalMinutes": 80,
+      "equipment": [
+        {"item": "food processor"},
+        {"item": "oven tray", "qty": "1", "grows": true},
+        {"item": "parchment paper"}
+      ],
+      "before": [
+        {"title": "Extra ketchup", "text": "The mushroom ketchup is irresistible, and lovely spread on toast for breakfast, so by all means double the quantities. Keep the excess in a sealed jar in the fridge for up to a week.", "source": ["page.32"]}
+      ],
+      "steps": [
+        {
+          "id": "soak-porcini",
+          "part": "Mushroom ketchup",
+          "title": "Soak the porcini",
+          "instruction": "Soak the dried porcini in the hot water for 20 minutes to rehydrate them.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"qty": "20 g", "item": "dried porcini", "note": "to soak for 20 minutes"}, {"qty": "400 ml", "item": "water", "note": "hot"}],
+          "makes": "soaked porcini",
+          "source": ["page.36"]
+        },
+        {
+          "id": "heat-oven",
+          "part": "Mushroom ketchup",
+          "title": "Heat the oven and drain the porcini",
+          "instruction": "Heat the oven to 260°C. While it heats, drain the porcini, keeping their soaking liquid, then roughly chop them.",
+          "ingredients": [{"from": "soaked porcini"}],
+          "makes": ["chopped porcini", "porcini liquid"],
+          "source": ["14.1", "15.1"]
+        },
+        {
+          "id": "make-caramel",
+          "part": "Mushroom ketchup",
+          "title": "Make a soy caramel",
+          "instruction": "Put the sugar in a medium saucepan over medium heat and leave it to cook until it is a light caramel color, about 12 minutes. Resist the urge to stir. Carefully add the soy sauce and {3 tablespoons} of the porcini liquid; the caramel will bubble and sizzle vigorously. Stir to combine. Don’t worry if it seizes up a little, because it will soon melt back down.",
+          "minutes": {"active": 12},
+          "ingredients": [
+            {"qty": "30 g", "item": "superfine sugar"},
+            {"qty": "3 tablespoons", "item": "light soy sauce"},
+            {"from": "porcini liquid", "qty": "3 tablespoons"}
+          ],
+          "makes": "soy caramel",
+          "source": ["16.1", "17.1"]
+        },
+        {
+          "id": "cook-mushrooms",
+          "part": "Mushroom ketchup",
+          "title": "Cook the mushrooms",
+          "instruction": "Turn the heat up to medium-high, add the shiitakes and cook until they have released their liquid and are well coated in the caramel, 4 minutes. Add the porcini and {250 ml} of their soaking liquid. Bring to a boil and cook until reduced by half, 8 minutes.",
+          "minutes": {"active": 12},
+          "ingredients": [
+            {"from": "soy caramel"},
+            {"qty": "200 g", "item": "fresh shiitake mushrooms", "note": "caps only, roughly chopped; save the stems for stock"},
+            {"from": "chopped porcini"},
+            {"from": "porcini liquid", "qty": "250 ml"}
+          ],
+          "makes": "reduced mushrooms",
+          "source": ["18.1", "19.1", "page.38"]
+        },
+        {
+          "id": "blend-ketchup",
+          "part": "Mushroom ketchup",
+          "title": "Blend the ketchup",
+          "instruction": "Transfer the mushrooms and their liquid to a food processor and blitz until quite smooth, about 1 minute. With the motor still running, add the vinegar, oil, salt and a good grind of pepper. Blitz until completely smooth, 2 minutes. Set aside at room temperature.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "reduced mushrooms"},
+            {"qty": "2 tablespoons", "item": "apple cider vinegar"},
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "1/2 teaspoon", "item": "flaky sea salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "mushroom ketchup",
+          "source": ["20.1", "21.1"]
+        },
+        {
+          "id": "roast-broccoli",
+          "part": "Broccoli",
+          "title": "Roast the broccoli",
+          "instruction": "Line an oven tray with parchment paper. In a bowl, toss the broccoli with the garlic, oil, salt and a good grind of pepper. Transfer it to the tray and roast until cooked through and lightly charred, 8 minutes.",
+          "minutes": {"wait": 8},
+          "ingredients": [
+            {"qty": "600 g", "item": "purple sprouting broccoli"},
+            {"qty": "2 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "1 teaspoon", "item": "flaky sea salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "roasted broccoli",
+          "source": ["22.1", "23.1"]
+        },
+        {
+          "id": "make-nori-topping",
+          "part": "Nori topping",
+          "during": "roast-broccoli",
+          "title": "Make the nori topping",
+          "instruction": "Combine all the ingredients for the topping in a small bowl.",
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "sesame seeds", "note": "toasted"},
+            {"qty": "2 teaspoons", "item": "nori sprinkle", "note": "or dried nori sheets, blitzed in a spice grinder"},
+            {"qty": "1 1/2 tablespoons", "item": "crispy fried onions", "note": "store-bought, roughly crumbled"},
+            {"qty": "20 g", "item": "peanuts", "note": "salted, finely chopped"},
+            {"qty": "1 teaspoon", "item": "Aleppo pepper"},
+            {"qty": "1/2 teaspoon", "item": "flaky sea salt"}
+          ],
+          "makes": "nori topping",
+          "source": ["24.1"]
+        },
+        {
+          "id": "serve-broccoli",
+          "part": "To serve",
+          "title": "Serve",
+          "instruction": "Divide the ketchup between {4} plates and top with the broccoli. Finish with a spoonful of the nori topping and serve any extra alongside.",
+          "ingredients": [{"from": "mushroom ketchup"}, {"from": "roasted broccoli"}, {"from": "nori topping"}],
+          "source": ["25.1"]
+        }
+      ]
+    }
+  ]
+}

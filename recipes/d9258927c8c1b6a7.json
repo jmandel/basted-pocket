@@ -3,6 +3,11 @@
   "sourceHash": "4fbf1a6fdaf3",
   "misfits": [
     {
+      "source": "for table salt, use about half as much by volume or the same weight",
+      "problem": "The source gives the table salt as a share of the kosher salt, not as an amount. Working out 1/2 teaspoon makes check fail.",
+      "did": "Gave the weight as the amount and the source's words about volume in the note."
+    },
+    {
       "source": "Whether or not you're using a vanilla bean … toss it in while you're melting the butter",
       "problem": "An optional extra the page's story mentions, but the ingredient list does not. A row would put it on the shopping list, and nothing says how many.",
       "did": "Left it in an aside, with no ingredient row."
@@ -35,7 +40,7 @@
           "title": "Toast the sugar",
           "instruction": "Put the sugar in a 10-inch stainless steel skillet and place it in a cold oven. Set the oven to 350°F (180°C), and brown the butter while the sugar is in there. By the time the butter is finished, the sugar should be lightly toasted and beginning to smell of caramel.",
           "minutes": {"wait": "until ready"},
-          "ingredients": [{"qty": "5 ounces", "also": ["shy 3/4 cup", "140 g"], "item": "granulated sugar"}],
+          "ingredients": [{"qty": "5 ounces", "also": ["scant 3/4 cup", "140 g"], "item": "granulated sugar"}],
           "asides": [
             {"kind": "know", "text": "Lightly caramelized sugar makes the dough less sweet than plain white sugar does. That in turn makes it seem richer, and adds a bit of caramel complexity."},
             {"kind": "or", "text": "If you have fully toasted sugar on hand, or the lightly toasted sugar left over from blind-baking a pie, either works well too. It is a sliding scale of caramel flavor, so use what you have or toast what you need."}
@@ -79,7 +84,7 @@
             {"from": "cooled toasted sugar"},
             {"qty": "1/2 ounce", "also": ["about 1 tablespoon", "15 g"], "item": "malted milk powder", "note": "such as Carnation or Hoosier Hill Farm"},
             {"qty": "1/4 ounce", "also": ["about 1 1/2 teaspoons", "7 g"], "item": "vanilla extract"},
-            {"or": [{"qty": "1 teaspoon", "also": "4 g", "item": "kosher salt", "note": "such as Diamond Crystal"}, {"qty": "about 1/2 teaspoon", "also": "4 g", "item": "table salt"}]},
+            {"or": [{"qty": "1 teaspoon", "also": "4 g", "item": "kosher salt", "note": "such as Diamond Crystal"}, {"qty": "4 g", "item": "table salt", "note": "about half as much by volume as the kosher salt"}]},
             {"qty": "1/4 teaspoon", "item": "baking soda"},
             {"qty": "1/4 teaspoon", "item": "baking powder"},
             {"qty": "5 ounces", "also": ["about 1 cup plus 1 tablespoon", "140 g"], "item": "all-purpose flour", "note": "such as Gold Medal, spooned into the cup"}

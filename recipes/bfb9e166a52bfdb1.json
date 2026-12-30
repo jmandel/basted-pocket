@@ -31,7 +31,8 @@
         {"item": "food processor"}
       ],
       "before": [
-        {"title": "Choosing the seafood", "text": "There is no strict formula for bouillabaisse. It can hold many kinds of seafood and shellfish. For the flaky white fish, use any one of these or a combination: cod, red snapper, sea bass, haddock, porgy, mullet or grouper.", "source": ["page.15", "page.16"]},
+        {"title": "Choosing the seafood", "text": "There is no strict formula for bouillabaisse. It can hold many kinds of seafood and shellfish. For the flaky white fish, use any one of these or a combination: cod, red snapper, sea bass, haddock, porgy, mullet or grouper. If you choose clams, the author likes small ones, such as littlenecks or Manila clams. Buy shrimp with their shells on, fresh or frozen and defrosted, so the shells can go into the broth.", "source": ["page.15", "page.16", "live.10", "live.11"]},
+        {"title": "Saffron", "text": "Don’t skip the saffron or use turmeric in its place. It gives the broth its characteristic golden color and a faintly floral, slightly medicinal depth, and it is not the same dish without it.", "source": ["live.12"]},
         {"title": "Shells and trimmings", "text": "The broth takes a lot of seafood shells and trimmings. Fish counters sell them for a few dollars a pound.", "source": ["page.19"]}
       ],
       "steps": [
@@ -40,9 +41,9 @@
           "part": "Broth",
           "title": "Peel the shrimp and save the shells",
           "instruction": "Peel the shrimp. Save the shells for the broth and set the shrimp aside for later.",
-          "ingredients": [{"qty": "1 pound", "item": "shrimp", "note": "peeled, shells saved"}],
+          "ingredients": [{"qty": "1 pound", "also": "450 g", "item": "shrimp", "note": "peeled, shells saved"}],
           "makes": ["shrimp shells", "peeled shrimp"],
-          "source": ["1.3"]
+          "source": ["1.3", "live.17"]
         },
         {
           "id": "soften-onion",
@@ -72,11 +73,11 @@
             {"qty": "1 strip", "item": "orange peel", "note": "fresh, 2 inches wide", "optional": true},
             {"qty": "1/2 teaspoon", "item": "saffron", "note": "crumbled"},
             {"qty": "1 tablespoon", "item": "sea salt"},
-            {"qty": "3 to 4 pounds", "item": "fish heads", "note": "with bones and trimmings; the shrimp shells count toward the weight"},
+            {"qty": "3 to 4 pounds", "also": "2 kg", "item": "fish heads", "note": "with bones and trimmings; the shrimp shells count toward the weight"},
             {"from": "shrimp shells"}
           ],
           "makes": "unstrained broth",
-          "source": ["1.3", "1.4", "2.1"]
+          "source": ["1.3", "1.4", "2.1", "live.16"]
         },
         {
           "id": "make-rouille",
@@ -89,13 +90,13 @@
             {"qty": "1/2 teaspoon", "item": "cayenne", "note": "ground, or more to taste"},
             {"qty": "1 tablespoon", "item": "lemon juice", "note": "fresh"},
             {"qty": "1 clove", "item": "garlic", "note": "peeled"},
-            {"or": [{"qty": "1/4 cup", "item": "fresh breadcrumbs"}, {"qty": "1/4 cup", "item": "ground almonds"}]},
+            {"or": [{"qty": "1/4 cup", "also": "28 g", "item": "fresh breadcrumbs"}, {"qty": "1/4 cup", "item": "ground almonds"}]},
             {"qty": "1/4 cup", "item": "fresh parsley", "note": "leaves"},
             {"qty": "about 1/2 teaspoon", "item": "fine sea salt", "note": "or to taste"},
             {"qty": "1/3 cup", "item": "extra-virgin olive oil"}
           ],
           "makes": "rouille",
-          "source": ["5.1", "5.2"]
+          "source": ["5.1", "5.2", "live.22"]
         },
         {
           "id": "strain-broth",
@@ -114,11 +115,14 @@
           "ingredients": [
             {"from": "boiling broth"},
             {"from": "peeled shrimp"},
-            {"qty": "1 pound", "item": "flaky white fish", "note": "such as cod or halibut, cut into large chunks"},
-            {"or": [{"qty": "1 pound", "item": "mussels", "note": "scrubbed and debearded"}, {"qty": "1 pound", "item": "clams", "note": "scrubbed"}]}
+            {"qty": "1 pound", "also": "450 g", "item": "flaky white fish", "note": "such as cod or halibut, cut into large chunks"},
+            {"or": [{"qty": "1 pound", "also": "450 g", "item": "mussels", "note": "scrubbed and debearded"}, {"qty": "1 pound", "also": "450 g", "item": "clams", "note": "scrubbed"}]}
+          ],
+          "asides": [
+            {"kind": "careful", "text": "Before the mussels go in, check their shells for any cracks and debeard them as needed. Most mussels in markets now are farm-raised, so they won’t be as sandy and gritty as wild ones."}
           ],
           "makes": "seafood soup",
-          "source": ["3.2", "3.3"]
+          "source": ["3.2", "3.3", "live.9", "live.18", "live.19"]
         },
         {
           "id": "season-soup",
@@ -152,9 +156,9 @@
         }
       ],
       "notes": [
-        {"title": "Make ahead", "text": "You can make the broth up to a day ahead. Keep it in the refrigerator, bring it to a simmer, then carry on from “Cook the seafood”.", "source": ["page.27"]},
+        {"title": "Make ahead", "text": "You can make the broth up to a day ahead. Keep it in the refrigerator, bring it to a simmer, then carry on from “Cook the seafood” right before serving.", "source": ["page.27", "live.8"]},
         {"title": "A heartier soup", "text": "For a heartier soup, ladle it over cooked broken vermicelli, orzo or another small pasta shape.", "source": ["page.26"]},
-        {"title": "What to serve with it", "text": "It is a meal on its own with plenty of crusty baguette slices to soak up the broth. A crunchy fennel salad also goes well with it.", "source": ["page.24"]}
+        {"title": "What to serve with it", "text": "It is a meal on its own with plenty of crusty baguette slices to soak up the broth. A crunchy, refreshing fennel salad also goes well with it, or a composed niçoise salad for a fuller Provençal spread.", "source": ["page.24", "live.13"]}
       ],
       "readers": [
         {

@@ -59,7 +59,6 @@
           "during": "cook-tofu",
           "title": "Boil the bok choy",
           "instruction": "Bring a large pot of salted water to a boil. Add the baby bok choy and cook until the stems are just tender and the leaves are bright green, 1 1/2 to 2 minutes. Lift the greens out of the water with tongs and put them in a colander. Keep the pot of water for the noodles.",
-          "minutes": {"active": 1.5},
           "ingredients": [
             {"item": "salt", "note": "for the water"},
             {"qty": "4", "also": "about 12 ounces", "item": "baby bok choy", "note": "each trimmed and cut into {=4} pieces through the stem"}
@@ -122,13 +121,13 @@
       ],
       "readers": [
         {
-          "says": "Several readers find this very salty. One of them likes salty food and often cooks Chinese dishes, and still calls it another level of saltiness. Another could not justify the sodium even with lower-sodium soy sauce and miso. One reader works out the sodium as fine for most people and does not call the recipe overly salty.",
-          "tried": [10, 16, 17, 23, 25, 26],
+          "says": "Three readers find this very salty. One of them likes salty food and often cooks Chinese dishes, and still calls it another level of saltiness. Another could not justify the sodium even with lower-sodium soy sauce and miso. A fourth reader calls it a bit high in sodium but tasty overall. One reader works out the sodium as perfectly fine for most people, and does not call the recipe overly salty.",
+          "tried": [10, 17, 26, 23],
           "said": [21]
         },
         {
-          "says": "Two readers used 3 teaspoons (1 tablespoon) each of soy sauce and miso in place of 4. One of them still found it plenty salty and might use less next time. Another means to cut back on both and keep the soy sauce handy for serving.",
-          "tried": [16, 25],
+          "says": "One reader who loves salt used 1 tablespoon each of soy sauce and miso, and still found it plenty salty. They might use less next time. Another means to cut back on both, and keep the soy sauce handy for serving.",
+          "tried": [25],
           "said": [12],
           "change": [
             {"step": "make-sauce", "item": "soy sauce", "set": {"qty": "3 teaspoons"}},
@@ -136,7 +135,7 @@
           ]
         },
         {
-          "says": "To manage the salt, one of those readers also added 2 teaspoons of honey and 2 teaspoons of rice vinegar to the 3 teaspoons each of soy sauce and miso, and found the dish perfect otherwise. Any sweet and sour liquid would do, they say.",
+          "says": "To manage the salt, one reader used 3 teaspoons each of miso and soy sauce in place of 4, and added 2 teaspoons of honey and 2 teaspoons of rice vinegar. They found the dish perfect for a simple weeknight. Any sweet and sour liquid could stand in for the honey and vinegar, they say.",
           "tried": [16],
           "change": [
             {"step": "make-sauce", "item": "soy sauce", "set": {"qty": "3 teaspoons"}},
@@ -146,7 +145,7 @@
           ]
         },
         {
-          "says": "Another way to cut the salt is to leave it out of the noodle water. Two readers did, and a third suggests little or none.",
+          "says": "Two readers left the salt out of the water, and both liked the dish. A third suggests little or no salt in it.",
           "tried": [5, 22],
           "said": [8],
           "change": [
@@ -155,33 +154,52 @@
           ]
         },
         {
-          "says": "Reduced-sodium soy sauce is what one reader uses, who has made this almost a dozen times. With no salt in the noodle water either, they do not find it too salty. For another, lower-sodium soy sauce and miso were not enough.",
+          "says": "One reader, who has made this almost a dozen times, uses reduced-sodium soy sauce and no salt in the water, and does not find it too salty. For another, lower-sodium soy sauce and miso were not enough.",
           "tried": [22],
           "against": [17],
-          "change": [{"step": "make-sauce", "item": "soy sauce", "set": {"item": "low-sodium soy sauce"}}]
+          "change": [
+            {"step": "make-sauce", "item": "soy sauce", "set": {"item": "low-sodium soy sauce"}},
+            {"step": "boil-bok-choy", "replace": ["a large pot of salted water", "a large pot of water, without salt,"]},
+            {"step": "boil-bok-choy", "item": "salt", "remove": true}
+          ]
         },
         {
           "says": "Extra tofu helped with the saltiness, one reader found.",
           "tried": [26]
         },
         {
-          "says": "Some readers want something sweet or sour in the sauce. One added some mirin, and one a bit of brown sugar and some grated ginger. Another suggests a splash of mirin or rice vinegar. A reader whose husband hated the dish made exactly as written thinks a bit of mirin and some vinegar would have helped.",
-          "tried": [24, 1],
-          "said": [8, 11]
+          "says": "One reader added some mirin to sweeten it, and found it delicious. Another suggests a splash of mirin or rice vinegar. A reader whose husband hated the dish made exactly as written thinks, from the comments, that a bit of mirin and some vinegar would have helped.",
+          "tried": [24],
+          "said": [8, 11],
+          "change": [{"step": "make-sauce", "add": {"item": "mirin", "note": "amount not given"}}]
         },
         {
-          "says": "The sauce has some kick. One reader says to use half the chile. Another adds a bit more chile crisp, and more tahini with it, and calls that just spicy enough.",
-          "tried": [7],
+          "says": "One reader added a bit of brown sugar and some grated ginger, and found it tasty.",
+          "tried": [1],
+          "change": [
+            {"step": "make-sauce", "add": {"item": "brown sugar", "note": "amount not given"}},
+            {"step": "make-sauce", "add": {"item": "fresh ginger", "note": "grated; amount not given"}}
+          ]
+        },
+        {
+          "says": "Cut the hot pepper in half, one reader says. They do not say whether they tried it.",
           "said": [13],
-          "against": [22],
           "change": [{"step": "make-sauce", "item": "chile crisp", "set": {"qty": "4 teaspoons"}}]
         },
         {
-          "says": "The noodles can swamp the toppings. One reader had far more noodles than anything else on each plate, even with slightly less ramen, and would add more mushrooms, scallions and bok choy. Another uses lots of chopped scallions.",
-          "tried": [30, 22]
+          "says": "The sauce has some kick for sure, says one reader, who went by feel and did not measure precisely.",
+          "tried": [7]
         },
         {
-          "says": "Double the mushrooms, as three readers did.",
+          "says": "The reader who has made this almost a dozen times uses a bit more tahini and chile crisp, and finds it just spicy enough. They also use lots of chopped scallions.",
+          "tried": [22]
+        },
+        {
+          "says": "One reader had far more noodles than anything else on each plate, even with slightly less ramen. They would add more mushrooms, scallions and bok choy.",
+          "tried": [30]
+        },
+        {
+          "says": "Three readers doubled the mushrooms.",
           "tried": [5, 12, 22],
           "change": [{"step": "cook-mushrooms", "item": "fresh mushrooms", "set": {"qty": "16 ounces"}}]
         },
@@ -191,13 +209,13 @@
           "change": [{"step": "boil-bok-choy", "item": "baby bok choy", "set": {"qty": "8", "also": "about 24 ounces"}}]
         },
         {
-          "says": "The bok choy is easier to eat chopped, says one reader. Another chops it into big chunks.",
+          "says": "One reader chops the bok choy into big chunks. Another would chop it next time, to make it easier to eat.",
           "tried": [22],
           "said": [30],
           "change": [{"step": "boil-bok-choy", "item": "baby bok choy", "set": {"note": "trimmed and chopped into big chunks"}}]
         },
         {
-          "says": "The tofu may not come out crisp. One reader would have liked it crisper and chewier, and a lot of it stuck to the bottom of the skillet. That reader and two others are thinking of air-frying it. A fourth would press it, cut it into small cubes, toss them in a bit of oil and cook them on a sheet pan, to be crunchier and less oily. None of them had tried these yet.",
+          "says": "One reader would have liked the tofu a bit crisper and chewier, and a lot of it stuck to the bottom of the skillet. They wonder about air-frying it, and two others mean to do that next time. A fourth would press the tofu, cut it into small cubes, toss them in a bit of oil and cook them on a sheet pan, to be crunchier and less oily.",
           "tried": [15],
           "said": [12, 25, 30]
         },
@@ -210,7 +228,7 @@
           ]
         },
         {
-          "says": "One reader cooked half a pound of ground pork in with the tofu, and another also suggests adding ground pork.",
+          "says": "One reader added half a pound of ground pork with the tofu, and another suggests adding ground pork.",
           "tried": [27],
           "said": [8],
           "change": [
@@ -219,31 +237,32 @@
           ]
         },
         {
-          "says": "In place of the tofu and bok choy, one reader used chunks of leftover pork loin and spinach, added to the mushrooms after about 5 minutes. Another suggests chicken, mild fish or perhaps egg for anyone who does not like tofu.",
+          "says": "One reader who had no tofu or bok choy used chunks of leftover pork loin and spinach, sautéed with the mushrooms after about 5 minutes. Another suggests chicken, mild fish or perhaps egg for anyone who is not a fan of tofu.",
           "tried": [7],
           "said": [1]
         },
         {
-          "says": "Other green vegetables work. Readers added broccolini to the bok choy or used it in its place, added a cup of sautéed zucchini or broccolini, or cooked half a green cabbage, thinly shredded, with the tofu.",
+          "says": "Readers have used other green vegetables: broccolini, with the bok choy or in its place, a cup of sautéed zucchini or broccolini, or half a green cabbage, thinly shredded, added with the tofu.",
           "tried": [5, 23, 22, 27]
         },
         {
-          "says": "One reader used napa cabbage in place of the bok choy, and roasted it at 425°F because it is less exciting than bok choy when boiled. They call that a good move.",
+          "says": "One reader, whose store had no bok choy, used napa cabbage. They roasted it at 425°F, because it is not as exciting as bok choy when boiled, and call that a good move.",
           "tried": [25]
         },
         {
-          "says": "Frozen udon works in place of the ramen, says one reader, who used fresh shiitakes with it.",
+          "says": "One reader made this with frozen udon noodles and fresh shiitakes, and calls it one of the best things they have made and eaten in recent memory.",
           "tried": [4],
           "change": [
-            {"step": "boil-noodles", "item": "dried ramen noodles", "set": {"item": "udon", "qty": null, "note": "frozen"}},
+            {"step": "cook-mushrooms", "item": "fresh mushrooms", "set": {"note": "shiitake, sliced"}},
+            {"step": "boil-noodles", "item": "dried ramen noodles", "set": {"item": "udon", "qty": null, "note": "frozen; amount not given"}},
             {"step": "boil-noodles", "replace": ["ramen noodles", "udon noodles"]}
           ]
         },
         {
-          "says": "Soft yakisoba noodles from the refrigerated section work too, one reader found.",
+          "says": "One reader used soft yakisoba noodles from the refrigerated section, and found the dish tasty overall.",
           "tried": [23],
           "change": [
-            {"step": "boil-noodles", "item": "dried ramen noodles", "set": {"item": "yakisoba noodles", "qty": null, "note": "soft, from the refrigerated section"}},
+            {"step": "boil-noodles", "item": "dried ramen noodles", "set": {"item": "yakisoba noodles", "qty": null, "note": "soft, from the refrigerated section; amount not given"}},
             {"step": "boil-noodles", "replace": ["ramen noodles", "yakisoba noodles"]}
           ]
         },
@@ -264,30 +283,24 @@
           ]
         },
         {
-          "says": "One reader had no tahini and left it out. They found the dish better than good but not amazing, and very salty.",
+          "says": "One reader had no tahini and left it out. They found the dish very salty, and better than good but not amazing.",
           "tried": [26]
         },
         {
-          "says": "One reader suggests peanut or sesame oil for the cooking oil.",
-          "said": [20],
-          "change": [
-            {"step": "cook-mushrooms", "item": "canola oil", "remove": true},
-            {"step": "cook-mushrooms", "add": {"or": [{"qty": "1 to 2 tablespoons", "item": "peanut oil"}, {"qty": "1 to 2 tablespoons", "item": "sesame oil"}]}},
-            {"step": "cook-tofu", "item": "canola oil", "remove": true},
-            {"step": "cook-tofu", "add": {"or": [{"qty": "2 tablespoons", "item": "peanut oil"}, {"qty": "2 tablespoons", "item": "sesame oil"}]}}
-          ]
+          "says": "One reader says to use peanut or sesame oil instead of olive oil. This recipe calls for canola or vegetable oil, not olive oil.",
+          "said": [20]
         },
         {
-          "says": "One reader used a bit less oil than the recipe says and found it delicious.",
+          "says": "One reader used a bit less oil, among other changes, and found the dish delicious.",
           "tried": [5]
         },
         {
-          "says": "A soft-cooked egg on top really helped the flavor and texture for one reader. Another is counting on a soft-boiled egg to make the leftovers less salty.",
+          "says": "A soft-cooked egg really helped the flavors and textures, one reader says. Another means to add a soft-boiled egg to leftovers that were too salty.",
           "tried": [23],
           "said": [26],
           "change": [
             {"step": "serve", "replace": ["Top with the scallions.", "Top with the scallions and a soft-cooked egg."]},
-            {"step": "serve", "add": {"item": "egg", "note": "soft-cooked, for topping"}}
+            {"step": "serve", "add": {"item": "egg", "note": "soft-cooked, for topping; amount not given"}}
           ]
         },
         {
@@ -299,11 +312,11 @@
           "tried": [24]
         },
         {
-          "says": "It can be prepared ahead. One reader makes the sauce, cuts the bok choy and cooks the mushrooms on the weekend, and divides them into portions. On the day, they boil the noodles, add the bok choy at the end, and heat the mushrooms, sauce and tofu in the empty pot while the noodles drain.",
+          "says": "It can be prepared ahead. One reader made the sauce, cut up the bok choy and cooked the mushrooms on the weekend, and divided them into portions. On the day, they boiled the noodles, added the bok choy at the end, and heated the mushrooms, sauce and tofu in the empty pot while the noodles drained.",
           "tried": [6]
         },
         {
-          "says": "The leftovers are fabulous, says a reader who has made this almost a dozen times.",
+          "says": "The leftovers are fabulous, says the reader who has made this almost a dozen times.",
           "tried": [22]
         },
         {

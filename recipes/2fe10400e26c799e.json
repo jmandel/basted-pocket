@@ -101,7 +101,7 @@
       ],
       "readers": [
         {
-          "says": "Brewed coffee in place of the warm water in the chocolate batter is a favorite. Four readers did this, and all of them loved the loaf. One mixes the coffee and cocoa at the very start, to give it time to get chocolatey.",
+          "says": "Several readers used brewed coffee in place of the warm water in the chocolate batter, and all of them liked the loaf. One mixed the coffee and cocoa at the beginning, to give it plenty of time to get chocolatey.",
           "tried": [9, 11, 19, 25],
           "change": [
             {"step": "make-chocolate-batter", "item": "water", "set": {"item": "brewed coffee"}},
@@ -109,7 +109,7 @@
           ]
         },
         {
-          "says": "Five readers add espresso powder or instant coffee to the cocoa mixture, though none says how much. One of them still found the loaf a bit bland. Another reader might try it next time.",
+          "says": "Several readers added espresso powder or, for one, instant coffee to the cocoa mixture, though none says how much. One of them found the loaf OK but a bit bland. Another reader might try it next time.",
           "tried": [2, 17, 23, 26, 8],
           "said": [12],
           "change": [
@@ -118,7 +118,7 @@
           ]
         },
         {
-          "says": "Greek yogurt works in place of the sour cream. Four readers used it, one of them full-fat, and were happy with the loaf. Two others recommend it.",
+          "says": "Several readers used Greek yogurt in place of the sour cream, one of them full-fat, and liked the loaf. Two others suggest it.",
           "tried": [12, 16, 25, 30],
           "said": [19, 18],
           "change": [
@@ -127,11 +127,11 @@
           ]
         },
         {
-          "says": "Quark and skyr have also worked in place of the sour cream, for a reader who baked the loaf three times in a week.",
+          "says": "One reader, who baked this for the third time in a week, has used quark and skyr in place of the sour cream.",
           "tried": [14]
         },
         {
-          "says": "One reader added just under 80 grams of ricotta to use it up and loved the cake. They may try using only ricotta next time.",
+          "says": "One reader threw in just under 80 grams of ricotta to use it up, and calls the cake awesome. They may try all ricotta next time.",
           "tried": [27],
           "change": [
             {"step": "whisk-pumpkin-base", "add": {"qty": "scant 80 g", "item": "ricotta"}},
@@ -139,18 +139,18 @@
           ]
         },
         {
-          "says": "One reader short of yogurt used half Greek yogurt and half ricotta for the sour cream. They had also halved the sugar on purpose and forgotten to double the flour in a double batch, and it came out like a soft, very buttery bread pudding.",
+          "says": "One reader who had no sour cream and not enough yogurt used half Greek yogurt and half ricotta. They had also halved the sugar on purpose and forgotten to double the flour in a double batch, and it tasted like a soft, very buttery bread pudding.",
           "tried": [10]
         },
         {
-          "says": "The cinnamon is mild. One reader went up to a full teaspoon and found the loaf delicious. Three others would add more. Another says the hint of cinnamon is perfect as it is.",
+          "says": "One reader went up to a full teaspoon of cinnamon, among other changes, and found the loaf delicious. Three others would add more cinnamon too. Another says it is just a hint, which is perfect.",
           "tried": [25],
           "said": [17, 18, 30],
           "against": [2],
           "change": [{"step": "add-cinnamon", "item": "ground cinnamon", "set": {"qty": "1 teaspoon"}}]
         },
         {
-          "says": "One reader added 1/4 teaspoon each of cardamom and nutmeg to the pumpkin batter, and says the result is more sophisticated and more “adult”, though their children loved it too.",
+          "says": "One reader added 1/4 teaspoon each of cardamom and nutmeg to the pumpkin batter. They find the loaf more sophisticated and less sweet than many, with a more “adult” taste, though their children loved it too. They had also used coffee in place of the water.",
           "tried": [19],
           "change": [
             {"step": "add-cinnamon", "add": {"qty": "1/4 teaspoon", "item": "ground cardamom"}},
@@ -159,7 +159,7 @@
           ]
         },
         {
-          "says": "Other warm spices come up too. One reader added a touch of cardamom. Two suggest more fall spices, such as nutmeg, cardamom or ginger, and another may add nutmeg next time, though they don’t feel it is needed.",
+          "says": "Another reader added a touch of cardamom, and calls this easily the best pumpkin recipe they have made. Two suggest more fall spices, one of them naming nutmeg, cardamom or ginger. Another may add nutmeg next time: they don’t feel it is needed, but it could be fun.",
           "tried": [9],
           "said": [18, 30, 25]
         },
@@ -180,16 +180,16 @@
           "tried": [4]
         },
         {
-          "says": "The pumpkin flavor is not strong. One reader says it takes a back seat to the chocolate, and another prefers it that way.",
+          "says": "The pumpkin flavor takes a back seat to the chocolate, one reader says. Another found it not intense, and prefers it that way.",
           "tried": [30, 23]
         },
         {
-          "says": "One reader used a full cup of pumpkin and found the loaf delicious.",
+          "says": "One reader used a full cup of pumpkin, among other changes, and found the loaf delicious.",
           "tried": [25],
           "change": [{"step": "whisk-pumpkin-base", "item": "canned pumpkin purée", "set": {"qty": "1 cup", "also": null}}]
         },
         {
-          "says": "One reader used fresh pumpkin, which they feel keeps any pumpkin recipe lighter, and found the loaf perfect.",
+          "says": "One reader used fresh pumpkin in place of canned, and found the loaf perfect. They feel that fresh keeps any pumpkin recipe lighter.",
           "tried": [13]
         },
         {
@@ -197,48 +197,52 @@
           "tried": [19, 27, 30]
         },
         {
-          "says": "It can take less sugar. One reader cut it to 3/4 cup and called the loaf perfection.",
+          "says": "One reader cut the sugar to 3/4 cup and used Greek yogurt in place of the sour cream, and calls the result perfection.",
           "tried": [16],
-          "change": [{"step": "whisk-pumpkin-base", "item": "granulated sugar", "set": {"qty": "3/4 cup", "also": null}}]
+          "change": [
+            {"step": "whisk-pumpkin-base", "item": "granulated sugar", "set": {"qty": "3/4 cup", "also": null}},
+            {"step": "whisk-pumpkin-base", "item": "sour cream", "set": {"item": "Greek yogurt", "also": null}},
+            {"step": "whisk-pumpkin-base", "replace": ["sour cream", "Greek yogurt"]}
+          ]
         },
         {
-          "says": "It can come out low. One reader’s loaf was only about 2 1/2 inches at its highest. Another had very little rise after cutting the sugar to 1/3 cup and the butter to 1/4 cup, and wondered whether that was why.",
+          "says": "Two readers’ loaves did not rise much. One was only about 2 1/2 inches at its highest. The other had cut the sugar to 1/3 cup and the butter to 1/4 cup, and wondered whether that was why.",
           "tried": [3, 5]
         },
         {
-          "says": "It may need longer in the oven. One reader, who seems to have made two loaves at once, needed more than an hour and says to be sure to test. Another’s took slightly longer than the recipe says.",
+          "says": "It took longer in the oven for two readers. One, who seems to have made two loaves at once, needed more than an hour and says to be sure to test. The other needed slightly longer than the recipe says.",
           "tried": [30, 9]
         },
         {
-          "says": "Readers prefer a chopstick or a skewer to a toothpick for swirling. Two readers used a chopstick, two a wooden skewer and one a metal one, and all liked the result. One says definitely not to try it with a toothpick.",
+          "says": "For swirling, several readers used a chopstick or a skewer. One says definitely not to try it with a toothpick, and that a chopstick works perfectly. Another also says definitely to use the chopstick. One used a wooden skewer instead of a toothpick, and it made a beautiful swirl. Two others used a thin wooden skewer and a metal one.",
           "tried": [17, 11, 22, 23, 26],
           "change": [{"step": "fill-and-swirl", "replace": ["Drag a skewer, toothpick or thin chopstick", "Drag a skewer or thin chopstick"]}]
         },
         {
-          "says": "One reader found the batter so thick that the two were hard to swirl. Another did not find it too thick: they dropped in spoonfuls like a checkerboard and swirled them with a thin wooden skewer.",
+          "says": "One reader found the two batters hard to swirl, because the batter was thick. Another did not find it too thick: they dropped in spoonfuls like a checkerboard and swirled them with a thin wooden skewer.",
           "tried": [28],
           "against": [23]
         },
         {
-          "says": "The cocoa and water may not turn into a liquid. One reader had hardly a slurry at all and wondered whether 3 tablespoons of water is enough.",
+          "says": "One reader did not really have a slurry at all from the cocoa and water, and asks whether 3 tablespoons of water is enough.",
           "tried": [6]
         },
         {
-          "says": "It was moist for one reader who made it as written, with espresso powder added, and not as moist as hoped for another who did the same.",
+          "says": "It was moist for one reader, and not as moist as hoped for another. Both followed the recipe and added espresso powder.",
           "tried": [26],
           "against": [8]
         },
         {
-          "says": "Gluten-free flour works, say two readers. One of them used King Arthur Gluten-Free Measure for Measure Flour.",
+          "says": "Two readers used gluten-free flour. One says it worked perfectly. The other was pleasantly surprised that the loaf turned out so nicely, with King Arthur Gluten-Free Measure for Measure Flour.",
           "tried": [1, 17, 24],
           "change": [{"step": "mix-in-flour", "item": "all-purpose flour", "set": {"item": "gluten-free flour", "also": null}}]
         },
         {
-          "says": "One reader used up two bananas and some coconut yogurt, apparently in place of the pumpkin and the sour cream. They left out the spices and scattered some chocolate chips on top, and it came out beautifully. They think it could be made vegan.",
+          "says": "One reader used up two bananas and some coconut yogurt, apparently in place of the pumpkin and the sour cream. They left out the spices and added a few chocolate chips on top, and it came out beautifully. They think it could be made vegan.",
           "tried": [15]
         },
         {
-          "says": "Browning the butter is one reader’s suggestion for more flavor. They do not say whether they tried it.",
+          "says": "Browning the butter is one reader’s suggestion for enhancing the flavor. They do not say whether they tried it.",
           "said": [18],
           "change": [
             {"step": "whisk-pumpkin-base", "item": "unsalted butter", "set": {"note": "melted and browned"}},
@@ -251,7 +255,7 @@
           "said": [30]
         },
         {
-          "says": "It makes 12 muffins. One reader baked them at 350°F for about 20 minutes and iced some of them with Nutella. They do not say how they prepared the tin.",
+          "says": "One reader made 12 muffins with this recipe. They baked them at 350°F for about 20 minutes and iced some of them with Nutella.",
           "tried": [21]
         },
         {
@@ -263,7 +267,7 @@
           "tried": [12]
         },
         {
-          "says": "Readers serve it for breakfast, with tea, or as dessert with ice cream, pumpkin ice cream in one case. One family asked for it at Thanksgiving in place of pumpkin pie.",
+          "says": "One reader finds it wonderful for breakfast, with tea, or as dessert with a scoop of ice cream. Another served it with pumpkin ice cream, and their family asked for it at Thanksgiving in place of pumpkin pie.",
           "tried": [11, 22]
         }
       ]

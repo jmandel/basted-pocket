@@ -110,7 +110,7 @@
       ],
       "readers": [
         {
-          "says": "One reader left out the ketchup, mixed a little sriracha into the cornstarch for sweetness and spice, and found the dish delicious.",
+          "says": "One reader left out the ketchup, mixed a little sriracha into the cornstarch for sweetness and spice, and found the dish delicious. They also used soy sauce in place of the salt on the tomatoes.",
           "tried": [25],
           "change": [
             {"step": "mix-ketchup-sauce", "item": "ketchup", "remove": true},
@@ -131,7 +131,9 @@
           "tried": [12],
           "change": [
             {"step": "mix-ketchup-sauce", "item": "sugar", "remove": true},
-            {"step": "mix-ketchup-sauce", "replace": ["Stir in the sugar and ketchup", "Stir in the ketchup"]}
+            {"step": "mix-ketchup-sauce", "replace": ["Stir in the sugar and ketchup", "Stir in the ketchup"]},
+            {"step": "thicken-sauce", "item": "sugar", "remove": true},
+            {"step": "thicken-sauce", "replace": ["with salt, sugar or more ketchup", "with salt or more ketchup"]}
           ]
         },
         {
@@ -142,7 +144,9 @@
             {"step": "cut-tomatoes", "add": {"qty": "1 can", "item": "San Marzano tomatoes", "note": "size not given"}},
             {"step": "cut-tomatoes", "replace": ["If you are using fresh tomatoes, core them and cut them into 1/2-inch-wide wedges. If you are using canned tomatoes, keep the juice", "Open the can of tomatoes and keep the juice"]},
             {"step": "mix-ketchup-sauce", "item": "sugar", "remove": true},
-            {"step": "mix-ketchup-sauce", "replace": ["Stir in the sugar and ketchup", "Stir in the ketchup"]}
+            {"step": "mix-ketchup-sauce", "replace": ["Stir in the sugar and ketchup", "Stir in the ketchup"]},
+            {"step": "thicken-sauce", "item": "sugar", "remove": true},
+            {"step": "thicken-sauce", "replace": ["with salt, sugar or more ketchup", "with salt or more ketchup"]}
           ]
         },
         {
@@ -251,5 +255,5 @@
       ]
     }
   ],
-  "readersSkipped": [1, 2, 6, 9, 19, 26]
+  "readersSkipped": [1, 6, 9, 19, 26]
 }

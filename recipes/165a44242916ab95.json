@@ -1,0 +1,313 @@
+{
+  "id": "165a44242916ab95",
+  "sourceHash": "f20a6d68722a",
+  "corrections": [
+    "The saved recipe data for the leeks leaves out slicing 60 g of the green tops into thin strips 8 cm long. The page has it, and it is used here.",
+    "The page does not say which oil goes in the salsa for the eggs."
+  ],
+  "misfits": [
+    {
+      "source": "If you don’t have a spice grinder, … leave it out or use chopped toasted peanuts instead.",
+      "problem": "A fallback that depends on equipment and gives no amount. \"or\" would make the peanuts an equal option.",
+      "did": "Put it in \"before\", so the peanuts are not on the shopping list."
+    },
+    {
+      "source": "1 lime – zest finely grated, to get 1 tsp, then cut into 4 wedges",
+      "problem": "One piece of fruit gives two foods, zest and wedges. Two rows make it look as if more than one lime is needed.",
+      "did": "Wrote a row for each and said in the notes that it is the same lime."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Sticky Bananas with Brown Sugar and Lime",
+      "yield": "Serves 4",
+      "totalMinutes": 35,
+      "equipment": [
+        {"item": "large, ovenproof cast-iron pan", "note": "or a large, ovenproof sauté pan"},
+        {"item": "small frying pan"},
+        {"item": "spice grinder"}
+      ],
+      "before": [
+        {"title": "Bananas", "text": "The bananas should have almost completely yellow skins, with only the faintest bit of brown spotting.", "source": ["1.1"]},
+        {"title": "No spice grinder?", "text": "Without one it is virtually impossible to grind the rice finely enough, so leave the rice out, or use chopped toasted peanuts instead.", "source": ["1.2"]}
+      ],
+      "steps": [
+        {
+          "id": "heat-broiler",
+          "title": "Heat the broiler",
+          "instruction": "Set the broiler to its highest setting.",
+          "source": ["2.1"]
+        },
+        {
+          "id": "toast-rice",
+          "part": "Toasted rice topping",
+          "title": "Toast and grind the rice",
+          "instruction": "Put the rice in a small frying pan over medium heat. Toast until deeply golden, 12 to 15 minutes, shaking the pan from time to time. Transfer to a spice grinder and blitz very finely, then tip into a small bowl. Keep the pan for the sesame seeds.",
+          "minutes": {"active": 12},
+          "ingredients": [{"qty": "1 tablespoon", "item": "white rice", "note": "uncooked"}],
+          "makes": "ground toasted rice",
+          "source": ["2.2", "2.3"]
+        },
+        {
+          "id": "finish-topping",
+          "part": "Toasted rice topping",
+          "title": "Toast the sesame seeds and mix the topping",
+          "instruction": "Put the small frying pan back over medium-high heat. Add the sesame seeds and toast for about 1 minute, shaking the pan regularly, then tip them into the bowl of rice. Add the star anise and mix to combine.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "ground toasted rice"},
+            {"qty": "2 teaspoons", "item": "black sesame seeds"},
+            {"qty": "1/2 teaspoon", "item": "ground star anise"}
+          ],
+          "makes": "rice topping",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "make-caramel",
+          "part": "Bananas",
+          "title": "Make the miso caramel",
+          "instruction": "Put the butter, sugar, star anise and {1 tablespoon} of the crème fraîche in a large, ovenproof cast-iron pan or a large sauté pan. Keep the rest of the crème fraîche for serving. Set the pan over medium heat and stir until the butter has melted and the sugar has dissolved. Take the pan off the heat and whisk in the miso until smooth.",
+          "ingredients": [
+            {"qty": "40 g", "item": "unsalted butter"},
+            {"qty": "70 g", "item": "light brown sugar"},
+            {"qty": "1/2 teaspoon", "item": "ground star anise"},
+            {"qty": "150 g", "item": "crème fraîche"},
+            {"qty": "1 1/2 tablespoons", "item": "white miso"}
+          ],
+          "makes": ["miso caramel", "remaining crème fraîche"],
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "broil-bananas",
+          "part": "Bananas",
+          "title": "Broil the bananas",
+          "instruction": "Add the bananas to the caramel, cut side up, and use a spoon to coat the tops with some of it. Transfer the pan to the oven and broil until the bananas have softened and taken on quite a lot of color, 8 minutes. The time will vary with your broiler.",
+          "minutes": {"wait": 8},
+          "ingredients": [
+            {"from": "miso caramel"},
+            {"qty": "4 medium", "item": "bananas", "note": "semi-ripe, peeled and halved lengthwise"}
+          ],
+          "makes": "sticky bananas",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "serve-bananas",
+          "part": "To serve",
+          "title": "Serve hot from the pan",
+          "instruction": "Sprinkle the lime zest and {1 tablespoon} of the rice topping over the bananas. Serve hot, straight from the pan, with the lime wedges, the remaining crème fraîche and some extra crunchy topping alongside.",
+          "ingredients": [
+            {"from": "sticky bananas"},
+            {"qty": "1 teaspoon", "item": "lime zest", "note": "finely grated, from the lime for the wedges"},
+            {"from": "rice topping"},
+            {"qty": "1", "item": "lime", "note": "zested first, then cut into {4} wedges"},
+            {"from": "remaining crème fraîche"}
+          ],
+          "asides": [{"kind": "know", "text": "The crème fraîche is essential. This is a punchy dessert with sweetness, acidity, saltiness and umami, and the crème fraîche rounds out the flavors and mellows them a little."}],
+          "source": ["6.1", "intro.1"]
+        }
+      ]
+    },
+    {
+      "name": "Potato and Gochujang Braised Eggs",
+      "yield": "Serves 4",
+      "totalMinutes": 70,
+      "equipment": [
+        {"item": "28 cm nonstick, ovenproof sauté pan with a lid"},
+        {"item": "mandoline", "note": "or a food processor with an attachment for batons; a sharp knife also works"},
+        {"item": "rubber gloves", "note": "if you like, for tossing the potatoes"}
+      ],
+      "before": [
+        {"title": "Cutting the vegetables", "text": "Try to stick to 1/2 cm batons and don’t grate the vegetables, because then you won’t get the crispness you’re after. Use a sharp knife or, more conveniently, a mandoline or a food processor with the right attachment.", "source": ["page.5.2", "page.5.3"]},
+        {"title": "Gochujang", "text": "Be sure to find a good-quality gochujang, a fermented Korean red pepper paste. The good ones are much punchier than most supermarket brands.", "source": ["page.5.4"]}
+      ],
+      "steps": [
+        {
+          "id": "heat-pan",
+          "part": "Potatoes and eggs",
+          "title": "Heat the oven and the pan",
+          "instruction": "Heat the oven to 425°F (220°C). Lightly grease a 28 cm nonstick sauté pan that has a lid with a little olive oil, then put it in the oven to heat for 5 minutes.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"item": "olive oil", "note": "for greasing"}],
+          "makes": "hot greased pan",
+          "source": ["7.1", "7.2"]
+        },
+        {
+          "id": "season-potatoes",
+          "part": "Potatoes and eggs",
+          "title": "Coat the potatoes",
+          "instruction": "In a large bowl, toss together the oil, potatoes, kohlrabi, gochujang, miso, garlic and salt until well coated. You may want to wear rubber gloves.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "400 g", "also": "1 to 2 large", "item": "baking potatoes", "note": "peeled and cut into 1/2 cm batons"},
+            {"qty": "1 small", "also": "160 g", "item": "kohlrabi", "note": "peeled and cut into 1/2 cm batons, weighed after peeling"},
+            {"qty": "1 tablespoon", "item": "gochujang"},
+            {"qty": "2 teaspoons", "item": "white miso"},
+            {"qty": "2 small cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "1/4 teaspoon", "item": "salt"}
+          ],
+          "makes": "potato mixture",
+          "source": ["8.1"]
+        },
+        {
+          "id": "bake-potatoes",
+          "part": "Potatoes and eggs",
+          "title": "Bake the potatoes",
+          "instruction": "Take the pan out of the oven, tip in the potato mixture and spread it out evenly. Return the pan to the oven and bake until golden brown and crisp on top, 25 minutes, rotating the pan once halfway.",
+          "minutes": {"wait": 25},
+          "ingredients": [{"from": "hot greased pan"}, {"from": "potato mixture"}],
+          "makes": "crisp potatoes",
+          "source": ["8.2"]
+        },
+        {
+          "id": "bake-eggs",
+          "part": "Potatoes and eggs",
+          "title": "Bake the eggs in the potatoes",
+          "instruction": "Use the back of a dessert spoon to make {8} wells in the potatoes, then crack an egg into each one. Cover the pan and return it to the oven until the whites are cooked and the yolks are still runny, 8 minutes. If you like, use a small spoon to carefully peel away the white film over the yolks and reveal their color. Season the eggs with a little salt.",
+          "minutes": {"wait": 8},
+          "ingredients": [
+            {"from": "crisp potatoes"},
+            {"qty": "8", "item": "eggs"},
+            {"item": "salt", "note": "a little"}
+          ],
+          "makes": "potatoes and eggs",
+          "source": ["9.1", "9.2", "9.3"]
+        },
+        {
+          "id": "make-egg-salsa",
+          "part": "Salsa",
+          "during": "bake-eggs",
+          "title": "Mix the salsa",
+          "instruction": "Mix all the salsa ingredients in a small bowl.",
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "lime juice"},
+            {"qty": "1 teaspoon", "item": "gochujang"},
+            {"qty": "2 tablespoons", "item": "oil", "note": "the source does not say which kind"},
+            {"qty": "2 teaspoons", "item": "chives", "note": "finely chopped"},
+            {"qty": "2 teaspoons", "item": "sesame seeds", "note": "black and white mixed, toasted"}
+          ],
+          "makes": "salsa",
+          "source": ["10.1"]
+        },
+        {
+          "id": "serve-eggs",
+          "part": "To serve",
+          "title": "Serve from the pan",
+          "instruction": "Drizzle the salsa all over the eggs and potatoes. Serve straight from the pan, with the lime wedges alongside to squeeze on top.",
+          "ingredients": [
+            {"from": "potatoes and eggs"},
+            {"from": "salsa"},
+            {"qty": "1", "item": "lime", "note": "cut into {4} wedges"}
+          ],
+          "source": ["10.2"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "The eggs are baked nestled inside a giant rösti with a crisp bottom.", "source": ["page.5.1"]}
+      ]
+    },
+    {
+      "name": "Leeks with Miso and Chives",
+      "yield": "Serves 4 as a starter",
+      "totalMinutes": 80,
+      "equipment": [
+        {"item": "pot wide enough to hold the leeks lengthwise"},
+        {"item": "lid smaller than the pot", "note": "to weigh the leeks down"},
+        {"item": "mortar and pestle", "note": "or the flat of a knife"},
+        {"item": "thermometer for hot oil"}
+      ],
+      "before": [
+        {"title": "Skip the frying", "text": "The fried leek tops and garlic add aroma and crunch. To save time, or to avoid deep-frying, leave them out and serve the leeks with the dressing alone.", "source": ["page.21.3"]}
+      ],
+      "steps": [
+        {
+          "id": "trim-leeks",
+          "part": "Leeks",
+          "title": "Clean and trim the leeks",
+          "instruction": "Take off the tough outer layers of the leeks and wash the leeks well to remove any grit. Cut off the green tops, so that each leek is about 22 cm long, and keep the tops. Finely slice {60 g} of the tops into thin strips 8 cm long. Rinse the strips again, to be sure you have removed any grit, then drain them and dry them thoroughly with a kitchen towel.",
+          "ingredients": [{"qty": "12 medium", "item": "leeks", "note": "trimmed, with some of the green tops left intact"}],
+          "makes": ["trimmed leeks", "leek top strips"],
+          "source": ["11.1", "11.2", "page.29.3", "11.3"]
+        },
+        {
+          "id": "make-dressing",
+          "part": "Miso and chive dressing",
+          "title": "Make the dressing",
+          "instruction": "Pound the ginger with the salt in a mortar, or with the flat of a knife. Put it in a small bowl with the sesame seeds, chives, miso, mirin and vinegar. Stir well to combine and set aside. The olive oil goes on at the end, not in here.",
+          "ingredients": [
+            {"qty": "2 cm", "item": "fresh ginger", "note": "in one piece, peeled and roughly chopped"},
+            {"qty": "1/4 teaspoon", "item": "flaky sea salt"},
+            {"qty": "1 1/2 tablespoons", "item": "sesame seeds", "note": "black and white mixed, well toasted"},
+            {"qty": "5 tablespoons", "item": "chives", "note": "finely chopped"},
+            {"qty": "1 1/2 tablespoons", "item": "white miso"},
+            {"qty": "60 ml", "item": "mirin"},
+            {"qty": "3/4 tablespoon", "item": "rice vinegar"}
+          ],
+          "makes": "miso dressing",
+          "source": ["12.1", "12.2"]
+        },
+        {
+          "id": "simmer-leeks",
+          "part": "Leeks",
+          "title": "Simmer the leeks",
+          "instruction": "Take a pot wide enough to hold the leeks lengthwise. Half-fill it with lightly salted water and put it over medium-high heat. Once the water is simmering, add the leeks and turn the heat down to medium. Put a lid that is smaller than the pot on top of the leeks, to weigh them down and keep them under the water. Simmer gently until a knife goes through easily but the leeks still hold their shape, 20 minutes. Transfer them to a colander and stand them up vertically, so they drain thoroughly.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"from": "trimmed leeks"},
+            {"item": "water", "note": "to half-fill the pot"},
+            {"item": "salt", "note": "to salt the water lightly"}
+          ],
+          "makes": "braised leeks",
+          "source": ["13.1", "13.2", "13.3", "13.4"]
+        },
+        {
+          "id": "fry-tops",
+          "part": "Fried leek tops and garlic",
+          "title": "Fry the leek tops",
+          "instruction": "Line a plate with paper towels. Put the oil in a medium saucepan over medium-high heat. Toss the dried leek strips in the cornstarch. Once the oil is hot, 170°C on a thermometer, fry the strips until golden and crisp, about 2 minutes, stirring with a fork. Transfer them to the plate with a slotted spoon and sprinkle with flaky salt. Leave the oil on for the garlic.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"qty": "300 ml", "fixed": true, "item": "vegetable oil", "note": "for frying"},
+            {"from": "leek top strips"},
+            {"qty": "1 teaspoon", "item": "cornstarch"},
+            {"item": "flaky sea salt", "note": "to sprinkle"}
+          ],
+          "makes": ["fried leek tops", "hot frying oil"],
+          "source": ["14.1", "14.2", "14.3", "14.4"]
+        },
+        {
+          "id": "fry-garlic",
+          "part": "Fried leek tops and garlic",
+          "title": "Fry the garlic",
+          "instruction": "Toss the sliced garlic in the cornstarch. Fry it in the hot oil until crisp and golden brown, about 1 minute, stirring regularly to keep the slices separate. Add it to the plate of fried leek tops and sprinkle with more flaky salt.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "4 cloves", "item": "garlic", "note": "peeled and finely sliced"},
+            {"qty": "1/4 teaspoon", "item": "cornstarch"},
+            {"from": "hot frying oil"},
+            {"from": "fried leek tops"},
+            {"item": "flaky sea salt", "note": "more, to sprinkle"}
+          ],
+          "makes": "fried leek tops and garlic",
+          "source": ["15.1", "15.2"]
+        },
+        {
+          "id": "serve-leeks",
+          "part": "To serve",
+          "title": "Dress and serve",
+          "instruction": "Arrange the braised leeks on a platter and spoon the dressing over them. Drizzle with the olive oil and top with the fried leek tops and garlic. Sprinkle with the extra chives and serve.",
+          "ingredients": [
+            {"from": "braised leeks"},
+            {"from": "miso dressing"},
+            {"qty": "1 tablespoon", "item": "olive oil"},
+            {"from": "fried leek tops and garlic"},
+            {"qty": "1 teaspoon", "item": "chives", "note": "finely chopped"}
+          ],
+          "source": ["16.1", "16.2", "16.3"]
+        }
+      ],
+      "notes": [
+        {"title": "The dressing on other things", "text": "The punchy dressing is the star here, and pairs brilliantly with the mild sweetness of the leeks. It is also great tossed with new potatoes, or drizzled over fish, chicken or tofu.", "source": ["page.21.1", "page.21.2"]}
+      ]
+    }
+  ]
+}

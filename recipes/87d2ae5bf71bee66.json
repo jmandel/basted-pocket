@@ -1,0 +1,334 @@
+{
+  "id": "87d2ae5bf71bee66",
+  "sourceHash": "4e613cdc2659",
+  "corrections": [
+    "Salad: the page lists black pepper with the salt, but no step uses it."
+  ],
+  "misfits": [
+    {
+      "source": "2 lemons, skin finely shaved to get 10 strips; 1 small orange, skin finely shaved to get 4 strips",
+      "problem": "What to buy is the whole fruit, but the recipe uses only strips of its zest.",
+      "did": "Listed the strips of zest, with the fruit they come from in the note."
+    },
+    {
+      "source": "5 eggs, 2 whole, the rest separated to get 3 yolks",
+      "problem": "What to buy is 5 eggs, but eggs and yolks are two foods and nothing adds them together.",
+      "did": "Listed 2 eggs and 3 yolks, with \"from 3 more eggs\" in the note."
+    },
+    {
+      "source": "400g ripe datterini (or cherry) tomatoes, halved",
+      "problem": "The brackets make the cherry tomatoes a fallback, but \"or\" makes both options equal.",
+      "did": "Used \"or\" with the same amount for each."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Cucumber crunch salad with curried cashews",
+      "yield": "Serves 6",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "small baking sheet", "qty": "1", "grows": true},
+        {"item": "small food processor"}
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "part": "Curried cashews",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 325°F (170°C).",
+          "source": ["1.1"]
+        },
+        {
+          "id": "salt-cucumbers",
+          "part": "Salad",
+          "title": "Salt the cucumbers and tomatoes for 30 minutes",
+          "instruction": "In a large bowl, mix the cucumbers and tomatoes with the salt. Leave to sit for 30 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "4", "also": "350 g", "item": "Persian cucumbers", "note": "halved, seeded and cut into 1/2 cm-thick slices"},
+            {"or": [
+              {"qty": "400 g", "item": "datterini tomatoes", "note": "ripe, halved"},
+              {"qty": "400 g", "item": "cherry tomatoes", "note": "ripe, halved"}
+            ]},
+            {"qty": "1/2 teaspoon", "item": "salt"}
+          ],
+          "makes": "salted cucumbers and tomatoes",
+          "source": ["2.1"]
+        },
+        {
+          "id": "roast-cashews",
+          "part": "Curried cashews",
+          "during": "salt-cucumbers",
+          "title": "Roast the cashews",
+          "instruction": "In a small bowl, mix the cashews with the oil, curry powder and salt, then spread them out on a small baking sheet. Roast for 15 minutes, until deeply golden and dark in places. Take them out and leave to cool.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"qty": "100 g", "item": "cashews"},
+            {"qty": "1 teaspoon", "item": "olive oil"},
+            {"qty": "2 1/2 teaspoons", "item": "Madras curry powder"},
+            {"qty": "1/4 teaspoon", "item": "salt"}
+          ],
+          "makes": "curried cashews",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "make-tamarind-dressing",
+          "part": "Tamarind dressing",
+          "during": "salt-cucumbers",
+          "title": "Make the tamarind dressing",
+          "instruction": "Mix the tamarind, maple syrup and lime juice in a small bowl and set aside.",
+          "ingredients": [
+            {"qty": "70 g", "item": "tamarind paste", "note": "called tamarind puree on the page"},
+            {"qty": "1 1/2 tablespoons", "item": "maple syrup"},
+            {"qty": "2 1/2 tablespoons", "item": "lime juice", "note": "fresh, from about {2} limes"}
+          ],
+          "makes": "tamarind dressing",
+          "source": ["4.1"]
+        },
+        {
+          "id": "make-mint-dressing",
+          "part": "Mint dressing",
+          "during": "salt-cucumbers",
+          "title": "Make the mint dressing",
+          "instruction": "Put everything for the dressing in a small food processor and blitz to an almost-smooth green dressing.",
+          "ingredients": [
+            {"qty": "20 g", "item": "fresh mint", "note": "leaves"},
+            {"qty": "2 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "2 tablespoons", "item": "lemon juice", "note": "fresh"},
+            {"qty": "75 ml", "item": "olive oil"},
+            {"qty": "1/2 teaspoon", "item": "salt"}
+          ],
+          "makes": "mint dressing",
+          "source": ["5.1"]
+        },
+        {
+          "id": "layer-salad",
+          "part": "Salad",
+          "title": "Layer the salad and serve",
+          "instruction": "Drain the cucumbers and tomatoes, discarding the liquid they have released. On a large, lipped platter, artfully layer up the cucumbers, tomatoes, onion, carrot, chile, parsley and both dressings. Top with a scattering of the cashews and nigella seeds, and serve.",
+          "ingredients": [
+            {"from": "salted cucumbers and tomatoes"},
+            {"qty": "1", "also": "130 g", "item": "red onion", "note": "peeled and cut into thin rounds"},
+            {"qty": "1 large", "also": "100 g", "item": "carrot", "note": "trimmed, peeled and cut into thin ribbons; the author uses a vegetable peeler"},
+            {"qty": "1", "also": "20 g", "item": "red chile", "note": "thinly sliced into rounds; remove the pith and seeds if you prefer less heat"},
+            {"qty": "20 g", "item": "fresh parsley", "note": "flat-leaf, leaves roughly chopped"},
+            {"from": "tamarind dressing"},
+            {"from": "mint dressing"},
+            {"from": "curried cashews"},
+            {"qty": "1/2 teaspoon", "item": "nigella seeds", "note": "toasted"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page also lists black pepper with the salt, but never says when to use it."}
+          ],
+          "source": ["6.1", "6.2", "6.3"]
+        }
+      ],
+      "notes": [
+        {"title": "Serving", "text": "This fresh, crunchy salad is the perfect accompaniment to all kinds of savory rice dishes.", "source": ["intro.1"]}
+      ]
+    },
+    {
+      "name": "Italian rice cake",
+      "yield": "Serves 8",
+      "totalMinutes": 225,
+      "equipment": [
+        {"item": "23 cm round springform pan", "qty": "1", "grows": true},
+        {"item": "stand mixer with a whisk attachment"}
+      ],
+      "steps": [
+        {
+          "id": "cook-rice",
+          "title": "Cook the rice in the milk",
+          "instruction": "Put the milk, cream, rice, vanilla, lemon zest and orange zest in a large saucepan and add the sugar and salt. Bring to a simmer over medium-high heat, stirring every now and then. As soon as it starts to simmer, turn the heat down to medium-low. Simmer, stirring regularly, for 25 minutes, until the rice is cooked and the milk is thick and creamy.",
+          "minutes": {"active": 25},
+          "ingredients": [
+            {"qty": "1 liter", "item": "whole milk"},
+            {"qty": "200 ml", "item": "heavy cream"},
+            {"qty": "200 g", "item": "arborio rice"},
+            {"qty": "2", "item": "vanilla beans", "note": "split and seeds scraped out; the seeds and the pods both go in"},
+            {"qty": "10 strips", "item": "lemon zest", "note": "finely shaved from {2} lemons"},
+            {"qty": "4 strips", "item": "orange zest", "note": "finely shaved from {1} small orange"},
+            {"qty": "110 g", "item": "superfine sugar"},
+            {"qty": "1/3 teaspoon", "item": "salt"}
+          ],
+          "makes": "hot milky rice",
+          "source": ["7.1", "7.2"]
+        },
+        {
+          "id": "cool-rice",
+          "title": "Cool the rice for about 1 hour",
+          "instruction": "Leave the rice to cool, stirring occasionally, until it is lukewarm, about 1 hour. It will seem as if there is still a lot of liquid, but the rice will continue to absorb it as it cools. Remove and discard the vanilla pods.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "hot milky rice"}],
+          "makes": "lukewarm rice",
+          "source": ["7.3", "7.4"]
+        },
+        {
+          "id": "prepare-pan",
+          "title": "Heat the oven and line the pan",
+          "instruction": "Heat the oven to 425°F (220°C). Butter and line the base and sides of a round 23 cm springform pan.",
+          "ingredients": [{"item": "butter", "note": "for greasing"}],
+          "makes": "lined pan",
+          "source": ["8.1", "8.2"]
+        },
+        {
+          "id": "mix-cake",
+          "title": "Beat the eggs and mix the cake",
+          "instruction": "Put the whole eggs, egg yolks and sugar in a stand mixer with the whisk attachment in place and add the starch. Beat on medium-high speed for 3 minutes, until moussy and tripled in volume. Fold the egg mixture into the rice in the saucepan until fully incorporated. There is no need to be too gentle here, because it will take a few turns to get it fully mixed in. Pour into the lined pan.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "2", "item": "eggs", "note": "whole"},
+            {"qty": "3", "item": "egg yolks", "note": "from {3} more eggs; save the whites for another use"},
+            {"qty": "50 g", "item": "superfine sugar"},
+            {"qty": "2 teaspoons", "item": "tapioca starch"},
+            {"from": "lukewarm rice"},
+            {"from": "lined pan"}
+          ],
+          "makes": "unbaked cake",
+          "source": ["9.1", "9.2", "page.8"]
+        },
+        {
+          "id": "bake-cake",
+          "title": "Bake the cake, then leave it in the oven",
+          "instruction": "Sprinkle the sugar over the top of the cake. Bake for 20 minutes, then turn off the heat but leave the cake inside for another 20 minutes.",
+          "minutes": {"wait": 40},
+          "ingredients": [
+            {"from": "unbaked cake"},
+            {"qty": "15 g", "item": "superfine sugar"}
+          ],
+          "makes": "baked cake",
+          "source": ["10.1"]
+        },
+        {
+          "id": "cool-cake",
+          "title": "Cool for about 1 hour 30 minutes, then serve",
+          "instruction": "Take the cake out and leave it to cool until it is at room temperature, about 1 hour 30 minutes. Cut into thick wedges and serve.",
+          "minutes": {"wait": 90},
+          "ingredients": [{"from": "baked cake"}],
+          "source": ["10.2"]
+        }
+      ],
+      "notes": [
+        {"title": "What it is", "text": "This is inspired by the sweet rice cakes so popular in northern Italy. In this version, Basque cheesecake meets rice pudding: a creamy, fragrant rice cake that is soft set and scorched on top.", "source": ["page.4.1", "page.4.2"]},
+        {"title": "Make ahead", "text": "The cake is best served at room temperature. If you have made it in advance and kept it in the fridge, take it out an hour or so before serving, so that it is not chilled.", "source": ["page.4.3"]}
+      ]
+    },
+    {
+      "name": "Allspice chicken and rice with dill and yogurt",
+      "yield": "Serves 4",
+      "totalMinutes": 145,
+      "equipment": [
+        {"item": "large sauté pan with a lid", "qty": "1", "grows": true},
+        {"item": "baking sheet", "qty": "1", "grows": true}
+      ],
+      "steps": [
+        {
+          "id": "soak-rice",
+          "part": "Rice",
+          "title": "Wash the rice and soak it for 1 hour",
+          "instruction": "Put the rice in a medium bowl and wash it under cold running water until the water runs clear. Cover with fresh cold water, leave to soak for 1 hour, then drain.",
+          "minutes": {"wait": 60},
+          "ingredients": [
+            {"qty": "300 g", "item": "basmati rice"},
+            {"item": "water", "note": "cold, to cover the rice"}
+          ],
+          "makes": "soaked rice",
+          "source": ["11.1", "11.2"]
+        },
+        {
+          "id": "marinate-chicken",
+          "part": "Chicken",
+          "during": "soak-rice",
+          "title": "Marinate the chicken for 30 minutes to 1 hour",
+          "instruction": "Put the chicken in a large bowl with the lemon juice, garlic, salt and pepper and toss to coat. Leave to marinate at room temperature for 30 minutes to 1 hour.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "6", "also": "850 g", "item": "chicken thighs", "note": "skin on, bone in"},
+            {"qty": "2 tablespoons", "item": "lemon juice"},
+            {"qty": "2 cloves", "item": "garlic", "note": "peeled and finely minced"},
+            {"qty": "1/2 tablespoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "marinated chicken",
+          "source": ["12.1"]
+        },
+        {
+          "id": "caramelize-onions",
+          "part": "Rice",
+          "title": "Caramelize the onions",
+          "instruction": "Put a large sauté pan that has a lid over medium-high heat. Once it is hot, add the butter and oil and let the butter melt. Add the onions, chopped dill, garlic, thyme and salt and cook, stirring frequently, for 25 minutes, until the onions have caramelized and turned dark brown.",
+          "minutes": {"active": 25},
+          "ingredients": [
+            {"qty": "100 g", "item": "butter"},
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "4", "also": "750 g", "item": "onions", "note": "peeled and thinly sliced"},
+            {"qty": "20 g", "item": "fresh dill", "note": "chopped, stems and all"},
+            {"qty": "5 cloves", "also": "25 g", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "20 g", "item": "fresh thyme", "note": "leaves picked, stems discarded"},
+            {"qty": "1/4 teaspoon", "item": "salt"}
+          ],
+          "makes": "caramelized onions",
+          "source": ["13.1", "13.2"]
+        },
+        {
+          "id": "add-spices",
+          "part": "Rice",
+          "title": "Set some onions aside and add the spices",
+          "instruction": "Transfer about {100 g} of the onion mixture to a bowl. Add the pine nuts, allspice and cinnamon to the onions still in the pan and cook, stirring, for another 2 minutes.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"from": "caramelized onions"},
+            {"qty": "2 tablespoons", "item": "pine nuts"},
+            {"qty": "3 teaspoons", "item": "ground allspice"},
+            {"qty": "1 teaspoon", "item": "ground cinnamon"}
+          ],
+          "makes": ["reserved onions", "spiced onions"],
+          "source": ["14.1"]
+        },
+        {
+          "id": "cook-rice",
+          "part": "Rice",
+          "title": "Cook the rice, covered, for 30 minutes, then steam it for 10",
+          "instruction": "Stir the drained rice and salt into the spiced onions, then pour in the boiling water. Stir, cover the pan and leave to cook over low heat for 30 minutes. Take off the heat and leave the rice to steam gently, still covered, for 10 minutes.",
+          "minutes": {"wait": 40},
+          "ingredients": [
+            {"from": "spiced onions"},
+            {"from": "soaked rice"},
+            {"qty": "3/4 teaspoon", "item": "salt"},
+            {"qty": "375 ml", "item": "water", "note": "boiling"}
+          ],
+          "makes": "cooked rice",
+          "source": ["15.1", "15.2", "15.3"]
+        },
+        {
+          "id": "roast-chicken",
+          "part": "Chicken",
+          "during": "cook-rice",
+          "title": "Roast the chicken for 40 minutes",
+          "instruction": "While the rice is cooking, heat the oven to 390°F (200°C) and line a baking sheet with parchment paper. Put the chicken and all its marinade on the sheet. Roast for 40 minutes, until the skin is crisp and golden brown and the juices run clear when you poke the tip of a small, sharp knife into the thickest part of the thigh.",
+          "minutes": {"wait": 40},
+          "ingredients": [{"from": "marinated chicken"}],
+          "makes": "roast chicken",
+          "source": ["16.1", "16.2"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Put the chicken on the rice and serve",
+          "instruction": "Transfer the roast chicken to the top of the rice, then pour over any juices from the baking sheet. Serve straight from the pan, topped with the reserved onions and dill fronds, with the yogurt in a bowl on the side.",
+          "ingredients": [
+            {"from": "roast chicken"},
+            {"from": "cooked rice"},
+            {"from": "reserved onions"},
+            {"item": "fresh dill", "note": "a few fronds, to garnish"},
+            {"qty": "200 g", "item": "Greek yogurt"}
+          ],
+          "source": ["17.1", "17.2"]
+        }
+      ],
+      "notes": [
+        {"title": "Serving", "text": "This pairs especially well with the cucumber crunch salad with curried cashews, but any crunchy fresh salad will do.", "source": ["page.14.2"]}
+      ]
+    }
+  ]
+}

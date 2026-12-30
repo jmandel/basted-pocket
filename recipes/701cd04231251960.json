@@ -58,30 +58,47 @@
       ],
       "readers": [
         {
-          "says": "The puff may not puff. It did not puff for five readers, one of whom had followed the recipe precisely and another who had read the other comments first. Three of them say it was delicious all the same. It did puff for others.",
+          "says": "It did not puff for several readers. One of them had followed the recipe precisely, one had read the other comments first, and two had used more cheese by going by its weight. Several of them say it was delicious all the same. It did puff for others.",
           "tried": [8, 9, 10, 14, 23],
           "against": [16, 22]
         },
         {
-          "says": "Measure the cheese by the cup, not by weight. Two readers went by the 3 ounces, and it was too much cheese: theirs did not puff. One says 3 ounces is far more than 3/4 cup.",
+          "says": "Two readers went by the 3 ounces of cheese rather than the 3/4 cup, and it was too much: theirs did not puff. One says 3 ounces is far more than 3/4 cup.",
           "tried": [23, 10],
           "change": [{"step": "make-batter", "item": "Gruyère", "set": {"also": null}}]
         },
         {
-          "says": "Even 3/4 cup of cheese is too much for it to puff, says one reader who has made this many times. They use less, without saying how much.",
+          "says": "Even 3/4 cup of cheese is too much and it won’t puff, says one reader who has made this many times. They say to use less, but not how much.",
           "tried": [1]
         },
         {
-          "says": "Heat the skillet in the oven while the oven heats, so the batter goes into a very hot pan. Two readers call this the step the recipe leaves out, and one says it matters most for a good puff. Some melt the butter in the pan as it heats, and one who does so for a similar pancake warns not to let it burn. Two add the butter only once the pan is hot, and one of them says the pan can also be heated on the stovetop. Another did that, and it turned out great.",
-          "tried": [16, 11, 15, 27],
-          "said": [6, 5, 2, 10, 12],
+          "says": "Two readers heat the pan in the oven while the oven heats, and add the butter only once it is hot, just before the batter. One of them calls this the most important step for a good puff, and one the recipe leaves out. The other says the pan can be started on top of the stove instead. A third used a preheated cast-iron pan and got nice flaky, golden edges. Two others say to preheat the pan, or plan to.",
+          "tried": [16, 15, 7],
+          "said": [2, 10],
           "change": [
             {"step": "heat-oven", "replace": ["Heat the oven to 400°F.", "Put the 9-inch skillet you will bake in into the oven, and heat the oven to 400°F."]},
             {"step": "bake", "replace": ["Melt the butter in a 9-inch", "Take the hot skillet out of the oven. Melt the butter in this 9-inch"]}
           ]
         },
         {
-          "says": "Let the batter rest at room temperature while the oven heats. Four readers do this. One explains that it lets the flour absorb the liquid, and another thinks the batter puffs up more.",
+          "says": "Two other readers melt the butter in the pan while it heats in the oven, one of them with some oil. One of the two also calls this the step the recipe leaves out. A reader who does the same for a similar pancake recommends it here, and warns not to let the butter burn.",
+          "tried": [11, 27],
+          "said": [6, 5],
+          "change": [
+            {"step": "heat-oven", "replace": ["Heat the oven to 400°F.", "Put the butter in the 9-inch skillet you will bake in, put the skillet into the oven, and heat the oven to 400°F. Don’t let the butter burn."]},
+            {"step": "heat-oven", "add": {"qty": "3 tablespoons", "item": "unsalted butter"}},
+            {"step": "heat-oven", "makes": "hot skillet with butter"},
+            {"step": "bake", "item": "unsalted butter", "remove": true},
+            {"step": "bake", "add": {"from": "hot skillet with butter"}},
+            {"step": "bake", "replace": ["Melt the butter in a 9-inch ovenproof skillet and swirl it", "Take the hot skillet out of the oven and swirl the butter"]}
+          ]
+        },
+        {
+          "says": "One reader heated the skillet and melted the butter on the stovetop while the oven heated and the batter rested for a few minutes, and it turned out great.",
+          "tried": [12]
+        },
+        {
+          "says": "Several readers let the batter rest, most of them while the oven heats. One says to do it at room temperature, so the flour can absorb the liquid. Another thinks it puffs up more. One rested it for only a few minutes.",
           "tried": [16, 18, 27, 12],
           "said": [2, 10],
           "change": [
@@ -89,7 +106,7 @@
           ]
         },
         {
-          "says": "Mix everything but the cheese in a blender, to get more air into the batter. Two readers do, and a third, who does so for a similar pancake, recommends it here. Another is sure that it helps the puff, but whisked by hand and it turned out fine.",
+          "says": "Two readers mix the batter in a blender. One does everything but the cheese that way, to aerate it well for a good puff, and the other says the batter comes together best like that. A third, who does so for a similar pancake, recommends it here. Another is sure that it helps the puff, but whisked by hand and it turned out fine.",
           "tried": [16, 27],
           "said": [6, 5, 12],
           "change": [
@@ -114,7 +131,7 @@
           ]
         },
         {
-          "says": "For a better puff, start with eggs at room temperature and milk that is a little warmer than that, after 20 to 40 seconds in the microwave. This comes from one reader, who does it for a similar pancake and made this one as written.",
+          "says": "For a better puff, one reader says to start with eggs at room temperature and milk that is a bit warmer than that, after 20 to 40 seconds in the microwave. They do this for a similar pancake, and had not yet tried it with this one.",
           "said": [6, 5],
           "change": [
             {"step": "make-batter", "item": "eggs", "set": {"note": "at room temperature"}},
@@ -131,7 +148,7 @@
           ]
         },
         {
-          "says": "30 minutes can be too long. One reader, who used a preheated cast-iron pan, found the edges a bit dark and says 20 to 25 minutes at most. Another found 25 minutes perfect. A third was done in about 20, in a convection oven at 400°F. All three put the batter into a preheated pan.",
+          "says": "30 minutes was too long for some who put the batter into a preheated pan. One of them, with cast iron, found the edges a bit dark and says to try 20 to 25 minutes at most. Another found 25 minutes perfect. A third was done in about 20, in a convection oven at 400°F.",
           "tried": [7, 11, 27],
           "change": [
             {"step": "bake", "replace": ["Bake the puff 30 minutes", "Bake the puff 20 to 25 minutes"]},
@@ -140,7 +157,7 @@
           ]
         },
         {
-          "says": "The pan makes a difference. One reader baked two, and the one in cast iron was much quicker, puffier and browner than the one in stainless steel.",
+          "says": "One reader baked two, one in cast iron and one in stainless steel. The one in cast iron baked much quicker, and came out puffier and browner.",
           "tried": [22],
           "change": [{"step": "bake", "replace": ["ovenproof skillet", "cast-iron skillet"]}]
         },
@@ -149,7 +166,7 @@
           "tried": [4]
         },
         {
-          "says": "One reader found it a bit greasy and will use less butter next time.",
+          "says": "One reader found it just a bit greasy and will use less butter next time.",
           "tried": [11]
         },
         {
@@ -158,21 +175,17 @@
           "change": [{"step": "bake", "item": "unsalted butter", "set": {"item": "salted butter"}}]
         },
         {
-          "says": "One reader melts some oil along with the butter in the skillet.",
-          "tried": [27]
-        },
-        {
-          "says": "Cheddar works, says one reader who had no Gruyère. Two others say any cheese you can grate will do.",
+          "says": "One reader who had no Gruyère used cheddar, and found the puff delicious. Two others say any cheese you can grate will do.",
           "tried": [28],
           "said": [12, 16],
           "change": [{"step": "make-batter", "item": "Gruyère", "set": {"item": "cheddar", "also": null}}]
         },
         {
-          "says": "To make it taste cheesier, one reader says to add a dash of Tabasco and a little Dijon mustard, rounded out with a pinch of “HDP”, probably herbes de Provence.",
+          "says": "To make it taste cheesier, one reader says to add a dash of Tabasco and a tad of Dijon mustard, rounded out with a pinch of “HDP”, probably herbes de Provence.",
           "said": [2],
           "change": [
             {"step": "make-batter", "add": {"qty": "1 dash", "item": "Tabasco"}},
-            {"step": "make-batter", "add": {"item": "Dijon mustard", "note": "a little"}},
+            {"step": "make-batter", "add": {"item": "Dijon mustard", "note": "a tad"}},
             {"step": "make-batter", "add": {"qty": "1 pinch", "item": "herbes de Provence"}}
           ]
         },
@@ -193,12 +206,12 @@
           ]
         },
         {
-          "says": "What to expect: flaky golden edges and a custardy, cheesy center. Readers compare it to a giant Yorkshire pudding with cheese, a cheesy Dutch baby, or quiche.",
+          "says": "One reader’s had flaky golden edges and a custardy, cheesy center. Others compare it to a giant Yorkshire pudding with cheese, a cheesy Dutch baby, or quiche.",
           "tried": [7, 8, 12, 28, 6],
           "said": [30]
         },
         {
-          "says": "It can be made smaller. One reader made a third of the recipe for one person, in a small baking dish. With no 1/6 cup measure for the milk and flour, they half-filled a 1/3 cup one by eye.",
+          "says": "One reader made a third of the recipe for one person, in a small baking dish, and found it very delicious. With no 1/6 cup measure for the milk and flour, they half-filled a 1/3 cup one by eye.",
           "tried": [13]
         },
         {
@@ -206,7 +219,7 @@
           "tried": [22]
         },
         {
-          "says": "Readers have served it with Guinness pie or Guinness stew, with baked salmon and green beans, and with a green salad and rosemary olives. One suggests it for breakfast, with mixed berries and maybe coffee cake or muffins.",
+          "says": "Readers have served it with Guinness stew, with baked salmon and green beans, and with a green salad and rosemary olives. One finds it perfect with something like a Guinness pie. Another suggests it for breakfast, with mixed berries and maybe coffee cake or muffins.",
           "tried": [20, 28, 11, 9],
           "said": [3]
         },

@@ -132,7 +132,7 @@
       ],
       "readers": [
         {
-          "says": "The scallions, chiles and garlic can burn. After making this a few times, one reader now waits until the tofu is nicely browned and adds them for the last 3 to 5 minutes of cooking.",
+          "says": "After making this a few times, one reader now waits until the tofu is nicely browned and adds the scallions, chiles and garlic for the last 3 to 5 minutes of cooking. Otherwise, they find, these burn.",
           "tried": [3],
           "change": [
             {
@@ -177,13 +177,13 @@
             }
           ]
         },
-        {"says": "Another reader learned not to let the scallions and garlic brown, because that led to burning.", "tried": [10]},
+        {"says": "One reader learned not to let the scallions and garlic brown, because that led to burning.", "tried": [10]},
         {
           "says": "One reader had a smaller nonstick pan and cooked the full package of tofu in two batches. Each one browned nicely in less than 10 minutes.",
           "tried": [10]
         },
         {
-          "says": "One reader needed longer than the recipe says, 16 to 18 minutes, to get a really good char on the tofu.",
+          "says": "One reader, who also recommends more oil, cooked the tofu longer than the recipe says, 16 to 18 minutes, to get a really good char.",
           "tried": [5],
           "change": [
             {"step": "fry-tofu", "replace": ["until the tofu is golden brown in some spots, 10 to 14 minutes in total", "until the tofu has a really good char, 16 to 18 minutes in total"]},
@@ -191,24 +191,28 @@
           ]
         },
         {
-          "says": "The same reader recommends more oil, 2 to 3 tablespoons.",
+          "says": "One reader, who likes a really good char on the tofu, recommends more oil, 2 to 3 tablespoons.",
           "tried": [5],
           "change": [{"step": "cook-aromatics", "item": "neutral oil", "set": {"qty": "2 to 3 tablespoons"}}]
         },
         {"says": "One reader has never gotten the tofu to brown, and says it does not matter. It is still really delicious with rice.", "tried": [1]},
         {
-          "says": "Answering someone whose tofu stuck to the pan, one reader suggests letting the pan heat up before you add the oil, then letting the oil heat a bit before you add anything else.",
+          "says": "Answering someone whose tofu stuck to the pan, one reader suggests letting the pan heat up before you add the oil, then letting the oil heat a bit before you add anything else. In theory, they say, this closes the pores of the pan so that the food does not stick.",
           "said": [25]
         },
         {
-          "says": "One reader prefers to crumble the tofu by hand for recipes like this. The pieces are craggier and catch more sauce. It takes a little longer, but there is nothing to wash other than your hands.",
+          "says": "Answering someone without a box grater, one reader prefers to crumble the tofu by hand for recipes like this. The pieces are a little craggier, to catch the sauce. It takes a little longer, but there is nothing to wash other than your hands.",
           "tried": [29],
           "change": [
             {"step": "grate-tofu", "replace": ["Grate the tofu", "Crumble the tofu"]},
             {
               "step": "grate-tofu",
               "replace": ["Grate it on the large holes of a box grater. If small pieces break off, slice them very thinly.", "Crumble it with your hands into craggy pieces, which catch the sauce."]
-            }
+            },
+            {"step": "grate-tofu", "makes": "crumbled tofu"},
+            {"step": "fry-tofu", "item": "grated tofu", "remove": true},
+            {"step": "fry-tofu", "add": {"from": "crumbled tofu"}},
+            {"step": "fry-tofu", "replace": ["the grated tofu", "the crumbled tofu"]}
           ]
         },
         {
@@ -217,21 +221,21 @@
         },
         {"says": "Trader Joe’s has a high-protein, super-firm tofu that one reader finds works really well here.", "tried": [22]},
         {
-          "says": "Four readers used gochujang in place of the gochugaru, one of them without noticing the difference in name, and all of them liked it.",
+          "says": "Several readers used gochujang in place of the gochugaru, one of them without noticing that they are different, and all of them liked it.",
           "tried": [8, 26, 28, 30]
         },
         {
-          "says": "One of them used only half as much gochujang as the recipe has gochugaru, and it was still quite spicy.",
+          "says": "One reader used gochujang in place of the gochugaru, only half the amount, and it was still quite spicy. They had also made double the sauce for a 200 g block of tofu.",
           "tried": [8],
           "change": [{"step": "make-sauce", "item": "gochugaru", "set": {"item": "gochujang", "qty": "1 1/2 teaspoons", "note": null}}]
         },
-        {"says": "The two are not the same: gochugaru is more like red pepper flakes, and relatively mild, while gochujang is a spicy, sweet paste.", "said": [21]},
+        {"says": "One reader explains the difference: gochugaru is more like red pepper flakes, and relatively mild, while gochujang is a spicy, sweet paste. They think that would be tasty too.", "said": [21]},
         {
-          "says": "One reader first made this with regular red pepper flakes and paprika. When they found gochugaru for the second time, it put the flavor over the top.",
+          "says": "One reader made this the first time with regular red pepper flakes and paprika. The second time they were able to find gochugaru, and it put the flavor over the top.",
           "tried": [5]
         },
         {
-          "says": "One reader, the one who used half as much gochujang, made double the sauce for a 200 g block of tofu. They were glad, because it would have been overly dry otherwise.",
+          "says": "One reader made double the sauce for a 200 g block of tofu, and was glad, because it would have been overly dry otherwise. Theirs had gochujang, half as much, in place of the gochugaru.",
           "tried": [8],
           "change": [
             {"step": "grate-tofu", "item": "super-firm tofu", "set": {"qty": "200 g", "also": null}},
@@ -272,19 +276,19 @@
           "change": [{"step": "make-sauce", "item": "Chinese black vinegar", "set": {"item": "apple cider vinegar"}}]
         },
         {
-          "says": "Most Chinese black vinegar is fermented with grains. One reader quotes this substitute: 2 parts rice vinegar to 1 part aged balsamic vinegar.",
+          "says": "One reader quotes a source that says most Chinese black vinegar is fermented with grains, and to substitute 2 parts rice vinegar to 1 part aged balsamic vinegar.",
           "said": [20],
           "change": [
             {"step": "make-sauce", "item": "Chinese black vinegar", "set": {"item": "rice vinegar", "qty": "2 teaspoons"}},
             {"step": "make-sauce", "add": {"qty": "1 teaspoon", "item": "balsamic vinegar", "note": "aged"}}
           ]
         },
-        {"says": "One reader found black vinegar worth getting to know. It was new to their family and is now a treasured ingredient.", "tried": [16]},
+        {"says": "Black vinegar was new to one reader’s family and is now a treasured ingredient. They say it works really nicely here.", "tried": [16]},
         {"says": "One reader added chile oil.", "tried": [4]},
         {"says": "Garlic chile crisp is a tasty topping, one reader says.", "said": [6]},
         {"says": "One reader plans to try black bean sauce next time.", "said": [10]},
         {
-          "says": "For extra vegetables, one reader adds green beans or asparagus, chopped small, just before the sauce.",
+          "says": "For extra vegetables, one reader likes to add green beans or asparagus, chopped small, right after the scallions, chiles and garlic and before the sauce. They add those late, once the tofu is browned.",
           "tried": [3]
         },
         {
@@ -294,13 +298,13 @@
         {"says": "One reader puts it on quinoa, which adds even more texture.", "tried": [12]},
         {"says": "One reader has also served it with noodles stir-fried with baby bok choy. They say it is delicious with a fried egg.", "tried": [16]},
         {
-          "says": "Something with cucumber goes well with it. One reader made the cucumber side dish from the author’s YouTube video. Another served basmati rice and a simple salad of cucumber, radishes and rice vinegar, a cool and crunchy contrast to the spice.",
+          "says": "Two readers served it with cucumber. One made the cucumber side dish from the YouTube video, and says it was an amazing accompaniment. Another served basmati rice and a simple salad of cucumber, radishes and rice vinegar, a cool and crunchy contrast to the spice.",
           "tried": [7, 8]
         },
-        {"says": "Do not expect it to taste like chicken, say two readers who liked it.", "tried": [2, 9]},
-        {"says": "It can win over people who do not usually like tofu, one reader says. Another has made it many times for a family of omnivores and one vegetarian.", "tried": [12, 16]},
+        {"says": "It does not taste like chicken, say two readers who liked it. One of them is thankful for that.", "tried": [2, 9]},
+        {"says": "It is fabulous even for people who do not like tofu, one reader says, and will win them over. Another has made it many times for a family of omnivores and one vegetarian.", "tried": [12, 16]},
         {
-          "says": "Readers who like grating tofu also use it for tofu scrambles, and recommend two other NYT Cooking recipes: Crispy Tofu Tacos and chickpea picadillo.",
+          "says": "One reader, sold on grating tofu, says it is also great for tofu scrambles and for the Crispy Tofu Tacos on NYT Cooking. Another calls those tacos one of the best things they have ever eaten. A third suggests the NYT chickpea picadillo, which uses grated extra-firm tofu but works great with super-firm.",
           "said": [17, 18, 23]
         }
       ]

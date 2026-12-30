@@ -1,0 +1,281 @@
+{
+  "id": "28d050c04657399a",
+  "sourceHash": "747dbaa2348a",
+  "corrections": [
+    "For the bánh mì, the page says \"drain the carrot, a tablespoon of its pickling liquid\", with a word missing. It then uses the reserved pickle juice, so it is written here as reserving a tablespoon."
+  ],
+  "misfits": [
+    {
+      "source": "Fry the pieces of pork for four minutes on one side and one to two minutes on all the other sides",
+      "problem": "\"minutes\" cannot hold one time for the first side and another for each of the others.",
+      "did": "Counted 5 minutes: the first side and the low end for one more. The instruction has the full times."
+    },
+    {
+      "source": "1½ tbsp harissa (or to taste)",
+      "problem": "The amount is only a suggestion, and no field says so.",
+      "did": "Put \"or to taste\" in the note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Scrambled Tofu with Avocado and Cucumber Salad",
+      "yield": "Serves 6",
+      "totalMinutes": 25,
+      "equipment": [{"item": "large frying pan"}, {"item": "potato masher"}],
+      "steps": [
+        {
+          "id": "fry-onions",
+          "part": "Scrambled tofu",
+          "title": "Fry the onions",
+          "instruction": "Heat the oil in a large frying pan over medium-high heat. Add the onions and fry until caramelized and soft, 10 minutes, stirring often.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "2", "item": "onions", "note": "peeled and finely sliced"}
+          ],
+          "makes": "caramelized onions",
+          "source": ["1.1", "2.1"]
+        },
+        {
+          "id": "make-salad",
+          "part": "Avocado and cucumber salad",
+          "during": "fry-onions",
+          "title": "Mix the salad",
+          "instruction": "Mix all the salad ingredients together.",
+          "ingredients": [
+            {"qty": "1/2", "item": "cucumber", "note": "cut in half lengthwise, deseeded and thinly sliced at an angle"},
+            {"qty": "2", "item": "green chiles", "note": "deseeded and thinly sliced"},
+            {"qty": "3", "item": "avocados", "note": "ripe, peeled and thinly sliced"},
+            {"qty": "20 g", "item": "cilantro", "note": "leaves, roughly chopped"},
+            {"qty": "1 tablespoon", "item": "olive oil"},
+            {"qty": "2 tablespoons", "item": "lime juice"},
+            {"qty": "1 teaspoon", "item": "nigella seeds"},
+            {"qty": "1/3 teaspoon", "item": "salt"}
+          ],
+          "makes": "avocado and cucumber salad",
+          "source": ["3.1"]
+        },
+        {
+          "id": "scramble-tofu",
+          "part": "Scrambled tofu",
+          "title": "Scramble the tofu and serve",
+          "instruction": "Stir the harissa into the onions for 1 minute, then add the tofu and salt. Break up the tofu with a potato masher, so it looks a bit like scrambled egg, and cook until hot, 2 minutes more. Serve on the grilled or toasted sourdough, with the salad on the side.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "caramelized onions"},
+            {"qty": "1 1/2 tablespoons", "item": "harissa", "note": "or to taste"},
+            {"qty": "700 g", "item": "silken tofu"},
+            {"qty": "3/4 teaspoon", "item": "salt"},
+            {"qty": "6 slices", "item": "sourdough bread", "note": "grilled or toasted"},
+            {"from": "avocado and cucumber salad"}
+          ],
+          "source": ["4.1", "5.1", "6.1", "page.8"]
+        }
+      ],
+      "notes": [
+        {"title": "When to serve it", "text": "This is a gutsy breakfast, with chile heat and lime zing. If you don’t like that first thing in the morning, serve it as a light supper instead.", "source": ["intro.1", "intro.2", "page.5.1"]}
+      ]
+    },
+    {
+      "name": "Sweet Potato Mash with Herb and Lime Salsa",
+      "yield": "Serves 2 to 4",
+      "totalMinutes": 45,
+      "equipment": [{"item": "oven tray", "qty": "1", "grows": true}, {"item": "parchment paper"}],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "part": "Sweet potatoes",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 390°F (200°C).",
+          "source": ["7.1"]
+        },
+        {
+          "id": "roast-sweet-potatoes",
+          "part": "Sweet potatoes",
+          "title": "Roast the sweet potatoes",
+          "instruction": "Line an oven tray with parchment paper. Season the sweet potatoes with the oil and salt, then lay them flesh side down on the tray. Roast until very soft, 30 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "1 kg", "item": "sweet potatoes", "note": "skin left on, cut in half lengthwise"},
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "1/4 teaspoon", "item": "salt"}
+          ],
+          "makes": "roasted sweet potatoes",
+          "source": ["8.1"]
+        },
+        {
+          "id": "make-herb-salsa",
+          "part": "Herb and lime salsa",
+          "during": "roast-sweet-potatoes",
+          "title": "Make the salsa",
+          "instruction": "Put all the ingredients for the salsa in a bowl and stir to combine.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "5 g", "item": "basil", "note": "leaves, finely chopped"},
+            {"qty": "5 g", "item": "cilantro", "note": "finely chopped"},
+            {"qty": "1/2 clove", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "2 teaspoons", "item": "lime zest", "note": "finely grated, from 2 limes"},
+            {"qty": "1 tablespoon", "item": "lime juice", "note": "from the same limes"},
+            {"qty": "1 pinch", "item": "salt", "note": "a good one"}
+          ],
+          "makes": "herb and lime salsa",
+          "source": ["9.1", "10.1"]
+        },
+        {
+          "id": "mash-and-serve",
+          "part": "To serve",
+          "title": "Mash the sweet potatoes and serve",
+          "instruction": "Once the sweet potatoes are cool enough to handle, take off the skins. They should slide off easily, but you can also scoop out the flesh with a spoon. Mash the flesh with the salt until smooth. Transfer it to a platter and make little dips all over the surface. Spoon the salsa evenly over the top and serve hot.",
+          "ingredients": [
+            {"from": "roasted sweet potatoes"},
+            {"qty": "1/8 teaspoon", "item": "salt"},
+            {"from": "herb and lime salsa"}
+          ],
+          "source": ["11.1", "12.1", "13.1"]
+        }
+      ],
+      "notes": [
+        {"title": "How to serve it", "text": "This mash, or spread, works both as a starter and as a side.", "source": ["page.18.1"]},
+        {"title": "The skins", "text": "The author likes to save the skins after scooping out the flesh, and roast them lightly in the oven for a snack like potato chips.", "source": ["page.18.3"]}
+      ]
+    },
+    {
+      "name": "Pork Belly Bánh Mì",
+      "yield": "Serves 4",
+      "totalMinutes": 100,
+      "equipment": [
+        {"item": "large, high-sided, ovenproof sauté pan with a tight lid", "note": "ideally nonstick"},
+        {"item": "spice grinder", "note": "or a pestle and mortar"}
+      ],
+      "before": [
+        {"title": "The bread", "text": "The baguette needs to be crusty on the outside and very soft inside. The author finds that a supermarket bake-at-home baguette works best.", "source": ["page.29.2"]}
+      ],
+      "steps": [
+        {
+          "id": "make-marinade",
+          "part": "Pork",
+          "title": "Heat the oven and make the marinade",
+          "instruction": "Heat the oven to 390°F (200°C). Put the ginger, garlic, lime leaves and Sichuan peppercorns in a spice grinder and blitz to a coarse paste, or use a pestle and mortar. Transfer the paste to a bowl and stir in the soy sauce, maple syrup and water.",
+          "ingredients": [
+            {"qty": "3 cm", "item": "fresh ginger", "note": "in one piece, peeled and roughly chopped"},
+            {"qty": "3 cloves", "item": "garlic", "note": "peeled"},
+            {"qty": "8", "item": "makrut lime leaves", "note": "fresh, roughly chopped"},
+            {"qty": "1 teaspoon", "item": "Sichuan peppercorns"},
+            {"qty": "100 ml", "item": "dark soy sauce"},
+            {"qty": "100 ml", "item": "maple syrup"},
+            {"qty": "200 ml", "item": "water"}
+          ],
+          "makes": "soy marinade",
+          "source": ["14.1", "15.1", "16.1"]
+        },
+        {
+          "id": "pickle-carrot",
+          "part": "Pickle",
+          "title": "Pickle the carrot for at least 1 hour",
+          "instruction": "Put the carrot, vinegar and salt in a small bowl. Massage them together and leave to pickle for at least 1 hour.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [
+            {"qty": "1", "item": "carrot", "note": "peeled and shaved with a vegetable peeler"},
+            {"qty": "100 ml", "item": "rice vinegar"},
+            {"qty": "1/8 teaspoon", "item": "salt"}
+          ],
+          "makes": "pickled carrot",
+          "source": ["17.1"]
+        },
+        {
+          "id": "fry-pork",
+          "part": "Pork",
+          "during": "pickle-carrot",
+          "title": "Fry the pork",
+          "instruction": "Season the pork with the salt and lots of pepper. Heat the oil over high heat in a large, high-sided, ovenproof and, ideally, nonstick sauté pan. Fry the pork until crisp and a deep golden brown all over, 4 minutes on one side and 1 to 2 minutes on each of the other sides.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "650 g", "item": "pork belly", "note": "boneless and rindless, cut into {4} equal rectangular pieces"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "freshly ground, lots"},
+            {"qty": "1 tablespoon", "item": "vegetable oil"}
+          ],
+          "makes": "fried pork",
+          "source": ["18.1", "19.1", "20.1"]
+        },
+        {
+          "id": "roast-pork",
+          "part": "Pork",
+          "during": "pickle-carrot",
+          "title": "Roast the pork in the marinade",
+          "instruction": "Pour the marinade into the pan and spoon it all over the pork to coat. Cover with a tight lid and roast in the oven for 20 minutes.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"from": "fried pork"}, {"from": "soy marinade"}],
+          "makes": "half-roasted pork",
+          "source": ["21.1"]
+        },
+        {
+          "id": "finish-pork",
+          "part": "Pork",
+          "during": "pickle-carrot",
+          "title": "Turn up the oven and finish roasting",
+          "instruction": "Take off the lid and baste the pork well. Stir the water into the pan juices and put the lid back on. Turn the oven up to 450°F (230°C) and roast for 30 minutes more, basting again halfway through. If the sauce isn’t thick and sticky by then, reduce it on the stovetop later.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "half-roasted pork"}, {"qty": "200 ml", "item": "water"}],
+          "makes": "roasted pork and sauce",
+          "source": ["22.1", "23.1"]
+        },
+        {
+          "id": "rest-pork",
+          "part": "Pork",
+          "during": "pickle-carrot",
+          "title": "Rest and slice the pork",
+          "instruction": "Take off the lid and leave the pork to rest for at least 15 minutes, then cut it into slices of 4 cm x 2 cm.",
+          "minutes": {"wait": 15, "atLeast": true},
+          "ingredients": [{"from": "roasted pork and sauce"}],
+          "makes": "sliced pork and sauce",
+          "source": ["24.1"]
+        },
+        {
+          "id": "mix-mayo",
+          "part": "Mayonnaise",
+          "during": "rest-pork",
+          "title": "Mix the mayonnaise",
+          "instruction": "In a bowl, stir together the crème fraîche and mayonnaise, then refrigerate.",
+          "ingredients": [{"qty": "60 g", "item": "crème fraîche"}, {"qty": "60 g", "item": "mayonnaise"}],
+          "makes": "crème fraîche mayonnaise",
+          "source": ["25.1"]
+        },
+        {
+          "id": "finish-pickle",
+          "part": "Pickle",
+          "title": "Finish the pickle",
+          "instruction": "Drain the carrot, reserving {1 tablespoon} of its pickling liquid. Combine the carrot, cucumber, chiles and reserved liquid, add the salt and toss.",
+          "ingredients": [
+            {"from": "pickled carrot"},
+            {"qty": "1/2", "item": "cucumber", "note": "cut into batons"},
+            {"qty": "2", "item": "red chiles", "note": "finely sliced at an angle; deseed them if you want less heat"},
+            {"qty": "1 pinch", "item": "salt", "note": "a big one"}
+          ],
+          "makes": "pickle mix",
+          "source": ["26.1", "27.1"]
+        },
+        {
+          "id": "assemble-sandwiches",
+          "part": "To serve",
+          "title": "Assemble the bánh mì",
+          "instruction": "Spread the mayonnaise over the bottom slice of each sandwich and top with some of the pickle mix. Put some meat and sauce on top, then scatter with the cilantro and scallions. Drizzle with the fish sauce, sprinkle on the sesame seeds and serve.",
+          "ingredients": [
+            {"qty": "4", "item": "baguettes", "note": "soft ones"},
+            {"from": "crème fraîche mayonnaise"},
+            {"from": "pickle mix"},
+            {"from": "sliced pork and sauce"},
+            {"qty": "30 g", "item": "cilantro", "note": "fresh stalks and leaves"},
+            {"qty": "40 g", "item": "scallions", "note": "finely sliced at an angle"},
+            {"qty": "1 teaspoon", "item": "fish sauce"},
+            {"qty": "1 1/2 tablespoons", "item": "sesame seeds", "note": "toasted"}
+          ],
+          "source": ["28.1", "29.1", "30.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Bánh mì", "text": "Bánh mì is a Vietnamese street food: a loaded roll like a baguette, often filled with fatty cuts of meat, with lots of fresh herbs and pickles for balance.", "source": ["page.29.1"]}
+      ]
+    }
+  ]
+}

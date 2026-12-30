@@ -104,17 +104,16 @@
         },
         {"says": "One reader needed nearly 4 good-sized ears of corn to get 2 cups of kernels.", "tried": [26]},
         {
-          "says": "For more corn flavor, two readers boiled the corn cobs in the pasta water.",
+          "says": "Two readers boiled the corn cobs in the pasta water, one of them to give the pasta extra flavor.",
           "tried": [13, 25],
           "change": [{"step": "cook-pasta", "replace": ["Bring a large pot of well-salted water to a boil.", "Cut the kernels off the corn and put the cobs in a large pot of well-salted water. Bring it to a boil."]}]
         },
         {
-          "says": "One reader makes a stock from the cobs first, simmering them in water for 10 to 15 minutes, and cooks the pasta in it. Another recommends a corn broth for the pasta too.",
+          "says": "One reader makes a stock from the cobs first, simmering them in water for 10 to 15 minutes, and cooks the pasta in it, for more corn taste. Another recommends a corn broth for the pasta too.",
           "tried": [16],
           "said": [6],
           "change": [
-            {"step": "cook-pasta", "replace": ["Bring a large pot of well-salted water to a boil.", "Cut the kernels off the corn and simmer the cobs in a large pot of water for 10 to 15 minutes, to make a stock. Salt it well and bring it to a boil."]},
-            {"step": "cook-pasta", "minutes": {"wait": 10}}
+            {"step": "cook-pasta", "replace": ["Bring a large pot of well-salted water to a boil.", "Cut the kernels off the corn and simmer the cobs in a large pot of water for 10 to 15 minutes, to make a stock. Salt it well and bring it to a boil."]}
           ]
         },
         {
@@ -146,7 +145,7 @@
             {"step": "make-corn-puree", "minutes": {"active": 6, "atLeast": true}}
           ]
         },
-        {"says": "One reader needed closer to 1/2 cup of extra water in the blender to get a pourable texture.", "tried": [26]},
+        {"says": "One reader needed probably closer to 1/2 cup of extra water in the blender to get a pourable texture.", "tried": [26]},
         {
           "says": "One reader found the purée still a little fibrous even after a Vitamix, and strained it through a fine-mesh sieve. They would do it again.",
           "tried": [14],
@@ -158,7 +157,7 @@
           "change": [{"step": "make-corn-puree", "replace": ["Transfer to a blender and purée until smooth", "Transfer to a bowl and purée with a stick blender until smooth"]}]
         },
         {
-          "says": "With no blender, one reader used a potato masher. The sauce was probably less creamy, but still very good.",
+          "says": "With no blender, one reader used a potato masher. It was probably not as creamy, but still so good.",
           "tried": [5],
           "change": [{"step": "make-corn-puree", "replace": ["Transfer to a blender and purée until smooth", "Mash with a potato masher until as smooth as you can get it"]}]
         },
@@ -168,11 +167,13 @@
           "against": [3],
           "change": [
             {"step": "cook-pasta", "replace": ["reserving {1/2 cup}", "reserving more than {1 cup}"]},
+            {"step": "toss-pasta", "replace": ["half of the pasta water", "{1/4 cup} of the pasta water"]},
+            {"step": "toss-pasta", "item": "pasta water", "set": {"qty": "1/4 cup"}},
             {"step": "toss-pasta", "replace": ["then add a little more of the pasta water if the mixture seems too thick", "then add more of the pasta water if the mixture seems too thick, or to keep the pasta glossy and saucier"]}
           ]
         },
         {
-          "says": "One reader could tell that all of the pasta would spread the sauce too thin. They put in about 2/3 of it, and think close to half would make it saucier still. They strongly suggest using less pasta or making more sauce.",
+          "says": "One reader could tell that all of the pasta would spread the sauce too thin. They put in about 2/3 of it, and think close to half would make it saucier still. They strongly suggest using less pasta or making more sauce. They had also left out the Parmesan.",
           "tried": [29],
           "change": [
             {"step": "cook-pasta", "item": "orecchiette", "set": {"qty": "8 ounces"}},
@@ -241,7 +242,7 @@
           "says": "One reader cooked a few cloves of garlic with the scallions and added a little bacon, for a great smoky flavor. It was almost like a summery carbonara.",
           "tried": [30]
         },
-        {"says": "Two others think bacon would be good here. One says it would play off the sweetness.", "said": [18, 27]},
+        {"says": "One reader plans to add bacon, because everything’s better with pork. Another thinks bacon would help play off the sweetness, and add a smokiness that would suit the creamy sauce.", "said": [18, 27]},
         {
           "says": "One reader cooked 1/4 cup of finely diced pancetta in the sauté pan before the butter and corn went in.",
           "tried": [22],
@@ -254,7 +255,7 @@
           "says": "One reader added prosciutto just before the butter, peas along with the whole corn, and lemon zest in place of the juice.",
           "tried": [2]
         },
-        {"says": "One reader boils frozen peas in the pot with the pasta.", "tried": [4]},
+        {"says": "To add a vegetable, one reader says, you can boil some frozen peas in the pot with the pasta.", "said": [4]},
         {
           "says": "One reader added 1 pound of shrimp and a clove of garlic, and used mint. Another also added shrimp.",
           "tried": [20, 13]

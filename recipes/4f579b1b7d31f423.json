@@ -1,0 +1,416 @@
+{
+  "id": "4f579b1b7d31f423",
+  "sourceHash": "ea49bf30448d",
+  "corrections": [
+    "The saved recipe data says \"4 piece fresh ginger\" for the rayu. The page says a 4 cm piece.",
+    "The bread’s oven temperatures do not agree: the page gives 190°C and 390°F for the first part, then 170°C and 375°F. Both numbers are kept."
+  ],
+  "misfits": [
+    {
+      "source": "Cover with clingfilm and refrigerate overnight.",
+      "problem": "\"minutes\" cannot say \"overnight\", and the page gives no number of hours.",
+      "did": "Left \"minutes\" out and put \"overnight\" in the title."
+    },
+    {
+      "source": "Heat the oven to 190C (180C fan)/390F/gas 6 … turn down the temperature to 170C (160C fan)/375F/gas 4",
+      "problem": "The scales disagree. Writing the temperature once with Celsius after it makes the pair look exact.",
+      "did": "Wrote both as given and explained it in an aside and in \"corrections\"."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Deviled Eggs with Tangerine Rayu",
+      "yield": "Serves 6",
+      "totalMinutes": 170,
+      "equipment": [
+        {"item": "medium sauté pan"},
+        {"item": "clean jar with a lid", "note": "for the rayu"},
+        {"item": "piping bag", "note": "or a sandwich bag"}
+      ],
+      "steps": [
+        {
+          "id": "fry-aromatics",
+          "part": "Tangerine rayu",
+          "title": "Fry the scallions, ginger and garlic",
+          "instruction": "Put the oil in a medium sauté pan over medium heat with the scallions, ginger, garlic and salt. Fry until soft and aromatic, 10 minutes, stirring often. Turn the heat down if it starts to color too much.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"qty": "45 ml", "item": "vegetable oil"},
+            {"qty": "3", "item": "scallions", "note": "very finely chopped"},
+            {"qty": "4 cm", "item": "fresh ginger", "note": "in one piece, peeled and finely minced"},
+            {"qty": "3 cloves", "item": "garlic", "note": "peeled and finely minced"},
+            {"qty": "1/8 teaspoon", "item": "salt"}
+          ],
+          "makes": "fried aromatics",
+          "source": ["1.1", "2.1", "page.10"]
+        },
+        {
+          "id": "make-rayu",
+          "part": "Tangerine rayu",
+          "title": "Finish the rayu and leave it for at least 2 hours",
+          "instruction": "Set aside {1/4 teaspoon} of each type of sesame seed for serving. Add the rest of the oil to the pan and warm it through for 1 minute, then turn off the heat. Stir in the Aleppo pepper or chile flakes, bell pepper flakes, remaining sesame seeds, tangerine zest and juice, and soy sauce. Transfer the rayu to a clean jar, seal it and leave it to sit for at least 2 hours, to deepen in color.",
+          "minutes": {"active": 1, "wait": 120, "atLeast": true},
+          "ingredients": [
+            {"from": "fried aromatics"},
+            {"qty": "45 ml", "item": "vegetable oil"},
+            {"or": [{"qty": "1 1/2 teaspoons", "item": "Aleppo pepper"}, {"qty": "3/4 teaspoon", "item": "chile flakes"}]},
+            {"qty": "1 1/2 tablespoons", "item": "red bell pepper flakes"},
+            {"qty": "1 3/4 tablespoons", "item": "sesame seeds", "note": "toasted"},
+            {"qty": "1 1/4 tablespoons", "item": "black sesame seeds", "note": "toasted"},
+            {"qty": "2 1/2 teaspoons", "item": "tangerine zest", "note": "finely grated, from 2 tangerines"},
+            {"qty": "1 teaspoon", "item": "tangerine juice", "note": "from the same tangerines"},
+            {"qty": "2 1/2 tablespoons", "item": "soy sauce"}
+          ],
+          "makes": ["rayu", "reserved sesame seeds"],
+          "source": ["3.1", "4.1"]
+        },
+        {
+          "id": "mix-yolks",
+          "part": "Eggs",
+          "title": "Make the yolk filling",
+          "instruction": "Cut the eggs in half and carefully remove the yolks, so you don’t break up the whites. Put the yolks in a medium bowl and crush them with a fork until smooth. Add {100 g} of the rayu solids, taking as little of the oil as possible. Add the mayonnaise, then whip the mixture with a spatula until there are no lumps. Spoon it into a piping bag or sandwich bag.",
+          "ingredients": [
+            {"qty": "6 large", "item": "eggs", "note": "hard-boiled and peeled"},
+            {"from": "rayu", "qty": "100 g", "note": "solids only"},
+            {"qty": "30 g", "item": "mayonnaise", "note": "good quality"}
+          ],
+          "makes": ["egg white halves", "yolk filling"],
+          "source": ["5.1", "6.1", "7.1", "8.1"]
+        },
+        {
+          "id": "fill-eggs",
+          "part": "Eggs",
+          "title": "Fill the eggs and serve",
+          "instruction": "Arrange the egg white halves cut side up on a platter. Snip a 2 cm hole in the corner of the bag and pipe the filling evenly into the hollow of each half, rounding off the edges with a spoon. Spoon {=1/4 teaspoon} of rayu over each egg, making sure some of the red oil drizzles over the sides. Drizzle with the vinegar, top with the chives, the reserved sesame seeds and the salt, and serve.",
+          "ingredients": [
+            {"from": "egg white halves"},
+            {"from": "yolk filling"},
+            {"from": "rayu", "note": "for spooning over"},
+            {"qty": "1 1/2 teaspoons", "item": "rice vinegar"},
+            {"qty": "1 tablespoon", "item": "chives", "note": "finely chopped"},
+            {"from": "reserved sesame seeds"},
+            {"qty": "1 pinch", "item": "salt"}
+          ],
+          "source": ["9.1", "10.1", "11.1", "12.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Leftover rayu",
+          "text": "Rayu is a Japanese chile oil that goes with everything from rice and noodles to dumplings and steamed vegetables. You will have some left over, but by all means make even more. It keeps in a jar in the fridge for up to 2 weeks.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Rice with Lamb, Shredded Chicken and Garlic Yogurt",
+      "yield": "Serves 8",
+      "totalMinutes": 215,
+      "equipment": [
+        {"item": "large saucepan with a lid", "note": "for the chicken"},
+        {"item": "large saucepan with a tight-fitting lid", "note": "for the rice"},
+        {"item": "large sauté pan"},
+        {"item": "small frying pan"},
+        {"item": "large, round serving platter"}
+      ],
+      "steps": [
+        {
+          "id": "simmer-chicken",
+          "part": "Chicken",
+          "title": "Simmer the chicken for 70 minutes",
+          "instruction": "Put the chicken in a large saucepan that has a lid. Add the cinnamon sticks, onion, garlic, water and salt. Bring to a boil over medium-high heat, then turn the heat down to medium-low, cover and simmer for 70 minutes, or until cooked through.",
+          "minutes": {"wait": 70},
+          "ingredients": [
+            {"qty": "1 medium", "also": "1.4 kg", "item": "whole chicken"},
+            {"qty": "2", "item": "cinnamon sticks"},
+            {"qty": "1", "item": "onion", "note": "peeled and cut into 6 wedges"},
+            {"qty": "1 head", "item": "garlic", "note": "cut in half across the middle"},
+            {"qty": "2 liters", "item": "water"},
+            {"qty": "2 teaspoons", "item": "salt"}
+          ],
+          "makes": "simmered chicken in its stock",
+          "source": ["13.1", "13.2"]
+        },
+        {
+          "id": "soak-rice",
+          "part": "Rice",
+          "during": "simmer-chicken",
+          "title": "Soak the rice for at least 1 hour",
+          "instruction": "Wash the rice and soak it in cold water for at least 1 hour, then drain it.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [{"qty": "400 g", "item": "basmati rice", "note": "to soak for at least 1 hour"}, {"item": "water", "note": "cold, for soaking"}],
+          "makes": "soaked rice",
+          "source": ["page.32"]
+        },
+        {
+          "id": "shred-chicken",
+          "part": "Chicken",
+          "title": "Shred the chicken and strain the stock",
+          "instruction": "Lift out the chicken. When it is cool enough to handle, tear it into large, bite-size chunks, discarding the skin and bones. Put the pieces in a bowl with the cumin and cinnamon and set aside. Strain the stock through a sieve set over a large bowl and discard the solids. Measure {850 ml} of the stock into a small saucepan and keep it warm. Save the rest for another use.",
+          "ingredients": [
+            {"from": "simmered chicken in its stock"},
+            {"qty": "1 teaspoon", "item": "ground cumin"},
+            {"qty": "1 teaspoon", "item": "ground cinnamon"}
+          ],
+          "makes": ["spiced chicken pieces", "warm stock"],
+          "source": ["14.1", "14.2", "14.3", "14.4"]
+        },
+        {
+          "id": "fry-lamb",
+          "part": "Rice",
+          "title": "Fry the onion and lamb",
+          "instruction": "Put the oil and butter in a large saucepan that has a tight-fitting lid, over medium-high heat. Add the onion and cook until lightly golden, about 7 minutes, stirring often. Add the lamb, garlic, cinnamon and allspice and cook until the lamb is no longer pink, 2 minutes more, stirring continuously.",
+          "minutes": {"active": 9},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "20 g", "item": "unsalted butter"},
+            {"qty": "1", "item": "onion", "note": "peeled and finely chopped"},
+            {"qty": "300 g", "item": "ground lamb"},
+            {"qty": "3 cloves", "item": "garlic", "note": "peeled and finely chopped"},
+            {"qty": "1 1/2 teaspoons", "item": "ground cinnamon"},
+            {"qty": "1 teaspoon", "item": "ground allspice"}
+          ],
+          "makes": "spiced lamb",
+          "source": ["15.1", "15.2", "16.1"]
+        },
+        {
+          "id": "cook-rice",
+          "part": "Rice",
+          "title": "Cook the rice",
+          "instruction": "Add the rice, stock, salt and a good grind of pepper to the lamb. Bring to a boil, then turn the heat down to low, cover and cook for 15 minutes. Turn off the heat and leave to sit, still covered, for 15 minutes more. Add the butter and set aside.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"from": "spiced lamb"},
+            {"from": "soaked rice"},
+            {"from": "warm stock", "qty": "700 ml"},
+            {"qty": "1 3/4 teaspoons", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"},
+            {"qty": "20 g", "item": "unsalted butter"}
+          ],
+          "makes": "cinnamon rice with lamb",
+          "source": ["17.1", "17.2", "17.3"]
+        },
+        {
+          "id": "make-yogurt-sauce",
+          "part": "Yogurt sauce",
+          "during": "cook-rice",
+          "title": "Make the yogurt sauce",
+          "instruction": "In a medium bowl, whisk together the yogurt, garlic, salt and the remaining warm stock.",
+          "ingredients": [
+            {"qty": "500 g", "item": "Greek yogurt"},
+            {"qty": "2 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "3/4 teaspoon", "item": "salt"},
+            {"from": "warm stock", "qty": "150 ml"}
+          ],
+          "makes": "yogurt sauce",
+          "source": ["18.1", "18.2"]
+        },
+        {
+          "id": "fry-chicken",
+          "part": "Chicken",
+          "during": "cook-rice",
+          "title": "Fry the chicken pieces",
+          "instruction": "Put the oil in a large sauté pan over medium-high heat. Add the chicken pieces and cook until heated through, about 5 minutes, stirring a few times. Turn off the heat, stir in the lemon juice and parsley, and set aside.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"from": "spiced chicken pieces"},
+            {"qty": "1 1/2 tablespoons", "item": "lemon juice"},
+            {"qty": "1 1/2 tablespoons", "item": "fresh parsley", "note": "leaves, roughly chopped"}
+          ],
+          "makes": "fried chicken pieces",
+          "source": ["19.1", "19.2", "19.3"]
+        },
+        {
+          "id": "fry-nuts",
+          "part": "Garnish",
+          "during": "cook-rice",
+          "title": "Fry the nuts in butter",
+          "instruction": "Melt the butter in a small frying pan over medium-high heat. Add the almonds and cook, stirring, until lightly colored, 3 minutes. Add the pine nuts and cook until golden, 2 minutes. Take the pan off the heat and stir in the Aleppo pepper or chile flakes.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "50 g", "item": "unsalted butter"},
+            {"qty": "30 g", "item": "almonds", "note": "blanched"},
+            {"qty": "30 g", "item": "pine nuts"},
+            {"or": [{"qty": "3/4 teaspoon", "item": "Aleppo pepper"}, {"qty": "1/2 teaspoon", "item": "chile flakes"}]}
+          ],
+          "makes": "buttered nuts",
+          "source": ["20.1", "20.2"]
+        },
+        {
+          "id": "serve-rice",
+          "part": "To serve",
+          "title": "Assemble and serve",
+          "instruction": "Spread the rice on a large, round serving platter. Top it with the chicken, then pour the yogurt sauce over. Sprinkle with the nuts and their butter, followed by the parsley and pomegranate seeds.",
+          "ingredients": [
+            {"from": "cinnamon rice with lamb"},
+            {"from": "fried chicken pieces"},
+            {"from": "yogurt sauce"},
+            {"from": "buttered nuts"},
+            {"qty": "1 1/2 tablespoons", "item": "fresh parsley", "note": "leaves"},
+            {"qty": "4 tablespoons", "item": "pomegranate seeds"}
+          ],
+          "source": ["21.1", "21.2", "21.3"]
+        }
+      ],
+      "notes": [
+        {"title": "Serving", "text": "Variations on this celebration dish are common across the Middle East. Put it in the center of the table; you need nothing but a simple chopped salad alongside.", "source": ["page.22.1", "page.22.2"]}
+      ]
+    },
+    {
+      "name": "Chocolate, Orange and Cardamom Bread",
+      "yield": "Serves 10 to 12",
+      "totalMinutes": 275,
+      "equipment": [
+        {"item": "stand mixer with a dough hook"},
+        {"item": "25 cm angel food cake pan", "qty": "1", "grows": true},
+        {"item": "plastic wrap"},
+        {"item": "instant-read thermometer"},
+        {"item": "wire rack"}
+      ],
+      "before": [
+        {
+          "title": "Start a day ahead",
+          "text": "The bread is prepared a day ahead and left to rise overnight, which makes it perfect for brunch. There is a fair amount of waiting, with two rises and then the cooling after baking, but it is well worth it.",
+          "source": ["page.46.1", "page.46.3"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "mix-dough",
+          "part": "Dough",
+          "title": "Mix the dough",
+          "instruction": "Put all the ingredients in the bowl of a stand mixer fitted with the dough hook. Mix on low speed until almost combined, about 1 minute. Turn the speed up to medium-high and mix until the dough is smooth and elastic and comes away from the sides of the bowl, about 8 minutes.",
+          "minutes": {"active": 9},
+          "ingredients": [
+            {"qty": "250 ml", "item": "whole milk"},
+            {"or": [
+              {"qty": "35 g", "item": "fresh yeast", "note": "crumbled"},
+              {"qty": "21 g", "also": "3 packets", "item": "instant yeast"}
+            ]},
+            {"qty": "2 teaspoons", "item": "orange zest", "note": "grated"},
+            {"qty": "315 g", "item": "all-purpose flour"},
+            {"qty": "315 g", "item": "bread flour"},
+            {"qty": "100 g", "item": "superfine sugar"},
+            {"qty": "2 teaspoons", "item": "salt"},
+            {"qty": "12", "item": "cardamom pods", "note": "shells discarded, seeds finely crushed"},
+            {"qty": "2 large", "item": "eggs"},
+            {"qty": "2", "item": "egg yolks"}
+          ],
+          "makes": "smooth dough",
+          "source": ["22.1", "22.2"]
+        },
+        {
+          "id": "add-butter",
+          "part": "Dough",
+          "title": "Work in the butter",
+          "instruction": "Lower the speed to medium and add the butter a few pieces at a time. Mix until it is fully incorporated and the dough is smooth and beginning to form a ball around the dough hook, about 8 minutes.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"from": "smooth dough"},
+            {"qty": "200 g", "item": "unsalted butter", "note": "cold, cut into 2 cm pieces"}
+          ],
+          "makes": "buttered dough",
+          "source": ["23.1"]
+        },
+        {
+          "id": "first-rise",
+          "part": "Dough",
+          "title": "Add the peel and chocolate, and let the dough rise for 1 hour",
+          "instruction": "Add the mixed peel and chocolate and mix for 30 seconds to distribute them. Shape the dough into a ball and transfer it to a lightly oiled bowl. Cover tightly with plastic wrap and leave to rise at room temperature for 1 hour, or until slightly risen.",
+          "minutes": {"wait": 60},
+          "ingredients": [
+            {"from": "buttered dough"},
+            {"qty": "175 g", "item": "mixed peel", "note": "candied, bought ready chopped"},
+            {"qty": "300 g", "item": "milk chocolate", "note": "chopped into 1 cm pieces"},
+            {"item": "oil", "note": "a little, for the bowl"}
+          ],
+          "makes": "risen dough",
+          "source": ["24.1", "24.2"]
+        },
+        {
+          "id": "chill-dough",
+          "part": "Dough",
+          "title": "Refrigerate for 2 hours",
+          "instruction": "Gently punch down the dough, cover it again with plastic wrap and refrigerate it for 2 hours to firm up.",
+          "minutes": {"wait": 120},
+          "ingredients": [{"from": "risen dough"}],
+          "makes": "firm dough",
+          "source": ["24.3"]
+        },
+        {
+          "id": "shape-bread",
+          "part": "Dough",
+          "title": "Shape the bread and refrigerate overnight",
+          "instruction": "Generously butter the base and sides of a 25 cm angel food cake pan. Transfer the dough to a clean work surface and divide it into {8} pieces, each weighing about {=200 g}. Shape each piece into a tight ball and arrange the balls seam side down in the pan. They will be very snug. Cover with plastic wrap and refrigerate overnight.",
+          "ingredients": [{"item": "unsalted butter", "note": "extra, for greasing"}, {"from": "firm dough"}],
+          "makes": "shaped bread",
+          "source": ["25.1", "26.1", "26.2", "26.3"]
+        },
+        {
+          "id": "heat-oven",
+          "part": "Baking",
+          "title": "Take out the bread and heat the oven",
+          "instruction": "Take the pan out of the fridge about 30 minutes before baking, and heat the oven to 390°F (190°C).",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "shaped bread"}],
+          "asides": [{"kind": "know", "text": "The page gives 390°F and 190°C here, which are not the same. The second oven temperature it gives, 375°F and 170°C, does not match either."}],
+          "makes": "bread ready to bake",
+          "source": ["27.1", "28.2"]
+        },
+        {
+          "id": "bake-bread",
+          "part": "Baking",
+          "title": "Bake the bread",
+          "instruction": "Discard the plastic wrap. Beat the egg and brush it liberally all over the surface of the bread. Bake for 15 minutes, then turn the oven down to 375°F (170°C) and bake for 15 minutes more. Rotate the pan and bake until the bread is a deep golden brown and springs back to the touch, 30 to 35 minutes more. An instant-read thermometer should show around 95 to 100°C.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "bread ready to bake"}, {"qty": "1 large", "item": "egg"}],
+          "makes": "baked bread",
+          "source": ["28.1", "28.2", "29.1"]
+        },
+        {
+          "id": "turn-out-bread",
+          "part": "Baking",
+          "title": "Turn out and cool a little",
+          "instruction": "Take the bread out of the oven and leave it to rest for 5 minutes. Carefully turn it out onto a wire rack; you may need to loosen the sides with a knife first. Turn the bread right side up on the rack and leave to cool for 10 minutes.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "baked bread"}],
+          "makes": "warm bread",
+          "source": ["30.1", "30.2"]
+        },
+        {
+          "id": "make-icing",
+          "part": "Icing",
+          "during": "turn-out-bread",
+          "title": "Make the icing",
+          "instruction": "Whisk everything for the icing in a small bowl until smooth.",
+          "ingredients": [
+            {"qty": "100 g", "item": "confectioners’ sugar"},
+            {"qty": "1/2 teaspoon", "item": "orange zest", "note": "finely grated, from 1 orange"},
+            {"qty": "1 1/2 tablespoons", "item": "orange juice", "note": "from the same orange"},
+            {"qty": "3", "item": "cardamom pods", "note": "shells discarded, seeds finely crushed"}
+          ],
+          "makes": "icing",
+          "source": ["31.1"]
+        },
+        {
+          "id": "ice-bread",
+          "part": "Icing",
+          "title": "Ice the bread and cool for at least 1 hour",
+          "instruction": "Drizzle the icing all over the surface of the bread, letting it drip down the sides. Sprinkle with the pistachios and mixed peel, then leave to cool for at least 1 hour before serving.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [
+            {"from": "warm bread"},
+            {"from": "icing"},
+            {"qty": "1 tablespoon", "item": "pistachios", "note": "Iranian or regular, roughly chopped"},
+            {"qty": "about 1 1/2 tablespoons", "item": "mixed peel", "note": "candied, bought ready chopped"}
+          ],
+          "source": ["31.2", "31.3"]
+        }
+      ],
+      "notes": [
+        {"title": "Eating and keeping", "text": "It is best on the day it is baked, but is also good the day after, toasted and spread with butter.", "source": ["page.46.2"]}
+      ]
+    }
+  ]
+}

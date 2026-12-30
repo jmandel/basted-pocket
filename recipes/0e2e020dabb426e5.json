@@ -4,6 +4,11 @@
   "corrections": ["The ingredient list points to a note about the Stracchino that was not saved. The original page has it. What the page says elsewhere about the cheese is under \"Stracchino\"."],
   "misfits": [
     {
+      "source": "for table salt use half as much by volume or an equal amount by weight",
+      "problem": "The source gives the table salt as a share of the kosher salt, not as an amount. Working out 1 1/4 teaspoons makes check fail.",
+      "did": "Gave the weight as the amount and the source's words about volume in the note."
+    },
+    {
       "source": "dollop half of the Stracchino (200g; 7 ounces) … Repeat steps 5 through 9",
       "problem": "The steps are written once for one focaccia, but the shopping list is added up from the steps, so a row cannot hold one focaccia's share.",
       "did": "Gave the full 400 g in the row with \"half for each focaccia\" in the note, and the share for one in the instruction."
@@ -32,7 +37,7 @@
           "id": "heat-oven",
           "part": "Dough",
           "title": "Heat the oven as hot as it goes",
-          "instruction": "Adjust an oven rack to the lower-middle position and place a Baking Steel or stone on it. Heat the oven to its highest possible temperature, 500°F to 550°F (260°C to 290°C).",
+          "instruction": "Adjust an oven rack to the lower-middle position and place a Baking Steel or stone on it. Heat the oven to its highest possible temperature, 500° to 550°F (260° to 290°C).",
           "source": ["1.1", "1.2"]
         },
         {
@@ -46,7 +51,7 @@
             {"qty": "15 g", "also": ["0.5 ounce", "1 tablespoon"], "item": "sugar"},
             {"or": [
               {"qty": "10 g", "also": ["0.3 ounce", "2 1/2 teaspoons"], "item": "kosher salt", "note": "such as Diamond Crystal"},
-              {"qty": "10 g", "also": ["0.3 ounce", "1 1/4 teaspoons"], "item": "table salt"}
+              {"qty": "10 g", "also": "0.3 ounce", "item": "table salt", "note": "half as much by volume as the kosher salt"}
             ]},
             {"qty": "300 g", "also": ["10.5 ounces", "about 1 1/4 cups"], "item": "water"},
             {"qty": "50 g", "also": ["1.75 ounces", "3 tablespoons plus 1 teaspoon"], "item": "extra-virgin olive oil"}
@@ -156,6 +161,8 @@
           "change": [
             {"step": "heat-oven", "replace": [" and place a Baking Steel or stone on it", ""]},
             {"step": "stretch-bottom", "replace": ["Lightly oil a 15-inch round pizza tray or a rimmed baking sheet and set it", "Lightly oil a dark rimmed baking sheet and set it"]},
+            {"step": "stretch-bottom", "replace": ["a 12-inch circle for a round tray, or a 12- by 9-inch rectangle for a baking sheet", "a 12- by 9-inch rectangle"]},
+            {"step": "stretch-bottom", "replace": ["a 16- to 17-inch circle, or an 18- by 13-inch rectangle", "an 18- by 13-inch rectangle"]},
             {"step": "bake-focaccia", "replace": ["Put the tray in the oven, on top of the Baking Steel or stone.", "Put the tray in the oven."]},
             {"step": "bake-focaccia", "replace": ["8 to 10 minutes", "about 12 minutes"]},
             {"step": "bake-focaccia", "minutes": {"wait": 12}}

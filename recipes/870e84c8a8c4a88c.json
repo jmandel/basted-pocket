@@ -208,17 +208,19 @@
           ]
         },
         {
-          "says": "One reader could barely taste the matcha and plans to double it, but had not tried that yet. Another found the matcha flavor really nice as written.",
+          "says": "One reader could barely taste the matcha and plans to double it, but had not tried that yet. Another, who had increased all the ingredients in proportion for a larger pan, found the matcha flavor really nice. The author says that the strength of the flavor varies with the brand and quality of the matcha, and that doubling it should definitely enhance the flavor.",
           "tried": [2],
+          "said": ["live.49"],
           "against": [3],
           "change": [{"step": "make-tangzhong", "item": "matcha", "set": {"qty": "10 g"}}]
         },
         {
-          "says": "One reader’s bread was not nearly as vibrant a green as the one in the author’s photos.",
-          "tried": [2]
+          "says": "One reader’s bread was not nearly as vibrant a green as the one in the author’s photos. The author replies that the color varies with the brand and quality of the matcha, and recommends a high-quality, vibrant ceremonial one for the best results. Culinary grade has a more earthy flavor, but its color may not be as vibrant.",
+          "tried": [2],
+          "said": ["live.49"]
         },
         {
-          "says": "One reader used coconut milk because they had no whole milk, and it turned out really good. Another says the recipe is easy to adapt for people who can’t have dairy.",
+          "says": "One reader used coconut milk because they had no whole milk, and shaped the dough into croissants. It turned out really good. Another says the recipe is easy to adapt for people who can’t have dairy.",
           "tried": [7],
           "said": [1],
           "change": [
@@ -243,7 +245,7 @@
           "tried": [3]
         },
         {
-          "says": "One reader shaped the dough into 8 croissants instead of a loaf and baked them at 350°F for 8 minutes. They turned out really good.",
+          "says": "One reader had no Pullman pan, so they shaped the dough into 8 croissants and baked them at 350°F for 8 minutes. They had also used coconut milk. It turned out really good.",
           "tried": [7]
         },
         {
@@ -256,12 +258,54 @@
           "said": [3]
         },
         {
-          "says": "One reader wants to try an egg wash for a shiny top and a tablespoon of almond extract. They had not tried either.",
-          "said": [2]
+          "says": "Next time, one reader may add an egg wash for a shiny top, and a tablespoon of almond extract. They had not tried either. The author says that matcha can brown slightly in the oven, and that an egg wash, or a light brush of milk or non-dairy milk, before baking could help the shine and keep the color.",
+          "said": [2, "live.49"]
         },
         {
           "says": "One reader spread the slices with lilikoi butter.",
           "tried": [8]
+        },
+        {
+          "says": "Asked about leaving the dough in the fridge overnight, the author says you can. Bring it back up to room temperature and let it fully rise before you go on to baking.",
+          "said": ["live.20"]
+        },
+        {
+          "says": "One reader who bakes this constantly has lately found that the sides sometimes sink in about 10 seconds after the loaf comes out of the pan. The author has occasionally seen something similar. Their theory is that a very soft loaf caves in as it cools, while a firmer one with more structure keeps its square shape more readily. It could come down to the liquid, flour and humidity in the dough.",
+          "tried": ["live.25", "live.26"]
+        },
+        {
+          "says": "Asked why the dough is flattened and rolled more than once, the author says it removes all the air bubbles, for an even bake and crumb.",
+          "said": ["live.36"]
+        },
+        {
+          "says": "Asked about almond milk, the author says you can use it in place of regular milk with no major change in taste.",
+          "said": ["live.29"],
+          "change": [
+            {"step": "make-tangzhong", "item": "whole milk", "set": {"item": "almond milk", "note": null}},
+            {"step": "activate-yeast", "item": "whole milk", "set": {"item": "almond milk", "note": "warmed"}}
+          ]
+        },
+        {
+          "says": "The author says you can use salted butter in place of unsalted if you leave out the salt.",
+          "said": ["live.39"],
+          "change": [
+            {"step": "knead-butter", "item": "unsalted butter", "set": {"item": "salted butter"}},
+            {"step": "add-dry", "item": "sea salt", "remove": true},
+            {"step": "add-dry", "replace": ["flour, salt and egg to the mixer bowl", "flour and egg to the mixer bowl"]},
+            {"step": "add-dry", "replace": ["flour, salt and egg to the tangzhong", "flour and egg to the tangzhong"]}
+          ]
+        },
+        {
+          "says": "Asked about adding red beans, the author suggests doing it as you coil up the dough, before the second rise. Smear a layer of red bean paste on the dough and coil it up, or stud the dough with whole red beans, as you would for raisin bread.",
+          "said": ["live.46"]
+        },
+        {
+          "says": "Asked about freeze-dried strawberry powder, the author says it can replace the matcha, but it will turn the loaf brown. Some food coloring in the dough could counteract that.",
+          "said": ["live.24"]
+        },
+        {
+          "says": "One reader has made versions with strawberry milk and with chocolate, and says the recipe always works. They find the plain one very delicious too.",
+          "tried": ["live.31"]
         }
       ]
     }

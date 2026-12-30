@@ -95,6 +95,8 @@ export interface Recipe {
   /** Scraped recipes only. In a recipe file each step has its own, and shoppingList() adds them up. */
   lines?: Line[];
   steps: Step[];
+  /** What to buy when one thing is split into several rows: two limes that give juice and wedges. */
+  buy?: Whole[];
   equipment?: Tool[];
   /** Advice for the whole recipe, to read before starting. */
   before?: Advice[];
@@ -103,6 +105,9 @@ export interface Recipe {
   /** Drawn from the comments; see "Reader notes" in recipes/README.md. */
   readers?: Finding[];
 }
+
+/** One thing to buy, and the rows of the steps, by name, that all come from it. */
+export interface Whole { qty: string; item: string; note?: string; gives: string[] }
 
 /** One entry in the list at the top of a recipe: the same food from several steps is added together. */
 export type Needed = (Bought | Choice) & { part?: string };
@@ -140,6 +145,13 @@ export function shoppingList(recipe: Recipe): Needed[] {
         list[at] = { ...same, or: same.or.map((o, n) => (Array.isArray(o) ? o.map((x, k) => addBought(x, (i.or[n] as Bought[])[k]!)) : addBought(o, i.or[n] as Bought))) };
       } else if (!isChoice(same) && !isChoice(i)) list[at] = { ...addBought(same, i), part: step.part };
     }
+  }
+  // The steps keep the juice and the wedges; the list has the limes, where the first of them was.
+  for (const { gives, ...whole } of recipe.buy ?? []) {
+    const from = list.filter(n => !isChoice(n) && gives.includes(n.item));
+    if (!from.length) continue;
+    list[list.indexOf(from[0]!)] = { ...whole, part: from[0]!.part };
+    for (const n of from.slice(1)) list.splice(list.indexOf(n), 1);
   }
   return list;
 }
@@ -203,6 +215,8 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
       if (field) step[field] = step[field]!.replace(from, to);
       const aside = field ? undefined : step.asides?.find(x => x.text.includes(from));
       if (aside) aside.text = aside.text.replace(from, to);
+      // Replacing all of an aside with nothing takes it away.
+      if (aside && !aside.text.trim()) step.asides = step.asides!.filter(x => x !== aside);
       if (!field && !aside) failed.push(c);
     } else if (c.add) (step.ingredients ??= []).push(c.add);
     else if (at < 0) failed.push(c);

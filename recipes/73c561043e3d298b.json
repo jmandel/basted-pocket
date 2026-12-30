@@ -4,7 +4,7 @@
   "basis": "maangchi.com, read on 2026-12-30",
   "title": "Dumpling Soup (Mandu-guk, 만두국)",
   "description": "Dumplings in a garlicky beef brisket broth, finished with egg, scallions and sesame oil.",
-  "corrections": ["The saved copy had no ingredients or steps. Both were read again from the original page."],
+  "corrections": ["The saved copy had no ingredients or steps. Both were read again from the original page.", "The page gives a recipe for an egg garnish after the soup, but never says when to make it or that it goes on this soup. The last step of the soup says so."],
   "misfits": [
     {
       "source": "a few pinches of kosher salt … Mix with a pinch of salt … Mix the whites with a pinch of salt",
@@ -16,13 +16,6 @@
     {
       "name": "Dumpling Soup",
       "yield": "Serves 2",
-      "before": [
-        {
-          "title": "Egg garnish",
-          "text": "You can top the soup with ribbons of egg, a traditional Korean garnish. The recipe follows this one. Make it before the soup, which is served as soon as it is done.",
-          "source": ["42.1", "43.1", "44.1", "44.2"]
-        }
-      ],
       "steps": [
         {
           "id": "make-stock",
@@ -74,14 +67,15 @@
         {
           "id": "finish",
           "title": "Finish and serve",
-          "instruction": "Add the sesame oil and pepper. Take the pot off the heat and serve right away, with the kimchi and a few more side dishes. If you made the egg garnish, put some on top.",
+          "instruction": "Add the sesame oil and pepper. Take the pot off the heat and serve right away, with the kimchi and a few more side dishes.",
           "ingredients": [
             {"from": "dumpling soup"},
             {"qty": "1 teaspoon", "item": "toasted sesame oil"},
             {"qty": "1/2 teaspoon", "item": "black pepper", "note": "ground"},
             {"item": "kimchi", "note": "for serving"}
           ],
-          "source": ["32.1", "33.1", "41.1", "42.1"]
+          "asides": [{"kind": "know", "text": "The page also has a recipe for an egg garnish, which follows this one. It does not say when to make the garnish, or that it goes on this soup."}],
+          "source": ["32.1", "33.1", "41.1", "42.1", "43.1"]
         }
       ],
       "notes": [
@@ -97,9 +91,9 @@
         }
       ],
       "readers": [
-        {"says": "If you leave out the beef, Maangchi, the author, says to make another good stock, or to use a can of beef or chicken broth.", "said": [8, 7]},
+        {"says": "One reader asked whether the soup would still be tasty without the beef. Maangchi, the author, answered that you should make good stock if you don’t use beef, and that you can use a can of beef or chicken broth.", "said": [8, 7]},
         {
-          "says": "One reader used beef broth in place of the water, and the soup came out delicious.",
+          "says": "One reader used beef broth in place of the water, with pork and vegetable dumplings, and the soup came out delicious.",
           "tried": [2],
           "change": [
             {"step": "make-stock", "item": "water", "set": {"item": "beef broth"}},
