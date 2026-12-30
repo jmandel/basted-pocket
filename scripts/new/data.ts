@@ -265,6 +265,15 @@ export function loadOverlay(id: string): Overlay | undefined {
   return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : undefined;
 }
 
+/**
+ * The recipes the scraper saved, as far as a recipe file knows of them. A file written when there were none cites the lines
+ * of the page as it was read, and still does if the scraper gets the page later.
+ */
+export function savedRecipes(id: string): Recipe[] {
+  const recipes = findRecipes(loadScraped(id));
+  return recipes.length && loadOverlay(id)?.sourceHash === hashRecipes([]) ? [] : recipes;
+}
+
 function readNotes(scraped: any): Note[] {
   const notes = new Map<string, Note>();
   walk(scraped?.json_ld_objects, o => {
@@ -281,7 +290,7 @@ export function buildEntry(link: ParsedLink, linksLine: number): Entry {
   const data = loadScraped(link.id);
   const saved = data?.scraping_status === 'scraped';
   const overlay = loadOverlay(link.id);
-  const scraped = saved ? findRecipes(data) : [];
+  const scraped = saved ? savedRecipes(link.id) : [];
   const recipes = overlay?.recipes ?? scraped;
 
   let raw: any;

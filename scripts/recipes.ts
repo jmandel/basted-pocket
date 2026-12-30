@@ -12,7 +12,7 @@
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs';
 import {
-  applyChanges, buildEntry, citedNotes, eachBought, findRecipes, hashRecipes, isChoice, isMade, loadLive, loadOverlay, loadScraped, madeBy, plainText, readableText, shoppingList, sourceSentences,
+  applyChanges, buildEntry, citedNotes, eachBought, findRecipes, hashRecipes, isChoice, isMade, loadLive, loadOverlay, loadScraped, madeBy, plainText, readableText, savedRecipes, shoppingList, sourceSentences,
   type Bought, type LivePage, type Made, type Overlay, type Recipe,
 } from './new/data.ts';
 import './new/catalog.ts';
@@ -45,7 +45,7 @@ async function source(id: string, live: boolean, keep = false) {
   const link = links.find(l => l.id === id);
   if (!link) throw new Error(`No link in links.md has the id ${id}`);
   const data = loadScraped(id);
-  const recipes = findRecipes(data);
+  const recipes = savedRecipes(id);
   if (live) {
     // Kept, so the recipe can still be compared with what was read when the page changes or disappears.
     const page = await livePage(link.original_url);
@@ -241,7 +241,7 @@ function check(overlay: Overlay, id: string): Result {
   if (overlay.id !== id) errors.push(`id is "${overlay.id}" but the file is ${id}.json`);
   if (!links.some(l => l.id === id)) errors.push('no link in links.md has this id');
   if (!overlay.recipes) return { errors, unknownFoods: [], look };
-  const scraped = findRecipes(loadScraped(id));
+  const scraped = savedRecipes(id);
   const live = loadLive(id);
   if (overlay.sourceHash !== hashRecipes(scraped)) errors.push(`sourceHash should be ${hashRecipes(scraped)}; the saved page changed or the hash is missing`);
   if (!scraped.length && !(overlay.basis && live)) errors.push('no recipe was scraped, so it needs "basis" and the page kept by `source --live`');
@@ -361,7 +361,7 @@ function check(overlay: Overlay, id: string): Result {
     // brackets or after a slash may be left out, since it says the same thing again.
     // One line can name two foods, "3 eggs plus 2 egg yolks", and each is then a line of its own.
     const lines = source.flatMap(r => r.lines!).flatMap(({ item }) => {
-      const pieces = item.split(/,?\s+(?:plus|and|(?:then )?(?:stirred into|dissolved in|mixed with|beaten with|soaked in|whisked with|rehydrated in|[a-z ]+ with))\s+(?=[\d½¼¾⅓⅔⅛])/);
+      const pieces = item.split(/,?\s+(?:plus|and|(?:then )?(?:stirred into|dissolved in|mixed with|beaten with|soaked in|whisked with|rehydrated in|with))\s+(?=[\d½¼¾⅓⅔⅛])/);
       return pieces.length > 1 && pieces.every(p => foodsIn(p).length) ? pieces : [item];
     });
     const buys = written.flatMap(r => r.buy ?? []);
@@ -671,7 +671,7 @@ if (command === 'source' && args[0]) {
   for (const id of args.filter(a => !a.startsWith('--'))) {
     const overlay = loadOverlay(id);
     const comments = buildEntry(links.find(l => l.id === id)!, 0).notes;
-    const original = sourceSentences(id, findRecipes(loadScraped(id)));
+    const original = sourceSentences(id, savedRecipes(id));
     // On a page read live, the whole paragraph is shown for the line cited, since the rest of the comment often qualifies it.
     const comment = (n: number | string) => (typeof n === 'number' ? `${n} ${comments[n - 1]?.author ?? ''}: ${comments[n - 1]?.text}` : `${n}: ${[...original].filter(([k]) => (/^\d/.test(n) ? k.split('.')[0] === n.split('.')[0] : k === n)).map(([, t]) => t).join(' ')}`);
     if (args.includes('--by-comment')) {

@@ -79,6 +79,8 @@ jobs:
         # Only commit if there are changes
         if ! git diff --staged --quiet; then
           git commit -m "Update scraped content from GitHub Actions"
+          # Someone may have pushed while this was building.
+          git pull --rebase origin main
           git push
           echo "✅ Committed new scraped data"
         else
