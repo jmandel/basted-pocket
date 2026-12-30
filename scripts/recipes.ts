@@ -92,7 +92,7 @@ function problems(id: string): string[] {
 }
 
 const AMOUNT = /\d+\s*[½¼¾⅓⅔⅛⅜⅝⅞]|[½¼¾⅓⅔⅛⅜⅝⅞]|\d+\s+\d+\/\d+|\d+\/\d+|\d*\.\d+|\d+/g;
-const UNIT = /^[\s-]*(teaspoons?|tsps?|tablespoons?|tbsps?|tbs|cupfuls?|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kg|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|["”″]|centim(?:eter|etre)s?|cm|mm|(?:[°º]|degrees)\s?(?:celsius|fahrenheit|[CF](?![a-z]))|[°º]|[CF]|degrees|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
+const UNIT = /^[\s-]*(teaspoons?|tsps?|tablespoons?|tbsps?|tbs|cupfuls?|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kg|millilit(?:er|re)s?|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|["”″]|centim(?:eter|etre)s?|cm|mm|(?:[°º]|degrees)\s?(?:celsius|fahrenheit|[CF](?![a-z]))|[°º]|[CF]|degrees|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
 const NUMBER_WORDS: Record<string, number> = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, 'forty-five': 45 };
 
 /** "two and a half hours" and "an hour" as digits, so times written in words are compared too. */
@@ -138,6 +138,7 @@ function unitName(text: string): string {
   if (/^fl/i.test(text)) return 'fluid ounce';
   if (/^cup/i.test(text)) return 'cup';
   if (/^centi/i.test(text)) return 'cm';
+  if (/^milli/i.test(text)) return 'ml';
   if (/^["”″]$/.test(text)) return 'inch';
   const one = text.toLowerCase().replace(/s$/, '');
   return findUnit(text)?.one ?? findUnit(one)?.one ?? TIMES[one] ?? one;
@@ -277,6 +278,7 @@ function check(overlay: Overlay, id: string): Result {
         }
         if (isChoice(i)) {
           fields(i, 'choice', where);
+          if (i.or.flat().some(o => !('item' in o))) { errors.push(`${where} has a choice with something other than a food; list what an earlier step made as a row of its own, both optional`); continue; }
           amountsOf(i, where);
           if (i.mix && !['all', 'any'].includes(i.mix)) errors.push(`${where} has a mix of an unknown kind "${i.mix}"`);
           if (i.mix && new Set(eachBought(i).map(b => b.qty)).size > 1) errors.push(`${where}: the options of a mix share one amount`);

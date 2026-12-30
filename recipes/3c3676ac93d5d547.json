@@ -1,0 +1,327 @@
+{
+  "id": "3c3676ac93d5d547",
+  "sourceHash": "27428b022e34",
+  "recipes": [
+    {
+      "name": "One-Pot Mujadara With Leeks and Greens",
+      "yield": "Serves 6 to 8",
+      "totalMinutes": 35,
+      "equipment": [{"item": "Dutch oven or large pot with a lid"}],
+      "steps": [
+        {
+          "id": "soak-lentils",
+          "part": "Mujadara",
+          "title": "Soak the lentils",
+          "instruction": "Place the lentils in a large bowl and add enough warm tap water to cover them by 1 inch. Leave them to soak while you cook the leeks.",
+          "ingredients": [
+            {"or": [{"qty": "1 cup", "item": "brown lentils"}, {"qty": "1 cup", "item": "green lentils"}]},
+            {"item": "water", "note": "warm, for soaking"}
+          ],
+          "makes": "soaking lentils",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "slice-leeks",
+          "part": "Mujadara",
+          "title": "Clean and slice the leeks",
+          "instruction": "Halve the leeks lengthwise and run them under warm water to release any grit. Thinly slice them crosswise.",
+          "ingredients": [{"qty": "2", "item": "leeks", "note": "white and light green parts only, roots trimmed"}],
+          "makes": "sliced leeks",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "fry-leeks",
+          "part": "Mujadara",
+          "title": "Fry the leeks until crisp",
+          "instruction": "Heat the oil in a Dutch oven or large pot over medium-high heat. Add the leeks and cook, stirring occasionally, until golden brown and crispy, 5 to 10 minutes. This is the only part of the recipe that needs some attention. Take the leeks off the heat before they burn. Transfer half of them to a bowl to use as a garnish, and sprinkle those with the salt.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "extra-virgin olive oil"},
+            {"from": "sliced leeks"},
+            {"qty": "1/4 teaspoon", "item": "salt"}
+          ],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "The recipe says golden brown, but its introduction goes further. To get the leeks crisp, it says, cook them until they are deeply brown, and darker than you might be comfortable with. Without the deep color, you don’t get the crunch. Most should be mahogany, not black, though a few black strands are OK."
+            }
+          ],
+          "makes": ["leeks in the pot", "crispy leeks for the garnish"],
+          "source": ["3.1", "3.2", "3.3", "intro.3", "intro.4", "intro.5", "intro.6", "intro.7"]
+        },
+        {
+          "id": "toast-rice",
+          "part": "Mujadara",
+          "title": "Sauté the garlic, rice and spices",
+          "instruction": "Stir the garlic into the leeks left in the pot and cook until fragrant, about 15 seconds. Stir in the rice and sauté for 2 minutes. Stir in the cumin, allspice and cayenne and sauté for 30 seconds.",
+          "ingredients": [
+            {"from": "leeks in the pot"},
+            {"qty": "2 cloves", "item": "garlic", "note": "minced"},
+            {"qty": "3/4 cup", "item": "long-grain rice"},
+            {"qty": "1 1/2 teaspoons", "item": "ground cumin"},
+            {"qty": "1/2 teaspoon", "item": "ground allspice"},
+            {"qty": "1/4 teaspoon", "item": "cayenne"}
+          ],
+          "makes": "spiced leek mixture",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "simmer-lentils",
+          "part": "Mujadara",
+          "title": "Simmer the lentils and rice for 15 minutes",
+          "instruction": "Drain the lentils and stir them into the pot. Add the water, salt, bay leaf and cinnamon stick. Bring to a simmer, then cover and cook over low heat for 15 minutes.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"from": "soaking lentils"},
+            {"from": "spiced leek mixture"},
+            {"qty": "4 1/4 cups", "item": "water"},
+            {"qty": "2 teaspoons", "item": "salt"},
+            {"qty": "1", "item": "bay leaf", "unclear": true},
+            {"qty": "1", "item": "cinnamon stick"}
+          ],
+          "makes": "simmering lentils and rice",
+          "source": ["5.1", "5.2", "5.3", "5.4"]
+        },
+        {
+          "id": "steam-greens",
+          "part": "Mujadara",
+          "title": "Steam the greens on top",
+          "instruction": "Rinse the greens in a colander and spread the damp leaves over the lentil mixture. Cover and cook until the rice and lentils are tender and the greens are wilted, about 5 minutes more.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"from": "simmering lentils and rice"},
+            {
+              "or": [
+                {"qty": "4 cups", "item": "chard", "note": "leaves, trimmed and chopped"},
+                {"qty": "4 cups", "item": "fresh spinach", "note": "trimmed and chopped"},
+                {"qty": "4 cups", "item": "kale", "note": "trimmed and chopped"},
+                {"qty": "4 cups", "item": "mustard greens", "note": "trimmed and chopped"}
+              ],
+              "mix": "any"
+            }
+          ],
+          "makes": "mujadara",
+          "source": ["5.5", "5.6"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Rest for 5 minutes and serve",
+          "instruction": "Take the pot off the heat and let it stand, covered, for 5 minutes. Add more salt if needed. Serve sprinkled with the crispy leeks.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"from": "mujadara"},
+            {"from": "crispy leeks for the garnish"},
+            {"item": "salt", "note": "more, as needed"}
+          ],
+          "source": ["5.7", "5.8"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "About mujadara",
+          "text": "Cookbooks will tell you that in the Middle East mujadara is the essence of comfort food, a humble dish made from pantry staples. It is also easy to make. The fried onions are leeks in this version.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers found it too wet. One made it exactly as written and found it so mushy that it was almost inedible. One called it a massive pot full of slop, though it tasted good, and one found it a bit watery. Another says to use less water and more leeks. None of them says how much water they would use.",
+          "tried": [7, 5, 6],
+          "said": [3]
+        },
+        {
+          "says": "The rice can turn mushy before the lentils are done. It did for one reader, even though the lentils had been soaked, and it always had for another. That reader’s best batch came from simmering the lentils for 5 minutes without the rice, and then adding basmati rice.",
+          "tried": [2, 21],
+          "change": [
+            {"step": "toast-rice", "item": "long-grain rice", "remove": true},
+            {"step": "toast-rice", "replace": ["Sauté the garlic, rice and spices", "Sauté the garlic and spices"]},
+            {"step": "toast-rice", "replace": ["Stir in the rice and sauté for 2 minutes. ", ""]},
+            {"step": "simmer-lentils", "add": {"qty": "3/4 cup", "item": "basmati rice"}},
+            {"step": "simmer-lentils", "replace": ["for 15 minutes", "for 20 minutes"]},
+            {
+              "step": "simmer-lentils",
+              "replace": [
+                "Bring to a simmer, then cover and cook over low heat for 20 minutes.",
+                "Bring to a simmer and cook for 5 minutes. Stir in the basmati rice, then cover and cook over low heat for 15 minutes."
+              ]
+            },
+            {"step": "simmer-lentils", "minutes": {"wait": 20}}
+          ]
+        },
+        {
+          "says": "One reader, whose family makes this as a staple, cooks the lentils for 20 minutes before the rice goes in. They fry the onions in a separate pan, stir the rice into them as the recipe describes, then add all of that to the lentils for about the last 20 minutes. They say to watch the water level: you want it a little mushy and a little dry, with the lentils soft.",
+          "tried": [28]
+        },
+        {
+          "says": "The leeks did not brown or crisp for several readers. One had far too many, and put half in a separate pan to get anything approaching crisp. Another’s two leeks were big, and ended up steaming. That reader wishes the recipe gave the amount in cups. A third realized that the leeks take much longer than the recipe says, and need a pan of their own. For another reader, the leeks turned out fine.",
+          "tried": [8, 23, 27, 12]
+        },
+        {
+          "says": "One reader’s leeks were more soggy than crispy. Spreading them on a baking sheet and putting them under the broiler on low helped quite a bit.",
+          "tried": [24],
+          "change": [
+            {
+              "step": "fry-leeks",
+              "replace": [
+                "Transfer half of them to a bowl to use as a garnish, and sprinkle those with the salt.",
+                "Take out half of them to use as a garnish. If they are soggy, spread them on a baking sheet and put them under the broiler on low. Transfer them to a bowl and sprinkle them with the salt."
+              ]
+            },
+            {"recipe": {"equipment": [{"item": "Dutch oven or large pot with a lid"}, {"item": "baking sheet", "note": "if the leeks need the broiler"}]}}
+          ]
+        },
+        {
+          "says": "If the oil is not hot enough, one reader says, the leeks soak it all up and make a greasy mess. They say to dry the leeks well, preheat the pan before pouring in the oil, wait until it shimmers, and test it with a few slivers. Then turn the leeks frequently, and lower the heat if they brown too quickly. One huge leek in an 11-inch steel skillet took them 15 minutes.",
+          "tried": [20],
+          "change": [
+            {
+              "step": "fry-leeks",
+              "replace": [
+                "Heat the oil in a Dutch oven or large pot over medium-high heat. Add the leeks and cook, stirring occasionally, until golden brown and crispy, 5 to 10 minutes.",
+                "Make sure the leeks are dry. Preheat a Dutch oven or large pot over medium-high heat, then pour in the oil and wait until it begins to shimmer. Put in a few slivers of leek. If they immediately begin to sizzle, add the rest. Cook, turning frequently and shaking the pan to distribute the leeks evenly, until golden brown and crispy, about 15 minutes. If they brown too quickly, lower the heat."
+              ]
+            },
+            {"step": "fry-leeks", "minutes": {"active": 15}}
+          ]
+        },
+        {
+          "says": "Several readers make this with onions instead of leeks, some of them because their families always have. One has never used anything but yellow onions, cooked dark brown in oil, with some saved for the top. Another browns the onions separately, and so uses much less oil in the mujadara itself.",
+          "tried": [15, 17, 22, 26, 28, 29]
+        },
+        {"says": "One reader used one large white onion. They tossed it with salt, let it stand, squeezed out the water and fried it in less oil, a method they found in Cook’s Illustrated.", "tried": [29]},
+        {"says": "For another take on crispy onions, one reader points to the cookbook “Jerusalem.” Ottolenghi dredges the onions in flour before frying them, and you are left with delicious onion-flavored oil to use.", "said": [25]},
+        {"says": "Please keep the leeks, one reader says. They are sweet and flavorful.", "tried": [11]},
+        {
+          "says": "It takes much longer than the recipe says. One reader needed two hours, with two people chopping and cooking, and the leeks alone took forever to slice thinly. Another, an experienced home cook, also wishes the time were more realistic.",
+          "tried": [8, 11]
+        },
+        {
+          "says": "Readers do not agree on the salt. One says it is way too much, and to use 1 teaspoon at most and adjust at the end. Two added none until serving. Two others added more, and one of those added way more, along with other seasonings, because the dish was pretty bland.",
+          "tried": [12, 29, 9, 27],
+          "said": [4]
+        },
+        {
+          "says": "Several readers found the flavor lacking. One thought it rather one-note, and might add granulated garlic and onion. One found it a little meh. One felt something was missing even with chicken stock in place of the water. Another found it pretty bland until they added way more salt, cumin, lemon juice, and some garlic and onion powder.",
+          "tried": [2, 1, 6, 9]
+        },
+        {
+          "says": "Several readers finished the dish with lemon juice. One squeezed on half a lemon, one uses the juice of a whole one, depending on its size, and one drizzled it over the greens. Another had not yet tried it, but thought the dish could use a bit of acid.",
+          "tried": [21, 19, 29, 9],
+          "said": [6],
+          "change": [
+            {"step": "serve", "add": {"item": "lemon juice", "note": "from half a lemon to a whole one"}},
+            {"step": "serve", "replace": ["Add more salt if needed.", "Add more salt if needed, and squeeze the lemon juice over."]}
+          ]
+        },
+        {
+          "says": "Two readers added red wine vinegar. One used a splash, and the other added it at the end.",
+          "tried": [12, 27],
+          "change": [
+            {"step": "serve", "add": {"item": "red wine vinegar", "note": "a splash"}},
+            {"step": "serve", "replace": ["Add more salt if needed.", "Add more salt if needed, and a splash of red wine vinegar."]}
+          ]
+        },
+        {
+          "says": "Three readers used chicken stock or broth instead of the water.",
+          "tried": [6, 19, 29],
+          "change": [
+            {"step": "simmer-lentils", "item": "water", "set": {"item": "chicken stock"}},
+            {"step": "simmer-lentils", "replace": ["Add the water,", "Add the chicken stock,"]}
+          ]
+        },
+        {
+          "says": "Several readers use bulgur instead of rice. One finds the texture far superior. One liked both, and thinks the bulgur was better. A third often uses it. Another used brown rice, and will try bulgur or quinoa next time.",
+          "tried": [16, 27, 15],
+          "said": [14],
+          "change": [
+            {"step": "toast-rice", "item": "long-grain rice", "set": {"item": "bulgur"}},
+            {"step": "toast-rice", "replace": ["Sauté the garlic, rice and spices", "Sauté the garlic, bulgur and spices"]},
+            {"step": "toast-rice", "replace": ["Stir in the rice", "Stir in the bulgur"]},
+            {"step": "simmer-lentils", "replace": ["Simmer the lentils and rice", "Simmer the lentils and bulgur"]},
+            {"step": "simmer-lentils", "makes": "simmering lentils and bulgur"},
+            {"step": "steam-greens", "item": "simmering lentils and rice", "remove": true},
+            {"step": "steam-greens", "add": {"from": "simmering lentils and bulgur"}},
+            {"step": "steam-greens", "replace": ["until the rice and lentils are tender", "until the bulgur and lentils are tender"]}
+          ]
+        },
+        {
+          "says": "One reader used brown rice, and found the dish so very good.",
+          "tried": [14],
+          "change": [{"step": "toast-rice", "item": "long-grain rice", "set": {"item": "brown rice"}}]
+        },
+        {"says": "One reader warns that Consumer Reports has found high arsenic levels in many brands of brown rice, especially those from Texas. They say to be careful where you get it, and always to rinse rice several times before cooking.", "said": [18]},
+        {"says": "One reader would have preferred less rice for the amount of lentils, and will cut it back a bit next time.", "tried": [13]},
+        {"says": "One reader used petite French green lentils without soaking them, and kept to the recipe’s cooking times. They also used a little ground cinnamon, as they had no sticks. They were thrilled with the result.", "tried": [12]},
+        {
+          "says": "For the greens, one reader used chopped chard and one used twice as much kale. One would use chopped kale, because a hearty dish requires a hearty green. Another, who had no greens, used cauliflower and sautéed cherry tomatoes instead.",
+          "tried": [12, 29, 21],
+          "said": [10]
+        },
+        {
+          "says": "One reader has made this for years. When the rice and lentils are done, they let them sit for about 10 minutes, then add fresh or frozen spinach, minced fresh garlic, feta, quartered Kalamata olives and lemon juice.",
+          "tried": [19]
+        },
+        {
+          "says": "Three readers added feta and Kalamata olives. One of them also set out cucumbers and mint to mix in.",
+          "tried": [9, 19, 29],
+          "change": [
+            {"step": "serve", "add": {"item": "feta", "note": "crumbled, amount not given"}},
+            {"step": "serve", "add": {"item": "Kalamata olives", "note": "pitted and quartered, amount not given"}},
+            {"step": "serve", "replace": ["Serve sprinkled with the crispy leeks.", "Serve sprinkled with the crispy leeks, feta and olives."]}
+          ]
+        },
+        {
+          "says": "Readers like it with a spoonful of yogurt on top. Two of them use Greek yogurt.",
+          "tried": [14, 17, 22, 29],
+          "change": [
+            {"step": "serve", "add": {"item": "Greek yogurt", "note": "a spoonful on each serving"}},
+            {"step": "serve", "replace": ["Serve sprinkled with the crispy leeks.", "Serve sprinkled with the crispy leeks, with a spoonful of yogurt on top."]}
+          ]
+        },
+        {
+          "says": "For more protein, one reader browned ground beef first, took it out, fried the leeks, and put the beef back in after the lentils. It worked out great.",
+          "tried": [6],
+          "change": [
+            {
+              "step": "slice-leeks",
+              "addStep": {
+                "id": "brown-beef",
+                "part": "Mujadara",
+                "title": "Brown the beef",
+                "instruction": "Brown the ground beef in a Dutch oven or large pot, then take it out.",
+                "ingredients": [{"item": "ground beef", "note": "amount not given"}],
+                "makes": "browned beef"
+              }
+            },
+            {"step": "simmer-lentils", "add": {"from": "browned beef"}},
+            {"step": "simmer-lentils", "replace": ["stir them into the pot.", "stir them into the pot, then add the beef."]}
+          ]
+        },
+        {
+          "says": "One reader added a bunch of golden raisins along with the kale, because something seemed to be missing, and they worked well. Another would add sliced dried figs next time, and maybe top the dish with toasted nuts.",
+          "tried": [6],
+          "said": [1],
+          "change": [
+            {"step": "steam-greens", "add": {"item": "golden raisins", "note": "a bunch"}},
+            {"step": "steam-greens", "replace": ["over the lentil mixture.", "over the lentil mixture, along with the raisins."]}
+          ]
+        },
+        {"says": "One reader added sautéed slivers of shiitake mushrooms and chicken, and really liked the dish.", "tried": [8]},
+        {
+          "says": "One reader made it in an Instant Pot, with minced onion instead of leeks and no fried garnish. They sautéed the onion and garlic in it, added the water and everything else, and cooked it on high pressure for 15 minutes, with a slow release of 10 minutes. They planned to serve it with fried eggs.",
+          "tried": [26]
+        },
+        {
+          "says": "It is even better the next day, two readers say. One of them says it is meant to be eaten at room temperature, after a few hours on the counter.",
+          "tried": [14, 15]
+        },
+        {"says": "Doubling the recipe worked fine for one reader, and makes a lot of food. Another had just made it for 40 guests.", "tried": [13, 25]},
+        {
+          "says": "One reader’s family serves it with a salad of tomatoes and onions, dressed with olive oil, lemon juice and minced garlic. Another’s had it with a green salad with oil and lemon, and lots of homemade “Syrian” bread. In a third, everyone seasons it at the table with the onions, Greek yogurt, sriracha, or a mix.",
+          "tried": [22, 15, 17]
+        }
+      ]
+    }
+  ]
+}

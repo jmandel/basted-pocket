@@ -1,0 +1,337 @@
+{
+  "id": "d78911b5150d8138",
+  "sourceHash": "d433ffb414cc",
+  "recipes": [
+    {
+      "name": "Pearl Couscous Salad With Shrimp and Feta",
+      "yield": "Serves 6",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "medium skillet", "qty": "1", "grows": true},
+        {"item": "pot", "qty": "1", "note": "for the couscous"}
+      ],
+      "buy": [{"qty": "1", "item": "lemon", "note": "half zested, then all juiced", "gives": ["lemon zest", "lemon juice"]}],
+      "steps": [
+        {
+          "id": "cook-shrimp",
+          "part": "Shrimp",
+          "title": "Sauté the shrimp",
+          "instruction": "Season the shrimp with salt and pepper. Heat the oil in a medium skillet over medium-high heat. Sauté the shrimp until they are opaque and just cooked through, about 4 minutes. Transfer them to a plate.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "1 pound", "item": "shrimp", "note": "large (16 to 25), peeled and deveined, tails on or off"},
+            {"item": "kosher salt", "note": "such as Diamond Crystal, to season"},
+            {"item": "black pepper", "note": "to season"},
+            {"qty": "1 tablespoon", "item": "extra-virgin olive oil"}
+          ],
+          "makes": "sautéed shrimp",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "add-lemon",
+          "part": "Shrimp",
+          "title": "Dress the shrimp with lemon",
+          "instruction": "Zest half of the lemon over the shrimp, or as much as you like. Juice the lemon into a large bowl, and sprinkle about one-fourth of the juice over the shrimp. Set the bowl with the rest of the juice aside for the dressing.",
+          "ingredients": [
+            {"from": "sautéed shrimp"},
+            {"qty": "about 1/2 teaspoon", "item": "lemon zest", "note": "from half the lemon, or to taste"},
+            {"item": "lemon juice", "note": "all the juice of the lemon, about one-fourth of it for the shrimp"}
+          ],
+          "makes": ["lemony shrimp", "remaining lemon juice"],
+          "source": ["1.4"]
+        },
+        {
+          "id": "cook-couscous",
+          "part": "Salad",
+          "title": "Cook and rinse the couscous",
+          "instruction": "Cook the couscous in a pot of heavily salted water until al dente, according to the package directions. Rinse it with cool water and drain it well.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"item": "kosher salt", "note": "for the water, enough to salt it heavily"},
+            {"qty": "1 cup", "item": "pearl couscous"}
+          ],
+          "asides": [{"kind": "careful", "text": "Make sure the couscous is thoroughly drained, or the salad will be soggy."}],
+          "makes": "cooked couscous",
+          "source": ["2.1", "2.2", "intro.3"]
+        },
+        {
+          "id": "make-dressing",
+          "part": "Salad",
+          "during": "cook-couscous",
+          "title": "Make the dressing",
+          "instruction": "While the couscous is cooking, whisk the oil, garlic, salt and pepper into the bowl of lemon juice.",
+          "ingredients": [
+            {"from": "remaining lemon juice"},
+            {"qty": "3 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1 teaspoon", "item": "garlic", "note": "minced"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt"},
+            {"qty": "1/4 teaspoon", "item": "black pepper"}
+          ],
+          "makes": "lemon dressing",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "toss-salad",
+          "part": "Salad",
+          "title": "Toss the salad",
+          "instruction": "Add the couscous to the bowl with the dressing and toss to combine. Add the cucumbers, corn, radishes, feta, cilantro and mint, and toss again. Taste, and add more salt, pepper or lemon juice, or all three, as needed.",
+          "ingredients": [
+            {"from": "lemon dressing"},
+            {"from": "cooked couscous"},
+            {"qty": "3", "also": "about 2 cups", "item": "Persian cucumbers", "note": "diced"},
+            {"qty": "2 ears", "also": "about 1 cup", "item": "fresh corn", "note": "kernels cut off the cob"},
+            {"qty": "1/2 cup", "item": "radishes", "note": "thinly sliced"},
+            {"qty": "1/2 cup", "item": "feta", "note": "crumbled"},
+            {"qty": "1/4 cup", "item": "cilantro", "note": "leaves and tender stems, thinly sliced"},
+            {"qty": "1/4 cup", "item": "fresh mint", "note": "leaves, thinly sliced"},
+            {"item": "kosher salt", "note": "more, as needed"},
+            {"item": "black pepper", "note": "more, as needed"},
+            {"item": "lemon", "note": "more, for juice, as needed"}
+          ],
+          "makes": "couscous salad",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Top with the shrimp and serve",
+          "instruction": "Top the salad with the shrimp and a sprinkling of cilantro and mint. Enjoy it immediately, or cover and refrigerate it for up to 8 hours.",
+          "ingredients": [
+            {"from": "couscous salad"},
+            {"from": "lemony shrimp"},
+            {"item": "cilantro", "note": "more, for garnishing"},
+            {"item": "fresh mint", "note": "more, for garnishing"}
+          ],
+          "source": ["5.1", "5.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This salad is crisp and crunchy. Bright lemon, mint and cilantro offset the creamy feta and sweet corn.",
+          "source": ["intro.1"]
+        },
+        {
+          "title": "Pearl couscous",
+          "text": "Also known as Israeli couscous, it is made of small pearls of chewy pasta, which are a great base for many flavors.",
+          "source": ["intro.2"]
+        },
+        {
+          "title": "Other proteins",
+          "text": "The sautéed shrimp make this into a meal, but feel free to add chopped chicken or your protein of choice.",
+          "source": ["intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Two readers spiced up the shrimp with garlic. One used smoked paprika with it, for a bit more flavor, and seasoned the shrimp before cooking. The other used hot pepper flakes, and found the shrimp too bland otherwise. Another added garlic while the shrimp were cooking.",
+          "tried": [21, 24, 26],
+          "change": [
+            {"step": "cook-shrimp", "add": {"item": "garlic", "note": "amount not given"}},
+            {"step": "cook-shrimp", "replace": ["Season the shrimp with salt and pepper.", "Season the shrimp with salt, pepper and garlic."]}
+          ]
+        },
+        {
+          "says": "Several readers added paprika to the shrimp, one of them smoked paprika.",
+          "tried": [7, 17, 21],
+          "change": [
+            {"step": "cook-shrimp", "add": {"item": "paprika", "note": "amount not given"}},
+            {"step": "cook-shrimp", "replace": ["Season the shrimp with salt and pepper.", "Season the shrimp with salt, pepper and paprika."]}
+          ]
+        },
+        {
+          "says": "Several readers gave the shrimp some heat. Three used red or hot pepper flakes, and one added a pinch of Korean red pepper while the shrimp marinated in the lemon.",
+          "tried": [3, 7, 23, 24],
+          "change": [
+            {"step": "cook-shrimp", "add": {"item": "chile flakes", "note": "amount not given"}},
+            {"step": "cook-shrimp", "replace": ["Season the shrimp with salt and pepper.", "Season the shrimp with salt, pepper and chile flakes."]}
+          ]
+        },
+        {
+          "says": "The corn goes in raw, and several readers say to leave it that way when it is fresh. One calls fresh, uncooked corn cut off the cob perfect in this recipe, and another says there is no need to boil or blanch corn that is very fresh and sweet. Another calls raw corn from a fresh-picked ear one of life’s delights.",
+          "said": [19, 22, 32]
+        },
+        {
+          "says": "Raw corn is not for one reader. They sautéed it briefly after the shrimp came out of the pan.",
+          "tried": [13],
+          "change": [
+            {
+              "step": "cook-shrimp",
+              "replace": ["Transfer them to a plate.", "Transfer them to a plate. Sauté the corn kernels briefly in the same pan, and set them aside for the salad."]
+            },
+            {"step": "cook-shrimp", "add": {"qty": "2 ears", "also": "about 1 cup", "item": "fresh corn", "note": "kernels cut off the cob"}},
+            {"step": "cook-shrimp", "makes": ["sautéed shrimp", "sautéed corn"]},
+            {"step": "toss-salad", "item": "fresh corn", "remove": true},
+            {"step": "toss-salad", "add": {"from": "sautéed corn"}}
+          ]
+        },
+        {
+          "says": "One reader says that sweet corn turns drier, starchier and tougher by the hour after it is picked. They suggest tasting it, and steaming it briefly on the stove or in the microwave if needed.",
+          "said": [29]
+        },
+        {
+          "says": "One reader used frozen corn, right out of the bag, in a salad they found totally delicious. Another suggests frozen kernels when sweet corn is out of season, tasted once thawed and steamed briefly if needed.",
+          "tried": [14],
+          "said": [29],
+          "change": [{"step": "toss-salad", "item": "fresh corn", "set": {"item": "frozen corn", "qty": "about 1 cup", "also": null, "note": null}}]
+        },
+        {
+          "says": "One reader grilled the corn for 15 minutes, then grilled the shrimp while the corn cooled. They seasoned the shrimp with salt, pepper and red pepper flakes, and thought the dish was outstanding.",
+          "tried": [23]
+        },
+        {
+          "says": "One reader sautéed the couscous briefly before simmering it, and added some chicken bouillon to the water.",
+          "tried": [23],
+          "change": [
+            {"step": "cook-couscous", "add": {"item": "chicken bouillon", "note": "amount not given"}},
+            {
+              "step": "cook-couscous",
+              "replace": ["Cook the couscous in a pot of heavily salted water", "Sauté the couscous briefly in a pot. Add heavily salted water and the bouillon, and simmer"]
+            }
+          ]
+        },
+        {
+          "says": "One reader says the directions they have followed for pearl couscous call for sautéing it first, then adding only as much liquid as it will absorb by the time it is cooked, so there is nothing to drain.",
+          "said": [18]
+        },
+        {"says": "The same reader cooked the couscous in the pan they had used for the shrimp, which left one less pan.", "tried": [18]},
+        {
+          "says": "One reader missed the step of rinsing and draining the couscous, and the salad ended up soggy.",
+          "tried": [21]
+        },
+        {
+          "says": "Several readers added tomatoes. One used halved cherry tomatoes. Another used quartered ones, and everyone agreed they leveled the salad up a little.",
+          "tried": [7, 13, 26],
+          "change": [
+            {"step": "toss-salad", "add": {"item": "cherry tomatoes", "note": "halved or quartered, amount not given"}},
+            {"step": "toss-salad", "replace": ["Add the cucumbers, corn,", "Add the cucumbers, tomatoes, corn,"]}
+          ]
+        },
+        {
+          "says": "One reader found the salad delicious without tomatoes, and calls it proof that not every summer salad dinner needs them.",
+          "tried": [27]
+        },
+        {
+          "says": "One reader made it with bay scallops in place of the shrimp. {3/4 pound} was plenty, and it was just delicious.",
+          "tried": [27],
+          "change": [
+            {"step": "cook-shrimp", "item": "shrimp", "set": {"item": "bay scallops", "qty": "3/4 pound", "note": null}},
+            {"step": "cook-shrimp", "replace": ["shrimp", "scallops"]},
+            {"step": "cook-shrimp", "makes": "sautéed scallops"},
+            {"step": "add-lemon", "replace": ["shrimp", "scallops"]},
+            {"step": "add-lemon", "makes": ["lemony scallops", "remaining lemon juice"]},
+            {"step": "serve", "replace": ["shrimp", "scallops"]}
+          ]
+        },
+        {
+          "says": "To save effort, one reader suggests buying frozen shrimp, raw or cooked. Another suggests already cooked shrimp, marinated in lemon.",
+          "said": [8, 16]
+        },
+        {
+          "says": "One reader, a vegetarian who saved the recipe, imagines it would be delightful with chickpeas or cannellini beans.",
+          "said": [15]
+        },
+        {
+          "says": "One reader used leftover cooked farro, and found the salad really good.",
+          "tried": [3],
+          "change": [
+            {"step": "cook-couscous", "removeStep": true},
+            {"step": "make-dressing", "replace": ["While the couscous is cooking, whisk", "Whisk"]},
+            {"step": "toss-salad", "add": {"item": "farro", "note": "cooked, amount not given"}},
+            {"step": "toss-salad", "replace": ["Add the couscous", "Add the farro"]}
+          ]
+        },
+        {
+          "says": "Several readers suggest orzo in place of the couscous. One of them says that either one with shrimp, feta and lemon is a traditional dish, which their family enjoys.",
+          "said": [8, 10, 16],
+          "change": [
+            {"step": "cook-couscous", "item": "pearl couscous", "set": {"item": "orzo"}},
+            {"step": "cook-couscous", "replace": ["couscous", "orzo"]},
+            {"step": "cook-couscous", "makes": "cooked orzo"},
+            {"step": "make-dressing", "replace": ["couscous", "orzo"]},
+            {"step": "toss-salad", "replace": ["couscous", "orzo"]}
+          ]
+        },
+        {
+          "says": "One reader had no cilantro and used basil, and found the dish easy and delicious.",
+          "tried": [1],
+          "change": [
+            {"step": "toss-salad", "item": "cilantro", "set": {"item": "basil", "note": "thinly sliced"}},
+            {"step": "toss-salad", "replace": ["cilantro", "basil"]},
+            {"step": "serve", "item": "cilantro", "set": {"item": "basil"}},
+            {"step": "serve", "replace": ["cilantro", "basil"]}
+          ]
+        },
+        {
+          "says": "In a household where one person dislikes mint and the other cilantro, one reader used thyme and parsley instead, and it was so good.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader left out the cilantro and radishes, added tomatoes and a sprinkle of Romano, and found it totally delicious.",
+          "tried": [13]
+        },
+        {
+          "says": "One reader calls the salad very promising, but says it needs work. They suggest less lemon, or a softer vinaigrette, and herbs other than cilantro. They did not use the mint, but do not think that is the issue.",
+          "tried": [11]
+        },
+        {
+          "says": "One reader made a vinaigrette with a bit more zing: {1/4 cup} red wine vinegar, {2 tablespoons} Dijon mustard, or to taste, {1} clove of garlic, minced, {1 teaspoon} dried oregano, {1/2 teaspoon} kosher salt, {1/4 teaspoon} black pepper, {1/2 cup} olive oil and {2 tablespoons} lemon juice. Everyone enjoyed it.",
+          "tried": [7],
+          "change": [
+            {"step": "make-dressing", "item": "extra-virgin olive oil", "set": {"item": "olive oil", "qty": "1/2 cup"}},
+            {"step": "make-dressing", "item": "garlic", "set": {"qty": "1 clove"}},
+            {"step": "make-dressing", "add": {"qty": "1/4 cup", "item": "red wine vinegar"}},
+            {"step": "make-dressing", "add": {"qty": "2 tablespoons", "item": "Dijon mustard", "note": "or to taste"}},
+            {"step": "make-dressing", "add": {"qty": "1 teaspoon", "item": "dried oregano"}},
+            {"step": "make-dressing", "add": {"qty": "2 tablespoons", "item": "lemon juice", "note": "from the bowl"}},
+            {"step": "make-dressing", "replace": ["whisk the oil, garlic, salt and pepper into the bowl of lemon juice.", "whisk everything together in a large bowl, using only the lemon juice listed."]}
+          ]
+        },
+        {
+          "says": "Lemons differ in size and in how much juice they give, one reader points out, and they wish the recipe said how much juice or peel to use.",
+          "said": [30]
+        },
+        {
+          "says": "One reader stopped at two cucumbers, because a third seemed like too much.",
+          "tried": [21],
+          "change": [{"step": "toss-salad", "item": "Persian cucumbers", "set": {"qty": "2", "also": null}}]
+        },
+        {
+          "says": "One reader had no Persian cucumbers and used English cucumbers.",
+          "tried": [31],
+          "change": [{"step": "toss-salad", "item": "Persian cucumbers", "set": {"item": "English cucumbers", "qty": "about 2 cups", "also": null}}]
+        },
+        {"says": "One reader left out the feta by mistake, and still calls the recipe a winner.", "tried": [31]},
+        {
+          "says": "One reader tossed in some arugula at the end.",
+          "tried": [17],
+          "change": [
+            {"step": "toss-salad", "add": {"item": "arugula", "note": "amount not given"}},
+            {"step": "toss-salad", "replace": ["and toss again.", "and toss again. Toss in the arugula at the end."]}
+          ]
+        },
+        {
+          "says": "Red onion could be a nice addition, one reader says.",
+          "said": [10],
+          "change": [
+            {"step": "toss-salad", "add": {"item": "red onion", "note": "amount not given"}},
+            {"step": "toss-salad", "replace": ["Add the cucumbers, corn,", "Add the cucumbers, red onion, corn,"]}
+          ]
+        },
+        {
+          "says": "Two readers say it does not serve six as a dinner or main dish. One says it makes 6 servings only as a side, and served it as 2 portions for lunch, though large ones.",
+          "tried": [21, 24]
+        },
+        {
+          "says": "Several readers made it ahead for company or brunch, or say you can. One says it keeps in the fridge for a few hours. Another made the components in advance, tossed them together right before serving, and served it cold.",
+          "tried": [2, 7, 14, 26]
+        },
+        {
+          "says": "One reader made it as directed and found it okay, but not that great. They know at least four salads they like much better for a fraction of the effort. Another followed it exactly, and calls it one of the best salads they have ever eaten.",
+          "tried": [9, 12]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [5, 6, 20, 25, 28]
+}
