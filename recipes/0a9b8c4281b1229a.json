@@ -1,17 +1,39 @@
 {
   "id": "0a9b8c4281b1229a",
   "sourceHash": "b2aebd02e5f6",
+  "misfits": [
+    {
+      "source": "5 teaspoons black lime powder; see Tip",
+      "problem": "The source points to a tip that was not saved, and the guide does not say what to do with advice that is known to be missing.",
+      "did": "Left the pointer out. The page does not tell the reader there was a tip."
+    },
+    {
+      "source": "1 whole (1½- to 2-pound) salmon fillet",
+      "problem": "The weight is the size of one fillet, not another way to say \"1 whole\". The guide sends package sizes to \"qty\" and weights to \"also\", and this is both.",
+      "did": "Put the weight in \"also\", which reads correctly when doubled."
+    },
+    {
+      "source": "half of the tomato mixture … serve with the extra sour cream and tomato on the side",
+      "problem": "One step uses something in two portions, and a row can only name it once.",
+      "did": "Listed the whole topping and said \"half\" and \"the rest\" in the instruction."
+    }
+  ],
   "recipes": [
     {
       "name": "Black Lime Salmon",
       "yield": "Serves 4",
       "totalMinutes": 35,
       "steps": [
-        {"id": "heat-oven", "title": "Heat the oven", "instruction": "Set it to 475°F."},
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 475°F.",
+          "source": ["1.1"]
+        },
         {
           "id": "make-lime-oil",
           "title": "Make the black lime oil",
-          "instruction": "Grind everything except the oil to a fine powder in a spice grinder. Tip into a small bowl and stir in the oil.",
+          "instruction": "Put everything except the oil in a spice grinder and grind to a fine powder. Transfer to a small bowl and mix in the oil.",
           "ingredients": [
             {"or": [{"qty": "3", "item": "dried black limes"}, {"qty": "5 teaspoons", "item": "black lime powder"}]},
             {"qty": "2 1/2 teaspoons", "item": "light brown sugar"},
@@ -21,34 +43,38 @@
             {"qty": "1 teaspoon", "item": "fine sea salt"},
             {"qty": "4 tablespoons", "item": "extra-virgin olive oil"}
           ],
-          "makes": "black lime oil"
+          "makes": "black lime oil",
+          "source": ["2.1", "2.2"]
         },
         {
           "id": "roast-salmon",
           "title": "Roast the salmon",
-          "instruction": "Lay the salmon in a large roasting pan, skin side down if it has skin, and cover it with all of the oil. Roast until just cooked through and flaky, about 12 minutes. Rest 2 minutes.",
+          "instruction": "Place the salmon in a large roasting pan, skin side down if it has skin, and cover it with all of the black lime oil. Roast until just cooked through and flaky, about 12 minutes. Let the salmon rest for 2 minutes before serving.",
           "minutes": {"wait": 14},
           "ingredients": [{"qty": "1 whole", "also": "1 1/2 to 2 pounds", "item": "salmon fillet", "note": "skin on or off"}, {"from": "black lime oil"}],
-          "makes": "roast salmon"
+          "makes": "roast salmon",
+          "source": ["3.1", "3.2"]
         },
         {
           "id": "make-tomato-topping",
-          "title": "Make the tomato topping",
-          "instruction": "Grate the tomatoes on the coarse side of a box grater and throw away the skins. Stir the pulp in a fine sieve to drain it, then discard the liquid. Mix the pulp with the garlic, paprika and salt.",
           "during": "roast-salmon",
+          "title": "Make the tomato topping",
+          "instruction": "Grate the tomatoes on the coarse side of a box grater and discard the skins left behind. Transfer the pulp to a fine sieve set over a bowl and stir a few times, then discard the strained liquid. Put the pulp in the bowl and season it with the paprika, garlic and salt.",
           "ingredients": [
             {"qty": "3", "item": "plum tomatoes"},
             {"qty": "1 small clove", "item": "garlic", "note": "minced"},
             {"qty": "1/2 teaspoon", "item": "sweet paprika"},
             {"qty": "1/4 teaspoon", "item": "fine sea salt"}
           ],
-          "makes": "tomato topping"
+          "makes": "tomato topping",
+          "source": ["4.1", "4.2", "4.3"]
         },
         {
           "id": "serve",
           "title": "Serve",
-          "instruction": "Move the salmon to a platter. Dollop on the sour cream, then half of the tomato topping, and spoon the roasting oil back over. Put extra sour cream and the rest of the tomato on the side.",
-          "ingredients": [{"qty": "1/3 cup", "also": "80 g", "item": "sour cream", "note": "plus extra to serve"}, {"from": "roast salmon"}, {"from": "tomato topping"}]
+          "instruction": "Carefully transfer the salmon to a serving platter. Dollop the sour cream over it, followed by half of the tomato topping. Spoon the roasting oil back over the salmon. Serve with extra sour cream and the rest of the tomato topping on the side, to taste.",
+          "ingredients": [{"qty": "1/3 cup", "also": "80 g", "item": "sour cream", "note": "plus extra to serve"}, {"from": "roast salmon"}, {"from": "tomato topping"}],
+          "source": ["5.1", "5.2"]
         }
       ]
     }

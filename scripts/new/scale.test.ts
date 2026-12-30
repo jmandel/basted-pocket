@@ -1,5 +1,5 @@
 import { expect, test } from 'bun:test';
-import { addAmounts, measurable, scaleText, scaleYield } from './scale.ts';
+import { scaleText, scaleYield } from './scale.ts';
 
 const cases: Array<[string, number, string]> = [
   ['1 cup/126 grams all-purpose flour', 2, '2 cups/252 grams all-purpose flour'],
@@ -35,30 +35,6 @@ for (const [line, factor, want] of cases) test(`${factor} × ${line}`, () => exp
 test('yield', () => {
   expect(scaleYield('Serves 4 to 6', 2)).toBe('Serves 8 to 12');
   expect(scaleYield('8 to 10 servings (about 4 quarts)', 0.5)).toBe('4 to 5 servings (about 2 quarts)');
+  expect(scaleYield('Makes 16 (6 to 8 servings)', 2)).toBe('Makes 32 (12 to 16 servings)');
   expect(scaleYield('One 9-inch loaf', 2)).toBe('One 9-inch loaf');
-});
-
-test('adding amounts', () => {
-  expect(addAmounts('1 teaspoon', '1/4 teaspoon')).toBe('1¼ teaspoons');
-  expect(addAmounts('2 cups', '1/2 cup')).toBe('2½ cups');
-  expect(addAmounts('80 g', '45 g')).toBe('125 g');
-  expect(addAmounts('1 cup', '2 tablespoons')).toBe('1 cup + 2 tablespoons');
-  expect(addAmounts('2', '1')).toBe('3');
-  expect(addAmounts('1 to 2 tablespoons', '1 to 2 tablespoons')).toBe('2 to 4 tablespoons');
-  expect(addAmounts('1 to 2 cups', '1 cup')).toBe('2 to 3 cups');
-  expect(addAmounts('2 tablespoons plus 1 teaspoon', '1 teaspoon')).toBe('2 tablespoons plus 1 teaspoon + 1 teaspoon');
-});
-
-test('amounts people can measure', () => {
-  const at = (s: string, f: number) => measurable(scaleText(s, f));
-  expect(at('4 tablespoons', 2)).toBe('½ cup');
-  expect(at('1 1/2 teaspoons', 2)).toBe('1 tablespoon');
-  expect(at('2 1/2 teaspoons', 2)).toBe('1 tablespoon + 2 teaspoons');
-  expect(at('1/3 cup', 0.5)).toBe('2 tablespoons + 2 teaspoons');
-  expect(at('1 1/4 teaspoons', 0.5)).toBe('½ teaspoon + ⅛ teaspoon');
-  expect(at('1/3 cup', 2)).toBe('⅔ cup');
-  expect(at('1 cup', 3)).toBe('3 cups');
-  expect(at('1/4 teaspoon', 0.5)).toBe('⅛ teaspoon');
-  expect(at('5 to 8 cups', 2)).toBe('10 to 16 cups');
-  expect(at('1 small clove', 2)).toBe('2 small cloves');
 });

@@ -3,9 +3,34 @@
   "sourceHash": "c7d49bd1110b",
   "misfits": [
     {
-      "source": "salted water",
+      "source": "Bring a large pot of salted water to a boil",
       "problem": "No amount is given for the salt or the water.",
-      "did": "Listed the salt without an amount."
+      "did": "Listed the salt \"for the water\", without an amount, and left out a row for the water."
+    },
+    {
+      "source": "unsweetened nondairy milk (such as soy or oat) or water",
+      "problem": "The note belongs to one option, but when the amounts agree the page runs the options together: \"nondairy milk or water, unsweetened, such as soy or oat\".",
+      "did": "Put the note on the milk only. The page still shows it after both, and does the same to the corn: \"corn kernels or canned corn kernels, fresh, or thawed from frozen\"."
+    },
+    {
+      "source": "2 tablespoons chile oil or chile crisp, plus more for serving … a few drops of chile oil",
+      "problem": "The list lets the cook choose, but the last step names only one of the choices. A later step cannot say \"whichever you chose\".",
+      "did": "Repeated the choice in the last step."
+    },
+    {
+      "source": "cook until al dente according to packet directions",
+      "problem": "The time is on the packet, so \"minutes\" is empty for the longest job in the recipe.",
+      "did": "Left \"minutes\" out."
+    },
+    {
+      "source": "Slice the white parts into thick pieces. Place in a colander and rinse well",
+      "problem": "It is not clear whether only the white parts are rinsed or the leaves too.",
+      "did": "Kept the source’s wording, which leaves it open."
+    },
+    {
+      "source": "2 cups/10 ounces fresh or canned corn kernels (or thawed from frozen)",
+      "problem": "The guide makes canned food a separate food but keeps \"fresh or frozen\" in a note, so one source line with three forms is split two ways.",
+      "did": "Offered corn kernels, \"fresh, or thawed from frozen\", or canned corn kernels."
     }
   ],
   "recipes": [
@@ -16,36 +41,44 @@
       "steps": [
         {
           "id": "boil-water",
-          "title": "Boil a large pot of salted water",
-          "instruction": "Bring it to a boil for the noodles and vegetables.",
-          "ingredients": [{"item": "sea salt"}],
-          "makes": "boiling salted water"
+          "title": "Boil the salted water",
+          "instruction": "Bring a large pot of salted water to a boil, for the noodles and vegetables.",
+          "ingredients": [{"item": "sea salt", "note": "for the water"}],
+          "makes": "boiling salted water",
+          "source": ["1.1"]
         },
         {
           "id": "cut-bok-choy",
           "during": "boil-water",
           "title": "Cut and rinse the bok choy",
-          "instruction": "Separate the white parts from the green leaves and slice the white parts into thick pieces. Rinse well in a colander to wash out any grit, then drain. Keep the whites and leaves apart.",
+          "instruction": "Separate the white and green parts of the bok choy. Slice the white parts into thick pieces. Place in a colander, rinse well to remove any dirt or sediment, and drain. Keep the white and green parts apart.",
           "ingredients": [{"qty": "10 ounces", "also": "about 4", "item": "baby bok choy"}],
-          "makes": ["bok choy whites", "bok choy leaves"]
+          "makes": ["bok choy whites", "bok choy leaves"],
+          "source": ["2.1", "2.2", "2.3", "2.4"]
         },
         {
           "id": "cook-noodles",
           "title": "Cook the noodles and vegetables",
-          "instruction": "Boil the ramen until al dente, following the packet for the time. About 1½ minutes before it is ready, add the bok choy whites and the corn. Just before the end, add the leaves and cook until wilted, about 20 seconds. Drain at once, rinse under cold running water and drain again. Leave to cool while you make the dressing.",
+          "instruction": "Add the ramen to the boiling water and cook until al dente, following the packet directions. About 1½ minutes before the noodles are ready, add the white parts of the bok choy and the corn. Just before everything is ready, throw in the green leaves and blanch until wilted, about 20 seconds. Drain immediately, refresh under cold running water and leave to drain again. Let everything cool while you make the dressing.",
           "ingredients": [
             {"qty": "10 ounces", "item": "ramen noodles", "note": "fresh or frozen"},
-            {"qty": "2 cups", "also": "10 ounces", "item": "corn kernels", "note": "fresh, canned or thawed from frozen"},
+            {
+              "or": [
+                {"qty": "2 cups", "also": "10 ounces", "item": "corn kernels", "note": "fresh, or thawed from frozen"},
+                {"qty": "2 cups", "also": "10 ounces", "item": "canned corn kernels"}
+              ]
+            },
             {"from": "boiling salted water"},
             {"from": "bok choy whites"},
             {"from": "bok choy leaves"}
           ],
-          "makes": "cooled noodles and vegetables"
+          "makes": "cooled noodles and vegetables",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5"]
         },
         {
           "id": "make-dressing",
           "title": "Make the dan dan dressing",
-          "instruction": "Whisk everything except the milk in a small bowl to a chunky paste. Whisk in 2 tablespoons of the milk, then a third if needed, until smooth and as pourable as cream.",
+          "instruction": "In a small bowl, whisk everything except the milk or water until a chunky paste forms. Add {2 tablespoons} of the milk or water and whisk, adding {1 tablespoon} more if needed, until the dressing is smooth and pourable. It should be the consistency of cream.",
           "ingredients": [
             {"or": [{"qty": "2 tablespoons", "item": "Chinese sesame paste"}, {"qty": "2 tablespoons", "item": "tahini"}]},
             {"or": [{"qty": "2 tablespoons", "item": "chile oil"}, {"qty": "2 tablespoons", "item": "chile crisp"}]},
@@ -55,24 +88,29 @@
             {"qty": "1 clove", "item": "garlic", "note": "grated"},
             {"or": [{"qty": "2 to 3 tablespoons", "item": "nondairy milk", "note": "unsweetened, such as soy or oat"}, {"qty": "2 to 3 tablespoons", "item": "water"}]}
           ],
-          "makes": "dan dan dressing"
+          "makes": "dan dan dressing",
+          "source": ["4.1", "4.2", "4.3"]
         },
         {
           "id": "toss-and-serve",
           "title": "Toss and serve",
-          "instruction": "Put the noodles and vegetables in a large shallow bowl, add the dressing and toss to coat. Top with the sesame seeds, scallions and a few drops of chile oil. Taste, and add salt if needed. Serve at room temperature.",
+          "instruction": "Put the noodles, greens and corn in a large shallow bowl. Add the dressing and toss to coat. Top with the sesame seeds, scallions and a few drops of chile oil or crisp. Taste and season with salt if needed. Serve at room temperature.",
           "ingredients": [
             {"from": "cooled noodles and vegetables"},
             {"from": "dan dan dressing"},
             {"qty": "2 tablespoons", "item": "toasted sesame seeds", "note": "white"},
             {"qty": "2", "item": "scallions", "note": "thinly sliced"},
-            {"or": [{"qty": "a few drops", "item": "chile oil"}, {"qty": "a few drops", "item": "chile crisp"}], "note": "plus more to serve"},
+            {"or": [{"qty": "a few drops", "item": "chile oil"}, {"qty": "a few drops", "item": "chile crisp"}]},
             {"item": "sea salt", "note": "to taste"}
-          ]
+          ],
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5"]
         }
       ],
       "notes": [
-        "The dressing keeps for up to 2 days in a sealed jar in the fridge. It thickens there, so loosen it with a splash or two of milk or water before using."
+        {
+          "text": "The dressing can be made up to 2 days ahead and kept in the fridge in a sealed jar or airtight container. It will thicken up, so add a splash or two of milk or water to loosen it before adding it to the noodles.",
+          "source": ["4.4", "4.5"]
+        }
       ]
     }
   ]

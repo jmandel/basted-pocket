@@ -9,9 +9,34 @@
   ],
   "misfits": [
     {
-      "source": "Split the dough into 16 pieces",
-      "problem": "The number of pieces should scale with the recipe, but it is in a sentence.",
-      "did": "Left it in the title and the instruction."
+      "source": "put them on a floured cutting board",
+      "problem": "The page’s list does not mention this flour, and the guide says what to do about unlisted water, salt and oil only when a step measures them.",
+      "did": "Added a row of flour without an amount, \"for the cutting board\"."
+    },
+    {
+      "source": "set aside in warm place until the dough doubles in size",
+      "problem": "This is a long wait with no stated time, so \"minutes\" shows only 3 active minutes and the step looks short.",
+      "did": "Put \"let it double\" in the title."
+    },
+    {
+      "source": "Serve with the dipping sauce",
+      "problem": "Shaping, steaming and serving bring components together. The guide says a part is never a stage, but a step without a part shows up under the part above it.",
+      "did": "Used the parts \"Buns\" and \"To serve\"."
+    },
+    {
+      "source": "watch the video to see how you can make your dough rise faster!",
+      "problem": "The advice itself is only in the video.",
+      "did": "Told the reader that the video shows it."
+    },
+    {
+      "source": "Yes, you can. … Yes, you could use beef or chicken. … Use the same amount as the recipe calls for.",
+      "problem": "The author’s own answers in the comments are advice about her recipe, but the guide does not say whether comments count as the source, and allows only storage and make-ahead advice in \"notes\".",
+      "did": "Put the three answers in \"notes\", with the question each one answers."
+    },
+    {
+      "source": "60.1 to 88.1, out of about 200 numbered lines",
+      "problem": "The numbers run over the whole page: menus, ingredient lines, comments and \"Ms.\" / \"Bong.\" split in two. check cannot tell which sentences matter here, so it does not report any that are left out.",
+      "did": "Went through the directions by hand and listed every line except the headings."
     }
   ],
   "recipes": [
@@ -23,7 +48,7 @@
           "id": "make-dough",
           "part": "Dough",
           "title": "Make the dough and let it double",
-          "instruction": "Mix everything except the flour in a large bowl until the yeast is fully dissolved. Add the flour and mix with a wooden spoon for 1 minute, then knead by hand for 2 to 3 minutes. Cover and leave in a warm place until doubled in size.",
+          "instruction": "Combine everything except the flour in a large bowl and mix well until the yeast is fully dissolved. Add the flour and mix with a wooden spoon for 1 minute, then knead by hand for 2 to 3 minutes. Cover and set aside in a warm place until the dough doubles in size. The video on Maangchi’s page shows how to make it rise faster.",
           "minutes": {"active": 3},
           "ingredients": [
             {"qty": "1 cup", "item": "water", "note": "warm, under 100°F (40°C)"},
@@ -33,23 +58,25 @@
             {"qty": "1 tablespoon", "item": "vegetable oil"},
             {"qty": "3 cups", "item": "all-purpose flour"}
           ],
-          "makes": "doubled dough"
+          "makes": "doubled dough",
+          "source": ["60.1", "61.1", "62.1", "63.1"]
         },
         {
           "id": "second-rise",
           "part": "Dough",
           "title": "Knead again, then let rise 30 minutes",
-          "instruction": "Knead for 1 minute to press out the gas and make the dough smooth. Cover and leave in a warm place for 30 minutes.",
+          "instruction": "Knead the dough again for 1 minute, to remove any extra gas and until it turns smooth. Cover and set aside in a warm place for 30 minutes. You can prepare the filling while it rises.",
           "minutes": {"active": 1, "wait": 30},
           "ingredients": [{"from": "doubled dough"}],
-          "makes": "risen dough"
+          "makes": "risen dough",
+          "source": ["64.1", "64.2", "65.1"]
         },
         {
           "id": "salt-vegetables",
           "during": "second-rise",
           "part": "Filling",
           "title": "Salt the vegetables, then squeeze them",
-          "instruction": "Put the vegetables in a large bowl and mix in the salt by hand. Set aside for 10 to 15 minutes, then squeeze out the excess water. Wrapping them in cheesecloth makes this easier.",
+          "instruction": "Place the vegetables in a large bowl, add the salt and mix it in by hand. Set aside for 10 to 15 minutes. Gently squeeze out the excess water. This is easier if you wrap the vegetables in cheesecloth first.",
           "minutes": {"wait": 10},
           "ingredients": [
             {"qty": "1 cup", "item": "onion", "note": "chopped"},
@@ -59,14 +86,15 @@
             {"qty": "2 cups", "item": "white mushrooms", "note": "chopped"},
             {"qty": "1 teaspoon", "item": "kosher salt"}
           ],
-          "makes": "squeezed vegetables"
+          "makes": "squeezed vegetables",
+          "source": ["66.1", "67.1", "67.2", "68.1", "69.1", "69.2"]
         },
         {
           "id": "season-pork",
           "during": "second-rise",
           "part": "Filling",
           "title": "Season the pork",
-          "instruction": "Mix the pork with all of the seasonings by hand.",
+          "instruction": "Combine the pork with all of the seasonings, mix by hand and set aside.",
           "ingredients": [
             {"qty": "14 ounces", "also": "400 g", "item": "ground pork"},
             {"qty": "1 teaspoon", "item": "soy sauce"},
@@ -75,33 +103,37 @@
             {"qty": "1 teaspoon", "item": "toasted sesame oil"},
             {"qty": "1/2 teaspoon", "item": "black pepper", "note": "ground"}
           ],
-          "makes": "seasoned pork"
+          "makes": "seasoned pork",
+          "source": ["70.1", "70.2"]
         },
         {
           "id": "cook-filling",
           "part": "Filling",
           "title": "Cook the filling",
-          "instruction": "Heat the oil in a large pan over medium-high heat. Sauté the vegetables for 2 to 3 minutes and move them to a large bowl. Heat the pan again and cook the pork for 3 minutes, until fully cooked. Mix it into the vegetables.",
+          "instruction": "Heat a large pan over medium-high heat. Add the oil and sauté the vegetables for 2 to 3 minutes, then transfer them to a large bowl. Heat the pan again and cook the seasoned pork for 3 minutes, until fully cooked. Put the pork in the bowl with the vegetables and mix it all up.",
           "minutes": {"active": 5},
           "ingredients": [{"qty": "1 tablespoon", "item": "vegetable oil"}, {"from": "squeezed vegetables"}, {"from": "seasoned pork"}],
-          "makes": "filling"
+          "makes": "filling",
+          "source": ["72.1", "72.2", "72.3", "73.1", "74.1"]
         },
         {
           "id": "shape-buns",
           "part": "Buns",
-          "title": "Shape 16 buns",
-          "instruction": "Split the dough into 16 pieces. Work with a few at a time on a floured board and keep the rest in the covered bowl so they do not dry out. Roll each into a disk 4 inches (10 cm) wide. Hold it in your palm, put 2 to 3 tablespoons of filling in the center, then lift the edges up around it and press them together to seal.",
-          "ingredients": [{"from": "risen dough"}, {"from": "filling"}],
-          "makes": "shaped buns"
+          "title": "Shape {16} buns",
+          "instruction": "Split the dough into {16} pieces. Put a few of them on a floured cutting board and keep the rest in the bowl with the lid closed, so they do not dry out. Roll each piece into a disk 4 inches (10 cm) in diameter. Place a disk in your palm and put {=2 to 3 tablespoons} of filling in the center. Lift the edges of the disk up around the filling, then press them together to seal the filling snugly inside. Repeat with the rest of the dough and filling until you have made {16} buns.",
+          "ingredients": [{"from": "risen dough"}, {"from": "filling"}, {"item": "all-purpose flour", "note": "for the cutting board"}],
+          "makes": "shaped buns",
+          "source": ["76.1", "77.1", "77.2", "78.1", "79.1", "80.1", "81.1"]
         },
         {
           "id": "rise-in-steamer",
           "part": "Buns",
           "title": "Let the buns rise in the steamer 20 minutes",
-          "instruction": "Put the water in the bottom of a large steamer. Line the rack with cheesecloth or cotton cloth, or set each bun in a baking cup. Place the buns 1 inch apart, because they grow as they steam. Leave them for 20 minutes to rise more.",
+          "instruction": "Put the water in the bottom of a large steamer. Line the rack with cheesecloth or cotton cloth; baking cups also work well. Place the buns on the rack with a 1-inch gap between them, because they will get bigger as they steam. Wait 20 minutes to let the dough rise even more.",
           "minutes": {"wait": 20},
           "ingredients": [{"qty": "6 to 7 cups", "fixed": true, "item": "water"}, {"from": "shaped buns"}],
-          "makes": "risen buns"
+          "makes": "risen buns",
+          "source": ["82.1", "83.1", "83.2", "83.3", "84.1"]
         },
         {
           "id": "steam-buns",
@@ -110,31 +142,39 @@
           "instruction": "Bring the water to a boil over high heat, then steam the buns for 20 minutes.",
           "minutes": {"wait": 20},
           "ingredients": [{"from": "risen buns"}],
-          "makes": "steamed buns"
+          "makes": "steamed buns",
+          "source": ["85.1"]
         },
         {
           "id": "make-dipping-sauce",
           "during": "steam-buns",
           "part": "Dipping sauce",
           "title": "Make the dipping sauce",
-          "instruction": "Combine the soy sauce, vinegar and sugar in a small bowl. Stir in the onion, chile and sesame seeds.",
+          "instruction": "Combine the soy sauce, vinegar and sugar in a small bowl. Add the onion, chiles and sesame seeds, and mix well with a spoon.",
           "ingredients": [
             {"qty": "1/3 cup", "item": "soy sauce"},
             {"qty": "2 tablespoons", "item": "vinegar"},
             {"qty": "2 teaspoons", "item": "sugar"},
-            {"qty": "1/2 cup", "item": "onion", "note": "cut into chunks"},
+            {"qty": "1/2 cup", "item": "onion", "note": "chopped into chunks"},
             {"qty": "1 or 2", "item": "green chiles", "note": "sliced"},
             {"qty": "1 teaspoon", "item": "toasted sesame seeds"}
           ],
-          "makes": "dipping sauce"
+          "makes": "dipping sauce",
+          "source": ["87.1", "87.2"]
         },
         {
           "id": "serve",
           "part": "To serve",
           "title": "Serve",
           "instruction": "Serve the buns with the dipping sauce.",
-          "ingredients": [{"from": "steamed buns"}, {"from": "dipping sauce"}]
+          "ingredients": [{"from": "steamed buns"}, {"from": "dipping sauce"}],
+          "source": ["88.1"]
         }
+      ],
+      "notes": [
+        {"text": "In the comments, Maangchi says the buns can be frozen.", "source": ["116.1", "120.1"]},
+        {"text": "She also says you can use beef or chicken in place of the pork.", "source": ["147.1", "150.1", "150.2"]},
+        {"text": "Instant yeast works too. Use the same amount.", "source": ["165.1", "168.1"]}
       ]
     }
   ]

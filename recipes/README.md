@@ -37,10 +37,11 @@ bun run generate                     # build the site; recipe pages are in dist/
           { "or": [{ "qty": "1 cup", "item": "<food>" }, { "qty": "2 cups", "item": "<other food>" }] },
           { "from": "<something made earlier>", "qty": "half" }
         ],
-        "makes": "<what this leaves you with>" },
+        "makes": "<what this leaves you with>",
+        "source": ["2.1", "2.2"] },
       { "id": "<id>", "during": "<id of an earlier step>", "title": "...", "instruction": "..." }
     ],
-    "notes": ["<storage or make-ahead advice from the source>"]
+    "notes": [{ "text": "<storage or make-ahead advice from the source>", "source": ["6.2"] }]
   }]
 }
 ```
@@ -48,44 +49,45 @@ bun run generate                     # build the site; recipe pages are in dist/
 - **Only one or two things wrong?** Leave out `recipes` and give just `title`, `description`, `totalMinutes` or `yield` beside `id`.
 - **`totalMinutes` and `yield`** are the source's. Leave them out if it gives none. Never add up the steps.
 - **`minutes`** holds only times the source states, using the low end of a range. `wait` means you can walk away.
-- **`part`** names a component with its own ingredients, such as a sauce. It is never a stage of the day.
+- **`part`** names a component with its own ingredients, such as a sauce, or the putting together at the end: "To serve". It is never a time of day. Every step after the first `part` needs one, or it falls under the heading above it.
 - **`makes`** names what a later step will use, and can be a list: `["cooked chicken", "chicken stock"]`. `from` uses those names.
-- **`basis`** is the site and date, when the content came from the live page: `"maangchi.com, read on 2026-12-30"`. If the live page has changed, use it and say so in `corrections`.
+- **`source`** lists the source sentences a step carries, by the numbers `recipes source` prints under `sentences`: `"3.2"` is the second sentence of step 3. Every sentence belongs to a step or a note, and one that covers two jobs can belong to both. Sentences of the page's introduction are numbered `"intro.2"`; use them where they hold advice. The page shows these words when a reader switches to the original, so list them in reading order.
+- **`notes`** holds what helps but is not a step: storage, make-ahead, what something is and where to buy it, another way to do it, what to serve with it, and answers the author gave in the comments.
+- **`basis`** is the site and date, when the content came from the live page, which `source --live` has to keep: `"maangchi.com, read on 2026-12-30"`. If the live page has changed, use it and say so in `corrections`.
 - **`description`** is only for a page whose own description is missing or broken.
 
 ### Ingredients
 
-- **`qty`** is the first amount the source gives, with its unit spelled out, even when that is metric. Package sizes stay inside it: `"1 (15-ounce) can"`. Sizes and counted units too: `"2 large"`, `"3 cloves"`.
-- **`also`** is the same amount said another way by the source: `"112 g"`, `"about 6 pounds"`, or a list of several. Never put a weight or volume in `note`.
+- **`qty`** is the first amount the source gives, even when it is metric: `"1 1/2 cups"`, `"180 g"`, `"2 to 3 tablespoons"`, `"2 large"`, `"3 cloves"`, `"1 pinch"`. US units are spelled out; metric ones are `g`, `kg`, `ml`, `liters`, `cm`. A package size stays inside: `"1 (15-ounce) can"`.
+- **`also`** is the same amount said another way by the source: `"112 g"`, `"about 6 pounds"`, `"4 small"` for "2 large tomatoes or 4 small", or a list of several. No amount ever goes in `note`.
 - **`fixed`: true** marks an amount that does not change with the servings, such as frying oil that fills the pot halfway.
-- **Amounts are read by the site**, which scales them and will convert them: a number or range, a size if any, and a unit if any. `check` rejects anything else. Never convert one yourself. If a number in a sentence ought to scale, reword it into the list, or record a misfit.
+- **Amounts are read by the site**, which scales them and turns them into grams. `check` rejects one it cannot read. Never convert one yourself; if the site lacks a unit, report it.
 - **No amount?** Leave `qty` out and say what it is for in `note`: "to taste", "for serving". Salt and pepper are two rows.
-- **`item`** is what you would buy, by a name `config/foods.json` knows. Everything else goes in `note`: hot, softened, chopped, canned or dried.
+- **`item`** is what you would buy, by a name `config/foods.json` knows. Forms you would buy separately are separate foods: dried and canned chickpeas, fresh and dried dill. What you do to it goes in `note`, and how it is cut or packed uses these words, because they change what a cup weighs: chopped, sliced, diced, grated, shredded, crumbled, mashed, packed, sifted, melted, cooked.
 - **Split between steps?** Give each step its own amount, in the step's own unit. "Half" and "the remaining 3 tablespoons" are fine to work out.
-- **Water, salt and oil** that a step measures are rows too, even if the source's list leaves them out.
+- **What only a step mentions** is a row too: measured water, salt and oil, flour for the board, the kimchi to serve with it.
 
 ### Either/or
 
 - Use `or` when the source offers **different foods**. Write out every option in full, in the source's order; none of them is the main one. The page names the row after what the options have in common, and shows the amount once if they agree.
 - If one option takes two foods together, make that option a list: garlic paste, or garlic *and* ginger is `"or": [{...paste}, [{...garlic}, {...ginger}]]`.
-- The **same food** in another state is a `note`: "fresh or frozen", "or 4 small".
+- The **same food** in another state is a `note`: "fresh or frozen". In another size or count it is `also`.
 - **"Such as" and "or other"** are not choices. `item` is the kind the source names, "neutral oil", and the examples go in `note`.
 
-## How to write the steps
+## How to split the steps
 
-The reader is cooking from a phone with messy hands and should never need to scroll back to the ingredient list.
+The reader is cooking from a phone with messy hands and should never need to scroll back to the ingredient list. How the words should sound is in [STYLE.md](STYLE.md); read it too.
 
 1. A step is one job that ends somewhere you could pause: a bowl of something, a pan in the oven. Split a source step that holds several jobs, and join source steps that are one job. Advice about a job belongs inside that job's step.
 2. The title says what the step does. Put a long wait in the title, so it is seen while planning.
-3. Name the ingredients, or say "everything except the oil", but leave the amounts to the list. Amounts in the list scale; amounts in the text do not.
-4. Say every action, even an obvious one, such as pouring the batter into the pan.
-5. Keep every temperature, time and sign of doneness from the source.
-6. Use `during` only when the earlier step runs unattended and everything needed is ready.
-7. Reorder only so the recipe works when read straight through.
-8. Add nothing the source does not say: no substitutions, tips or conversions.
+3. Name the ingredients, or say "everything except the oil", but leave the amounts to the list.
+4. Mark a number that has to stay in a title, instruction or note. `{16} pieces` and `{1 1/2 cups}` scale with the recipe. `{=1 tablespoon} at a time` and `{=10 g} each` do not. Only you can tell which it is. Times, temperatures and lengths need no mark.
+5. Write a temperature once, as `425°F`, or `425°F (220°C)` when the source gives both. Fan and gas settings can be left out; the original wording keeps them.
+6. Use `during` when the earlier step runs unattended and everything needed is ready, even if the source tells them in order. If the source has a reason for the order, keep it.
+7. When a job repeats in batches, write one step for one batch and say how many there are and what to do between them. Never "same as above": write the method out.
+8. Reorder only so the recipe works when read straight through.
 9. If the source contradicts itself, keep what it says and explain in `corrections`. Running several components' ingredients together is normal and needs no correction.
 10. Refer to another step by its title, never its number.
-11. Plain, short sentences, in American spelling and American food names. `aka` in the catalog holds the others.
 
 ## When something does not fit
 
@@ -97,6 +99,28 @@ Write the best honest version, and record what was lost in `misfits`, beside `re
 
 Record it whenever you had to bend something: an amount left in a sentence, a note doing a field's job, a rule here that gave no answer or a bad one. A small awkwardness counts. Misfits are not published. After each round they are read together, the format or these rules are changed where several agree, and the recipes that recorded them are revised and the entries removed.
 
+## Reader notes
+
+*Agreed but not built yet: `check` and the pages do not know these fields.*
+
+216 saved recipes carry comments from people who cooked them. Read every one and pass on whatever a cook would want to know before starting. There is no target number: some recipes yield nothing, some yield dozens. One careful observation counts as much as a point ten people make.
+
+```json
+"readers": [
+  { "says": "<what they found, in house style>", "notes": [11, 9], "against": [22],
+    "change": [{ "step": "<step id>", "replace": ["<words in our instruction>", "<new words>"] }] }
+],
+"readersSkipped": [5, 10]
+```
+
+- **Worth passing on:** what went wrong and why; timing and doneness that differed; a technique that helped; a swap that worked or failed; amounts people changed and how it turned out; where to find or how to replace something hard to buy; what the recipe leaves unclear; make-ahead, storage and doubling; what to serve with it.
+- **Not worth passing on:** praise or dislike with no reason, jokes, questions nobody answered. A reason makes a dislike useful: "too sweet" is a finding.
+- **Disagreement is a finding.** Say both sides and cite both: `notes` agree, `against` do not. Never average them or pick the winner.
+- **Say how sure it is** in plain words: one reader, several, most. Say when they had not tried it.
+- **Keep it theirs.** Report what they did and found. Do not turn one kitchen's result into a rule or add your own advice.
+- **Every note is accounted for,** cited by a finding or listed in `readersSkipped`, so leaving something out is a decision and not an oversight.
+- **`change`** is there when a finding could be applied to the recipe, so a reader can tick it. It names the step and says exactly what to do: `replace` words in the instruction or title, `set` fields on an ingredient (`"item": "sour cream", "set": { "item": "Greek yogurt" }`), `add` one, or `remove` one. Only include it when the note is specific enough to follow; "less salt" is a finding without a change, "half the salt" can have one.
+
 ## Foods
 
 `config/foods.json` says what each food is, apart from how a recipe words it. `kind` ties varieties together: kosher salt and fine salt are kinds of salt. `aka` holds other names, and `aisle`, `contains` (allergens) and `staple` serve shopping. Parts get their own entry with a `kind`: lemon juice is a kind of lemon, egg yolk a kind of egg. Avoid a name that means two things: "coriander" is a leaf in Britain and a seed in America.
@@ -107,22 +131,26 @@ Two reference tables in the same file turn amounts into weights:
 - **`weights`** is grams for one, by size or by the unit recipes count in: `{ "medium": 110, "large": 150 }`, `{ "clove": 3 }`. Put the usual one first.
 - **`weighed`** says where they come from, such as `"USDA 170000"`, the food's number in USDA FoodData Central. A US cup is 236.588 ml.
 
-A weight the recipe itself gives always wins over the tables. Varieties use their broader food's numbers unless they have their own.
+A weight the recipe itself gives always wins over the tables. Every food needs its own numbers. They are not taken from its `kind`, because lemon juice does not weigh like a lemon.
 
 ## What `check` can and cannot see
 
-It ties each source ingredient to its own food and amount, and compares every measured amount, temperature and time in both directions, so it catches things lost, changed or made up. It lists foods the catalog lacks without failing the file. It cannot see an ingredient in the wrong step, a lost warning, or a step that is hard to follow. If it is wrong about a file, leave the file true to its source and report it. Never bend a recipe to pass.
+It makes sure every source sentence belongs to a step, ties each source ingredient to its own food and amount, and compares every measured amount, temperature and time in both directions, so it catches most things lost, changed or made up. It lists foods the catalog lacks without failing the file. It cannot see an ingredient in the wrong step, a wrong heat level, a "do not" that became a "do", a sentence that is listed but whose warning did not make it into our words, or a step that is hard to follow. If it is wrong about a file, leave the file true to its source and report it. Never bend a recipe to pass.
 
 ## Writing many
 
-1. **Foods first.** Build the catalog from the saved ingredient lines before writing recipes, so names are settled once.
-2. **Write.** One agent takes about 10 recipes from one source site, reads this file and two finished examples, and writes each recipe from `recipes source`. It lists foods the catalog lacks instead of adding them.
-3. **Reread.** A different agent reads each finished page beside its source, looking for what `check` cannot see. It fixes the file and adds any misfit the writer did not record.
-4. **Improve.** Read `recipes misfits` and two or three pages from the batch. Change the format or a rule where it falls short, revise the recipes affected, and only then start the next batch.
+**While the format is still changing,** each round is a small sample chosen to differ: dish type, source site, length, number of steps and ingredients, one recipe or several on a page, US or metric, with and without reader notes, and pages with no recipe data. After each round, read the results and `recipes misfits`, change the format or the rules, and revise what was already written.
+
+**Once a round brings nothing new,** work in batches of about 10 from one source site, since those share the same quirks.
+
+Either way:
+
+1. **Write.** One agent takes a batch, reads this file, STYLE.md and two finished examples, and writes each recipe from `recipes source`. It lists foods the catalog lacks instead of adding them.
+2. **Reread.** A different agent reads each finished page beside its source, looking for what `check` cannot see. It fixes the file and adds any misfit the writer did not record.
+3. **Look.** A person reads two or three pages from each batch. If the same thing is wrong in more than one, fix the rule here and redo the batch.
 
 If a source cannot be read, leave the link without a file. Never fill gaps from memory.
 
 ## Planned
 
-- **Units:** a switch between cups and grams, using the tables below. `recipes weights` shows how many amounts can be converted.
-- **Counts in sentences:** numbers that should scale but sit in the instruction, such as "divide into 16 pieces". See `recipes misfits`.
+- **Fahrenheit and Celsius:** a switch, reading temperatures from the instructions.

@@ -4,7 +4,7 @@ import { copyFileSync, mkdirSync, writeFileSync } from 'fs';
 import sharp from 'sharp';
 import { writeExports } from './new/export.ts';
 import { formatMinutes, isChoice, isMade, loadEntries, madeBy, shoppingList, type Bought, type Choice, type Entry, type Recipe, type Step, eachBought } from './new/data.ts';
-import { others, tidy, view } from './new/lines.ts';
+import { others, sentence, tidy, view, type Quantity } from './new/lines.ts';
 import { findFood, FOODS, lineage } from './new/foods.ts';
 
 const OUT = 'dist/new';
@@ -84,7 +84,7 @@ function searchLines(r: Recipe): Array<string | [string, string]> {
     const v = view(i);
     const keys = eachBought(i).flatMap(b => lineage(findFood(b.item) ?? ''));
     const other = [...new Set([...eachBought(i).map(b => b.item), ...keys.flatMap(k => [FOODS[k]!.name, ...(FOODS[k]!.aka ?? [])]), v.note])].filter(n => n && n !== v.food);
-    const text = [v.qty, v.food].filter(Boolean).join(' ');
+    const text = [v.amount?.text, v.food].filter(Boolean).join(' ');
     return other.length ? [text, other.join(' ')] : text;
   });
 }
@@ -96,15 +96,19 @@ function many(i: Bought | Choice): string {
   return food?.plural ? ` data-one="${esc(food.name)}" data-many="${esc(food.plural)}"` : '';
 }
 
-const scaled = (s: string) => `<span class="q">${esc(s)}</span>`;
+/** An amount the page can scale and show in grams. */
+const amount = (q: Quantity, className = 'a') =>
+  `<span class="${className}"${q.fixed ? ' data-fixed' : ''}${q.grams ? ` data-g="${q.grams.map(x => Math.round(x * 100) / 100).join(' ')}"` : ''}>${esc(q.text)}</span>`;
+/** The same amount in other units, which the grams view leaves out. */
+const also = (q: Quantity | undefined, before: string, after = '') => (q ? `<span class="also">${before}${q.text.split(', ').map(text => amount({ text, fixed: q.fixed })).join(', ')}${after}</span>` : '');
+const words = (text: string) => sentence(text).map(p => (p.amount ? amount(p.amount) : esc(p.text))).join('');
 
 /** The food at the left edge, its amount at the right. A choice with several amounts spells them out underneath. */
 function bought(i: Bought | Choice): string {
   const v = view(i);
-  const amount = (s: string) => (v.fixed ? esc(s) : s.split(', ').map(scaled).join(', '));
-  const note = (v.also ? `, ${amount(v.also)}` : '') + (v.note ? `<span class="note">, ${esc(v.note)}</span>` : '') + (v.fixed ? '<span class="note">, the same for any number of servings</span>' : '');
-  const detail = v.detail ? `<span class="detail">${v.detail.map(p => (p.q ? scaled(p.text) : esc(p.text))).join('')}</span>` : '';
-  return `<span class="row">${v.qty ? `<span class="amount${v.fixed ? '' : ' q'}">${esc(v.qty)}</span> ` : ''}<span class="food"><b${many(i)}>${esc(v.food)}</b>${note}${detail}</span></span>`;
+  const note = also(v.also, ', ') + (v.note ? `<span class="note">, ${esc(v.note)}</span>` : '') + (v.amount?.fixed ? '<span class="note">, the same for any number of servings</span>' : '');
+  const detail = v.detail ? `<span class="detail">${v.detail.map(p => (p.text !== undefined ? esc(p.text) : `${amount(p.amount!)}${also(p.also, ' (', ')')} `)).join('')}</span>` : '';
+  return `<span class="row">${v.amount ? `${amount(v.amount, 'amount a')} ` : ''}<span class="food"><b${many(i)}>${esc(v.food)}</b>${note}${detail}</span></span>`;
 }
 
 /** Inserts a heading whenever an item's part differs from the one before it. */
@@ -112,19 +116,25 @@ function grouped<T extends { part?: string }>(items: T[], render: (item: T, i: n
   return each(items, (item, i) => (item.part && item.part !== items[i - 1]?.part ? `<li class="group">${esc(item.part)}</li>` : '') + render(item, i));
 }
 
-function stepItem(step: Step, n: number, recipe: Recipe, at: string): string {
+/** Our wording and the source's, one of which shows. */
+function wordings(ours: string, source: string[] | undefined, original: Map<string, string>): string {
+  const theirs = source?.map(n => original.get(n)).filter(Boolean).join(' ');
+  return theirs ? `<p class="ours">${words(ours)}</p><p class="theirs">${esc(theirs)}</p>` : `<p>${words(ours)}</p>`;
+}
+
+function stepItem(step: Step, n: number, recipe: Recipe, at: string, original: Map<string, string>): string {
   const maker = (name: string) => recipe.steps.findIndex(s => madeBy(s).includes(name));
   const rows = (step.ingredients ?? []).flatMap(i => {
     if (!isMade(i)) return [`<li class="rows">${bought(i)}</li>`];
     const from = maker(i.from);
     // What the last step just left in the bowl needs no reminder, unless only part of it is used.
     if (from === n - 1 && madeBy(recipe.steps[from]!).length === 1 && !i.qty && !i.note) return [];
-    const note = [`from step ${from + 1}`, others(i.also), i.note && tidy(i.note)].filter(Boolean).join(', ');
-    return [`<li class="rows"><span class="row">${i.qty ? `<span class="amount q">${esc(tidy(i.qty))}</span> ` : ''}<span class="food">${esc(i.from)} <span class="note">${esc(note)}</span></span></span></li>`];
+    const note = `from step ${from + 1}${also(others(i.also), ', ')}${i.note ? `, ${esc(i.note)}` : ''}`;
+    return [`<li class="rows"><span class="row">${i.qty ? `${amount({ text: tidy(i.qty) }, 'amount a')} ` : ''}<span class="food">${esc(i.from)} <span class="note">${note}</span></span></span></li>`];
   });
   // Said where the waiting starts, so it is read in time to use it.
   const meanwhile = recipe.steps.flatMap((s, k) => (step.id && s.during === step.id ? [k + 1] : []));
-  return `<li class="step"><label><input type="checkbox" data-tick="${at}s${n}" aria-label="Step ${n + 1} done"><span class="n">${n + 1}</span>${step.title ? `<span class="title">${esc(step.title)}</span>` : ''}</label><div><p>${esc(step.instruction)}</p>${rows.length ? `<ul class="uses">${rows.join('')}</ul>` : ''}${meanwhile.length ? `<p class="meanwhile">While you wait, do step ${meanwhile.join(' and step ')}.</p>` : ''}</div></li>`;
+  return `<li class="step"><label><input type="checkbox" data-tick="${at}s${n}" aria-label="Step ${n + 1} done"><span class="n">${n + 1}</span>${step.title ? `<span class="title">${words(step.title)}</span>` : ''}</label><div>${wordings(step.instruction, step.source, original)}${rows.length ? `<ul class="uses">${rows.join('')}</ul>` : ''}${meanwhile.length ? `<p class="meanwhile">While you wait, do step ${meanwhile.join(' and step ')}.</p>` : ''}</div></li>`;
 }
 
 const needed = (n: number, k: number, line: string) => `<li><label><input class="tick" type="checkbox" data-tick="${n}i${k}">${line}</label></li>`;
@@ -137,14 +147,14 @@ ${only ? '' : `<h2>${esc(r.name)}</h2>${facts ? `<p class="meta">${facts}</p>` :
 <div class="cook">
 <div class="need">
 <div class="head"><h3>Ingredients</h3><div class="scale" role="group" aria-label="Scale the amounts">${each([[0.5, '½×'], [1, '1×'], [2, '2×'], [3, '3×']] as const, ([f, label]) => `<button type="button" data-factor="${f}" aria-pressed="${f === 1}">${label}</button>`)}</div></div>
-<ul>${r.lines ? each(r.lines, (l, k) => needed(n, k, `<span class="q">${esc(l.item)}</span>`)) : grouped(shoppingList(r), (i, k) => needed(n, k, `<span class="rows">${bought(i)}</span>`))}</ul>
+${e.structured ? '<div class="scale units" role="group" aria-label="Units"><button type="button" data-units="written" aria-pressed="true">As written</button><button type="button" data-units="grams" aria-pressed="false">Grams</button></div>\n<p class="note" data-weighed hidden></p>\n' : ''}<ul>${r.lines ? each(r.lines, (l, k) => needed(n, k, `<span class="q">${esc(l.item)}</span>`)) : grouped(shoppingList(r), (i, k) => needed(n, k, `<span class="rows">${bought(i)}</span>`))}</ul>
 <button class="plain copy" type="button">Copy ingredients</button>
 </div>
 <div>
-<div class="head"><h3>Steps</h3>${n === 0 ? '<p class="note" id="awake" hidden>Tick a step to keep the screen on.</p>' : ''}</div>
-<p class="hint" data-rest="${e.structured ? 'Pan sizes and times are as written.' : 'Amounts written in these steps are not.'}" hidden></p>
-<ol class="steps">${grouped(r.steps, (s, k) => stepItem(s, k, r, String(n)))}</ol>
-${each(r.notes ?? [], t => `<p class="keep">${esc(t)}</p>`)}
+<div class="head"><h3>Steps</h3>${e.original.size && e.recipes.some(x => x.steps.some(s => s.source)) ? '<div class="scale wording" role="group" aria-label="Wording of the steps"><button type="button" data-wording="ours" aria-pressed="true">Rewritten</button><button type="button" data-wording="theirs" aria-pressed="false">Original</button></div>' : ''}</div>
+${n === 0 ? '<p class="note" id="awake" hidden>Tick a step to keep the screen on.</p>' : ''}<p class="hint" data-rest="${e.structured ? 'Pan sizes and times are as written.' : 'Amounts written in these steps are not.'}" hidden></p>
+<ol class="steps">${grouped(r.steps, (s, k) => stepItem(s, k, r, String(n), e.original))}</ol>
+${each(r.notes ?? [], t => `<div class="keep">${wordings(t.text, t.source, e.original)}</div>`)}
 </div>
 </div>
 </section>`;

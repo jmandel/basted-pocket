@@ -1,7 +1,8 @@
 /// <reference lib="dom" />
 /// <reference lib="dom.iterable" />
 /** Scaling, ticking off, copying and keeping the screen on for a recipe page. */
-import { measurable, scaleText, scaleYield } from './scale.ts';
+import { scaleAmount, writeGrams } from './amount.ts';
+import { scaleText, scaleYield } from './scale.ts';
 
 const list = sessionStorage.getItem('list');
 if (list) document.querySelector<HTMLAnchorElement>('.brand')!.href = './?' + list;
@@ -45,32 +46,55 @@ document.addEventListener('change', e => {
   showTicks();
 });
 
+/** Redraws each recipe on the page, since the units are shared by all of them. */
+const shows: Array<() => void> = [];
 const SCALED: Record<string, string> = { '0.5': 'halved', '2': 'doubled', '3': 'tripled' };
 document.querySelectorAll<HTMLElement>('.recipe').forEach((recipe, n) => {
-  const amounts = [...recipe.querySelectorAll<HTMLElement>('.q')].map(el => ({ el, text: el.textContent! }));
+  // Lines from a scraped recipe are plain text (q); amounts in our own recipes are data (a).
+  const lines = [...recipe.querySelectorAll<HTMLElement>('.q')].map(el => ({ el, text: el.textContent! }));
+  const amounts = [...recipe.querySelectorAll<HTMLElement>('.a')].map(el => ({ el, text: el.textContent!, fixed: 'fixed' in el.dataset, grams: el.dataset.g?.split(' ').map(Number) }));
+  const weighed = recipe.querySelector<HTMLElement>('[data-weighed]');
   const yields = [...recipe.querySelectorAll<HTMLElement>('[data-yield]'), ...(recipe.dataset.only ? document.querySelectorAll<HTMLElement>('.lead [data-yield]') : [])]
     .map(el => ({ el, text: el.textContent! }));
-  const buttons = [...recipe.querySelectorAll<HTMLButtonElement>('.scale button')];
+  const buttons = [...recipe.querySelectorAll<HTMLButtonElement>('[data-factor]')];
   const hint = recipe.querySelector<HTMLElement>('.hint')!;
 
-  const scale = (factor: number) => {
+  let factor = state.scale[n] ?? 1;
+  const show = () => {
+    const inGrams = !!weighed && localStorage.getItem('units') === 'grams';
     buttons.forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.factor) === factor)));
+    recipe.querySelectorAll<HTMLElement>('[data-units]').forEach(b => b.setAttribute('aria-pressed', String((b.dataset.units === 'grams') === inGrams)));
     hint.hidden = factor === 1;
     hint.textContent = `The ingredients are ${SCALED[factor]}. ${hint.dataset.rest}`;
-    for (const { el, text } of amounts) el.textContent = factor === 1 ? text : measurable(scaleText(text, factor));
+    for (const { el, text } of lines) el.textContent = scaleText(text, factor);
+    for (const { el, text, fixed, grams } of amounts) {
+      const by = fixed ? 1 : factor;
+      el.textContent = inGrams && grams ? writeGrams(grams[0]! * by, grams[1]! * by) : scaleAmount(text, by);
+    }
+    // In grams, another weight or volume beside the amount says nothing new.
+    for (const el of recipe.querySelectorAll<HTMLElement>('.also')) {
+      const main = el.closest('.row, .detail')?.querySelector<HTMLElement>('.a:not(.also .a)');
+      el.hidden = inGrams && !!main?.dataset.g;
+    }
     for (const food of recipe.querySelectorAll<HTMLElement>('b[data-many]')) {
       const count = food.closest('.row')!.querySelector('.amount')?.textContent ?? '';
       food.textContent = (/^(?:1|½|¼|¾|⅓|⅔)(?!\d|½|¼|¾|⅓|⅔)/.test(count) ? food.dataset.one : food.dataset.many)!;
     }
     for (const { el, text } of yields) el.textContent = scaleYield(text, factor);
+    if (weighed) {
+      const without = [...recipe.querySelectorAll<HTMLElement>('.need .a:not(.also .a)')].filter(el => !el.dataset.g).length;
+      weighed.hidden = !inGrams;
+      weighed.textContent = `Weights the recipe does not give are typical ones for each food.${without ? ` ${without === 1 ? 'One amount has' : `${without} amounts have`} no known weight and ${without === 1 ? 'stays' : 'stay'} as written.` : ''}`;
+    }
   };
-  if (state.scale[n]) scale(state.scale[n]);
+  shows.push(show);
+  show();
   buttons.forEach(button => button.addEventListener('click', () => {
-    const factor = Number(button.dataset.factor);
-    scale(factor);
+    factor = Number(button.dataset.factor);
     if (factor === 1) delete state.scale[n];
     else state.scale[n] = factor;
     save();
+    show();
   }));
 
   const copy = recipe.querySelector<HTMLButtonElement>('.copy');
@@ -94,6 +118,23 @@ document.querySelectorAll<HTMLElement>('.recipe').forEach((recipe, n) => {
     setTimeout(showTicks, 2000);
   });
 });
+
+document.querySelectorAll<HTMLButtonElement>('[data-units]').forEach(b => b.addEventListener('click', () => {
+  localStorage.setItem('units', b.dataset.units!);
+  shows.forEach(show => show());
+}));
+
+// Which wording to show is a preference, so it holds for every recipe.
+const wording = [...document.querySelectorAll<HTMLButtonElement>('[data-wording]')];
+const showWording = (which: string) => {
+  document.body.classList.toggle('source-words', which === 'theirs');
+  wording.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.wording === which)));
+};
+if (wording.length) showWording(localStorage.getItem('wording') ?? 'ours');
+wording.forEach(b => b.addEventListener('click', () => {
+  localStorage.setItem('wording', b.dataset.wording!);
+  showWording(b.dataset.wording!);
+}));
 
 // Ticking a step means someone is cooking, so the screen stays on from then until the last step.
 const cooking = () => {

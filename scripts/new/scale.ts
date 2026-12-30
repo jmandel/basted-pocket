@@ -1,9 +1,8 @@
-/** Scales the amounts in an ingredient line and leaves sizes ("15-ounce can", "2-inch pieces") alone. */
+import { readNumber, writeNumber } from './amount.ts';
 
-const GLYPHS: Record<string, number> = {
-  '½': 1 / 2, '¼': 1 / 4, '¾': 3 / 4, '⅓': 1 / 3, '⅔': 2 / 3, '⅛': 1 / 8, '⅜': 3 / 8, '⅝': 5 / 8, '⅞': 7 / 8, '⅙': 1 / 6, '⅕': 1 / 5,
-};
-const G = Object.keys(GLYPHS).join('');
+/** Scales the amounts in a scraped ingredient line and leaves sizes ("15-ounce can", "2-inch pieces") alone. */
+
+const G = '½¼¾⅓⅔⅛⅜⅝⅞⅙⅕';
 const NUMBER = new RegExp(`\\d+\\s*[${G}]|[${G}]|\\d+\\s+\\d+\\/\\d+|\\d+\\/\\d+|\\d*\\.\\d+|\\d+`, 'g');
 const WORDS: Record<string, string> = { one: '1', two: '2', three: '3', four: '4', five: '5', six: '6', a: '1', an: '1' };
 
@@ -19,48 +18,6 @@ const PLURALS: Record<string, string> = {
   package: 'packages', jar: 'jars', slice: 'slices', pinch: 'pinches', handful: 'handfuls', stalk: 'stalks', gram: 'grams', egg: 'eggs', piece: 'pieces', wedge: 'wedges', sheet: 'sheets',
 };
 const SINGULARS = Object.fromEntries(Object.entries(PLURALS).map(([one, many]) => [many, one]));
-
-export function parseAmount(s: string): number {
-  const glyph = s.match(new RegExp(`^(\\d*)\\s*([${G}])$`));
-  if (glyph) return Number(glyph[1] || 0) + GLYPHS[glyph[2]!]!;
-  const mixed = s.match(/^(?:(\d+)\s+)?(\d+)\/(\d+)$/);
-  if (mixed) return Number(mixed[1] ?? 0) + Number(mixed[2]) / Number(mixed[3]);
-  return Number(s);
-}
-
-const FRACTIONS: Array<[number, string]> = [
-  [0, ''], [1 / 16, '1/16'], [1 / 8, '⅛'], [1 / 6, '⅙'], [1 / 4, '¼'], [1 / 3, '⅓'], [3 / 8, '⅜'], [1 / 2, '½'], [5 / 8, '⅝'],
-  [2 / 3, '⅔'], [3 / 4, '¾'], [5 / 6, '5/6'], [7 / 8, '⅞'], [1, ''],
-];
-
-export function formatAmount(n: number, decimal: boolean): string {
-  if (decimal) return String(n >= 10 ? Math.round(n) : Math.round(n * 10) / 10 || Math.round(n * 100) / 100);
-  const whole = Math.floor(n);
-  const [value, glyph] = FRACTIONS.reduce((a, b) => (Math.abs(b[0] - (n - whole)) < Math.abs(a[0] - (n - whole)) ? b : a));
-  if (Math.abs(value - (n - whole)) > 0.03) return String(Math.round(n * 100) / 100);
-  const units = whole + (value === 1 ? 1 : 0);
-  if (!glyph) return String(units);
-  return units ? `${units}${glyph.includes('/') ? ' ' : ''}${glyph}` : glyph;
-}
-
-/** Adds two amounts in the same unit ("1 teaspoon" and "1/4 teaspoon"), or joins them with a plus sign. */
-export function addAmounts(a?: string, b?: string): string | undefined {
-  if (!a || !b) return a ?? b;
-  const read = (s: string) => {
-    const m = s.match(new RegExp(`^(${NUMBER.source})(?:\\s*(?:to|-|–)\\s*(${NUMBER.source}))?\\s*(\\D*)$`));
-    if (!m) return undefined;
-    const low = parseAmount(m[1]!);
-    return { low, high: m[2] ? parseAmount(m[2]) : low, unit: m[3]!.toLowerCase().replace(/^\w+/, w => SINGULARS[w] ?? w) };
-  };
-  const x = read(a);
-  const y = read(b);
-  if (!x || !y || x.unit !== y.unit) return `${a} + ${b}`;
-  const metric = IS_METRIC.test(x.unit);
-  const low = x.low + y.low;
-  const high = x.high + y.high;
-  const number = low === high ? formatAmount(low, metric) : `${formatAmount(low, metric)} to ${formatAmount(high, metric)}`;
-  return [number, high > 1 ? x.unit.replace(/^\w+/, w => PLURALS[w] ?? w) : x.unit].filter(Boolean).join(' ');
-}
 
 export interface Piece { text: string; changed: boolean }
 
@@ -99,9 +56,9 @@ export function scaleLine(source: string, factor: number): Piece[] {
     previous = { end, scaled: scale };
     if (!scale) continue;
     anyScaled = true;
-    const value = parseAmount(match[0]) * factor;
+    const value = readNumber(match[0].replace(/\s+/g, ' ')) * factor;
     push(line.slice(cursor, start), false);
-    push(formatAmount(value, IS_METRIC.test(after) || /\./.test(match[0])), true);
+    push(writeNumber(value, IS_METRIC.test(after) || /\./.test(match[0])), true);
     cursor = end;
     const unit = after.match(/^(\s+(?:(?:small|medium|large|whole|heaping|scant|packed)\s+)?)([a-z]+)\b/i);
     const swapped = unit && (value > 1 ? PLURALS : SINGULARS)[unit[2]!.toLowerCase()];
@@ -120,25 +77,8 @@ export const scaleText = (line: string, factor: number) => scaleLine(line, facto
 /** "Serves 4 to 6" scales; "One 9-inch loaf" does not say how many it serves, so it is left alone. */
 export function scaleYield(text: string, factor: number): string {
   if (factor === 1) return text;
+  // "Makes 16 (6 to 8 servings)" counts the same food twice, so both numbers change.
+  const counted = text.match(/^(.*) \((\d.* servings?)\)$/i);
+  if (counted) return `${scaleYield(counted[1]!, factor)} (${scaleText(counted[2]!, factor)})`;
   return /^(?:Serves|Makes|About|\d)/i.test(text) ? text.replace(/^(\D*)(.*)$/, (_, lead, rest) => lead + scaleText(rest, factor)) : text;
-}
-
-/** After scaling, writes amounts the way they are measured: 8 tablespoons is 1/2 cup, and there is no 1/6 cup measure. */
-export function measurable(amount: string): string {
-  const m = amount.match(new RegExp(`^(${NUMBER.source}) (teaspoon|tablespoon|cup)s?$`));
-  if (!m) return amount;
-  const each = { teaspoon: 1, tablespoon: 3, cup: 48 }[m[2] as 'cup'];
-  let left = parseAmount(m[1]!) * each;
-  const plain = (n: number, unit: string) => `${formatAmount(n, false)} ${n > 1 ? PLURALS[unit] : unit}`;
-  const near = (n: number, of: number) => Math.abs(n / of - Math.round(n / of)) < 0.02;
-  // A whole number of quarter, third or half cups; then whole or half tablespoons; then teaspoons.
-  if (left >= 12 && (near(left, 12) || near(left, 16))) return plain(left / 48, 'cup');
-  if (left >= 3 && near(left, 1.5)) return plain(left / 3, 'tablespoon');
-  const parts: string[] = [];
-  const cups = Math.floor(left / 12 + 0.01) * 12;
-  if (cups) { parts.push(plain(cups / 48, 'cup')); left -= cups; }
-  const spoons = Math.floor(left / 3 + 0.01);
-  if (spoons) { parts.push(plain(spoons, 'tablespoon')); left -= spoons * 3; }
-  if (left > 0.05) parts.push(near(left, 0.25) || near(left, 1 / 8) && left < 0.5 ? plain(left, 'teaspoon') : near(left - 0.5, 1 / 8) && left > 0.5 && left < 1 ? `½ teaspoon + ${plain(left - 0.5, 'teaspoon')}` : plain(left, 'teaspoon'));
-  return parts.join(' + ');
 }

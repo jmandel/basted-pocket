@@ -2,7 +2,7 @@
 import { writeFileSync } from 'fs';
 import { eachBought, formatMinutes, isChoice, isMade, madeBy, shoppingList, type Bought, type Choice, type Entry, type Recipe } from './data.ts';
 import { findFood, FOODS, lineage } from './foods.ts';
-import { plain } from './lines.ts';
+import { plain, plainSentence } from './lines.ts';
 
 const SITE = 'https://joshuamandel.com/basted-pocket/new/';
 
@@ -32,8 +32,11 @@ const named = (b: Bought) => ({ ...b, food: findFood(b.item), aisle: FOODS[findF
 const withFoods = (i: Bought | Choice) => (isChoice(i) ? { ...i, or: i.or.map(o => (Array.isArray(o) ? o.map(named) : named(o))) } : named(i));
 
 /** `ingredients` is the shopping list. In recipe files it is added up from the steps, and each entry names its food. */
-const recipeJson = ({ lines, ...r }: Recipe) => ({
+const recipeJson = ({ lines, ...r }: Recipe, original?: Map<string, string>) => ({
   ...r,
+  // The source's own wording of each step, beside ours.
+  steps: r.steps.map(({ source, ...s }) => ({ ...s, original: source?.map(n => original?.get(n)).filter(Boolean).join(' ') || undefined })),
+  notes: r.notes?.map(n => n.text),
   ingredients: lines ? lines.map(l => ({ text: l.item })) : shoppingList(r).map(i => ({ ...withFoods(i), text: plain(i) })),
 });
 
@@ -42,10 +45,10 @@ function full(e: Entry) {
     ...summary(e),
     description: e.description || undefined,
     video: e.video,
-    recipes: e.recipes.map(recipeJson),
+    recipes: e.recipes.map(r => recipeJson(r, e.original)),
     corrections: e.corrections.length ? e.corrections : undefined,
     writtenFrom: e.basis,
-    originalWording: e.structured && e.scraped.length ? e.scraped.map(recipeJson) : undefined,
+    originalWording: e.structured && e.scraped.length ? e.scraped.map(r => recipeJson(r)) : undefined,
     text: e.text.length ? e.text : undefined,
     readerNotes: e.notes.length ? e.notes : undefined,
   };
@@ -69,10 +72,10 @@ function recipeMarkdown(r: Recipe, showName: boolean): string {
   r.steps.forEach((s, n) => {
     if (s.part && s.part !== part) out.push(...(n ? [''] : []), `**${s.part}**`, '');
     part = s.part;
-    out.push(`${n + 1}. ${s.title ? `**${s.title}.** ` : ''}${s.during ? `(During step ${number(s.during)}.) ` : ''}${s.instruction}`);
+    out.push(`${n + 1}. ${s.title ? `**${plainSentence(s.title)}.** ` : ''}${s.during ? `(During step ${number(s.during)}.) ` : ''}${plainSentence(s.instruction)}`);
     for (const i of s.ingredients ?? []) out.push(`   - ${isMade(i) ? `${[i.qty, i.from].filter(Boolean).join(' ')}, from step ${r.steps.findIndex(x => madeBy(x).includes(i.from)) + 1}${i.note ? `, ${i.note}` : ''}` : plain(i)}`);
   });
-  if (r.notes?.length) out.push('', ...r.notes);
+  if (r.notes?.length) out.push('', ...r.notes.map(n => plainSentence(n.text)));
   return out.join('\n') + '\n';
 }
 

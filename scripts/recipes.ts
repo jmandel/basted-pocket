@@ -10,12 +10,13 @@
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs';
 import {
-  buildEntry, eachBought, findRecipes, hashRecipes, isChoice, isMade, loadOverlay, loadScraped, madeBy, plainText, readableText, shoppingList,
-  type Bought, type Made, type Overlay, type Recipe,
+  buildEntry, eachBought, findRecipes, hashRecipes, isChoice, isMade, loadLive, loadOverlay, loadScraped, madeBy, plainText, readableText, shoppingList, sourceSentences,
+  type Bought, type LivePage, type Made, type Overlay, type Recipe,
 } from './new/data.ts';
 import { catalogErrors, findFood, FOODS, foodsIn, lineage } from './new/foods.ts';
-import { parseAmount } from './new/scale.ts';
-import { grams, ML } from './new/weights.ts';
+import { findUnit, readAll, readAmount, readNumber } from './new/amount.ts';
+import { CUP, grams } from './new/weights.ts';
+import { plainSentence, sentence } from './new/lines.ts';
 import { parseLinksMarkdown } from './parseLinks.ts';
 
 const links = (() => {
@@ -37,10 +38,6 @@ async function livePage(url: string): Promise<{ recipes: Recipe[]; text: string[
   return { recipes: findRecipes({ json_ld_objects }), text: readableText(html) };
 }
 
-interface LivePage { url: string; readOn: string; recipes: Recipe[]; text: string }
-const liveFile = (id: string) => `recipes/sources/${id}.json`;
-const loadLive = (id: string): LivePage | undefined => (existsSync(liveFile(id)) ? JSON.parse(readFileSync(liveFile(id), 'utf8')) : undefined);
-
 async function source(id: string, live: boolean) {
   const link = links.find(l => l.id === id);
   if (!link) throw new Error(`No link in links.md has the id ${id}`);
@@ -51,7 +48,7 @@ async function source(id: string, live: boolean) {
     const page = await livePage(link.original_url);
     mkdirSync('recipes/sources', { recursive: true });
     const saved: LivePage = { url: link.original_url, readOn: new Date().toISOString().slice(0, 10), recipes: page.recipes, text: page.text.join('\n').slice(0, 20000) };
-    writeFileSync(liveFile(id), JSON.stringify(saved, null, 1) + '\n');
+    writeFileSync(`recipes/sources/${id}.json`, JSON.stringify(saved, null, 1) + '\n');
   }
   const entry = buildEntry(link, 0);
   console.log(JSON.stringify({
@@ -59,6 +56,7 @@ async function source(id: string, live: boolean) {
     sourceHash: hashRecipes(recipes), recipes,
     savedText: readableText(data?.main_html_content ?? '').join('\n').slice(0, 14000) || plainText(data?.main_text_content),
     livePage: loadLive(id),
+    sentences: Object.fromEntries(sourceSentences(id, recipes)),
   }, null, 1));
 }
 
@@ -86,7 +84,7 @@ function problems(id: string): string[] {
 }
 
 const AMOUNT = /\d+\s*[½¼¾⅓⅔⅛⅜⅝⅞]|[½¼¾⅓⅔⅛⅜⅝⅞]|\d+\s+\d+\/\d+|\d+\/\d+|\d*\.\d+|\d+/g;
-const UNIT = /^[\s-]*(teaspoons?|tsp|tablespoons?|tbsp|tbs|cups?|ounces?|oz|pounds?|lbs?|grams?|g|kg|ml|liters?|litres?|l|quarts?|pints?|[°º]\s?[CF]?|[CF]|degrees|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
+const UNIT = /^[\s-]*(teaspoons?|tsp|tablespoons?|tbsp|tbs|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kg|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|cm|mm|[°º]\s?[CF]?|[CF]|degrees|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
 const NUMBER_WORDS: Record<string, number> = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, 'forty-five': 45 };
 
 /** "two and a half hours" and "an hour" as digits, so times written in words are compared too. */
@@ -96,10 +94,17 @@ const digits = (s: string) => s
   .replace(/\bhalf an hour\b/gi, '30 minutes')
   .replace(/\b(?:an? )?(half|third|quarter|eighth)(?:[- ]|(?: of)? an? )(?=(?:teaspoon|tablespoon|cup|pound)s?\b)/gi, (_, f) => ({ half: '1/2 ', third: '1/3 ', quarter: '1/4 ', eighth: '1/8 ' })[f.toLowerCase() as 'half'])
   .replace(/\b(?:an?|another|1 more) (?=(?:hour|minute)\b)/gi, '1 ');
-const key = (s: string) => parseAmount(s.trim()).toFixed(2);
+const key = (s: string) => readNumber(s.trim().replace(/\s+/g, ' ')).toFixed(2);
 const numbers = (s: string) => new Set((digits(s).match(AMOUNT) ?? []).map(key));
-const UNIT_NAMES: Record<string, string> = { tsp: 'teaspoon', tbsp: 'tablespoon', tb: 'tablespoon', oz: 'ounce', lb: 'pound', g: 'gram', litre: 'liter', l: 'liter', '°': 'degree', 'º': 'degree', min: 'minute', hr: 'hour', sec: 'second' };
-const unitName = (u: string) => { const one = u.toLowerCase().replace(/^(?:[°º].*|[cf])$/, 'degree').replace(/s$/, ''); return UNIT_NAMES[one] ?? one; };
+const TIMES: Record<string, string> = { min: 'minute', hr: 'hour', sec: 'second' };
+/** One name per unit. A bare "degrees" is Fahrenheit, and Celsius is a different unit. */
+function unitName(text: string): string {
+  if (/^[°º]?\s?C$/i.test(text)) return '°C';
+  if (/^(?:[°º]\s?F?|F|degrees)$/i.test(text)) return '°F';
+  if (/^fl/i.test(text)) return 'fluid ounce';
+  const one = text.toLowerCase().replace(/s$/, '');
+  return findUnit(text)?.one ?? findUnit(one)?.one ?? TIMES[one] ?? one;
+}
 /** Amounts, temperatures and times: numbers followed by a unit, including the first of "4 to 5 minutes". */
 function measured(s: string): Array<{ n: string; text: string }> {
   const line = digits(s);
@@ -110,35 +115,45 @@ function measured(s: string): Array<{ n: string; text: string }> {
   });
 }
 
-/** Milliliters or grams, to compare an ingredient the steps split in other units. */
-const BASE: Record<string, number> = { teaspoon: 5, tsp: 5, tablespoon: 15, tbsp: 15, cup: 240, ml: 1, milliliter: 1, liter: 1000, litre: 1000, l: 1000, quart: 960, pint: 480, g: 1, gram: 1, kg: 1000, ounce: 28.35, oz: 28.35, pound: 453.6, lb: 453.6 };
-function inBase(s: string): number | undefined {
-  const m = digits(s).match(new RegExp(`^\\s*(${AMOUNT.source})\\s*([a-z]+)`, 'i'));
-  const unit = m && BASE[m[2]!.toLowerCase().replace(/s$/, '')];
-  return m && unit ? parseAmount(m[1]!.trim()) * unit : undefined;
-}
+const strings = (o: unknown): string[] => (typeof o === 'string' ? [plainSentence(o)] : o && typeof o === 'object' ? Object.values(o).flatMap(strings) : []);
 
-/** Whether the rows add up to the source lines. True when they are in units that cannot be compared. */
+/** Whether rows add up to the source lines, for foods whose amounts are all volumes, all weights or all counts. */
 function totalsAgree(lines: string[], rows: Bought[]): boolean {
-  const add = (all: Array<string | undefined>) => all.reduce<number>((sum, s) => sum + (inBase(s ?? '') ?? NaN), 0);
-  const want = lines.some(l => /\bplus \d/i.test(l)) ? NaN : add(lines);
+  const add = (all: Array<string | undefined>) => {
+    let total = 0;
+    let measure: string | undefined;
+    for (const text of all) {
+      for (const a of (text && readAll(text)) || [undefined]) {
+        for (const p of a?.parts ?? [undefined]) {
+          const kind = !p ? undefined : p.unit?.ml ? 'volume' : p.unit?.g ? 'weight' : `${p.size ?? ''} ${p.unit?.one ?? ''}`;
+          if (!p || !kind || (measure && measure !== kind)) return undefined;
+          measure = kind;
+          total += ((p.low + p.high) / 2) * (p.unit?.ml ?? p.unit?.g ?? 1);
+        }
+      }
+    }
+    return measure ? { total, measure } : undefined;
+  };
+  const want = add(lines.map(l => leadingAmount(l)));
   const got = add(rows.filter(r => r.qty).map(r => r.qty));
   // A tablespoon is not exactly 15 ml, so a split may be a little off.
-  return Number.isNaN(want) || Number.isNaN(got) || Math.abs(got - want) / want < 0.08;
+  return !want || !got || want.measure !== got.measure || Math.abs(got.total - want.total) / want.total < 0.08;
+}
+
+/** The amount a source line starts with, as far as it can be read: "1 1/2 cups" of "1½ cups/200 grams flour". */
+function leadingAmount(line: string): string | undefined {
+  const words = digits(line).replace(/([½¼¾⅓⅔⅛⅜⅝⅞\d])(?=[a-z])/gi, '$1 ').replace(/\//g, (m, i, all) => (/\d$/.test(all.slice(0, i)) && /^\/\d/.test(all.slice(i)) ? m : ' / ')).split(/\s+/);
+  for (let n = Math.min(8, words.length); n > 0; n--) if (readAmount(words.slice(0, n).join(' '))) return words.slice(0, n).join(' ');
+  return undefined;
 }
 
 const FIELDS = {
   file: ['id', 'sourceHash', 'basis', 'title', 'description', 'totalMinutes', 'yield', 'corrections', 'misfits', 'recipes'],
   recipe: ['name', 'yield', 'totalMinutes', 'steps', 'notes'],
-  step: ['id', 'part', 'title', 'instruction', 'during', 'minutes', 'ingredients', 'makes'],
+  step: ['id', 'part', 'title', 'instruction', 'during', 'minutes', 'ingredients', 'makes', 'source'],
+  advice: ['text', 'source'],
   misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional'], choice: ['or', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note'],
 };
-
-/** Every amount has to be one the site can scale and convert: a number or range, an optional size, and a known unit or none. */
-const N = '(?:\\d+ \\d\\/\\d|\\d+\\/\\d+|\\d*\\.\\d+|\\d+)';
-const UNITS = 'teaspoons?|tablespoons?|cups?|pints?|quarts?|fluid ounces?|ounces?|pounds?|g|kg|ml|liters?|pinch(?:es)?|handfuls?|drops?|cloves?|sprigs?|stalks?|heads?|bunch(?:es)?|slices?|wedges?|sticks?|sheets?|cans?|jars?|packages?|packets?|pieces?|inch(?:es)?|leaves|leaf|ears?';
-const GOOD_AMOUNT = new RegExp(`^(?:about )?(?:(?:scant|heaping|generous) )?(?:${N}(?: (?:to|or) ${N})?|a few)(?: \\([\\d /.-]+(?:to [\\d /.-]+)?[- ]?(?:${UNITS})\\))?(?: (?:small|medium|large|extra-large|whole|scant|heaping|generous|thick|thin))?(?: (?:${UNITS}))?(?: (?:plus )?${N} (?:${UNITS}))?$`);
-const HIDDEN_AMOUNT = new RegExp(`${N} ?(?:teaspoons?|tablespoons?|cups?|fluid ounces?|ounces?|pounds?|g|kg|ml|liters?)\\b`);
 
 interface Result { errors: string[]; unknownFoods: string[] }
 
@@ -154,9 +169,17 @@ function check(overlay: Overlay, id: string): Result {
     if (!m.source || !m.problem || !m.did) errors.push('a misfit needs source, problem and did');
   }
   const amountsOf = (i: { qty?: string; also?: string | string[]; note?: string }, where: string, share?: RegExp) => {
-    for (const a of [i.qty ?? [], i.also ?? []].flat()) if (!GOOD_AMOUNT.test(a) && !share?.test(a)) errors.push(`${where}: "${a}" is not an amount the site can scale`);
-    const hidden = i.note?.match(HIDDEN_AMOUNT);
-    if (hidden) errors.push(`${where}: "${hidden[0]}" is in a note; put it in "also"`);
+    for (const a of [i.qty ?? [], i.also ?? []].flat()) if (!readAmount(a) && !share?.test(a)) errors.push(`${where}: "${a}" is not an amount the site can read`);
+    if (/\bor \d/.test(i.note ?? '')) errors.push(`${where}: "${i.note}" has another amount in a note; use "also" for the same food, "or" for a different one`);
+    else if (/\d ?-?(?:teaspoons?|tablespoons?|cups?|ounces?|pounds?|g|kg|ml|liters?)\b/.test(i.note ?? '')) errors.push(`${where}: "${i.note}" has an amount in a note; put it in "also"`);
+  };
+  /** Volumes and weights in a sentence are marked, so the site knows whether they scale. */
+  const marked = (text: string, where: string) => {
+    for (const p of sentence(text)) {
+      if (p.amount && !readAmount(p.amount.text)) errors.push(`${where}: "{${p.amount.text}}" is not an amount the site can read`);
+      const loose = p.text?.match(/(?:\d|[½¼¾⅓⅔⅛]) ?(?:teaspoons?|tablespoons?|cups?|fluid ounces?|ounces?|pounds?|quarts?|pints?|g|kg|ml|liters?)\b/);
+      if (loose) errors.push(`${where}: mark the amount in "${p.text!.trim()}" as {…} if it scales or {=…} if it does not`);
+    }
   };
   if (overlay.id !== id) errors.push(`id is "${overlay.id}" but the file is ${id}.json`);
   if (!links.some(l => l.id === id)) errors.push('no link in links.md has this id');
@@ -165,6 +188,7 @@ function check(overlay: Overlay, id: string): Result {
   const live = loadLive(id);
   if (overlay.sourceHash !== hashRecipes(scraped)) errors.push(`sourceHash should be ${hashRecipes(scraped)}; the saved page changed or the hash is missing`);
   if (!scraped.length && !(overlay.basis && live)) errors.push('no recipe was scraped, so it needs "basis" and the page kept by `source --live`');
+  else if (overlay.basis && !live) errors.push('"basis" says the page was read, but no copy was kept by `source --live`');
 
   for (const r of overlay.recipes) {
     const at = overlay.recipes.length > 1 ? `${r.name}: ` : '';
@@ -178,6 +202,8 @@ function check(overlay: Overlay, id: string): Result {
       if (!step.id || !step.title) errors.push(`${where} needs an id and a title`);
       if (ids.has(step.id!)) errors.push(`${where} repeats the id "${step.id}"`);
       if (step.during && !ids.has(step.during)) errors.push(`${where} is during "${step.during}", which is not an earlier step`);
+      marked(step.title ?? '', where);
+      marked(step.instruction, where);
       if (/\bsteps? \d/i.test(step.instruction)) errors.push(`${where} mentions a step by number; use its title`);
       for (const i of step.ingredients ?? []) {
         if (isMade(i)) {
@@ -217,45 +243,92 @@ function check(overlay: Overlay, id: string): Result {
     const all = food ? lineage(food).flatMap(k => [FOODS[k]!.name, FOODS[k]!.plural ?? '', ...(FOODS[k]!.aka ?? [])]) : [];
     return [item, ...all].filter(Boolean).flatMap(n => [n, n.replace(/^(fresh|ground|fine|dried|light|dry|whole|large|white|black|plain|ready-made) /i, '')]).map(n => n.toLowerCase().replace(/[’‘]/g, "'").replace(/ \(.*/, '').replace(/s$/, ''));
   };
+  const ownNames = (item: string) => {
+    const f = FOODS[findFood(item) ?? ''];
+    return [item, f?.name, f?.plural, ...(f?.aka ?? [])].filter(n => n !== undefined).map(n => n.toLowerCase().replace(/[’‘]/g, "'").replace(/ \(.*/, '').replace(/s$/, ''));
+  };
   // Pages with several recipes are compared one recipe at a time when the file has the same ones.
   const pairs = scraped.length === overlay.recipes.length ? scraped.map((r, n) => ({ source: [r], written: [overlay.recipes![n]!] })) : [{ source: scraped, written: overlay.recipes }];
   for (const { source, written } of pairs) {
-    const rows = written.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => ({ b, choice: isChoice(i) ? [i.also, i.note] : undefined }))));
+    const rows = written.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => ({ b, choice: isChoice(i) ? { also: i.also, note: i.note, optional: i.optional } : undefined }))));
     const totals = written.flatMap(shoppingList).flatMap(eachBought);
     const linesOf = new Map<string, string[]>();
     // Each source line has to turn up as its own food with its own amounts. A second amount in
     // brackets or after a slash may be left out, since it says the same thing again.
     for (const { item } of source.flatMap(r => r.lines!)) {
       const line = item.toLowerCase().replace(/[’‘]/g, "'");
-      const fits = (b: Bought) => Math.max(0, ...names(b.item).filter(n => line.includes(n)).map(n => n.length));
+      // A row's own names count before those of the broader foods above it, so dried sage does not claim the fresh sage.
+      const fits = (b: Bought) => Math.max(0, ...names(b.item).filter(n => line.includes(n)).map(n => n.length + (ownNames(b.item).includes(n) ? 100 : 0)));
       const found = rows.map(r => ({ r, fit: fits(r.b) })).sort((a, b) => b.fit - a.fit)[0];
       if (!found?.fit) { errors.push(`no step uses: "${item}"`); continue; }
       const food = findFood(found.r.b.item) ?? found.r.b.item;
       linesOf.set(food, [...(linesOf.get(food) ?? []), item]);
-      const have = numbers(JSON.stringify([rows.filter(r => fits(r.b)), totals.filter(fits)]));
+      // On several lines, only the total can be judged. Otherwise the line's own amounts have to be there, with their units.
+      if (source.flatMap(r => r.lines!).filter(l => fits(found.r.b) && l.item !== item && names(found.r.b.item).slice(0, 1).some(n => l.item.toLowerCase().includes(n))).length) continue;
+      const mine = [rows.filter(r => fits(r.b)), totals.filter(fits)];
+      const have = numbers(JSON.stringify(mine));
+      const haveUnits = new Set(strings(mine).flatMap(measured).map(m => m.n));
       const needed = line.replace(/\([^)]*\)/g, ' ').replace(/([a-z])\s*\/\s*\d[\d\s/.½¼¾⅓⅔]*[a-z]+/g, '$1 ');
-      const lost = [...new Set(needed.match(AMOUNT) ?? [])].filter(n => !have.has(key(n)) && !corrected.has(key(n)));
-      if (lost.length && !inBase(item)) errors.push(`${lost.join(' and ')} is missing or changed: "${item}"`);
-      else if (lost.length && !totalsAgree([item], rows.filter(r => findFood(r.b.item) === food).map(r => r.b))) errors.push(`${lost.join(' and ')} is missing or changed: "${item}"`);
+      const lost = [...new Set([
+        ...(needed.match(AMOUNT) ?? []).filter(n => !have.has(key(n)) && !corrected.has(key(n))),
+        ...measured(needed).filter(m => !haveUnits.has(m.n)).map(m => m.text),
+      ])];
+      const split = rows.filter(r => findFood(r.b.item) === food).map(r => r.b);
+      if (lost.length && !(split.length > 1 && leadingAmount(item) && totalsAgree([item], split))) errors.push(`${lost.join(' and ')} is missing or changed: "${item}"`);
     }
     for (const [food, lines] of linesOf) {
       const mine = rows.filter(r => (findFood(r.b.item) ?? r.b.item) === food).map(r => r.b);
       // A second amount may be left out, but when it is given it has to be this food's.
       const inLines = numbers(lines.join(' '));
       for (const b of mine) for (const n of numbers([b.also ?? []].flat().join(' '))) if (!inLines.has(n) && mine.length <= lines.length) errors.push(`${[b.also].flat().join(', ')} of ${b.item} is not in: ${lines.map(l => `"${l}"`).join(', ')}`);
-      if (lines.length > 1 && !totalsAgree(lines, mine)) errors.push(`the amounts of ${mine[0]!.item} do not add up to: ${lines.map(l => `"${l}"`).join(', ')}`);
+      const inChoice = rows.some(r => r.choice && mine.includes(r.b));
+      if (!inChoice && !totalsAgree(lines, mine)) errors.push(`the amounts of ${mine[0]!.item} do not add up to: ${lines.map(l => `"${l}"`).join(', ')}`);
+      const optional = (i: Bought | { optional?: boolean }) => !!i.optional;
+      if (lines.length === 1 && /\boptional\b/i.test(lines[0]!) !== rows.filter(r => mine.includes(r.b)).some(r => optional(r.b) || r.choice?.optional)) errors.push(`"optional" does not match the source: "${lines[0]}"`);
     }
   }
+  // Nothing the source never names, and no other yield or time without saying why.
+  const everything = [scraped.flatMap(r => [...r.lines!.map(l => l.item), ...r.steps.map(s => s.instruction)]), live?.text ?? '', readableText(loadScraped(id)?.main_html_content ?? '')].flat().join(' ').toLowerCase().replace(/[’‘]/g, "'");
+  for (const b of overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i)))) {
+    if (!names(b.item).some(n => everything.includes(n))) errors.push(`the source never names ${b.item}`);
+  }
+  if (scraped.length === overlay.recipes.length) {
+    scraped.forEach((s, n) => {
+      const w = overlay.recipes![n]!;
+      const explained = (overlay.corrections ?? []).join(' ');
+      if (s.yield && [...numbers(s.yield)].join() !== [...numbers(w.yield ?? '')].join() && !/serv|makes|yield/i.test(explained)) errors.push(`yield is "${w.yield}" but the source says "${s.yield}"`);
+      if (s.totalMinutes && s.totalMinutes !== w.totalMinutes && !/minute|hour|time/i.test(explained)) errors.push(`totalMinutes is ${w.totalMinutes} but the source says ${s.totalMinutes}`);
+    });
+  }
+
+  // Every sentence of the source belongs to a step or to the notes, so no cue or warning is dropped unnoticed.
+  const original = sourceSentences(id, scraped);
+  const carried = new Set<string>();
+  for (const r of overlay.recipes) {
+    for (const x of [...r.steps, ...(r.notes ?? [])]) {
+      if (typeof x !== 'object') { errors.push(`a note has to be { "text", "source" }: "${x}"`); continue; }
+      const where = 'text' in x ? 'a note' : `"${x.title}"`;
+      if ('text' in x) fields(x, 'advice', where);
+      if (!x.source?.length) errors.push(`${where} does not say which source sentences it carries`);
+      for (const n of x.source ?? []) {
+        if (!original.has(n)) errors.push(`${where}: the source has no sentence ${n}`);
+        carried.add(n);
+      }
+    }
+  }
+  if (scraped.length) for (const [n, text] of original) if (!carried.has(n) && !n.startsWith('intro.')) errors.push(`no step carries sentence ${n}: "${text}"`);
 
   // Amounts, temperatures and times in the source's steps have to survive, and nothing may be made
   // up. Both compare a number together with its unit; sums and remainders of a split food are fine.
   const all = overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap((i): Array<Bought | Made> => (isMade(i) ? [i] : eachBought(i)));
   const totals = overlay.recipes.flatMap(shoppingList).flatMap(eachBought);
-  const strings = (o: unknown): string[] => (typeof o === 'string' ? [o] : o && typeof o === 'object' ? Object.values(o).flatMap(strings) : []);
   const units = (o: unknown) => new Set(strings(o).flatMap(measured).map(m => m.n));
   const written = units([overlay, totals]);
-  for (const { n, text } of scraped.flatMap(r => r.steps).flatMap(s => measured(s.instruction))) {
-    if (!written.has(n)) errors.push(`"${text}" from the source's steps is missing`);
+  // Fan and gas settings can be left out of our wording; the original keeps them. So can a second amount after a slash.
+  const stepText = (t: string) => t.replace(/\d+ ?[°º]?C fan\b/gi, '').replace(/\bgas(?: mark)? \d/gi, '').replace(/([a-z])\/\d[\d\s/.½¼¾⅓⅔]*(?:grams?|g|ml|milliliters?|ounces?)\b/gi, '$1');
+  const splitFoods = new Set(all.flatMap(i => measured('qty' in i && i.qty ? i.qty : '')).map(m => m.n));
+  for (const { n, text } of scraped.flatMap(r => r.steps).flatMap(s => measured(stepText(s.instruction)))) {
+    if (!written.has(n) && !splitFoods.has(n)) errors.push(`"${text}" from the source's steps is missing`);
   }
   const known = units([scraped, live?.recipes, live?.text, overlay.corrections, readableText(loadScraped(id)?.main_html_content ?? '')]);
   const foodOf = (i: (typeof all)[number]) => ('item' in i ? findFood(i.item) ?? i.item : i.from);
@@ -263,7 +336,7 @@ function check(overlay: Overlay, id: string): Result {
     if (all.filter(x => foodOf(x) === foodOf(i)).length > 1) continue;
     for (const { n, text } of [i.qty ?? [], i.also ?? []].flat().flatMap(measured)) if (!known.has(n)) errors.push(`${text} of ${'item' in i ? i.item : i.from} is not in the source`);
   }
-  for (const { n, text } of overlay.recipes.flatMap(r => r.steps).flatMap(s => measured(`${s.title}. ${s.instruction}`))) {
+  for (const { n, text } of overlay.recipes.flatMap(r => r.steps).flatMap(s => measured(plainSentence(`${s.title}. ${s.instruction}`)))) {
     if (!known.has(n)) errors.push(`"${text}" is not in the source`);
   }
   return { errors: [...new Set(errors)], unknownFoods: [...unknown] };
@@ -280,7 +353,7 @@ function savedWeights(): Map<string, number[]> {
       if (!m) continue;
       let name = m[4]!.toLowerCase().replace(/\s*[,(;].*/, '').replace(/ or .*/, '').trim();
       while (state.test(name)) name = name.replace(state, '');
-      const cups = parseAmount(m[1]!.trim()) * (/^c/i.test(m[2]!) ? ML.cup! : ML.tablespoon!) / ML.cup!;
+      const cups = readNumber(m[1]!.trim()) * findUnit(m[2]!)!.ml! / CUP;
       const key = findFood(name) ?? name;
       weights.set(key, [...(weights.get(key) ?? []), Math.round(Number(m[3]) / cups)].sort((a, b) => a - b));
     }

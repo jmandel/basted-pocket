@@ -125,6 +125,10 @@ button, select, label, summary { cursor: pointer; }
 .step:has(.title):has(input:checked) > div { display: none; }
 .step:has(.title):has(input:checked) { padding-bottom: .5rem; }
 .step input:checked + .n { border-color: #9ca3af; color: transparent; background: var(--tick-grey) center / 1.25rem no-repeat; }
+body:not(.source-words) .theirs, body.source-words .ours { display: none; }
+.units { width: fit-content; margin-bottom: .5rem; }
+.units button, .wording button { padding-inline: .75rem; }
+#awake { margin-bottom: .5rem; }
 .meanwhile { margin-top: .5rem; font-weight: 650; }
 .uses { max-width: 26rem; margin: .5rem 0 0; padding: .125rem 0 .125rem .875rem; border-left: 3px solid var(--line); }
 .uses li { padding: .125rem 0; }

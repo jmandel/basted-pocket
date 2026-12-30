@@ -1,41 +1,55 @@
 /** How an ingredient row reads, shared by the pages, the Markdown and the search data. */
+import { scaleAmount } from './amount.ts';
 import { eachBought, isChoice, type Bought, type Choice } from './data.ts';
 import { FOODS, findFood, lineage } from './foods.ts';
+import { grams } from './weights.ts';
 
-/** `q` marks text whose amounts scale. */
-export interface Piece { text: string; q?: boolean }
+/** An amount on the page: its text, whether it stays the same at any scale, and what it weighs. */
+export interface Quantity { text: string; fixed?: boolean; grams?: [number, number] }
+export interface Piece { text?: string; amount?: Quantity; also?: Quantity }
 
 export interface View {
   /** What the recipe needs, for scanning. */
   food: string;
-  qty?: string;
-  fixed?: boolean;
+  amount?: Quantity;
   /** The same amount in other units. */
-  also?: string;
+  also?: Quantity;
   note?: string;
   /** For a choice whose options differ in amount: the options in full. */
   detail?: Piece[];
 }
 
-const GLYPHS: Record<string, string> = { '1/2': '½', '1/4': '¼', '3/4': '¾', '1/3': '⅓', '2/3': '⅔', '1/8': '⅛', '3/8': '⅜', '5/8': '⅝', '7/8': '⅞' };
-export const tidy = (s: string) => s.replace(/(?:(\d+) )?\b(\d\/\d)\b/g, (m, whole, f) => (GLYPHS[f] ? `${whole ?? ''}${GLYPHS[f]}` : m));
+/** An amount as it reads on the page, with real fractions. */
+export const tidy = (s: string) => scaleAmount(s, 1);
 
 const join = (parts: Array<string | false | undefined>) => parts.filter(Boolean).join(', ') || undefined;
-const amounts = (b: Bought) => JSON.stringify([b.qty, b.also, b.fixed]);
-export const others = (also?: string | string[]) => [also ?? []].flat().map(tidy).join(', ') || undefined;
+const same = (b: Bought) => JSON.stringify([b.qty, b.also, b.fixed]);
+export const others = (also?: string | string[], fixed?: boolean): Quantity | undefined => {
+  const text = [also ?? []].flat().map(tidy).join(', ');
+  return text ? { text, fixed } : undefined;
+};
+function quantity(options: Bought[]): Quantity | undefined {
+  const [first] = options;
+  if (!first?.qty) return undefined;
+  const weights = options.map(grams);
+  // Options such as two kinds of flour can weigh a little differently, which shows as a range.
+  const known = weights.every(w => w !== undefined) ? ([Math.min(...weights.map(w => w.low)), Math.max(...weights.map(w => w.high))] as [number, number]) : undefined;
+  return { text: tidy(first.qty), fixed: first.fixed, grams: known };
+}
 
 export function view(i: Bought | Choice): View {
-  if (!isChoice(i)) return { food: i.item, qty: i.qty && tidy(i.qty), fixed: i.fixed, also: others(i.also), note: join([i.note && tidy(i.note), i.optional && 'optional']) };
+  if (!isChoice(i)) return { food: i.item, amount: quantity([i]), also: others(i.also, i.fixed), note: join([i.note, i.optional && 'optional']) };
   const options = i.or.map(o => [o].flat());
   const [first] = eachBought(i);
-  const note = join([i.note && tidy(i.note), i.optional && 'optional']);
-  if (options.every(o => o.length === 1 && amounts(o[0]!) === amounts(first!))) {
+  const note = join([i.note, i.optional && 'optional']);
+  if (options.every(o => o.length === 1 && same(o[0]!) === same(first!))) {
+    const shares = options.every(o => o[0]!.note === first!.note);
     return {
-      food: options.map(o => o[0]!.item).join(' or '),
-      qty: first!.qty && tidy(first!.qty),
-      fixed: first!.fixed,
-      also: others(first!.also) ?? others(i.also),
-      note: join([...new Set(options.map(o => o[0]!.note && tidy(o[0]!.note))), note]),
+      // A note that belongs to one option stays with it: "nondairy milk (unsweetened) or water".
+      food: options.map(o => o[0]!.item + (shares ? '' : o[0]!.note ? ` (${o[0]!.note})` : '')).join(' or '),
+      amount: quantity(options.flat()),
+      also: others(first!.also, first!.fixed) ?? others(i.also),
+      note: join([shares && first!.note, note]),
     };
   }
   // Options with different amounts go under the food they have in common, or under both names.
@@ -45,16 +59,26 @@ export function view(i: Bought | Choice): View {
     ...(n ? [{ text: ', or ' }] : []),
     ...option.flatMap((b, k): Piece[] => [
       ...(k ? [{ text: ' and ' }] : []),
-      ...(b.qty ? [{ text: tidy(b.qty), q: !b.fixed }, { text: ' ' }] : []),
-      ...(b.also ? [{ text: '(' }, { text: others(b.also)!, q: !b.fixed }, { text: ') ' }] : []),
-      { text: b.item + (b.note ? ` (${tidy(b.note)})` : '') },
+      ...(b.qty ? [{ amount: quantity([b]), also: others(b.also, b.fixed) }] : []),
+      { text: b.item + (b.note ? ` (${b.note})` : '') },
     ]),
   ]);
   return { food: shared ? FOODS[shared]!.plural ?? FOODS[shared]!.name : [...new Set(options.map(o => o.map(b => b.item).join(' and ')))].join(' or '), also: others(i.also), note, detail };
 }
 
+const piece = (p: Piece) => p.text ?? `${p.amount!.text}${p.also ? ` (${p.also.text})` : ''} `;
+
 export function plain(i: Bought | Choice): string {
   const v = view(i);
-  if (v.detail) return `${v.food}: ${v.detail.map(p => p.text).join('')}${v.also ? `, ${v.also}` : ''}${v.note ? `, ${v.note}` : ''}`;
-  return [v.qty, v.also && `(${v.also})`, v.food].filter(Boolean).join(' ') + (v.note ? `, ${v.note}` : '');
+  if (v.detail) return `${v.food}: ${v.detail.map(piece).join('')}${v.also ? `, ${v.also.text}` : ''}${v.note ? `, ${v.note}` : ''}`;
+  return [v.amount?.text, v.also && `(${v.also.text})`, v.food].filter(Boolean).join(' ') + (v.note ? `, ${v.note}` : '');
 }
+
+/** A sentence split at its marked amounts: {16} and {1 1/2 cups} scale, {=100 ml} does not. */
+export function sentence(text: string): Piece[] {
+  return text.split(/(\{[^{}]*\})/).filter(Boolean).map(s => {
+    const m = s.match(/^\{(=?)([^{}]*)\}$/);
+    return m ? { amount: { text: tidy(m[2]!), fixed: !!m[1] } } : { text: s };
+  });
+}
+export const plainSentence = (text: string) => sentence(text).map(p => p.text ?? p.amount!.text).join('');

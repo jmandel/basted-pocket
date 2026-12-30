@@ -1,6 +1,28 @@
 {
   "id": "24e556f34395d9ce",
   "sourceHash": "9ac350b69426",
+  "misfits": [
+    {
+      "source": "black cocoa powder (see Tips); orange blossom water (see Tips); tahini (made with sesame only; see Tips)",
+      "problem": "The source points to a tip that was not saved, and the guide does not say what to do with advice that is known to be missing.",
+      "did": "Left the pointer out. The page does not tell the reader there was a tip."
+    },
+    {
+      "source": "Prepare the chocolate ganache (the page’s heading over unmolding, glazing, chilling and slicing)",
+      "problem": "These steps put components together and belong to none. The guide says a part has its own ingredients, but a step without a part shows up under the part above it.",
+      "did": "Kept them in the part \"Ganache\", as the page does."
+    },
+    {
+      "source": "a 9-inch springform pan; a 9-inch round of parchment; an offset spatula",
+      "problem": "There is no place for equipment, and a pan size does not follow the servings when the recipe is doubled.",
+      "did": "Named it in the steps that use it."
+    },
+    {
+      "source": "cool for at least 20 minutes, then … chill for at least 30 minutes; at least 6 hours, or overnight",
+      "problem": "\"minutes\" holds one number, so a minimum looks like an exact time, and baking, cooling and chilling are added together.",
+      "did": "Used the minimum, and wrote \"at least\" in the instruction."
+    }
+  ],
   "recipes": [
     {
       "name": "Chocolate Tahini Mousse Cake",
@@ -11,13 +33,14 @@
           "id": "prepare-pan",
           "part": "Cake",
           "title": "Prepare the oven and pan",
-          "instruction": "Heat the oven to 325°F. Line the bottom of a 9-inch springform pan with parchment and wrap the outside tightly in foil."
+          "instruction": "Heat the oven to 325°F. Line the bottom of a 9-inch springform pan with a round of parchment paper. Wrap the outside of the pan tightly with aluminum foil and set it aside.",
+          "source": ["1.1", "1.2"]
         },
         {
           "id": "mix-dry",
           "part": "Cake",
           "title": "Mix the dry ingredients",
-          "instruction": "Sift all of the dry ingredients into a large bowl and whisk until the color is even.",
+          "instruction": "Sift everything into a large bowl, then whisk until the color is even throughout.",
           "ingredients": [
             {"qty": "1 cup", "also": "126 g", "item": "all-purpose flour"},
             {"qty": "2/3 cup", "also": "135 g", "item": "light brown sugar", "note": "packed"},
@@ -25,13 +48,14 @@
             {"qty": "1/2 teaspoon", "item": "baking soda"},
             {"qty": "1/4 teaspoon", "item": "fine salt"}
           ],
-          "makes": "dry mix"
+          "makes": "dry mix",
+          "source": ["2.1", "2.2"]
         },
         {
           "id": "make-batter",
           "part": "Cake",
           "title": "Make the batter",
-          "instruction": "Whisk everything except the coffee into the dry mix, then whisk in the hot coffee. The batter will be runny.",
+          "instruction": "Add everything except the coffee to the dry mix and whisk until combined. Whisk in the hot coffee. The batter will be runny.",
           "ingredients": [
             {"qty": "1 large", "item": "egg"},
             {"qty": "1/3 cup", "also": "70 g", "item": "neutral oil", "note": "such as vegetable, grapeseed or canola"},
@@ -42,22 +66,24 @@
             {"qty": "1/2 cup", "also": "112 g", "item": "coffee", "note": "hot"},
             {"from": "dry mix"}
           ],
-          "makes": "batter"
+          "makes": "batter",
+          "source": ["2.3", "2.4"]
         },
         {
           "id": "bake-and-chill",
           "part": "Cake",
-          "title": "Bake, then chill",
-          "instruction": "Pour the batter into the pan. Bake 30 to 35 minutes, until the top is no longer sticky and a toothpick comes out with a few moist crumbs. Do not overbake. Cool in the pan at least 20 minutes, then refrigerate at least 30 minutes.",
+          "title": "Bake 30 minutes, then cool and chill",
+          "instruction": "Pour the batter into the pan. Bake, being careful not to overbake, until the surface is no longer sticky to the touch and a toothpick comes out with a few moist crumbs, 30 to 35 minutes. Take the pan out and let the cake cool for at least 20 minutes, then move the pan to the fridge to chill for at least 30 minutes.",
           "minutes": {"wait": 80},
           "ingredients": [{"from": "batter"}],
-          "makes": "chilled cake"
+          "makes": "chilled cake",
+          "source": ["3.1", "3.2"]
         },
         {
           "id": "mix-tahini-base",
           "part": "Tahini mousse",
           "title": "Mix the tahini base",
-          "instruction": "Whisk the tahini and mascarpone with everything else for the base in a large bowl until smooth.",
+          "instruction": "Start this once the cake is chilled. Whisk everything together in a large mixing bowl until smooth, then set aside.",
           "ingredients": [
             {"qty": "1 cup", "also": "255 g", "item": "tahini", "note": "made with sesame only, well stirred"},
             {"qty": "1/2 cup", "also": "115 g", "item": "mascarpone"},
@@ -67,59 +93,69 @@
             {"qty": "1 teaspoon", "item": "toasted sesame oil"},
             {"qty": "1/4 teaspoon", "item": "fine salt"}
           ],
-          "makes": "tahini base"
+          "makes": "tahini base",
+          "source": ["4.1", "4.2", "4.3"]
         },
         {
           "id": "fold-mousse",
           "part": "Tahini mousse",
           "title": "Whip the cream and fold it in",
-          "instruction": "Beat the cream on high until stiff, about 2 minutes. Fold a third of it into the tahini base to loosen it, then gently fold in the rest in 2 additions. Stop while a few small streaks remain.",
+          "instruction": "Put the cream in another large mixing bowl if you have a handheld electric beater, or in the bowl of a stand mixer fitted with the whisk attachment. Beat on high speed until stiff, about 2 minutes. Fold about a third of the whipped cream into the tahini base to lighten it. Gently fold in the rest in 2 additions until combined. Be careful not to overmix; a few small streaks are fine.",
           "minutes": {"active": 2},
           "ingredients": [{"qty": "2 cups", "also": "480 g", "item": "heavy cream", "note": "cold"}, {"from": "tahini base"}],
-          "makes": "tahini mousse"
+          "makes": "tahini mousse",
+          "source": ["5.1", "5.2", "5.3"]
         },
         {
           "id": "top-and-chill",
           "part": "Tahini mousse",
-          "title": "Top the cake and chill 6 hours",
-          "instruction": "Spread the mousse over the chilled cake, right to the edges. Lay a 9-inch round of parchment on top and press gently until level. Refrigerate with the parchment on for at least 6 hours, or overnight.",
+          "title": "Top the cake and chill at least 6 hours",
+          "instruction": "Spread the mousse evenly over the chilled cake, still in its pan, smoothing it to the edges. To flatten the top, place a 9-inch round of parchment directly over the mousse. Press down gently and evenly with your palm or the bottom of a flat measuring cup until level. Refrigerate with the parchment on for at least 6 hours, or overnight.",
           "minutes": {"wait": 360},
           "ingredients": [{"from": "chilled cake"}, {"from": "tahini mousse"}],
-          "makes": "mousse cake"
+          "makes": "mousse cake",
+          "source": ["5.4", "5.5", "5.6"]
         },
         {
           "id": "make-ganache",
           "part": "Ganache",
           "title": "Make the ganache",
-          "instruction": "Put the chocolate and espresso powder in a heatproof bowl. Heat the cream in a small saucepan 2 to 3 minutes, just until steaming, and pour it over. Stir until smooth and glossy. Let it cool 10 to 15 minutes: it should still pour, but not be warm enough to melt the mousse.",
+          "instruction": "Make this when you are ready to finish the cake. Put the chocolate chips in a heatproof bowl, with the espresso powder if using. Heat the cream in a small saucepan just until steaming, 2 to 3 minutes, then pour it over the chocolate chips to melt them. Stir until smooth and glossy. Let the ganache sit until it is at cool room temperature, 10 to 15 minutes. It should still be pourable, but not warm enough to melt the mousse.",
           "minutes": {"active": 2, "wait": 10},
           "ingredients": [
-            {"qty": "6 ounces", "also": ["170 g", "about 1 cup"], "item": "bittersweet chocolate chips", "note": "60% cocoa"},
+            {"qty": "6 ounces", "also": ["170 g", "about 1 cup"], "item": "bittersweet chocolate chips", "note": "high-quality, 60% cocoa, such as Ghirardelli"},
             {"qty": "1/4 teaspoon", "item": "espresso powder", "optional": true},
             {"qty": "3/4 cup", "also": "180 g", "item": "heavy cream"}
           ],
-          "makes": "ganache"
+          "makes": "ganache",
+          "source": ["6.1", "6.2", "6.3", "6.4", "6.5", "6.6"]
         },
         {
           "id": "unmold",
           "part": "Ganache",
           "title": "Unmold the cake",
-          "instruction": "Overlap 3 long strips of parchment in a triangle on the serving plate to catch drips. Peel the parchment off the mousse, run a small knife around the edge and unlatch the pan. Slide a spatula under the bottom parchment and lift the cake onto the plate.",
-          "ingredients": [{"from": "mousse cake"}]
+          "instruction": "On your serving plate, overlap 3 long strips of parchment to make a triangle. This will help catch any extra ganache. Take the cake out of the fridge and remove the top piece of parchment. Carefully run a small knife around the edge of the cake to help release it from the sides of the pan, then unlatch the side. Slide a spatula between the bottom of the pan and the parchment under the cake. Carefully transfer the cake to the serving plate, over the strips of parchment.",
+          "ingredients": [{"from": "mousse cake"}],
+          "makes": "unmolded cake",
+          "source": ["7.1", "7.2", "7.3", "7.4", "7.5"]
         },
         {
           "id": "glaze",
           "part": "Ganache",
-          "title": "Glaze it",
-          "instruction": "Stir the ganache, pour it over the center and spread it to the edges so it drips down the sides. Work quickly to cover any gaps. When it has settled but not hardened, slide out the parchment strips.",
-          "ingredients": [{"from": "ganache"}]
+          "title": "Glaze the cake",
+          "instruction": "Give the ganache a final stir, then pour it over the center of the cake. Gently spread it to the edges with an offset spatula or the back of a spoon, letting the extra drip evenly down the sides. Working quickly, gently guide the ganache over any bare areas until the cake is completely covered. Let the ganache settle. Before it fully hardens, slide the strips of parchment out from underneath and discard them.",
+          "ingredients": [{"from": "unmolded cake"}, {"from": "ganache"}],
+          "makes": "glazed cake",
+          "source": ["8.1", "8.2", "8.3"]
         },
         {
           "id": "set-and-slice",
           "part": "Ganache",
-          "title": "Set and slice",
-          "instruction": "Refrigerate until the ganache is set, at least 30 minutes. Cut with a sharp knife, wiping it clean between slices.",
-          "minutes": {"wait": 30}
+          "title": "Chill at least 30 minutes, then slice",
+          "instruction": "Refrigerate the cake until the ganache is set, at least 30 minutes. Cut it into wedges with a sharp knife, wiping the knife clean between cuts, and serve.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "glazed cake"}],
+          "source": ["9.1", "9.2", "9.3"]
         }
       ]
     }

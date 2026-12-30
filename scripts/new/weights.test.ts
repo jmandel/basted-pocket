@@ -20,6 +20,8 @@ test('grams', () => {
   expect(o('2 cups', undefined, '150 g')).toEqual([150, 150, 'recipe']);
   expect(o('1', undefined, ['3 pounds 12 ounces'])).toEqual([1701, 1701, 'recipe']);
   expect(o('1 1/2 to 2 pounds')).toEqual([680, 907, 'recipe']);
+  expect(o('2 (15-ounce) cans')).toEqual([851, 851, 'recipe']);
+  expect(o('1 cup + 1 large')).toEqual([268, 268, 'table']);
   expect(o('1 sprig')).toBeUndefined();
   Object.assign(FOODS, { onion });
 });

@@ -2,7 +2,7 @@ import { createHash } from 'crypto';
 import { existsSync, readFileSync } from 'fs';
 import { parseLinksMarkdown, type ParsedLink } from '../parseLinks.ts';
 import { findFood } from './foods.ts';
-import { addAmounts } from './scale.ts';
+import { addAmounts } from './amount.ts';
 
 /** An ingredient of a scraped recipe is one line of text. */
 export interface Line { item: string }
@@ -44,7 +44,11 @@ export interface Step {
   minutes?: { active?: number; wait?: number };
   ingredients?: StepIngredient[];
   makes?: string | string[];
+  /** The source sentences this step carries, as numbered by `recipes source`: "3.2" is the second sentence of step 3. */
+  source?: string[];
 }
+/** Storage, make-ahead and general advice, with the sentences it comes from. */
+export interface Advice { text: string; source?: string[] }
 export const madeBy = (s: Step): string[] => [s.makes ?? []].flat();
 
 export interface Recipe {
@@ -54,8 +58,7 @@ export interface Recipe {
   /** Scraped recipes only. In a recipe file each step has its own, and shoppingList() adds them up. */
   lines?: Line[];
   steps: Step[];
-  /** Storage, make-ahead and general advice from the source. */
-  notes?: string[];
+  notes?: Advice[];
 }
 
 /** One entry in the list at the top of a recipe: the same food from several steps is added together. */
@@ -138,6 +141,8 @@ export interface Entry {
   /** The scraped recipes, kept so an overlay page can still show the original wording. */
   scraped: Recipe[];
   structured: boolean;
+  /** The source's sentences by number, for steps that point at them. */
+  original: Map<string, string>;
   corrections: string[];
   basis?: string;
   notes: Note[];
@@ -293,6 +298,31 @@ export function findRecipes(scraped: any): Recipe[] {
   return [...byName.values()];
 }
 
+/**
+ * The source's own sentences by number, so a step can point at its wording instead of repeating it.
+ * Steps are counted through all the recipes on a page; a page without recipe data is counted by line.
+ */
+export function sentences(recipes: Recipe[], liveText = ''): Map<string, string> {
+  const blocks = recipes.length ? recipes.flatMap(r => r.steps.map(s => s.instruction)) : liveText.split('\n');
+  return new Map(blocks.flatMap((block, n) => block.split(/(?<=[.!?][)”"’]?)\s+(?=[(“"‘]?[A-Z0-9¼½¾⅓⅔])/).filter(Boolean).map((s, k) => [`${n + 1}.${k + 1}`, s] as const)));
+}
+
+export interface LivePage { url: string; readOn: string; recipes: Recipe[]; text: string }
+/** The page as `recipes source --live` last read it. */
+export function loadLive(id: string): LivePage | undefined {
+  const file = `recipes/sources/${id}.json`;
+  return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : undefined;
+}
+export function sourceSentences(id: string, scraped: Recipe[]): Map<string, string> {
+  const live = scraped.length ? undefined : loadLive(id);
+  const steps = sentences(scraped.length ? scraped : live?.recipes ?? [], live?.text);
+  // The page's introduction often holds advice too: "intro.2". A step may use it but does not have to.
+  let intro = '';
+  walk(loadScraped(id)?.json_ld_objects, o => { if (!intro && isType(o, 'Recipe')) intro = plainText(o.description); });
+  const first = sentences([{ name: '', steps: [{ instruction: intro }] }]);
+  return new Map([...steps, ...[...first].map(([n, s]) => [n.replace(/^1\./, 'intro.'), s] as const)]);
+}
+
 export const hashRecipes = (recipes: Recipe[]) =>
   createHash('sha256')
     .update(JSON.stringify(recipes.map(r => [r.name, r.lines?.map(l => l.item), r.steps.map(s => s.instruction)])))
@@ -367,6 +397,7 @@ export function buildEntry(link: ParsedLink, linksLine: number): Entry {
     recipes,
     scraped,
     structured: !!overlay?.recipes,
+    original: overlay?.recipes ? sourceSentences(link.id, scraped) : new Map(),
     corrections: overlay?.corrections ?? [],
     basis: overlay?.basis,
     notes: readNotes(data),

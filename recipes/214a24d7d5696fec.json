@@ -3,14 +3,24 @@
   "sourceHash": "47f13541d746",
   "misfits": [
     {
-      "source": "Add enough fresh cream to infused cream to top it up to 1 1/2 cups total",
-      "problem": "A target total is not an amount to add, and it should scale with the recipe.",
-      "did": "Left \"1½ cups\" in the sentence, where it does not scale."
+      "source": "Bring a kettle of water to a boil … until water comes about 3/4 of the way up ramekin sides",
+      "problem": "The water has no amount, only a level to reach, and it is not something to buy.",
+      "did": "The first step makes \"boiling water\" without a row for the water."
     },
     {
-      "source": "4 (4- or 6-ounce) ramekins",
-      "problem": "There is no place for equipment, and the number should scale.",
-      "did": "Put it in the title and the instruction."
+      "source": "Soba-cha, Japanese roasted buckwheat seeds typically used for making tea, can be found at well-stocked tea shops or online",
+      "problem": "It is in the page’s notes, which have no sentence numbers, so a note here could not name its source. An ingredient has no place for what it is or where to buy it.",
+      "did": "Put it in the ingredient’s \"note\", which is long for a list."
+    },
+    {
+      "source": "4 (4- or 6-ounce) ramekins, fine-mesh strainer, flexible rubber or silicone spatula, instant-read thermometer",
+      "problem": "The page lists special equipment, and there is no place for it, so a cook finds out about each tool mid-recipe.",
+      "did": "Named each in the step that uses it."
+    },
+    {
+      "source": "12 ounces heavy cream (1 1/2 cups; 355ml) … top it up to 1 1/2 cups total",
+      "problem": "The \"first amount\" rule makes the row lead with ounces, while the next step measures the same cream in cups.",
+      "did": "Followed the rule. The cups are in \"also\"."
     }
   ],
   "recipes": [
@@ -22,70 +32,83 @@
         {
           "id": "heat-oven",
           "title": "Heat the oven and boil a kettle",
-          "instruction": "Set the oven to 300°F (150°C). Bring a kettle of water to a boil for the water bath.",
-          "makes": "boiling water"
+          "instruction": "Heat the oven to 300°F (150°C). Bring a kettle of water to a boil, for the water bath.",
+          "makes": "boiling water",
+          "source": ["1.1", "1.2"]
         },
         {
           "id": "infuse-cream",
           "title": "Infuse the cream",
-          "instruction": "Bring the cream and soba-cha to a bare simmer in a medium saucier or saucepan over medium heat. Stir and scrape the bottom and sides often with a rubber or silicone spatula so the cream does not scorch. Take off the heat and steep 5 minutes.",
+          "instruction": "Combine the cream and soba-cha in a medium saucier or saucepan and set it over medium heat. Bring to a bare simmer, stirring and scraping the bottom and sides often with a rubber or silicone spatula so the cream does not scorch. Take the pan off the heat and let it steep for 5 minutes.",
           "minutes": {"wait": 5},
           "ingredients": [
-            {"qty": "1 1/2 cups", "also": ["12 ounces", "355 ml"], "item": "heavy cream"},
-            {"qty": "1/4 cup", "also": ["1 1/2 ounces", "45 g"], "item": "soba-cha", "note": "roasted buckwheat seeds sold as tea"}
+            {"qty": "12 ounces", "also": ["1 1/2 cups", "355 ml"], "item": "heavy cream"},
+            {
+              "qty": "1 1/2 ounces",
+              "also": ["1/4 cup", "45 g"],
+              "item": "soba-cha",
+              "note": "Japanese roasted buckwheat seeds typically used for making tea, found at well-stocked tea shops or online"
+            }
           ],
-          "makes": "steeped cream"
+          "makes": "steeped cream",
+          "source": ["1.3", "1.4"]
         },
         {
           "id": "strain-cream",
           "title": "Strain the cream and top it up",
-          "instruction": "Strain through a fine-mesh strainer into a heatproof measuring cup, pressing hard on the soba-cha, then discard it. Add fresh cream to bring the total back to 1½ cups. Season with the salt.",
+          "instruction": "Strain the cream through a fine-mesh strainer into a heatproof measuring cup, pressing down on the soba-cha to extract as much liquid as possible. Discard the soba-cha. Add enough fresh cream to top it up to {1 1/2 cups} total. Season with the salt.",
           "ingredients": [{"from": "steeped cream"}, {"item": "heavy cream", "note": "more as needed to top up"}, {"qty": "1 scant pinch", "item": "kosher salt"}],
-          "makes": "hot infused cream"
+          "makes": "hot infused cream",
+          "source": ["2.1", "2.2", "2.3", "2.4"]
         },
         {
           "id": "cook-custard",
           "title": "Cook the custard to 140°F",
-          "instruction": "Whisk the yolks and sugar in a clean medium saucier or saucepan. The same pan is fine if it is cool enough not to cook the yolks. Pour in the hot cream, whisking constantly. Set over medium-low heat and cook, stirring and scraping the bottom and sides with the spatula, until an instant-read thermometer shows 140°F (60°C). Take off the heat.",
+          "instruction": "Take a clean medium saucier or saucepan, or use the same one again if it has cooled enough not to cook the yolks. Whisk the egg yolks with the sugar in it. Pour in the hot infused cream, whisking constantly. Set the pan over medium-low heat and cook, stirring and scraping the bottom and sides with a rubber or silicone spatula, until the custard reaches 140°F (60°C) on an instant-read thermometer. Take the pan off the heat.",
           "ingredients": [
             {"qty": "6 large", "also": ["about 4 ounces", "115 g"], "item": "egg yolks"},
-            {"qty": "7 tablespoons", "also": ["3 ounces", "85 g"], "item": "sugar"},
+            {"qty": "3 ounces", "also": ["7 tablespoons", "85 g"], "item": "sugar"},
             {"from": "hot infused cream"}
           ],
-          "makes": "custard"
+          "makes": "custard",
+          "source": ["3.1", "3.2", "3.3"]
         },
         {
           "id": "fill-ramekins",
-          "title": "Strain into 4 ramekins",
-          "instruction": "Pour the custard through the fine-mesh strainer and divide it among 4 ramekins, 4- or 6-ounce size. Set them in a baking dish and cover the dish with foil, leaving a small opening.",
+          "title": "Strain into {4} ramekins",
+          "instruction": "Strain the custard through a fine-mesh strainer, then divide it among {4} ramekins, 4- or 6-ounce size. Set the ramekins in a baking dish. Cover the dish with aluminum foil, leaving a small opening in the foil.",
           "ingredients": [{"from": "custard"}],
-          "makes": "filled ramekins"
+          "makes": "filled ramekins",
+          "source": ["4.1", "4.2"]
         },
         {
           "id": "bake-custards",
           "title": "Bake in a water bath 30 to 45 minutes",
-          "instruction": "Put the baking dish in the oven. Through the opening, pour in boiling water to about ¾ of the way up the ramekins, without splashing any into them. Seal the foil and bake 30 to 45 minutes, until the custards are just set.",
+          "instruction": "Transfer the baking dish to the oven. Being careful not to splash any into the ramekins, pour the boiling water into the dish until it comes about ¾ of the way up their sides. Seal the foil and bake until the custards are just set, 30 to 45 minutes.",
           "minutes": {"wait": 30},
           "ingredients": [{"from": "filled ramekins"}, {"from": "boiling water"}],
-          "makes": "baked custards"
+          "makes": "baked custards",
+          "source": ["4.2", "4.3", "4.4"]
         },
         {
           "id": "cool-and-chill",
-          "title": "Cool 1 hour, then chill 3 hours",
-          "instruction": "Take the dish out carefully so the water does not slosh. Let the custards cool in the water bath for about 1 hour. Lift out the ramekins, cover with plastic wrap and refrigerate until fully chilled, at least 3 hours.",
+          "title": "Cool about 1 hour, then chill at least 3 hours",
+          "instruction": "Carefully take the baking dish out of the oven, making sure not to slosh the water. Let the custards cool in the water bath for about 1 hour. Take the ramekins out of the water, cover them with plastic wrap and refrigerate until fully chilled, at least 3 hours.",
           "minutes": {"wait": 240},
           "ingredients": [{"from": "baked custards"}],
-          "makes": "chilled custards"
+          "makes": "chilled custards",
+          "source": ["5.1", "5.2"]
         },
         {
           "id": "serve",
           "title": "Serve",
-          "instruction": "Top with whipped cream and a few stray soba-cha seeds.",
-          "ingredients": [{"from": "chilled custards"}, {"item": "whipped cream"}, {"item": "soba-cha", "note": "a few seeds for garnish"}]
+          "instruction": "Top the custards with whipped cream and garnish with a few stray soba-cha seeds.",
+          "ingredients": [{"from": "chilled custards"}, {"item": "whipped cream", "note": "for garnish"}, {"item": "soba-cha", "note": "for garnish"}],
+          "source": ["6.2"]
         }
       ],
       "notes": [
-        "The baked custards keep in the fridge for up to 5 days."
+        {"text": "The custards can be refrigerated for up to 5 days.", "source": ["6.1"]}
       ]
     }
   ]

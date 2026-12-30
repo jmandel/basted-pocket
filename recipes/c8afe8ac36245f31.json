@@ -1,11 +1,42 @@
 {
   "id": "c8afe8ac36245f31",
   "sourceHash": "3daba5ecd250",
+  "description": "Like many versions, this Philippine rice porridge is topped with crisp garlic chips for crunch. A mix of regular and sticky rice gives the dish just the right thickness and texture.",
   "misfits": [
     {
       "source": "6 hard-boiled eggs, peeled and halved",
       "problem": "They must be cooked before the last step, but the source never says when.",
       "did": "Listed them in the last step as already boiled."
+    },
+    {
+      "source": "1.7 kg (3 lb 12 oz) whole chicken, jointed into 4 pieces",
+      "problem": "The source gives only a weight for something bought whole, so doubling reads \"3.4 kg whole chicken\" instead of two chickens.",
+      "did": "Used the weight, as the first amount given."
+    },
+    {
+      "source": "9 garlic cloves, 6 thinly sliced, 3 finely chopped",
+      "problem": "The steps show the split correctly, but the shopping list adds them to \"9 cloves garlic, thinly sliced; finely chopped\", which loses how many of each.",
+      "did": "Left each step its own amount."
+    },
+    {
+      "source": "8 kalamansi or lime wedges, to serve",
+      "problem": "It is not clear whether the kalamansi are whole or also cut into wedges, and each option has to say one or the other.",
+      "did": "Wrote 8 kalamansi, or 8 wedges of lime."
+    },
+    {
+      "source": "Divide three-quarters of the chicken among serving bowls … Top with the remaining chicken",
+      "problem": "One step uses something in two portions, and a row can only name it once.",
+      "did": "Listed all of the chicken and left \"three-quarters\" in the sentence."
+    },
+    {
+      "source": "200 g (7 oz / 1 cup) white glutinous rice",
+      "problem": "Every row leads with grams or milliliters because the source does, although it also gives cups.",
+      "did": "Followed the \"first amount\" rule."
+    },
+    {
+      "source": "simmer for 40 minutes, or until the juices run clear",
+      "problem": "The house style puts the sign first and the minutes after. \"Until the juices run clear, 40 minutes\" does not read as English.",
+      "did": "Added \"about\" to the five times written \"for N minutes, or until\"."
     }
   ],
   "recipes": [
@@ -16,77 +47,82 @@
         {
           "id": "soak-rice",
           "title": "Soak the rice",
-          "instruction": "Put both kinds of rice in a bowl, cover with cold water and leave to soak while the chicken cooks.",
+          "instruction": "Put both kinds of rice in a bowl, cover with cold water and set aside to soak.",
           "ingredients": [
-            {"qty": "1 cup", "also": ["7 ounces", "200 g"], "item": "glutinous rice", "note": "white"},
+            {"qty": "200 g", "also": ["7 ounces", "1 cup"], "item": "glutinous rice", "note": "white"},
             {
               "or": [
-                {"qty": "1/2 cup", "also": ["3 1/2 ounces", "100 g"], "item": "jasmine rice"},
-                {"qty": "1/2 cup", "also": ["3 1/2 ounces", "100 g"], "item": "medium-grain rice"}
+                {"qty": "100 g", "also": ["3 1/2 ounces", "1/2 cup"], "item": "jasmine rice"},
+                {"qty": "100 g", "also": ["3 1/2 ounces", "1/2 cup"], "item": "medium-grain rice"}
               ]
             }
           ],
-          "makes": "soaked rice"
+          "makes": "soaked rice",
+          "source": ["1.1"]
         },
         {
           "id": "simmer-chicken",
           "during": "soak-rice",
           "title": "Simmer the chicken 40 minutes",
-          "instruction": "Put the chicken in a large saucepan or stockpot and cover with the water. Bring to a boil over medium heat, skimming off any scum. Turn down to medium-low and simmer 40 minutes, or until the juices run clear when you pierce the thickest part of the thigh with a knife. Lift out the chicken to cool slightly, and keep the stock.",
+          "instruction": "Put the chicken in a large saucepan or stockpot and cover it with the water. Bring to a boil over medium heat, skimming any scum from the surface. Turn the heat down to medium-low and simmer until the juices run clear when you pierce the thickest part of the thigh with a knife, about 40 minutes. Take the chicken out of the stock and set it aside to cool slightly. Keep the stock.",
           "minutes": {"wait": 40},
           "ingredients": [
-            {"qty": "1", "also": ["3 pounds 12 ounces", "1.7 kg"], "item": "whole chicken", "note": "cut into 4 pieces, bone in"},
-            {"qty": "10 cups", "also": "2.5 liters", "item": "water"}
+            {"qty": "1.7 kg", "also": "3 pounds 12 ounces", "item": "whole chicken", "note": "cut into 4 pieces, bone in"},
+            {"qty": "2.5 liters", "also": ["85 fluid ounces", "10 cups"], "item": "water"}
           ],
-          "makes": ["cooked chicken", "chicken stock"]
+          "makes": ["cooked chicken", "chicken stock"],
+          "source": ["1.2", "1.3", "1.4"]
         },
         {
           "id": "fry-garlic",
-          "during": "simmer-chicken",
           "title": "Fry the garlic chips",
-          "instruction": "Put the oil and sliced garlic in a large saucepan over medium heat and stir constantly for 5 minutes, or until golden. Lift out with a slotted spoon and drain on paper towels. Leave the oil in the pan.",
+          "instruction": "Put the oil and sliced garlic in a large saucepan over medium heat. Stir constantly until the garlic is golden, about 5 minutes. Take the garlic out with a slotted spoon and drain it on paper towels. Leave the oil in the pan.",
           "minutes": {"active": 5},
-          "ingredients": [{"qty": "1/4 cup", "also": ["2 fluid ounces", "60 ml"], "item": "vegetable oil"}, {"qty": "6 cloves", "item": "garlic", "note": "thinly sliced"}],
-          "makes": ["garlic chips", "garlic oil"]
+          "ingredients": [{"qty": "60 ml", "also": ["2 fluid ounces", "1/4 cup"], "item": "vegetable oil"}, {"qty": "6 cloves", "item": "garlic", "note": "thinly sliced"}],
+          "makes": ["garlic chips", "garlic oil"],
+          "source": ["2.1", "2.2"]
         },
         {
           "id": "soften-onion",
           "title": "Soften the onion, garlic and ginger",
-          "instruction": "Return the pan of oil to the heat. Add the onion and stir for 5 minutes, until soft. Add the chopped garlic and ginger and stir 2 minutes more, or until fragrant.",
+          "instruction": "Return the pan of garlic oil to the heat. Add the onion and cook for 5 minutes, stirring until soft. Add the chopped garlic and ginger and stir until fragrant, about 2 minutes more.",
           "minutes": {"active": 7},
           "ingredients": [
             {"from": "garlic oil"},
             {"qty": "1 large", "item": "onion", "note": "finely chopped"},
             {"qty": "3 cloves", "item": "garlic", "note": "finely chopped"},
-            {"qty": "1 piece", "item": "ginger", "note": "1 1/2-inch (4 cm), peeled and cut into julienne"}
+            {"qty": "4 cm", "also": "1 1/2 inches", "item": "ginger", "note": "peeled and cut into julienne"}
           ],
-          "makes": "onion mixture"
+          "makes": "onion mixture",
+          "source": ["2.3", "2.4"]
         },
         {
           "id": "cook-porridge",
           "title": "Cook the porridge 20 minutes",
-          "instruction": "Drain the rice, add it to the onion mixture and stir 2 minutes, until the grains are well coated. Add the fish sauce and stock and bring to a boil. Turn down to medium and cook 20 minutes, or until the rice is very soft and starting to break up and the mixture is thick. Thin with a little more stock until it is like porridge, then season with the salt.",
+          "instruction": "Drain the rice, add it to the pan with the onion mixture and stir until the grains are well coated, about 2 minutes. Add the fish sauce and the measured stock and bring to a boil. Turn the heat down to medium and cook until the rice is very soft and starting to break up and the mixture has thickened, about 20 minutes. Thin with a little extra stock to a porridge-like consistency, then season with the salt.",
           "minutes": {"active": 2, "wait": 20},
           "ingredients": [
             {"from": "soaked rice"},
             {"from": "onion mixture"},
-            {"qty": "1/4 cup", "also": ["2 fluid ounces", "60 ml"], "item": "fish sauce"},
-            {"from": "chicken stock", "qty": "8 cups", "also": "2 liters", "note": "plus a little more to thin"},
+            {"qty": "60 ml", "also": ["2 fluid ounces", "1/4 cup"], "item": "fish sauce"},
+            {"from": "chicken stock", "qty": "2 liters", "also": ["68 fluid ounces", "8 cups"], "note": "plus a little extra to thin"},
             {"item": "flaky sea salt", "note": "to taste"}
           ],
-          "makes": "rice porridge"
+          "makes": "rice porridge",
+          "source": ["3.1", "3.2", "3.3"]
         },
         {
           "id": "shred-chicken",
           "title": "Shred the chicken",
-          "instruction": "Pull the meat into shreds and discard the skin and bones.",
+          "instruction": "Shred the chicken, discarding the skin and bones.",
           "ingredients": [{"from": "cooked chicken"}],
-          "makes": "shredded chicken"
+          "makes": "shredded chicken",
+          "source": ["4.1"]
         },
         {
           "id": "serve",
           "title": "Serve",
-          "instruction": "Divide three-quarters of the chicken among the bowls and ladle the porridge over it. Top with the rest of the chicken, then scatter on the garlic chips and scallions. Serve with the eggs, sesame oil and kalamansi.",
+          "instruction": "Divide three-quarters of the chicken among serving bowls, then ladle the porridge over it. Top with the remaining chicken and scatter on the garlic chips and scallions. Serve with the eggs, the kalamansi or lime, and the sesame oil, if using.",
           "ingredients": [
             {"from": "shredded chicken"},
             {"from": "rice porridge"},
@@ -95,7 +131,8 @@
             {"qty": "6", "item": "eggs", "note": "hard-boiled, peeled and halved"},
             {"item": "sesame oil", "optional": true},
             {"or": [{"qty": "8", "item": "kalamansi"}, {"qty": "8 wedges", "item": "lime"}]}
-          ]
+          ],
+          "source": ["4.2", "4.3", "4.4"]
         }
       ]
     }
