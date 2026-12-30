@@ -5,12 +5,19 @@
   "title": "Homegrown Mung Bean Sprouts (Sukju-namul, 숙주나물)",
   "description": "How to grow your own long, plump, crispy mung bean sprouts at home in about a week.",
   "corrections": ["The saved copy had no ingredients or steps. Both were read again from the original page."],
+  "misfits": [
+    {
+      "source": "On the 3rd day, the beans will start sprouting. … On the 5th day … The 6th day should be harvest day.",
+      "problem": "The page counts by calendar day and never says how long the growing takes, so \"minutes\" has nothing exact to hold.",
+      "did": "Set \"wait\" to \"until ready\" and put the 6th day in the title."
+    }
+  ],
   "recipes": [
     {
       "name": "Homegrown Mung Bean Sprouts (Sukju-namul)",
       "yield": "Makes 5 pounds",
       "equipment": [
-        {"item": "plastic planter, 11 inches in diameter and 8 1/2 inches tall", "note": "with holes in the bottom, from a hardware store or Amazon", "qty": "1", "grows": true},
+        {"item": "plastic planter, 11 inches in diameter and 8 1/2 inches tall", "note": "from a hardware store or Amazon", "qty": "1", "grows": true},
         {"item": "mesh net pouch", "note": "such as the kind onions are sold in"},
         {"item": "paper towel"},
         {"item": "black cloth", "note": "the author used an old black T-shirt"},
@@ -31,16 +38,16 @@
           "instruction": "Pick out any broken or blemished beans. Wash and drain the rest, then soak them in cold water for 24 hours.",
           "minutes": {"wait": 1440},
           "ingredients": [
-            {"qty": "1 1/2 cups", "item": "dried mung beans"},
+            {"qty": "1 1/2 cups", "item": "mung beans", "note": "dried"},
             {"item": "water", "note": "cold, for soaking and watering"}
           ],
           "makes": "soaked beans",
-          "source": ["28.1", "29.1", "30.1", "37.1", "37.2"]
+          "source": ["28.1", "30.1", "37.1", "37.2"]
         },
         {
           "id": "plant-beans",
           "title": "Put the beans in the planter",
-          "instruction": "The next day, lay the mesh net on the bottom of the planter and put a paper towel over it. Drain the beans and put them in the planter, on the paper towel. Wet them with cold running water one last time.",
+          "instruction": "The next day, lay the mesh net on the bottom of the planter, which is 11 inches in diameter and 8 1/2 inches tall, and put a paper towel over it. Drain the beans and put them in the planter, on the paper towel. Wet them with cold running water one last time.",
           "ingredients": [{"from": "soaked beans"}],
           "makes": "planted beans",
           "source": ["31.1", "31.2", "32.1", "38.1", "38.2", "38.3"]
@@ -73,7 +80,7 @@
           "title": "Harvest and store the sprouts",
           "instruction": "You’ll get {5 pounds} of sprouts. Put them in plastic bags and keep them in the fridge for up to 7 days. After that they may brown and wither.",
           "ingredients": [{"from": "grown sprouts"}],
-          "source": ["43.2", "43.3", "43.4"]
+          "source": ["29.1", "43.2", "43.3", "43.4"]
         }
       ],
       "notes": [
@@ -112,7 +119,7 @@
             {
               "recipe": {
                 "equipment": [
-                  {"item": "plastic planter, 11 inches in diameter and 8 1/2 inches tall", "note": "with holes in the bottom, from a hardware store or Amazon", "qty": "1", "grows": true},
+                  {"item": "plastic planter, 11 inches in diameter and 8 1/2 inches tall", "note": "from a hardware store or Amazon", "qty": "1", "grows": true},
                   {"item": "cheesecloth"},
                   {"item": "paper towel"},
                   {"item": "black cloth", "note": "the author used an old black T-shirt"},
@@ -125,12 +132,12 @@
         },
         {
           "says": "One reader found brown spots on some of the beans, mostly at the top of the planter, and threw the batch out. The planter had stood near a heated baseboard. Maangchi, the author, says not to put it in a warm spot, and to check that the beans are not too old. The reader doubts it was the beans, and suspects that the warmth dried them out, especially with a longer gap between waterings overnight, but calls that nothing definitive.",
-          "tried": [[9, 10, 11, 13]],
+          "tried": [[9, 11, 13]],
           "said": [12],
           "change": [{"step": "cover-planter", "replace": ["Cover the planter with the black cloth.", "Cover the planter with the black cloth, and don’t put it in a warm spot."]}]
         },
         {
-          "says": "Two readers’ sprouts turned purple, one lot of them only a little, after being watered by a sunny window. Maangchi says this happens when the beans are exposed to light.",
+          "says": "Two readers’ sprouts turned purple. One’s were only a little purple, and had been watered by a sunny window. Maangchi says this happens when the beans are exposed to light.",
           "tried": [14, 9],
           "said": [15]
         },
@@ -142,7 +149,7 @@
         {
           "says": "One reader cut off the roots. It took almost an hour, but they say the result was worth it.",
           "tried": [23],
-          "change": [{"step": "harvest", "replace": ["Put them in plastic bags", "Cut off the roots, which may take almost an hour. Put the sprouts in plastic bags"]}]
+          "change": [{"step": "harvest", "minutes": {"active": 60}}, {"step": "harvest", "replace": ["Put them in plastic bags", "Cut off the roots, which may take almost an hour. Put the sprouts in plastic bags"]}]
         },
         {
           "says": "One reader’s sprouts grow very quickly, but their roots tend to turn dark with time. They asked how to prevent that, and how to make stored sprouts last longer. No answer was saved.",
@@ -155,5 +162,5 @@
       ]
     }
   ],
-  "readersSkipped": [1, 3, 5, 19, 20, 21, 22, 27, 29, 30, 31, 32]
+  "readersSkipped": [1, 3, 5, 10, 19, 20, 21, 22, 27, 29, 30, 31, 32]
 }

@@ -108,7 +108,7 @@
       "notes": [
         {
           "title": "What to expect",
-          "text": "A popular and beloved stew from northern Iran, made with the first produce of spring. Earthy, bright-green fava beans, fragrant dill and an assertive amount of garlic are combined with eggs for a comforting meal. There are just enough eggs to give the stew some heft; they shouldn’t overwhelm its vibrant flavors.",
+          "text": "A popular and beloved stew from northern Iran, and an ambassador of early spring produce. Earthy, bright-green fava beans, fragrant dill and an assertive amount of garlic are combined with eggs for a comforting meal. There are just enough eggs to give the stew some heft; they shouldn’t overwhelm the vibrant flavors of this verdant stew.",
           "source": ["intro.1", "intro.2", "intro.5"]
         },
         {
@@ -128,7 +128,7 @@
           ]
         },
         {
-          "says": "Two readers had no dill and used parsley, one of them flat-leaf. Both thought the stew was amazing.",
+          "says": "Two readers had no dill and used parsley, one of them flat-leaf. Both thought the stew was amazing. One of them also added onion, mushrooms and spinach.",
           "tried": [6, 12],
           "change": [
             {"step": "add-beans", "item": "fresh dill", "remove": true},
@@ -168,15 +168,14 @@
           ]
         },
         {
-          "says": "One reader at least doubled the black pepper, used more turmeric, and added a splash of lemon for brightness and some paprika for a slightly more complex flavor.",
+          "says": "After tasting the finished stew, one reader at least doubled the black pepper, put in more turmeric, and added a splash of lemon for brightness and some paprika for a slightly more complex flavor.",
           "tried": [18],
           "change": [
-            {"step": "cook-garlic", "item": "ground turmeric", "set": {"note": "or more"}},
-            {"step": "add-beans", "item": "black pepper", "set": {"qty": "1/2 teaspoon", "note": "or more"}},
-            {"step": "add-beans", "add": {"item": "paprika", "note": "some"}},
-            {"step": "add-beans", "replace": ["Add the beans, dill, salt and pepper", "Add the beans, dill, salt, pepper and paprika"]},
+            {"step": "cook-eggs", "item": "black pepper", "set": {"qty": "1/4 teaspoon", "note": "or more, besides what is already in the stew"}},
+            {"step": "cook-eggs", "add": {"item": "ground turmeric", "note": "more, amount not given"}},
+            {"step": "cook-eggs", "add": {"item": "paprika", "note": "some"}},
             {"step": "cook-eggs", "add": {"item": "lemon juice", "note": "a splash"}},
-            {"step": "cook-eggs", "replace": ["adjust the seasoning, and serve", "adjust the seasoning, add the lemon juice, and serve"]}
+            {"step": "cook-eggs", "replace": ["adjust the seasoning, and serve", "adjust the salt, stir in the extra pepper and turmeric, the paprika and the lemon juice, and serve"]}
           ]
         },
         {
@@ -210,12 +209,14 @@
           ]
         },
         {
-          "says": "One reader mixed a little Better Than Bouillon “No Chicken Base” with the water in place of the salt, and added Aleppo pepper too.",
+          "says": "One reader mixed a little Better Than Bouillon “No Chicken Base” with the water in place of the salt. They added Aleppo pepper and the zest of a lemon while the stew simmered, for depth and brightness.",
           "tried": [27],
           "change": [
             {"step": "add-beans", "item": "kosher salt", "remove": true},
-            {"step": "add-beans", "add": {"item": "Aleppo pepper", "note": "amount not given"}},
-            {"step": "add-beans", "replace": ["Add the beans, dill, salt and pepper", "Add the beans, dill, pepper and Aleppo pepper"]},
+            {"step": "add-beans", "replace": ["Add the beans, dill, salt and pepper", "Add the beans, dill and pepper"]},
+            {"step": "simmer-stew", "add": {"item": "Aleppo pepper", "note": "amount not given"}},
+            {"step": "simmer-stew", "add": {"item": "lemon zest", "note": "of 1 lemon"}},
+            {"step": "simmer-stew", "replace": ["Simmer gently, stirring occasionally,", "Stir in the Aleppo pepper and lemon zest. Simmer gently, stirring occasionally,"]},
             {"step": "simmer-stew", "add": {"item": "Better Than Bouillon", "note": "a little, “No Chicken Base”"}},
             {"step": "simmer-stew", "replace": ["Increase the heat to medium-high and add enough water", "Mix the bouillon with the water. Increase the heat to medium-high and add enough of the water"]}
           ]
@@ -247,7 +248,7 @@
           "said": [22, 30]
         },
         {
-          "says": "If you do use dried favas, one reader pours boiling water over them in a covered container, lets them cool, and peels them by squeezing. They are then ready to cook. Another says that Middle Eastern groceries sell dried favas already peeled.",
+          "says": "If you do use dried favas, one reader says they are a bit of work, but finds them very Zen to prepare. They pour boiling water over them in a covered container, let them cool, and peel them by squeezing. The beans are then ready to cook. Another says that Middle Eastern groceries sell dried favas already peeled.",
           "tried": [24],
           "said": [28]
         },

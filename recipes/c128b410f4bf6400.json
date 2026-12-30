@@ -1,0 +1,226 @@
+{
+  "id": "c128b410f4bf6400",
+  "sourceHash": "8fb95b974ca3",
+  "corrections": ["The ingredient list points to notes about the vanilla and the black cardamom that were not saved. The original page has them."],
+  "recipes": [
+    {
+      "name": "Sholeh Zard (Persian Rice Pudding)",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 90,
+      "equipment": [{"item": "Dutch oven or other large pot with a lid", "qty": "1"}],
+      "steps": [
+        {
+          "id": "boil-rice",
+          "title": "Boil the rice briefly",
+          "instruction": "Bring the water to a hard boil in a Dutch oven or other large pot over high heat. Add the rice and let it boil, stirring regularly, until the grains begin to soften around the edges but are still crunchy in the center, 1 to 2 minutes. Strain the rice, but do not rinse it. Rinse the pot with cold water to cool it down, then return it to the stove.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "4 cups", "item": "water"},
+            {"qty": "1 cup", "item": "arborio rice", "note": "unrinsed"}
+          ],
+          "makes": "half-cooked rice",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "infuse-milk",
+          "title": "Infuse the milk and cream with the spices",
+          "instruction": "Stir the ground saffron into {1 tablespoon} of water. To the rinsed pot, add the milk, cream, sugar, vanilla, cinnamon stick, cardamom, turmeric, saffron water and kosher salt. Bring to a gentle boil over medium heat, stirring occasionally. You may be tempted to turn the heat up to make it boil faster, but resist this urge. The goal is to let the spices slowly infuse the milk and cream, like a tea, for deep flavor.",
+          "ingredients": [
+            {"qty": "2", "item": "saffron threads", "note": "preferably Persian, ground"},
+            {"qty": "1 tablespoon", "item": "water"},
+            {"qty": "3 cups", "item": "whole milk"},
+            {"qty": "1 cup", "item": "heavy cream"},
+            {"qty": "1/2 cup", "item": "granulated sugar"},
+            {"or": [{"qty": "1 tablespoon", "item": "pure vanilla extract"}, {"qty": "1", "item": "vanilla bean"}]},
+            {"qty": "1", "item": "cinnamon stick"},
+            {"qty": "1", "item": "black cardamom pod"},
+            {"qty": "1 tablespoon", "item": "ground turmeric"},
+            {"qty": "1/8 teaspoon", "item": "kosher salt"}
+          ],
+          "asides": [{"kind": "know", "text": "The page has notes about the vanilla and the black cardamom, but they were not saved."}],
+          "makes": "spiced milk",
+          "source": ["line.9", "2.1", "2.2", "2.3", "2.4"]
+        },
+        {
+          "id": "simmer-pudding",
+          "title": "Simmer the rice in the spiced milk for 35 to 45 minutes",
+          "instruction": "Slowly stir the rice into the spiced milk, making sure the grains are all well coated. Cover, turn the heat down to low, and simmer until the mixture has the consistency of a loose pudding, 35 to 45 minutes. Stir it a few times along the way to make sure the grains don’t stick to the bottom. It should be thick enough to coat the back of a spoon, with the rice keeping a slight chew.",
+          "minutes": {"wait": 35},
+          "ingredients": [{"from": "spiced milk"}, {"from": "half-cooked rice"}],
+          "makes": "loose rice pudding",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "add-butter-yolks",
+          "title": "Stir in the butter and egg yolks",
+          "instruction": "Add the cubes of butter a few at a time, stirring to incorporate them fully between each addition. Remove the pot from the heat and let the pudding cool until warm, stirring regularly, about 5 minutes. Stir in the egg yolks, one at a time. The consistency should be velvety.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "loose rice pudding"},
+            {"qty": "3 tablespoons", "item": "unsalted butter", "note": "cold, cut into 1/4-inch cubes"},
+            {"qty": "2 large", "item": "egg yolks"}
+          ],
+          "makes": "sholeh zard",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "serve",
+          "title": "Top the bowls and serve",
+          "instruction": "Divide the sholeh zard among bowls. Over the top of each one, divide the ground cinnamon, then the strawberry powder, then the pistachios, in that order. The strawberry powder should be the thickest layer, covering the entire surface. Crown the bowls with a light sprinkling of flaky salt and serve.",
+          "ingredients": [
+            {"from": "sholeh zard"},
+            {"qty": "1 teaspoon", "item": "ground cinnamon"},
+            {"qty": "1 cup", "item": "freeze-dried strawberries", "note": "finely ground"},
+            {"qty": "1/2 cup", "item": "pistachios", "note": "roasted and salted, coarsely chopped"},
+            {"item": "flaky sea salt", "note": "for sprinkling"}
+          ],
+          "asides": [{"kind": "know", "text": "The page does not say when to take out the cinnamon stick and the cardamom pod."}],
+          "source": ["5.1", "5.2", "5.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This cozy pudding is warm and smoky with black cardamom and saffron, and velvety from the egg yolks and butter, with a savory finish. The arborio rice, in place of the usual basmati, adds a slight chew. The strawberry powder, in place of rosewater, gives similar floral notes with a punch of acid.",
+          "source": ["intro.5", "intro.6"]
+        },
+        {
+          "title": "Where it comes from",
+          "text": "The recipe is from Sara Mardanbigi and Edgar Rico, the owners of Nixta Taqueria in Austin, Texas. It is a take on sholeh zard, a loose, heavily spiced Persian rice pudding that Mardanbigi grew up eating, and it also borrows from the Mexican arroz con leche of Rico’s childhood.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers say this is far from sholeh zard, which is a very specific dish, and some would not call it that. Two describe a traditional one. It has no dairy or eggs, one says, though both list unsalted butter, one as optional, and it has jasmine rice, sugar, saffron and rose water. This one looks soupy beside it, the same reader says. Another points out that the page openly calls this a “take on” sholeh zard, and is sure that both are delicious.",
+          "said": [1, 7, 13, 19, 20]
+        },
+        {
+          "says": "For a vegan version, one reader boils 1 cup of jasmine rice in 4 cups of water until it is so soft that you feel little to no grain. Then come rose water and sugar to taste, saffron until the color is a vibrant yellow, and about a tablespoon of unsalted butter if you like, which another reader notes is a dairy product. They leave out the usual cardamom, and find it perfect. It is finished with almonds, pistachios and cinnamon.",
+          "tried": [1],
+          "said": [23]
+        },
+        {
+          "says": "A Persian reader answers that you can use tapioca, barley or regular basmati that has been soaked, and black or green cardamom. No eggs are needed, they say, because the sugar and starch will set the pudding. They always top theirs with slivered almonds, pistachio dust and a light dusting of cinnamon.",
+          "said": [29]
+        },
+        {
+          "says": "One reader left out the eggs and used coconut milk in place of the cream, and thought it was wonderful.",
+          "tried": [11],
+          "change": [
+            {"step": "infuse-milk", "item": "heavy cream", "set": {"item": "coconut milk"}},
+            {"step": "infuse-milk", "replace": ["add the milk, cream, sugar,", "add the milk, coconut milk, sugar,"]},
+            {"step": "infuse-milk", "replace": ["infuse the milk and cream, like a tea", "infuse the milk and coconut milk, like a tea"]},
+            {"step": "infuse-milk", "replace": ["Infuse the milk and cream with the spices", "Infuse the milk and coconut milk with the spices"]},
+            {"step": "add-butter-yolks", "item": "egg yolks", "remove": true},
+            {"step": "add-butter-yolks", "replace": ["Stir in the butter and egg yolks", "Stir in the butter"]},
+            {"step": "add-butter-yolks", "replace": [" Stir in the egg yolks, one at a time.", ""]}
+          ]
+        },
+        {
+          "says": "One reader, who has made this many times, used coconut milk instead of the milk and cream for a friend who can’t have dairy, and left out the butter because coconut milk has plenty of fat. It was delicious, and tasted less of coconut than they thought it might.",
+          "tried": [6],
+          "change": [
+            {"step": "infuse-milk", "item": "whole milk", "set": {"qty": "4 cups", "item": "coconut milk"}},
+            {"step": "infuse-milk", "item": "heavy cream", "remove": true},
+            {"step": "infuse-milk", "replace": ["add the milk, cream, sugar,", "add the coconut milk, sugar,"]},
+            {"step": "infuse-milk", "replace": ["infuse the milk and cream, like a tea", "infuse the coconut milk, like a tea"]},
+            {"step": "infuse-milk", "replace": ["Infuse the milk and cream with the spices", "Infuse the coconut milk with the spices"]},
+            {"step": "add-butter-yolks", "item": "unsalted butter", "remove": true},
+            {"step": "add-butter-yolks", "replace": ["Stir in the butter and egg yolks", "Stir in the egg yolks"]},
+            {"step": "add-butter-yolks", "replace": ["Add the cubes of butter a few at a time, stirring to incorporate them fully between each addition. Remove", "Remove"]}
+          ]
+        },
+        {
+          "says": "The egg yolks did not seem entirely necessary to one reader, but did make the pudding slightly more velvety.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader says that any turmeric at all, never mind a whole tablespoon, means throwing the whole thing out, and asks whether anyone has tried it with turmeric and found it edible.",
+          "said": [14]
+        },
+        {
+          "says": "One reader could not find black cardamom or strawberry powder and left them out. They infused a trimmed knob of fresh turmeric root along with the cinnamon stick, and used raspberry powder on top, which worked wonderfully. They thought the pudding was great.",
+          "tried": [24],
+          "change": [
+            {"step": "infuse-milk", "item": "black cardamom pod", "remove": true},
+            {"step": "infuse-milk", "replace": ["The page has notes about the vanilla and the black cardamom, but they were not saved.", "The page has a note about the vanilla, but it was not saved."]},
+            {"step": "infuse-milk", "item": "ground turmeric", "remove": true},
+            {"step": "infuse-milk", "add": {"qty": "1 knob", "item": "fresh turmeric", "note": "trimmed"}},
+            {"step": "infuse-milk", "replace": ["cinnamon stick, cardamom, turmeric,", "cinnamon stick, turmeric,"]},
+            {"step": "serve", "item": "freeze-dried strawberries", "set": {"item": "freeze-dried raspberries"}},
+            {"step": "serve", "replace": ["then the strawberry powder, then", "then the raspberry powder, then"]},
+            {"step": "serve", "replace": ["The strawberry powder should be", "The raspberry powder should be"]},
+            {"step": "serve", "replace": ["the cinnamon stick and the cardamom pod.", "the cinnamon stick."]}
+          ]
+        },
+        {
+          "says": "Two readers had no strawberry powder, but did have freeze-dried raspberry powder. It worked well for both.",
+          "tried": [17, 24],
+          "change": [
+            {"step": "serve", "item": "freeze-dried strawberries", "set": {"item": "freeze-dried raspberries"}},
+            {"step": "serve", "replace": ["then the strawberry powder, then", "then the raspberry powder, then"]},
+            {"step": "serve", "replace": ["The strawberry powder should be", "The raspberry powder should be"]}
+          ]
+        },
+        {
+          "says": "One reader would use much less of the strawberry and pistachios. They cut the strawberry by half, and it still overpowered the rice pudding, which is well worth making on its own. It won’t look as pretty, but they suggest letting people spoon on the toppings to their liking.",
+          "tried": [10],
+          "change": [
+            {"step": "serve", "replace": ["Top the bowls and serve", "Serve with the toppings on the side"]},
+            {"step": "serve", "replace": ["Over the top of each one, divide the ground cinnamon, then the strawberry powder, then the pistachios, in that order. The strawberry powder should be the thickest layer, covering the entire surface. Crown the bowls with a light sprinkling of flaky salt and serve.", "Serve, and let people spoon on the ground cinnamon, strawberry powder, pistachios and flaky salt to their liking."]}
+          ]
+        },
+        {
+          "says": "One reader did not think the strawberry powder was great, and will use only cinnamon next time. Another, who grew up with the pudding, says that it needs a dusting of cinnamon, and that strawberry will change its flavor of cardamom, saffron and rose water.",
+          "tried": [27],
+          "said": [8],
+          "change": [
+            {"step": "serve", "item": "freeze-dried strawberries", "remove": true},
+            {"step": "serve", "item": "pistachios", "remove": true},
+            {"step": "serve", "replace": ["Over the top of each one, divide the ground cinnamon, then the strawberry powder, then the pistachios, in that order. The strawberry powder should be the thickest layer, covering the entire surface.", "Divide the ground cinnamon over the top of each one."]}
+          ]
+        },
+        {
+          "says": "Black cardamom is very different from green, one reader says when asked about a substitute. They quote Alton Brown, who compares it to a menthol cigarette put out in a cup of dark, sweet coffee, with a drop of pine resin and some dirt, “only in a good way”. They think green would likely be good, just different. Another says to use ordinary cardamom and not black, and that even ground is delicious.",
+          "said": [21, 27]
+        },
+        {
+          "says": "One reader says that it does not matter how many cups of water you cook the rice in, and that there is no reason to use one pot for both steps, which makes it all take longer. Cook the rice in any other pot, and start the milk in the Dutch oven meanwhile.",
+          "said": [27],
+          "change": [
+            {"step": "boil-rice", "replace": ["in a Dutch oven or other large pot over high heat", "in any pot over high heat"]},
+            {"step": "boil-rice", "replace": [" Rinse the pot with cold water to cool it down, then return it to the stove.", ""]},
+            {"step": "infuse-milk", "replace": ["To the rinsed pot, add", "While the rice cooks, start the milk in a Dutch oven or other large pot. Add"]},
+            {"recipe": {"equipment": [{"item": "Dutch oven or other large pot with a lid", "qty": "1"}, {"item": "pot", "qty": "1", "note": "for the rice"}]}}
+          ]
+        },
+        {"says": "Use more milk, more cream and more sugar, says one reader who found it quite delicious.", "said": [27]},
+        {
+          "says": "One reader could not tell whether to serve the pudding slightly warm, or refrigerated and cold. Another found it much tastier after refrigeration, and says that rice pudding ought to be eaten cold.",
+          "tried": [9, 27],
+          "change": [{"step": "serve", "replace": ["Divide the sholeh zard among bowls.", "Refrigerate the sholeh zard until cold, then divide it among bowls."]}]
+        },
+        {
+          "says": "One reader points out that the recipe does not say when to take out the cinnamon stick and cardamom pod, before the rice goes in or only before serving. If the pod does not open and release its seeds, they guess it could be either.",
+          "said": [25]
+        },
+        {
+          "says": "One reader divides it into 8 servings. It is rich and flavorful, and an eighth is plenty satisfying.",
+          "tried": [6],
+          "change": [{"recipe": {"yield": "Serves 8"}}]
+        },
+        {
+          "says": "It was perfect to make for guests, one reader says. The rice cooked while they ate dinner, and by the time the pudding was cooled and assembled, everyone was ready for dessert. The ingredients were a bit of an investment, but now there are enough to make it a few more times.",
+          "tried": [3]
+        },
+        {"says": "One reader served it in a tall, slender glass, in layers of rice pudding, raspberry powder and chopped pistachios. It looked lovely.", "tried": [24]},
+        {
+          "says": "Two readers have eaten this at the restaurant. One calls it the best rice pudding they have ever had. The other finds some flavors reminiscent of kheer, though it is very much its own thing.",
+          "said": [16, 28]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [2, 4, 5, 12, 15, 18, 22, 26]
+}

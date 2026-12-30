@@ -110,6 +110,7 @@ const digits = (s: string) => s
   .replace(/\bthree[- ]quarters of an? /gi, '3/4 ')
   .replace(/\b(?:the|an) (?:remaining|extra|additional|other) (?=(?:teaspoon|tablespoon|cup)\b)/gi, '1 ')
   .replace(/⁄/g, '/')
+  .replace(/\b(?:an? |the (?:remaining|other) )?(teaspoon|tablespoon|cup) and a (half|quarter|third)\b/gi, (_, u, f) => `1 ${({ half: '1/2', quarter: '1/4', third: '1/3' } as Record<string, string>)[f.toLowerCase()]} ${u}s`)
   .replace(/^([\d½¼¾][\d/ ½¼¾]*) C (?=[A-Z])/, '$1 cups ')
   .replace(/([\d½¼¾⅓⅔]) ?T\b/g, '$1 tablespoons').replace(/(\d) ?gr\b/g, '$1 g')
   .replace(/\ban hour and (?:a )?half\b/gi, '1 1/2 hours')
@@ -439,8 +440,9 @@ function check(overlay: Overlay, id: string): Result {
   for (const b of overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i)))) {
     // "French or helda beans" names French beans.
     const plainWord = (w: string) => w.replace(/[^a-z']/g, '.');
+    const spaced = everything.replace(/([a-z])-(?=[a-z])/g, '$1 ');
     const apart = (n: string) => { const w = n.split(' ').map(plainWord); return w.length > 1 && new RegExp(`\\b${w.slice(0, -1).join(' ')}(?: [a-z-]+)?(?: (?:or|and)|,[^.]{0,60}? (?:or|and)) [a-z -]{0,25}${w.at(-1)}|${w.at(-1)}(?:e?s)? \\((?:optionally )?${w.slice(0, -1).join(' ')}\\b`).test(everything); };
-    if (!names(b.item).some(n => everything.includes(n) || apart(n) || (/ green$/.test(n) && everything.includes(n.replace(/ green$/, '')))) && !(overlay.corrections ?? []).some(c => c.includes(b.item))) errors.push(`the source never names ${b.item}`);
+    if (!names(b.item).some(n => everything.includes(n) || spaced.includes(n.replace(/-/g, ' ')) || apart(n) || (/ green$/.test(n) && everything.includes(n.replace(/ green$/, '')))) && !(overlay.corrections ?? []).some(c => c.includes(b.item))) errors.push(`the source never names ${b.item}`);
   }
   if (scraped.length === overlay.recipes.length) {
     scraped.forEach((s, n) => {
@@ -474,7 +476,7 @@ function check(overlay: Overlay, id: string): Result {
   const totals = overlay.recipes.flatMap(shoppingList).flatMap(eachBought);
   const units = (o: unknown) => new Set(strings(o).flatMap(measured).map(m => m.n));
   // Fan and gas settings can be left out of our wording; the original keeps them. So can a second amount after a slash.
-  const stepText = (t: string) => t.replace(/\d+ ?[°º]?C fan\b|\bfan ?\d+ ?[°º]?C?/gi, '').replace(/\bgas(?: mark)? \d/gi, '').replace(/([a-z])\/\d[\d\s/.½¼¾⅓⅔]*(?:grams?|g|ml|milliliters?|ounces?)\b/gi, '$1');
+  const stepText = (t: string) => t.replace(/(\d ?[°º]?C) ?\(\d+ ?[°º]?C\)/g, '$1').replace(/\d+ ?[°º]?C fan\b|\bfan ?\d+ ?[°º]?C?/gi, '').replace(/\bgas(?: mark)? \d/gi, '').replace(/([a-z])\/\d[\d\s/.½¼¾⅓⅔]*(?:grams?|g|ml|milliliters?|ounces?)\b/gi, '$1');
   const known = units([...[...sourceSentences(id, scraped)].filter(([n]) => n.startsWith('intro.')).map(([, t]) => t), scraped, live?.recipes, live?.text, overlay.corrections, readableText(loadScraped(id)?.main_html_content ?? '')]);
   const foodOf = (i: (typeof all)[number]) => ('item' in i ? findFood(i.item) ?? i.item : i.from);
   for (const i of all) {

@@ -105,7 +105,7 @@
       ],
       "readers": [
         {
-          "says": "Several readers found the soup bland. One, who made it exactly as written, did not taste the miso, the ginger or the vinegar. Another says it was bland despite the miso and ginger. For a third it was just OK, and needed salt even with the miso and soy sauce. They squeezed in half a lemon, and it was still “meh.”",
+          "says": "Several readers found the soup bland, or nothing special. One, who made it exactly as written, did not taste the miso, the ginger or the vinegar. Another says it was bland despite the miso and ginger. For a third it was just OK, and needed salt even with the miso and soy sauce. They squeezed in half a lemon, and it was still “meh.”",
           "tried": [9, 12, 14, 21]
         },
         {
@@ -186,7 +186,7 @@
           ]
         },
         {
-          "says": "The 3/4 cup of barley made the soup more like a stew for one reader, who will use 1/2 cup next time. Another would also use less barley in relation to the broth. A third disagrees, and would use a full cup of grain next time, for a more substantial meal.",
+          "says": "The 3/4 cup of barley made the soup more like a stew for one reader, who will use 1/2 cup next time. Another liked the soup, but would also use less barley in relation to the broth, and make half a batch. A third disagrees, and would use a full cup of grain next time, for a more substantial meal.",
           "tried": [11, 20],
           "against": [9],
           "change": [{"step": "simmer-barley", "item": "pearled barley", "set": {"qty": "1/2 cup"}}]
@@ -218,7 +218,7 @@
           "change": [
             {"step": "cook-vegetables", "add": {"qty": "about 3/4 pound", "item": "fresh shiitake mushrooms", "note": "coarsely chopped"}},
             {"step": "cook-vegetables", "add": {"item": "olive oil", "note": "a tiny bit, for the mushrooms"}},
-            {"step": "cook-vegetables", "replace": ["Add the asparagus and the peas or beans to the pot.", "In a separate pan, quickly sauté the shiitakes in the olive oil. Add the asparagus, the peas or beans and the shiitakes to the pot."]},
+            {"step": "cook-vegetables", "replace": ["Add the asparagus and the peas or beans to the pot.", "In a separate pan, quickly sauté the shiitakes in the olive oil. Add them to the pot, along with the asparagus and the peas or beans."]},
             {"recipe": {"equipment": [{"item": "large pot or Dutch oven", "qty": "1"}, {"item": "skillet", "note": "for the mushrooms"}]}}
           ]
         },
@@ -235,9 +235,9 @@
           "tried": [24]
         },
         {
-          "says": "One reader stirred chopped, cooked kale into their own bowl.",
+          "says": "One reader added chopped, cooked kale to their own bowl, to get their greens as well.",
           "tried": [17],
-          "change": [{"step": "season-soup", "add": {"item": "kale", "note": "chopped and cooked, for the bowls; amount not given"}}]
+          "change": [{"step": "season-soup", "add": {"item": "kale", "note": "chopped and cooked, for the bowls; amount not given"}}, {"step": "season-soup", "replace": ["adjust with more soy sauce.", "adjust with more soy sauce. Add the kale to the bowls."]}]
         },
         {
           "says": "Two readers topped the soup with scallions. Another may add some next time for crunch, along with silken tofu.",

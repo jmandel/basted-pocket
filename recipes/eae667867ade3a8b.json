@@ -1,0 +1,306 @@
+{
+  "id": "eae667867ade3a8b",
+  "sourceHash": "94b512e63121",
+  "recipes": [
+    {
+      "name": "Spicy Shrimp and Chickpea Salad",
+      "yield": "Serves 3 to 4",
+      "totalMinutes": 15,
+      "equipment": [{"item": "12-inch skillet", "qty": "1"}],
+      "buy": [
+        {"qty": "1 medium", "item": "lemon", "note": "zested and juiced", "gives": ["lemon zest", "lemon juice"]},
+        {"qty": "1", "item": "lime", "note": "zested and halved", "gives": ["lime zest", "lime juice"]}
+      ],
+      "steps": [
+        {
+          "id": "make-dressing",
+          "title": "Whisk the dressing",
+          "instruction": "In a large serving bowl, combine the lemon zest, lemon juice, lime zest and mustard. Whisk in the oil until smooth. Season with salt and pepper.",
+          "ingredients": [
+            {"item": "lemon zest", "note": "all of it"},
+            {"item": "lemon juice", "note": "all of it"},
+            {"item": "lime zest", "note": "all of it"},
+            {"qty": "1 teaspoon", "item": "Dijon mustard"},
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "makes": "citrus dressing",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "toss-salad",
+          "title": "Toss the chickpeas with the dressing",
+          "instruction": "Set some of the parsley aside for garnish. Add the rest to the dressing with the chickpeas, onion and chile, and toss to coat. Season with salt and pepper, then set aside to marinate while you cook the shrimp.",
+          "ingredients": [
+            {"from": "citrus dressing"},
+            {"qty": "2 (15-ounce) cans", "item": "canned chickpeas", "note": "drained and rinsed"},
+            {"qty": "1/2 small", "also": "about 1/4 cup", "item": "red onion", "note": "diced"},
+            {"or": [{"qty": "1", "item": "Fresno chile"}, {"qty": "1", "item": "jalapeño"}], "note": "cut into thin coins, or seeded and diced"},
+            {"qty": "1 cup", "item": "fresh parsley", "note": "packed leaves and tender stems, roughly chopped"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "asides": [{"kind": "know", "text": "Fresno chile adds a little heat. If you are sensitive to spice, remove the membranes and seeds before adding the chile."}],
+          "makes": ["chickpea salad", "reserved parsley"],
+          "source": ["1.3", "1.4", "intro.2", "intro.3"]
+        },
+        {
+          "id": "cook-shrimp",
+          "title": "Cook the garlic and shrimp",
+          "instruction": "Heat the remaining {2 tablespoons} of oil in a 12-inch skillet over medium-high heat until shimmering. Add the garlic and red-pepper flakes and cook, stirring constantly, until fragrant, about 30 seconds. If the garlic seems to be burning, pull the pan off the heat briefly. Add the shrimp, season with salt and pepper, and stir to coat them with the garlic and oil. Cook until they are pink all over with a golden crust in parts, about 4 to 6 minutes total, stirring and flipping them halfway through. Turn off the heat. Squeeze the lime juice over the shrimp in the pan and stir to combine, scraping up anything on the bottom of the pan to coat the shrimp.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "2 large cloves", "item": "garlic", "note": "grated or minced"},
+            {"qty": "1/2 teaspoon", "item": "red-pepper flakes"},
+            {"qty": "1 pound", "item": "shrimp", "note": "peeled and deveined, patted dry"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"},
+            {"item": "lime juice", "note": "squeezed from the zested lime"}
+          ],
+          "makes": "garlicky shrimp",
+          "source": ["2.1", "2.2", "3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "serve",
+          "title": "Top the salad with the shrimp",
+          "instruction": "Put the shrimp on top of the salad, garnish with the reserved parsley, and serve warm, with a hunk of crusty bread.",
+          "ingredients": [
+            {"from": "chickpea salad"},
+            {"from": "garlicky shrimp"},
+            {"from": "reserved parsley"},
+            {"item": "crusty bread", "note": "for serving"}
+          ],
+          "source": ["4.1", "4.2", "intro.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is a warm salad of garlicky shrimp and herby chickpeas in a creamy citrus dressing. It takes very little effort.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Make it your own",
+          "text": "Add arugula, or swap the parsley for cilantro or the shrimp for scallops.",
+          "source": ["intro.4"]
+        },
+        {
+          "title": "Leftovers",
+          "text": "Enjoy leftovers straight from the fridge the next day, with a squeeze of lime or lemon juice.",
+          "source": ["intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Many readers used cilantro instead of parsley. One says it matched nicely with the lime, and several liked the dish that way or simply prefer cilantro. Two others plan to try it next time.",
+          "tried": [3, 4, 10, 12, 14, 17, 20, 26, 27],
+          "said": [7, 15],
+          "change": [
+            {"step": "toss-salad", "item": "fresh parsley", "set": {"item": "cilantro"}},
+            {"step": "toss-salad", "replace": ["some of the parsley", "some of the cilantro"]},
+            {"step": "toss-salad", "makes": ["chickpea salad", "reserved cilantro"]},
+            {"step": "serve", "item": "reserved parsley", "remove": true},
+            {"step": "serve", "add": {"from": "reserved cilantro"}},
+            {"step": "serve", "replace": ["the reserved parsley", "the reserved cilantro"]}
+          ]
+        },
+        {
+          "says": "Readers also mixed the herbs. Two used cilantro and parsley together with some mint, one an assortment from the garden, and one added a bit of dill.",
+          "tried": [11, 16, 23, 25]
+        },
+        {
+          "says": "Two cans were too many chickpeas for two readers, who used one. Another also used only one can.",
+          "tried": [5, 6, 20],
+          "change": [{"step": "toss-salad", "item": "canned chickpeas", "set": {"qty": "1 (15-ounce) can"}}]
+        },
+        {
+          "says": "Give the chickpeas longer in the dressing, several readers say. One marinated them for about an hour, and it was fantastic. Others say to allow plenty of time, to let them absorb more of the dressing, or to make the salad in advance so that the flavors blend.",
+          "tried": [3],
+          "said": [16, 22, 27],
+          "change": [
+            {"step": "toss-salad", "replace": ["Toss the chickpeas with the dressing", "Toss the chickpeas with the dressing and marinate for 1 hour"]},
+            {"step": "toss-salad", "replace": ["then set aside to marinate while you cook the shrimp.", "then set aside to marinate for about an hour."]},
+            {"step": "toss-salad", "minutes": {"wait": 60}}
+          ]
+        },
+        {
+          "says": "One reader took the advice of others and roasted the chickpeas first, with a little oil and salt, at 425°F for 20 minutes. They sat with the dressing while rice cooked. The reader calls it immediately addicting.",
+          "tried": [1],
+          "change": [
+            {
+              "step": "start",
+              "addStep": {
+                "id": "roast-chickpeas",
+                "title": "Roast the chickpeas for 20 minutes",
+                "instruction": "Heat the oven to 425°F. Toss the chickpeas with a little oil and salt, and roast them for 20 minutes.",
+                "minutes": {"wait": 20},
+                "ingredients": [
+                  {"qty": "2 (15-ounce) cans", "item": "canned chickpeas", "note": "drained and rinsed"},
+                  {"item": "olive oil", "note": "a little"},
+                  {"item": "kosher salt", "note": "to taste"}
+                ],
+                "makes": "roasted chickpeas"
+              }
+            },
+            {"step": "toss-salad", "item": "canned chickpeas", "remove": true},
+            {"step": "toss-salad", "add": {"from": "roasted chickpeas"}},
+            {"step": "toss-salad", "replace": ["with the chickpeas, onion", "with the roasted chickpeas, onion"]}
+          ]
+        },
+        {
+          "says": "One reader recommends roasting the chickpeas with a light toss of salt, pepper and smoked paprika before they go in the bowl, for a light, smoky char.",
+          "said": [2]
+        },
+        {
+          "says": "One reader’s canned chickpeas seemed hard, so they cooked them for an extra 5 minutes.",
+          "tried": [22]
+        },
+        {
+          "says": "Two readers did not use canned chickpeas. One soaked dried ones overnight, then cooked them in water and drained them. The other used fresh chickpeas, and a 2-year-old ate them with a spoon out of the bowl they were marinating in.",
+          "tried": [3, 11]
+        },
+        {
+          "says": "One reader was out of chickpeas and used spicy black beans, along with cilantro and halved cherry tomatoes. The results were delicious.",
+          "tried": [12],
+          "change": [
+            {"step": "toss-salad", "item": "canned chickpeas", "set": {"item": "black beans", "note": "spicy", "unclear": true}},
+            {"step": "toss-salad", "replace": ["Toss the chickpeas with the dressing", "Toss the beans with the dressing"]},
+            {"step": "toss-salad", "replace": ["with the chickpeas, onion", "with the beans, onion"]},
+            {"step": "toss-salad", "makes": ["black bean salad", "reserved parsley"]},
+            {"step": "serve", "item": "chickpea salad", "remove": true},
+            {"step": "serve", "add": {"from": "black bean salad"}}
+          ]
+        },
+        {
+          "says": "It takes longer than 15 minutes for two readers. One says that you would need a sous chef to make it in 15, but that taking twice as long gives the salad time to marinate in the excellent dressing.",
+          "tried": [13, 21]
+        },
+        {
+          "says": "Really try to pat the shrimp dry, one reader says. They release liquid, and otherwise more of the flavoring ends up in the salad and not on the shrimp.",
+          "tried": [15]
+        },
+        {"says": "One reader had to cook the shrimp for a bit less time than the recipe recommends, so adjust that as needed.", "tried": [10]},
+        {
+          "says": "The lime juice over the cooked shrimp is essential, one reader says. Another says it adds just the right acidity to balance the chickpeas.",
+          "tried": [5, 15]
+        },
+        {
+          "says": "One reader added a splash of leftover white wine to the pan with the shrimp, instead of the lime, and loved the dish.",
+          "tried": [26],
+          "change": [
+            {"step": "cook-shrimp", "item": "lime juice", "remove": true},
+            {"step": "cook-shrimp", "add": {"item": "white wine", "note": "a splash"}},
+            {"step": "cook-shrimp", "replace": ["Squeeze the lime juice over the shrimp in the pan", "Add the white wine to the shrimp in the pan"]}
+          ]
+        },
+        {
+          "says": "Do not underestimate the zing of the lemon zest, one reader says. Use the zest of two lemons if you have them.",
+          "said": [20],
+          "change": [
+            {"step": "make-dressing", "item": "lemon zest", "set": {"note": "from both lemons"}},
+            {"step": "make-dressing", "item": "lemon juice", "set": {"note": "from one lemon"}},
+            {"recipe": {"buy": [
+              {"qty": "2 medium", "item": "lemon", "note": "both zested, {1} juiced", "gives": ["lemon zest", "lemon juice"]},
+              {"qty": "1", "item": "lime", "note": "zested and halved", "gives": ["lime zest", "lime juice"]}
+            ]}}
+          ]
+        },
+        {"says": "One reader added more chopped garlic, and it was delicious.", "tried": [15]},
+        {"says": "One reader cut the oil by a third, as they always do, and did not notice any lack.", "tried": [21]},
+        {
+          "says": "One reader found it missing a lot that it needed, with too many chickpeas and too much parsley. They used one can of chickpeas and left out the jalapeño, and added arugula, a red bell pepper, leftover corn cut off the cob, and cooked diced kohlrabi. With nice French bread, it was a meal.",
+          "tried": [6]
+        },
+        {"says": "Seeded and minced, the jalapeño was plenty of spice for one reader. They also added a bit of finishing salt.", "tried": [5]},
+        {
+          "says": "Two readers left out the fresh chile. One, whose family does not like spicy food, used a few shakes of red pepper flakes in its place, and for the other the red pepper flakes gave enough spice.",
+          "tried": [6, 9],
+          "change": [
+            {"step": "toss-salad", "item": "Fresno chile", "remove": true},
+            {"step": "toss-salad", "replace": ["with the chickpeas, onion and chile,", "with the chickpeas and onion,"]},
+            {"step": "toss-salad", "replace": ["Fresno chile adds a little heat. If you are sensitive to spice, remove the membranes and seeds before adding the chile.", ""]}
+          ]
+        },
+        {
+          "says": "One reader used half a can of diced Ortega chiles instead of the jalapeño, for less heat. Another used pickled jalapeño.",
+          "tried": [10, 20]
+        },
+        {"says": "One reader had no jalapeño, and added a bit of cumin.", "tried": [26]},
+        {"says": "One reader used more red-pepper flakes than the recipe calls for.", "tried": [11]},
+        {"says": "White onion worked for one reader in place of red, and another used it because it was all they had. Another used scallions.", "tried": [1, 16, 26]},
+        {
+          "says": "One reader stirred in about 2 cups of baby arugula just before serving.",
+          "tried": [5],
+          "change": [
+            {"step": "serve", "add": {"qty": "2 cups", "item": "arugula", "note": "baby"}},
+            {"step": "serve", "replace": ["Put the shrimp on top", "Stir the arugula into the salad. Put the shrimp on top"]}
+          ]
+        },
+        {"says": "One reader served the salad over a bed of arugula, and another plans to. Another served it on mixed greens from a local farmer, and one on a bed of asparagus.", "tried": [4, 23, 27], "said": [13]},
+        {
+          "says": "One reader added two big handfuls of spinach to the shrimp while they cooked. It added to the flavors, and looked nice too.",
+          "tried": [21],
+          "change": [
+            {"step": "cook-shrimp", "add": {"qty": "2 handfuls", "item": "fresh spinach", "note": "big ones"}},
+            {"step": "cook-shrimp", "replace": ["halfway through. Turn off", "halfway through. Add the spinach while they cook. Turn off"]}
+          ]
+        },
+        {
+          "says": "One reader added about 1/4 cup of chopped red bell pepper. Another added a whole one.",
+          "tried": [5, 6],
+          "change": [
+            {"step": "toss-salad", "add": {"qty": "1/4 cup", "item": "red bell pepper", "note": "chopped"}},
+            {"step": "toss-salad", "replace": ["onion and chile,", "onion, chile and bell pepper,"]}
+          ]
+        },
+        {
+          "says": "One reader cut fresh corn off the cob and cooked it in the pan after the shrimp were finished. It rounded out the dish quite well.",
+          "tried": [16]
+        },
+        {
+          "says": "Other additions readers liked were halved cherry tomatoes, sliced Persian cucumber, feta cubes on top, and diced avocado with feta just before serving.",
+          "tried": [11, 12, 22, 23]
+        },
+        {
+          "says": "One reader served it hot over shallot-infused jasmine rice. When the shrimp were done, they put the whole salad and its dressing in the skillet and heated it through, for “a great, complex, flavorful meal-in-a-bowl”. They could see it working with a light creole sauce, too.",
+          "tried": [20],
+          "change": [
+            {"step": "serve", "replace": ["Top the salad with the shrimp", "Heat the salad with the shrimp"]},
+            {"step": "serve", "replace": ["Put the shrimp on top of the salad, garnish with the reserved parsley, and serve warm, with a hunk of crusty bread.", "Put the whole salad in the skillet with the shrimp and heat it through. Garnish with the reserved parsley, and serve hot over the rice."]},
+            {"step": "serve", "item": "crusty bread", "remove": true},
+            {"step": "serve", "add": {"item": "jasmine rice", "note": "cooked, shallot-infused, for serving"}}
+          ]
+        },
+        {
+          "says": "One reader swapped in 6 ounces of crumbled feta for the shrimp, and it was delicious. They will probably use even more next time.",
+          "tried": [8],
+          "change": [
+            {"step": "cook-shrimp", "removeStep": true},
+            {"step": "toss-salad", "replace": ["then set aside to marinate while you cook the shrimp.", "then set aside."]},
+            {"step": "serve", "item": "garlicky shrimp", "remove": true},
+            {"step": "serve", "add": {"qty": "6 ounces", "item": "feta", "note": "crumbled"}},
+            {"step": "serve", "replace": ["Top the salad with the shrimp", "Top the salad with the feta"]},
+            {"step": "serve", "replace": ["Put the shrimp on top of the salad, garnish with the reserved parsley, and serve warm,", "Put the feta on top of the salad, garnish with the reserved parsley, and serve,"]}
+          ]
+        },
+        {
+          "says": "Readers topped the salad with leftover broiled salmon, or used ground chicken in place of the shrimp because they had it on hand. One thinks almost any mild protein would go well with the chickpeas.",
+          "tried": [11, 25]
+        },
+        {"says": "One reader loved vegan shrimp in quesadillas, and is planning to use the same kind here, from Sophie’s Kitchen.", "said": [24]},
+        {
+          "says": "The chickpea salad is great on its own, several readers say. One says that is especially so if you toss in some greens, and one thinks it should be listed as a recipe of its own.",
+          "tried": [10, 19, 27]
+        },
+        {"says": "One reader thinks the shrimp would be great with other sides.", "said": [7]},
+        {
+          "says": "One reader says it serves 2, made with one can of chickpeas. Another made the whole recipe and had one serving of salad left, so it would easily have served 3.",
+          "tried": [5, 7]
+        },
+        {"says": "Be mindful of where you buy your shrimp, one reader says. They name Whole Foods as one of the stores that source carefully and responsibly.", "said": [18]}
+      ]
+    }
+  ]
+}

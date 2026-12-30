@@ -148,7 +148,7 @@
           ]
         },
         {
-          "says": "Several more readers used wine for part of the broth, most of them with less liquid in all: 1 cup of wine and 1 cup of broth; 1 cup of dry vermouth and 1 1/4 cups of stock, cooked down about 10 minutes longer; and 1 cup of wine and 1/2 cup of stock. One used 1 cup of white wine and no stock at all, and says you will have to use some more salt. One says to add 1/2 cup of wine and halve the broth, and one finds that white wine adds complexity.",
+          "says": "Several more readers used wine in place of some or all of the broth, with less liquid overall: 1 cup of white wine and 1 cup of broth; 1 cup of dry vermouth and 1 1/4 cups of stock, cooked down about 10 minutes longer; and 1 cup of wine and 1/2 cup of stock. One used 1 cup of white wine and no stock at all, and says you will have to use some more salt. One says to add 1/2 cup of wine and halve the broth, and one finds that white wine adds complexity.",
           "tried": [2, 9, 15, 16, 26, 30],
           "change": [
             {"step": "simmer-sauce", "item": "chicken stock", "set": {"qty": "1 cup"}},
@@ -181,7 +181,7 @@
           ]
         },
         {
-          "says": "One reader suggests adding a packet or two of unflavored gelatin to the broth, and maybe using less broth overall, if you find the sauce too liquid. They think the gelatin in veal is probably why the sauce worked well for the reader who used it.",
+          "says": "One reader suggests adding a packet or two of unflavored gelatin to the broth, and maybe using less broth overall, as an easy fix if you find the sauce too liquid. They think the gelatin in veal is probably why the sauce worked well for the reader who used it.",
           "said": [10],
           "change": [
             {"step": "simmer-sauce", "add": {"qty": "1 to 2 packets", "item": "gelatin", "note": "unflavored"}},
@@ -189,7 +189,7 @@
           ]
         },
         {
-          "says": "One reader says to drain the fat off the meat, or to skip the olive oil and cook the vegetables in the fat from the lamb. They also left out the butter, halved the cream and the broth, and added 1/2 cup of wine. Unless your meat is super lean, they say, the extra oil and butter are totally unnecessary.",
+          "says": "One reader says to drain the fat off the meat, or to skip the olive oil and cook the vegetables in the fat from the lamb. They also skip the butter, halve the cream and the broth, and add 1/2 cup of wine. The recipe needed all this, they say, to reach the table in 45 minutes. Unless your meat is super lean, they say, the extra oil and butter are totally unnecessary.",
           "tried": [2],
           "change": [
             {"step": "cook-meat", "replace": ["until it is no longer pink, about 3 minutes.", "until it is no longer pink, about 3 minutes. Drain off the fat."]},
@@ -267,7 +267,7 @@
           "tried": [1, 14, 22]
         },
         {
-          "says": "One reader used vegan ground meat, Impossible, and it turned out fantastic. They also used oat milk in place of the cream, and 2 cups of chicken broth.",
+          "says": "One reader used vegan ground meat, Impossible, and it turned out fantastic. They also used oat milk in place of the cream, 2 cups of chicken broth, and a massive sprig of rosemary.",
           "tried": [20],
           "change": [
             {"step": "cook-meat", "item": "ground lamb", "remove": true},
@@ -287,7 +287,7 @@
           "tried": [25]
         },
         {
-          "says": "Readers used half-and-half in place of the heavy cream, and liked the dish. One let it cook a few minutes longer.",
+          "says": "Readers used half-and-half in place of the heavy cream, and three of them say how much they liked the dish. One let it cook a few minutes longer.",
           "tried": [11, 19, 26, 30],
           "change": [
             {"step": "simmer-sauce", "item": "heavy cream", "set": {"item": "half-and-half"}},
@@ -296,7 +296,7 @@
           ]
         },
         {
-          "says": "One reader used 1/3 to 1/2 cup of milk where the recipe has cream. They also used only half a pound of lamb, and 2 cups of water with 3 teaspoons of Better Than Bouillon for the broth. They added sliced mushrooms once the lamb was cooked, and kept seasoning with salt and pepper throughout.",
+          "says": "One reader, making it for the second time, used maybe 1/3 or 1/2 cup of milk where the recipe has cream. They also used only half a pound of lamb, and 2 cups of water with 3 teaspoons of Better Than Bouillon for the broth. They added sliced mushrooms once the lamb was cooked, and kept seasoning with salt and pepper throughout.",
           "tried": [6],
           "change": [
             {"step": "cook-meat", "item": "ground lamb", "remove": true},
@@ -307,6 +307,8 @@
             {"step": "simmer-sauce", "item": "chicken stock", "remove": true},
             {"step": "simmer-sauce", "add": {"qty": "2 cups", "item": "water"}},
             {"step": "simmer-sauce", "add": {"qty": "3 teaspoons", "item": "Better Than Bouillon"}},
+            {"step": "simmer-sauce", "add": {"item": "kosher salt", "note": "to taste"}},
+            {"step": "simmer-sauce", "add": {"item": "black pepper", "note": "to taste"}},
             {"step": "simmer-sauce", "replace": ["Stir in the broth, cream and rosemary", "Season again with salt and pepper, and keep seasoning as you go. Stir in the water, bouillon, milk and rosemary"]},
             {"step": "simmer-sauce", "replace": [" The cream helps to tenderize the meat, and gives the sauce body.", ""]}
           ]

@@ -4,6 +4,13 @@
   "corrections": [
     "The ingredient list points to a tip about the pork that was not saved. The original page has it."
   ],
+  "misfits": [
+    {
+      "source": "Taste and add up to 1 1/2 teaspoons of fish sauce or 1 1/2 teaspoons sugar, or both, as needed",
+      "problem": "The site cannot read “up to 1 1/2 teaspoons” as an amount, so the shopping list counts the most anyone would add as if it were needed.",
+      "did": "Gave each 1 1/2 teaspoons with the note “more, at most, only as needed”, and kept “up to” in the instruction."
+    }
+  ],
   "recipes": [
     {
       "name": "Thit Heo Kho Trung (Pork and Eggs in Caramel Sauce)",
@@ -31,7 +38,7 @@
           "minutes": {"active": 6},
           "ingredients": [
             {"qty": "1/4 cup", "item": "granulated sugar"},
-            {"qty": "1/8 teaspoon", "item": "unseasoned rice vinegar"},
+            {"or": [{"qty": "1/8 teaspoon", "item": "unseasoned rice vinegar"}, {"qty": "1/8 teaspoon", "item": "distilled white vinegar"}]},
             {"qty": "1 tablespoon", "item": "water", "note": "to start the caramel"},
             {"qty": "3 tablespoons", "item": "water", "note": "to dissolve the finished caramel"}
           ],
@@ -112,13 +119,13 @@
           "id": "serve",
           "part": "To serve",
           "title": "Season and serve",
-          "instruction": "Taste, and add the extra fish sauce or sugar, or both, a little at a time and only as needed for a pleasant savory-sweet finish. Transfer to a shallow bowl, and invite diners to halve the eggs themselves. If you would like spicy heat, gently smash the chiles in individual dipping sauce dishes with some sauce from the pot. Dip the pork and egg in it, or drizzle it into the bowls.",
+          "instruction": "Taste, and add up to {1 1/2 teaspoons} of fish sauce or {1 1/2 teaspoons} of sugar, or both, as needed for a pleasant savory-sweet finish. Transfer to a shallow bowl, and invite diners to halve the eggs themselves. If you would like spicy heat, gently smash the chiles in individual dipping sauce dishes with some sauce from the pot. Dip the pork and egg in it, or drizzle it into the bowls.",
           "ingredients": [
             {"from": "pork and eggs in sauce"},
-            {"qty": "up to 1 1/2 teaspoons", "item": "fish sauce", "note": "more, as needed"},
-            {"qty": "up to 1 1/2 teaspoons", "item": "granulated sugar", "note": "more, as needed"},
+            {"qty": "1 1/2 teaspoons", "item": "fish sauce", "note": "more, at most, only as needed"},
+            {"qty": "1 1/2 teaspoons", "item": "granulated sugar", "note": "more, at most, only as needed"},
             {"or": [
-              {"qty": "2", "item": "fresh Thai chiles", "note": "thinly sliced"},
+              {"qty": "2", "item": "Thai chiles", "note": "fresh, thinly sliced"},
               {"qty": "1", "item": "serrano chile", "note": "thinly sliced"}
             ], "optional": true}
           ],
@@ -144,7 +151,7 @@
       ],
       "readers": [
         {
-          "says": "The caramel did not darken for two readers. One tried twice and never saw a tea color or burgundy. The other’s was too thin and pale. They would turn the heat up quite a bit, let it boil until it is very dark, and only then thin it with small bits of water.",
+          "says": "The caramel did not darken for two readers. One tried twice and never saw a tea color or burgundy. The other found the flavors delicious, but their caramel was too thin and pale. They would turn the heat up quite a bit, let it boil until it is very dark, and only then thin it with small bits of water.",
           "tried": [2, 6, 7]
         },
         {
@@ -181,7 +188,7 @@
           "said": [25]
         },
         {
-          "says": "One reader found the dish too sweet, even though they had already reduced the sugar. They think they would “use 3/4 in the caramel”, or put less of the caramel in the sauce.",
+          "says": "One reader found the dish very tasty but too sweet, even though they had already reduced the sugar. They think they would “use 3/4 in the caramel”, or put less of the caramel in the sauce.",
           "tried": [11]
         },
         {
