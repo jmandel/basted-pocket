@@ -1,0 +1,288 @@
+{
+  "id": "6db0859679074962",
+  "sourceHash": "7f844726f2af",
+  "recipes": [
+    {
+      "name": "Maple-Baked Salmon",
+      "yield": "Serves 4",
+      "totalMinutes": 25,
+      "equipment": [{"item": "baking dish", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "title": "Take out the salmon and heat the oven",
+          "instruction": "Remove the salmon from the refrigerator. Heat the oven to 325°F.",
+          "ingredients": [{"qty": "1 (1 1/2-pound)", "item": "salmon fillet", "note": "skin-on or skinless"}],
+          "makes": "salmon",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "make-glaze",
+          "title": "Make the maple glaze",
+          "instruction": "Bundle the cilantro sprigs by their stems and hold them tightly, then slice the stems crosswise until you get to the leaves. Set the leaves aside for the garnish. Put the sliced stems in a small bowl, and stir in the maple syrup, mustard and mayonnaise until well mixed.",
+          "ingredients": [
+            {"qty": "12 sprigs", "item": "cilantro"},
+            {"qty": "2 tablespoons", "item": "maple syrup", "note": "pure"},
+            {"qty": "2 tablespoons", "item": "whole-grain Dijon mustard"},
+            {"qty": "1 tablespoon", "item": "mayonnaise"}
+          ],
+          "makes": ["maple glaze", "reserved cilantro leaves"],
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "coat-salmon",
+          "title": "Season and coat the salmon",
+          "instruction": "Season the salmon all over with salt and pepper. Put it in a baking dish, skin side down if it has skin. Slather the maple glaze all over the top.",
+          "ingredients": [
+            {"from": "salmon"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "freshly ground, to taste"},
+            {"from": "maple glaze"}
+          ],
+          "makes": "glazed salmon",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "bake-salmon",
+          "title": "Bake the salmon",
+          "instruction": "Bake until a paring knife slides into the center with only a little resistance, 15 to 20 minutes. When you take the knife out and touch the blade to your upper lip, it should feel very warm but not hot. The salmon will keep heating through in the baking dish after it comes out of the oven.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "glazed salmon"}],
+          "makes": "baked salmon",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "serve",
+          "title": "Garnish and serve",
+          "instruction": "Top the salmon with the reserved cilantro leaves. Squeeze lemon wedges all over it just before serving.",
+          "ingredients": [
+            {"from": "baked salmon"},
+            {"from": "reserved cilantro leaves"},
+            {"item": "lemon", "note": "cut into wedges, for serving"}
+          ],
+          "source": ["4.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Baked at a low temperature until medium-rare, the salmon has a silky texture that is special enough for a festive centerpiece, but the dish is easy and quick enough for any night of the week. Maple syrup sweetens the glaze, and the whole mustard seeds in the Dijon give it a savory pop. Salmon is naturally fatty, but the mayonnaise adds extra richness, and thickens the glaze so that it seals onto the fish. The cilantro stems baked into the glaze brighten the dish with their herbaceous aroma, as do the tender leaves on top.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.4", "intro.5"]
+        },
+        {"title": "Serving", "text": "Serve it with any combination of steamed rice, roasted potatoes, green beans or salad.", "source": ["intro.6"]}
+      ],
+      "readers": [
+        {
+          "says": "Baking times varied. One reader’s salmon was done in about 17 minutes, and a 2-pound piece took one reader about 23. One roasted 0.8 pounds for about 25 minutes, for someone who likes it well done, and it was luscious. One kept it in for 10 more minutes and raised the temperature a bit, and asked whether others had found it undercooked. One needed a solid 35 minutes to reach 145°F.",
+          "tried": [1, 5, 8, 12, 19]
+        },
+        {
+          "says": "To reach a safe temperature of 145°F, one reader’s salmon needed a solid 35 minutes.",
+          "tried": [8],
+          "change": [
+            {"step": "bake-salmon", "replace": ["Bake until a paring knife slides into the center with only a little resistance, 15 to 20 minutes. When you take the knife out and touch the blade to your upper lip, it should feel very warm but not hot.", "Bake until the salmon reaches 145°F, about 35 minutes."]},
+            {"step": "bake-salmon", "minutes": {"wait": 35}},
+            {"recipe": {"equipment": [
+              {"item": "baking dish", "qty": "1", "grows": true},
+              {"item": "instant-read thermometer", "qty": "1"}
+            ]}}
+          ]
+        },
+        {
+          "says": "Two readers cook their salmon longer because of parasites. One does so unless they have sushi-grade salmon, which costs much more. The other, who has cleaned a lot of wild salmon and says that much of it is wormy, will not eat it less than medium-well. It may sacrifice a bit of flavor, they say, but it adds peace of mind.",
+          "tried": [13],
+          "said": [16]
+        },
+        {"says": "One reader quotes “The River Cottage Fish Book,” from an article that ran with the recipe: “It’s not that cooking fish is difficult. It’s just that overcooking fish is easy.”", "said": [28]},
+        {
+          "says": "One reader who has made this several times says the texture is almost like steamed fish, but much more buttery and rich.",
+          "tried": [9]
+        },
+        {
+          "says": "The same reader uses half the maple syrup.",
+          "tried": [9],
+          "change": [{"step": "make-glaze", "item": "maple syrup", "set": {"qty": "1 tablespoon"}}]
+        },
+        {"says": "One reader, who used tahini for the mayonnaise, found the salmon a little sweet. Another’s husband expected it to be too sweet, and it was not at all sweet, but complex.", "tried": [6, 19]},
+        {
+          "says": "The reader who found it a little sweet plans to use 2 tablespoons of tahini, 1 of maple syrup and 2 of mustard next time.",
+          "said": [6],
+          "change": [
+            {"step": "make-glaze", "item": "maple syrup", "set": {"qty": "1 tablespoon"}},
+            {"step": "make-glaze", "item": "mayonnaise", "set": {"item": "tahini", "qty": "2 tablespoons"}},
+            {"step": "make-glaze", "replace": ["mustard and mayonnaise", "mustard and tahini"]}
+          ]
+        },
+        {
+          "says": "One reader used tahini in place of the mayonnaise, as another cook had suggested, and enjoyed it. Another does the same in a very similar recipe, and says it adds a nuttiness.",
+          "tried": [6],
+          "said": [20],
+          "change": [
+            {"step": "make-glaze", "item": "mayonnaise", "set": {"item": "tahini"}},
+            {"step": "make-glaze", "replace": ["mustard and mayonnaise", "mustard and tahini"]}
+          ]
+        },
+        {
+          "says": "One reader used olive oil in place of the mayonnaise, and found the dish delicious.",
+          "tried": [8],
+          "change": [
+            {"step": "make-glaze", "item": "mayonnaise", "set": {"item": "olive oil"}},
+            {"step": "make-glaze", "replace": ["mustard and mayonnaise", "mustard and olive oil"]}
+          ]
+        },
+        {
+          "says": "One reader used aioli in place of the mayonnaise, and their guests loved it.",
+          "tried": [10],
+          "change": [
+            {"step": "make-glaze", "item": "mayonnaise", "set": {"item": "aioli"}},
+            {"step": "make-glaze", "replace": ["mustard and mayonnaise", "mustard and aioli"]}
+          ]
+        },
+        {
+          "says": "One reader makes this all the time with horseradish instead of mayonnaise, and says it adds great flavor.",
+          "tried": [24],
+          "change": [
+            {"step": "make-glaze", "item": "mayonnaise", "set": {"item": "prepared horseradish"}},
+            {"step": "make-glaze", "replace": ["mustard and mayonnaise", "mustard and horseradish"]}
+          ]
+        },
+        {
+          "says": "One reader does not recommend yogurt in place of the mayonnaise. It tends to separate when heated, which might make the dish look less appealing. They work out that the mayonnaise adds only about 25 calories a person.",
+          "said": [29]
+        },
+        {"says": "One reader, who made the recipe exactly as written, thinks it is the mustard, maple and mayonnaise together that make it so delectable, and that leaving out the cilantro would do no great harm. They love cilantro themselves.", "tried": [17]},
+        {
+          "says": "One reader had no cilantro and used dried dill instead, along with some lemon pepper. Everyone at the potluck loved it and asked what was in the sauce.",
+          "tried": [12],
+          "change": [
+            {"step": "make-glaze", "item": "cilantro", "remove": true},
+            {"step": "make-glaze", "add": {"item": "dried dill", "note": "amount not given"}},
+            {"step": "make-glaze", "add": {"item": "lemon pepper", "note": "amount not given"}},
+            {"step": "make-glaze", "replace": ["Bundle the cilantro sprigs by their stems and hold them tightly, then slice the stems crosswise until you get to the leaves. Set the leaves aside for the garnish. Put the sliced stems in a small bowl, and stir in the maple syrup, mustard and mayonnaise until well mixed.", "In a small bowl, stir together the dill, lemon pepper, maple syrup, mustard and mayonnaise until well mixed."]},
+            {"step": "make-glaze", "makes": "maple glaze"},
+            {"step": "serve", "item": "reserved cilantro leaves", "remove": true},
+            {"step": "serve", "replace": ["Garnish and serve", "Serve with lemon"]},
+            {"step": "serve", "replace": ["Top the salmon with the reserved cilantro leaves. Squeeze lemon wedges all over it", "Squeeze lemon wedges all over the salmon"]}
+          ]
+        },
+        {
+          "says": "One reader, for whom this is a staple, later used red pepper flakes in place of the cilantro, and maple sugar and rice vinegar in place of the syrup, and liked it even more.",
+          "tried": [14],
+          "change": [
+            {"step": "make-glaze", "item": "cilantro", "remove": true},
+            {"step": "make-glaze", "item": "maple syrup", "remove": true},
+            {"step": "make-glaze", "add": {"item": "red pepper flakes", "note": "amount not given"}},
+            {"step": "make-glaze", "add": {"item": "maple sugar", "note": "amount not given"}},
+            {"step": "make-glaze", "add": {"item": "rice vinegar", "note": "amount not given"}},
+            {"step": "make-glaze", "replace": ["Bundle the cilantro sprigs by their stems and hold them tightly, then slice the stems crosswise until you get to the leaves. Set the leaves aside for the garnish. Put the sliced stems in a small bowl, and stir in the maple syrup, mustard and mayonnaise until well mixed.", "In a small bowl, stir together the red pepper flakes, maple sugar, rice vinegar, mustard and mayonnaise until well mixed."]},
+            {"step": "make-glaze", "makes": "maple glaze"},
+            {"step": "serve", "item": "reserved cilantro leaves", "remove": true},
+            {"step": "serve", "replace": ["Garnish and serve", "Serve with lemon"]},
+            {"step": "serve", "replace": ["Top the salmon with the reserved cilantro leaves. Squeeze lemon wedges all over it", "Squeeze lemon wedges all over the salmon"]}
+          ]
+        },
+        {
+          "says": "One reader adjusted the glaze to taste with some apple cider vinegar and quite a bit of salt. The dish was a hit.",
+          "tried": [4],
+          "change": [
+            {"step": "make-glaze", "add": {"item": "apple cider vinegar", "note": "to taste"}},
+            {"step": "make-glaze", "add": {"item": "salt", "note": "to taste, quite a bit"}},
+            {"step": "make-glaze", "replace": ["mustard and mayonnaise until well mixed.", "mustard and mayonnaise until well mixed. Add some vinegar and quite a bit of salt, to taste."]}
+          ]
+        },
+        {
+          "says": "One reader, who makes this whenever they can afford salmon, says adding 1/2 teaspoon of red miso to the glaze takes it to the next level, with depth, warmth and umami.",
+          "tried": [25],
+          "change": [
+            {"step": "make-glaze", "add": {"qty": "1/2 teaspoon", "item": "red miso"}},
+            {"step": "make-glaze", "replace": ["mustard and mayonnaise", "mustard, mayonnaise and miso"]}
+          ]
+        },
+        {
+          "says": "One reader suggests adding Aleppo pepper to the glaze.",
+          "said": [7],
+          "change": [
+            {"step": "make-glaze", "add": {"item": "Aleppo pepper", "note": "amount not given"}},
+            {"step": "make-glaze", "replace": ["mustard and mayonnaise", "mustard, mayonnaise and Aleppo pepper"]}
+          ]
+        },
+        {
+          "says": "One reader makes a similar recipe with honey in place of the maple syrup.",
+          "said": [27],
+          "change": [
+            {"step": "make-glaze", "item": "maple syrup", "set": {"item": "honey", "note": null}},
+            {"step": "make-glaze", "replace": ["Make the maple glaze", "Make the honey glaze"]},
+            {"step": "make-glaze", "replace": ["the maple syrup, mustard", "the honey, mustard"]},
+            {"step": "make-glaze", "makes": ["honey glaze", "reserved cilantro leaves"]},
+            {"step": "coat-salmon", "item": "maple glaze", "remove": true},
+            {"step": "coat-salmon", "add": {"from": "honey glaze"}},
+            {"step": "coat-salmon", "replace": ["the maple glaze", "the honey glaze"]}
+          ]
+        },
+        {
+          "says": "One reader, who had made a very similar recipe, says garlic is also great in the sauce. They do not like mayonnaise, so they leave it out.",
+          "said": [21]
+        },
+        {
+          "says": "From that similar recipe, the same reader suggests adding halved Brussels sprouts, tossed in olive oil, salt and pepper, to the pan. They take the same amount of time, and make it a full sheet-pan meal.",
+          "said": [21],
+          "change": [
+            {"step": "coat-salmon", "add": {"item": "Brussels sprouts", "note": "halved, amount not given"}},
+            {"step": "coat-salmon", "add": {"item": "olive oil", "note": "for the Brussels sprouts"}},
+            {"step": "coat-salmon", "replace": ["Slather the maple glaze all over the top.", "Slather the maple glaze all over the top. Toss the Brussels sprouts in olive oil, salt and pepper, and add them to the pan."]}
+          ]
+        },
+        {
+          "says": "A lot of the glaze slid off the fish and into the pan for one reader. Next time they think they will put half on at the beginning and the rest halfway through the cooking.",
+          "said": [18],
+          "change": [
+            {"step": "coat-salmon", "item": "maple glaze", "set": {"qty": "half"}},
+            {"step": "coat-salmon", "replace": ["Slather the maple glaze all over the top.", "Slather half of the maple glaze all over the top, and keep the rest for later."]},
+            {"step": "bake-salmon", "add": {"from": "maple glaze", "qty": "half"}},
+            {"step": "bake-salmon", "replace": ["only a little resistance, 15 to 20 minutes.", "only a little resistance, 15 to 20 minutes. Halfway through, spread on the rest of the glaze."]}
+          ]
+        },
+        {
+          "says": "One reader recommends finishing the salmon with a quick broil, to caramelize the sugars.",
+          "said": [7],
+          "change": [{"step": "bake-salmon", "replace": ["very warm but not hot.", "very warm but not hot. Finish with a quick broil, to caramelize the sugars."]}]
+        },
+        {"says": "The same reader finds the recipe also great, maybe even better, over high heat, as for grilled salmon or grilled pork tenderloin.", "tried": [7]},
+        {
+          "says": "Use skinless salmon, one reader recommends, because the skin does not get crisp and is useless.",
+          "tried": [19],
+          "change": [{"step": "heat-oven", "item": "salmon fillet", "set": {"note": "skinless"}}]
+        },
+        {
+          "says": "The same reader would oil the pan just a little before the salmon goes in.",
+          "said": [19],
+          "change": [
+            {"step": "coat-salmon", "add": {"item": "oil", "note": "just a little, for the baking dish"}},
+            {"step": "coat-salmon", "replace": ["Put it in a baking dish,", "Oil a baking dish just a little and put the salmon in it,"]}
+          ]
+        },
+        {
+          "says": "Do not bother with oil, another reader says. Line the pan with parchment paper, and the salmon will not stick.",
+          "said": [23],
+          "change": [
+            {"step": "coat-salmon", "replace": ["Put it in a baking dish,", "Put it in a baking dish lined with parchment paper,"]},
+            {"recipe": {"equipment": [{"item": "baking dish", "qty": "1", "grows": true, "note": "lined with parchment"}]}}
+          ]
+        },
+        {"says": "One reader says mayonnaise by itself is great on the skin. It stops the salmon from sticking to the pan, and helps to crisp the skin a bit.", "tried": [13]},
+        {
+          "says": "One reader, who says they are in the fish business, recommends wild sockeye or king salmon over farmed Atlantic salmon. Another used wild-caught Alaskan salmon, and found the dish delicious.",
+          "tried": [2],
+          "said": [15]
+        },
+        {
+          "says": "Readers served it with sautéed asparagus and a green salad, along with an Albariño; with smashed potatoes and broccoli rabe; and with salad and couscous. Another suggests wild rice.",
+          "tried": [2, 19, 25],
+          "said": [26]
+        },
+        {"says": "Two readers enjoyed the leftovers. One had them with a salad of mango, strawberry and avocado.", "tried": [10, 11]}
+      ]
+    }
+  ],
+  "readersSkipped": [3, 22]
+}

@@ -1,0 +1,288 @@
+{
+  "id": "b401e39d4e896d4a",
+  "sourceHash": "4b5f2b586bcc",
+  "corrections": ["The page’s introduction says to keep the pan covered so that the Cotija melts a bit, but its steps add the Cotija after the lid comes off. The order in the steps is kept, and the difference is noted there."],
+  "recipes": [
+    {
+      "name": "Green Shakshuka With Avocado and Lime",
+      "yield": "Serves 4",
+      "totalMinutes": 35,
+      "equipment": [
+        {"item": "large cast-iron skillet", "qty": "1"},
+        {"item": "lid for the skillet, or foil"}
+      ],
+      "steps": [
+        {
+          "id": "cook-onion",
+          "title": "Cook the onion and garlic",
+          "instruction": "Heat the oil in a large cast-iron skillet over medium-low heat. Add the onion and cook until softening, 5 minutes. Add the garlic and cook until fragrant, 5 minutes more.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "1", "item": "yellow onion", "note": "peeled and thinly sliced"},
+            {"qty": "2 cloves", "item": "garlic", "note": "thinly sliced"}
+          ],
+          "makes": "cooked onion and garlic",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "wilt-chard",
+          "title": "Wilt the chard",
+          "instruction": "Raise the heat to medium-high and add the chard stems. Cook for 5 minutes, so they release some liquid. Add the chard leaves in batches, adding more as they wilt. Keep cooking, stirring occasionally, until they are completely wilted, 3 to 5 minutes more. Season with the salt, pour in the half-and-half or cream, and stir loosely together.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"from": "cooked onion and garlic"},
+            {"qty": "1 large bunch", "also": ["1 1/2 pounds", "about 9 cups"], "item": "Swiss chard", "note": "stems and leaves separated and chopped"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"or": [{"qty": "1/3 cup", "item": "half-and-half"}, {"qty": "1/3 cup", "item": "heavy cream"}]}
+          ],
+          "makes": "creamy chard",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "cook-eggs",
+          "title": "Cook the eggs in the chard",
+          "instruction": "Make {8} small hollows in the cooked chard with the back of a spoon. Gently crack an egg into each hollow. Cover with a lid or foil and cook over medium-low heat until the eggs are just set but still soft, about 7 to 9 minutes. Be sure to keep the flame low and the pan covered, so the eggs steam gently and the yolks stay soft and almost oozy.",
+          "minutes": {"wait": 7},
+          "ingredients": [
+            {"from": "creamy chard"},
+            {"qty": "8 large", "item": "eggs"}
+          ],
+          "makes": "chard with eggs",
+          "source": ["3.1", "3.2", "3.3", "intro.1", "intro.2"]
+        },
+        {
+          "id": "top-and-serve",
+          "title": "Add the toppings and serve",
+          "instruction": "Remove the lid and sprinkle the eggs with salt, the pepper, the Cotija or queso fresco, and the avocado, jalapeño and cilantro. Serve with the smoked hot sauce, toasted tortillas and lime wedges. Be daring with the hot sauce: it pushes the creamy avocado, cheese and eggs to their peak.",
+          "ingredients": [
+            {"from": "chard with eggs"},
+            {"item": "salt", "note": "more, as needed"},
+            {"qty": "1/4 teaspoon", "item": "black pepper", "note": "plus more as needed"},
+            {"or": [
+              {"qty": "3 ounces", "also": "about 3/4 cup", "item": "Cotija cheese", "note": "crumbled"},
+              {"qty": "3 ounces", "also": "about 3/4 cup", "item": "queso fresco", "note": "crumbled"}
+            ]},
+            {"qty": "1", "item": "avocado", "note": "sliced"},
+            {"qty": "1 small", "item": "jalapeño", "note": "thinly sliced"},
+            {"item": "cilantro", "note": "chopped, for serving"},
+            {"item": "hot sauce", "note": "smoked, for serving"},
+            {"item": "corn tortillas", "note": "toasted, for serving"},
+            {"qty": "1", "item": "lime", "note": "cut into wedges"}
+          ],
+          "asides": [{"kind": "know", "text": "The page’s introduction says the Cotija melts a bit while the pan is covered, but its steps add the cheese only after the lid comes off."}],
+          "source": ["3.4", "3.5", "intro.2", "intro.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The chard and the half-and-half make a sort of light broth at the bottom of the pan. It holds so much flavor, and is one of the dish’s charms.",
+          "source": ["intro.3"]
+        },
+        {
+          "title": "About the dish",
+          "text": "This is an easy twist on classic North African shakshuka, which is traditionally eggs baked in a tomato and pepper sauce with cumin, paprika and cayenne. Here, onion, garlic and chard are sautéed until gently wilted, and make a sort of nest for steam-poaching the eggs.",
+          "source": ["intro.1"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The eggs can cook faster than the recipe says. One reader says to watch them carefully, and one finds 7 minutes too long. Another took advice to cook them for less time, and will cut it to 5 minutes, because the eggs go on cooking in the pan. For one who likes runny yolks, they cooked quickly.",
+          "tried": [3, 20, 23, 27],
+          "change": [
+            {"step": "cook-eggs", "replace": ["about 7 to 9 minutes", "about 5 minutes"]},
+            {"step": "cook-eggs", "minutes": {"wait": 5}}
+          ]
+        },
+        {"says": "One reader says to turn the heat way down once the eggs go in, and keep a close eye on them if you want them runny. Another notes that iron holds heat beautifully, and needed to turn the gas down now and then.", "tried": [3, 19]},
+        {"says": "One reader says to have everything ready before you start cooking, and to plate quickly so the eggs don’t overcook.", "tried": [15]},
+        {
+          "says": "Add the cheese while the eggs cook, one reader says, so that it starts to melt before the eggs overcook. Another commenter also suggests it.",
+          "tried": [19],
+          "said": [4],
+          "change": [
+            {"step": "cook-eggs", "add": {"or": [
+              {"qty": "3 ounces", "also": "about 3/4 cup", "item": "Cotija cheese", "note": "crumbled"},
+              {"qty": "3 ounces", "also": "about 3/4 cup", "item": "queso fresco", "note": "crumbled"}
+            ]}},
+            {"step": "cook-eggs", "replace": ["Gently crack an egg into each hollow.", "Gently crack an egg into each hollow, and sprinkle with the Cotija or queso fresco."]},
+            {"step": "top-and-serve", "item": "Cotija cheese", "remove": true},
+            {"step": "top-and-serve", "replace": ["the pepper, the Cotija or queso fresco, and the avocado, jalapeño and cilantro.", "the pepper, and the avocado, jalapeño and cilantro."]},
+            {"step": "top-and-serve", "replace": ["The page’s introduction says the Cotija melts a bit while the pan is covered, but its steps add the cheese only after the lid comes off.", ""]}
+          ]
+        },
+        {
+          "says": "Readers used fewer eggs for fewer people. Two used 4 eggs for two people, and one of them, who kept the full amount of vegetables, had an egg left over. One used 3 just for themselves, and another used only 4. One who added more vegetables found 7 plenty.",
+          "tried": [9, 11, 18, 22, 25]
+        },
+        {
+          "says": "It is easy to increase for a crowd, says one reader, who made it for a group at a cabin with 14 eggs, more greens and a jar of green enchilada sauce. It went over really well.",
+          "tried": [10]
+        },
+        {"says": "One reader wished they’d had more chard. They had 1 bunch of about 5 leaves, for three people.", "tried": [13]},
+        {
+          "says": "One reader adds the salt gradually, with each batch of chard, to draw moisture from the stems and help the leaves wilt faster.",
+          "tried": [3],
+          "change": [
+            {"step": "wilt-chard", "replace": ["Add the chard leaves in batches, adding more as they wilt.", "Add the chard leaves in batches, with a little of the salt each time, adding more as they wilt."]},
+            {"step": "wilt-chard", "replace": ["Season with the salt, pour in", "Pour in"]}
+          ]
+        },
+        {"says": "One reader finds that garlic is fragrant after only a few seconds of cooking.", "tried": [3]},
+        {"says": "One commenter who learned to love chard stems in France cuts them in thick slices, maybe 3/4 inch, and simmers or steams them with the leaves until tender, or sometimes adds them a minute before the leaves. They describe the stems as like celery without any of the stringiness, but more tender, with a mild and surprisingly savory spinach flavor.", "tried": [26]},
+        {
+          "says": "Baby spinach in place of the chard was still good, and easier to cook, for one reader.",
+          "tried": [2],
+          "change": [
+            {"step": "wilt-chard", "item": "Swiss chard", "remove": true},
+            {"step": "wilt-chard", "add": {"qty": "1 1/2 pounds", "item": "baby spinach"}},
+            {"step": "wilt-chard", "replace": ["Raise the heat to medium-high and add the chard stems. Cook for 5 minutes, so they release some liquid. Add the chard leaves in batches", "Raise the heat to medium-high. Add the spinach in batches"]},
+            {"step": "wilt-chard", "replace": ["3 to 5 minutes more", "3 to 5 minutes"]},
+            {"step": "wilt-chard", "replace": ["Wilt the chard", "Wilt the spinach"]},
+            {"step": "wilt-chard", "minutes": {"active": 3}},
+            {"step": "wilt-chard", "makes": "creamy spinach"},
+            {"step": "cook-eggs", "item": "creamy chard", "remove": true},
+            {"step": "cook-eggs", "add": {"from": "creamy spinach"}},
+            {"step": "cook-eggs", "replace": ["Cook the eggs in the chard", "Cook the eggs in the spinach"]},
+            {"step": "cook-eggs", "replace": ["in the cooked chard", "in the cooked spinach"]},
+            {"step": "cook-eggs", "makes": "spinach with eggs"},
+            {"step": "top-and-serve", "item": "chard with eggs", "remove": true},
+            {"step": "top-and-serve", "add": {"from": "spinach with eggs"}}
+          ]
+        },
+        {"says": "Other greens worked in place of the chard: a mix of spinach and arugula, which one reader thought was fantastic, broccoli rabe, turnip greens, and beet greens. Another reader added spinach, mustard greens and zucchini to the mix.", "tried": [11, 14, 25, 27, 30]},
+        {
+          "says": "Two readers added zucchini. One of them wanted some extra vegetable in the dish.",
+          "tried": [11, 19]
+        },
+        {
+          "says": "One reader cut up a mild poblano and cooked it with the greens. It helped bulk them up, and took the place of the jalapeño, which one of the family is allergic to.",
+          "tried": [13],
+          "change": [
+            {"step": "wilt-chard", "add": {"qty": "1", "item": "poblano chile", "note": "mild, cut up"}},
+            {"step": "wilt-chard", "replace": ["add the chard stems.", "add the chard stems and poblano."]},
+            {"step": "top-and-serve", "item": "jalapeño", "remove": true},
+            {"step": "top-and-serve", "replace": ["and the avocado, jalapeño and cilantro.", "and the avocado and cilantro."]}
+          ]
+        },
+        {
+          "says": "The same reader squeezed some lime juice over everything after the half-and-half had cooked down a bit. They tossed cubed avocado with grated lime peel, lime juice and a pinch of salt, for the topping.",
+          "tried": [13],
+          "change": [
+            {"step": "wilt-chard", "add": {"item": "lime juice", "note": "some"}},
+            {"step": "wilt-chard", "replace": ["and stir loosely together.", "and stir loosely together. Let it cook down a bit, then squeeze the lime juice over everything."]},
+            {"step": "top-and-serve", "item": "avocado", "set": {"note": "cubed"}},
+            {"step": "top-and-serve", "add": {"item": "lime zest", "note": "grated, for the avocado"}},
+            {"step": "top-and-serve", "add": {"item": "lime juice", "note": "for the avocado"}},
+            {"step": "top-and-serve", "add": {"qty": "1 pinch", "item": "salt", "note": "for the avocado"}},
+            {"step": "top-and-serve", "replace": ["Remove the lid and sprinkle", "Toss the avocado with the lime zest, lime juice and a pinch of salt. Remove the lid and sprinkle"]}
+          ]
+        },
+        {
+          "says": "One reader found it just OK: deep and earthy from the chard and cream, but lacking the acid they expect of a shakshuka, and a bit heavy with the cream. The Cotija, fresh jalapeño, cilantro, lime juice and hot sauce gave it its pop. They would leave out the avocado next time, because there is already plenty of fat.",
+          "tried": [22]
+        },
+        {"says": "The lime juice and cilantro are a must, one reader says. Another says the lime added the pop to the whole dish. A third found that cilantro, hot sauce and fresh corn tortillas took it over the top.", "tried": [19, 20, 23]},
+        {
+          "says": "One reader sautéed 2 to 3 teaspoons of mild smoky paprika, a small chopped jalapeño and 4 to 5 chopped tomatillos with the onion, until almost caramelized. It livened up the flavor, and the dish was a big hit.",
+          "tried": [20],
+          "change": [
+            {"step": "cook-onion", "add": {"qty": "2 to 3 teaspoons", "item": "smoked paprika", "note": "mild"}},
+            {"step": "cook-onion", "add": {"qty": "1 small", "item": "jalapeño", "note": "chopped"}},
+            {"step": "cook-onion", "add": {"qty": "4 to 5", "item": "tomatillos", "note": "chopped"}},
+            {"step": "cook-onion", "replace": ["Add the onion and cook until softening, 5 minutes. Add the garlic and cook until fragrant, 5 minutes more.", "Add the onion, paprika, jalapeño and tomatillos, and cook until almost caramelized. Add the garlic and cook until fragrant, 5 minutes more."]},
+            {"step": "cook-onion", "minutes": null}
+          ]
+        },
+        {"says": "Two others suggest tomatillos. One thinks some chopped ones would add a nice green touch of acid that would go well with the jalapeños and smoked hot sauce. The other also suggests cooking paprika and adobo with the onion.", "said": [4, 6, 17]},
+        {
+          "says": "One reader who has made it a few times adds a teaspoon or two of chipotle in adobo while the greens wilt, and says it really adds depth.",
+          "tried": [21],
+          "change": [
+            {"step": "wilt-chard", "add": {"qty": "1 to 2 teaspoons", "item": "chipotle in adobo"}},
+            {"step": "wilt-chard", "replace": ["Add the chard leaves in batches", "Add the chipotle in adobo and the chard leaves, in batches"]}
+          ]
+        },
+        {"says": "As a weeknight dinner for two, the same reader halves the recipe but keeps the greens the same.", "tried": [21]},
+        {"says": "The same reader toasts a slice of sourdough in place of the tortillas, and spreads it with the compound butter from Melissa Clark’s Green Garlic Toast recipe. It turns the dish into “easy decadence”.", "tried": [21]},
+        {
+          "says": "One reader starts the dish with some cooked rice before adding the chard, for a little more substance, and tosses in some red pepper flakes with the chard.",
+          "tried": [28],
+          "change": [
+            {"step": "wilt-chard", "add": {"item": "rice", "note": "cooked, some"}},
+            {"step": "wilt-chard", "add": {"item": "red pepper flakes", "note": "some"}},
+            {"step": "wilt-chard", "replace": ["Raise the heat to medium-high and add the chard stems.", "Stir in the cooked rice. Raise the heat to medium-high and add the chard stems and red pepper flakes."]}
+          ]
+        },
+        {
+          "says": "Feta works in place of the Cotija or queso fresco. One reader had it on hand and thought it helped make the dish even better, one says goat feta really punched up the flavor, and one uses a nice salty feta whenever these crumbly cheeses are called for. Another says other dry, crumbly cheeses could be used, feta among them.",
+          "tried": [5, 23, 24],
+          "said": [15],
+          "change": [
+            {"step": "top-and-serve", "item": "Cotija cheese", "remove": true},
+            {"step": "top-and-serve", "add": {"qty": "3 ounces", "item": "feta", "note": "crumbled"}},
+            {"step": "top-and-serve", "replace": ["the Cotija or queso fresco,", "the feta,"]},
+            {"step": "top-and-serve", "replace": ["The page’s introduction says the Cotija melts a bit while the pan is covered, but its steps add the cheese only after the lid comes off.", ""]}
+          ]
+        },
+        {
+          "says": "Greek yogurt can take the place of the cream. One reader thinned it with lime juice and found it perfect. Another says it adds flavor and tang, and makes the dish healthier.",
+          "tried": [18, 24],
+          "change": [
+            {"step": "wilt-chard", "item": "half-and-half", "remove": true},
+            {"step": "wilt-chard", "add": {"qty": "1/3 cup", "item": "Greek yogurt"}},
+            {"step": "wilt-chard", "add": {"item": "lime juice", "note": "to thin the yogurt"}},
+            {"step": "wilt-chard", "replace": ["pour in the half-and-half or cream, and stir loosely together.", "thin the yogurt with the lime juice, pour it in, and stir loosely together."]}
+          ]
+        },
+        {
+          "says": "Two readers used coconut milk in place of the half-and-half. One of them, who uses full-fat, says it is great.",
+          "tried": [7, 14],
+          "change": [
+            {"step": "wilt-chard", "item": "half-and-half", "remove": true},
+            {"step": "wilt-chard", "add": {"qty": "1/3 cup", "item": "coconut milk", "note": "full-fat"}},
+            {"step": "wilt-chard", "replace": ["pour in the half-and-half or cream", "pour in the coconut milk"]}
+          ]
+        },
+        {
+          "says": "One reader skipped the cream, and would recommend the dish 10 out of 10.",
+          "tried": [9],
+          "change": [
+            {"step": "wilt-chard", "item": "half-and-half", "remove": true},
+            {"step": "wilt-chard", "replace": ["Season with the salt, pour in the half-and-half or cream, and stir loosely together.", "Season with the salt and stir loosely together."]}
+          ]
+        },
+        {
+          "says": "One reader used sour cream in place of the cream, with beet greens.",
+          "tried": [27],
+          "change": [
+            {"step": "wilt-chard", "item": "half-and-half", "remove": true},
+            {"step": "wilt-chard", "add": {"qty": "1/3 cup", "item": "sour cream"}},
+            {"step": "wilt-chard", "replace": ["pour in the half-and-half or cream", "add the sour cream"]}
+          ]
+        },
+        {"says": "One reader made it with rainbow chard, shallot sautéed with a smidge of smoked paprika, and goat cheese, topped with thinned Greek yogurt, Cholula hot sauce and sliced jalapeños. They call it easy, bright, healthy and delicious.", "tried": [29]},
+        {"says": "A vegetarian reader adapted it to what they had, with coconut milk, turnip greens, roasted cauliflower and carrot coins. They tossed some coriander and ginger over the eggs, and served it over basmati rice.", "tried": [14]},
+        {"says": "One reader used leftover habanero peppers instead of the jalapeño.", "tried": [9], "change": [
+          {"step": "top-and-serve", "item": "jalapeño", "remove": true},
+          {"step": "top-and-serve", "add": {"item": "habanero chiles", "note": "amount not given"}},
+          {"step": "top-and-serve", "replace": ["the avocado, jalapeño and cilantro", "the avocado, habanero and cilantro"]}
+        ]},
+        {
+          "says": "One reader finished it with thinly sliced radish, for some crunch, and pickled hot jalapeños.",
+          "tried": [11],
+          "change": [
+            {"step": "top-and-serve", "add": {"item": "radishes", "note": "thinly sliced, amount not given"}},
+            {"step": "top-and-serve", "add": {"item": "pickled jalapeños", "note": "hot, amount not given"}},
+            {"step": "top-and-serve", "replace": ["Serve with the smoked hot sauce", "Finish with the radishes and pickled jalapeños. Serve with the smoked hot sauce"]}
+          ]
+        },
+        {"says": "Corn tortilla chips are another way to serve it. One reader found that the kind made in the store worked just as well as toasted tortillas. Another had tortilla chips with Cholula sauce.", "tried": [3, 8]},
+        {"says": "One reader on a keto diet says this was a great recipe for it. They used heavy cream, and broccoli rabe in place of the chard.", "tried": [25]},
+        {"says": "For covering cast-iron pans, one commenter often uses silicone “suction lids”, which hold the heat and are found everywhere online.", "tried": [16]}
+      ]
+    }
+  ],
+  "readersSkipped": [1, 12]
+}

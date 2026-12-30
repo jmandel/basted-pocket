@@ -2,6 +2,13 @@
   "id": "1cd1d8ca5abab9a1",
   "sourceHash": "fc0782d1a6ef",
   "corrections": ["The page lists 3 tablespoons of olive oil, but its steps use only 1 tablespoon. The other 2 are in the ingredients as given, with a note that the page never says when to use them."],
+  "misfits": [
+    {
+      "source": "3 tablespoons extra-virgin olive oil … Heat 1 tablespoon of the oil",
+      "problem": "The steps never use the other 2 tablespoons, and an ingredient needs a step to belong to.",
+      "did": "Gave them a row in the first step, with a note, beside a \"know\" aside."
+    }
+  ],
   "recipes": [
     {
       "name": "Broccoli Rabe, Shakshuka Style",
@@ -17,7 +24,7 @@
           "ingredients": [
             {"qty": "1 tablespoon", "item": "extra-virgin olive oil"},
             {"qty": "2 tablespoons", "item": "extra-virgin olive oil", "note": "more; the page lists it but does not say when to use it"},
-            {"qty": "1 cup", "item": "onion", "note": "in 1/2-inch dice"},
+            {"qty": "1 cup", "item": "onion", "note": "diced, in 1/2-inch pieces"},
             {"qty": "2 medium", "item": "green bell peppers", "note": "cored and seeded, in 1/2-inch dice"},
             {"qty": "2 medium", "item": "jalapeño chiles", "note": "seeded and finely chopped"},
             {"qty": "3 cloves", "item": "garlic", "note": "slivered"}
@@ -60,7 +67,7 @@
           "ingredients": [
             {"from": "tender potatoes and peppers"},
             {"qty": "1 bunch", "item": "broccoli rabe", "note": "heavy stems removed, finely chopped"},
-            {"qty": "1/2 teaspoon", "item": "crushed red chile flakes", "note": "or to taste"},
+            {"qty": "1/2 teaspoon", "item": "red chile flakes", "note": "crushed, or to taste"},
             {"item": "salt", "note": "more, if needed"},
             {"item": "black pepper", "note": "ground, more, if needed"}
           ],
@@ -177,7 +184,7 @@
           "tried": [24],
           "change": [
             {"step": "cook-potatoes", "item": "Yukon Gold potatoes", "set": {"note": "peeled, in dice a little smaller than 1/2 inch"}},
-            {"step": "cook-peppers", "item": "onion", "set": {"note": "in dice a little larger than 1/2 inch"}},
+            {"step": "cook-peppers", "item": "onion", "set": {"note": "diced, in pieces a little larger than 1/2 inch"}},
             {"step": "cook-peppers", "item": "green bell peppers", "set": {"note": "cored and seeded, in dice a little larger than 1/2 inch"}}
           ]
         },
@@ -202,7 +209,7 @@
           ]
         },
         {
-          "says": "One reader finds it quite bland without extra heat. They would keep the jalapeño seeds in, and add red pepper flakes with the liquid.",
+          "says": "One reader calls it a good recipe, but quite bland without extra heat. They would keep the jalapeño seeds in, and add red pepper flakes with the liquid.",
           "tried": [10],
           "change": [
             {"step": "cook-peppers", "item": "jalapeño chiles", "set": {"note": "with their seeds, finely chopped"}},

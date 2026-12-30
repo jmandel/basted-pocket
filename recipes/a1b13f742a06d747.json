@@ -1,0 +1,116 @@
+{
+  "id": "a1b13f742a06d747",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "limeandcilantro.com, archived copy read on 2026-12-30",
+  "description": "A quick Burmese soup of red lentils and glass noodles in chicken stock, warm with turmeric, ginger and black pepper.",
+  "corrections": [
+    "The saved copy had no ingredients or steps. Both were read again from the archived page.",
+    "The page says the soup takes about 15 minutes. That leaves out the soaking, which takes at least one hour."
+  ],
+  "recipes": [
+    {
+      "name": "Burmese Turmeric Lentil and Bean Thread Noodle Soup",
+      "totalMinutes": 15,
+      "equipment": [{"item": "medium pot"}],
+      "before": [
+        {
+          "title": "Soak ahead",
+          "text": "The lentils and noodles need to soak for at least one hour before you cook. The author usually soaks them the night before, for a quick meal whenever they feel the need to eat. With the soaking done, the soup takes about 15 minutes. If you forget to soak the lentils or the noodles, the only way to fix it is to cook the soup longer.",
+          "source": ["15.4", "20.1", "21.1", "29.1", "29.2", "35.1"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soak",
+          "title": "Soak the lentils and noodles at least 1 hour",
+          "instruction": "Soak the lentils and glass noodles in water for at least 1 hour, or overnight.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [
+            {"qty": "4 tablespoons", "item": "red lentils"},
+            {"qty": "100 g", "item": "glass noodles", "note": "also called bean thread"},
+            {"item": "water", "note": "for soaking"}
+          ],
+          "makes": ["soaked lentils", "soaked noodles"],
+          "source": ["20.1", "21.1", "29.1", "29.2"]
+        },
+        {
+          "id": "cook-aromatics",
+          "title": "Soften the onion, garlic and ginger",
+          "instruction": "Heat the oil in a medium pot over medium heat. Add the onion, garlic and ginger, and cook until the bits of onion start to soften, about 5 minutes.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "oil"},
+            {"qty": "1/4 cup", "item": "onion", "note": "chopped"},
+            {"qty": "2 cloves", "item": "garlic", "note": "smashed"},
+            {"qty": "1/2 inch", "item": "fresh ginger", "note": "smashed"}
+          ],
+          "makes": "softened aromatics",
+          "source": ["18.1", "19.1", "24.1", "25.1", "30.1"]
+        },
+        {
+          "id": "boil-stock",
+          "title": "Add the turmeric and stock",
+          "instruction": "Add the turmeric and stir to dissolve the golden specks into the oil. The warm spice gives off a pungent aroma, which the author loves, when it hits the hot oil. Then pour in the chicken stock, turn the heat to high and let it come to a rolling boil.",
+          "ingredients": [
+            {"from": "softened aromatics"},
+            {"qty": "1 teaspoon", "item": "ground turmeric"},
+            {"qty": "6 cups", "item": "chicken stock"}
+          ],
+          "makes": "boiling broth",
+          "source": ["23.1", "26.1", "31.1", "31.2", "31.3"]
+        },
+        {
+          "id": "simmer-soup",
+          "title": "Simmer the lentils and noodles 10 minutes",
+          "instruction": "Add the soaked lentils and noodles. Bring the soup back to a boil, then let it simmer for 10 minutes, or until the noodles have gone slippery and the lentils almost mushy. Add the fish sauce, then season the soup to taste with salt and pepper.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "boiling broth"},
+            {"from": "soaked lentils"},
+            {"from": "soaked noodles"},
+            {"qty": "2 tablespoons", "item": "fish sauce"},
+            {"item": "salt", "note": "to taste"},
+            {"qty": "1/2 teaspoon", "item": "black pepper", "note": "or to taste; the author recommends this much"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The author suggests not leaving out the pepper. The soup is all about celebrating heat that does not come from chiles, and pepper amplifies the warmth you get from the ginger at the back of the throat."}
+          ],
+          "makes": "lentil and noodle soup",
+          "source": ["22.1", "27.1", "32.1", "32.2", "32.3", "32.4", "32.5"]
+        },
+        {
+          "id": "serve",
+          "title": "Garnish and serve piping hot",
+          "instruction": "Garnish with fried onions or pieces of fried garlic, if you happen to have them. If not, just dive in. Eat the soup while it is piping hot.",
+          "ingredients": [
+            {"from": "lentil and noodle soup"},
+            {"or": [{"item": "fried onions", "note": "for garnish"}, {"item": "fried garlic", "note": "pieces, for garnish"}], "optional": true}
+          ],
+          "source": ["33.1", "33.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "A comforting soup that celebrates turmeric and ginger. The author feels the warm essence of the spices with every slurp, enough for a runny nose and a sweaty forehead. They say it is like eating donut holes, because they cannot have just one serving. They usually make two and eat both in one sitting.",
+          "source": ["15.1", "15.5", "15.6", "15.8", "15.9"]
+        },
+        {
+          "title": "Red lentils",
+          "text": "Lentils are extremely tough and can take a very long time to cook. Slim red lentils, in contrast, cook extremely fast.",
+          "source": ["15.2", "15.4"]
+        },
+        {
+          "title": "Glass noodles",
+          "text": "Glass noodles are made from the starch of mung beans, so they are gluten-free. They do not compete with the texture of the red lentils. Their smooth, clear strands complement the lentils’ graininess.",
+          "source": ["15.7"]
+        },
+        {
+          "title": "Serving",
+          "text": "Traditionally this is a side dish, served along with rice and a curry. The author likes a big bowl of it on its own.",
+          "source": ["16.1", "16.2"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "6994b128c51b801c",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "abc.net.au, read on 2026-12-30",
+  "corrections": ["The saved copy had no ingredients or steps. Both were read again from the original page."],
+  "recipes": [
+    {
+      "name": "One-Pot Miso Corn Pasta",
+      "yield": "Serves 4 to 5",
+      "equipment": [{"item": "large Dutch oven or pot with a lid"}],
+      "before": [
+        {"title": "Timing", "text": "This takes about 5 minutes to prepare and 10 minutes to cook. Everything cooks together in one pot, so that all the flavors mingle.", "source": ["12.2", "14.2", "25.1", "26.1"]},
+        {
+          "title": "Which corn",
+          "text": "The author likes fresh corn, because the cobs can go into the pot for extra flavor. You can also use frozen or even canned corn.",
+          "source": ["17.1"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "cut-corn",
+          "title": "Cut the kernels off the cobs",
+          "instruction": "Place the corn on one side of a cutting board and slice off the kernels with a sharp knife. You should get about {300 to 350 g} of kernels, but this will vary with the size of your cobs, and a little less or more is fine. Keep the cobs for the pot. They save flavor that would be wasted, and make the dish taste as much of corn as it can. With frozen or canned kernels, there is nothing to cut.",
+          "ingredients": [
+            {
+              "or": [
+                {"qty": "4 cobs", "also": "about 600 to 650 g", "item": "fresh corn", "note": "husks removed"},
+                {"qty": "300 to 400 g", "item": "frozen corn", "note": "kernels"},
+                {"qty": "300 to 400 g", "item": "canned corn", "note": "kernels"}
+              ]
+            }
+          ],
+          "makes": ["corn kernels", "corn cobs"],
+          "source": ["16.1", "16.2", "17.1", "32.1", "32.2", "41.1", "41.2"]
+        },
+        {
+          "id": "mix-liquid",
+          "title": "Mix the cooking liquid",
+          "instruction": "Combine the water, the sake, mirin or extra water, and the soy sauce or tamari in a large jug.",
+          "ingredients": [
+            {"qty": "875 ml", "also": "3 1/2 cups", "item": "water"},
+            {
+              "or": [
+                {"qty": "60 ml", "also": "1/4 cup", "item": "sake"},
+                {"qty": "60 ml", "also": "1/4 cup", "item": "mirin"},
+                {"qty": "60 ml", "also": "1/4 cup", "item": "water", "note": "extra"}
+              ]
+            },
+            {"or": [{"qty": "60 ml", "also": "1/4 cup", "item": "soy sauce"}, {"qty": "60 ml", "also": "1/4 cup", "item": "tamari"}]}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The sake is optional, but it adds extra umami and sweetness. Mirin is an acceptable substitute, but it is sweeter, so take that into account when seasoning. You can also use less soy sauce for a more mellow dish."}
+          ],
+          "makes": "cooking liquid",
+          "source": ["18.1", "18.2", "18.3", "20.5", "33.1", "34.1", "42.1"]
+        },
+        {
+          "id": "cook-pasta",
+          "title": "Cook the pasta and corn 6 to 8 minutes",
+          "instruction": "Pour the pasta into a large Dutch oven or pot. Cover it with the cooking liquid, scatter the corn kernels over it and put the cobs on top. Set the pot over medium-high heat and bring to a simmer. Cover with the lid, reduce the heat to medium and cook for 6 to 8 minutes, until the pasta is al dente and most of the liquid has been absorbed. You want some starchy water left in the pan. Some brands of pasta take longer, so taste as you go to make sure it is cooked to your liking.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"qty": "500 g", "item": "pasta", "note": "a short shape such as shells"},
+            {"from": "cooking liquid"},
+            {"from": "corn kernels"},
+            {"from": "corn cobs", "note": "if using fresh corn"}
+          ],
+          "makes": "cooked pasta and corn",
+          "source": ["35.1", "43.1", "43.2", "43.3", "43.4"]
+        },
+        {
+          "id": "add-miso-butter",
+          "title": "Stir in the miso and butter",
+          "instruction": "Remove the corn cobs and discard them. Reduce the heat to low, add the miso and butter, and stir well so that the miso melts into the pasta. Cook uncovered on low heat for 1 to 2 minutes, just until the remaining starchy water melds with the miso and butter into a creamy coating for the pasta.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "cooked pasta and corn"},
+            {"qty": "1 tablespoon", "item": "white miso"},
+            {"or": [{"qty": "3 to 4 tablespoons", "item": "butter"}, {"qty": "3 to 4 tablespoons", "item": "vegan butter"}]}
+          ],
+          "asides": [{"kind": "or", "text": "To make it extra luxurious, add another tablespoon of butter, or two, if you dare."}],
+          "makes": "miso corn pasta",
+          "source": ["20.2", "36.1", "37.1", "44.1", "44.2", "44.3"]
+        },
+        {
+          "id": "serve",
+          "title": "Season and serve immediately",
+          "instruction": "Taste, and season with black pepper if you like. Top with the scallions and serve immediately. For more umami, drizzle some more soy sauce over the top when you are ready to eat.",
+          "ingredients": [
+            {"from": "miso corn pasta"},
+            {"item": "black pepper", "note": "freshly ground, to taste"},
+            {"qty": "2", "item": "scallions", "note": "finely sliced"},
+            {"item": "soy sauce", "note": "for drizzling, optional"}
+          ],
+          "source": ["20.3", "20.4", "38.1", "39.1", "44.4", "44.5"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "A deeply savory dish that tastes irresistibly clean and yet intensely rich.", "source": ["14.1"]},
+        {"title": "Vegan", "text": "Use dairy-free butter to make this vegan.", "source": ["19.1"]},
+        {
+          "title": "Where it comes from",
+          "text": "The dish is inspired by Japanese corn rice, in which rice is cooked alongside corn and seasoned with soy sauce and butter. The author applied the same idea to pasta.",
+          "source": ["13.1", "13.2"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "01d5217683ed5124",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "sassafrascurio.substack.com, read on 2026-12-30",
+  "description": "A puckery lemon pie with a crust made from toasted leftover bread, topped with barely sweet whipped cream and sour cream.",
+  "corrections": ["The saved copy was cut off after the crust ingredients. The whole recipe was read again from the original page."],
+  "misfits": [
+    {
+      "source": "Bread crumbs, 160g, (1 ¼ cups)",
+      "problem": "The crumbs are measured after toasting and grinding, and the bread loses at least 30% of its weight, so the amount of bread to start with is not given. The shopping list has bread with no amount.",
+      "did": "Left the bread row without an amount, with a note, and put the amount on the crumbs in the next step."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Lemon Cream Pie with a Buttered Toast Crust",
+      "equipment": [
+        {"item": "food processor with a cutting blade"},
+        {"item": "9- or 10-inch pie pan, or 9 1/2-inch round tart pan", "qty": "1", "grows": true},
+        {"item": "sheet pan"},
+        {"item": "metal cup measure or drinking glass", "note": "to press the crust"}
+      ],
+      "before": [
+        {
+          "title": "Choosing the bread",
+          "text": "The author has used all manner of leftover breads for the crust and enjoyed them all: sourdough loaves, pain au levain, black rice and sesame bread, baguettes, even croissants. Each brings its own character. If you like a robust crust, choose a bold loaf. If you want a delicate one, pick accordingly.",
+          "source": ["6.3", "12.2", "12.3", "12.4", "12.5", "12.6"]
+        },
+        {
+          "title": "Dry the bread ahead",
+          "text": "You can toast the bread and grind the crumbs in advance. If you have just baked something and the oven is still warm but empty, use that leftover heat to toast and dry the bread. A spare rack while the oven is heating for something else works too. The author also dries bread overnight, cut open on a cooling rack on top of the woodstove, until it is glassy-crisp by morning.",
+          "source": ["13.4", "13.5", "13.6", "13.7", "13.8"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "toast-bread",
+          "part": "Buttered toast crust",
+          "title": "Dry the bread in a low oven",
+          "instruction": "Heat the oven to about 250°F. Slice the bread, cut the slices into cubes and spread them on a sheet pan. You will need {160 g} of crumbs, and stale bread loses at least 30% of its weight as it toasts, depending on the loaf. Bake until bone dry and crisp. The goal is to dry the bread fully, while also adding a little color.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"item": "bread", "note": "leftover or stale, any kind; enough to make the crumbs in the next step"}],
+          "makes": "toasted bread",
+          "source": ["13.1", "13.2", "13.3", "16.1", "20.1"]
+        },
+        {
+          "id": "grind-crumbs",
+          "part": "Buttered toast crust",
+          "title": "Grind the crumbs",
+          "instruction": "Grind the bread in a food processor fitted with a cutting blade until it is the consistency of coarse sand. Depending on your processor, you may need to do this in batches.",
+          "ingredients": [{"from": "toasted bread"}],
+          "asides": [
+            {"kind": "know", "text": "The author liked coarser crumbs for their incredible crunch, but at his house they were found too crunchy. Everyone approves of the finer ones."}
+          ],
+          "makes": "toasted bread crumbs",
+          "source": ["14.1", "14.2", "14.3", "14.4", "14.5", "20.2"]
+        },
+        {
+          "id": "mix-crust",
+          "part": "Buttered toast crust",
+          "title": "Mix the crust",
+          "instruction": "Heat the oven to 350°F, with a rack in the middle. Combine the crumbs, butter, brown sugar and salt in a medium bowl, stirring and folding until the mixture is uniform and evenly moist.",
+          "ingredients": [
+            {"from": "toasted bread crumbs", "qty": "160 g", "also": "1 1/4 cups"},
+            {"qty": "85 g", "also": "6 tablespoons", "item": "unsalted butter", "note": "very soft"},
+            {"qty": "33 g", "also": "2 1/2 tablespoons", "item": "brown sugar"},
+            {"qty": "3 g", "also": "1/2 teaspoon", "item": "salt"}
+          ],
+          "makes": "crust mixture",
+          "source": ["16.1", "17.1", "18.1", "19.1", "21.1", "22.4"]
+        },
+        {
+          "id": "bake-crust",
+          "part": "Buttered toast crust",
+          "title": "Press in the crust and bake 10 to 12 minutes",
+          "instruction": "Put the crust mixture in a 9- or 10-inch pie pan, or a 9½-inch round tart pan. Spread the crumbs evenly, taking special care not to make the bottom too thick. About ¼ to ⅜ inch is right, and you can check the depth with something sharp. Press down firmly with a metal cup measure or a drinking glass to form an even crust. Bake on the middle rack for 10 to 12 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"from": "crust mixture"}],
+          "makes": "baked crust",
+          "source": ["22.1", "22.2", "22.3", "22.4"]
+        },
+        {
+          "id": "mix-filling",
+          "during": "bake-crust",
+          "part": "Lemon filling",
+          "title": "Mix the filling",
+          "instruction": "Whisk the egg yolks in a medium bowl. Add the condensed milk and whisk to combine. Add the lemon juice, salt and zest, and stir to combine.",
+          "ingredients": [
+            {"qty": "4", "item": "egg yolks"},
+            {"qty": "1 (14-ounce) can", "item": "sweetened condensed milk"},
+            {"qty": "150 g", "also": "1/2 cup plus 1 tablespoon", "item": "lemon juice"},
+            {"qty": "1.5 g", "also": "1/4 teaspoon", "item": "salt"},
+            {"qty": "9 g", "also": "2 tablespoons", "item": "lemon zest"}
+          ],
+          "makes": "lemon filling",
+          "source": ["23.1", "24.1", "25.1", "26.1", "27.1", "28.1", "29.1", "29.2", "29.3"]
+        },
+        {
+          "id": "bake-pie",
+          "part": "Lemon filling",
+          "title": "Bake the pie 10 to 12 minutes, then cool fully",
+          "instruction": "Pour the filling into the baked crust and return it to the oven for 10 to 12 minutes. Take the pie out when the center is still slightly jiggly. Let it cool fully.",
+          "ingredients": [{"from": "baked crust"}, {"from": "lemon filling"}],
+          "makes": "cooled pie",
+          "source": ["29.4", "29.5", "30.1"]
+        },
+        {
+          "id": "whip-cream",
+          "part": "Cream topping",
+          "title": "Whip the cream topping",
+          "instruction": "When you are ready to serve, whip the heavy cream with the confectioners’ sugar until peaks form. Whisk in the sour cream until the mixture is uniform.",
+          "ingredients": [
+            {"qty": "240 g", "also": "1 cup", "item": "heavy cream"},
+            {"qty": "16 g", "also": "2 tablespoons", "item": "confectioners’ sugar"},
+            {"qty": "230 g", "also": "1 cup", "item": "sour cream"}
+          ],
+          "makes": "cream topping",
+          "source": ["31.1", "32.1", "33.1", "34.1", "34.2"]
+        },
+        {
+          "id": "serve",
+          "part": "Cream topping",
+          "title": "Top the pie and serve",
+          "instruction": "Top the pie with the cream. Garnish with coarse salt and more lemon zest, or lime zest.",
+          "ingredients": [
+            {"from": "cooled pie"},
+            {"from": "cream topping"},
+            {"item": "coarse salt", "note": "for garnish"},
+            {"or": [{"item": "lemon zest", "note": "for garnish"}, {"item": "lime zest", "note": "for garnish"}]}
+          ],
+          "source": ["34.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The crust tastes like buttered sourdough toast. It is textured, with a toasty depth, nuttiness and an exquisite crunch, and is a perfect counter to the puckery lemon filling. The topping blends barely sweet whipped cream with sour cream.",
+          "source": ["6.4", "6.5", "10.3", "11.1"]
+        },
+        {
+          "title": "The topping",
+          "text": "The idea of cutting the whipped cream with sour cream comes from Alison Roman, who does it with her key lime pie.",
+          "source": ["34.4"]
+        }
+      ]
+    }
+  ]
+}
