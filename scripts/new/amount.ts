@@ -63,7 +63,7 @@ export interface Amount { about: boolean; before?: string; parts: Part[] }
 
 const WORDS = 'small|medium|large|extra-large|whole|scant|heaping|heaped|rounded|generous|thick|thin|packed|loosely packed|loose|big|little';
 const UNIT_PATTERN = [...unitByName.keys()].sort((a, b) => b.length - a.length).join('|');
-const PART = new RegExp(`^(${NUMBER})(?: ?(to|or|-|–) ?(${NUMBER}))?(?: \\(([^()]+)\\))?((?: (?:${WORDS}))*)(?: ?(${UNIT_PATTERN})(?![a-z]))?`, 'i');
+const PART = new RegExp(`^(${NUMBER})(?: ?(to|or|-|–) ?(${NUMBER}))?((?: (?:${WORDS}))*)(?: \\(([^()]+)\\))?((?: (?:${WORDS}))*)(?: ?(${UNIT_PATTERN})(?![a-z]))?`, 'i');
 
 /** Undefined when the text is not an amount the site can work with, such as "to taste" or "half". */
 export function readAmount(text: string): Amount | undefined {
@@ -82,7 +82,7 @@ export function readAmount(text: string): Amount | undefined {
     const low = readNumber(m[1]!);
     parts.push({
       low, high: m[3] ? readNumber(m[3]) : low, between: m[3] ? (m[2] === 'or' ? 'or' : 'to') : undefined,
-      size: m[4], words: m[5]!.trim().split(' ').filter(Boolean), unit: m[6] ? findUnit(m[6]) : undefined,
+      size: m[5], words: `${m[4]}${m[6]}`.trim().split(' ').filter(Boolean), unit: m[7] ? findUnit(m[7]) : undefined,
     });
     rest = rest.slice(m[0].length);
     if (!rest) break;
@@ -97,7 +97,7 @@ export function readAmount(text: string): Amount | undefined {
 function writePart(p: Part): string {
   const decimal = p.unit?.decimal;
   const numbers = p.between ? `${writeNumber(p.low, decimal)} ${p.between} ${writeNumber(p.high, decimal)}` : writeNumber(p.low, decimal);
-  return [numbers, p.size && `(${p.size})`, ...p.words, p.unit && (p.high > 1 ? p.unit.many : p.unit.one)].filter(Boolean).join(' ');
+  return [numbers, ...p.words, p.size && `(${p.size})`, p.unit && (p.high > 1 ? p.unit.many : p.unit.one)].filter(Boolean).join(' ');
 }
 
 const SPOON = findUnit('teaspoon')!;

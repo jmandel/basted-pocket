@@ -1,0 +1,402 @@
+{
+  "id": "d68aaac56796afab",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "theguardian.com, saved on 2025-05-23",
+  "description": "Fresh, full of flavor and impossibly fluffy, these meatballs switch the ratio away from meat to vegetables.",
+  "corrections": [
+    "The lamb and eggplant kofta lists 4 tablespoons of parsley and puts two-thirds of it in the koftas, but never says when to use the rest. The last third is listed at the end, with a note saying so."
+  ],
+  "misfits": [
+    {
+      "source": "Prep 25 min / Cook 1 hr 15 min",
+      "problem": "The page gives preparation and cooking times apart and no total, and the rule is never to add up times.",
+      "did": "Put them in a \"before\" entry called \"Time\", in each recipe."
+    },
+    {
+      "source": "500g plum tomatoes (about 5-6), coarsely grated and skins discarded (400g net weight)",
+      "problem": "Two weights for one food: before and after it is prepared.",
+      "did": "Put the weight after preparation in \"also\", with a note saying which is which."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Meatball and Mushroom Tray Bake with Celery Salsa",
+      "yield": "Serves 4",
+      "equipment": [{"item": "roasting pan, 35 cm x 25 cm", "qty": "1", "grows": true}],
+      "buy": [{"qty": "2", "item": "lemon", "note": "skin finely shaved into strips, then juiced", "gives": ["lemon zest", "lemon juice"]}],
+      "before": [
+        {"title": "Time", "text": "The page gives 25 minutes for preparation and 1 hour 15 minutes for cooking.", "source": ["6.1", "7.1"]}
+      ],
+      "steps": [
+        {
+          "id": "roast-vegetables",
+          "part": "Mushrooms and potatoes",
+          "title": "Roast the mushrooms and potatoes for 35 minutes",
+          "instruction": "Heat the oven to 425°F (220°C). Put the mushrooms, potatoes, chile flakes, oil and lemon zest in a 35 cm x 25 cm roasting pan, and season with the salt and pepper. Roast until soft and golden brown, 35 minutes, stirring twice so the potatoes and mushrooms don’t stick to the pan.",
+          "minutes": {"wait": 35},
+          "ingredients": [
+            {"qty": "500 g", "item": "oyster mushrooms", "note": "roughly torn in half"},
+            {"qty": "800 g", "item": "potatoes", "note": "roasting potatoes, skin on, cut into 3 to 4 cm pieces"},
+            {"qty": "3/4 teaspoon", "item": "chile flakes"},
+            {"qty": "5 tablespoons", "item": "olive oil"},
+            {"qty": "4 strips", "item": "lemon zest", "note": "finely shaved"},
+            {"qty": "1/4 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "roasted mushrooms and potatoes",
+          "source": ["9.1", "10.1", "11.1", "12.1", "13.1", "14.1", "31.1", "31.2"]
+        },
+        {
+          "id": "soak-porcini",
+          "part": "Meatballs",
+          "during": "roast-vegetables",
+          "title": "Soak the porcini for 10 minutes",
+          "instruction": "Soak the dried porcini in the boiling water for 10 minutes. Drain them, squeezing out as much water as possible, then finely chop them.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "30 g", "item": "dried porcini"},
+            {"qty": "250 ml", "item": "water", "note": "boiling"}
+          ],
+          "makes": "chopped porcini",
+          "source": ["20.1", "32.2"]
+        },
+        {
+          "id": "make-meatballs",
+          "part": "Meatballs",
+          "during": "roast-vegetables",
+          "title": "Make the meatballs",
+          "instruction": "Put the porcini in a large bowl with all the other meatball ingredients. Mix until well combined, then form into {8} large meatballs, {=110 g} or so each, squeezing to compact them.",
+          "ingredients": [
+            {"from": "chopped porcini"},
+            {"qty": "250 g", "item": "ground beef"},
+            {"qty": "250 g", "item": "ground pork"},
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "1 large", "also": "50 g", "item": "plum tomato", "note": "coarsely grated, skin discarded and liquid drained; the weight is what is left"},
+            {"qty": "1", "item": "shallot", "note": "a banana shallot, peeled and finely grated"},
+            {"qty": "2 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "1 tablespoon", "item": "tomato paste"},
+            {"qty": "50 g", "item": "Parmesan", "note": "finely grated"},
+            {"qty": "1 1/2 tablespoons", "item": "fresh parsley", "note": "flat-leaf, leaves picked and finely chopped"},
+            {"qty": "1", "item": "egg", "note": "beaten"},
+            {"qty": "3/4 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "plenty"}
+          ],
+          "makes": "raw meatballs",
+          "source": ["14.1", "21.1", "22.1", "23.1", "24.1", "25.1", "26.1", "27.1", "28.1", "29.1", "30.1", "32.1", "32.3", "32.4"]
+        },
+        {
+          "id": "bake-meatballs",
+          "part": "Meatballs",
+          "title": "Bake the meatballs for 35 minutes",
+          "instruction": "Pour the stock over the potatoes and mushrooms and arrange the meatballs evenly around the pan. Return the pan to the oven until the meatballs are cooked through and golden brown, 35 minutes, turning the pan around once halfway through.",
+          "minutes": {"wait": 35},
+          "ingredients": [
+            {"from": "roasted mushrooms and potatoes"},
+            {"qty": "420 ml", "item": "chicken stock"},
+            {"from": "raw meatballs"}
+          ],
+          "makes": "meatball tray bake",
+          "source": ["15.1", "33.1"]
+        },
+        {
+          "id": "make-salsa",
+          "part": "Celery salsa",
+          "during": "bake-meatballs",
+          "title": "Make the celery salsa",
+          "instruction": "Mix everything for the salsa in a medium bowl.",
+          "ingredients": [
+            {"qty": "2 to 3 stalks", "item": "celery", "note": "finely sliced on an angle, with the reserved leaves"},
+            {"qty": "1 tablespoon", "item": "dried currants"},
+            {"qty": "2 tablespoons", "item": "fresh parsley", "note": "leaves, finely chopped"},
+            {"qty": "60 ml", "item": "lemon juice"},
+            {"qty": "25 ml", "item": "olive oil"},
+            {"qty": "1/4 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "celery salsa",
+          "source": ["12.1", "13.1", "14.1", "16.1", "17.1", "18.1", "34.1"]
+        },
+        {
+          "id": "serve-meatballs",
+          "part": "To serve",
+          "title": "Top with the salsa and serve",
+          "instruction": "When you’re ready to eat, top the meatballs with the celery salsa and serve directly from the pan.",
+          "ingredients": [{"from": "meatball tray bake"}, {"from": "celery salsa"}],
+          "source": ["35.1"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "Cooking the meatballs and vegetables in stock makes an easy meal in one pan. It also means the meatballs soak up the surrounding flavors and become richer and more complex.", "source": ["5.1"]},
+        {"title": "More vegetable than meat", "text": "All the meatballs on this page shift the ratio away from meat, which makes balls that are almost dumpling-like: fresh, full of flavor and impossibly fluffy.", "source": ["2.1", "3.4"]}
+      ]
+    },
+    {
+      "name": "Zucchini and Chickpea “Meatballs” in Spicy Tomato Sauce",
+      "yield": "Serves 4",
+      "equipment": [
+        {"item": "sieve"},
+        {"item": "large sauté pan with a lid"},
+        {"item": "food processor"},
+        {"item": "clean kitchen towel"},
+        {"item": "large frying pan"}
+      ],
+      "before": [
+        {"title": "Time", "text": "The page gives 20 minutes for preparation and 1 hour 20 minutes for cooking. The dried chickpeas also need to soak overnight before you start.", "source": ["38.1", "39.1", "52.1"]}
+      ],
+      "steps": [
+        {
+          "id": "soak-chickpeas",
+          "part": "Chickpea balls",
+          "title": "Soak the chickpeas overnight",
+          "instruction": "Soak the dried chickpeas overnight in cold water with the baking soda.",
+          "minutes": {"wait": "overnight"},
+          "ingredients": [
+            {"qty": "150 g", "item": "dried chickpeas"},
+            {"item": "water", "note": "cold, for soaking"},
+            {"qty": "1/2 teaspoon", "item": "baking soda"}
+          ],
+          "makes": "soaked chickpeas",
+          "source": ["52.1"]
+        },
+        {
+          "id": "drain-zucchini",
+          "part": "Chickpea balls",
+          "title": "Salt the zucchini and drain for at least 30 minutes",
+          "instruction": "Put the zucchini in a sieve set over a bowl, sprinkle with the salt and toss. Leave to drain for at least 30 minutes.",
+          "minutes": {"wait": 30, "atLeast": true},
+          "ingredients": [
+            {"qty": "400 g", "also": "about 2 to 3", "item": "zucchini", "note": "coarsely grated"},
+            {"qty": "1/2 teaspoon", "item": "salt"}
+          ],
+          "makes": "salted zucchini",
+          "source": ["41.1", "42.1", "59.1"]
+        },
+        {
+          "id": "start-sauce",
+          "part": "Spicy tomato sauce",
+          "during": "drain-zucchini",
+          "title": "Start the tomato sauce",
+          "instruction": "Heat the oil over medium-high heat in a large sauté pan that has a lid. Cook the garlic until lightly browned, about 90 seconds. Add everything else and cook, stirring, until thickened, 7 minutes.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "5 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "500 g", "also": ["about 5 to 6", "400 g"], "item": "plum tomatoes", "note": "coarsely grated and skins discarded; the smaller weight is what is left"},
+            {"qty": "1 1/2 teaspoons", "item": "tomato paste"},
+            {"qty": "2 teaspoons", "item": "ground cumin"},
+            {"qty": "2 teaspoons", "item": "ground coriander"},
+            {"qty": "2 teaspoons", "item": "ground cinnamon"},
+            {"qty": "1/2 teaspoon", "item": "chile flakes", "note": "dried"},
+            {"qty": "1 1/4 teaspoons", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "thick tomato sauce",
+          "source": ["42.1", "43.1", "44.1", "45.1", "46.1", "47.1", "48.1", "49.1", "50.1", "60.1", "60.2", "60.3", "60.4"]
+        },
+        {
+          "id": "simmer-sauce",
+          "part": "Spicy tomato sauce",
+          "during": "drain-zucchini",
+          "title": "Add the water and cook 10 minutes",
+          "instruction": "Add the water and sugar and cook for 10 minutes. Turn off the heat and leave the sauce in its pan while you make the balls.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "thick tomato sauce"},
+            {"qty": "700 ml", "item": "water"},
+            {"qty": "1 1/2 teaspoons", "item": "superfine sugar"}
+          ],
+          "makes": "spicy tomato sauce",
+          "source": ["51.1", "60.5"]
+        },
+        {
+          "id": "make-chickpea-mix",
+          "part": "Chickpea balls",
+          "title": "Make the chickpea mixture",
+          "instruction": "Drain the chickpeas and transfer them to a food processor with the onion, parsley, cilantro, cumin and coriander. Pulse a few times, scraping the sides of the bowl as you go, until you have a coarse paste. Don’t take it as far as a smooth puree. Transfer to a bowl and add the baking powder, eggs, panko, salt and pepper.",
+          "ingredients": [
+            {"from": "soaked chickpeas"},
+            {"qty": "1/2", "item": "onion", "note": "peeled and roughly chopped"},
+            {"qty": "4 tablespoons", "item": "fresh parsley", "note": "flat-leaf, roughly chopped"},
+            {"qty": "4 tablespoons", "item": "cilantro", "note": "roughly chopped"},
+            {"qty": "1 teaspoon", "item": "ground cumin"},
+            {"qty": "1 teaspoon", "item": "ground coriander"},
+            {"qty": "3/4 teaspoon", "item": "baking powder"},
+            {"qty": "2", "item": "eggs"},
+            {"qty": "50 g", "item": "panko", "note": "or other dry breadcrumbs"},
+            {"qty": "3/4 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "chickpea mixture",
+          "source": ["42.1", "47.1", "48.1", "53.1", "54.1", "55.1", "56.1", "57.1", "58.1", "61.1", "61.2", "61.3"]
+        },
+        {
+          "id": "shape-balls",
+          "part": "Chickpea balls",
+          "title": "Squeeze the zucchini and shape the balls",
+          "instruction": "Tip the zucchini into a clean kitchen towel and wring it over the sink to extract as much liquid as possible. Add it to the chickpea mixture and combine, then shape into {15} balls the size of golf balls, roughly {=50 g} each.",
+          "ingredients": [{"from": "salted zucchini"}, {"from": "chickpea mixture"}],
+          "makes": "raw chickpea balls",
+          "source": ["62.1", "62.2"]
+        },
+        {
+          "id": "fry-balls",
+          "part": "Chickpea balls",
+          "title": "Fry the balls in {2} batches",
+          "instruction": "Put the oil in a large frying pan over medium-high heat. Fry the balls in {2} batches, turning them occasionally, until browned all over, about 4 minutes a batch.",
+          "minutes": {"active": 4, "per": "batch"},
+          "ingredients": [
+            {"qty": "4 tablespoons", "item": "olive oil"},
+            {"from": "raw chickpea balls"}
+          ],
+          "makes": "fried chickpea balls",
+          "source": ["43.1", "63.1"]
+        },
+        {
+          "id": "cook-in-sauce",
+          "part": "To serve",
+          "title": "Cook the balls in the sauce for 25 minutes",
+          "instruction": "Bring the sauce back to a simmer over medium-high heat. Gently lower in the balls, cover the pan and turn the heat down to medium-low. Cook until the sauce has reduced slightly and the balls are cooked through, 25 minutes.",
+          "minutes": {"wait": 25},
+          "ingredients": [{"from": "spicy tomato sauce"}, {"from": "fried chickpea balls"}],
+          "makes": "chickpea balls in sauce",
+          "source": ["64.1", "64.2"]
+        },
+        {
+          "id": "serve-balls",
+          "part": "To serve",
+          "title": "Top with herbs and serve",
+          "instruction": "Top with the parsley and cilantro leaves, drizzle with the oil and serve straight from the pan.",
+          "ingredients": [
+            {"from": "chickpea balls in sauce"},
+            {"item": "fresh parsley", "note": "extra leaves, to garnish"},
+            {"item": "cilantro", "note": "extra leaves, to garnish"},
+            {"qty": "1 tablespoon", "item": "olive oil"}
+          ],
+          "source": ["43.1", "54.1", "55.1", "64.3"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "The author’s love of falafel led him to these. They are soft, pillowy and vibrant green inside.", "source": ["37.1"]},
+        {"title": "To serve with it", "text": "Serve with couscous or rice and a spoonful of Greek yogurt.", "source": ["37.2"]}
+      ]
+    },
+    {
+      "name": "Lamb and Eggplant Kofta",
+      "yield": "Serves 4",
+      "equipment": [
+        {"item": "oven tray", "qty": "2", "grows": true, "note": "one for the eggplant, one for the koftas"},
+        {"item": "parchment paper"},
+        {"item": "large frying pan"}
+      ],
+      "before": [
+        {"title": "Time", "text": "The page gives 10 minutes for preparation and 1 hour 15 minutes for cooking.", "source": ["67.1", "68.1"]}
+      ],
+      "steps": [
+        {
+          "id": "roast-eggplant",
+          "part": "Koftas",
+          "title": "Roast the eggplant for 40 minutes",
+          "instruction": "Heat the oven to very high, 250°C, and line an oven tray with parchment paper. Cut deep crosshatches into each eggplant half, then season with the oil, salt and pepper. Place the halves cut side up on the tray and roast until soft and very well browned, 40 minutes.",
+          "minutes": {"wait": 40},
+          "ingredients": [
+            {"qty": "3", "also": "750 g", "item": "eggplant", "note": "cut in half lengthwise"},
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "1/4 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "asides": [{"kind": "or", "text": "If you like, cook the eggplants on an outdoor grill instead of in the oven, to give them a smoky flavor."}],
+          "makes": "roasted eggplant",
+          "source": ["66.2", "70.1", "71.1", "72.1", "83.1", "83.2", "83.3"]
+        },
+        {
+          "id": "chop-eggplant",
+          "part": "Koftas",
+          "title": "Scoop out and chop the eggplant",
+          "instruction": "Once the eggplants are cool enough to handle, scoop the flesh into a bowl and discard the skins, stalks and any liquid. Transfer the flesh to a board and roughly chop it.",
+          "ingredients": [{"from": "roasted eggplant"}],
+          "makes": "chopped eggplant",
+          "source": ["83.4", "83.5"]
+        },
+        {
+          "id": "make-koftas",
+          "part": "Koftas",
+          "title": "Mix and shape the koftas",
+          "instruction": "Put {160 g} of the chopped eggplant in a large bowl, and keep the rest for the salsa. Add the lamb, onion, garlic, cinnamon, allspice, Aleppo pepper, mint, parsley, salt and black pepper, and mix well. Form into {12} torpedo-shaped koftas, about {=50 g} each.",
+          "ingredients": [
+            {"from": "chopped eggplant", "qty": "160 g"},
+            {"qty": "400 g", "item": "ground lamb", "note": "20% fat"},
+            {"qty": "1/2", "item": "onion", "note": "peeled and coarsely grated"},
+            {"qty": "2 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "1 teaspoon", "item": "ground cinnamon"},
+            {"qty": "3/4 teaspoon", "item": "ground allspice"},
+            {"qty": "1/2 teaspoon", "item": "Aleppo pepper"},
+            {"qty": "2 1/2 tablespoons", "item": "fresh mint", "note": "leaves, roughly chopped"},
+            {"qty": "2 2/3 tablespoons", "item": "fresh parsley", "note": "flat-leaf, leaves picked and roughly chopped"},
+            {"qty": "3/4 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "raw koftas",
+          "source": ["72.1", "73.1", "74.1", "75.1", "76.1", "77.1", "78.1", "79.1", "80.1", "83.5", "83.6"]
+        },
+        {
+          "id": "fry-koftas",
+          "part": "Koftas",
+          "title": "Fry the koftas in {2} batches",
+          "instruction": "Put the oil in a large frying pan over high heat. Fry the koftas in {2} batches, turning them often, until browned all over, about 4 minutes. Move them to an oven tray lined with parchment paper.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"from": "raw koftas"}
+          ],
+          "makes": "browned koftas",
+          "source": ["71.1", "84.1", "84.2", "84.3"]
+        },
+        {
+          "id": "bake-koftas",
+          "part": "Koftas",
+          "title": "Bake the koftas for 6 minutes",
+          "instruction": "Put the tray in the oven and bake the koftas until cooked through, 6 minutes.",
+          "minutes": {"wait": 6},
+          "ingredients": [{"from": "browned koftas"}],
+          "makes": "cooked koftas",
+          "source": ["84.3"]
+        },
+        {
+          "id": "make-eggplant-salsa",
+          "part": "Eggplant salsa",
+          "during": "bake-koftas",
+          "title": "Make the eggplant salsa",
+          "instruction": "Mix the rest of the chopped eggplant with the lemon juice, oil, salt and pepper.",
+          "ingredients": [
+            {"from": "chopped eggplant", "qty": "the rest"},
+            {"qty": "3/4 tablespoon", "item": "lemon juice"},
+            {"qty": "1 tablespoon", "item": "olive oil"},
+            {"qty": "1 pinch", "item": "salt", "note": "a good pinch"},
+            {"qty": "1 pinch", "item": "black pepper", "note": "a good pinch"}
+          ],
+          "makes": "eggplant salsa",
+          "source": ["71.1", "72.1", "81.1", "84.4"]
+        },
+        {
+          "id": "serve-koftas",
+          "part": "To serve",
+          "title": "Serve on the yogurt",
+          "instruction": "Divide the yogurt between {4} plates. Top first with the eggplant salsa, then the koftas, and sprinkle with the Aleppo pepper and a few mint leaves.",
+          "ingredients": [
+            {"qty": "120 g", "item": "Greek yogurt"},
+            {"from": "eggplant salsa"},
+            {"from": "cooked koftas"},
+            {"qty": "1/4 teaspoon", "item": "Aleppo pepper"},
+            {"item": "fresh mint", "note": "a few extra leaves"},
+            {"qty": "1 1/3 tablespoons", "item": "fresh parsley", "note": "roughly chopped; the page never says when to use this last third"}
+          ],
+          "asides": [{"kind": "know", "text": "The page puts two-thirds of the parsley in the koftas, but never says when to use the rest."}],
+          "source": ["78.1", "79.1", "80.1", "82.1", "83.5", "85.1"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "The eggplant makes these koftas rich and moist.", "source": ["66.1"]}
+      ]
+    }
+  ]
+}

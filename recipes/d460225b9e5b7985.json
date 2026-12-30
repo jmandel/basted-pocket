@@ -1,0 +1,149 @@
+{
+  "id": "d460225b9e5b7985",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "pbs.org, read on 2026-12-30",
+  "description": "Tender, buttery biscuits with roasted delicata squash, flecked with tiny pieces of fresh sage.",
+  "corrections": [
+    "The saved copy had no ingredients or steps. Both were read again from the original page.",
+    "The page says “unbleached white flour”, which is listed here as all-purpose flour."
+  ],
+  "recipes": [
+    {
+      "name": "Delicata Squash and Sage Biscuits",
+      "yield": "Makes 10 to 12 biscuits",
+      "equipment": [
+        {"item": "baking sheet"},
+        {"item": "potato masher", "note": "or a hand blender"},
+        {"item": "box grater"},
+        {"item": "pastry cutter", "note": "or use your hands"},
+        {"item": "2 1/2-inch round or square cookie cutter"},
+        {"item": "cooling rack"}
+      ],
+      "before": [
+        {
+          "title": "Start with the squash",
+          "text": "The squash is roasted, mashed and then chilled before you make the dough.",
+          "source": ["43.4", "43.7", "43.9"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "roast-squash",
+          "title": "Roast the squash about 30 minutes",
+          "instruction": "Heat the oven to 400°F. Slice the squash in half lengthwise and remove all the seeds and the stringy pulp around them. Place the halves cut side down on a baking sheet. Roast until a knife pierces the flesh like soft butter, about 30 minutes. Take the squash out of the oven and let it cool a bit.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"qty": "1", "item": "delicata squash", "note": "medium-small"}],
+          "makes": "roasted squash",
+          "source": ["30.1", "43.1", "43.2", "43.3", "43.4", "43.5"]
+        },
+        {
+          "id": "make-puree",
+          "title": "Mash and chill the squash",
+          "instruction": "Scoop out the roasted flesh and discard the skins. Mash the flesh by hand with a potato masher, or purée it with a hand blender if you wish, until smooth. Measure out {1/2 cup} of the purée and chill it in the fridge.",
+          "ingredients": [{"from": "roasted squash"}],
+          "makes": "squash purée",
+          "source": ["30.1", "43.6", "43.7", "43.8", "43.9"]
+        },
+        {
+          "id": "mix-dry",
+          "title": "Grate the butter into the flour and freeze",
+          "instruction": "Whisk the flour, sugar, salt, baking powder and baking soda in a medium bowl. Grate the cold butter into the flour mixture with a box grater. Place the bowl in the freezer while you prepare the wet ingredients, about 5 to 10 minutes.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"qty": "2 cups", "item": "all-purpose flour", "note": "unbleached"},
+            {"qty": "2 tablespoons", "item": "cane sugar"},
+            {"qty": "1 teaspoon", "item": "salt"},
+            {"qty": "2 1/2 teaspoons", "item": "baking powder"},
+            {"qty": "1/2 teaspoon", "item": "baking soda"},
+            {"qty": "6 tablespoons", "item": "unsalted butter", "note": "chilled"}
+          ],
+          "makes": "cold flour mixture",
+          "source": ["31.1", "32.1", "33.1", "34.1", "35.1", "36.1", "44.1", "44.2", "44.3"]
+        },
+        {
+          "id": "mix-wet",
+          "during": "mix-dry",
+          "title": "Mix the cream, squash and sage",
+          "instruction": "In another bowl, mix the cream, squash purée and chopped sage. Whisk together until smooth.",
+          "ingredients": [
+            {"qty": "3/4 cup", "item": "heavy cream", "note": "chilled"},
+            {"from": "squash purée"},
+            {"qty": "1 1/2 teaspoons", "item": "fresh sage", "note": "finely chopped"}
+          ],
+          "makes": "squash and cream mixture",
+          "source": ["37.1", "38.1", "45.1", "45.2"]
+        },
+        {
+          "id": "make-egg-wash",
+          "during": "mix-dry",
+          "title": "Make the egg wash",
+          "instruction": "Beat the egg and milk together in a smaller bowl.",
+          "ingredients": [{"qty": "1 small", "item": "egg"}, {"qty": "1 tablespoon", "item": "milk"}],
+          "makes": "egg wash",
+          "source": ["40.1", "41.1", "45.3"]
+        },
+        {
+          "id": "make-dough",
+          "title": "Bring the dough together",
+          "instruction": "Take the flour mixture out of the freezer. With a pastry cutter or your hands, make sure the grated butter is fully incorporated into the flour. It should look like bread crumbs. Gently add the squash and cream mixture, stirring just until the dough starts to come together. Knead the dough lightly in the bowl with your hands until uniform, but avoid overhandling it.",
+          "ingredients": [{"from": "cold flour mixture"}, {"from": "squash and cream mixture"}],
+          "makes": "dough",
+          "source": ["46.1", "46.2", "46.3", "46.4"]
+        },
+        {
+          "id": "cut-biscuits",
+          "title": "Cut out the biscuits",
+          "instruction": "Lightly dust a clean work surface with flour. Roll the dough out to 3/4 inch thick, or simply press it out. Cut out the biscuits with a 2 1/2-inch round or square cookie cutter. Brush the tops with the egg wash and gently press a whole sage leaf on top of each one. Place the biscuits on a lightly buttered baking sheet.",
+          "ingredients": [
+            {"item": "all-purpose flour", "note": "for the work surface"},
+            {"from": "dough"},
+            {"from": "egg wash"},
+            {"qty": "10", "item": "sage leaves", "note": "whole"},
+            {"item": "butter", "note": "for the baking sheet"}
+          ],
+          "asides": [{"kind": "know", "text": "The page lists {10} sage leaves, but says the recipe makes {10 to 12} biscuits, with a leaf on each."}],
+          "makes": "unbaked biscuits",
+          "source": ["18.1", "37.1", "47.1", "47.2", "47.3", "47.4"]
+        },
+        {
+          "id": "bake-biscuits",
+          "title": "Bake 12 to 15 minutes",
+          "instruction": "Bake at 400°F for 12 to 15 minutes, until golden on top. Transfer the biscuits to a cooling rack and serve warm.",
+          "minutes": {"wait": 12},
+          "ingredients": [{"from": "unbaked biscuits"}],
+          "source": ["47.5", "47.6"]
+        }
+      ],
+      "buy": [{"qty": "1 small bunch", "item": "fresh sage", "gives": ["fresh sage", "sage leaves"]}],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The biscuits are tender and buttery. The squash gives them sweetness and a lovely golden hue, and they are flecked with tiny pieces of chopped sage, which has a festive flavor.",
+          "source": ["16.1", "48.3", "48.4"]
+        },
+        {
+          "title": "Delicata squash",
+          "text": "Delicata, also called sweet potato squash, is rich, sweet and creamy. It is lesser known, but Aube Giroux, who wrote the recipe, thinks its flavor and texture are unparalleled and that it is well worth seeking out. She is quite certain the biscuits would be equally delicious with another variety of squash, or with sweet potato, but recommends delicata if you can get it.",
+          "source": ["15.1", "49.2", "49.3", "50.1", "52.1", "52.2"]
+        },
+        {
+          "title": "Serving",
+          "text": "The biscuits go well with a seasonal soup, or with a festive dinner such as Thanksgiving. They are inspired by the sweet potato biscuits in “The Kinfolk Table.”",
+          "source": ["16.1", "51.1", "51.2"]
+        }
+      ]
+    }
+  ],
+  "misfits": [
+    {
+      "source": "1 medium-small delicata squash",
+      "problem": "The site cannot read “medium-small” as a size.",
+      "did": "Wrote “1”, with the size in the note."
+    },
+    {
+      "source": "The whole page",
+      "problem": "The page read live has recipe data with ingredients but no steps, so “source” prints no numbered lines, although the full instructions are in the text it kept.",
+      "did": "Cited the numbers the lines would have if the page were counted by line, as pages without recipe data are."
+    }
+  ]
+}

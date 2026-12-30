@@ -1,0 +1,331 @@
+{
+  "id": "84007765d5fc89a6",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "theguardian.com, saved on 2025-05-23",
+  "misfits": [
+    {
+      "source": "¾ tsp urfa chilli flakes (or half that if using a different chilli)",
+      "problem": "The other option's amount is given only as a fraction of the first, and an amount has to be a number.",
+      "did": "Worked it out as 3/8 teaspoon and said \"half as much\" in the note."
+    },
+    {
+      "source": "This traditional Turkish breakfast is delicious even without the milk crumbs",
+      "problem": "The step can be skipped, but its ingredient lines are not marked optional, and check wants the two to agree.",
+      "did": "Said so in an aside and left the step unmarked."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Karl’s Baked Eggs",
+      "yield": "Serves 6",
+      "equipment": [
+        {"item": "high-sided baking tray, 20 cm x 30 cm, that can go on the stove top and in the oven", "qty": "1", "grows": true},
+        {"item": "large, heavy pan and an ovenproof dish", "note": "if you don’t have that sort of tray"},
+        {"item": "large colander"},
+        {"item": "aluminum foil"},
+        {"item": "small saucepan"}
+      ],
+      "before": [
+        {"title": "The right tray", "text": "The author’s husband, Karl, makes this in a high-sided baking tray that is as happy on the stove top as in the oven. If you don’t have one, wilt the leaves in a large, heavy pan, then transfer them to an ovenproof dish.", "source": ["7.2"]},
+        {"title": "Make ahead", "text": "You can wilt the greens in advance, even the day before. When you want to eat, break in the eggs and bake.", "source": ["7.3"]},
+        {"title": "Choosing the chile", "text": "The kind of chile changes both the shade of red and the heat of the butter. The author uses Aleppo or Urfa at home. Aleppo pepper is burgundy with a medium-sweet heat, while Urfa is dark crimson, almost black, with a sweet, smoky taste. Kirmizi biber, a sweet-hot dried red chile, is especially popular in Turkey. See what you can find; Middle Eastern food stores and online are especially good places to look. Experiment, and use more or less chile to suit your taste.", "source": ["5.2", "5.3", "5.4", "5.5"]}
+      ],
+      "steps": [
+        {
+          "id": "cook-onions",
+          "part": "Greens",
+          "title": "Cook the onions and chard stalks",
+          "instruction": "Put the oil, onions, garlic and salt in a high-sided 20 cm x 30 cm baking tray. Place the tray across two burners over medium-high heat, so the heat gets to all corners of it. Sauté for 5 minutes, stirring from time to time. Add the chard stalks and cumin, keeping the chard leaves for the next step, and sauté until the onion and stalks are translucent, another 5 minutes.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "2 small", "item": "onions", "note": "peeled and chopped into roughly 1 cm dice"},
+            {"qty": "2 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "1/4 teaspoon", "item": "salt"},
+            {"qty": "600 g", "item": "chard", "note": "Swiss or rainbow, stalks and leaves separated, stalks cut into 1.5 cm chunks, leaves roughly chopped"},
+            {"qty": "3 1/2 teaspoons", "item": "ground cumin"}
+          ],
+          "makes": ["cooked onions and chard stalks", "chard leaves"],
+          "source": ["8.1", "9.1", "10.1", "11.1", "12.1", "13.1", "20.1", "20.2", "20.3"]
+        },
+        {
+          "id": "wilt-greens",
+          "part": "Greens",
+          "title": "Wilt the chard and spinach",
+          "instruction": "Add the chard leaves and sauté until wilted, 5 minutes more. Add a quarter of the spinach and half the stock, then stir until the spinach wilts. This makes room in the pan for another quarter of the spinach and the remaining stock. Stir again until wilted, then add the remaining spinach in two batches. Once all the leaves are wilted, after about 15 minutes, stir in the salt.",
+          "minutes": {"active": 15},
+          "ingredients": [
+            {"from": "cooked onions and chard stalks"},
+            {"from": "chard leaves"},
+            {"qty": "960 g", "also": "4 (240 g) bags", "item": "baby spinach"},
+            {"or": [
+              {"qty": "300 ml", "item": "chicken stock"},
+              {"qty": "300 ml", "item": "vegetable stock"}
+            ]},
+            {"qty": "1 teaspoon", "item": "salt"}
+          ],
+          "makes": "wilted greens in stock",
+          "source": ["11.1", "14.1", "15.1", "20.3", "20.4", "20.5", "21.1"]
+        },
+        {
+          "id": "reduce-liquid",
+          "part": "Greens",
+          "title": "Drain the greens and reduce the liquid for 15 minutes",
+          "instruction": "Tip the greens into a large colander with a bowl underneath to collect the liquid. Return the liquid to the tray, again across two burners over medium-high heat, and reduce it until there is about {70 ml} left, 15 minutes.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "wilted greens in stock"}],
+          "makes": ["drained greens", "reduced stock"],
+          "source": ["21.1", "21.2"]
+        },
+        {
+          "id": "shape-greens",
+          "part": "Greens",
+          "title": "Make hollows for the eggs",
+          "instruction": "Turn off the heat and stir the leaves into the reduced stock. Make {6} little indentations in the pile of soft leaves.",
+          "ingredients": [{"from": "reduced stock"}, {"from": "drained greens"}],
+          "makes": "greens with hollows",
+          "source": ["21.3"]
+        },
+        {
+          "id": "bake-eggs",
+          "part": "Eggs",
+          "title": "Bake the eggs",
+          "instruction": "Heat the oven to 425°F (220°C). Carefully break an egg into each hollow, taking care not to break the yolks, and cover the tray tightly with foil. Bake for 4 minutes. Remove the foil and bake until the whites are almost set and the yolks are still runny, 8 or so minutes longer. The eggs will carry on cooking outside the oven.",
+          "minutes": {"wait": 12},
+          "ingredients": [
+            {"from": "greens with hollows"},
+            {"qty": "6 large", "item": "eggs"}
+          ],
+          "makes": "baked eggs",
+          "source": ["16.1", "22.1", "22.2", "22.3"]
+        },
+        {
+          "id": "make-chile-butter",
+          "part": "Chile butter",
+          "during": "bake-eggs",
+          "title": "Make the chile butter",
+          "instruction": "Melt the butter in a small saucepan over medium heat until it starts to foam and turn golden brown, 1 to 2 minutes. Stir in the Urfa pepper or other chile and take off the heat.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "50 g", "item": "unsalted butter"},
+            {"or": [
+              {"qty": "3/4 teaspoon", "item": "Urfa pepper"},
+              {"qty": "3/8 teaspoon", "item": "chile flakes", "note": "half as much, if using a different chile"}
+            ]}
+          ],
+          "makes": "chile butter",
+          "source": ["17.1", "18.1", "23.1"]
+        },
+        {
+          "id": "serve-eggs",
+          "part": "To serve",
+          "title": "Serve at the table",
+          "instruction": "Take the tray to the table, spoon dollops of the yogurt around the eggs, trickle the chile butter on top and serve.",
+          "ingredients": [
+            {"from": "baked eggs"},
+            {"qty": "250 g", "item": "Greek yogurt"},
+            {"from": "chile butter"}
+          ],
+          "source": ["19.1", "24.1"]
+        }
+      ],
+      "notes": [
+        {"title": "To serve with it", "text": "The author often has this when there are guests for Sunday brunch, alongside some good crusty white bread.", "source": ["7.1"]},
+        {"title": "More uses for chile butter", "text": "Melting the butter until it browns slightly turns it nutty and rich. A few chile flakes in it, drizzled over a plate of food, make an instant event of any dish: grilled corn, poached eggs on toast, wilted greens or summer squash soup.", "source": ["4.1", "4.2", "5.1"]}
+      ]
+    },
+    {
+      "name": "Pulled Sumac Chicken with Lemon and Yogurt",
+      "yield": "Serves 4",
+      "equipment": [
+        {"item": "oven tray, 20 cm x 30 cm", "qty": "1", "grows": true},
+        {"item": "baking tray for the skin, and another that fits neatly inside it"},
+        {"item": "parchment paper"},
+        {"item": "small saucepan"}
+      ],
+      "buy": [{"qty": "1", "item": "lemon", "note": "juiced", "gives": ["lemon juice"]}],
+      "steps": [
+        {
+          "id": "marinate-chicken",
+          "title": "Marinate the chicken for at least 4 hours",
+          "instruction": "In a large bowl, combine everything except the chicken. Add the chicken and rub the mixture all over it. Cover and refrigerate for at least 4 hours, or overnight, to marinate.",
+          "minutes": {"wait": 240, "atLeast": true},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "sumac"},
+            {"qty": "4 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "2 tablespoons", "item": "lemon juice"},
+            {"qty": "60 ml", "item": "olive oil"},
+            {"or": [
+              {"qty": "1 teaspoon", "item": "Aleppo pepper"},
+              {"qty": "1/2 teaspoon", "item": "chile flakes", "note": "if using a different chile"}
+            ]},
+            {"qty": "1/2 tablespoon", "item": "salt"},
+            {"item": "black pepper", "note": "a generous grind"},
+            {"qty": "4", "item": "chicken thighs", "note": "bone-in, skin-on"}
+          ],
+          "makes": "marinated chicken",
+          "source": ["27.1", "28.1", "29.1", "30.1", "31.1", "32.1", "33.1", "36.1", "36.2"]
+        },
+        {
+          "id": "roast-chicken",
+          "title": "Roast the chicken for 40 minutes",
+          "instruction": "Heat the oven to 390°F (200°C) and line a 20 cm x 30 cm oven tray with parchment paper. Lay the chicken on it skin side up, making sure it is spaced well apart, and pour the marinade over the top. Roast until the chicken is cooked through and the skin is golden brown, 40 minutes. Take the tray out and leave the oven on for the skin.",
+          "minutes": {"wait": 40},
+          "ingredients": [{"from": "marinated chicken"}],
+          "makes": "roasted chicken",
+          "source": ["37.1", "37.2", "37.3", "37.4", "38.2"]
+        },
+        {
+          "id": "pull-chicken",
+          "title": "Pull the chicken",
+          "instruction": "Separate the skin from the thighs; the author uses two forks and his fingers. Move the skin to a second baking tray lined with parchment paper. Shred the meat off the bones, which you can now discard, and cut it into thin strips. Toss the meat in the cooking liquids and keep it warm.",
+          "ingredients": [{"from": "roasted chicken"}],
+          "makes": ["chicken skin", "shredded chicken in its spiced oil"],
+          "source": ["37.4", "37.5", "37.6"]
+        },
+        {
+          "id": "crisp-skin",
+          "title": "Crisp the skin for 10 minutes",
+          "instruction": "Lay a second sheet of parchment paper on top of the chicken skin, then weigh it down with another baking tray that fits neatly inside the first. Return it to the oven for 10 minutes to crisp the skin.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"from": "chicken skin"}],
+          "makes": "crisp chicken skin",
+          "source": ["38.1", "38.2"]
+        },
+        {
+          "id": "warm-yogurt",
+          "during": "crisp-skin",
+          "title": "Warm the yogurt",
+          "instruction": "Gently warm the yogurt in a small saucepan over low heat for 2 to 3 minutes, stirring.",
+          "minutes": {"active": 2},
+          "ingredients": [{"qty": "360 g", "item": "Greek yogurt"}],
+          "makes": "warm yogurt",
+          "source": ["34.1", "38.3"]
+        },
+        {
+          "id": "serve-chicken",
+          "title": "Assemble and serve",
+          "instruction": "Divide the warm yogurt between {4} shallow bowls, or put it in one large bowl, then top with the shredded chicken and spiced oil. Thinly slice the crisp skin into long strips and scatter it on top. Sprinkle with the parsley and extra chile, and serve at once, with good bread on the side.",
+          "ingredients": [
+            {"from": "warm yogurt"},
+            {"from": "shredded chicken in its spiced oil"},
+            {"from": "crisp chicken skin"},
+            {"qty": "10 g", "item": "fresh parsley", "note": "roughly chopped"},
+            {"qty": "1/4 teaspoon", "item": "Aleppo pepper", "note": "or the chile you used in the marinade"},
+            {"item": "bread", "note": "good, for serving"}
+          ],
+          "source": ["26.2", "31.1", "35.1", "39.1", "39.2"]
+        }
+      ],
+      "notes": [
+        {"title": "The idea", "text": "This uses oil to carry the chile, rather than butter, though the effect is much the same.", "source": ["26.1"]},
+        {"title": "To serve with it", "text": "Serve it just as it is or as part of a meze spread. Either way, you’ll need good bread on the side.", "source": ["26.2"]}
+      ]
+    },
+    {
+      "name": "Cilbir",
+      "yield": "Serves 4",
+      "equipment": [
+        {"item": "small saucepan", "qty": "2"},
+        {"item": "baking tray lined with paper towels"},
+        {"item": "large frying pan"},
+        {"item": "slotted spoon"}
+      ],
+      "before": [
+        {"title": "Bread is a must", "text": "Have soft Turkish bread, or other good-quality white bread, ready for mopping up.", "source": ["41.2", "49.1"]}
+      ],
+      "steps": [
+        {
+          "id": "make-milk-crumbs",
+          "part": "Milk crumbs",
+          "title": "Make the milk crumbs",
+          "instruction": "Combine the butter, milk powder and salt in a small saucepan. Cook over low heat, stirring constantly so it doesn’t catch, until golden, about 10 minutes. Spread the mixture out on a baking tray lined with paper towels and leave to cool. It will set and harden.",
+          "minutes": {"active": 10, "wait": "until ready"},
+          "ingredients": [
+            {"qty": "50 g", "item": "unsalted butter"},
+            {"qty": "25 g", "item": "milk powder"},
+            {"qty": "1/8 teaspoon", "item": "flaky sea salt"}
+          ],
+          "asides": [{"kind": "know", "text": "Cilbir is delicious even without the milk crumbs, but the author has loved them since coming across them at Tulum in Melbourne."}],
+          "makes": "milk crumbs",
+          "source": ["41.1", "52.1", "53.1", "54.1", "55.1", "55.2", "55.3"]
+        },
+        {
+          "id": "make-butter",
+          "part": "Chile butter",
+          "title": "Make the chile butter",
+          "instruction": "Wipe the saucepan clean, then melt the butter in it over medium heat until it starts to foam and turn golden brown, 1 to 2 minutes. Whisk in the Aleppo pepper or other chile flakes, then take off the heat.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "60 g", "item": "unsalted butter"},
+            {"or": [
+              {"qty": "1 teaspoon", "item": "Aleppo pepper"},
+              {"qty": "1/2 teaspoon", "item": "chile flakes", "note": "if using another kind"}
+            ]}
+          ],
+          "makes": "chile butter",
+          "source": ["42.1", "43.1", "56.1", "56.2"]
+        },
+        {
+          "id": "ready-water",
+          "part": "Eggs and yogurt",
+          "title": "Get the water ready",
+          "instruction": "Fill a large bowl with warm water from the tap. Fill a large frying pan three-quarters full with water, add the vinegar and bring to a boil. Turn the heat down to medium-low, so only a few bubbles disturb the surface of the water.",
+          "ingredients": [
+            {"item": "water", "note": "warm from the tap to fill a large bowl, plus enough to fill the frying pan three-quarters full"},
+            {"qty": "1 tablespoon", "item": "white wine vinegar"}
+          ],
+          "makes": ["poaching water", "bowl of warm water"],
+          "source": ["44.1", "57.1", "57.2"]
+        },
+        {
+          "id": "poach-eggs",
+          "part": "Eggs and yogurt",
+          "title": "Poach the eggs",
+          "instruction": "Break the eggs one at a time into a small bowl or ramekin, then carefully tip them into the pan. Poach for 3 minutes, then use a slotted spoon to transfer them to the bowl of warm water.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "8 large", "item": "eggs"},
+            {"from": "poaching water"},
+            {"from": "bowl of warm water"}
+          ],
+          "makes": "poached eggs",
+          "source": ["45.1", "58.1", "58.2"]
+        },
+        {
+          "id": "heat-yogurt",
+          "part": "Eggs and yogurt",
+          "title": "Warm the yogurt",
+          "instruction": "Put the yogurt, garlic and salt in a second small saucepan. Heat the mixture through over the lowest heat possible until warm, 5 minutes. Take care: if it gets too hot, it will split.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "320 g", "item": "Greek yogurt"},
+            {"qty": "3 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "1/4 teaspoon", "item": "flaky sea salt"}
+          ],
+          "makes": "warm garlic yogurt",
+          "source": ["46.1", "47.1", "50.1", "59.1", "59.2"]
+        },
+        {
+          "id": "serve-cilbir",
+          "part": "To serve",
+          "title": "Assemble and serve just warm",
+          "instruction": "Divide the warm yogurt between {4} bowls and top each portion with two poached eggs. Spoon over the chile butter and dill, sprinkle the milk crumbs on top and serve with the bread for mopping up. Eat it just warm, not piping hot.",
+          "ingredients": [
+            {"from": "warm garlic yogurt"},
+            {"from": "poached eggs"},
+            {"from": "chile butter"},
+            {"qty": "2 teaspoons", "item": "fresh dill", "note": "roughly chopped"},
+            {"from": "milk crumbs"},
+            {"item": "bread", "note": "soft Turkish bread, or other good-quality white bread, for serving"}
+          ],
+          "source": ["41.2", "41.3", "48.1", "49.1", "60.1", "60.2"]
+        }
+      ],
+      "notes": [
+        {"title": "What it is", "text": "Cilbir is a traditional Turkish breakfast.", "source": ["41.1"]},
+        {"title": "Choosing the chile", "text": "Aleppo pepper is burgundy in color and has a medium-sweet heat. Use more or less chile to suit your taste.", "source": ["5.4", "5.5"]}
+      ]
+    }
+  ]
+}

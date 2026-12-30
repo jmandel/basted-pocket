@@ -316,6 +316,7 @@ function check(overlay: Overlay, id: string): Result {
       }
       ids.add(step.id!);
     });
+    for (const step of r.steps) if (/(?:^|[.;,] |\band )(?:bake|roast)\b(?! in\b)/i.test(step.instruction) && !/\boven\b|\brack\b|\bbroiler\b|\bgrill\b/i.test(step.instruction)) look.push(`"${step.title}" bakes or roasts; do the words say to put it in the oven?`);
     r.steps.forEach((step, n) => {
       if (!/\beverything\b|\ball (?:of )?the (?:ingredients|rest)\b/i.test(step.instruction)) return;
       const later = new Set(r.steps.slice(n + 1).filter(s => s.part === step.part).flatMap(s => s.ingredients ?? []).flatMap(i => (isMade(i) ? [] : eachBought(i).filter(b => b.qty).map(b => b.item))));

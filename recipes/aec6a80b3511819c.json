@@ -229,7 +229,7 @@
           ]
         },
         {
-          "says": "Two readers puréed the cranberries and did not sieve them. With an immersion blender it was perhaps not perfectly smooth, but tasted fine. A former bakery owner, making a chocolate cranberry curd tart, used a food processor, and says the bits of skin could not be noticed when eating and added to the tart’s charm. Another reader plans to do the same with an immersion blender next time, and one who summed up the comments says a food processor can replace the sieving.",
+          "says": "Two readers puréed the cranberries and did not sieve them. One thought that sieving would take an eternity. They used an immersion blender, and the result was perhaps not perfectly smooth, but tasted fine. A former bakery owner, making a chocolate cranberry curd tart, used a food processor, and says the bits of skin could not be noticed when eating and added to the tart’s charm. Another reader plans to do the same with an immersion blender next time, and one who summed up the comments says a food processor can replace the sieving.",
           "tried": [25, 27],
           "said": [2, 4],
           "change": [
@@ -268,7 +268,7 @@
           "said": [4, 20]
         },
         {
-          "says": "One reader has made the curd with the butter added early and late. The time they forgot the butter until the end, it kept its lovely red. When they followed the recipe, the butter turned the purée a less attractive pinkish orange. They think adding it last, and perhaps using a little less, might be better. A reader’s summary of the comments also says to add the butter last.",
+          "says": "One reader has made the curd with the butter added early and late. The time they forgot the butter until the end, it kept its lovely red. When they followed the recipe, the butter turned the purée a less attractive pinkish orange. They think adding it last, and perhaps using a little less, might be better, as in an old lemon meringue pie recipe they remember. A reader’s summary of the comments also says to add the butter last.",
           "tried": [23],
           "said": [4],
           "change": [
@@ -290,7 +290,7 @@
           ]
         },
         {
-          "says": "Two readers used 3 whole eggs in place of the 2 eggs and 2 yolks, and it worked beautifully for one and has always been delicious for the other. A reader’s summary of the comments says it is OK too.",
+          "says": "Two readers used 3 whole eggs in place of the 2 eggs and 2 yolks. It worked beautifully for one, who is not fond of the taste of commercial yolks, and the curd has always been delicious for the other. A reader’s summary of the comments says it is OK too.",
           "tried": [21, 28],
           "said": [4],
           "change": [
@@ -325,7 +325,7 @@
           ]
         },
         {
-          "says": "Two readers recommend boiling the hazelnuts with baking soda to get the skins off, instead of roasting them. One calls it much easier. For the other, the oven method did not work. That reader boils the nuts for about 3 minutes, until the skin comes off a test nut easily, then rinses them under cold water and uses a paper towel to help remove the skins. The water will be black, they say.",
+          "says": "Two readers recommend boiling the hazelnuts with baking soda to get the skins off, instead of roasting them. One calls it much easier. For the other, who calls it the Julia Child and Alice Medrich method, the oven did not work. That reader boils the nuts for about 3 minutes, until the skin comes off a test nut easily, then rinses them under cold water and uses a paper towel to help remove the skins. The water will be black, they say.",
           "tried": [17, 26],
           "change": [
             {"step": "roast-nuts", "add": {"qty": "2 cups", "item": "water"}},
@@ -336,7 +336,7 @@
           ]
         },
         {
-          "says": "One reader used 2 cups of almond flour in place of the hazelnuts and rice flour, and the tart was a huge hit, especially with guests who have celiac. Two others say it works, and one of them says you can add a little arrowroot or cornstarch.",
+          "says": "One reader used 2 cups of almond flour in place of the hazelnuts and rice flour, and the tart was a huge hit, especially with guests who have celiac. Another says that this will work, and that you can add a little arrowroot or cornstarch. A reader’s summary of the comments says that 2 cups of almond flour and no rice flour is OK.",
           "tried": [29],
           "said": [4, 18],
           "change": [
@@ -369,13 +369,12 @@
           "said": [6]
         },
         {
-          "says": "The dough was dry for two readers. One recommends the extra butter that the recipe calls optional. The other had used 1 1/4 cups of almond flour in place of the hazelnuts, and added some water.",
+          "says": "The dough was dry for two readers. One recommends the extra butter that the recipe calls optional. The other had used 1 1/4 cups of almond flour in place of the hazelnuts, and added “about 1/4 water,” without saying 1/4 of what.",
           "tried": [2, 15],
           "change": [
             {"step": "mix-dough", "item": "water", "remove": true},
-            {"step": "mix-dough", "item": "butter", "set": {"qty": "7 to 8 tablespoons", "also": null}},
-            {"step": "mix-dough", "replace": [" If it seems crumbly, add {1 to 2 tablespoons} of softened butter or a little cold water.", ""]},
-            {"step": "mix-dough", "replace": ["The page gives the butter as {=6 tablespoons} and as 100 grams, which are not the same.", ""]}
+            {"step": "mix-dough", "add": {"qty": "1 to 2 tablespoons", "item": "butter", "note": "softened, more"}},
+            {"step": "mix-dough", "replace": ["Add the nut mixture and combine until the dough comes together. If it seems crumbly, add {1 to 2 tablespoons} of softened butter or a little cold water.", "Add the nut mixture and {1 to 2 tablespoons} of extra softened butter, and combine until the dough comes together."]}
           ]
         },
         {

@@ -1,0 +1,277 @@
+{
+  "id": "1a8c3c578cdb510b",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "somanymiles.com, saved on 2025-05-23",
+  "title": "Khao Soi (Lao Rice Noodle Soup with Pork and Fermented Soybean Paste)",
+  "corrections": [
+    "The site no longer shows this page, so the recipe comes from the saved copy of its text.",
+    "The page lists 2 tablespoons of vegetable oil with the broth. The steps for the meat sauce also call for oil, which is not in the meat sauce’s list.",
+    "The steps for the meat sauce call for sugar and pepper, which are not in its list.",
+    "Chicken Knorr is listed as optional in the meat sauce, but the steps never use it, and the introduction says bouillon has been left out."
+  ],
+  "misfits": [
+    {
+      "source": "optional: chicken Knorr",
+      "problem": "An optional ingredient the steps never use has no step of its own to go in.",
+      "did": "Put it in the last step of the meat sauce, where the other seasonings go, with an aside saying the page does not say when to add it."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Chef Mao’s Luang Prabang Khao Soi",
+      "equipment": [
+        {"item": "pot for the broth"},
+        {"item": "pot for the meat sauce"},
+        {"item": "strainer", "note": "for the broth and the tomato seeds"},
+        {"item": "blender"},
+        {"item": "large, heavy knife", "note": "to bash the lemongrass with its spine"}
+      ],
+      "before": [
+        {
+          "title": "Four components",
+          "text": "Khao soi is made of stock, rice noodles, meat sauce and the things you serve with it. The broth simmers for at least an hour, and you can make the meat sauce in that time. The added herbs, vegetables and condiments are an essential part of the soup.",
+          "source": ["14.1", "17.1", "57.3"]
+        },
+        {
+          "title": "Finding the ingredients",
+          "text": "Many of the ingredients can be found in a good Thai or Asian grocery. If that is hard, the most essential toppings are chopped scallions; deep-fried garlic or shallots (make the effort to prepare at least one); at least two herbs, such as Thai basil and cilantro; watercress or another leafy green; snake beans or long green beans; some kind of Asian chile heat; and fresh lime juice.",
+          "source": ["70.1", "70.2"]
+        },
+        {
+          "title": "The soybean paste",
+          "text": "Mak tua nao, Lao fermented soybean paste, is a key ingredient of the meat sauce, which is what makes khao soi unique. It is sold in markets in Laos. Doubanjiang would probably be the best substitute. Korean doenjang, or even Japanese miso mixed with dried chile or chile powder, would also give the salty, fragrant fermented soy flavor with its deep umami. All of these can be found in an Asian grocery.",
+          "source": ["15.1", "16.1", "16.3", "16.4", "16.5", "16.6", "73.1"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "simmer-broth",
+          "part": "Broth",
+          "title": "Simmer the broth at least 1 hour",
+          "instruction": "Bash the lemongrass with the spine of a large knife to release its aroma. Put it in a pot with all the other broth ingredients. Bring to a boil, then reduce the heat to a simmer. Cook until the broth is flavorful, at least 1 hour. Strain the broth and discard the solids.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [
+            {"qty": "1 liter", "item": "water"},
+            {"qty": "2 stalks", "item": "lemongrass"},
+            {"qty": "2 slices", "item": "fresh ginger", "note": "each 1 cm thick"},
+            {"qty": "1", "item": "carrot"},
+            {"qty": "1", "item": "shallot", "note": "whole"},
+            {"qty": "1", "item": "whole clove"},
+            {"qty": "1", "item": "whole star anise"},
+            {"mix": "all", "or": [{"qty": "1 small bunch", "item": "cilantro", "note": "with roots"}, {"qty": "1 small bunch", "item": "Chinese celery", "note": "also known as leaf celery"}]},
+            {"qty": "2 tablespoons", "item": "vegetable oil"},
+            {"item": "fish sauce", "note": "to taste"},
+            {"item": "salt", "note": "to taste"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page lists this vegetable oil with the broth. Its steps for the meat sauce also call for oil, but no oil is listed there."}
+          ],
+          "makes": "broth",
+          "source": ["31.1", "32.1", "33.1", "34.1", "35.1", "36.1", "37.1", "38.1", "39.1", "40.1", "41.1", "57.1", "57.2", "57.3", "57.4"]
+        },
+        {
+          "id": "prepare-tomatoes",
+          "during": "simmer-broth",
+          "part": "Meat sauce",
+          "title": "Seed and dice the tomatoes",
+          "instruction": "Take the seeds out of the tomatoes and dice the flesh. Puree the seeds in a blender, then strain the puree and discard any solids. This makes a refined sauce.",
+          "ingredients": [{"qty": "1 kg", "item": "fresh tomatoes"}],
+          "asides": [{"kind": "or", "text": "For a more traditional sauce, do not seed the tomatoes. Simply dice them whole."}],
+          "makes": ["diced tomatoes", "strained tomato puree"],
+          "source": ["28.1", "28.5", "43.1", "60.1", "60.2"]
+        },
+        {
+          "id": "fry-aromatics",
+          "during": "simmer-broth",
+          "part": "Meat sauce",
+          "title": "Fry the onion, shallots and ginger",
+          "instruction": "Chop the garlic, shallots and onion, and keep the garlic separate. Grate the ginger and muddle it into a paste. Heat a pot over medium-high heat and add the oil, then the onion, shallots and ginger. Fry until softened and golden.",
+          "ingredients": [
+            {"qty": "1 head", "item": "garlic", "note": "chopped; goes in with the pork"},
+            {"qty": "2 to 3", "item": "shallots", "note": "chopped"},
+            {"qty": "1 small", "item": "onion", "note": "chopped"},
+            {"qty": "3 cm", "item": "fresh ginger", "note": "grated, then muddled"},
+            {"item": "vegetable oil", "note": "for frying, amount not given"}
+          ],
+          "asides": [{"kind": "or", "text": "For a more traditional sauce, leave out the ginger."}],
+          "makes": ["fried aromatics", "chopped garlic"],
+          "source": ["28.1", "46.1", "47.1", "48.1", "49.1", "59.1", "61.1", "62.1", "62.2"]
+        },
+        {
+          "id": "brown-pork",
+          "during": "simmer-broth",
+          "part": "Meat sauce",
+          "title": "Cook the pork and stir in the soybean paste",
+          "instruction": "Add the pork and garlic. Sauté, stirring occasionally, until the pork releases its juices. Stir in the fermented soybean paste, or its substitute, until the meat is evenly coated and you can smell the aroma of the paste.",
+          "ingredients": [
+            {"from": "fried aromatics"},
+            {"qty": "500 g", "item": "ground pork", "note": "knuckle meat is the best"},
+            {"from": "chopped garlic"},
+            {
+              "or": [
+                {"qty": "350 g", "item": "Lao fermented soybean paste", "note": "mak tua nao, made of fermented soybeans, chile and garlic"},
+                {"item": "doubanjiang", "note": "amount not given"},
+                {"item": "doenjang", "note": "amount not given"},
+                [{"item": "miso", "note": "amount not given"}, {"item": "dried chile", "note": "or chile powder, to mix with the miso; amount not given"}]
+              ]
+            }
+          ],
+          "makes": "seasoned pork",
+          "source": ["16.4", "16.5", "44.1", "45.1", "63.1", "63.2", "64.1"]
+        },
+        {
+          "id": "simmer-sauce",
+          "during": "simmer-broth",
+          "part": "Meat sauce",
+          "title": "Simmer the sauce 20 to 25 minutes",
+          "instruction": "Add the diced tomatoes and the strained puree. Reduce the heat to low and simmer until the tomatoes are soft and the liquid has reduced, 20 to 25 minutes. Add sugar, pepper and salt to taste.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"from": "seasoned pork"},
+            {"from": "diced tomatoes"},
+            {"from": "strained tomato puree"},
+            {"item": "sugar", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "chicken bouillon", "note": "Knorr", "optional": true}
+          ],
+          "asides": [
+            {"kind": "careful", "text": "Be cautious with the salt, because the fermented soybean paste is salty."},
+            {"kind": "know", "text": "The page lists chicken Knorr as optional but never says when to add it. It also says that Chef Mao’s recipe leaves out bouillon and MSG, which are sometimes used locally."}
+          ],
+          "makes": "pork sauce",
+          "source": ["27.4", "50.1", "65.1", "65.2", "65.3", "65.4"]
+        },
+        {
+          "id": "set-out-greens",
+          "part": "To serve",
+          "title": "Set out the greens and condiments",
+          "instruction": "Fill a basket with the herbs and greens, and cut the limes into wedges. Set out any of the condiments you like. The snake beans are eaten raw in Laos, but you can blanch them and the bean sprouts if you prefer.",
+          "ingredients": [
+            {"item": "Thai basil"},
+            {"item": "sawtooth coriander", "note": "also called culantro"},
+            {"item": "fresh mint"},
+            {"item": "fresh dill", "optional": true},
+            {"item": "bean sprouts"},
+            {"or": [{"item": "watercress"}, {"item": "Chinese broccoli", "note": "or any other Asian leafy green"}, {"item": "bok choy"}]},
+            {"or": [{"item": "snake beans"}, {"item": "green beans"}]},
+            {"item": "lettuce", "optional": true},
+            {"item": "lime", "note": "cut into wedges"},
+            {
+              "mix": "any",
+              "or": [
+                {"item": "Thai chile", "note": "whole or chopped"},
+                {"item": "sweet chile sauce", "note": "Thai- or Vietnamese-style"},
+                {"item": "chile powder"},
+                {"item": "chiles in vinegar"},
+                {"item": "fish sauce"},
+                {"item": "soy sauce"},
+                {"item": "sugar"},
+                {"item": "vinegar"},
+                {"item": "pickled ginger", "note": "minced"},
+                {"item": "garlic"},
+                {"item": "MSG"},
+                {"item": "shrimp paste"}
+              ],
+              "optional": true
+            }
+          ],
+          "asides": [
+            {"kind": "know", "text": "Bird’s eye or Thai chiles are the most authentic and have more oomph than jalapeños, but any chile will do in a pinch."}
+          ],
+          "makes": ["basket of greens", "condiments"],
+          "source": ["19.1", "20.1", "54.1", "68.1", "68.2", "68.3", "68.4", "71.1", "72.1", "72.2", "72.3", "76.1", "76.2", "76.3"]
+        },
+        {
+          "id": "fill-bowls",
+          "part": "To serve",
+          "title": "Fill the bowls",
+          "instruction": "Put a handful of noodles in each bowl. If they are stuck together, gently loosen them with your fingers first. Pour the broth over them, boiling hot. Top with a few heaping spoonfuls of the pork sauce, and garnish with some scallions, cilantro, deep-fried garlic and deep-fried shallots.",
+          "ingredients": [
+            {"item": "rice noodles", "note": "sen khao soi, which are fresh, wide and flat, or any rice noodles; a handful for each bowl"},
+            {"from": "broth"},
+            {"from": "pork sauce"},
+            {"item": "scallions", "note": "chopped or slivered"},
+            {"item": "cilantro", "note": "chopped"},
+            {"item": "fried garlic", "note": "sliced and deep-fried"},
+            {"item": "fried shallots", "note": "deep-fried"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "Dried rice noodles can be used as a substitute. Soak them in hot water or boil them until cooked."}
+          ],
+          "makes": "bowls of khao soi",
+          "source": ["18.1", "52.1", "53.1", "67.1", "67.2", "67.3", "77.5", "77.6", "77.7"]
+        },
+        {
+          "id": "season-and-eat",
+          "part": "To serve",
+          "title": "Add the herbs, season and eat",
+          "instruction": "As soon as the bowls reach the table, pick off the best leaves of the Thai basil and mint, tear the sawtooth coriander into smaller pieces, and sink them into the hot broth so that they release their flavor. Quickly add the watercress and bean sprouts too, so that they can wilt in the soup. Then add condiments to taste: a pinch of this, a dash of that, a mix and a sip before adjusting. Finish with a big squeeze of lime.",
+          "ingredients": [{"from": "bowls of khao soi"}, {"from": "basket of greens"}, {"from": "condiments", "optional": true}],
+          "asides": [
+            {"kind": "know", "text": "The author was told to add the lime last, because its juice loses its fresh flavor the longer it sits in hot soup."},
+            {"kind": "know", "text": "Whether you eat the herbs is up to you. The author eats all of them except the tough sawtooth coriander, which she fishes out once it is spent."}
+          ],
+          "source": ["21.1", "21.2", "21.3", "21.4", "21.5", "22.2", "22.3", "23.1", "23.2", "68.1", "68.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "A noodle soup heaped with a “bolognese” of pork and fermented soybean paste. The paste helps turn the soup red, which gives the false impression that it is screamingly spicy. It is actually mild. It has no relation to northern Thai khao soi, a rich coconut curry noodle soup.",
+          "source": ["2.1", "5.1", "5.2", "5.3", "15.4"]
+        },
+        {
+          "title": "Chef Mao’s version",
+          "text": "Chef Mao of Popolo in Luang Prabang adapted this from Chef Khek’s recipe. It is not entirely traditional. A simple, aromatic vegetable broth with the zing of fresh ginger takes the place of the usual stock made with pork bones. The author finds the broth so easy that she does not miss the meat.",
+          "source": ["27.1", "27.2", "27.3", "28.4", "28.5"]
+        },
+        {
+          "title": "A pork-bone broth",
+          "text": "One of the author’s favorite khao soi shops in Luang Prabang chars the onion and ginger, then boils them with pork bones, carrot, daikon and celery. Its recipe is in the cookbook From Honeybees to Pepperwood, by Friends International.",
+          "source": ["28.2", "28.3"]
+        },
+        {
+          "title": "Seasoning at the table",
+          "text": "Everyone has their own combination of condiments. The author keeps things simple. If the stock is good, she thinks the soup needs no seasoning, except perhaps a glob of sweet chile sauce.",
+          "source": ["22.3", "22.4"]
+        },
+        {
+          "title": "Lettuce and beans",
+          "text": "In Laos, the lettuce and raw snake beans are eaten separately, dipped in shrimp paste, which is made from fermented shrimp. It is pungent and an acquired taste. Eaten plain, the lettuce and beans cleanse the palate and help cool a mouth burning from chile.",
+          "source": ["24.1", "24.2", "24.3", "24.4"]
+        },
+        {
+          "title": "Buying noodles",
+          "text": "Asian grocery stores sell fresh wide rice noodles, refrigerated or not, depending on how they are packaged. They can be labeled as pad Thai, Vietnamese banh pho, or in Chinese chow fun, chang fun, hor fun, Shahe fen or he fen. Fresh noodles have an expiry date and should be used soon after you buy them.",
+          "source": ["77.2", "77.3", "77.4"]
+        },
+        {
+          "title": "Mak tua nao",
+          "text": "To make this paste, soybeans are fried and simmered, then fermented with salt and chile for at least four months and ideally one to two years, until they are a thick, dark, ruddy paste. It is also used in some Lao dips, curries and soups.",
+          "source": ["15.2", "15.3"]
+        },
+        {
+          "title": "Mint",
+          "text": "The mint commonly used in Laos is water mint, which has small oval leaves, a slightly citrusy scent and a strong taste that goes well with noodle soup. Spearmint, the kind commonly sold in the West, works fine.",
+          "source": ["75.1", "75.2"]
+        },
+        {
+          "title": "Fried garlic and shallots",
+          "text": "Deep-fried shallots and garlic are easy to prepare, and can also be bought ready-made. The page points to a recipe by Andrea Nguyen, whose link was not saved.",
+          "source": ["74.1", "74.2"]
+        },
+        {
+          "title": "Without the soup",
+          "text": "In one village, a vendor snips rolls of noodles with scissors and shakes them in a small bag with a few spoons of the pork sauce and a dash of soy sauce. It is a cheap, easy snack, eaten dry and straight from the bag.",
+          "source": ["12.2", "12.3", "12.4"]
+        },
+        {
+          "title": "How the noodles are made",
+          "text": "Khao soi are the noodles as well as the soup. The name may come from khao, “rice,” and soi, “cut.” In the village the author visited, uncooked regular white rice, not sticky rice, is ground to a powder and mixed into a thick white batter with water, half of it boiling and half at room temperature. A ladleful is spread in an oiled, shallow rectangular pan and steamed over a wok until just set. The sheet is cooled, rolled up and cut into wide ribbons.",
+          "source": ["4.1", "4.2", "4.3", "4.4", "8.2", "9.1", "9.4", "10.1", "11.2"]
+        }
+      ]
+    }
+  ]
+}

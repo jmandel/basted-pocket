@@ -50,7 +50,7 @@
           "instruction": "While the water heats, put the oil, peanuts and orange rind in a large (12-inch) skillet over medium heat. Cook, shaking the pan occasionally, until the peanuts are golden and bubbling, 3 to 5 minutes. Immediately pour everything in the skillet over the red-pepper mixture, and set the bowl aside. As it sits, the flavors become more pronounced and fiery.",
           "minutes": {"active": 3},
           "ingredients": [
-            {"qty": "1/2 cup", "item": "neutral oil", "note": "like grapeseed or vegetable"},
+            {"qty": "1/2 cup", "item": "neutral oil", "note": "like grapeseed or vegetable; keep the rest for the chicken"},
             {"qty": "6 tablespoons", "item": "peanuts", "note": "roasted and salted, coarsely chopped"},
             {"qty": "1/2", "item": "orange", "note": "rind only, peeled into 2- to 3-inch strips"},
             {"from": "red-pepper mixture"}
@@ -115,8 +115,9 @@
       ],
       "readers": [
         {
-          "says": "Several readers found it bland, flat or one-dimensional. One says it was “two dimensional”, heat and everything else. One, who had added orange zest, garlic and ginger, ended up dousing it in soy sauce, and calls it a pass. Another would add ginger and more soy sauce, because it needed some umami and another aromatic. A reader who cooked it exactly as directed disagrees, and found it full of flavor.",
-          "tried": [3, 4, 6, 8, 17],
+          "says": "Several readers found it bland, flat or one-dimensional. One says it was “two dimensional”, heat and everything else, and would try garlic next time. One, who had added orange zest, garlic and ginger, ended up dousing it in soy sauce, and calls it a pass. Another would add ginger and more soy sauce, because it needed some umami and another aromatic. A reader who cooked it exactly as directed disagrees, and found it full of flavor.",
+          "tried": [3, 6, 8, 17],
+          "said": [4],
           "against": [23]
         },
         {"says": "One reader says it had heat but was missing some zing, and might use ponzu next time, perhaps just pouring the oil and peanuts over it to steep, without frying the orange rind.", "tried": [11]},
@@ -132,7 +133,7 @@
         },
         {"says": "One reader enjoyed it but found it pretty spicy, and felt it needed a vegetable side. Another will use a little less pepper next time.", "tried": [15], "said": [16]},
         {
-          "says": "One reader added minced garlic and sliced ginger to the chicken, and finished the dish with chopped cilantro, scallions and cucumber. Another comment lists the same additions in the same words.",
+          "says": "One reader added 4 cloves of minced garlic and 2 inches of sliced ginger to the chicken, and finished the dish with chopped cilantro, scallions and cucumber. Another comment lists the same additions in the same words.",
           "tried": [16],
           "said": [21],
           "change": [
@@ -151,7 +152,7 @@
           "change": [
             {"step": "make-chile-oil", "add": {"item": "garlic", "note": "amount not given"}},
             {"step": "make-chile-oil", "replace": ["put the oil, peanuts and orange rind in", "put the oil, peanuts, garlic and orange rind in"]},
-            {"step": "make-chile-oil", "replace": ["until the peanuts are golden and bubbling, 3 to 5 minutes. Immediately pour everything in the skillet over the red-pepper mixture, and set the bowl aside.", "until the peanuts are golden and bubbling and the garlic is crispy, 3 to 5 minutes. Immediately strain the oil over the red-pepper mixture. Chop up the crispy garlic and peanuts, stir them into the bowl with the orange rind, and set the bowl aside."]}
+            {"step": "make-chile-oil", "replace": ["until the peanuts are golden and bubbling, 3 to 5 minutes. Immediately pour everything in the skillet over the red-pepper mixture, and set the bowl aside.", "until the peanuts are golden and bubbling, 3 to 5 minutes, and the garlic is crispy. Immediately strain the oil over the red-pepper mixture. Chop up the crispy garlic and peanuts, stir them into the bowl with the orange rind, and set the bowl aside."]}
           ]
         },
         {"says": "One reader’s husband made it with ginger, garlic, red peppers for crunch, and orange zest in place of the rind. They say the crispy chicken is key.", "tried": [9]},
@@ -273,10 +274,12 @@
           ]
         },
         {
-          "says": "One reader squeezed the juice of the leftover orange generously over the noodles before eating, because all of the oil craved some citrus acid. They also chopped the rest of the fruit and tossed it with the noodles.",
+          "says": "One reader squeezed the juice of the leftover orange generously over the noodles before eating, because all of the oil craved some citrus acid. They also chopped the rest of the fruit and tossed it with the noodles. They call the dish pretty good overall.",
           "tried": [19],
           "change": [
             {"step": "make-chile-oil", "item": "orange", "set": {"qty": "1", "note": "rind of half peeled into 2- to 3-inch strips, fruit kept for serving"}},
+            {"step": "make-chile-oil", "makes": ["chile-peanut oil", "peeled orange"]},
+            {"step": "toss-noodles", "add": {"from": "peeled orange"}},
             {"step": "toss-noodles", "replace": ["Top with the chives and serve at once.", "Generously squeeze juice from the peeled orange over the noodles, then chop the remaining fruit and toss it in. Top with the chives and serve at once."]}
           ]
         },
@@ -297,7 +300,7 @@
           "said": [20, 24, 28]
         },
         {
-          "says": "One reader asks why not use good Chinese chili oil, to taste, and leave out the large amount of oil and the red-pepper flakes. They would add some grated zest to the soy sauce and sesame oil, and extra chili flakes to taste.",
+          "says": "One commenter asks why not use good Chinese chili oil, to taste, and leave out the large amount of oil and the red-pepper flakes. They would add some grated zest to the soy sauce and sesame oil, and extra chili flakes to taste.",
           "said": [18]
         },
         {
@@ -311,13 +314,18 @@
             {"step": "brown-chicken", "replace": ["until cooked through, 1 to 2 minutes more.", "until cooked through, 1 to 2 minutes more. Add the bok choy and cook for about 10 more minutes."]},
             {"step": "brown-chicken", "replace": ["Brown the chicken", "Brown the sausage and cook the bok choy"]},
             {"step": "brown-chicken", "replace": ["If you crave something green, throw in a quick-cooking green vegetable when you break up the chicken.", ""]},
-            {"step": "brown-chicken", "minutes": {"active": 16}}
+            {"step": "brown-chicken", "minutes": {"active": 16}},
+            {"step": "brown-chicken", "makes": "browned sausage and bok choy"},
+            {"step": "toss-noodles", "item": "browned chicken", "remove": true},
+            {"step": "toss-noodles", "add": {"from": "browned sausage and bok choy"}},
+            {"step": "toss-noodles", "replace": ["to coat the chicken, and stir", "to coat the sausage, and stir"]},
+            {"step": "toss-noodles", "replace": ["until the noodles and chicken are", "until the noodles and sausage are"]}
           ]
         },
         {"says": "One reader uses a mix of ground chicken and pork, and calls it almost a perfect recipe.", "tried": [2]},
         {"says": "One reader is not fond of the ground chicken, and might try chunks of breast or thigh.", "tried": [11]},
         {
-          "says": "One reader added oyster mushrooms and bok choy for a complete meal. They can’t have garlic or onion, and say it is great to find a stir-fry that doesn’t rely on them for flavor.",
+          "says": "One reader added oyster mushrooms and bok choy for a complete meal, without saying when they went in. They can’t have garlic or onion, and say it is great to find a stir-fry that doesn’t rely on them for flavor.",
           "tried": [10],
           "change": [
             {"step": "brown-chicken", "add": {"item": "oyster mushrooms", "note": "amount not given"}},

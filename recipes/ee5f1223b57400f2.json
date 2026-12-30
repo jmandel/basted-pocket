@@ -1,0 +1,109 @@
+{
+  "id": "ee5f1223b57400f2",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "ranchogordo.com, read on 2026-12-30",
+  "description": "Chickpeas baked slowly for three hours under layers of onion, garlic, peppers, celery and tomato, adapted from Diane Kochilas’s Ikaria.",
+  "recipes": [
+    {
+      "name": "Slow-Baked Garbanzos",
+      "equipment": [
+        {"item": "large pot"},
+        {"item": "ovenproof clay pan, such as a cazuela", "note": "with a lid if you have one, or parchment paper and aluminum foil"},
+        {"item": "strainer"}
+      ],
+      "before": [
+        {
+          "title": "Plan ahead",
+          "text": "The chickpeas boil for 15 minutes, simmer for 1 to 1 1/2 hours, and then bake for 3 hours in all. The dish also needs time to cool, because it tastes better warm or at room temperature than hot.",
+          "source": ["7.10", "7.14", "7.15", "7.18", "7.20", "7.29", "7.30", "7.32"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "cook-chickpeas",
+          "title": "Simmer the chickpeas until almost soft, 1 to 1½ hours",
+          "instruction": "Put the chickpeas and one of the bay leaves in a large pot with plenty of water. Bring to a rapid boil and keep it boiling for 15 minutes. Reduce the heat to medium-low and simmer gently until the chickpeas are almost soft, about 1 to 1½ hours. Strain them, and save the cooking liquid.",
+          "minutes": {"wait": 75},
+          "ingredients": [
+            {"qty": "1 pound", "item": "dried chickpeas", "note": "the author uses Rancho Gordo garbanzo beans"},
+            {"qty": "1", "item": "bay leaf", "unclear": true},
+            {"item": "water", "note": "plenty, for cooking"}
+          ],
+          "asides": [{"kind": "know", "text": "The time will vary wildly if your chickpeas are older, or a brand other than Rancho Gordo."}],
+          "makes": ["almost cooked chickpeas", "chickpea cooking liquid"],
+          "source": ["7.17", "7.18", "7.19", "7.20", "7.21", "7.22"]
+        },
+        {
+          "id": "layer-pan",
+          "title": "Layer the chickpeas and vegetables",
+          "instruction": "Heat the oven to 325°F. Put the drained chickpeas in an ovenproof clay pan, such as a cazuela, and add enough of their cooking liquid to come ⅔ of the way up the chickpeas. Add the thyme, rosemary and the remaining bay leaves, and salt lightly. Layer the onions over the chickpeas, then the garlic, the peppers, the celery and finally the tomatoes, salting each layer very lightly as you go. Finish with the olive oil.",
+          "ingredients": [
+            {"from": "almost cooked chickpeas"},
+            {"from": "chickpea cooking liquid", "note": "enough to come ⅔ of the way up the chickpeas"},
+            {"qty": "6 medium sprigs", "item": "fresh thyme"},
+            {"qty": "2 medium sprigs", "item": "fresh rosemary"},
+            {"qty": "2", "item": "bay leaves", "unclear": true},
+            {"item": "salt", "note": "a little for each layer"},
+            {"qty": "3 large", "item": "red onions", "note": "halved and sliced"},
+            {"qty": "3 cloves", "item": "garlic", "note": "peeled and thinly sliced"},
+            {"qty": "1", "item": "red bell pepper", "note": "cleaned and sliced into 1/4-inch rings"},
+            {"qty": "1", "item": "green bell pepper", "note": "cleaned and sliced into 1/4-inch rings"},
+            {"qty": "1", "item": "orange bell pepper", "note": "cleaned and sliced into 1/4-inch rings"},
+            {"qty": "1 stalk", "item": "celery", "note": "sliced into matchstick-sized pieces"},
+            {"qty": "2 to 3 large", "item": "fresh tomatoes", "note": "sliced"},
+            {"qty": "1/2 cup", "item": "extra-virgin olive oil"}
+          ],
+          "asides": [{"kind": "or", "text": "The original recipe uses a carrot. The author had celery on hand, so he used that."}],
+          "makes": "layered chickpeas",
+          "source": ["7.9", "7.17", "7.23", "7.24", "7.25", "7.26", "7.27", "7.34", "7.35"]
+        },
+        {
+          "id": "bake-covered",
+          "title": "Bake covered for 2½ hours",
+          "instruction": "Cover the pan with its lid, or with a piece of parchment paper and aluminum foil if you do not have one. Bake for 2½ hours.",
+          "minutes": {"wait": 150},
+          "ingredients": [{"from": "layered chickpeas"}],
+          "makes": "covered baked chickpeas",
+          "source": ["7.28", "7.29"]
+        },
+        {
+          "id": "bake-uncovered",
+          "title": "Uncover and bake 30 minutes more",
+          "instruction": "Take off the lid, or the foil and parchment, and bake for another 30 minutes. The liquid should be absorbed and the top just starting to char.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "covered baked chickpeas"}],
+          "makes": "baked chickpeas",
+          "source": ["7.30", "7.31"]
+        },
+        {
+          "id": "cool-and-serve",
+          "title": "Cool to warm or room temperature, then serve",
+          "instruction": "Take the pan out of the oven and let it cool until warm or at room temperature. Be sure to let it cool down, because the author thinks that straight out of the oven it just tastes like heat. Crack plenty of black pepper over the top and serve.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "baked chickpeas"}, {"item": "black pepper", "note": "plenty, freshly cracked"}],
+          "asides": [
+            {"kind": "know", "text": "The original recipe says you can serve this hot, warm or at room temperature. The author liked it best at room temperature."}
+          ],
+          "source": ["7.12", "7.13", "7.14", "7.15", "7.32", "7.33"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The vegetables end up with a great melt-in-your-mouth texture, and make a sauce with the chickpeas and olive oil.",
+          "source": ["7.11"]
+        },
+        {
+          "title": "Leftovers",
+          "text": "The author tossed his leftovers with some ham the next day. That was mighty fine, he says, but perhaps gilding the lily.",
+          "source": ["7.15", "7.16"]
+        },
+        {
+          "title": "Where it comes from",
+          "text": "This is adapted from Diane Kochilas’s cookbook Ikaria, about the food of the Greek island known as the place where people forget to die. The people there eat whole foods, little meat and plenty of beans.",
+          "source": ["7.3", "7.4", "7.6", "7.17"]
+        }
+      ]
+    }
+  ]
+}

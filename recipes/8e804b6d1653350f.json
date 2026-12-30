@@ -1,0 +1,215 @@
+{
+  "id": "8e804b6d1653350f",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "maangchi.com, read on 2026-12-30",
+  "title": "Korean Noodle Soup (Guksu, 국수)",
+  "description": "Thin wheat noodles in anchovy stock, topped with a spicy kimchi mixture, ground sesame seeds and seaweed flakes.",
+  "corrections": [
+    "The saved copy had no ingredients or steps. Both were read again from the original page.",
+    "The page lists 4 green onions for the stock, but its method adds only green onion roots. Both are given as they stand."
+  ],
+  "misfits": [
+    {
+      "source": "Add 2 or 2½ cups of the hot stock to the noodles.",
+      "problem": "Each bowl takes its own amount out of 10 cups of stock, and some of the same stock is first ladled over the noodles and drained back. A \"from\" row cannot show how much of the stock is used and how much is left over.",
+      "did": "Kept the amount in the instruction, marked so that it does not scale, and said in \"before\" that there will be leftovers."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Korean Noodle Soup (Guksu)",
+      "yield": "Serves 2",
+      "equipment": [
+        {"item": "large saucepan with a lid", "note": "for the stock"},
+        {"item": "large pot with a lid", "note": "for the noodles"},
+        {"item": "strainer and ladle"}
+      ],
+      "before": [
+        {
+          "title": "Cook the noodles last",
+          "text": "The best way to make guksu is to prepare the stock and the kimchi mixture first, then cook the noodles rapidly and put the soup together just before serving. That way the noodles don’t have time to sit and get soggy. They should be fresh and snappy when served, and the soup hot and quickly slurped.",
+          "source": ["47.1", "47.2", "47.3"]
+        },
+        {
+          "title": "Leftover stock",
+          "text": "The recipe makes about {10 cups} of stock. That is enough for a couple of bowls, with leftovers you can freeze or keep in the fridge for up to 4 days.",
+          "source": ["25.1", "32.1"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "make-stock",
+          "part": "Anchovy stock",
+          "title": "Simmer the stock 50 minutes",
+          "instruction": "Combine the water, radish, onion, green onion roots, anchovies and kelp in a large saucepan. Cover and cook over medium-high heat for 30 minutes. Turn the heat down to low and boil for another 20 minutes. Turn off the heat and strain; you will get about {10 cups} of stock. Stir in the salt.",
+          "minutes": {"wait": 50},
+          "ingredients": [
+            {"qty": "14 cups", "item": "water"},
+            {"or": [
+              {"qty": "8 ounces", "item": "Korean radish", "note": "sliced thinly"},
+              {"qty": "8 ounces", "item": "daikon", "note": "sliced thinly"}
+            ]},
+            {"qty": "1 medium", "also": "about 7 ounces", "item": "onion", "note": "sliced"},
+            {"qty": "4", "item": "green onions", "note": "roots"},
+            {"qty": "18 to 20 large", "item": "dried anchovies", "note": "heads and guts removed"},
+            {"qty": "1 ounce", "item": "dried kelp"},
+            {"qty": "2 1/2 teaspoons", "item": "salt"}
+          ],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "The page lists 4 green onions for the stock, but its method adds only the roots and never says what to do with the rest. The kimchi mix has 4 chopped green onions of its own."
+            }
+          ],
+          "makes": "stock",
+          "source": ["32.1", "33.1", "34.1", "35.1", "36.1", "37.1", "38.1", "39.1", "48.1", "49.1", "50.1", "51.1", "51.2", "51.3"]
+        },
+        {
+          "id": "mix-kimchi",
+          "during": "make-stock",
+          "part": "Spicy kimchi mix",
+          "title": "Make the spicy kimchi mix",
+          "instruction": "Put everything in a bowl and mix well. Set aside.",
+          "ingredients": [
+            {"qty": "4", "item": "green onions", "note": "chopped"},
+            {"qty": "4 ounces", "also": "about 1/2 to 2/3 cup", "item": "kimchi", "note": "fermented, chopped"},
+            {"qty": "2 tablespoons", "item": "gochujang", "note": "hot pepper paste"},
+            {"qty": "1 teaspoon", "item": "honey"},
+            {"qty": "2 teaspoons", "item": "toasted sesame oil"}
+          ],
+          "makes": "kimchi mix",
+          "source": ["40.1", "41.1", "42.1", "43.1", "44.1", "45.1", "52.1", "53.1", "53.2"]
+        },
+        {
+          "id": "cook-noodles",
+          "part": "Noodles",
+          "title": "Cook and rinse the noodles",
+          "instruction": "Bring a large pot of water to a boil. Add the noodles and stir them with a wooden spoon so that they don’t stick together. Cover and cook over medium heat until they start boiling over, 3 to 4 minutes. Open the lid, lower the heat to low and stir. Cook for another minute, until the noodles are nicely cooked. Taste one: it should be chewy, with nothing hard in it as you chew. Strain the noodles, rinse them in cold water a couple of times, and strain them again. Divide them into {2} portions, each in its own serving bowl or pot.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"item": "water", "note": "a large pot of it, for boiling"},
+            {"qty": "10 ounces", "item": "somyeon", "note": "thin wheat flour noodles"}
+          ],
+          "makes": "bowls of noodles",
+          "source": ["28.1", "54.1", "55.1", "55.2", "56.1", "57.1", "57.2", "57.3", "58.1", "58.2", "58.3"]
+        },
+        {
+          "id": "warm-noodles",
+          "part": "To serve",
+          "title": "Warm the noodles with hot stock",
+          "instruction": "Have the stock bubbling hot. Ladle a bit of it over the noodles, then use a strainer to drain it back into the stockpot, so it can be heated again. Do this a couple of times, until the noodles are heated up. They have been rinsed in cold water, and would cool the soup down.",
+          "ingredients": [{"from": "bowls of noodles"}, {"from": "stock"}],
+          "makes": ["warm noodles", "hot stock"],
+          "source": ["59.1", "60.1", "60.2", "60.3"]
+        },
+        {
+          "id": "assemble",
+          "part": "To serve",
+          "title": "Put the soup together and serve at once",
+          "instruction": "Add {=2 or 2 1/2 cups} of the hot stock to each bowl of noodles. Place the kimchi mix, ground sesame seeds and seaweed flakes in the center of the soup. Add a poached egg on top if you made one. Serve hot and eat immediately.",
+          "ingredients": [
+            {"from": "warm noodles"},
+            {"from": "hot stock"},
+            {"from": "kimchi mix"},
+            {"qty": "1 tablespoon", "item": "toasted sesame seeds", "note": "ground"},
+            {"qty": "1 sheet", "item": "gim", "note": "seaweed paper, toasted, then crushed in a plastic bag to make flakes (gimgaru)"},
+            {"qty": "2", "item": "eggs", "note": "poached", "optional": true}
+          ],
+          "source": ["29.1", "30.1", "31.1", "61.1", "61.2", "62.1", "63.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This version of guksu is spicy and savory. The anchovies, kelp, radish and onion give the stock plenty of flavor and umami and a bit of sweetness. When the mix of kimchi, green onions, honey, sesame oil and hot pepper paste meets that savory stock, it creates a unique, unforgettable flavor.",
+          "source": ["21.1", "21.2", "24.1", "24.2", "24.3", "24.4"]
+        },
+        {
+          "title": "Using the leftover stock",
+          "text": "The stock is a good base for many other dishes. Add it to stews or soup, or use it as the author does to make steamed eggs in an earthenware pot (ttukbaegi-gyeranjjim).",
+          "source": ["24.3", "25.2"]
+        },
+        {
+          "title": "The traditional way",
+          "text": "The author learned this version from a friend from Gyeongsang province. The traditional way uses anchovy or beef stock, with hot pepper flakes and chopped green onions as a garnish. To make it look fancy, you can top it with sautéed zucchini, marinated and cooked beef strips, and strips of pan-fried egg (gyeran-jidan).",
+          "source": ["23.1", "23.2", "23.3", "23.4"]
+        },
+        {
+          "title": "When to serve it",
+          "text": "With kimchi and anchovies on hand, the author can always make this quickly for lunch or when people suddenly come over. It is also a special-occasion dish. Koreans traditionally associate long thin noodles with longevity, so guksu is often served at birthday parties, to wish for a long life, and at weddings, to wish for a long marriage.",
+          "source": ["21.3", "22.1"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader makes a lazy version when they come home late at night and hungry. They use store-bought chicken stock and dehydrated noodles, and simply pour in a raw egg at the end. They still find it delicious, because the kimchi mix makes the dish, and say a good kimchi means a delicious meal.",
+          "tried": [6]
+        },
+        {
+          "says": "For a reader whose Korean grocery store has no dried anchovies, Maangchi, the author, suggests any of your favorite stocks, such as beef, chicken or vegetable. The reader had asked about fish sauce, which she does not mention.",
+          "said": [24, 23],
+          "change": [
+            {"step": "make-stock", "removeStep": true},
+            {"step": "warm-noodles", "item": "stock", "remove": true},
+            {"step": "warm-noodles", "add": {"or": [
+              {"item": "beef stock", "note": "amount not given"},
+              {"item": "chicken stock", "note": "amount not given"},
+              {"item": "vegetable stock", "note": "amount not given"}
+            ]}}
+          ]
+        },
+        {
+          "says": "One reader used anchovy dashida, a soup stock powder, in place of the dried anchovies.",
+          "tried": [3],
+          "change": [
+            {"step": "make-stock", "item": "dried anchovies", "set": {"item": "dashida", "qty": null, "note": "anchovy, amount not given"}},
+            {"step": "make-stock", "replace": ["green onion roots, anchovies and kelp", "green onion roots, dashida and kelp"]}
+          ]
+        },
+        {
+          "says": "One reader made it vegan, without fish or egg. They used vegan stock with kelp and shiitake mushrooms.",
+          "tried": [[7, 9]],
+          "change": [
+            {"step": "make-stock", "item": "dried anchovies", "remove": true},
+            {"step": "make-stock", "add": {"item": "shiitake mushrooms", "unclear": true, "note": "amount not given"}},
+            {"step": "make-stock", "replace": ["green onion roots, anchovies and kelp", "green onion roots, shiitake mushrooms and kelp"]},
+            {"step": "assemble", "item": "eggs", "remove": true},
+            {"step": "assemble", "replace": ["Add a poached egg on top if you made one. ", ""]}
+          ]
+        },
+        {
+          "says": "One reader forgot to buy the gim, but still found the soup fantastic, and the broth was a huge hit.",
+          "tried": [11],
+          "change": [
+            {"step": "assemble", "item": "gim", "remove": true},
+            {"step": "assemble", "replace": ["the kimchi mix, ground sesame seeds and seaweed flakes", "the kimchi mix and ground sesame seeds"]}
+          ]
+        },
+        {
+          "says": "One reader finds gim really hard to get and asked whether nori would do, and whether to toast it. Maangchi says that gim is called nori in Japanese. She does not say whether to toast it.",
+          "said": [15, 14],
+          "change": [{"step": "assemble", "item": "gim", "set": {"item": "nori"}}]
+        },
+        {
+          "says": "One reader poaches the egg in a ladle in the stock, as Maangchi does in her video, but only the edges cook and the middle stays raw. They wonder if their stock is not hot enough; no answer was saved.",
+          "tried": [13]
+        },
+        {"says": "Adding mushrooms is a great idea, Maangchi told a reader.", "said": [2]},
+        {
+          "says": "A reader wants to make this for guests who are sensitive to gluten, and asked for gluten-free noodles or a good substitute. No answer was saved.",
+          "said": [10]
+        },
+        {
+          "says": "Maangchi freezes all her leftover stock in one container. When she needs it, she boils it in a pot, and keeps what is still left in the fridge, where it is fine for a couple of days. A reader had asked whether to freeze it in 1-cup portions.",
+          "tried": [20],
+          "said": [19]
+        },
+        {
+          "says": "One reader who lived in Uzbekistan for many years describes a different guksu, popular there as a cold summer soup. The base is chilled water with soy sauce, monosodium glutamate, vinegar and sugar. Into it go thin noodles and a lot of salads and other additions, such as fried beef with cabbage, fresh cucumbers, tomatoes, green onion and thin egg pancakes. Maangchi often goes to a restaurant to eat it.",
+          "said": [25, 26]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 4, 5, 8, 12, 16, 17, 18, 21, 22, 27, 28, 29, 30, 31, 32, 33]
+}

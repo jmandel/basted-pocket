@@ -59,7 +59,7 @@
           "id": "brown-onion",
           "part": "Soup",
           "title": "Brown the chopped onion",
-          "instruction": "Set a large Dutch oven or stockpot, at least {=10 quarts}, over medium heat and add the oil. When the oil shimmers, add the chopped onion and the salt. Cook, stirring regularly, until the onion is tender and golden brown, 16 to 18 minutes. Add the garlic and cook, stirring constantly, for 1 minute.",
+          "instruction": "Set a large Dutch oven or stockpot, at least {=10 quarts}, over medium heat and add {4 tablespoons} of the oil. When the oil shimmers, add the chopped onion and the salt. Cook, stirring regularly, until the onion is tender and golden brown, 16 to 18 minutes. Add the garlic and cook, stirring constantly, for 1 minute.",
           "minutes": {"active": 17},
           "ingredients": [
             {"qty": "4 tablespoons", "item": "extra-virgin olive oil"},
@@ -100,7 +100,7 @@
           "id": "add-kashk",
           "part": "Soup",
           "title": "Stir in the kashk",
-          "instruction": "Put the kashk in a medium bowl. Add a ladle or two of the hot soup and whisk until the kashk dissolves, then add the mixture to the pot. The kashk will change the color of the soup from bright to milky green.",
+          "instruction": "Put the kashk for the soup in a medium bowl, and save the rest for serving. Add a ladle or two of the hot soup and whisk until the kashk dissolves, then add the mixture to the pot. The kashk will change the color of the soup from bright to milky green.",
           "ingredients": [
             {"from": "bean and greens soup"},
             {"qty": "1 1/2 cups", "item": "liquid kashk", "note": "Persian sun-dried yogurt or whey"}
@@ -129,7 +129,7 @@
           "part": "Garnishes",
           "during": "cook-noodles",
           "title": "Fry the sliced onion",
-          "instruction": "Set a medium frying pan over medium-high heat. When the pan is hot, add the oil. When the oil shimmers, add the sliced onion and the salt. Cook, stirring regularly, until the onion is golden brown and caramelized, 16 to 18 minutes. Spread it on a plate lined with paper towels to absorb the excess oil, and let it cool.",
+          "instruction": "Set a medium frying pan over medium-high heat. When the pan is hot, add {2 tablespoons} of the oil. When the oil shimmers, add the sliced onion and the salt. Cook, stirring regularly, until the onion is golden brown and caramelized, 16 to 18 minutes. Spread it on a plate lined with paper towels to absorb the excess oil, and let it cool.",
           "minutes": {"active": 16},
           "ingredients": [
             {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
@@ -144,7 +144,7 @@
           "part": "Garnishes",
           "during": "cook-noodles",
           "title": "Make the mint oil",
-          "instruction": "Wipe out the frying pan and return it to medium heat. Add the oil and warm it gently over low heat, then stir in the dried mint and take the pan off the heat. Set the mint oil aside to steep for at least 5 minutes.",
+          "instruction": "Wipe out the frying pan and return it to medium heat. Add the remaining oil and warm it gently over low heat, then stir in the dried mint and take the pan off the heat. Set the mint oil aside to steep for at least 5 minutes.",
           "minutes": {"wait": 5, "atLeast": true},
           "ingredients": [
             {"qty": "1/3 cup", "item": "extra-virgin olive oil"},
@@ -159,7 +159,7 @@
           "part": "Garnishes",
           "during": "cook-noodles",
           "title": "Thin the kashk for drizzling",
-          "instruction": "Put the kashk in a small bowl and thin it with a few tablespoons of water, until it has the texture of thin yogurt. Set it aside.",
+          "instruction": "Put the kashk for serving in a small bowl and thin it with a few tablespoons of water, until it has the texture of thin yogurt. Set it aside.",
           "ingredients": [
             {"qty": "1/2 cup", "item": "liquid kashk", "note": "for serving"},
             {"qty": "a few tablespoons", "item": "water"}
@@ -250,13 +250,13 @@
             {"step": "add-kashk", "item": "liquid kashk", "remove": true},
             {"step": "add-kashk", "add": {"or": [{"qty": "1 1/2 cups", "item": "Greek yogurt"}, {"qty": "1 1/2 cups", "item": "sour cream"}]}},
             {"step": "add-kashk", "replace": ["Stir in the kashk", "Stir in the yogurt or sour cream"]},
-            {"step": "add-kashk", "replace": ["Put the kashk in a medium bowl.", "Put the yogurt or sour cream in a medium bowl."]},
+            {"step": "add-kashk", "replace": ["Put the kashk for the soup in a medium bowl,", "Put the yogurt or sour cream for the soup in a medium bowl,"]},
             {"step": "add-kashk", "replace": ["whisk until the kashk dissolves", "whisk until it dissolves"]},
             {"step": "add-kashk", "replace": ["The kashk will change the color", "It will change the color"]},
             {"step": "thin-kashk", "item": "liquid kashk", "remove": true},
             {"step": "thin-kashk", "add": {"or": [{"qty": "1/2 cup", "item": "Greek yogurt"}, {"qty": "1/2 cup", "item": "sour cream"}], "note": "for serving"}},
             {"step": "thin-kashk", "replace": ["Thin the kashk for drizzling", "Thin the yogurt or sour cream for drizzling"]},
-            {"step": "thin-kashk", "replace": ["Put the kashk in a small bowl", "Put the yogurt or sour cream in a small bowl"]},
+            {"step": "thin-kashk", "replace": ["Put the kashk for serving in a small bowl", "Put the yogurt or sour cream for serving in a small bowl"]},
             {"step": "thin-kashk", "makes": "thinned yogurt or sour cream"},
             {"step": "add-kashk", "makes": "soup with yogurt or sour cream"},
             {"step": "cook-noodles", "item": "soup with kashk", "remove": true},

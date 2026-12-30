@@ -1,0 +1,370 @@
+{
+  "id": "309a3c4b487f365d",
+  "sourceHash": "f060aeb35d08",
+  "recipes": [
+    {
+      "name": "Brothy Cod With Peas and Mushrooms",
+      "yield": "Serves 4",
+      "totalMinutes": 30,
+      "equipment": [{"item": "large pot or Dutch oven", "qty": "1"}],
+      "steps": [
+        {
+          "id": "soften-onion",
+          "title": "Soften the onion, garlic and ginger",
+          "instruction": "In a large pot or Dutch oven, heat the oil over medium heat. Add the onion and cook, stirring occasionally, until softened, about 3 minutes. Add the garlic and ginger and cook, stirring, until fragrant, 1 minute.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1/2 small", "also": "about 1/2 cup", "item": "yellow onion", "note": "thinly sliced"},
+            {"qty": "3 cloves", "item": "garlic", "note": "thinly sliced"},
+            {"qty": "2 tablespoons", "item": "fresh ginger", "note": "minced"}
+          ],
+          "makes": "softened onion mixture",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "toast-couscous",
+          "title": "Brown the mushrooms and toast the couscous",
+          "instruction": "Add the mushrooms and the remaining {1 tablespoon} of oil to the pot, and season with salt and pepper. Cook, stirring occasionally, until the mushrooms are lightly golden, about 3 minutes. Add the couscous or other small pasta and stir until lightly toasted, about 2 minutes.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "softened onion mixture"},
+            {"qty": "6 ounces", "also": "about 2 cups", "item": "fresh shiitake mushrooms", "note": "stemmed and sliced 1/4 inch thick"},
+            {"qty": "1 tablespoon", "item": "extra-virgin olive oil"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"},
+            {"or": [
+              {"qty": "1 cup", "item": "pearl couscous"},
+              {"item": "ditalini", "note": "amount not given"},
+              {"item": "orzo", "note": "amount not given"}
+            ]}
+          ],
+          "asides": [{"kind": "know", "text": "Ditalini, orzo and other small pastas are good substitutes for the couscous, but the cooking time may need adjusting."}],
+          "makes": "toasted couscous mixture",
+          "source": ["2.1", "2.2", "2.3", "intro.5"]
+        },
+        {
+          "id": "simmer-couscous",
+          "title": "Simmer the couscous in the broth",
+          "instruction": "Add the clam juice and water, and bring to a boil over high heat. Reduce the heat to medium and simmer until the couscous is al dente, about 10 minutes.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"from": "toasted couscous mixture"},
+            {"qty": "1 (8-ounce) bottle", "item": "clam juice"},
+            {"qty": "5 cups", "item": "water"}
+          ],
+          "makes": "couscous in broth",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "cook-cod",
+          "title": "Cook the cod and peas",
+          "instruction": "Add the cod and peas and bring the broth back to a simmer. Cook, stirring occasionally, until the fish is flaky and cooked through and the couscous is tender, about 5 minutes longer. Stir in the scallions, and season with salt and pepper.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "couscous in broth"},
+            {"qty": "1 1/2 pounds", "item": "cod", "note": "skinless fillet, cut into 1 1/2-inch pieces"},
+            {"qty": "1 cup", "item": "frozen peas", "note": "thawed"},
+            {"qty": "1/4 cup", "item": "scallions", "note": "chopped"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "makes": "brothy cod",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "serve",
+          "title": "Divide among bowls and serve",
+          "instruction": "Divide the cod, vegetables and couscous among bowls, and top them off with the remaining broth. Serve warm.",
+          "ingredients": [{"from": "brothy cod"}],
+          "source": ["5.1", "5.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The cod is poached until tender and flaky in a light, flavorful broth, with rich shiitake mushrooms, aromatic garlic and a generous boost of bright ginger. Toasting the couscous before boiling it adds nutty notes to the soup, and it is delightfully chewy.",
+          "source": ["intro.1", "intro.3", "intro.4", "intro.5"]
+        },
+        {
+          "title": "Clam juice",
+          "text": "Bottled clam juice is versatile but underused. It is perfect for weeknights, when you want a shortcut to big flavor, and it gives any broth a subtle, briny backbone.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers found the soup bland, or wished it had more flavor. One of them had followed the steps exactly, and felt that it wanted something, anything, to make it a bit richer. Another had used fish base in place of the clam juice, and wondered if that was why. But one reader who experimented with many of the suggestions here, over a number of attempts, decided that the original recipe is exactly right: the flavor is subtle, and that is the point.",
+          "tried": [3, 4, 5, 8, 17, 18],
+          "against": [21]
+        },
+        {
+          "says": "The most common addition is miso paste, usually about 2 tablespoons, and most who added that much liked the result. Two of them used white miso and one used yellow. One stirred it into the clam juice and water and was still underwhelmed the first night. Another will add it early next time, before the liquid.",
+          "tried": [10, 18, 20, 26, 28],
+          "change": [
+            {"step": "simmer-couscous", "add": {"qty": "2 tablespoons", "item": "miso", "note": "white or yellow"}},
+            {"step": "simmer-couscous", "replace": ["Add the clam juice and water,", "Add the clam juice, water and miso,"]}
+          ]
+        },
+        {
+          "says": "Other readers used less miso, or more. One added a teaspoon because the broth was a little lacking, and it seemed a good add. One used a tablespoon and one a heaping tablespoon. Another puts in about 1/4 cup with the stock, but also doubles the couscous.",
+          "tried": [11, 13, 15, 17]
+        },
+        {
+          "says": "One reader found the soup a little bland right off the pot, and liked it better hot with soy sauce and a bit of miso added at serving. They kept the leftovers without either, and as a cold dish the clarity of the ginger was great.",
+          "tried": [5],
+          "change": [
+            {"step": "serve", "add": {"item": "soy sauce", "note": "amount not given"}},
+            {"step": "serve", "add": {"item": "miso", "note": "a bit"}},
+            {"step": "serve", "replace": ["Serve warm.", "Add the soy sauce and miso, and serve hot."]}
+          ]
+        },
+        {
+          "says": "Several readers added soy sauce, all of them along with miso. One used 1 tablespoon and one a dash, and another says that lemon and some soy improved the soup.",
+          "tried": [11, 20, 28],
+          "change": [
+            {"step": "simmer-couscous", "add": {"qty": "1 tablespoon", "item": "soy sauce"}},
+            {"step": "simmer-couscous", "replace": ["Add the clam juice", "Add the soy sauce, clam juice"]}
+          ]
+        },
+        {
+          "says": "Two readers used chicken stock or broth in place of the water. One was skeptical that the broth would have enough flavor, and found the dish very tasty this way. The other used less of it than the recipe calls for, so that it would not be too soupy. Another thinks chicken broth might give the soup more depth.",
+          "tried": [6, 28],
+          "said": [7],
+          "change": [
+            {"step": "simmer-couscous", "item": "water", "set": {"item": "chicken stock"}},
+            {"step": "simmer-couscous", "replace": ["clam juice and water", "clam juice and stock"]}
+          ]
+        },
+        {
+          "says": "Two readers used vegetable broth in place of the water. Both made other changes too, including miso and more garlic or ginger.",
+          "tried": [11, 13],
+          "change": [
+            {"step": "simmer-couscous", "item": "water", "set": {"item": "vegetable broth"}},
+            {"step": "simmer-couscous", "replace": ["clam juice and water", "clam juice and broth"]}
+          ]
+        },
+        {
+          "says": "Other readers also cooked it with stock or broth. One used a can of fish stock and 3 cups of vegetable stock, one 2 cups of vegetable stock, one 4 cups of seafood stock instead of the 5 cups of water, and one “veggie chicken broth”. Two others just say stock or broth. One reader’s next idea is mushroom broth or vegetable stock.",
+          "tried": [2, 10, 15, 16, 22, 27],
+          "said": [18]
+        },
+        {
+          "says": "One reader says not to use water at all, and to replace the 5 cups with 4 cups of mushroom broth and 1 cup of any white wine.",
+          "said": [24],
+          "change": [
+            {"step": "simmer-couscous", "item": "water", "remove": true},
+            {"step": "simmer-couscous", "add": {"qty": "4 cups", "item": "mushroom broth"}},
+            {"step": "simmer-couscous", "add": {"qty": "1 cup", "item": "white wine"}},
+            {"step": "simmer-couscous", "replace": ["clam juice and water", "clam juice, broth and wine"]}
+          ]
+        },
+        {
+          "says": "One reader used 1/2 cup of white wine, along with vegetable broth and extra clam juice. Another is thinking of adding 1/2 cup to the mushrooms, onion, garlic and ginger.",
+          "tried": [11],
+          "said": [18]
+        },
+        {
+          "says": "Dashi is another way to build up the broth. One reader used 2 cups of bonito dashi, made from powder, as well as the clam juice, and everyone in the family loved it. Another added 2 tablespoons of dashi with miso and soy sauce.",
+          "tried": [19, 20]
+        },
+        {
+          "says": "One reader added Trader Joe’s Mushroom & Company umami seasoning blend, and thought it a nice addition. Another, who wanted more richness, wonders about the soaking water from dried mushrooms, a little butter, or more herbs.",
+          "tried": [7],
+          "said": [4]
+        },
+        {
+          "says": "Five cups of water is too much for some. One reader says it added to the blandness, and would use 3 cups next time and add miso. One will use only 4 cups of liquid next time. Another used less broth than the recipe’s water, so that it would not be too soupy.",
+          "tried": [2, 3, 28]
+        },
+        {
+          "says": "For a brothier soup, one reader suggests halving the couscous, particularly if you are planning for leftovers.",
+          "said": [1],
+          "change": [{"step": "toast-couscous", "item": "pearl couscous", "set": {"qty": "1/2 cup"}}]
+        },
+        {
+          "says": "One reader likes to double the couscous, and uses stock instead of water.",
+          "tried": [15],
+          "change": [
+            {"step": "toast-couscous", "item": "pearl couscous", "set": {"qty": "2 cups"}},
+            {"step": "simmer-couscous", "item": "water", "set": {"item": "stock"}},
+            {"step": "simmer-couscous", "replace": ["clam juice and water", "clam juice and stock"]}
+          ]
+        },
+        {"says": "One reader had no couscous and used orzo, which worked fine.", "tried": [6]},
+        {
+          "says": "One reader used 1/2 cup of uncooked ditalini instead of the couscous, and cooked it separately, which sped things along. They added it with the peas and fish.",
+          "tried": [22],
+          "change": [
+            {"step": "toast-couscous", "item": "pearl couscous", "remove": true},
+            {"step": "toast-couscous", "replace": ["Brown the mushrooms and toast the couscous", "Brown the mushrooms"]},
+            {"step": "toast-couscous", "replace": [" Add the couscous or other small pasta and stir until lightly toasted, about 2 minutes.", ""]},
+            {"step": "toast-couscous", "replace": ["Ditalini, orzo and other small pastas are good substitutes for the couscous, but the cooking time may need adjusting.", ""]},
+            {"step": "toast-couscous", "minutes": {"active": 3}},
+            {"step": "toast-couscous", "makes": "mushroom mixture"},
+            {"step": "simmer-couscous", "replace": ["Simmer the couscous in the broth", "Boil the broth and cook the ditalini"]},
+            {"step": "simmer-couscous", "replace": ["Reduce the heat to medium and simmer until the couscous is al dente, about 10 minutes.", "Meanwhile, cook the ditalini in a separate pot."]},
+            {"step": "simmer-couscous", "minutes": null},
+            {"step": "simmer-couscous", "item": "toasted couscous mixture", "remove": true},
+            {"step": "simmer-couscous", "add": {"from": "mushroom mixture"}},
+            {"step": "simmer-couscous", "add": {"qty": "1/2 cup", "item": "ditalini", "note": "uncooked"}},
+            {"step": "simmer-couscous", "makes": ["broth", "cooked ditalini"]},
+            {"step": "cook-cod", "item": "couscous in broth", "remove": true},
+            {"step": "cook-cod", "add": {"from": "broth"}},
+            {"step": "cook-cod", "add": {"from": "cooked ditalini"}},
+            {"step": "cook-cod", "replace": ["Add the cod and peas and", "Add the cod, peas and ditalini and"]},
+            {"step": "cook-cod", "replace": ["and the couscous is tender,", "and the ditalini is tender,"]},
+            {"step": "serve", "replace": ["vegetables and couscous", "vegetables and ditalini"]}
+          ]
+        },
+        {
+          "says": "For a gluten-free soup, one reader used red quinoa in place of the couscous, in the same amount. It went in when the couscous would, and simmered uncovered for 12 minutes before the fish and peas went in for 5. With miso, stock and more vegetables, it tasted fantastic. Another reader had the same thought about quinoa.",
+          "tried": [10],
+          "said": [9],
+          "change": [
+            {"step": "toast-couscous", "item": "pearl couscous", "remove": true},
+            {"step": "toast-couscous", "add": {"qty": "1 cup", "item": "quinoa", "note": "red"}},
+            {"step": "toast-couscous", "replace": ["toast the couscous", "toast the quinoa"]},
+            {"step": "toast-couscous", "replace": ["Add the couscous or other small pasta", "Add the quinoa"]},
+            {"step": "toast-couscous", "replace": ["Ditalini, orzo and other small pastas are good substitutes for the couscous, but the cooking time may need adjusting.", ""]},
+            {"step": "toast-couscous", "makes": "toasted quinoa mixture"},
+            {"step": "simmer-couscous", "item": "toasted couscous mixture", "remove": true},
+            {"step": "simmer-couscous", "add": {"from": "toasted quinoa mixture"}},
+            {"step": "simmer-couscous", "replace": ["Simmer the couscous", "Simmer the quinoa"]},
+            {"step": "simmer-couscous", "replace": ["simmer until the couscous is al dente, about 10 minutes", "simmer, uncovered, for 12 minutes"]},
+            {"step": "simmer-couscous", "minutes": {"active": 12}},
+            {"step": "simmer-couscous", "makes": "quinoa in broth"},
+            {"step": "cook-cod", "item": "couscous in broth", "remove": true},
+            {"step": "cook-cod", "add": {"from": "quinoa in broth"}},
+            {"step": "cook-cod", "replace": ["the couscous is tender", "the quinoa is tender"]},
+            {"step": "serve", "replace": ["vegetables and couscous", "vegetables and quinoa"]}
+          ]
+        },
+        {"says": "Two readers have other ideas in place of the couscous. One is going to try red lentils, and one thinks thin rice noodles would be fun.", "said": [23, 25]},
+        {
+          "says": "One reader’s wife is allergic to clams, so they used an anchovy-based fish sauce in place of the clam juice, and it worked well.",
+          "tried": [1],
+          "change": [
+            {"step": "simmer-couscous", "item": "clam juice", "set": {"item": "fish sauce", "qty": null, "note": "anchovy-based, amount not given"}},
+            {"step": "simmer-couscous", "replace": ["Add the clam juice", "Add the fish sauce"]}
+          ]
+        },
+        {
+          "says": "One reader’s partner has a clam allergy, so they used vegetable bouillon instead of the clam juice. It was delicious.",
+          "tried": [14],
+          "change": [
+            {"step": "simmer-couscous", "item": "clam juice", "set": {"item": "vegetable bouillon", "qty": null, "note": "amount not given"}},
+            {"step": "simmer-couscous", "replace": ["Add the clam juice", "Add the bouillon"]}
+          ]
+        },
+        {
+          "says": "One reader left out the clam juice and the mushrooms, and used broth instead of water. They still call it a great recipe.",
+          "tried": [16],
+          "change": [
+            {"step": "simmer-couscous", "item": "clam juice", "remove": true},
+            {"step": "simmer-couscous", "item": "water", "set": {"item": "broth"}},
+            {"step": "simmer-couscous", "replace": ["clam juice and water", "broth"]},
+            {"step": "toast-couscous", "item": "fresh shiitake mushrooms", "remove": true},
+            {"step": "toast-couscous", "replace": ["Brown the mushrooms and toast the couscous", "Toast the couscous"]},
+            {"step": "toast-couscous", "replace": ["Add the mushrooms and the remaining {1 tablespoon} of oil to the pot, and season with salt and pepper. Cook, stirring occasionally, until the mushrooms are lightly golden, about 3 minutes.", "Add the remaining {1 tablespoon} of oil to the pot, and season with salt and pepper."]},
+            {"step": "toast-couscous", "minutes": {"active": 2}}
+          ]
+        },
+        {
+          "says": "One reader used baby bella mushrooms, and Better Than Bouillon fish base in place of the clam juice. The soup seemed a bit “brown” and bland. Fresh tarragon and tiny sweet red Peruvian pickled peppers, cut in quarters, brightened the flavor and added a pop of color and sweetness, and the recipe is a keeper.",
+          "tried": [8],
+          "change": [
+            {"step": "cook-cod", "add": {"item": "tarragon", "note": "fresh, some"}},
+            {"step": "cook-cod", "add": {"item": "pickled peppers", "note": "tiny sweet red Peruvian ones, cut in quarters, some"}},
+            {"step": "cook-cod", "replace": ["Stir in the scallions,", "Stir in the scallions, tarragon and peppers,"]}
+          ]
+        },
+        {
+          "says": "Several readers doubled the garlic, or more than doubled it. One of them might triple it next time.",
+          "tried": [10, 11, 22],
+          "change": [{"step": "soften-onion", "item": "garlic", "set": {"qty": "6 cloves"}}]
+        },
+        {
+          "says": "Several readers used more ginger. Two doubled it, and one used about one and a half times as much.",
+          "tried": [10, 13, 16, 22],
+          "change": [{"step": "soften-onion", "item": "fresh ginger", "set": {"qty": "4 tablespoons"}}]
+        },
+        {
+          "says": "One reader used twice the oil, mushrooms, cod, onion, scallions and ginger, along with miso, vegetable broth and a small amount of red pepper flakes, and found it so good. Another doubled the onion and used about one and a half times the mushrooms.",
+          "tried": [10, 13]
+        },
+        {
+          "says": "Several readers finished it with lemon. One says a squeeze over the top really made it shine. Another found that lemon and some soy sauce improved it, and might try lime on the side next time.",
+          "tried": [11, 16, 28],
+          "change": [
+            {"step": "serve", "add": {"item": "lemon juice", "note": "a squeeze"}},
+            {"step": "serve", "replace": ["with the remaining broth.", "with the remaining broth. Squeeze lemon over the top."]}
+          ]
+        },
+        {
+          "says": "One reader has learned to add some baby spinach at the very end, so that it is just wilted.",
+          "tried": [25],
+          "change": [
+            {"step": "cook-cod", "add": {"item": "baby spinach", "note": "some"}},
+            {"step": "cook-cod", "replace": ["Stir in the scallions, and season with salt and pepper.", "Stir in the scallions, and season with salt and pepper. Add the spinach at the very end, so that it is just wilted."]}
+          ]
+        },
+        {
+          "says": "If you like extra greens, one reader says to throw in a handful of arugula with the scallions. Another thinks some added greens would be good.",
+          "said": [19, 24],
+          "change": [
+            {"step": "cook-cod", "add": {"item": "arugula", "note": "a handful"}},
+            {"step": "cook-cod", "replace": ["Stir in the scallions,", "Stir in the scallions and arugula,"]}
+          ]
+        },
+        {
+          "says": "One reader used spinach instead of peas, because they hate peas. The soup was then missing the sweetness, so they added a small amount of honey.",
+          "tried": [28],
+          "change": [
+            {"step": "cook-cod", "item": "frozen peas", "remove": true},
+            {"step": "cook-cod", "add": {"item": "spinach", "note": "amount not given", "unclear": true}},
+            {"step": "cook-cod", "add": {"item": "honey", "note": "a small amount"}},
+            {"step": "cook-cod", "replace": ["Cook the cod and peas", "Cook the cod and spinach"]},
+            {"step": "cook-cod", "replace": ["Add the cod and peas and", "Add the cod, spinach and honey and"]}
+          ]
+        },
+        {"says": "One reader added broccoli and thinly sliced jalapeño with the peas. Another put in parboiled string beans.", "tried": [11, 16]},
+        {
+          "says": "There is no need to thaw the peas, one reader says. Another did not thaw them either, and the soup was delicious.",
+          "tried": [22, 26],
+          "change": [{"step": "cook-cod", "item": "frozen peas", "set": {"note": "not thawed"}}]
+        },
+        {
+          "says": "One reader added Red Boat fish sauce, 3 tablespoons of dill and some hot peppers, and used broth instead of water. It was good.",
+          "tried": [2]
+        },
+        {
+          "says": "One reader stirs in a couple of tablespoons of gochujang while toasting the couscous.",
+          "tried": [15],
+          "change": [
+            {"step": "toast-couscous", "add": {"qty": "2 tablespoons", "item": "gochujang"}},
+            {"step": "toast-couscous", "replace": ["Add the couscous or other small pasta and stir", "Add the couscous or other small pasta and the gochujang, and stir"]}
+          ]
+        },
+        {
+          "says": "One reader jazzed up the broth with seafood stock, white miso, kombu, black lime, and cobanero chile for some heat, and calls the dish a keeper.",
+          "tried": [27]
+        },
+        {
+          "says": "Overnight, the couscous soaks up broth, so the leftovers eat a little differently, one reader says, but are equally delicious. Some baby spinach and preserved lemon change things up a bit for lunch the next day.",
+          "tried": [27]
+        },
+        {"says": "The leftovers were much more flavorful the next day, says one reader who had been underwhelmed the first night.", "tried": [18]},
+        {
+          "says": "One reader calls the flavor mild but very nice. They had doubled the garlic and ginger, and used vegetable stock and the 8 ounces of clam juice.",
+          "tried": [22]
+        },
+        {
+          "says": "In place of the extra salt and pepper, one reader suggests a squeeze of concentrated liquid vegetable broth.",
+          "said": [24]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [12]
+}

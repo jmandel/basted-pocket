@@ -65,7 +65,7 @@
             {"qty": "about 1/4 cup", "item": "water", "note": "for each batch", "fixed": true}
           ],
           "asides": [
-            {"kind": "repeat", "text": "Cook the remaining dumplings in batches: brown them flat side down, add water, then cover the pan until it evaporates."},
+            {"kind": "repeat", "text": "Cook the remaining dumplings in batches: brown them flat side down, add water, then cover the pan and cook until it evaporates. If they contain meat, give them the extra 1 to 2 minutes too."},
             {"kind": "know", "text": "You can steam the dumplings if you prefer. The page has a tip about that, but it was not saved."}
           ],
           "makes": "cooked dumplings",
@@ -95,31 +95,31 @@
       ],
       "readers": [
         {
-          "says": "How hot this turns out depends on the chile crisp and how much of it you use. As written with Momofuku’s, it was viciously spicy but still delicious for one reader, who says to dial it back unless you love heat. Another made it as written, and it was too spicy for their husband. A third halved the recipe and used 1 tablespoon one time, with more on the side that nobody needed. Another time, a heaping teaspoon was plenty hot.",
+          "says": "This can come out very spicy. As written with Momofuku’s, it was viciously spicy but still delicious for one reader, who says to dial it back unless you love heat. Another made it as written, and it was too spicy for their husband. A third halved the recipe and used 1 tablespoon one time, with more on the side that nobody needed. Another time, with half of the recipe again, a heaping teaspoon was plenty hot.",
           "tried": [8, 14, 3, 9]
         },
         {
-          "says": "If your chile crisp is a spicy one, one reader recommends cutting it to 2 to 3 teaspoons. They had used Mr. Bing spicy chili crisp.",
-          "said": [11],
+          "says": "One reader who made this with Mr. Bing spicy chili crisp really enjoyed it, but would cut a spicy chile crisp to 2 to 3 teaspoons.",
+          "tried": [11],
           "change": [{"step": "make-vinaigrette", "item": "chile crisp", "remove": true}, {"step": "make-vinaigrette", "add": {"qty": "2 to 3 teaspoons", "item": "chile crisp"}}, {"step": "make-vinaigrette", "replace": ["the chile crisp or chile oil,", "the chile crisp,"]}]
         },
         {
-          "says": "Two readers explain what chile crisp is: a Chinese condiment of chile and other crisp bits in oil, which adds an earthy or savory kick. One says it is made with crispy onion, chile and sesame. The other says that Lao Gan Ma, a popular and easy-to-find brand, has Sichuan peppercorns and scallion, is mildly spicy, and sells many sauces, of which Spicy Chili Crisp is the one you want. Look in the Asian aisle of the supermarket.",
+          "says": "Two readers explain what chile crisp is. One describes a Chinese condiment of crispy onion, chile and sesame in oil, which adds an earthy kick, and says to look in the Asian aisle of the supermarket. The other says there are many versions. The one they find easy to buy in California is Lao Gan Ma: deep red, mildly spicy, and made with chile pieces, Sichuan peppercorns and scallion cooked until deeply savory, so it adds umami as well as heat. That brand sells many sauces, and Spicy Chili Crisp is the one you want.",
           "said": [29, 30]
         },
         {
-          "says": "Readers have favorite brands of chile crisp. One loves Fly By Jing, which has just the right amount of heat and is not too salty, and finds Momofuku’s good too. Another prefers Lao Gan Ma, which an Asian grocery may have, and does not like Trader Joe’s as much. That reader has seen Fly By Jing at Target and online.",
+          "says": "Readers have favorite brands of chile crisp. One loves Fly By Jing, which has just the right amount of heat and is not too salty, and finds Momofuku’s good too. Another prefers Lao Gan Ma, which an Asian grocery may have. They say it also seems to be sold on Amazon, at a markup, and that Fly By Jing seems to be sold at Target and online. They do not like Trader Joe’s chili garlic crunch oil as much.",
           "said": [23, 26]
         },
-        {"says": "One reader used the solids in the chile crisp, and not just the oil.", "tried": [6]},
+        {"says": "One reader used Trader Joe’s chile crisp, including the solids and not just the oil.", "tried": [6]},
         {
           "says": "One reader cuts the tomatoes by about a third, and thinks it works much better that way.",
           "tried": [5],
           "change": [{"step": "season-tomatoes", "item": "fresh tomatoes", "set": {"qty": "about 1 2/3 pounds"}}]
         },
         {
-          "says": "One reader recommends cutting the tomatoes to 1 1/2 pounds, or else using 1 1/2 pounds of dumplings.",
-          "said": [11],
+          "says": "After making it, one reader recommends cutting the tomatoes to 1 1/2 pounds, or else using 1 1/2 pounds of dumplings.",
+          "tried": [11],
           "change": [{"step": "season-tomatoes", "item": "fresh tomatoes", "set": {"qty": "1 1/2 pounds"}}]
         },
         {
@@ -128,9 +128,8 @@
           "change": [{"step": "cook-dumplings", "item": "potsticker dumplings", "set": {"qty": "2 pounds"}}]
         },
         {
-          "says": "It is a very juicy dish. One reader says the sauce it makes is designed to be sopped up with good bread, and another would serve rice or bread to soak up the extra tomato juices.",
-          "tried": [27],
-          "said": [11]
+          "says": "One reader calls this one of the juiciest meals ever, with an exquisite “sauce” that is made to be sopped up with good bread. Another recommends rice or bread to soak up the extra tomato juices.",
+          "tried": [27, 11]
         },
         {
           "says": "One reader likes to double the dressing, to have plenty and extra. They also add cucumbers.",
@@ -156,6 +155,10 @@
           "tried": [10],
           "said": [4],
           "change": [
+            {"step": "season-tomatoes", "item": "basil leaves", "set": {"qty": "1/2 cup"}},
+            {"step": "season-tomatoes", "replace": ["half of the basil, the salt", "the basil, the salt"]},
+            {"step": "serve", "item": "basil leaves", "remove": true},
+            {"step": "serve", "replace": ["if using, and the other half of the basil.", "if using."]},
             {"step": "make-vinaigrette", "replace": ["add another {1/2 teaspoon} of soy sauce.", "add another {1/2 teaspoon} of soy sauce. Toss the vinaigrette with the tomatoes, and let them sit while you cook the dumplings."]},
             {"step": "make-vinaigrette", "add": {"from": "seasoned tomatoes"}},
             {"step": "make-vinaigrette", "makes": "dressed tomatoes"},
@@ -166,7 +169,7 @@
           ]
         },
         {
-          "says": "One reader likes to add cucumbers, and another used a couple of Persian cucumbers and a yellow pepper.",
+          "says": "One reader likes to add cucumbers, and another used a couple of Persian cucumbers.",
           "tried": [7, 12],
           "change": [
             {"step": "season-tomatoes", "add": {"qty": "2", "item": "Persian cucumbers"}},
@@ -179,12 +182,12 @@
           "change": [{"step": "serve", "add": {"item": "lettuce", "note": "shredded, for serving"}}, {"step": "serve", "replace": ["Serve while", "Serve over the shredded lettuce, while"]}]
         },
         {
-          "says": "Readers used, or recommend, Trader Joe’s dumplings, including the shrimp gyoza and the chicken cilantro mini wontons. One reader who used to live in Japan prefers dumplings labeled “gyoza”, and says that Ajinomoto is a good brand. Others used Bibigo mini dumplings and mini chicken and vegetable dumplings.",
+          "says": "Two readers used Trader Joe’s dumplings, the shrimp gyoza and the chicken cilantro mini wontons, and called the dish delicious. Two others recommend that store’s dumplings: one says they are all good, and one calls the frozen potstickers excellent. The first of those has lived in Japan, so prefers the gyoza style, and says that Ajinomoto is a good brand. Others used Bibigo mini dumplings and mini chicken and vegetable dumplings.",
           "tried": [3, 27, 12, 7],
           "said": [19, 25]
         },
         {
-          "says": "Two readers found the leftovers delicious the next day, one of them cold for lunch. The other says the dumplings did become a bit soggy.",
+          "says": "One reader found the leftovers just as delicious the next day, though the dumplings had become a bit soggy. Another eats it warm when it is first made, then has the cold leftovers for lunch the next day.",
           "tried": [4, 7]
         },
         {
@@ -200,7 +203,7 @@
           "tried": [9, 27]
         },
         {
-          "says": "If you cannot find crispy fried shallots, one reader gives a way to make them in the microwave.",
+          "says": "If you cannot find crispy fried shallots, one reader gives a way to make them in the microwave, from 3 shallots and 1/2 cup of vegetable oil.",
           "said": [20],
           "change": [
             {
@@ -228,7 +231,7 @@
         {"says": "One reader warns against changing the ingredients or proportions, and says that nothing about the recipe should work, but the result is astonishingly delicious.", "tried": [18]},
         {"says": "One reader is thinking of vegetable potstickers with some wilted spinach, and would use low-sodium soy sauce or tamari.", "said": [24]},
         {
-          "says": "Readers have ideas for other things in place of the dumplings: meatballs, Korean rice cakes, or an Italian version with mini cheese ravioli, pesto, good olive oil, olives, capers, grilled red peppers and black pepper.",
+          "says": "Readers have ideas they had not tried yet: making it with meatballs, using Korean rice cakes, or an Italian version with mini cheese ravioli, pesto, good olive oil, olives, capers, grilled red peppers and black pepper.",
           "said": [2, 28, 21]
         }
       ]

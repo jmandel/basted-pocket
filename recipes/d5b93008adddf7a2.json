@@ -87,7 +87,7 @@
           "tried": [18, 23, 7, 27]
         },
         {
-          "says": "Several readers doubled the garlic and Dijon mustard, and two of them say they are glad they did. Two doubled other seasonings too: one the soy sauce, because the broth was too mild, and the other the sesame oil.",
+          "says": "Several readers doubled the garlic and Dijon mustard, and two of them say they are glad they did. Two doubled other seasonings too: one the soy sauce, because the broth was too mild, and the other the sesame oil. The one who doubled the sesame oil also left out the water, and used less than half of the vinegar, sugar and salt.",
           "tried": [18, 19, 25],
           "change": [
             {"step": "make-broth", "item": "garlic", "set": {"qty": "2 large cloves"}},
@@ -99,29 +99,35 @@
           "tried": [2, 20]
         },
         {
-          "says": "One reader halved the recipe, but used the full amounts of vinegar, soy sauce, garlic, mustard and sesame oil, because others had called the flavors mild. The sugar and water were halved. They thought it was fantastic.",
+          "says": "One reader halved the recipe, but used the full amount of everything that goes into the broth except the sugar and water, because others had called the flavors mild. That means the vinegar, soy sauce, garlic, mustard, sesame oil, sesame seeds, radishes and scallions. With poached shrimp added, they thought it was fantastic.",
           "tried": [6],
           "change": [
             {"step": "make-broth", "item": "rice vinegar", "set": {"qty": "1/2 cup"}},
             {"step": "make-broth", "item": "soy sauce", "set": {"qty": "4 tablespoons"}},
             {"step": "make-broth", "item": "garlic", "set": {"qty": "2 large cloves"}},
             {"step": "make-broth", "item": "Dijon mustard", "set": {"qty": "1 teaspoon"}},
-            {"step": "make-broth", "item": "toasted sesame oil", "set": {"qty": "1 teaspoon"}}
-          ]
-        },
-        {
-          "says": "One reader used a whole pound of capellini, so as not to leave 2 ounces in the pantry, and increased everything else except the water. They doubled the radishes and scallions, and may triple them next time.",
-          "tried": [15],
-          "change": [
-            {"step": "cook-noodles", "item": "somyeon", "remove": true},
-            {"step": "cook-noodles", "add": {"qty": "1 pound", "item": "capellini"}},
+            {"step": "make-broth", "item": "toasted sesame oil", "set": {"qty": "1 teaspoon"}},
+            {"step": "make-broth", "item": "toasted sesame seeds", "set": {"qty": "2 tablespoons"}},
             {"step": "make-broth", "item": "radishes", "set": {"qty": "4"}},
             {"step": "make-broth", "item": "scallions", "set": {"qty": "4"}}
           ]
         },
         {
-          "says": "One reader uses dashi in place of the water, and says it adds an extra dimension that they think the dish needs. Another agrees that it may need a savory note like dashi.",
-          "tried": [4, 1],
+          "says": "One reader used a whole pound of capellini, so as not to leave 2 ounces in the pantry, and increased everything else except the water. They do not say by how much, apart from the radishes and scallions.",
+          "tried": [15]
+        },
+        {
+          "says": "The same reader doubled the radishes and scallions, and may triple them next time.",
+          "tried": [15],
+          "change": [
+            {"step": "make-broth", "item": "radishes", "set": {"qty": "4"}},
+            {"step": "make-broth", "item": "scallions", "set": {"qty": "4"}}
+          ]
+        },
+        {
+          "says": "One reader uses dashi in place of the water, and says it adds an extra dimension that they think the dish needs. Another, who does not say they tried it, agrees that the dish may need a savory note like dashi.",
+          "tried": [4],
+          "said": [1],
           "change": [
             {"step": "make-broth", "item": "water", "set": {"item": "dashi", "note": "cold"}},
             {"step": "make-broth", "replace": ["Stir in the cold water.", "Stir in the cold dashi."]}
@@ -144,7 +150,7 @@
         {"says": "Next time, one reader plans to crush some of the cherry tomatoes to get more flavor out of them, and to let them sit for longer than 10 minutes.", "said": [18]},
         {"says": "One reader’s only complaint is that the broth does not stand alone without the tomatoes, so you need a tomato in every bite.", "tried": [26]},
         {
-          "says": "One reader halved the water for a more intense broth. They also skipped the ice, because the cold-water rinse was enough to cool the noodles.",
+          "says": "One reader halved the water for a more intense broth. They also skipped the ice, because the cold-water rinse was enough to cool the noodles. They have made it twice, and call it absolutely delicious.",
           "tried": [16],
           "change": [
             {"step": "make-broth", "item": "water", "set": {"qty": "1 cup"}},
@@ -154,11 +160,12 @@
             {"step": "serve", "replace": ["the broth and any ice that has not melted.", "the broth."]}
           ]
         },
+        {"says": "One reader used no ice and less water, and kept putting the dish in the freezer briefly to chill it. They found it delightful.", "tried": [10]},
         {
-          "says": "Two readers skipped the ice, and chilled the dish in the fridge or briefly in the freezer instead. The one who used the freezer also used less water. Both loved it.",
-          "tried": [14, 10],
+          "says": "One reader skipped the ice and just refrigerated it. They found it absolutely spectacular, and would not add or take away anything.",
+          "tried": [14],
           "change": [
-            {"step": "make-broth", "replace": ["over the surface of the broth.", "over the surface of the broth. Refrigerate until cold."]},
+            {"step": "make-broth", "replace": ["over the surface of the broth.", "over the surface of the broth. Refrigerate the broth to chill it."]},
             {"step": "make-broth", "minutes": {"wait": "until ready"}},
             {"step": "serve", "item": "ice", "remove": true},
             {"step": "serve", "replace": ["Add the ice and serve", "Serve"]},
@@ -168,15 +175,15 @@
         },
         {"says": "One reader keeps a pitcher of cold water in the fridge, so that they do not have to bother with the ice.", "tried": [2]},
         {
-          "says": "Two readers defend the ice. One was dubious, used it without crushing it, and is now a convert: everything stayed perfectly chilled, and the last of the ice melted just as they finished eating. The other calls the ice key, and says that the shards disappear quickly when they hit the noodles.",
+          "says": "Two readers defend the ice. One was dubious, used it without crushing it, and is now a convert: everything stayed perfectly chilled, and the last of the ice melted just as they finished eating. The other calls the ice key, and says that the shards disappear quickly when they hit the noodles, even noodles that were rinsed with cold water.",
           "tried": [9, 27]
         },
         {
-          "says": "One reader left out the water and made this more like a salad. They doubled the sesame oil, garlic and Dijon, used more sesame seeds, radishes and scallions, and less than half of the vinegar, sugar and salt. They used shirataki noodles because they had them, which gave an effect like rice noodles, and called it a great choice.",
+          "says": "One reader left out the water and made this more like a salad. They doubled the sesame oil, garlic and Dijon, used more sesame seeds, radishes and scallions, and less than half of the vinegar, sugar and salt. They used shirataki noodles because they had them, which gave an effect like rice noodles, and called them a great choice, but they also look forward to trying the wheat noodles.",
           "tried": [19]
         },
         {
-          "says": "For desk lunches, which cold soup and ice do not suit, one reader made only the tomatoes and seasonings, with a couple of mini cucumbers, and served them over quinoa.",
+          "says": "For desk lunches, which cold soup and ice do not suit, one reader made only the tomatoes and seasonings, with a couple of mini cucumbers, and served them over quinoa for protein.",
           "tried": [5]
         },
         {
@@ -184,15 +191,20 @@
           "said": [21]
         },
         {
-          "says": "One reader cooked the noodles ahead of time and put them in the fridge, which made dinner quick. Another spread the rinsed noodles on a sheet tray and put them in the fridge for 15 minutes.",
-          "tried": [6, 18],
+          "says": "One reader cooked the noodles ahead of time and put them in the fridge, which made dinner quick.",
+          "tried": [6],
+          "change": [{"step": "cook-noodles", "replace": ["rinse under cold water. Set aside.", "rinse under cold water. Put them in the fridge until you are ready to serve."]}]
+        },
+        {
+          "says": "One reader spread the rinsed noodles out on a sheet tray and put them in the fridge for 15 minutes.",
+          "tried": [18],
           "change": [
             {"step": "cook-noodles", "replace": ["rinse under cold water. Set aside.", "rinse under cold water. Spread them out on a sheet tray and put them in the fridge for 15 minutes."]},
             {"step": "cook-noodles", "minutes": {"wait": 15}}
           ]
         },
         {
-          "says": "Tofu is the protein readers add most. One stirs in half a package (8 ounces) of cubed extra-firm tofu, and finds it best to add it after all the broth ingredients have gone into the tomatoes. Another used 6 or 7 ounces.",
+          "says": "Several readers add tofu for protein. One stirs in half a package (8 ounces) of cubed extra-firm tofu, and finds it best to add it after all the broth ingredients have gone into the tomatoes. Another used 6 or 7 ounces.",
           "tried": [2, 11, 25],
           "change": [
             {"step": "make-broth", "add": {"qty": "8 ounces", "item": "extra-firm tofu", "note": "cubed"}},
@@ -226,8 +238,8 @@
           ]
         },
         {
-          "says": "Several readers added cucumber, and one of them julienned it. Others suggest it too, and one says that julienned carrots can go in as well.",
-          "tried": [5, 16, 18],
+          "says": "Two readers added cucumber. One of them julienned it, and the other used a couple of mini cucumbers. Others suggest it too, and one says that julienned carrots can go in as well.",
+          "tried": [5, 16],
           "said": [3, 11],
           "change": [
             {"step": "make-broth", "add": {"item": "cucumber", "note": "julienned, amount not given"}},
@@ -235,20 +247,32 @@
           ]
         },
         {
-          "says": "Two readers used other vegetables in place of the radishes, cucumber for one, and cucumber and carrot for the other.",
-          "tried": [10, 27],
+          "says": "One reader used cucumbers in place of the radishes, because that is what they had.",
+          "tried": [10],
           "change": [
             {"step": "make-broth", "item": "radishes", "set": {"item": "cucumber", "qty": null, "note": "amount not given"}},
             {"step": "make-broth", "replace": ["radishes and scallions over", "cucumber and scallions over"]},
             {"step": "serve", "replace": ["tomatoes, radishes, scallions", "tomatoes, cucumber, scallions"]}
           ]
         },
+        {
+          "says": "One reader used cucumber and carrot in place of the radishes.",
+          "tried": [27],
+          "change": [
+            {"step": "make-broth", "item": "radishes", "remove": true},
+            {"step": "make-broth", "add": {"item": "cucumber", "note": "amount not given"}},
+            {"step": "make-broth", "add": {"item": "carrots", "note": "amount not given"}},
+            {"step": "make-broth", "replace": ["radishes and scallions over", "cucumber, carrots and scallions over"]},
+            {"step": "serve", "replace": ["tomatoes, radishes, scallions", "tomatoes, cucumber, carrots, scallions"]}
+          ]
+        },
         {"says": "One reader had no radishes or scallions, and used finely shredded iceberg lettuce, some pickled onions and finely diced cucumber.", "tried": [18]},
         {
-          "says": "Readers have used other noodles, among them soba, angel hair pasta and Asian wheat noodles from the grocery store.",
-          "tried": [29, 22, 20, 16],
+          "says": "Several readers used soba. One of them was turning the dish into a warm soup.",
+          "tried": [29, 22, 24],
           "change": [{"step": "cook-noodles", "item": "somyeon", "remove": true}, {"step": "cook-noodles", "add": {"qty": "12 to 14 ounces", "item": "soba"}}]
         },
+        {"says": "One reader used angel hair pasta, and another used Asian wheat noodles from the grocery store.", "tried": [20, 16]},
         {
           "says": "One reader left out the sugar, and otherwise made it faithfully, with dried soba. It was good.",
           "tried": [29],
@@ -262,7 +286,7 @@
           "tried": [3]
         },
         {
-          "says": "One reader worked out a single portion: 6 ounces of tomatoes with 1/4 teaspoon of salt, 2 1/2 ounces of soba, 4 teaspoons of rice vinegar, 2 teaspoons of soy sauce, 1/8 of sugar (they gave no unit), 1 very small garlic clove, 1/6 teaspoon each of Dijon and sesame oil, 1/4 cup of water, 2 scallions and 2 ounces of radishes. They cut the tomatoes in the serving bowl, and put the water, radishes and scallions in the freezer until the noodles were cold. They call it really decent, and filling, and think only shrimp or poached chicken would suit it as a protein.",
+          "says": "One reader worked out a single portion: 6 ounces of tomatoes with 1/4 teaspoon of salt, 2 1/2 ounces of soba, 4 teaspoons of rice vinegar, 2 teaspoons of soy sauce, 1/8 of sugar (they gave no unit), 1 very small garlic clove, 1/6 teaspoon each of Dijon and sesame oil, 1/4 cup of water, 2 scallions and 2 ounces of radishes. They cut the tomatoes in the serving bowl, sliced the radishes and scallions on a mandoline, and put them and the water in the freezer until the noodles were cold. They call it really decent, and filling, and think only shrimp or poached chicken would suit it as a protein.",
           "tried": [22]
         },
         {

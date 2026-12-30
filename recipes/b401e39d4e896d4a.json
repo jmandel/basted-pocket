@@ -42,7 +42,7 @@
         {
           "id": "cook-eggs",
           "title": "Cook the eggs in the chard",
-          "instruction": "Make {8} small hollows in the cooked chard with the back of a spoon. Gently crack an egg into each hollow. Cover with a lid or foil and cook over medium-low heat until the eggs are just set but still soft, about 7 to 9 minutes. Be sure to keep the flame low and the pan covered, so the eggs steam gently and the yolks stay soft and almost oozy.",
+          "instruction": "Make {8} small hollows in the cooked chard with the back of a spoon. Gently crack an egg into each hollow. Cover with a lid or foil and cook over medium-low heat until the eggs are just set but still soft, about 7 to 9 minutes. Be sure to keep the flame low and the pan covered, so the eggs steam-poach and stay soft and almost oozy at the yolk.",
           "minutes": {"wait": 7},
           "ingredients": [
             {"from": "creamy chard"},
@@ -125,6 +125,7 @@
           "says": "One reader adds the salt gradually, with each batch of chard, to draw moisture from the stems and help the leaves wilt faster.",
           "tried": [3],
           "change": [
+            {"step": "wilt-chard", "replace": ["add the chard stems.", "add the chard stems with a little of the salt."]},
             {"step": "wilt-chard", "replace": ["Add the chard leaves in batches, adding more as they wilt.", "Add the chard leaves in batches, with a little of the salt each time, adding more as they wilt."]},
             {"step": "wilt-chard", "replace": ["Season with the salt, pour in", "Pour in"]}
           ]
@@ -151,13 +152,13 @@
             {"step": "top-and-serve", "add": {"from": "spinach with eggs"}}
           ]
         },
-        {"says": "Other greens worked in place of the chard: a mix of spinach and arugula, which one reader thought was fantastic, broccoli rabe, turnip greens, and beet greens. Another reader added spinach, mustard greens and zucchini to the mix.", "tried": [11, 14, 25, 27, 30]},
+        {"says": "Readers used other greens in place of the chard: a mix of spinach and arugula, which one reader thought was fantastic, broccoli rabe, turnip greens, and beet greens. Another reader added spinach, mustard greens and zucchini to the mix.", "tried": [11, 14, 25, 27, 30]},
         {
           "says": "Two readers added zucchini. One of them wanted some extra vegetable in the dish.",
           "tried": [11, 19]
         },
         {
-          "says": "One reader cut up a mild poblano and cooked it with the greens. It helped bulk them up, and took the place of the jalapeño, which one of the family is allergic to.",
+          "says": "One reader cut up a mild poblano and cooked it with the greens. It helped bulk them up, and took the place of the jalapeño, which one of them is allergic to.",
           "tried": [13],
           "change": [
             {"step": "wilt-chard", "add": {"qty": "1", "item": "poblano chile", "note": "mild, cut up"}},
@@ -216,7 +217,7 @@
           ]
         },
         {
-          "says": "Feta works in place of the Cotija or queso fresco. One reader had it on hand and thought it helped make the dish even better, one says goat feta really punched up the flavor, and one uses a nice salty feta whenever these crumbly cheeses are called for. Another says other dry, crumbly cheeses could be used, feta among them.",
+          "says": "Several readers use feta in place of the Cotija or queso fresco. One had it on hand and thought it helped make the dish even better, one says goat feta really punched up the flavor, and one uses a nice salty feta whenever these crumbly cheeses are called for, and will try Sbrinz next time. Another says other dry, crumbly cheeses could be used, feta among them.",
           "tried": [5, 23, 24],
           "said": [15],
           "change": [
@@ -227,8 +228,8 @@
           ]
         },
         {
-          "says": "Greek yogurt can take the place of the cream. One reader thinned it with lime juice and found it perfect. Another says it adds flavor and tang, and makes the dish healthier.",
-          "tried": [18, 24],
+          "says": "One reader used Greek yogurt, thinned with lime juice, in place of the cream, and only 4 eggs. They found it perfect.",
+          "tried": [18],
           "change": [
             {"step": "wilt-chard", "item": "half-and-half", "remove": true},
             {"step": "wilt-chard", "add": {"qty": "1/3 cup", "item": "Greek yogurt"}},
@@ -236,6 +237,7 @@
             {"step": "wilt-chard", "replace": ["pour in the half-and-half or cream, and stir loosely together.", "thin the yogurt with the lime juice, pour it in, and stir loosely together."]}
           ]
         },
+        {"says": "Another reader also uses Greek yogurt instead of the cream, and finds that it adds flavor and tang and makes the dish healthier.", "tried": [24]},
         {
           "says": "Two readers used coconut milk in place of the half-and-half. One of them, who uses full-fat, says it is great.",
           "tried": [7, 14],
@@ -278,8 +280,10 @@
             {"step": "top-and-serve", "replace": ["Serve with the smoked hot sauce", "Finish with the radishes and pickled jalapeños. Serve with the smoked hot sauce"]}
           ]
         },
+        {"says": "One reader was floored by it even without the lime, avocado or hot sauce. The second time, they added the lime and avocado and used feta, and somehow it was even better.", "tried": [5, 8]},
+        {"says": "One reader toasted the corn tortillas on a cast-iron griddle.", "tried": [22]},
         {"says": "Corn tortilla chips are another way to serve it. One reader found that the kind made in the store worked just as well as toasted tortillas. Another had tortilla chips with Cholula sauce.", "tried": [3, 8]},
-        {"says": "One reader on a keto diet says this was a great recipe for it. They used heavy cream, and broccoli rabe in place of the chard.", "tried": [25]},
+        {"says": "One reader on a keto diet says this was a great recipe for it. They used heavy cream, Frank’s hot sauce, and broccoli rabe in place of the chard, and found it super delicious and easy.", "tried": [25]},
         {"says": "For covering cast-iron pans, one commenter often uses silicone “suction lids”, which hold the heat and are found everywhere online.", "tried": [16]}
       ]
     }

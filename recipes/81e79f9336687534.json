@@ -65,7 +65,7 @@
         {
           "id": "simmer-couscous",
           "title": "Simmer the couscous with the chicken",
-          "instruction": "Add the couscous or orzo to the pan and stir until it is well coated in the spiced leek oil. Add the stock and bring to a boil. Turn the heat to low and return the chicken to the pan, skin-side up, along with any accumulated juices. Cover and simmer until the couscous or orzo is al dente and the chicken is cooked through, 10 to 15 minutes. If you’re lucky, some of the couscous may stick slightly to the bottom of the pan and make well-seasoned, crispy bites.",
+          "instruction": "Add the couscous or orzo to the pan and stir until it is well coated in the spiced leek oil. Add the stock and bring to a boil. Turn the heat to low and return the chicken to the pan, skin-side up, along with any accumulated juices, so that everything finishes cooking together. Cover and simmer until the couscous or orzo is al dente and the chicken is cooked through, 10 to 15 minutes. If you’re lucky, some of the couscous may stick slightly to the bottom of the pan and make well-seasoned, crispy bites.",
           "minutes": {"wait": 10},
           "ingredients": [
             {"from": "spiced leek oil"},
@@ -97,7 +97,7 @@
       ],
       "readers": [
         {
-          "says": "Several readers found it greasy. One, who followed the recipe to a T, calls it delicious but incredibly greasy. Another says there is way too much oil, and that it was a mistake not to drain some out after cooking the chicken. They call the recipe fine, but wouldn’t make it again.",
+          "says": "Two readers found it greasy. One, who followed the recipe to a T, calls it delicious but incredibly greasy. Another says there is way too much oil, and that it was a mistake not to drain some out after cooking the chicken. They call the recipe fine, but wouldn’t make it again.",
           "tried": [3, 21]
         },
         {
@@ -119,7 +119,7 @@
             {"step": "marinate-chicken", "addStep": {
               "id": "bake-chicken",
               "title": "Bake the chicken for 1 hour",
-              "instruction": "Bake the marinated chicken in a 400°F oven for an hour, then go on with the recipe.",
+              "instruction": "Heat the oven to 400°F. Bake the marinated chicken for an hour, then go on with the recipe.",
               "minutes": {"wait": 60},
               "ingredients": [{"from": "marinated chicken"}],
               "makes": "baked chicken"
@@ -232,7 +232,7 @@
           ]
         },
         {
-          "says": "Dried fruit is the most common addition, usually raisins or golden raisins. Two readers call it a must, and one of those used both raisins and apricots, for more Moroccan flavor. One adds a large handful of raisins. One reader who went without wished they had added some.",
+          "says": "Dried fruit is the most common addition, usually raisins or golden raisins. Two readers call it a must, and one of those used both raisins and apricots, for more Moroccan flavor. One adds a large handful of raisins, one highly recommends golden raisins, and one commenter suggests raisins or dates. One reader who went without wished they had added some.",
           "tried": [5, 10, 11, 15, 18, 25],
           "said": [6, 23]
         },
@@ -241,11 +241,11 @@
           "tried": [18, 25],
           "change": [
             {"step": "simmer-couscous", "add": {"item": "golden raisins", "note": "amount not given"}},
-            {"step": "simmer-couscous", "replace": ["the chicken is cooked through, 10 to 15 minutes.", "the chicken is cooked through, 10 to 15 minutes. Add the golden raisins for the last few minutes."]}
+            {"step": "simmer-couscous", "replace": ["the chicken is cooked through, 10 to 15 minutes.", "the chicken is cooked through, 10 to 15 minutes, adding the golden raisins for the last few minutes."]}
           ]
         },
         {
-          "says": "Chickpeas are a good addition, three readers say. One puts in a drained can, along with the raisins.",
+          "says": "Three readers add chickpeas or recommend them. One puts in a drained can, along with the raisins.",
           "tried": [11, 15, 18],
           "change": [
             {"step": "simmer-couscous", "add": {"qty": "1 can", "item": "canned chickpeas", "note": "drained"}},
