@@ -1,105 +1,10 @@
 import { createHash } from 'crypto';
 import { existsSync, readFileSync } from 'fs';
 import { parseLinksMarkdown, type ParsedLink } from '../parseLinks.ts';
-import { findFood } from './foods.ts';
-import { addAmounts } from './amount.ts';
+import type { Note, Recipe, Step } from './model.ts';
+import './catalog.ts';
 
-/** An ingredient of a scraped recipe is one line of text. */
-export interface Line { item: string }
-
-/** One food and how much of it. */
-export interface Bought {
-  qty?: string;
-  /** The same amount said another way by the source: a weight, a volume or a count. */
-  also?: string | string[];
-  /** Does not change with the servings, such as oil that fills the pot halfway. */
-  fixed?: boolean;
-  item: string;
-  note?: string;
-  optional?: boolean;
-}
-/** Either/or. Every option is complete and none is the main one; a list is a set used together. */
-export interface Choice {
-  or: Array<Bought | Bought[]>;
-  also?: string | string[];
-  note?: string;
-  optional?: boolean;
-}
-/** Something an earlier step made, by name. `qty` is set when only part of it is used. */
-export interface Made { from: string; qty?: string; also?: string | string[]; note?: string }
-export type StepIngredient = Bought | Choice | Made;
-export const isMade = (i: StepIngredient): i is Made => 'from' in i;
-export const isChoice = (i: StepIngredient): i is Choice => 'or' in i;
-/** The rows of a choice, or the row itself. */
-export const eachBought = (i: Bought | Choice): Bought[] => (isChoice(i) ? i.or.flat() : [i]);
-
-export interface Step {
-  id?: string;
-  part?: string;
-  title?: string;
-  instruction: string;
-  /** Id of an earlier, unattended step this one happens alongside. */
-  during?: string;
-  /** Times the source states, using the low end of a range: hands-on and waiting. */
-  minutes?: { active?: number; wait?: number };
-  ingredients?: StepIngredient[];
-  makes?: string | string[];
-  /** The source sentences this step carries, as numbered by `recipes source`: "3.2" is the second sentence of step 3. */
-  source?: string[];
-}
-/** Storage, make-ahead and general advice, with the sentences it comes from. */
-export interface Advice { text: string; source?: string[] }
-export const madeBy = (s: Step): string[] => [s.makes ?? []].flat();
-
-export interface Recipe {
-  name: string;
-  yield?: string;
-  totalMinutes?: number;
-  /** Scraped recipes only. In a recipe file each step has its own, and shoppingList() adds them up. */
-  lines?: Line[];
-  steps: Step[];
-  notes?: Advice[];
-}
-
-/** One entry in the list at the top of a recipe: the same food from several steps is added together. */
-export type Needed = (Bought | Choice) & { part?: string };
-
-const foodKey = (b: Bought) => findFood(b.item) ?? b.item.toLowerCase();
-const rowKey = (i: Bought | Choice) => (isChoice(i) ? i.or.map(o => [o].flat().map(foodKey).join('+')).join('|') : foodKey(i)) + (i.optional ? '?' : '');
-
-/** Second amounts add up only when both have them in the same units. */
-function addAlso(a?: string | string[], b?: string | string[]): string[] | undefined {
-  const [x, y] = [[a ?? []].flat(), [b ?? []].flat()];
-  const sums = x.map((s, n) => addAmounts(s, y[n])!);
-  return x.length && x.length === y.length && !sums.some(s => s.includes('+')) ? sums : undefined;
-}
-
-function addBought(a: Bought, b: Bought): Bought {
-  if (a.qty && !b.qty) return { ...a, note: [a.note, `plus more ${(b.note ?? '').replace(/^(plus )?more\b\s*/, '')}`.trim()].filter(Boolean).join(', ') };
-  if (b.qty && !a.qty) return addBought(b, a);
-  return {
-    ...a,
-    qty: addAmounts(a.qty, b.qty),
-    also: addAlso(a.also, b.also),
-    note: [...new Set([a.note, b.note].filter(Boolean))].join('; ') || undefined,
-  };
-}
-
-export function shoppingList(recipe: Recipe): Needed[] {
-  const list: Needed[] = [];
-  for (const step of recipe.steps) {
-    for (const i of step.ingredients ?? []) {
-      if (isMade(i)) continue;
-      const at = list.findIndex(n => n.part === step.part && rowKey(n) === rowKey(i));
-      const same = list[at];
-      if (!same) list.push({ ...i, part: step.part });
-      else if (isChoice(same) && isChoice(i)) {
-        list[at] = { ...same, or: same.or.map((o, n) => (Array.isArray(o) ? o.map((x, k) => addBought(x, (i.or[n] as Bought[])[k]!)) : addBought(o, i.or[n] as Bought))) };
-      } else if (!isChoice(same) && !isChoice(i)) list[at] = { ...addBought(same, i), part: step.part };
-    }
-  }
-  return list;
-}
+export * from './model.ts';
 
 export interface Misfit { source: string; problem: string; did: string }
 
@@ -118,10 +23,11 @@ export interface Overlay {
   corrections?: string[];
   /** What this format could not say cleanly, collected by `recipes misfits` to improve it. Not published. */
   misfits?: Misfit[];
+  /** Numbers of the reader notes that hold nothing a cook would want to know. */
+  readersSkipped?: number[];
   recipes?: Recipe[];
 }
 
-export interface Note { author?: string; text: string }
 
 export interface Entry {
   id: string;
@@ -176,14 +82,6 @@ export function parseMinutes(value: unknown): number | undefined {
   if (!m) return undefined;
   const total = Number(m[1] ?? 0) * 1440 + Number(m[2] ?? 0) * 60 + Number(m[3] ?? 0) + Number(m[4] ?? 0) / 60;
   return total >= 1 ? Math.round(total) : undefined;
-}
-
-export function formatMinutes(total: number): string {
-  if (total < 60) return `${total} min`;
-  if (total >= 2880) return `${Math.round(total / 1440)} days`;
-  const h = Math.floor(total / 60);
-  const m = total % 60;
-  return m ? `${h} hr ${m} min` : `${h} hr`;
 }
 
 function cleanIngredient(line: string): string {

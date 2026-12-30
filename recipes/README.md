@@ -63,7 +63,7 @@ bun run generate                     # build the site; recipe pages are in dist/
 - **`fixed`: true** marks an amount that does not change with the servings, such as frying oil that fills the pot halfway.
 - **Amounts are read by the site**, which scales them and turns them into grams. `check` rejects one it cannot read. Never convert one yourself; if the site lacks a unit, report it.
 - **No amount?** Leave `qty` out and say what it is for in `note`: "to taste", "for serving". Salt and pepper are two rows.
-- **`item`** is what you would buy, by a name `config/foods.json` knows. Forms you would buy separately are separate foods: dried and canned chickpeas, fresh and dried dill. What you do to it goes in `note`, and how it is cut or packed uses these words, because they change what a cup weighs: chopped, sliced, diced, grated, shredded, crumbled, mashed, packed, sifted, melted, cooked.
+- **`item`** is what you would buy, by a name `config/foods.json` knows. Forms you would buy separately are separate foods: dried and canned chickpeas, fresh and dried dill. What you do to it goes in `note`, and how it is cut or packed uses these words, because they change what a cup weighs: chopped, sliced, diced, grated, shredded, crumbled, mashed, packed, sifted, melted, cooked, whole, leaves. "Minced" is read as chopped and "torn" as leaves.
 - **Split between steps?** Give each step its own amount, in the step's own unit. "Half" and "the remaining 3 tablespoons" are fine to work out.
 - **What only a step mentions** is a row too: measured water, salt and oil, flour for the board, the kimchi to serve with it.
 
@@ -101,8 +101,6 @@ Record it whenever you had to bend something: an amount left in a sentence, a no
 
 ## Reader notes
 
-*Agreed but not built yet: `check` and the pages do not know these fields.*
-
 216 saved recipes carry comments from people who cooked them. Read every one and pass on whatever a cook would want to know before starting. There is no target number: some recipes yield nothing, some yield dozens. One careful observation counts as much as a point ten people make.
 
 ```json
@@ -119,7 +117,7 @@ Record it whenever you had to bend something: an amount left in a sentence, a no
 - **Say how sure it is** in plain words: one reader, several, most. Say when they had not tried it.
 - **Keep it theirs.** Report what they did and found. Do not turn one kitchen's result into a rule or add your own advice.
 - **Every note is accounted for,** cited by a finding or listed in `readersSkipped`, so leaving something out is a decision and not an oversight.
-- **`change`** is there when a finding could be applied to the recipe, so a reader can tick it. It names the step and says exactly what to do: `replace` words in the instruction or title, `set` fields on an ingredient (`"item": "sour cream", "set": { "item": "Greek yogurt" }`), `add` one, or `remove` one. Only include it when the note is specific enough to follow; "less salt" is a finding without a change, "half the salt" can have one.
+- **`change`** is there when a finding could be applied to the recipe, so a reader can tick it. It names the step and says exactly what to do: `replace` words in the instruction or title, `set` fields on an ingredient (`"item": "sour cream", "set": { "item": "Greek yogurt" }`), `add` one, or `remove` one, as `true`. Only include it when the note is specific enough to follow; "less salt" is a finding without a change, "half the salt" can have one.
 
 ## Foods
 
@@ -130,12 +128,12 @@ Record it whenever you had to bend something: an amount left in a sentence, a no
 - **`choose`** lists what a plain name could mean, whenever a food comes in several forms: thyme is fresh or dried, chickpeas are dried or canned, coriander is a leaf or a seed. There are no defaults, however common one form is. Searching finds the plain name, but a recipe has to use one of the choices.
 - **`aka`** holds other names, never one that means two things. **`aisle`**, **`contains`** (allergens) and **`staple`** serve shopping.
 
-In a recipe, work out which form the source means from that recipe: its words (sprigs, leaves, ground), the amount, when it goes in, and what it is listed with. "4 thyme sprigs" are fresh; "1/2 teaspoon thyme" among the ground spices is dried. "Coriander, leaves picked" is cilantro; "1 tablespoon coriander" among the spices is ground. If nothing settles it, keep the plain name and record a misfit that quotes it. Never pick one quietly.
+In a recipe, work out which form the source means from that recipe: its words (sprigs, leaves, ground), the amount, when it goes in, and what it is listed with. "4 thyme sprigs" are fresh; "1/2 teaspoon thyme" among the ground spices is dried. "Coriander, leaves picked" is cilantro; "1 tablespoon coriander" among the spices is ground. If nothing settles it, keep the plain name with `"unclear": true`, and the page will say that the recipe does not specify. Never pick one quietly.
 
 Two reference tables in the same file turn amounts into weights:
 
 - **`density`** is grams per milliliter, by form when that matters: `{ "chopped": 0.68, "sliced": 0.49 }`.
-- **`weights`** is grams for one, by size or by the unit recipes count in: `{ "medium": 110, "large": 150 }`, `{ "clove": 3 }`. Put the usual one first.
+- **`weights`** is grams for one, by size, by the unit recipes count in, or both: `{ "medium": 110, "large": 150 }`, `{ "clove": 3, "large bunch": 90 }`. Put the usual one first.
 - **`weighed`** says where they come from, such as `"USDA 170000"`, the food's number in USDA FoodData Central. A US cup is 236.588 ml.
 
 A weight the recipe itself gives always wins over the tables. Every food needs its own numbers. They are not taken from its `kind`, because lemon juice does not weigh like a lemon.

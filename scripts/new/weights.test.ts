@@ -1,4 +1,5 @@
 import { expect, test } from 'bun:test';
+import './catalog.ts';
 import { FOODS } from './foods.ts';
 import { grams, unclearForms } from './weights.ts';
 

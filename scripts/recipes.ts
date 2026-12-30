@@ -10,9 +10,10 @@
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs';
 import {
-  buildEntry, eachBought, findRecipes, hashRecipes, isChoice, isMade, loadLive, loadOverlay, loadScraped, madeBy, plainText, readableText, shoppingList, sourceSentences,
+  applyChanges, buildEntry, eachBought, findRecipes, hashRecipes, isChoice, isMade, loadLive, loadOverlay, loadScraped, madeBy, plainText, readableText, shoppingList, sourceSentences,
   type Bought, type LivePage, type Made, type Overlay, type Recipe,
 } from './new/data.ts';
+import './new/catalog.ts';
 import { catalogErrors, findFood, FOODS, foodsIn, lineage } from './new/foods.ts';
 import { findUnit, readAll, readAmount, readNumber } from './new/amount.ts';
 import { CUP, grams, unclearForms } from './new/weights.ts';
@@ -57,6 +58,7 @@ async function source(id: string, live: boolean) {
     savedText: readableText(data?.main_html_content ?? '').join('\n').slice(0, 14000) || plainText(data?.main_text_content),
     livePage: loadLive(id),
     sentences: Object.fromEntries(sourceSentences(id, recipes)),
+    readerNotes: Object.fromEntries(entry.notes.map((n, i) => [i + 1, n.text])),
   }, null, 1));
 }
 
@@ -150,11 +152,12 @@ function leadingAmount(line: string): string | undefined {
 }
 
 const FIELDS = {
-  file: ['id', 'sourceHash', 'basis', 'title', 'description', 'totalMinutes', 'yield', 'corrections', 'misfits', 'recipes'],
-  recipe: ['name', 'yield', 'totalMinutes', 'steps', 'notes'],
+  file: ['id', 'sourceHash', 'basis', 'title', 'description', 'totalMinutes', 'yield', 'corrections', 'misfits', 'readersSkipped', 'recipes'],
+  recipe: ['name', 'yield', 'totalMinutes', 'steps', 'notes', 'readers'],
+  finding: ['says', 'notes', 'against', 'change'], change: ['step', 'replace', 'item', 'set', 'remove', 'add'],
   step: ['id', 'part', 'title', 'instruction', 'during', 'minutes', 'ingredients', 'makes', 'source'],
   advice: ['text', 'source'],
-  misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional'], choice: ['or', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note'],
+  misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional', 'unclear'], choice: ['or', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note'],
 };
 
 /** `look` holds questions for the rereader. They do not fail a file. */
@@ -230,8 +233,8 @@ function check(overlay: Overlay, id: string): Result {
           if (!b.item) errors.push(`${where} has an ingredient without an item`);
           else if (!findFood(b.item)) unknown.add(b.item);
           const choices = FOODS[findFood(b.item ?? '') ?? '']?.choose;
-          // If the source really does not say, a misfit that quotes the name lets it stand.
-          if (choices && !overlay.misfits?.some(m => m.source.toLowerCase().includes(b.item.toLowerCase()))) errors.push(`${where}: "${b.item}" could be ${choices.map(c => FOODS[c]!.name).join(' or ')}; use the one the source means`);
+          if (choices && !b.unclear) errors.push(`${where}: "${b.item}" could be ${choices.map(c => FOODS[c]!.name).join(' or ')}; use the one the source means, or "unclear": true if nothing settles it`);
+          if (b.unclear && !choices) errors.push(`${where}: "${b.item}" is not unclear; the catalog has only one`);
           const forms = unclearForms(b);
           if (forms.length) errors.push(`${where}: a cup of ${b.item} depends on how it is cut or packed; say which in the note: ${forms.join(', ')}`);
           if (/^\d/.test(b.item ?? '')) errors.push(`${where}: put the amount of "${b.item}" in qty`);
@@ -370,6 +373,29 @@ function check(overlay: Overlay, id: string): Result {
   }
   for (const { b } of overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => ({ b }))))) {
     if (!ownNames(b.item).some(n => everything.includes(n))) look.push(`is "${b.item}" what the source means? It never uses that name`);
+  }
+  // Every reader note is cited or deliberately skipped, and every change can be made and leaves a recipe the site can read.
+  const findings = overlay.recipes.flatMap(r => (r.readers ?? []).map(f => ({ r, f })));
+  if (findings.length || overlay.readersSkipped) {
+    const count = buildEntry(links.find(l => l.id === id)!, 0).notes.length;
+    const cited = new Set([...findings.flatMap(({ f }) => [...f.notes, ...(f.against ?? [])]), ...(overlay.readersSkipped ?? [])]);
+    for (const n of cited) if (n < 1 || n > count) errors.push(`there is no reader note ${n}`);
+    const left = Array.from({ length: count }, (_, i) => i + 1).filter(n => !cited.has(n));
+    if (left.length) errors.push(`reader notes neither used nor skipped: ${left.join(', ')}`);
+    for (const { r, f } of findings) {
+      const where = `reader finding "${f.says.slice(0, 50)}"`;
+      fields(f, 'finding', where);
+      for (const c of f.change ?? []) fields(c, 'change', where);
+      const { recipe: changed, failed } = applyChanges(r, f.change ?? []);
+      for (const c of failed) errors.push(`${where}: this change does not fit the recipe: ${JSON.stringify(c)}`);
+      for (const s of changed.steps) {
+        marked(s.instruction, where);
+        for (const b of (s.ingredients ?? []).flatMap(i => (isMade(i) ? [] : eachBought(i)))) {
+          amountsOf(b, where);
+          if (!findFood(b.item)) unknown.add(b.item);
+        }
+      }
+    }
   }
   return { errors: [...new Set(errors)], unknownFoods: [...unknown], look: [...new Set(look)] };
 }

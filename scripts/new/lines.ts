@@ -1,6 +1,6 @@
 /** How an ingredient row reads, shared by the pages, the Markdown and the search data. */
-import { scaleAmount } from './amount.ts';
-import { eachBought, isChoice, type Bought, type Choice } from './data.ts';
+import { readAmount, scaleAmount } from './amount.ts';
+import { eachBought, isChoice, type Bought, type Choice } from './model.ts';
 import { FOODS, findFood, lineage } from './foods.ts';
 import { grams } from './weights.ts';
 
@@ -11,6 +11,8 @@ export interface Piece { text?: string; amount?: Quantity; also?: Quantity }
 export interface View {
   /** What the recipe needs, for scanning. */
   food: string;
+  /** For things that are counted, to go with the number. */
+  names?: { one: string; many: string };
   amount?: Quantity;
   /** The same amount in other units. */
   also?: Quantity;
@@ -37,8 +39,17 @@ function quantity(options: Bought[]): Quantity | undefined {
   return { text: tidy(first.qty), fixed: first.fixed, grams: known };
 }
 
+/** "the recipe does not say whether fresh dill or dried dill" */
+const unclear = (b: Bought) => `the recipe does not say whether ${(FOODS[findFood(b.item) ?? '']?.choose ?? []).map(k => FOODS[k]!.name).join(' or ')}`;
+
+function counted(b: Bought): View['names'] {
+  const food = FOODS[findFood(b.item) ?? ''];
+  const parts = b.qty ? readAmount(b.qty)?.parts : undefined;
+  return food?.plural && parts?.length === 1 && !parts[0]!.unit ? { one: food.name, many: food.plural } : undefined;
+}
+
 export function view(i: Bought | Choice): View {
-  if (!isChoice(i)) return { food: i.item, amount: quantity([i]), also: others(i.also, i.fixed), note: join([i.note, i.optional && 'optional']) };
+  if (!isChoice(i)) return { food: i.item, names: counted(i), amount: quantity([i]), also: others(i.also, i.fixed), note: join([i.note, i.optional && 'optional', i.unclear && unclear(i)]) };
   const options = i.or.map(o => [o].flat());
   const [first] = eachBought(i);
   const note = join([i.note, i.optional && 'optional']);

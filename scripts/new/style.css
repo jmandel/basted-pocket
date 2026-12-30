@@ -96,10 +96,9 @@ button, select, label, summary { cursor: pointer; }
 .need label:has(:checked) > span { color: var(--soft); text-decoration: line-through; }
 .note { color: var(--soft); }
 /* The amount moves under the food when large text leaves no room beside it. */
-.rows { flex: 1; min-width: 0; }
 .detail { display: block; }
 .keep { max-width: 40rem; margin-top: .5rem; }
-.row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 .75rem; }
+.row { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 .75rem; }
 .row .food { flex: 1 1 8.5rem; min-width: 0; }
 .row .amount { order: 1; }
 .need li:not(.group) + li:not(.group), .uses li + li { border-top: 1px solid #e5e7eb; }
@@ -120,15 +119,13 @@ button, select, label, summary { cursor: pointer; }
 .step > label:not(:has(.title)) + div { padding-top: .5625rem; }
 /* The next step stands out; finished ones step back. */
 .step.next .n { background: var(--orange-dark); color: #fff; }
-.step:has(input:checked) { color: #6b7280; }
+.step.done { color: #6b7280; }
 /* A finished step folds to its title. Untick it to read it again. */
-.step:has(.title):has(input:checked) > div { display: none; }
-.step:has(.title):has(input:checked) { padding-bottom: .5rem; }
+.step.done:has(.title) { padding-bottom: .5rem; }
 .step input:checked + .n { border-color: #9ca3af; color: transparent; background: var(--tick-grey) center / 1.25rem no-repeat; }
-body:not(.source-words) .theirs, body.source-words .ours { display: none; }
 .units { width: fit-content; margin-bottom: .5rem; }
 .units button, .wording button { padding-inline: .75rem; }
-#awake { margin-bottom: .5rem; }
+.awake { margin-bottom: .5rem; }
 .meanwhile { margin-top: .5rem; font-weight: 650; }
 .uses { max-width: 26rem; margin: .5rem 0 0; padding: .125rem 0 .125rem .875rem; border-left: 3px solid var(--line); }
 .uses li { padding: .125rem 0; }
@@ -136,6 +133,10 @@ body:not(.source-words) .theirs, body.source-words .ours { display: none; }
 .origin p { margin-bottom: .375rem; }
 
 details { margin-top: 1rem; }
+.readers { margin: 0 0 1.5rem; max-width: 46rem; }
+.readers li { padding: .5rem 0; border-top: 1px solid #e5e7eb; }
+.readers label { display: flex; gap: .625rem; }
+.changed { border-left: 3px solid var(--orange-dark); padding-left: .5rem; }
 summary { padding: .5rem 0; color: var(--orange-dark); font-weight: 650; }
 .original li { margin: 0 0 .625rem 1.25rem; list-style: decimal; max-width: 42rem; }
 .original.ing li { margin-bottom: .125rem; list-style: disc; }
@@ -166,4 +167,4 @@ summary { padding: .5rem 0; color: var(--orange-dark); font-weight: 650; }
   .recipe-page .top .wrap { flex-wrap: wrap; }
   .recipe-page .search { min-width: 10rem; }
 }
-@media print { .top, .scale, .copy, .foot, #awake, .notes, .origin { display: none; } .need { position: static; max-height: none; } }
+@media print { .top, .scale, .copy, .foot, .awake, .notes, .origin { display: none; } .need { position: static; max-height: none; } }

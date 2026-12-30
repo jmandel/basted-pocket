@@ -67,7 +67,7 @@
           "title": "Cook the lentils",
           "instruction": "Wash and drain the lentils several times. Put them in a medium pot and cover them with water; there should be about 3 inches of water over the lentils. Bring to a boil, then turn the heat down to medium-low, cover and cook. Depending on the lentils, this could take anywhere from 6 to 15 minutes. Split lentils take less time, whole lentils more. When they are cooked, drain them and set them aside.",
           "minutes": {"wait": 6},
-          "ingredients": [{"qty": "1 1/2 cups", "item": "lentils"}],
+          "ingredients": [{"qty": "1 1/2 cups", "item": "dried lentils"}],
           "makes": "cooked lentils",
           "source": ["1.1", "2.1", "2.2", "2.3", "2.4", "2.5", "2.6", "3.1"]
         },
@@ -81,7 +81,7 @@
             {
               "or": [
                 {"qty": "2 tablespoons", "item": "ginger garlic paste"},
-                [{"qty": "4 cloves", "item": "garlic", "note": "minced"}, {"qty": "2 teaspoons", "item": "ginger", "note": "minced"}]
+                [{"qty": "4 cloves", "item": "garlic", "note": "minced"}, {"qty": "2 teaspoons", "item": "fresh ginger", "note": "minced"}]
               ]
             }
           ],
@@ -101,7 +101,7 @@
             {"item": "salt", "note": "to taste"},
             {"item": "black pepper", "note": "to taste"},
             {"item": "chile flakes", "note": "to taste"},
-            {"qty": "2 large", "also": "4 small", "item": "tomatoes", "note": "chopped"}
+            {"qty": "2 large", "also": "4 small", "item": "fresh tomatoes", "note": "chopped"}
           ],
           "makes": "spiced tomato base",
           "source": ["7.1", "7.2", "8.1", "9.1"]
@@ -126,7 +126,7 @@
           "title": "Add the lentils and warm through",
           "instruction": "Add the lentils and dill. If your kidney beans or chickpeas are canned, add them now too. Let everything warm thoroughly. This should only take about 5 minutes.",
           "minutes": {"wait": 5},
-          "ingredients": [{"from": "barley soup"}, {"from": "cooked lentils"}, {"qty": "1 tablespoon", "item": "dill"}],
+          "ingredients": [{"from": "barley soup"}, {"from": "cooked lentils"}, {"qty": "1 tablespoon", "item": "dill", "unclear": true}],
           "makes": "mashawa",
           "source": ["11.1", "11.2"]
         },
@@ -138,7 +138,7 @@
             {"from": "mashawa"},
             {"item": "scallions", "note": "for serving"},
             {"item": "yogurt sauce", "note": "for serving"},
-            {"or": [{"item": "cilantro"}, {"item": "parsley"}], "note": "for serving"}
+            {"or": [{"item": "cilantro"}, {"item": "fresh parsley"}], "note": "for serving"}
           ],
           "source": ["12.1"]
         }

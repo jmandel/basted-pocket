@@ -1,6 +1,6 @@
 /** Amounts in grams: from the recipe when it gives a weight, otherwise from the densities and weights in config/foods.json. */
 import { findUnit, readAll, readAmount, type Amount, type Part } from './amount.ts';
-import type { Bought } from './data.ts';
+import type { Bought } from './model.ts';
 import { findFood, FOODS } from './foods.ts';
 
 export interface Grams { low: number; high: number; from: 'recipe' | 'table' }
@@ -23,7 +23,9 @@ export function unclearForms(b: Bought): string[] {
   const forms = Object.keys(density);
   return forms.length > 1 && !forms.some(f => named(f, b)) ? forms : [];
 }
-const named = (form: string, b: Bought) => new RegExp(`\\b${form}\\b`, 'i').test(`${b.note ?? ''} ${b.item}`);
+const ALSO: Record<string, string> = { chopped: 'chopped|minced', leaves: 'leaves|torn' };
+/** Looks at the amount too, for "1 packed cup". */
+const named = (form: string, b: Bought) => new RegExp(`\\b(?:${ALSO[form] ?? form})\\b`, 'i').test(`${b.qty ?? ''} ${b.note ?? ''} ${b.item}`);
 
 export function grams(b: Bought): Grams | undefined {
   // What the recipe says it weighs is better than any table.
@@ -45,7 +47,7 @@ export function grams(b: Bought): Grams | undefined {
     if (stated(p)) return stated(p);
     // "2 large", "3 cloves", "1 small clove", "4".
     const sizes = [p.unit?.one, ...p.words].filter(w => w && w !== 'whole') as string[];
-    return times(p, weights && (sizes.length ? sizes.map(w => weights[w]).find(w => w !== undefined) : Object.values(weights)[0]));
+    return times(p, weights && (sizes.length ? [[...p.words, p.unit?.one].filter(Boolean).join(' '), ...sizes].map(w => weights[w]).find(w => w !== undefined) : Object.values(weights)[0]));
   };
   const g = sum(amounts.flatMap((a: Amount) => a.parts).map(weigh));
   return g && { ...g, from: 'table' };
