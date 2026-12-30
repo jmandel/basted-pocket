@@ -1,0 +1,489 @@
+{
+  "id": "b709451875face20",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "theguardian.com, saved on 2025-05-23",
+  "corrections": [
+    "For the eggplant and ricotta dumplings, the page heats the oven to 180°C (160°C fan), 390°F or gas 4 to toast the breadcrumbs. 180°C and 390°F are not the same. Both are given here as they stand.",
+    "The gnocchi list has 60 ml of olive oil, but the amounts in the steps add up to 4 tablespoons and 2 teaspoons, which is about 70 ml. The steps’ amounts are used here.",
+    "The gnocchi recipe says it serves 6, but its last step divides it between 4 plates. Both are given here."
+  ],
+  "misfits": [
+    {
+      "source": "Prep 25 min / Cook 1 hr 50 min",
+      "problem": "The page gives preparation, cooking and chilling times apart and no total, and the rule is never to add up times.",
+      "did": "Put them in a \"before\" entry called \"Time\", in each recipe."
+    },
+    {
+      "source": "150ml olive oil",
+      "problem": "The steps measure out 75 ml and 4 tablespoons, and also want lightly oiled hands, for which the page gives no amount.",
+      "did": "Gave the oil for the hands a row with no amount, so the total in the shopping list is a little under 150 ml."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Eggplant and Ricotta Dumplings in Tomato Sauce",
+      "yield": "Serves 4",
+      "equipment": [
+        {"item": "oven tray"},
+        {"item": "large oven tray lined with parchment paper", "qty": "1", "grows": true},
+        {"item": "large nonstick frying pan"}
+      ],
+      "before": [
+        {"title": "Time", "text": "The page gives 25 minutes for preparation and 1 hour 50 minutes for cooking.", "source": ["6.1", "7.1"]}
+      ],
+      "steps": [
+        {
+          "id": "toast-breadcrumbs",
+          "part": "Dumplings",
+          "title": "Dry out the breadcrumbs in the oven",
+          "instruction": "Heat the oven to 390°F (180°C). Spread out the breadcrumbs on an oven tray and bake until lightly browned and dried out, 12 minutes. Remove them and leave to cool, and turn the oven up to 465°F (240°C).",
+          "minutes": {"wait": 12},
+          "ingredients": [{"qty": "90 g", "item": "fresh breadcrumbs", "note": "ideally sourdough, from {2 to 3} slices"}],
+          "asides": [{"kind": "know", "text": "The page gives 180°C and 390°F for the breadcrumbs, which are not the same."}],
+          "makes": "dried breadcrumbs",
+          "source": ["10.1", "28.1", "28.2", "28.3"]
+        },
+        {
+          "id": "roast-eggplant",
+          "part": "Dumplings",
+          "title": "Roast the eggplant for 30 minutes",
+          "instruction": "On a large oven tray lined with parchment paper, toss the eggplant in the oil, salt and pepper. Spread it out on the tray and bake until golden brown, 30 minutes, tossing once halfway. Chop it into a chunky mash and put it in a large bowl.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "4", "also": "1 kg", "item": "eggplant", "note": "cut into roughly 2.5 cm cubes; the weight is once trimmed and cut"},
+            {"qty": "75 ml", "item": "olive oil"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "chunky eggplant mash",
+          "source": ["11.1", "12.1", "13.1", "29.1", "29.2"]
+        },
+        {
+          "id": "shape-dumplings",
+          "part": "Dumplings",
+          "title": "Mix and shape the dumplings",
+          "instruction": "Mix everything except the oil into the eggplant mash. Lightly oil your hands and shape the mixture into {16} dumplings the size of golf balls, about {=55 g} each. Compress them so they hold together.",
+          "ingredients": [
+            {"from": "chunky eggplant mash"},
+            {"qty": "100 g", "item": "ricotta"},
+            {"qty": "75 g", "item": "Parmesan", "note": "finely grated"},
+            {"qty": "2 1/2 tablespoons", "item": "fresh parsley", "note": "leaves, finely chopped"},
+            {"qty": "1", "item": "egg", "note": "whole"},
+            {"qty": "1", "item": "egg yolk"},
+            {"qty": "1 1/2 tablespoons", "item": "all-purpose flour"},
+            {"from": "dried breadcrumbs"},
+            {"qty": "2 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "2 1/2 tablespoons", "item": "basil", "note": "leaves, roughly chopped"},
+            {"qty": "1/4 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"},
+            {"item": "olive oil", "note": "for your hands"}
+          ],
+          "makes": "raw dumplings",
+          "source": ["13.1", "14.1", "15.1", "16.1", "17.1", "18.1", "19.1", "20.1", "29.3", "29.4"]
+        },
+        {
+          "id": "fry-dumplings",
+          "part": "Dumplings",
+          "title": "Fry the dumplings in {2} batches",
+          "instruction": "Heat the oil in a large nonstick frying pan over medium-high heat. Fry half the dumplings, turning them, until golden brown all over, 3 to 4 minutes. Adjust the heat if they’re browning too much. Transfer them to a plate and repeat with the rest of the dumplings.",
+          "minutes": {"active": 3, "per": "batch"},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"from": "raw dumplings"}
+          ],
+          "makes": "fried dumplings",
+          "source": ["12.1", "30.1"]
+        },
+        {
+          "id": "cook-sauce",
+          "part": "Tomato sauce",
+          "title": "Cook the tomato sauce",
+          "instruction": "Heat the oil in the same pan and fry the garlic until fragrant, 1 minute. Stir in everything else. Cook, stirring occasionally, until thickened slightly, 8 minutes.",
+          "minutes": {"active": 9},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "4 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "600 g", "also": "1 1/2 (400 g) cans", "item": "canned whole tomatoes", "note": "peeled plum tomatoes, blitzed smooth"},
+            {"qty": "1 1/2 teaspoons", "item": "tomato paste"},
+            {"qty": "1 1/2 teaspoons", "item": "superfine sugar"},
+            {"qty": "1/4 teaspoon", "item": "chile flakes"},
+            {"qty": "3/4 teaspoon", "item": "paprika"},
+            {"qty": "2 teaspoons", "item": "fresh oregano", "note": "leaves, finely chopped"},
+            {"qty": "1 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "thickened tomato sauce",
+          "source": ["12.1", "13.1", "19.1", "21.1", "22.1", "23.1", "24.1", "25.1", "26.1", "31.1"]
+        },
+        {
+          "id": "simmer-sauce",
+          "part": "Tomato sauce",
+          "title": "Add water and simmer 10 minutes",
+          "instruction": "Pour the water into the sauce and bring to a simmer. Lower the heat to medium and simmer for 10 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "thickened tomato sauce"},
+            {"qty": "400 ml", "item": "water"}
+          ],
+          "makes": "simmering tomato sauce",
+          "source": ["31.2"]
+        },
+        {
+          "id": "cook-dumplings",
+          "part": "To serve",
+          "title": "Cook the dumplings in the sauce",
+          "instruction": "Add the dumplings to the sauce and cook until cooked through, 15 minutes.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "simmering tomato sauce"}, {"from": "fried dumplings"}],
+          "makes": "dumplings in sauce",
+          "source": ["31.3"]
+        },
+        {
+          "id": "serve-dumplings",
+          "part": "To serve",
+          "title": "Finish and serve from the pan",
+          "instruction": "Take the pan off the heat. Scatter over the olives, basil and a grating of Parmesan, and serve straight from the pan.",
+          "ingredients": [
+            {"from": "dumplings in sauce"},
+            {"qty": "45 g", "item": "Kalamata olives", "note": "pitted, torn in half"},
+            {"qty": "1 1/2 tablespoons", "item": "basil", "note": "leaves, roughly chopped"},
+            {"item": "Parmesan", "note": "extra, finely grated, to serve"}
+          ],
+          "source": ["15.1", "20.1", "27.1", "32.1"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "These are like melanzane alla parmigiana in meatball form, gloriously rich and cheesy. The author admires this ball-shaped kind of dumpling, the same all the way through and puffed up as it cooks, for its light texture and complex, rich flavor.", "source": ["4.1", "9.1", "9.2"]},
+        {"title": "To serve with it", "text": "Some lightly cooked greens would go well with them.", "source": ["9.3"]}
+      ]
+    },
+    {
+      "name": "Rutabaga Gnocchi with Miso Butter and Morning Glory",
+      "yield": "Serves 6",
+      "equipment": [
+        {"item": "aluminum foil"},
+        {"item": "potato ricer or masher"},
+        {"item": "oven tray", "qty": "2", "grows": true, "note": "one for the rutabaga, one for the cooked gnocchi"},
+        {"item": "parchment paper"},
+        {"item": "food processor"},
+        {"item": "piping bag"},
+        {"item": "slotted spoon"},
+        {"item": "large sauté pan"},
+        {"item": "large frying pan"}
+      ],
+      "buy": [{"qty": "1", "item": "lime", "note": "zest finely grated, then juiced", "gives": ["lime zest", "lime juice"]}],
+      "before": [
+        {"title": "Time", "text": "The page gives 15 minutes for preparation, 1 hour 45 minutes for cooking and 1 hour 20 minutes for chilling.", "source": ["35.1", "36.1", "37.1"]}
+      ],
+      "steps": [
+        {
+          "id": "bake-potatoes",
+          "part": "Gnocchi",
+          "title": "Bake the potatoes for 1 hour",
+          "instruction": "Heat the oven to 465°F (240°C). Wrap each potato in foil and bake until cooked through, 1 hour.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"qty": "400 g", "also": "1 to 2", "item": "potatoes", "note": "Maris Piper"}],
+          "makes": "baked potatoes",
+          "source": ["39.1", "53.1", "53.2"]
+        },
+        {
+          "id": "bake-rutabaga",
+          "part": "Gnocchi",
+          "during": "bake-potatoes",
+          "title": "Bake the rutabaga for 30 minutes",
+          "instruction": "Line an oven tray with parchment paper, put the rutabaga on it and toss it in the oil. Cover with foil and bake alongside the potatoes until cooked through, 30 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "2 to 3 small", "also": "600 g", "item": "rutabaga", "note": "peeled and cut into roughly 2 cm cubes; the weight is once peeled and cut"},
+            {"qty": "1/2 tablespoon", "item": "olive oil"}
+          ],
+          "makes": "baked rutabaga",
+          "source": ["40.1", "41.1", "54.1", "54.2"]
+        },
+        {
+          "id": "mash-rutabaga",
+          "part": "Gnocchi",
+          "during": "bake-potatoes",
+          "title": "Blitz the rutabaga until smooth",
+          "instruction": "Transfer the rutabaga to a food processor, add the oil and blitz until smooth, scraping down the sides of the bowl as you go. You should end up with {320 g} of mash.",
+          "ingredients": [
+            {"from": "baked rutabaga"},
+            {"qty": "2 tablespoons", "item": "olive oil"}
+          ],
+          "makes": "rutabaga mash",
+          "source": ["41.1", "54.3"]
+        },
+        {
+          "id": "mash-potatoes",
+          "part": "Gnocchi",
+          "title": "Mash the potatoes",
+          "instruction": "Peel the potatoes while they’re still warm and discard the skins. Mash them into a bowl with a potato ricer or masher. You should end up with {230 g} of smooth mash.",
+          "ingredients": [{"from": "baked potatoes"}],
+          "makes": "potato mash",
+          "source": ["53.3"]
+        },
+        {
+          "id": "make-dough",
+          "part": "Gnocchi",
+          "title": "Make the gnocchi mix and chill for 1 hour",
+          "instruction": "Put the rutabaga mash in the bowl with the potato mash, then mix in the egg yolk and salt. Fold in the flour until there are no lumps. Transfer the mix to a piping bag and refrigerate for 1 hour.",
+          "minutes": {"wait": 60},
+          "ingredients": [
+            {"from": "potato mash"},
+            {"from": "rutabaga mash"},
+            {"qty": "1", "item": "egg yolk"},
+            {"qty": "1/4 teaspoon", "item": "salt"},
+            {"qty": "155 g", "item": "Italian 00 flour", "note": "pasta flour"}
+          ],
+          "asides": [{"kind": "know", "text": "The author pipes the gnocchi into the boiling water because it saves the time and effort of shaping them."}],
+          "makes": "gnocchi mix",
+          "source": ["34.2", "42.1", "43.1", "44.1", "54.4", "54.5"]
+        },
+        {
+          "id": "boil-water",
+          "part": "Gnocchi",
+          "title": "Get the water and tray ready",
+          "instruction": "Line an oven tray with parchment paper. Bring the water to a boil in a medium pan, add the salt, then turn it down to a simmer.",
+          "ingredients": [
+            {"qty": "1.5 liters", "item": "water"},
+            {"qty": "2 teaspoons", "item": "salt"}
+          ],
+          "makes": "simmering salted water",
+          "source": ["43.1", "55.2", "55.5"]
+        },
+        {
+          "id": "boil-gnocchi",
+          "part": "Gnocchi",
+          "title": "Pipe and cook the gnocchi in batches",
+          "instruction": "Snip the end of the piping bag to make a 2 cm wide opening. Cook the gnocchi in about {5} batches, so as not to overcrowd the pan. For each batch, pipe 3 cm pieces of the mix into the water, using a small, sharp knife to release them quickly. Cook until they float to the top, 2 to 3 minutes. Lift them out with a slotted spoon onto the lined tray, spacing them well apart.",
+          "minutes": {"active": 2, "per": "batch"},
+          "ingredients": [{"from": "gnocchi mix"}, {"from": "simmering salted water"}],
+          "makes": "cooked gnocchi",
+          "source": ["55.1", "55.3", "55.4", "55.5"]
+        },
+        {
+          "id": "chill-gnocchi",
+          "part": "Gnocchi",
+          "title": "Chill the gnocchi for 20 minutes",
+          "instruction": "Once all the gnocchi are cooked, drizzle them with the oil and refrigerate until slightly chilled, 20 minutes. This will help them keep their shape when they’re fried.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"from": "cooked gnocchi"},
+            {"qty": "2 teaspoons", "item": "olive oil"}
+          ],
+          "makes": "chilled gnocchi",
+          "source": ["41.1", "56.1"]
+        },
+        {
+          "id": "reduce-stock",
+          "part": "Miso butter and greens",
+          "during": "chill-gnocchi",
+          "title": "Reduce the stock",
+          "instruction": "Bring the stock to a boil in a large sauté pan and cook until it has reduced to {200 ml}, 10 to 12 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"qty": "500 ml", "item": "chicken stock"}],
+          "makes": "reduced stock",
+          "source": ["45.1", "57.1"]
+        },
+        {
+          "id": "blanch-greens",
+          "part": "Miso butter and greens",
+          "during": "chill-gnocchi",
+          "title": "Blanch the morning glory",
+          "instruction": "Blanch the morning glory in the hot stock until tender, 2 minutes. Lift it out with a slotted spoon and roughly cut it into halves.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"from": "reduced stock"},
+            {"or": [
+              {"qty": "200 g", "item": "morning glory"},
+              {"qty": "200 g", "item": "baby spinach", "note": "left raw"}
+            ]}
+          ],
+          "asides": [{"kind": "or", "text": "If you’re using baby spinach, skip this step. It goes into the pan raw later."}],
+          "makes": ["greens", "hot reduced stock"],
+          "source": ["46.1", "57.2"]
+        },
+        {
+          "id": "make-miso-butter",
+          "part": "Miso butter and greens",
+          "title": "Make the miso butter sauce",
+          "instruction": "Return the pan of stock to medium heat and whisk in the miso, lime juice, ginger and butter. Cook, whisking, until the butter melts and the sauce is smooth and slightly thickened, 3 minutes. Do not let it boil or it will split.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "hot reduced stock"},
+            {"qty": "1 tablespoon", "item": "white miso"},
+            {"qty": "2 teaspoons", "item": "lime juice"},
+            {"qty": "2 cm", "item": "fresh ginger", "note": "in one piece, peeled and grated"},
+            {"qty": "50 g", "item": "unsalted butter", "note": "cut into 1.5 cm cubes"}
+          ],
+          "makes": "miso butter sauce",
+          "source": ["47.1", "48.1", "49.1", "50.1", "57.3", "57.4"]
+        },
+        {
+          "id": "fry-gnocchi",
+          "part": "To serve",
+          "title": "Fry the gnocchi in {2} batches",
+          "instruction": "Heat the oil in a large frying pan over medium-high heat. Once it is very hot, add half the gnocchi and fry until nicely browned, 1 to 2 minutes on each side. Transfer to a plate and repeat with the remaining gnocchi.",
+          "minutes": {"active": 1, "per": "side"},
+          "ingredients": [
+            {"qty": "1 1/2 tablespoons", "item": "olive oil"},
+            {"from": "chilled gnocchi"}
+          ],
+          "asides": [{"kind": "know", "text": "The page lists {60 ml} of olive oil for the gnocchi, but the amounts in its steps come to about {70 ml}."}],
+          "makes": "fried gnocchi",
+          "source": ["41.1", "58.1", "58.2", "58.3"]
+        },
+        {
+          "id": "serve-gnocchi",
+          "part": "To serve",
+          "title": "Warm through and serve",
+          "instruction": "Put the gnocchi and the morning glory or raw spinach in the pan with the miso butter sauce. Gently heat through for 1 minute, or until the spinach has wilted, if you’re using it. Divide between {4} plates, sprinkle with the lime zest, scallions and sesame seeds, and serve at once.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "miso butter sauce"},
+            {"from": "fried gnocchi"},
+            {"from": "greens"},
+            {"qty": "1 teaspoon", "item": "lime zest", "note": "finely grated"},
+            {"qty": "2", "item": "scallions", "note": "trimmed and thinly sliced"},
+            {"qty": "1 teaspoon", "item": "white sesame seeds", "note": "toasted"}
+          ],
+          "asides": [{"kind": "know", "text": "The page says this serves 6, but divides it between 4 plates."}],
+          "source": ["48.1", "51.1", "52.1", "59.1", "59.2"]
+        }
+      ],
+      "notes": [
+        {"title": "The idea", "text": "This is an Asian twist on an Italian classic, and the author finds it so delicious that it is well worth the effort involved. Serve it as a first course.", "source": ["34.1", "34.3"]}
+      ]
+    },
+    {
+      "name": "Rum and Currant Dumplings with Speculaas Caramel",
+      "yield": "Serves 4 to 6",
+      "equipment": [
+        {"item": "small jar", "note": "for the spice mix"},
+        {"item": "20 cm saucepan with a lid", "qty": "1", "grows": true},
+        {"item": "small saucepan"},
+        {"item": "two dessertspoons"}
+      ],
+      "buy": [{"qty": "1", "item": "lemon", "note": "zest finely grated, then juiced", "gives": ["lemon zest", "lemon juice"]}],
+      "before": [
+        {"title": "Time", "text": "The page gives 10 minutes for preparation and 1 hour 45 minutes for cooking.", "source": ["62.1", "63.1"]}
+      ],
+      "steps": [
+        {
+          "id": "mix-spices",
+          "part": "Speculaas spice mix",
+          "title": "Mix the spices",
+          "instruction": "Mix all the spices together and store in a small jar. You’ll have much more than you need for this, so use the rest in muffins, cakes or cookies.",
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "ground cinnamon"},
+            {"qty": "1 teaspoon", "item": "ground anise"},
+            {"qty": "3/4 teaspoon", "item": "white pepper"},
+            {"qty": "3/4 teaspoon", "item": "ground ginger"},
+            {"qty": "1/2 teaspoon", "item": "ground coriander"},
+            {"qty": "1 teaspoon", "item": "ground cardamom"},
+            {"qty": "1/4 teaspoon", "item": "ground nutmeg"},
+            {"qty": "1/4 teaspoon", "item": "ground cloves"}
+          ],
+          "asides": [{"kind": "or", "text": "You can swap the speculaas mix for a combination of any sweet spices you have in your cupboard, such as cinnamon, cardamom and nutmeg."}],
+          "makes": "speculaas spice mix",
+          "source": ["61.2", "61.3", "66.1", "67.1", "68.1", "69.1", "70.1", "71.1", "72.1", "73.1", "90.1"]
+        },
+        {
+          "id": "make-syrup",
+          "part": "Caramel sauce",
+          "title": "Dissolve the sugar",
+          "instruction": "In a 20 cm saucepan that has a lid, warm the sugar, water and {1 teaspoon} of the spice mix over medium heat until the sugar dissolves.",
+          "ingredients": [
+            {"qty": "240 g", "item": "superfine sugar"},
+            {"qty": "650 ml", "item": "water"},
+            {"from": "speculaas spice mix", "qty": "1 teaspoon"}
+          ],
+          "makes": "spiced sugar syrup",
+          "source": ["75.1", "76.1", "77.1", "91.1"]
+        },
+        {
+          "id": "plump-currants",
+          "part": "Dumplings",
+          "title": "Plump the currants for 20 minutes",
+          "instruction": "Put the currants and rum in a small saucepan over medium-high heat. Bring to a boil and simmer for 1 minute, then tip into a bowl and leave to plump up for 20 minutes.",
+          "minutes": {"active": 1, "wait": 20},
+          "ingredients": [
+            {"qty": "50 g", "item": "dried currants"},
+            {"qty": "50 ml", "item": "rum"}
+          ],
+          "makes": "currants in rum",
+          "source": ["79.1", "80.1", "92.1", "92.2"]
+        },
+        {
+          "id": "melt-butter",
+          "part": "Dumplings",
+          "during": "plump-currants",
+          "title": "Melt the butter with the golden syrup",
+          "instruction": "Return the small pan to the heat, add the butter and golden syrup, and cook just until the butter has melted. Set aside.",
+          "ingredients": [
+            {"qty": "15 g", "item": "unsalted butter"},
+            {"qty": "1 tablespoon", "item": "golden syrup"}
+          ],
+          "makes": "butter and golden syrup",
+          "source": ["81.1", "82.1", "92.3"]
+        },
+        {
+          "id": "make-batter",
+          "part": "Dumplings",
+          "title": "Make the batter",
+          "instruction": "In a small bowl, whisk the milk and baking soda. In a medium bowl, mix the flour, salt, milk mixture, butter and golden syrup, currants, rum and lemon zest into a smooth batter.",
+          "ingredients": [
+            {"qty": "130 ml", "item": "whole milk"},
+            {"qty": "1 teaspoon", "item": "baking soda"},
+            {"qty": "190 g", "item": "all-purpose flour", "note": "sifted"},
+            {"qty": "1/2 teaspoon", "item": "flaky sea salt"},
+            {"from": "butter and golden syrup"},
+            {"from": "currants in rum"},
+            {"qty": "1/2 teaspoon", "item": "lemon zest", "note": "finely grated"}
+          ],
+          "makes": "dumpling batter",
+          "source": ["83.1", "84.1", "85.1", "86.1", "87.1", "92.4", "92.5"]
+        },
+        {
+          "id": "add-dumplings",
+          "part": "Dumplings",
+          "title": "Drop the dumplings into the syrup",
+          "instruction": "Bring the sugar syrup to a boil over medium-high heat. Use two dessertspoons to form the batter into {12} walnut-sized balls; they won’t be perfect. Carefully lower them one by one into the bubbling syrup. They will start to puff up quickly.",
+          "ingredients": [{"from": "spiced sugar syrup"}, {"from": "dumpling batter"}],
+          "makes": "dumplings in syrup",
+          "source": ["93.1", "93.2"]
+        },
+        {
+          "id": "simmer-dumplings",
+          "part": "Dumplings",
+          "title": "Simmer, covered, for 70 minutes",
+          "instruction": "Turn the heat to low, cover the pan and leave to simmer very gently for 70 minutes. Resist the urge to lift the lid. The dumplings will double in size and the syrup will turn to a thick, dark caramel.",
+          "minutes": {"wait": 70},
+          "ingredients": [{"from": "dumplings in syrup"}],
+          "makes": "dumplings in caramel",
+          "source": ["93.3", "93.4"]
+        },
+        {
+          "id": "serve-sweet-dumplings",
+          "part": "To serve",
+          "title": "Finish and serve at once",
+          "instruction": "Stir in the lemon juice, then divide the dumplings and caramel between {4} bowls, or {6}. Sprinkle with the salt, top with a spoonful of the ice cream or crème fraîche, sprinkle over the almonds and serve at once.",
+          "ingredients": [
+            {"from": "dumplings in caramel"},
+            {"qty": "1 tablespoon", "item": "lemon juice"},
+            {"item": "flaky sea salt", "note": "for sprinkling"},
+            {"or": [
+              {"item": "vanilla ice cream", "note": "for serving"},
+              {"item": "crème fraîche", "note": "for serving"}
+            ]},
+            {"qty": "40 g", "item": "almonds", "note": "skin on, finely chopped"}
+          ],
+          "source": ["86.1", "87.1", "88.1", "89.1", "94.1", "94.2"]
+        }
+      ],
+      "notes": [
+        {"title": "The idea", "text": "These are based on souskluitjies, a traditional South African dumpling dish. Louise Van Niekerks and her daughter, Barbara Alberts, introduced the author to it.", "source": ["61.1"]}
+      ]
+    }
+  ]
+}

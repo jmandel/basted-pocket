@@ -35,7 +35,7 @@
           "id": "cook-onions",
           "part": "Greens",
           "title": "Cook the onions and chard stalks",
-          "instruction": "Put the oil, onions, garlic and salt in a high-sided 20 cm x 30 cm baking tray. Place the tray across two burners over medium-high heat, so the heat gets to all corners of it. Sauté for 5 minutes, stirring from time to time. Add the chard stalks and cumin, keeping the chard leaves for the next step, and sauté until the onion and stalks are translucent, another 5 minutes.",
+          "instruction": "Put the oil, onions, garlic and salt in a high-sided 20 cm x 30 cm baking tray. Place the tray across two burners over medium-high heat, so the heat gets to all corners of it. Sauté for 5 minutes, stirring from time to time. Add the chard stalks and cumin, keeping the chard leaves for “Wilt the chard and spinach”, and sauté until the onion and stalks are translucent, another 5 minutes.",
           "minutes": {"active": 10},
           "ingredients": [
             {"qty": "3 tablespoons", "item": "olive oil"},
@@ -78,6 +78,14 @@
           "source": ["21.1", "21.2"]
         },
         {
+          "id": "heat-oven",
+          "part": "Greens",
+          "during": "reduce-liquid",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 425°F (220°C).",
+          "source": ["22.1"]
+        },
+        {
           "id": "shape-greens",
           "part": "Greens",
           "title": "Make hollows for the eggs",
@@ -90,14 +98,14 @@
           "id": "bake-eggs",
           "part": "Eggs",
           "title": "Bake the eggs",
-          "instruction": "Heat the oven to 425°F (220°C). Carefully break an egg into each hollow, taking care not to break the yolks, and cover the tray tightly with foil. Bake for 4 minutes. Remove the foil and bake until the whites are almost set and the yolks are still runny, 8 or so minutes longer. The eggs will carry on cooking outside the oven.",
+          "instruction": "Carefully break an egg into each hollow, taking care not to break the yolks, and cover the tray tightly with foil. Put it in the oven and bake for 4 minutes. Remove the foil and bake until the whites are almost set and the yolks are still runny, 8 or so minutes longer. The eggs will carry on cooking outside the oven.",
           "minutes": {"wait": 12},
           "ingredients": [
             {"from": "greens with hollows"},
             {"qty": "6 large", "item": "eggs"}
           ],
           "makes": "baked eggs",
-          "source": ["16.1", "22.1", "22.2", "22.3"]
+          "source": ["16.1", "22.2", "22.3"]
         },
         {
           "id": "make-chile-butter",
@@ -148,7 +156,7 @@
         {
           "id": "marinate-chicken",
           "title": "Marinate the chicken for at least 4 hours",
-          "instruction": "In a large bowl, combine everything except the chicken. Add the chicken and rub the mixture all over it. Cover and refrigerate for at least 4 hours, or overnight, to marinate.",
+          "instruction": "In a large bowl, combine the sumac, garlic, lemon juice, oil, Aleppo pepper or other chile, salt and black pepper. Add the chicken and rub the mixture all over it. Cover and refrigerate for at least 4 hours, or overnight, to marinate.",
           "minutes": {"wait": 240, "atLeast": true},
           "ingredients": [
             {"qty": "2 tablespoons", "item": "sumac"},

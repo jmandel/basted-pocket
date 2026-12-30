@@ -141,7 +141,7 @@
           ]
         },
         {
-          "says": "The meatballs took longer to cook than expected in the pan, several readers say. One finished them in the oven to make sure they were cooked all the way through. For another they took a long time and got a little too dark, so next time that reader might bake them after browning, or shape them into little patties.",
+          "says": "One reader had to finish the meatballs in the oven, to make sure they were cooked all the way through. For another they took a long time in the pan and got a little too dark, so next time that reader might bake them after browning, or shape them into little patties. A third says they took longer to cook than expected, but were delicious.",
           "tried": [1, 17, 26]
         },
         {
@@ -149,8 +149,13 @@
           "tried": [6]
         },
         {
-          "says": "Several readers made the meatballs with ground turkey, or with a mix of turkey and chicken, and they turned out great. One used the less lean kind of turkey.",
-          "tried": [2, 5, 18, 23, 28, 29]
+          "says": "Several readers made the meatballs with ground turkey instead of chicken, and liked them. One used the less lean kind.",
+          "tried": [5, 18, 28, 29],
+          "change": [{"step": "make-meatballs", "item": "ground chicken", "set": {"item": "ground turkey", "note": null}}]
+        },
+        {
+          "says": "One reader used a combination of ground chicken and ground turkey, and the meatballs turned out incredible. They also doubled the spices.",
+          "tried": [23]
         },
         {
           "says": "To get the benefit of some fat with a little more protein, one reader mixed 1/2 pound of 93 percent lean ground turkey with 1/2 pound of 99 percent lean ground chicken. The meatballs were so moist and flavorful.",
@@ -210,7 +215,7 @@
           "change": [{"step": "make-meatballs", "item": "kosher salt", "set": {"qty": "1 teaspoon"}}]
         },
         {
-          "says": "The raw garlic in the yogurt sauce is really strong, two readers say, and both would leave it out. One says a raw piece is way too strong when you catch it in your mouth. Another reader disagrees, and says the garlic sauce always gets rave reviews.",
+          "says": "The garlic in the yogurt sauce is really strong, two readers say, and both would leave it out. One says a raw piece is way too strong when you catch it in your mouth. Another reader disagrees, and says the garlic sauce always gets rave reviews.",
           "tried": [12, 17],
           "against": [13],
           "change": [
@@ -233,7 +238,7 @@
           "says": "The sauce is even better with some dill and sumac added, says one reader.",
           "tried": [13],
           "change": [
-            {"step": "make-sauce", "add": {"item": "fresh dill", "note": "amount not given"}},
+            {"step": "make-sauce", "add": {"item": "dill", "unclear": true, "note": "amount not given"}},
             {"step": "make-sauce", "add": {"item": "sumac", "note": "amount not given"}},
             {"step": "make-sauce", "replace": ["lemon juice and salt, with", "lemon juice, salt, dill and sumac, with"]}
           ]
@@ -261,12 +266,14 @@
           "said": [19, 21],
           "change": [
             {"step": "make-meatballs", "item": "plain whole-milk yogurt", "set": {"item": "tahini sauce", "qty": "1/4 cup"}},
-            {"step": "make-sauce", "removeStep": true},
-            {"recipe": {"buy": []}},
+            {"step": "make-sauce", "item": "plain whole-milk yogurt", "set": {"item": "tahini sauce"}},
+            {"step": "make-sauce", "replace": ["Make the yogurt sauce", "Make the sauce"]},
+            {"step": "make-sauce", "replace": ["combine the yogurt", "combine the tahini sauce"]},
+            {"step": "make-sauce", "makes": "sauce"},
             {"step": "serve", "item": "yogurt sauce", "remove": true},
-            {"step": "serve", "add": {"qty": "1 cup", "item": "tahini sauce"}},
-            {"step": "serve", "replace": ["Arrange on the yogurt sauce and serve", "Arrange on the tahini sauce and serve"]},
-            {"step": "serve", "replace": ["Spread the yogurt sauce", "Spread the tahini sauce"]}
+            {"step": "serve", "add": {"from": "sauce"}},
+            {"step": "serve", "replace": ["Arrange on the yogurt sauce and serve", "Arrange on the sauce and serve"]},
+            {"step": "serve", "replace": ["Spread the yogurt sauce", "Spread the sauce"]}
           ]
         },
         {
@@ -301,18 +308,22 @@
           "change": [{"step": "make-meatballs", "item": "panko", "set": {"item": "seasoned breadcrumbs"}}]
         },
         {
-          "says": "One reader used 1 tablespoon of dried parsley in place of the fresh, because it can be hard to use up the rest of a bunch.",
+          "says": "One reader used 1 tablespoon of dried parsley in place of the fresh, because they had none on hand and have a hard time using up the rest of a bunch.",
           "tried": [2],
           "change": [{"step": "make-meatballs", "item": "fresh parsley", "set": {"item": "dried parsley", "qty": "1 tablespoon", "note": null}}]
         },
         {
-          "says": "Two readers used cilantro in place of the parsley, and enjoyed the dish. Another used green garlic stalks, because they were in the fridge.",
-          "tried": [3, 15, 22],
+          "says": "Two readers used cilantro in place of the parsley, and enjoyed the dish.",
+          "tried": [15, 22],
           "change": [
             {"step": "make-meatballs", "item": "fresh parsley", "set": {"item": "cilantro"}},
             {"step": "serve", "item": "fresh parsley", "set": {"item": "cilantro"}},
             {"step": "serve", "replace": ["sprinkle with the parsley", "sprinkle with the cilantro"]}
           ]
+        },
+        {
+          "says": "One reader used some green garlic stalks in place of the parsley, because that was what they had in the fridge. They loved the dish.",
+          "tried": [3]
         },
         {
           "says": "One reader used chopped pistachios in place of the pine nuts.",
@@ -333,7 +344,7 @@
         {
           "says": "One reader suggests serving the meatballs with lots of fresh mint.",
           "said": [17],
-          "change": [{"step": "serve", "add": {"item": "fresh mint", "note": "lots, for serving"}}]
+          "change": [{"step": "serve", "add": {"item": "fresh mint", "note": "lots, for serving"}}, {"step": "serve", "replace": ["Serve hot.", "Serve hot, with lots of fresh mint."]}]
         },
         {
           "says": "Vegetables can cook in the oven alongside baked meatballs. One reader tossed some zucchini onto the same baking sheet for an easy side, and another cooked onions and peppers at the same time.",

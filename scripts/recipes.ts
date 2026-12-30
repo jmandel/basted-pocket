@@ -101,7 +101,7 @@ function problems(id: string): string[] {
 }
 
 const AMOUNT = /\d+\s*[½¼¾⅓⅔⅛⅜⅝⅞]|[½¼¾⅓⅔⅛⅜⅝⅞]|\d+\s+\d+\/\d+|\d+\/\d+|\d*\.\d+|\d+/g;
-const UNIT = /^[\s-]*(teaspoons?|tsps?|tablespoons?|tbsps?|tbs|cupfuls?|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kg|millilit(?:er|re)s?|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|["”″]|centim(?:eter|etre)s?|cm|mm|(?:[°º]|degrees)\s?(?:celsius|fahrenheit|[CF](?![a-z]))|[°º]|[CF]|degrees|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
+const UNIT = /^[\s-]*(teaspoons?|tsps?|tablespoons?|tbsps?|tbs|cupfuls?|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kg|millilit(?:er|re)s?|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|["”″]|centim(?:eter|etre)s?|cm|mm|(?:[°º]|degrees)\s?(?:celsius|fahrenheit|[CF](?![a-z]))|[°º]|[CF]|degrees?|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
 const NUMBER_WORDS: Record<string, number> = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, 'forty-five': 45 };
 
 /** "two and a half hours" and "an hour" as digits, so times written in words are compared too. */
@@ -110,6 +110,9 @@ const digits = (s: string) => s
   .replace(/\bthree[- ]quarters of an? /gi, '3/4 ')
   .replace(/\b(?:the|an) (?:remaining|extra|additional|other) (?=(?:teaspoon|tablespoon|cup)\b)/gi, '1 ')
   .replace(/⁄/g, '/')
+  .replace(/^([\d½¼¾][\d/ ½¼¾]*) C (?=[A-Z])/, '$1 cups ')
+  .replace(/([\d½¼¾⅓⅔]) ?T\b/g, '$1 tablespoons').replace(/(\d) ?gr\b/g, '$1 g')
+  .replace(/\ban hour and (?:a )?half\b/gi, '1 1/2 hours')
   .replace(/\ban? (teaspoon|tablespoon|cup) or two\b/gi, '1 to 2 $1s')
   .replace(/\ba (?=\d[\d/ ½¼¾]*-(?:inch|cm) (?:piece|knob|stick))/gi, '1 x ')
   .replace(/\b(one|two|three|four) (?=(?:[½¼¾⅓⅔⅛]|\d\/\d)-(?:ounce|pound|inch))/gi, '$1 x ')
@@ -144,7 +147,7 @@ const TIMES: Record<string, string> = { min: 'minute', hr: 'hour', sec: 'second'
 /** One name per unit. A bare "degrees" is Fahrenheit, and Celsius is a different unit. */
 function unitName(text: string): string {
   if (/^(?:[°º]|degrees)?\s?C(?:elsius)?$/i.test(text)) return '°C';
-  if (/^(?:(?:[°º]|degrees)\s?(?:F(?:ahrenheit)?)?|F)$/i.test(text)) return '°F';
+  if (/^(?:(?:[°º]|degrees)\s?(?:F(?:ahrenheit)?)?|degree|F)$/i.test(text)) return '°F';
   if (/^fl/i.test(text)) return 'fluid ounce';
   if (/^cup/i.test(text)) return 'cup';
   if (/^centi/i.test(text)) return 'cm';
@@ -158,7 +161,7 @@ function measured(s: string): Array<{ n: string; text: string }> {
   const line = digits(s);
   return [...line.matchAll(AMOUNT)].flatMap(m => {
     const after = line.slice(m.index! + m[0].length);
-    const unit = after.match(UNIT) ?? after.replace(/^[\s-]*(?:to|or|by|[x×](?=[^a-z]*(?:inch|in\b|["”″]))|-|–)[\s-]*[\d/.½¼¾⅓⅔]+(?:\s?(?:\d\/\d|[½¼¾⅓⅔⅛⅜⅝⅞]))?/, '').match(UNIT);
+    const unit = after.match(UNIT) ?? after.replace(/^[\s-]*(?:to|or|by|[x×](?=[^a-z]*(?:inch|in\b|["”″]))|-|–)[\s-]*[\d/.½¼¾⅓⅔⅛⅜⅝⅞]+(?:\s?(?:\d\/\d|[½¼¾⅓⅔⅛⅜⅝⅞]))?/, '').match(UNIT);
     return unit ? [{ n: `${key(m[0])} ${unitName(unit[1]!)}`, text: `${m[0]} ${unit[1]}` }] : [];
   });
 }
@@ -489,7 +492,7 @@ function check(overlay: Overlay, id: string): Result {
     for (const { n, text } of measured(plainSentence(words))) {
       // A number from elsewhere on the page, such as an equipment list, has no sentence to cite.
       // "{2 tablespoons} of the olive oil" may repeat the step's own row, which is checked against the ingredient list.
-      if (!said.has(n) && !('ingredients' in x && units(x.ingredients).has(n)) && (anywhere.has(n) || !known.has(n))) errors.push(`${where} says ${text}, which its source sentences do not`);
+      if (!said.has(n) && !inCorrections.has(n) && !('ingredients' in x && units(x.ingredients).has(n)) && (anywhere.has(n) || !known.has(n))) errors.push(`${where} says ${text}, which its source sentences do not`);
     }
     const counts = numbers(cited.join(' '));
     for (const p of sentence(words)) for (const n of p.amount ? numbers(p.amount.text) : []) if (!counts.has(n)) look.push(`${where} has {${p.amount!.text}}, a number its source sentences do not have`);

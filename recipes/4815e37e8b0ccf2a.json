@@ -1,0 +1,89 @@
+{
+  "id": "4815e37e8b0ccf2a",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "maangchi.com, read on 2026-12-30",
+  "description": "A mild, smooth and soft Korean porridge of skinned mung beans and rice. It is comforting, nutty and filling, and good for breakfast.",
+  "corrections": ["The saved copy had no ingredients or steps. Both were read again from the original page."],
+  "recipes": [
+    {
+      "name": "Mung Bean Porridge (Nokdu-juk, 녹두죽)",
+      "yield": "Serves 4",
+      "equipment": [{"item": "saucepan with a lid"}],
+      "before": [
+        {
+          "title": "Skinned mung beans",
+          "text": "Use dried mung beans that are already skinned. This porridge is traditionally made with whole dried green mung beans, but they are small and hard as rocks, and it takes time and effort to soften them and remove the skins.",
+          "source": ["24.1", "28.1"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soak-beans",
+          "title": "Soak the beans and rice for at least 1 hour",
+          "instruction": "Combine the mung beans and rice in a bowl, and wash and strain them a few times. Soak them in water for at least 1 hour, then strain.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [
+            {"qty": "1 cup", "item": "mung beans", "note": "dried and skinned"},
+            {"qty": "1/2 cup", "item": "rice"},
+            {"item": "water", "note": "for washing and soaking"}
+          ],
+          "makes": "soaked beans and rice",
+          "source": ["28.1", "29.1", "35.1", "36.1"]
+        },
+        {
+          "id": "toast-beans",
+          "title": "Stir the beans and rice in sesame oil",
+          "instruction": "Heat a saucepan over medium-high heat and put in the sesame oil. Add the beans and rice and stir with a wooden spoon until the rice turns a little translucent, a few minutes.",
+          "ingredients": [{"qty": "2 teaspoons", "item": "toasted sesame oil"}, {"from": "soaked beans and rice"}],
+          "makes": "pan of beans and rice",
+          "source": ["30.1", "37.1", "37.2"]
+        },
+        {
+          "id": "boil-porridge",
+          "title": "Boil for 20 minutes",
+          "instruction": "Add the water, stir and cover. Cook for 20 minutes, stirring occasionally to keep the rice from sticking to the bottom of the pan. It will easily boil over. When it does, half cover the pan with the lid and let the porridge keep bubbling and boiling.",
+          "minutes": {"active": 20},
+          "ingredients": [{"from": "pan of beans and rice"}, {"qty": "6 cups", "item": "water"}],
+          "makes": "boiled porridge",
+          "source": ["31.1", "38.1", "38.2", "38.3", "38.4"]
+        },
+        {
+          "id": "simmer-porridge",
+          "title": "Simmer until soft and smooth",
+          "instruction": "Turn the heat down to low and simmer until the porridge turns soft, smooth and a little thicker, 5 to 10 minutes. Add the salt and stir.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"from": "boiled porridge"}, {"qty": "1 teaspoon", "item": "kosher salt"}],
+          "makes": "porridge",
+          "source": ["32.1", "39.1", "39.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve right away",
+          "instruction": "Ladle the porridge into serving bowls and crush some gim-bugak over the top if you have it. Serve right away, by itself or with kimchi or cold cucumber soup.",
+          "ingredients": [
+            {"from": "porridge"},
+            {"item": "gim-bugak", "note": "crisp seaweed chips, for the top", "optional": true},
+            {"item": "kimchi", "note": "for serving", "optional": true}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The porridge is tasty by itself, but the author, Maangchi, finds that fluffy, crispy seaweed chips double or triple the taste. You get soft, creamy porridge and crispy, chewy bits of chip with an enticing aroma of the sea. It is not the traditional way to eat it, but a similar idea to American soup and crackers."}
+          ],
+          "source": ["33.1", "40.1", "40.2", "25.1", "25.2", "25.3", "25.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The porridge is mild, smooth and soft, and not only comforting but also nutty and filling.",
+          "source": ["21.1", "21.2"]
+        },
+        {
+          "title": "When to serve it",
+          "text": "It is good for any meal, especially a breakfast when you need something nutritious in a hurry. It is often made for people recovering from an illness, because it is hot and comforting, goes down easily and is gentle on the stomach. It is also one of the first solid foods many Korean babies eat, and one of the simplest and most popular of Korea’s many porridges, called juk.",
+          "source": ["22.1", "22.2", "23.1", "23.2", "23.3", "23.4"]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1]
+}

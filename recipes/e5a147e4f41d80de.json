@@ -1,0 +1,217 @@
+{
+  "id": "e5a147e4f41d80de",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "maangchi.com, read on 2026-12-30",
+  "description": "Twisted Korean doughnuts, crunchy outside and spongy inside, shaken in cinnamon sugar while still warm. A favorite after-school treat, still sold in bakeries and on the street.",
+  "corrections": ["The saved copy had no ingredients or steps. Both were read again from the original page."],
+  "misfits": [
+    {
+      "source": "190 Comments … Jump to page: < Previous 1 2 3 4",
+      "problem": "Only some of the comments were kept, and nothing in a file can say so.",
+      "did": "Used the comments that were kept."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Twisted Korean Doughnuts (Kkwabaegi, 꽈배기)",
+      "yield": "Makes 16",
+      "equipment": [
+        {"item": "brown paper bag", "note": "for coating the doughnuts"},
+        {"item": "small saucepan"},
+        {"item": "deep skillet", "note": "to hold 4 inches of oil"},
+        {"item": "tongs"}
+      ],
+      "before": [
+        {
+          "title": "Three rises",
+          "text": "The dough rises for 1 to 1 1/2 hours, then for 30 minutes to 1 hour more, and the shaped doughnuts sit for about 30 minutes before you fry them.",
+          "source": ["46.1", "47.2", "53.1"]
+        },
+        {
+          "title": "Sweeter doughnuts",
+          "text": "If you want them sweeter than the author, Maangchi, makes hers, add a little more sugar to the dough.",
+          "source": ["28.1"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "make-coating",
+          "part": "Coating",
+          "title": "Mix the cinnamon sugar",
+          "instruction": "Put the sugar and cinnamon in a brown paper bag and shake to mix well. Set aside.",
+          "ingredients": [{"qty": "3 tablespoons", "item": "sugar"}, {"qty": "1/2 teaspoon", "item": "ground cinnamon"}],
+          "makes": "bag of cinnamon sugar",
+          "source": ["34.1", "39.1", "42.1", "42.2", "42.3"]
+        },
+        {
+          "id": "mix-liquid",
+          "part": "Dough",
+          "title": "Mix the butter, milk, egg and yeast",
+          "instruction": "Fully melt the butter in a small saucepan over medium heat. Remove from the heat, add the milk, sugar and salt, and mix until everything is well dissolved. Crack the egg into the saucepan and mix well. Add the yeast and stir. Let it sit for 5 minutes.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "butter"},
+            {"qty": "1 cup", "item": "milk"},
+            {"qty": "2 tablespoons", "item": "sugar"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt"},
+            {"qty": "1", "item": "egg"},
+            {"qty": "1 packet", "also": ["about 2 1/4 teaspoons", "7 g"], "item": "dry yeast"}
+          ],
+          "makes": "yeast mixture",
+          "source": ["32.1", "33.1", "34.1", "35.1", "36.1", "37.1", "44.1", "44.2", "44.3", "44.4", "44.5", "44.6"]
+        },
+        {
+          "id": "make-dough",
+          "part": "Dough",
+          "title": "Knead the dough and let it double, 1 to 1 1/2 hours",
+          "instruction": "Transfer the yeast mixture to a large bowl. Add the flour and mix well with a wooden spoon. When everything is well mixed, knead the dough by hand for a few minutes and shape it into a big lump. Cover with plastic wrap and let it rise until it doubles in size, usually about 1 to 1 1/2 hours.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "yeast mixture"}, {"qty": "3 cups", "item": "all-purpose flour"}],
+          "makes": "doubled dough",
+          "source": ["31.1", "45.1", "45.2", "45.3", "45.4", "46.1"]
+        },
+        {
+          "id": "second-rise",
+          "part": "Dough",
+          "title": "Knead again and let it double, 30 minutes to 1 hour",
+          "instruction": "Press the gas out of the dough with your hand and knead for a few minutes, until it’s soft and smooth. Cover with plastic wrap again and let it sit until it doubles in size again, 30 minutes to 1 hour.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "doubled dough"}],
+          "makes": "risen dough",
+          "source": ["47.1", "47.2"]
+        },
+        {
+          "id": "divide-dough",
+          "part": "Doughnuts",
+          "title": "Knead and divide the dough into {16}",
+          "instruction": "Uncover the dough and knead it for a few minutes. Put the flour for dusting on the corner of your cutting board. Divide the dough into {16} equal pieces.",
+          "ingredients": [{"from": "risen dough"}, {"qty": "2 tablespoons", "item": "all-purpose flour", "note": "for dusting"}],
+          "makes": ["pieces of dough", "flour for dusting"],
+          "source": ["31.1", "49.1", "49.2", "49.3"]
+        },
+        {
+          "id": "twist-doughnuts",
+          "part": "Doughnuts",
+          "title": "Roll and twist the doughnuts",
+          "instruction": "Roll out a piece of dough on the cutting board into a rope 10 inches long and 1/2 inch in diameter. Make the center just a bit thinner than the ends. If the dough is sticky, sprinkle some of the flour on the area you’re working in. As you roll, move one hand upward and the other downward, so that the rope is twisted in between your hands. Take the rope off the board, hold it up and bring the ends together. The tension in the dough will twist it as it hangs. Place the twisted dough on a floured cutting board or tray.",
+          "ingredients": [{"from": "pieces of dough"}, {"from": "flour for dusting"}],
+          "asides": [
+            {"kind": "know", "text": "The thinner center is the key to beautiful kkwabaegi. It makes the end nice and tight when you twist, and not lumpy."},
+            {"kind": "know", "text": "You can add as much tension as you like, but the author thinks the best-looking ones have 3 to 4 twists."},
+            {"kind": "repeat", "text": "Roll and twist the rest of the pieces in the same way."}
+          ],
+          "makes": "twisted dough",
+          "source": ["26.1", "26.2", "50.1", "50.2", "50.3", "51.1", "51.2", "51.3", "52.1", "52.2"]
+        },
+        {
+          "id": "rest-doughnuts",
+          "part": "Doughnuts",
+          "title": "Let the doughnuts expand 30 minutes",
+          "instruction": "Let the doughnuts expand for about 30 minutes. After 15 minutes, gently flip each one over with your hands, so that the bottoms don’t get flat and all sides expand nice and round.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "twisted dough"}],
+          "makes": "risen doughnuts",
+          "source": ["53.1", "53.2"]
+        },
+        {
+          "id": "fry-doughnuts",
+          "part": "To fry",
+          "title": "Fry the doughnuts",
+          "instruction": "Put 4 inches of oil in a deep skillet and heat it over medium-high heat until it reaches 350°F. Lower the heat to medium. Gently set the doughnuts into the hot oil by hand, being careful not to get your hands too close to the oil. Add as many as the skillet will allow, with enough room to sit in the oil without pushing against each other. Cook, occasionally flipping them over gently with tongs, until they get crunchy outside and are evenly golden brown, about 5 minutes. Take them out and drain them.",
+          "minutes": {"active": 5, "per": "batch"},
+          "ingredients": [{"item": "corn oil", "note": "for frying, 4 inches deep"}, {"from": "risen doughnuts"}],
+          "makes": "fried doughnuts",
+          "source": ["38.1", "55.1", "55.2", "55.3", "55.4", "56.1", "57.1"]
+        },
+        {
+          "id": "coat-doughnuts",
+          "part": "To fry",
+          "title": "Shake the doughnuts in cinnamon sugar",
+          "instruction": "Put the fried doughnuts in the paper bag with the cinnamon sugar and shake a few times until they are evenly coated. This is best done while they are still warm.",
+          "ingredients": [{"from": "fried doughnuts"}, {"from": "bag of cinnamon sugar"}],
+          "asides": [{"kind": "repeat", "text": "Go back to “Fry the doughnuts” with the next batch, until all the doughnuts are cooked and coated."}],
+          "makes": "coated doughnuts",
+          "source": ["57.2", "57.3", "57.4", "57.5"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve hot",
+          "instruction": "Serve hot. The doughnuts are best right after you make them, and go great with milk.",
+          "ingredients": [{"from": "coated doughnuts"}, {"item": "milk", "note": "for drinking", "optional": true}],
+          "source": ["25.1", "28.1", "59.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Fresh from the oil, the doughnuts are tasty and fluffy, spongy on the inside when you tear them open, with the steam pouring out. The dough is like the one for Maangchi’s bread rolls (roll-ppang), which she learned from the same friend, but these are firmer.",
+          "source": ["23.1", "23.2", "23.3", "25.1", "25.2"]
+        },
+        {
+          "title": "Freezing",
+          "text": "Make a lot at once and share some hot. You can freeze the leftovers for up to a month. Thaw them at room temperature for 5 or 10 minutes before serving.",
+          "source": ["27.1", "27.2", "27.3", "60.1", "60.2"]
+        },
+        {
+          "title": "Why make them",
+          "text": "You can buy kkwabaegi, but at home you can make sure that the oil is fresh. Made with care, they taste better and are cleaner and cheaper than what you get on the street or at a bakery.",
+          "source": ["22.1", "22.2", "24.1", "24.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader’s doughnuts were a little more like bread inside than soft and light, though pretty decent, and their mother enjoyed them. Maangchi suggests letting the shaped dough rest a little longer before frying.",
+          "tried": [["72.3", "72.4", "72.5", "72.6"]],
+          "said": ["75.2"],
+          "change": [
+            {"step": "rest-doughnuts", "replace": ["Let the doughnuts expand for about 30 minutes.", "Let the doughnuts expand for a little longer than 30 minutes, so that they are fluffier inside."]},
+            {"step": "rest-doughnuts", "replace": ["Let the doughnuts expand 30 minutes", "Let the doughnuts expand a little over 30 minutes"]},
+            {"step": "rest-doughnuts", "minutes": {"wait": 30, "atLeast": true}}
+          ]
+        },
+        {
+          "says": "The dough is sticky. One reader, who measured exactly, added about another cup of flour while kneading. The doughnuts were still delicious, but probably not as soft as they should be.",
+          "tried": [8]
+        },
+        {
+          "says": "Answering the reader who added flour, another agrees that this dough is wetter than most. They stir the flour in with a rice spatula before using their hands. The dough will stick to your fingers, but if you keep working it, it should come together, and it usually stops being overly sticky after the first rise. Before that rise some may stay on your finger; after it, the dough should stick but let go.",
+          "tried": [9]
+        },
+        {
+          "says": "Rolling and twisting take practice. Four readers say so, and one of them finds the rolling a little tricky. Their doughnuts turned out well all the same.",
+          "tried": [6, 17, 24, 37]
+        },
+        {"says": "Several readers found these easy or simple to make, and two others say they were a lot of fun.", "tried": [12, 14, 22, 37, 6, 15]},
+        {
+          "says": "One reader baked these at about 350°F (180°C) in place of frying them. They brushed the doughnuts with butter as soon as they came out of the oven, then coated them in the paper bag. Another asked how long to bake them, but no answer was saved.",
+          "tried": [27],
+          "said": [28]
+        },
+        {"says": "One reader used home-ground flour, and it turned out surprisingly well.", "tried": [12]},
+        {
+          "says": "Maangchi has never used whole-wheat flour here, but says some of her readers have and told her it worked well. A reader had asked about using wheat flour in place of all-purpose.",
+          "said": [39, 38],
+          "change": [{"step": "make-dough", "item": "all-purpose flour", "set": {"item": "whole-wheat flour"}}]
+        },
+        {
+          "says": "Three readers tried another coating. One used a Krispy Kreme glaze in place of the cinnamon sugar, and the doughnuts were a big hit. One coated a first batch with sugar syrup. The third usually prefers glazed doughnuts and glazed some of these, but found the cinnamon sugar a lot better.",
+          "tried": [29, 16, 41]
+        },
+        {
+          "says": "These are not very sweet, and two readers were glad of it. One doesn’t like really sweet things and found them perfect. The other’s family was pleased with how little sugar there is.",
+          "tried": [37, 21]
+        },
+        {"says": "The reader who found the rolling tricky would like to try powdered sugar in place of cinnamon, or a light drizzle of condensed milk.", "said": [37]},
+        {
+          "says": "One reader asked about making balls, frying them and filling them with red bean paste. Another says there is no reason you can’t use this dough for any kind of doughnut, and that red bean will be a breeze.",
+          "said": [3, 2]
+        },
+        {"says": "One reader made half the recipe, shaped it into smaller balls and got 9.", "tried": [26]},
+        {"says": "One reader made the recipe again as a savory curry bun.", "tried": [13]},
+        {"says": "One reader’s daughter and her classmate made these for a school project. They had fun, and the doughnuts were delicious.", "tried": [43]}
+      ]
+    }
+  ],
+  "readersSkipped": [1, 4, 5, 7, 10, 11, 18, 19, 20, 23, 25, 30, 31, 32, 33, 34, 35, 36, 40, 42]
+}

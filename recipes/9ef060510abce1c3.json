@@ -1,0 +1,325 @@
+{
+  "id": "9ef060510abce1c3",
+  "sourceHash": "23141a7bf1a7",
+  "corrections": ["The ingredient list points to a tip about the pita chips that was not saved. The original page has it."],
+  "recipes": [
+    {
+      "name": "Spiced Chickpea Salad With Tahini and Pita Chips",
+      "yield": "4 main-course servings",
+      "totalMinutes": 60,
+      "equipment": [
+        {"item": "small baking dish", "qty": "1", "grows": true, "note": "about 6 by 8 inches"},
+        {"item": "large frying pan", "qty": "1"}
+      ],
+      "before": [
+        {
+          "title": "The olive oil",
+          "text": "The amount of olive oil that Hetty McKinnon, who created this recipe, calls for might seem excessive. Don’t hold back. After cooking the chickpeas, the oil becomes part of the garlicky, paprika-warmed dressing for the finished dish.",
+          "source": ["intro.2", "intro.3"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "bake-chickpeas",
+          "part": "Chickpeas",
+          "title": "Bake the chickpeas for 35 to 40 minutes",
+          "instruction": "Heat the oven to 425°F. Pour the chickpeas into a small baking dish, about 6 by 8 inches. They should be crowded together in a thick layer, not spread out. Pour in olive oil just until the chickpeas are covered. This will look like a lot, but don’t worry: it forms part of the dressing. Add the garlic, spices, salt and pepper, and stir gently to combine. Bake until the oil is bubbling around the chickpeas and they are turning reddish-brown, 35 to 40 minutes. Set aside to cool.",
+          "minutes": {"wait": 35},
+          "ingredients": [
+            {"or": [
+              {"qty": "2 (15-ounce) cans", "item": "canned chickpeas", "note": "well drained"},
+              {"qty": "4 cups", "item": "chickpeas", "note": "cooked", "unclear": true}
+            ]},
+            {"qty": "3/4 to 1 cup", "item": "extra-virgin olive oil", "note": "just enough to cover the chickpeas"},
+            {"qty": "2 cloves", "item": "garlic", "note": "minced"},
+            {"or": [
+              {"qty": "2 teaspoons", "item": "ground cumin"},
+              [{"qty": "1 teaspoon", "item": "ground cumin"}, {"qty": "1 teaspoon", "item": "ground coriander"}]
+            ]},
+            {"qty": "1 teaspoon", "item": "sweet paprika"},
+            {"qty": "2 big pinches", "item": "salt"},
+            {"qty": "2 big pinches", "item": "black pepper"}
+          ],
+          "makes": "chickpeas in spiced oil",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5", "2.1", "2.2", "2.3", "2.4"]
+        },
+        {
+          "id": "make-tahini-sauce",
+          "part": "Tahini sauce",
+          "during": "bake-chickpeas",
+          "title": "Make the tahini sauce",
+          "instruction": "Pour the tahini into a bowl and whisk in the lemon juice and garlic. The tahini will thicken and clump. Slowly whisk in warm water, {=1 tablespoon} at a time, until the sauce becomes smooth, creamy and pourable. Taste, and season with salt, pepper and more lemon juice, if you like. Set aside.",
+          "ingredients": [
+            {"qty": "1/3 cup", "item": "tahini"},
+            {"qty": "1", "item": "lemon", "note": "freshly juiced, plus more juice to taste"},
+            {"qty": "1 clove", "item": "garlic", "note": "minced"},
+            {"item": "water", "note": "warm, as needed"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "makes": "tahini sauce",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5"]
+        },
+        {
+          "id": "cook-greens",
+          "part": "Greens",
+          "during": "bake-chickpeas",
+          "title": "Cook the greens",
+          "instruction": "Place a large frying pan over medium heat and drizzle it lightly with olive oil. When it is hot, add the greens in batches, along with the salt. Stir until wilted and tender, then set aside.",
+          "ingredients": [
+            {"item": "olive oil", "note": "for cooking"},
+            {"or": [
+              {"qty": "about 10 ounces", "item": "kale", "note": "well washed, thick stems removed"},
+              {"qty": "about 10 ounces", "item": "chard", "note": "well washed, thick stems removed"},
+              {"qty": "about 10 ounces", "item": "fresh spinach", "note": "well washed, thick stems removed"}
+            ]},
+            {"qty": "1 big pinch", "item": "salt"}
+          ],
+          "asides": [{"kind": "or", "text": "To make this even easier, use salad greens as the base instead of cooked greens."}],
+          "makes": "cooked greens",
+          "source": ["4.1", "4.2", "4.3", "intro.4"]
+        },
+        {
+          "id": "assemble",
+          "part": "To serve",
+          "title": "Put the salad together",
+          "instruction": "When you are ready to serve, gently mix the chickpeas and their cooking oil in a large bowl with the cooked greens, half of the pita chips, and the parsley and mint. Mound the mixture in {4} shallow bowls and divide the cucumber slices around it. Drizzle thickly with half of the tahini sauce and scatter the remaining pita chips on top. Place a lemon wedge on the side of each bowl. Serve, passing the rest of the tahini sauce at the table.",
+          "ingredients": [
+            {"from": "chickpeas in spiced oil"},
+            {"from": "cooked greens"},
+            {"from": "tahini sauce"},
+            {"qty": "3 cups", "item": "pita chips", "note": "store-bought or homemade"},
+            {"qty": "1 handful", "item": "flat-leaf parsley", "note": "roughly chopped"},
+            {"qty": "1 handful", "item": "fresh mint", "note": "roughly chopped"},
+            {"qty": "1 large", "also": "2 small", "item": "cucumber", "note": "peeled and thinly sliced"},
+            {"item": "lemon", "note": "cut into wedges"}
+          ],
+          "asides": [{"kind": "know", "text": "The page has a tip about the pita chips, but it was not saved."}],
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This main-course salad has all the fresh flavors of a great falafel sandwich: tahini, mint, paprika, cucumber, cumin and garlic. It also has the crunch of pita and the satisfying heft of chickpeas.",
+          "source": ["intro.1"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers wanted less oil. Two say that about 2/3 of the amount would have been ideal, or would have kept them happy. One used about 1/2 cup for 3 cans of chickpeas, and found it enough. Another just eyeballs it, in a cast-iron skillet, and one simply says to use less.",
+          "tried": [1, 9, 13, 19, 21],
+          "change": [
+            {"step": "bake-chickpeas", "item": "extra-virgin olive oil", "set": {"qty": "1/2 to 2/3 cup", "note": null}},
+            {"step": "bake-chickpeas", "replace": ["Pour in olive oil just until the chickpeas are covered. This will look like a lot, but don’t worry: it forms part of the dressing.", "Pour in the olive oil. It forms part of the dressing."]}
+          ]
+        },
+        {
+          "says": "One reader says not to cover the chickpeas with oil. Leave the top layer out of it, and those on the top get crispy.",
+          "said": [23],
+          "change": [
+            {"step": "bake-chickpeas", "item": "extra-virgin olive oil", "set": {"qty": null, "note": "not enough to cover the top layer of chickpeas"}},
+            {"step": "bake-chickpeas", "replace": ["Pour in olive oil just until the chickpeas are covered. This will look like a lot, but don’t worry: it forms part of the dressing.", "Pour in olive oil, making sure that the top layer of chickpeas is not submerged, so that those on the top get crispy. The oil forms part of the dressing."]}
+          ]
+        },
+        {"says": "One reader thinks the amount of oil is appropriate.", "tried": [12]},
+        {"says": "One reader guesses that the dish could be made with a fraction of the oil and still be delicious. Another points out that olive oil may be a healthier oil, but is still very fattening.", "said": [20, 11]},
+        {
+          "says": "One reader in a rush did not bake the chickpeas. They sautéed them in 2 tablespoons of olive oil with the cumin, coriander and paprika until warm and fragrant, dumped that onto red leaf lettuce and baby spinach, and finished the salad with a squeeze of fresh lemon. They loved the flavors and texture.",
+          "tried": [18],
+          "change": [
+            {"step": "bake-chickpeas", "item": "extra-virgin olive oil", "set": {"qty": "2 tablespoons", "note": null}},
+            {"step": "bake-chickpeas", "item": "ground cumin", "remove": true},
+            {"step": "bake-chickpeas", "add": {"qty": "1 teaspoon", "item": "ground cumin"}},
+            {"step": "bake-chickpeas", "add": {"qty": "1 teaspoon", "item": "ground coriander"}},
+            {"step": "bake-chickpeas", "item": "garlic", "remove": true},
+            {"step": "bake-chickpeas", "replace": ["Bake the chickpeas for 35 to 40 minutes", "Sauté the chickpeas"]},
+            {"step": "bake-chickpeas", "replace": ["Heat the oven to 425°F. Pour the chickpeas into a small baking dish, about 6 by 8 inches. They should be crowded together in a thick layer, not spread out. Pour in olive oil just until the chickpeas are covered. This will look like a lot, but don’t worry: it forms part of the dressing. Add the garlic, spices, salt and pepper, and stir gently to combine. Bake until the oil is bubbling around the chickpeas and they are turning reddish-brown, 35 to 40 minutes. Set aside to cool.", "Sauté the chickpeas in the olive oil with the spices, salt and pepper until warm and fragrant."]},
+            {"step": "bake-chickpeas", "minutes": null},
+            {"step": "cook-greens", "removeStep": true},
+            {"step": "assemble", "item": "cooked greens", "remove": true},
+            {"step": "assemble", "add": {"item": "red leaf lettuce", "note": "amount not given"}},
+            {"step": "assemble", "add": {"item": "baby spinach", "note": "amount not given"}},
+            {"step": "assemble", "replace": ["with the cooked greens,", "with the lettuce and spinach,"]},
+            {"step": "assemble", "replace": ["Place a lemon wedge on the side of each bowl. Serve,", "Finish with a squeeze of lemon and serve,"]},
+            {"recipe": {"equipment": [{"item": "frying pan", "qty": "1"}]}}
+          ]
+        },
+        {
+          "says": "Two other readers cooked the chickpeas in a frying pan with less oil. One used a lot less, to avoid heating an entire oven, and also added harissa and more garlic. Theirs tasted pretty good. The other found the chickpeas too mushy, since they are already cooked and then cooked again, and did not like the texture of the greens and chickpeas together.",
+          "tried": [22, 10]
+        },
+        {"says": "One reader makes this just for the chickpeas, which were so good straight from the oven.", "tried": [4]},
+        {
+          "says": "One reader baked the chickpeas in a loaf pan.",
+          "tried": [5],
+          "change": [
+            {"step": "bake-chickpeas", "replace": ["a small baking dish, about 6 by 8 inches", "a loaf pan"]},
+            {"recipe": {"equipment": [{"item": "loaf pan", "qty": "1", "grows": true}, {"item": "large frying pan", "qty": "1"}]}}
+          ]
+        },
+        {
+          "says": "One reader says to be liberal when salting the chickpeas. They did not add enough, and the chickpeas desperately needed more.",
+          "tried": [9]
+        },
+        {"says": "One reader likes to squeeze one whole lemon into the chickpeas once they are out of the oven.", "tried": [12],
+          "change": [
+            {"step": "bake-chickpeas", "add": {"qty": "1", "item": "lemon", "note": "juiced"}},
+            {"step": "bake-chickpeas", "replace": ["Set aside to cool.", "Take them out of the oven, squeeze in the lemon, and set aside to cool."]}
+          ]
+        },
+        {
+          "says": "Two readers added extra garlic. One put it in both the chickpeas and the tahini.",
+          "tried": [5, 22]
+        },
+        {
+          "says": "One reader cooked a sliced shallot in the oil with the chickpeas, for some oniony flavor.",
+          "tried": [29],
+          "change": [
+            {"step": "bake-chickpeas", "add": {"qty": "1", "item": "shallot", "note": "sliced"}},
+            {"step": "bake-chickpeas", "replace": ["Add the garlic, spices, salt and pepper,", "Add the garlic, shallot, spices, salt and pepper,"]}
+          ]
+        },
+        {
+          "says": "One reader added 1/2 teaspoon of smoked paprika to the chickpeas, and found the dish full of flavor.",
+          "tried": [24],
+          "change": [{"step": "bake-chickpeas", "add": {"qty": "1/2 teaspoon", "item": "smoked paprika"}}]
+        },
+        {
+          "says": "One reader used both cumin and coriander.",
+          "tried": [25],
+          "change": [
+            {"step": "bake-chickpeas", "item": "ground cumin", "remove": true},
+            {"step": "bake-chickpeas", "add": {"qty": "1 teaspoon", "item": "ground cumin"}},
+            {"step": "bake-chickpeas", "add": {"qty": "1 teaspoon", "item": "ground coriander"}}
+          ]
+        },
+        {
+          "says": "Three readers added harissa. One of them had it on top of a rice bowl.",
+          "tried": [17, 22, 27],
+          "change": [
+            {"step": "assemble", "add": {"item": "harissa", "note": "amount not given"}},
+            {"step": "assemble", "replace": ["scatter the remaining pita chips on top.", "scatter the remaining pita chips on top. Add some harissa."]}
+          ]
+        },
+        {
+          "says": "There is no need to dirty another pan for the greens, two readers say. One, who has made this many times, sometimes just stirs the spinach into the hot chickpeas, where it wilts enough. A third reader tossed uncooked baby spinach with the chickpeas and oil, hot out of the oven. It wilted, but still had a bit of texture.",
+          "tried": [7, 29],
+          "said": [16],
+          "change": [
+            {"step": "cook-greens", "removeStep": true},
+            {"step": "bake-chickpeas", "add": {"qty": "about 10 ounces", "item": "fresh spinach", "note": "well washed, thick stems removed"}},
+            {"step": "bake-chickpeas", "replace": ["Bake the chickpeas for 35 to 40 minutes", "Bake the chickpeas for 35 to 40 minutes, then wilt the spinach"]},
+            {"step": "bake-chickpeas", "replace": ["Set aside to cool.", "Stir the spinach into the hot chickpeas and oil, so that it wilts. Set aside to cool."]},
+            {"step": "bake-chickpeas", "makes": "chickpeas and spinach in spiced oil"},
+            {"step": "assemble", "item": "cooked greens", "remove": true},
+            {"step": "assemble", "item": "chickpeas in spiced oil", "remove": true},
+            {"step": "assemble", "add": {"from": "chickpeas and spinach in spiced oil"}},
+            {"step": "assemble", "replace": ["gently mix the chickpeas and their cooking oil in a large bowl with the cooked greens, half of the pita chips,", "gently mix the chickpeas, spinach and cooking oil in a large bowl with half of the pita chips,"]},
+            {"recipe": {"equipment": [{"item": "small baking dish", "qty": "1", "grows": true, "note": "about 6 by 8 inches"}]}}
+          ]
+        },
+        {
+          "says": "Next time, one reader would add the greens directly to the chickpeas partway through the baking.",
+          "said": [16]
+        },
+        {
+          "says": "One reader doubled the greens. They sautéed spinach and drained it before adding the chickpeas and their “magic oil”, and with the extra greens the ratio felt right. Another sautéed and drained a 14-ounce package of baby spinach for one can of chickpeas, to serve two.",
+          "tried": [25, 27],
+          "change": [
+            {"step": "cook-greens", "item": "kale", "remove": true},
+            {"step": "cook-greens", "add": {"qty": "about 20 ounces", "item": "fresh spinach", "note": "well washed, thick stems removed"}},
+            {"step": "cook-greens", "replace": ["Stir until wilted and tender, then set aside.", "Stir until wilted and tender. Drain, then set aside."]}
+          ]
+        },
+        {
+          "says": "One reader prefers not to cook the greens, dino kale, which makes it a crunchy salad.",
+          "tried": [13],
+          "change": [
+            {"step": "cook-greens", "removeStep": true},
+            {"step": "assemble", "item": "cooked greens", "remove": true},
+            {"step": "assemble", "add": {"qty": "about 10 ounces", "item": "lacinato kale", "note": "well washed, thick stems removed"}},
+            {"step": "assemble", "replace": ["with the cooked greens,", "with the raw kale,"]},
+            {"recipe": {"equipment": [{"item": "small baking dish", "qty": "1", "grows": true, "note": "about 6 by 8 inches"}]}}
+          ]
+        },
+        {
+          "says": "One reader found the salad very good with thinly sliced cabbage, not wilted, instead of spinach.",
+          "tried": [6],
+          "change": [
+            {"step": "cook-greens", "removeStep": true},
+            {"step": "assemble", "item": "cooked greens", "remove": true},
+            {"step": "assemble", "add": {"qty": "about 10 ounces", "item": "cabbage", "note": "thinly sliced"}},
+            {"step": "assemble", "replace": ["with the cooked greens,", "with the raw cabbage,"]},
+            {"recipe": {"equipment": [{"item": "small baking dish", "qty": "1", "grows": true, "note": "about 6 by 8 inches"}]}}
+          ]
+        },
+        {
+          "says": "One reader cooked baby spinach briefly and mixed it with baby gem lettuce, because they could not get any full-leaf greens. They think full-leaf ones would be better, since baby greens melt to nearly nothing.",
+          "tried": [24]
+        },
+        {"says": "Readers have also used collard greens, with green garlic; green curly kale and spinach together; and fresh lettuce.", "tried": [2, 8, 14]},
+        {"says": "One reader used chard, and would cut it smaller next time.", "tried": [5]},
+        {
+          "says": "For much lower-fat pita chips, one reader suggests cutting up the pita as the page says and baking it at 350°F for 5 to 10 minutes, until crisp and brown.",
+          "said": [3]
+        },
+        {"says": "One reader baked their own pita chips, with a sprinkling of za’atar and coarse salt.", "tried": [22]},
+        {
+          "says": "Do not skip the mint, one reader says firmly. They will add basil too next time.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader never has herbs on hand, and leaves them out. They say it will taste good whatever you do.",
+          "tried": [13],
+          "change": [
+            {"step": "assemble", "item": "flat-leaf parsley", "remove": true},
+            {"step": "assemble", "item": "fresh mint", "remove": true},
+            {"step": "assemble", "replace": ["with the cooked greens, half of the pita chips, and the parsley and mint.", "with the cooked greens and half of the pita chips."]}
+          ]
+        },
+        {
+          "says": "Several readers added tomatoes, two of them cherry tomatoes, and another suggests it.",
+          "tried": [13, 24, 25, 27, 28],
+          "said": [15],
+          "change": [
+            {"step": "assemble", "add": {"item": "tomatoes", "note": "amount not given"}},
+            {"step": "assemble", "replace": ["divide the cucumber slices around it.", "divide the cucumber slices and tomatoes around it."]}
+          ]
+        },
+        {
+          "says": "Three readers added peppers, one of them some leftover orange pepper that was a nice addition. One of the others also used more cucumbers. A fourth suggests pepper.",
+          "tried": [9, 21, 28],
+          "said": [15]
+        },
+        {"says": "Two readers added pickles, one of them at the end.", "tried": [24, 27]},
+        {
+          "says": "To make it more filling, one reader adds roasted sweet potatoes as well as cherry tomatoes. Another roasted a small cauliflower with salt and pepper while the chickpeas were in the oven.",
+          "tried": [13, 25]
+        },
+        {"says": "One reader topped it with a Trader Joe’s falafel and a dab of tzatziki, along with peppers and tomatoes, to make the meal more substantial. It was surprisingly delicious.", "tried": [28]},
+        {
+          "says": "One reader topped theirs with feta, and another used ricotta salata because they had no feta. Two suggest feta, one of them as a choice with halloumi for next time. Another does not think it needs feta.",
+          "tried": [27, 14],
+          "said": [15, 17],
+          "against": [8]
+        },
+        {"says": "One reader sprinkled za’atar on top, and another suggests it as a seasoning.", "tried": [27], "said": [15]},
+        {
+          "says": "One reader made it for two as a rice bowl. They baked one can of chickpeas in a small crock with a few tablespoons of oil, and layered about 1/3 cup of rice with spinach, the chickpeas and tahini sauce. On top went feta, pita chips, chopped cucumbers and tomatoes, pickles, pepperoncini and harissa.",
+          "tried": [27]
+        },
+        {"says": "One reader made it with brown rice, and another ate it with naan.", "tried": [9, 21]},
+        {
+          "says": "One reader made one and a half times the recipe, hoping to feed six, and four people ate every bite. For another, it easily makes 2 days’ worth of lunches.",
+          "tried": [1, 5]
+        },
+        {
+          "says": "In one house the omnivores were very happy with this for dinner, but the carnivores, who are used to vegetarian meals, were not satisfied. It was made with some more spice on the chickpeas, and with fresh lettuce. Another reader did not miss the meat.",
+          "tried": [14, 5]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [26]
+}

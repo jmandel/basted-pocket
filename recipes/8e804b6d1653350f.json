@@ -40,7 +40,7 @@
         {
           "id": "make-stock",
           "part": "Anchovy stock",
-          "title": "Simmer the stock 50 minutes",
+          "title": "Boil the stock, 30 minutes then 20",
           "instruction": "Combine the water, radish, onion, green onion roots, anchovies and kelp in a large saucepan. Cover and cook over medium-high heat for 30 minutes. Turn the heat down to low and boil for another 20 minutes. Turn off the heat and strain; you will get about {10 cups} of stock. Stir in the salt.",
           "minutes": {"wait": 50},
           "ingredients": [
@@ -58,7 +58,7 @@
           "asides": [
             {
               "kind": "know",
-              "text": "The page lists 4 green onions for the stock, but its method adds only the roots and never says what to do with the rest. The kimchi mix has 4 chopped green onions of its own."
+              "text": "The page lists {4} green onions for the stock, but its method adds only the roots and never says what to do with the rest. The kimchi mix has {4} chopped green onions of its own."
             }
           ],
           "makes": "stock",
@@ -159,7 +159,7 @@
           ]
         },
         {
-          "says": "One reader used anchovy dashida, a soup stock powder, in place of the dried anchovies.",
+          "says": "One reader used anchovy dashida in place of the dried anchovies.",
           "tried": [3],
           "change": [
             {"step": "make-stock", "item": "dried anchovies", "set": {"item": "dashida", "qty": null, "note": "anchovy, amount not given"}},

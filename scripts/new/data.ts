@@ -215,11 +215,14 @@ export interface LivePage { url: string; readOn: string; recipes: Recipe[]; text
 /** The page as `recipes source --live` last read it. */
 export function loadLive(id: string): LivePage | undefined {
   const file = `recipes/sources/${id}.json`;
-  return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : undefined;
+  if (!existsSync(file)) return undefined;
+  const live: LivePage = JSON.parse(readFileSync(file, 'utf8'));
+  return { ...live, text: live.text.replace(/&(?:ordm|deg);/g, '°').replace(/&nbsp;/g, ' ').replace(/&frac12;/g, '½').replace(/&frac14;/g, '¼').replace(/&frac34;/g, '¾').replace(/&(?:rsquo|#8217);/g, '’').replace(/&amp;/g, '&') };
 }
 export function sourceSentences(id: string, scraped: Recipe[]): Map<string, string> {
   const live = scraped.length ? undefined : loadLive(id);
-  const steps = sentences(scraped.length ? scraped : live?.recipes ?? [], live?.text);
+  // Recipe data that lists ingredients but no steps is no use to cite, so the page's own lines are numbered instead.
+  const steps = sentences(scraped.length ? scraped : live?.recipes.some(r => r.steps.length) ? live.recipes : [], live?.text);
   // The page's introduction often holds advice too: "intro.2". A step may use it but does not have to.
   let intro = '';
   walk(loadScraped(id)?.json_ld_objects, o => { if (!intro && isType(o, 'Recipe')) intro = plainText(o.description); });

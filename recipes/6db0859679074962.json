@@ -45,7 +45,7 @@
         {
           "id": "bake-salmon",
           "title": "Bake the salmon",
-          "instruction": "Bake until a paring knife slides into the center with only a little resistance, 15 to 20 minutes. When you take the knife out and touch the blade to your upper lip, it should feel very warm but not hot. The salmon will keep heating through in the baking dish after it comes out of the oven.",
+          "instruction": "Put the baking dish in the oven. Bake until a paring knife slides into the center with only a little resistance, 15 to 20 minutes. When you take the knife out and touch the blade to your upper lip, it should feel very warm but not hot. The salmon will keep heating through in the baking dish after it comes out of the oven.",
           "minutes": {"wait": 15},
           "ingredients": [{"from": "glazed salmon"}],
           "makes": "baked salmon",
@@ -66,14 +66,14 @@
       "notes": [
         {
           "title": "What to expect",
-          "text": "Baked at a low temperature until medium-rare, the salmon has a silky texture that is special enough for a festive centerpiece, but the dish is easy and quick enough for any night of the week. Maple syrup sweetens the glaze, and the whole mustard seeds in the Dijon give it a savory pop. Salmon is naturally fatty, but the mayonnaise adds extra richness, and thickens the glaze so that it seals onto the fish. The cilantro stems baked into the glaze brighten the dish with their herbaceous aroma, as do the tender leaves on top.",
+          "text": "Baked at a low temperature until medium-rare, the salmon has a silky texture that is special enough for a festive centerpiece, but the dish is easy enough for any night of the week, and comes together in less than half an hour. Maple syrup sweetens the glaze, and the whole mustard seeds in the Dijon give it a savory pop. Salmon is naturally fatty, but the mayonnaise adds extra richness, and thickens the glaze to help it seal onto the fish. The cilantro stems baked into the glaze brighten the dish with their herbaceous aroma, as do the tender leaves on top.",
           "source": ["intro.1", "intro.2", "intro.3", "intro.4", "intro.5"]
         },
         {"title": "Serving", "text": "Serve it with any combination of steamed rice, roasted potatoes, green beans or salad.", "source": ["intro.6"]}
       ],
       "readers": [
         {
-          "says": "Baking times varied. One reader’s salmon was done in about 17 minutes, and a 2-pound piece took one reader about 23. One roasted 0.8 pounds for about 25 minutes, for someone who likes it well done, and it was luscious. One kept it in for 10 more minutes and raised the temperature a bit, and asked whether others had found it undercooked. One needed a solid 35 minutes to reach 145°F.",
+          "says": "Baking times varied. One reader’s salmon was done in about 17 minutes, and a 2-pound piece took one reader about 23. One roasted 0.8 pounds, enough for two people, for about 25 minutes, for someone who likes it well done, and it was luscious. One kept it in for 10 more minutes and raised the temperature a bit, and asked whether others had found it undercooked. One needed a solid 35 minutes to reach 145°F.",
           "tried": [1, 5, 8, 12, 19]
         },
         {
@@ -89,7 +89,7 @@
           ]
         },
         {
-          "says": "Two readers cook their salmon longer because of parasites. One does so unless they have sushi-grade salmon, which costs much more. The other, who has cleaned a lot of wild salmon and says that much of it is wormy, will not eat it less than medium-well. It may sacrifice a bit of flavor, they say, but it adds peace of mind.",
+          "says": "Two readers cook their salmon longer because of parasites. One does so unless they have sushi-grade salmon, which costs much more. The other, who has cleaned a lot of wild salmon and says that lots of wild salmon are wormy, will not eat it less than medium-well. It may sacrifice a bit of flavor, they say, but it adds peace of mind.",
           "tried": [13],
           "said": [16]
         },
@@ -229,17 +229,17 @@
           "change": [
             {"step": "coat-salmon", "add": {"item": "Brussels sprouts", "note": "halved, amount not given"}},
             {"step": "coat-salmon", "add": {"item": "olive oil", "note": "for the Brussels sprouts"}},
-            {"step": "coat-salmon", "replace": ["Slather the maple glaze all over the top.", "Slather the maple glaze all over the top. Toss the Brussels sprouts in olive oil, salt and pepper, and add them to the pan."]}
+            {"step": "coat-salmon", "replace": ["Slather the maple glaze all over the top.", "Slather the maple glaze all over the top. Toss the Brussels sprouts in olive oil, salt and pepper, and add them to the baking dish."]}
           ]
         },
         {
           "says": "A lot of the glaze slid off the fish and into the pan for one reader. Next time they think they will put half on at the beginning and the rest halfway through the cooking.",
-          "said": [18],
+          "tried": [18],
           "change": [
             {"step": "coat-salmon", "item": "maple glaze", "set": {"qty": "half"}},
             {"step": "coat-salmon", "replace": ["Slather the maple glaze all over the top.", "Slather half of the maple glaze all over the top, and keep the rest for later."]},
             {"step": "bake-salmon", "add": {"from": "maple glaze", "qty": "half"}},
-            {"step": "bake-salmon", "replace": ["only a little resistance, 15 to 20 minutes.", "only a little resistance, 15 to 20 minutes. Halfway through, spread on the rest of the glaze."]}
+            {"step": "bake-salmon", "replace": ["Bake until a paring knife slides into the center with only a little resistance, 15 to 20 minutes.", "Halfway through the cooking, spread on the rest of the glaze. Bake until a paring knife slides into the center with only a little resistance, 15 to 20 minutes in all."]}
           ]
         },
         {
@@ -251,7 +251,7 @@
         {
           "says": "Use skinless salmon, one reader recommends, because the skin does not get crisp and is useless.",
           "tried": [19],
-          "change": [{"step": "heat-oven", "item": "salmon fillet", "set": {"note": "skinless"}}]
+          "change": [{"step": "heat-oven", "item": "salmon fillet", "set": {"note": "skinless"}}, {"step": "coat-salmon", "replace": ["Put it in a baking dish, skin side down if it has skin.", "Put it in a baking dish."]}]
         },
         {
           "says": "The same reader would oil the pan just a little before the salmon goes in.",
@@ -271,7 +271,7 @@
         },
         {"says": "One reader says mayonnaise by itself is great on the skin. It stops the salmon from sticking to the pan, and helps to crisp the skin a bit.", "tried": [13]},
         {
-          "says": "One reader, who says they are in the fish business, recommends wild sockeye or king salmon over farmed Atlantic salmon. Another used wild-caught Alaskan salmon, and found the dish delicious.",
+          "says": "One reader, who says they are in the fish business, recommends wild sockeye or king salmon over farmed Atlantic salmon, which they say comes with antibiotics, artificial coloring and vaccines. Another used wild-caught Alaskan salmon, and found the dish delicious.",
           "tried": [2],
           "said": [15]
         },

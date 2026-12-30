@@ -1,0 +1,324 @@
+{
+  "id": "1120dc8998fb25ff",
+  "sourceHash": "c85fbd1edab7",
+  "corrections": [
+    "The ingredient list points to a tip about the pork that was not saved. The original page has it."
+  ],
+  "recipes": [
+    {
+      "name": "Thit Heo Kho Trung (Pork and Eggs in Caramel Sauce)",
+      "yield": "Serves 4",
+      "totalMinutes": 120,
+      "equipment": [
+        {"item": "small saucepan"},
+        {"item": "medium pot with a lid", "qty": "1", "grows": true},
+        {"item": "mesh strainer", "note": "lined with a double layer of paper towels"},
+        {"item": "large heatproof bowl", "qty": "1"}
+      ],
+      "before": [
+        {
+          "title": "Choosing the pork",
+          "text": "Pork leg with the skin attached, sold as fresh ham, is the cut traditionally used. Pork shoulder or belly also gives the delicious balance of fat and lean meat.",
+          "source": ["intro.3"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "make-caramel",
+          "part": "Caramel sauce",
+          "title": "Make the caramel sauce",
+          "instruction": "In a small saucepan over medium heat, stir together the sugar, vinegar and {1 tablespoon} of the water until the sugar nearly dissolves, 60 to 90 seconds. Cook without stirring until the mixture turns champagne yellow, about 3 minutes. Keep cooking for another 1 to 2 minutes, frequently picking up the pan and swirling it to control the caramelization. When the mixture is a dark tea color, turn off the heat but keep the pan on the burner. Expect it to smoke faintly. Let the caramelization continue until the mixture is burgundy in color, 1 to 2 minutes. Slide the pan to a cool burner and add the remaining {3 tablespoons} of water, stirring to dissolve the sugar. If the sauce needs loosening, warm it over medium heat.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "granulated sugar"},
+            {"qty": "1/8 teaspoon", "item": "unseasoned rice vinegar"},
+            {"qty": "1 tablespoon", "item": "water", "note": "to start the caramel"},
+            {"qty": "3 tablespoons", "item": "water", "note": "to dissolve the finished caramel"}
+          ],
+          "makes": "caramel sauce",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5", "1.6"]
+        },
+        {
+          "id": "cut-pork",
+          "part": "Pork and eggs",
+          "title": "Cut the pork",
+          "instruction": "Cut the pork into chunks about 1 inch thick and 2 to 3 inches long, making sure each piece has both lean meat and fat.",
+          "ingredients": [
+            {"or": [
+              {"qty": "1 1/2 pounds", "item": "pork shoulder", "note": "boneless"},
+              {"qty": "1 1/2 pounds", "item": "pork belly", "note": "boneless"},
+              {"qty": "1 1/2 pounds", "item": "pork leg", "note": "boneless"}
+            ]}
+          ],
+          "makes": "pork chunks",
+          "source": ["2.1"]
+        },
+        {
+          "id": "sear-pork",
+          "part": "Pork and eggs",
+          "title": "Sear the pork",
+          "instruction": "Warm the oil in a medium pot over medium-high heat until it shimmers. Working in 2 or 3 batches, cook the pork on all sides until lightly browned, about 1 minute per batch. Hold the seared meat on a plate while you cook the rest.",
+          "minutes": {"active": 1, "per": "batch"},
+          "ingredients": [
+            {"from": "pork chunks"},
+            {"qty": "2 tablespoons", "item": "neutral oil", "note": "canola or another"}
+          ],
+          "makes": "seared pork",
+          "source": ["2.2", "2.3"]
+        },
+        {
+          "id": "braise-pork",
+          "part": "Pork and eggs",
+          "title": "Braise the pork for about 1 1/4 hours",
+          "instruction": "Return all the pork and any juices on the plate to the pot. Add the caramel sauce, fish sauce, onion, garlic, peppercorns and coconut water. Bring to a boil over high heat and skim off the scum, then adjust the heat to maintain a simmer. Cover and cook until a knife tip inserted 1/4 inch into the pork meets little resistance, about 1 1/4 hours.",
+          "minutes": {"wait": 75},
+          "ingredients": [
+            {"from": "seared pork"},
+            {"from": "caramel sauce"},
+            {"qty": "2 1/2 tablespoons", "item": "fish sauce"},
+            {"qty": "1/2 medium", "item": "yellow onion", "note": "thinly sliced"},
+            {"qty": "5 cloves", "item": "garlic", "note": "smashed"},
+            {"qty": "1 1/2 teaspoons", "item": "black peppercorns"},
+            {"qty": "2 cups", "item": "unsweetened coconut water", "note": "strained if pulpy"}
+          ],
+          "makes": "braised pork in its liquid",
+          "source": ["2.4", "2.5", "2.6"]
+        },
+        {
+          "id": "strain-liquid",
+          "part": "Pork and eggs",
+          "title": "Strain the cooking liquid",
+          "instruction": "Use tongs to move the pork to a bowl, and cover it loosely so that it does not dry out. If peppercorns cling to the pork, leave them for zing, or knock them off and discard them. Set a mesh strainer over a large heatproof bowl, line it with a double layer of paper towels and pour the cooking liquid through. This filters it and removes the fat quickly. When most of the liquid has passed through and a layer of fat remains above the solids, set the strainer aside. You should have about {1 1/2 cups} of cooking liquid.",
+          "ingredients": [{"from": "braised pork in its liquid"}],
+          "asides": [{"kind": "know", "text": "Save the fat for cooking if you like."}],
+          "makes": ["braised pork", "strained cooking liquid"],
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6"]
+        },
+        {
+          "id": "glaze",
+          "part": "Pork and eggs",
+          "title": "Reduce the sauce and coat the pork and eggs",
+          "instruction": "Return the strained liquid to the pot. Bring it to a boil over high heat and cook until reduced to {1 cup}, about 5 minutes. Lower the heat to maintain a simmer, then add the pork and eggs. Cook, gently stirring now and then, until they are heated through and coated with the dark sauce, 3 to 5 minutes. Turn off the heat and let everything rest, uncovered, for 5 minutes to concentrate the flavors.",
+          "minutes": {"active": 8, "wait": 5},
+          "ingredients": [
+            {"from": "strained cooking liquid"},
+            {"from": "braised pork"},
+            {"qty": "4 large", "item": "eggs", "note": "hard-boiled and peeled"}
+          ],
+          "makes": "pork and eggs in sauce",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Season and serve",
+          "instruction": "Taste, and add the extra fish sauce or sugar, or both, a little at a time and only as needed for a pleasant savory-sweet finish. Transfer to a shallow bowl, and invite diners to halve the eggs themselves. If you would like spicy heat, gently smash the chiles in individual dipping sauce dishes with some sauce from the pot. Dip the pork and egg in it, or drizzle it into the bowls.",
+          "ingredients": [
+            {"from": "pork and eggs in sauce"},
+            {"qty": "up to 1 1/2 teaspoons", "item": "fish sauce", "note": "more, as needed"},
+            {"qty": "up to 1 1/2 teaspoons", "item": "granulated sugar", "note": "more, as needed"},
+            {"or": [
+              {"qty": "2", "item": "fresh Thai chiles", "note": "thinly sliced"},
+              {"qty": "1", "item": "serrano chile", "note": "thinly sliced"}
+            ], "optional": true}
+          ],
+          "source": ["4.5", "4.6", "4.7", "4.8"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is a rich, savory braise in a bittersweet caramel sauce. The coconut water makes the sauce softly sweet, and the eggs lend an interesting contrast of chewy white and buttery yolk. It is an extravagant treat, and a must-have on many southern Vietnamese menus for Tet, the Lunar New Year, which is for savoring abundance. Searing the meat and including peppercorns are modern touches that add greater complexity.",
+          "source": ["intro.1", "intro.2", "intro.4", "intro.5"]
+        },
+        {
+          "title": "Pressure cooker",
+          "text": "Making the braise in a pressure cooker can cut the cooking time nearly in half. The page also links to a separate recipe called “Pressure Cooker Vietnamese Caramel Pork and Eggs”.",
+          "source": ["intro.6", "page.1"]
+        },
+        {
+          "title": "What to serve with it",
+          "text": "Crunchy pickled bean sprout salad is the traditional accompaniment, along with plenty of rice. Stir-fried greens can be served alongside too.",
+          "source": ["intro.7", "intro.8"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The caramel did not darken for two readers. One tried twice and never saw a tea color or burgundy. The other’s was too thin and pale. They would turn the heat up quite a bit, let it boil until it is very dark, and only then thin it with small bits of water.",
+          "tried": [2, 6, 7]
+        },
+        {
+          "says": "One reader finds the caramel much easier with a little more water and some lemon juice. Everything goes in the pan at once over medium-high heat, without stirring, and then finishes over low heat.",
+          "tried": [18],
+          "change": [
+            {"step": "make-caramel", "item": "water", "set": {"qty": "about 1/4 cup"}},
+            {"step": "make-caramel", "add": {"qty": "1/2", "item": "lemon", "note": "juiced"}},
+            {
+              "step": "make-caramel",
+              "replace": [
+                "In a small saucepan over medium heat, stir together the sugar, vinegar and {1 tablespoon} of the water until the sugar nearly dissolves, 60 to 90 seconds. Cook without stirring until the mixture turns champagne yellow, about 3 minutes. Keep cooking for another 1 to 2 minutes, frequently picking up the pan and swirling it to control the caramelization. When the mixture is a dark tea color, turn off the heat but keep the pan on the burner. Expect it to smoke faintly. Let the caramelization continue until the mixture is burgundy in color, 1 to 2 minutes. Slide the pan to a cool burner and add the remaining {3 tablespoons} of water, stirring to dissolve the sugar.",
+                "Put the sugar, about {1/4 cup} of the water, the vinegar and the lemon juice in a small saucepan. Cook over medium-high heat, without stirring, until bubbly and starting to brown at the edges, about 5 minutes. Lower the heat to low and swirl the pan occasionally until the caramel is a deep golden brown. Once it is the right color, take the pan off the heat and stir in the remaining {3 tablespoons} of water."
+              ]
+            },
+            {"step": "make-caramel", "minutes": null}
+          ]
+        },
+        {
+          "says": "One reader’s caramel hardened pretty quickly, so they simmered the coconut water with it until it loosened, before adding it to the main pot.",
+          "tried": [14],
+          "change": [
+            {
+              "step": "braise-pork",
+              "replace": [
+                "Add the caramel sauce, fish sauce, onion, garlic, peppercorns and coconut water.",
+                "If the caramel sauce has hardened, simmer the coconut water with it until it loosens. Add the caramel sauce, fish sauce, onion, garlic, peppercorns and coconut water."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader, who has to use an electric stove, would like some guidance for the caramel, since the heat seems so critical. The recipe has you turn off the heat, leave the pan on the burner, then slide it to a cool one.",
+          "said": [25]
+        },
+        {
+          "says": "One reader found the dish too sweet, even though they had already reduced the sugar. They think they would “use 3/4 in the caramel”, or put less of the caramel in the sauce.",
+          "tried": [11]
+        },
+        {
+          "says": "The second time around, one reader used half the fish sauce and added the juice of a lime, and liked it better. They do not say when they added the lime.",
+          "tried": [9],
+          "change": [
+            {"step": "braise-pork", "item": "fish sauce", "set": {"qty": "1 1/4 tablespoons"}},
+            {"step": "braise-pork", "add": {"qty": "1", "item": "lime", "note": "juiced; the reader does not say when to add it"}}
+          ]
+        },
+        {
+          "says": "The braising time was right for two readers. After 1 1/4 hours the pork was super tender and starting to fall apart for one, and the other found 75 minutes after browning perfect.",
+          "tried": [12, 23]
+        },
+        {
+          "says": "One reader, using pork shoulder with the visible slabs of fat removed, cooked it for 2 hours to make sure it was tender. It was delicious.",
+          "tried": [10],
+          "change": [
+            {"step": "braise-pork", "replace": ["about 1 1/4 hours", "about 2 hours"]},
+            {"step": "braise-pork", "minutes": {"wait": 120}}
+          ]
+        },
+        {
+          "says": "One reader used an Instant Pot. They browned the pork, then put everything in for 40 minutes.",
+          "tried": [15],
+          "change": [
+            {"step": "sear-pork", "replace": ["in a medium pot over medium-high heat", "in an Instant Pot"]},
+            {
+              "step": "braise-pork",
+              "replace": [
+                "Bring to a boil over high heat and skim off the scum, then adjust the heat to maintain a simmer. Cover and cook until a knife tip inserted 1/4 inch into the pork meets little resistance, about 1 1/4 hours.",
+                "Pressure cook for 40 minutes. A knife tip inserted 1/4 inch into the pork should meet little resistance."
+              ]
+            },
+            {"step": "braise-pork", "replace": ["Braise the pork for about 1 1/4 hours", "Pressure cook the pork for 40 minutes"]},
+            {"step": "braise-pork", "minutes": {"wait": 40}},
+            {"recipe": {"equipment": [
+              {"item": "small saucepan"},
+              {"item": "Instant Pot", "qty": "1"},
+              {"item": "mesh strainer", "note": "lined with a double layer of paper towels"},
+              {"item": "large heatproof bowl", "qty": "1"}
+            ]}}
+          ]
+        },
+        {
+          "says": "For a perfect “gummy” texture, one reader boils the eggs for 7 minutes, ices and peels them, then cooks them for only 2 minutes more with the meat and sauce.",
+          "tried": [19],
+          "change": [
+            {"step": "glaze", "item": "eggs", "set": {"note": "boiled for 7 minutes, iced and peeled"}},
+            {
+              "step": "glaze",
+              "replace": [
+                "then add the pork and eggs. Cook, gently stirring now and then, until they are heated through and coated with the dark sauce, 3 to 5 minutes.",
+                "then add the pork. Cook, gently stirring now and then, until the pork and eggs are heated through and coated with the dark sauce, 3 to 5 minutes, adding the eggs for only the last 2 minutes."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader used pork belly, and wishes they had browned it a bit more to reduce the water in it.",
+          "tried": [2]
+        },
+        {
+          "says": "One reader’s partner does not like fatty cuts, so they trimmed the fat from some of the pieces and left it on the rest. Everyone at the table enjoyed the dish.",
+          "tried": [20]
+        },
+        {
+          "says": "If you do not like to eat the skin or fat, one reader suggests cutting it off in one big piece at the start, cooking it in the pot with the rest, and discarding it at the end.",
+          "said": [1]
+        },
+        {
+          "says": "One reader says to definitely remove the fat from the sauce, and not to skimp on the hard-boiled eggs.",
+          "tried": [23]
+        },
+        {
+          "says": "One reader suggests beef chuck, as a roast or steaks. It is easy to find and close to pork shoulder in structure, and they say other stew meat would work too.",
+          "said": [21]
+        },
+        {
+          "says": "One reader explains how to use chicken thighs. Season them with salt and pepper, more heavily on the skin side. Brown the skin deeply and lightly sear the other side, then cut them into pieces. Leave the skin and bone on for flavor, and take the skin off later.",
+          "said": [21]
+        },
+        {
+          "says": "One reader makes this every 2 weeks in a simpler way. The pork goes in a pot with fish sauce, plenty of coconut soda and some store-bought caramel sauce, gets a good mix, and simmers for 2 hours.",
+          "tried": [1]
+        },
+        {
+          "says": "A reader who calls themselves lazy puts just pork, coconut juice and fish sauce in a pot, and cooks it until most of the coconut juice has evaporated. It is a “heavenly pot for all Tet long”.",
+          "tried": [16]
+        },
+        {
+          "says": "Two readers use coconut soda. One of them says most people do not keep it in the pantry, but that it gives a nice flavor.",
+          "tried": [1, 17],
+          "change": [{"step": "braise-pork", "item": "unsweetened coconut water", "set": {"item": "coconut soda", "note": null}},
+            {"step": "braise-pork", "replace": ["peppercorns and coconut water", "peppercorns and coconut soda"]}]
+        },
+        {
+          "says": "For a more luxurious sauce, one reader recommends using coconut milk for 1 cup of the liquid, and says the sauce is to die for.",
+          "said": [17],
+          "change": [
+            {"step": "braise-pork", "item": "unsweetened coconut water", "set": {"qty": "1 cup"}},
+            {"step": "braise-pork", "add": {"qty": "1 cup", "item": "coconut milk"}},
+            {"step": "braise-pork", "replace": ["peppercorns and coconut water", "peppercorns, coconut water and coconut milk"]}
+          ]
+        },
+        {
+          "says": "One reader doubled the recipe, and it turned out well. Two others plan to double it next time, one of them to have more of the sauce.",
+          "tried": [11],
+          "said": [13, 14]
+        },
+        {
+          "says": "One reader says to make 1 1/2 times the recipe for 4 people.",
+          "tried": [23]
+        },
+        {
+          "says": "One reader counts only about 30 minutes of prep, and says you can boil the eggs, cook the rice and make a crunchy salad while the pork simmers. For another it took approximately all day, but was basically worth it.",
+          "tried": [12, 19]
+        },
+        {
+          "says": "One reader put iceberg lettuce leaves on the table, to wrap the pork, rice and bean sprouts. The mix of textures was divine.",
+          "tried": [22],
+          "change": [
+            {"step": "serve", "add": {"item": "iceberg lettuce", "note": "leaves, for wrapping"}},
+            {"step": "serve", "replace": ["Transfer to a shallow bowl,", "Transfer to a shallow bowl, put lettuce leaves on the table for wrapping the pork, rice and bean sprouts,"]}
+          ]
+        },
+        {
+          "says": "Readers served it with rice and baby bok choy; with hot rice and cucumber slices, pickled vegetables or both; and with micro pea greens sautéed with garlic, crispy shallots and a touch of fish sauce and chicken stock. Another suggests snow peas, or Vietnamese-style pickled carrots and daikon.",
+          "tried": [1, 2, 10],
+          "said": [23]
+        },
+        {
+          "says": "It tasted right to one reader’s wife, who is Vietnamese, and was just like another reader’s mother used to make. A third says it brought back memories of being a child in Bangkok.",
+          "tried": [4, 5, 10]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [3, 8, 24, 26, 27]
+}
