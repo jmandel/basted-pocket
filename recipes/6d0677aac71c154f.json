@@ -1,0 +1,349 @@
+{
+  "id": "6d0677aac71c154f",
+  "sourceHash": "eb2e29506052",
+  "recipes": [
+    {
+      "name": "Delicata Squash Pie",
+      "yield": "Serves 8",
+      "totalMinutes": 120,
+      "equipment": [
+        {"item": "food processor"},
+        {"item": "9-inch pie plate", "qty": "1", "grows": true},
+        {"item": "large saucepan with a fitted lid", "qty": "1"},
+        {"item": "steamer basket", "qty": "1"},
+        {"item": "baking sheet", "qty": "1", "grows": true},
+        {"item": "medium saucepan", "qty": "1"}
+      ],
+      "before": [
+        {
+          "title": "Choosing the squash",
+          "text": "For a more beautifully topped pie, with small shingled rings, look for a skinnier squash.",
+          "source": ["intro.3"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "make-crumbs",
+          "part": "Crust",
+          "title": "Heat the oven and make the crumbs",
+          "instruction": "Heat the oven to 350°F. Put the graham crackers, sugar and salt in the bowl of a food processor and pulse to medium to fine crumbs, about 20 long pulses. You should have about {2 cups}. Add the melted butter and pulse to combine.",
+          "ingredients": [
+            {"qty": "8 ounces", "also": "about 2 sleeves", "item": "graham crackers"},
+            {"qty": "2 tablespoons", "item": "sugar"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"},
+            {"qty": "1/2 cup", "also": "113 g", "item": "unsalted butter", "note": "melted and cooled slightly"}
+          ],
+          "makes": "graham cracker mixture",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "bake-crust",
+          "part": "Crust",
+          "title": "Shape and bake the crust",
+          "instruction": "Tip the crumb mixture into a 9-inch pie plate. Use a measuring cup to press it firmly from the center to the edge, forming an even crust. Bake until the crust sets, about 15 minutes. Take it out to cool, and raise the oven temperature to 375°F.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "graham cracker mixture"}],
+          "makes": "baked crust",
+          "source": ["1.5", "1.6", "1.7", "2.1"]
+        },
+        {
+          "id": "steam-squash",
+          "part": "Filling",
+          "title": "Steam the squash",
+          "instruction": "Trim off the ends of the squash and discard them, then quarter and core the squash. You do not have to peel it, because the skin is surprisingly delicate. Fill a large saucepan with 2 inches of water and put a steamer basket inside. Bring the water to a boil over high heat and add the squash quarters. Lower the heat to medium, cover with a fitted lid and steam until the squash is tender, about 15 minutes.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"qty": "1 medium", "also": "about 1 pound", "item": "delicata squash", "note": "8 inches long"},
+            {"item": "water", "note": "for steaming"}
+          ],
+          "makes": "steamed squash",
+          "source": ["2.2", "2.3", "2.4", "2.5", "2.6", "intro.2"]
+        },
+        {
+          "id": "puree-squash",
+          "part": "Filling",
+          "title": "Cool and purée the squash",
+          "instruction": "Transfer the steamed squash to the bowl of a food processor and let it cool slightly, about 10 minutes. Blend until completely smooth. You should have about {1 cup}.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"from": "steamed squash"}],
+          "makes": "squash purée",
+          "source": ["2.7", "2.8", "2.9"]
+        },
+        {
+          "id": "blend-filling",
+          "part": "Filling",
+          "title": "Blend the filling",
+          "instruction": "Add the sugar, cinnamon, nutmeg, cloves, vanilla and salt to the squash in the food processor, and blend until smooth. Add the cream and eggs, and blend again until smooth and combined.",
+          "ingredients": [
+            {"from": "squash purée"},
+            {"qty": "3/4 cup", "also": "150 g", "item": "sugar"},
+            {"qty": "1 1/2 teaspoons", "item": "ground cinnamon"},
+            {"qty": "1/4 teaspoon", "item": "ground nutmeg"},
+            {"qty": "1/8 teaspoon", "item": "ground cloves"},
+            {"qty": "2 teaspoons", "item": "vanilla extract"},
+            {"qty": "1 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"},
+            {"qty": "1 cup", "also": "240 g", "item": "heavy cream"},
+            {"qty": "2 large", "item": "eggs"}
+          ],
+          "makes": "squash filling",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "bake-pie",
+          "part": "Filling",
+          "title": "Fill and bake the pie for 1 hour",
+          "instruction": "Set the cooled crust on a baking sheet and scrape the squash filling into it. Bake until the edges of the custard are set and the center is slightly wobbly when you shake the pan, about 1 hour. Rotate the pie halfway through.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "baked crust"}, {"from": "squash filling"}],
+          "makes": "hot pie",
+          "source": ["3.3", "3.4"]
+        },
+        {
+          "id": "cool-pie",
+          "part": "Filling",
+          "title": "Cool the pie",
+          "instruction": "Take the pie out of the oven and let it cool at room temperature.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "hot pie"}],
+          "makes": "cooled pie",
+          "source": ["3.5"]
+        },
+        {
+          "id": "cut-rings",
+          "part": "Topping",
+          "title": "Cut the squash rings",
+          "instruction": "With a sharp and heavy knife, cut about {25} thin rings, less than 1/4 inch thick, from one end of the squash. Scrape away any seeds and stringiness with a spoon, then set the rings aside.",
+          "ingredients": [{"qty": "1 small", "also": "8 ounces", "item": "delicata squash"}],
+          "makes": "squash rings",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "simmer-rings",
+          "part": "Topping",
+          "title": "Simmer the rings in syrup",
+          "instruction": "Combine the sugar and the {1 cup} of water in a medium saucepan and stir to dissolve the sugar. Add the squash rings and turn the heat on to medium. The water should cover the squash, so add more if needed. Bring to a simmer and cook until the rings are tender but not falling apart, 4 to 6 minutes. You should be able to poke a toothpick into the flesh easily. Gently move the rings to a plate to drain and cool.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "1/4 cup", "also": "50 g", "item": "sugar"},
+            {"qty": "1 cup", "item": "water"},
+            {"item": "water", "note": "more, if needed to cover the squash"},
+            {"from": "squash rings"}
+          ],
+          "makes": "cooked squash rings",
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6"]
+        },
+        {
+          "id": "top-pie",
+          "part": "To serve",
+          "title": "Top the pie and serve",
+          "instruction": "Shingle the squash rings on the cooled pie and serve.",
+          "ingredients": [{"from": "cooled pie"}, {"from": "cooked squash rings"}],
+          "source": ["5.7"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Delicata squash",
+          "text": "There is plenty of delicata squash available in the fall. It is long and variegated, and its delicate skin makes it great for a pie, because you do not have to peel it.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers left the skin on, and the filling came out smooth. One of them had been doubtful, but the food processor took care of it.",
+          "tried": [1, 3, 6]
+        },
+        {
+          "says": "Several readers took the skin off instead. One recommends peeling the squash right after you cook it, and one peeled it after steaming. Another, who roasted the squash, left the skins out too. One more would scrape the steamed squash off its skin, which comes away easily, unless you are highly confident in your food processor.",
+          "tried": [2, 7, 22],
+          "said": [20],
+          "change": [
+            {"step": "steam-squash", "replace": ["You do not have to peel it, because the skin is surprisingly delicate. ", ""]},
+            {"step": "puree-squash", "replace": ["Transfer the steamed squash to", "Scrape the steamed squash off its skin and transfer it to"]}
+          ]
+        },
+        {
+          "says": "One reader roasted the squash instead of steaming it, and the pie was delicious. Another expects roasting to give more flavor. A third would steam it for this recipe, because steaming brings out the sweetness and roasting brings out the fiber.",
+          "tried": [7],
+          "said": [15, 16]
+        },
+        {
+          "says": "One reader used two small delicatas that weighed more than 1 pound in total, and ended up with 1 cup of purée.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader, who peeled the squash, ended up with far too much filling for a 9-inch pan.",
+          "tried": [2]
+        },
+        {
+          "says": "The rings on top were not worth it for several readers. One did not care for their taste and texture. One found them a bit of a barrier to get through, and one had hoped for something more candied, when they just tasted like squash on a dinner plate. Another calls them unnecessary, but cute.",
+          "tried": [3, 4, 6, 8, 7],
+          "against": [1],
+          "change": [
+            {"step": "cut-rings", "removeStep": true},
+            {"step": "simmer-rings", "removeStep": true},
+            {"step": "top-pie", "item": "cooked squash rings", "remove": true},
+            {"step": "top-pie", "replace": ["Top the pie and serve", "Serve the pie"]},
+            {"step": "top-pie", "replace": ["Shingle the squash rings on the cooled pie and serve.", "Serve the cooled pie."]}
+          ]
+        },
+        {
+          "says": "In place of the rings, one reader may use decorative whipped cream or chopped hazelnuts next time.",
+          "said": [4]
+        },
+        {
+          "says": "One reader steamed the rings, sprinkled them with turbinado sugar and broiled them for about 5 minutes to caramelize. That worked nicely and made them pretty, though they may still leave the topping out next time.",
+          "tried": [6],
+          "change": [
+            {"step": "simmer-rings", "item": "sugar", "remove": true},
+            {"step": "simmer-rings", "item": "water", "remove": true},
+            {"step": "simmer-rings", "item": "water", "set": {"note": "for steaming"}},
+            {"step": "simmer-rings", "add": {"item": "turbinado sugar", "note": "for sprinkling"}},
+            {"step": "simmer-rings", "replace": ["Simmer the rings in syrup", "Steam and broil the rings"]},
+            {
+              "step": "simmer-rings",
+              "replace": [
+                "Combine the sugar and the {1 cup} of water in a medium saucepan and stir to dissolve the sugar. Add the squash rings and turn the heat on to medium. The water should cover the squash, so add more if needed. Bring to a simmer and cook until the rings are tender but not falling apart, 4 to 6 minutes. You should be able to poke a toothpick into the flesh easily. Gently move the rings to a plate to drain and cool.",
+                "Steam the squash rings until they are tender but not falling apart. You should be able to poke a toothpick into the flesh easily. Sprinkle them with turbinado sugar and broil for about 5 minutes to caramelize. Gently move the rings to a plate to cool."
+              ]
+            },
+            {"step": "simmer-rings", "minutes": {"active": 5}}
+          ]
+        },
+        {
+          "says": "One reader needed almost 2 cups of water and 1 cup of sugar to cover the rings with enough liquid to simmer.",
+          "tried": [2],
+          "change": [
+            {"step": "simmer-rings", "item": "sugar", "set": {"qty": "1 cup", "also": null}},
+            {"step": "simmer-rings", "item": "water", "set": {"qty": "2 cups", "note": "not quite all of it"}},
+            {"step": "simmer-rings", "replace": ["the {1 cup} of water", "almost all of the {2 cups} of water"]}
+          ]
+        },
+        {
+          "says": "After 4 to 6 minutes one reader’s rings were still al dente, so they put them in the oven to caramelize. They were not as pretty as the picture, but the reader thinks the flavor was better.",
+          "tried": [2]
+        },
+        {
+          "says": "For a crisper, more candied effect, one reader would probably change the ratio of sugar to water for the rings next time.",
+          "said": [7]
+        },
+        {
+          "says": "The crust shrinks as it bakes, two readers found. One reader’s did not reach all the way up the side of the pan, so the pie was more like a tart. They say to make 1 1/2 times the amount of crust. A third would also add more graham crackers.",
+          "tried": [9, 14, 22],
+          "change": [
+            {"step": "make-crumbs", "item": "graham crackers", "set": {"qty": "12 ounces", "also": "about 3 sleeves"}},
+            {"step": "make-crumbs", "item": "sugar", "set": {"qty": "3 tablespoons"}},
+            {"step": "make-crumbs", "item": "kosher salt", "set": {"qty": "3/4 teaspoon"}},
+            {"step": "make-crumbs", "item": "unsalted butter", "set": {"qty": "3/4 cup", "also": null}},
+            {"step": "make-crumbs", "replace": ["about {2 cups}", "about {3 cups}"]}
+          ]
+        },
+        {
+          "says": "Because the crust shrinks, one reader says to mold it 1/4 inch wider than you want it to end up. Theirs was made with ginger snaps.",
+          "tried": [14],
+          "change": [{"step": "bake-crust", "replace": ["forming an even crust.", "forming an even crust 1/4 inch wider than you want the finished one to be, because it shrinks."]}]
+        },
+        {
+          "says": "Two readers made the crust with ginger snaps, and loved the pie. Another says to use thin ones, because the ginger is wonderful with the autumn flavors in the filling.",
+          "tried": [6, 10],
+          "said": [18],
+          "change": [
+            {"step": "make-crumbs", "item": "graham crackers", "set": {"item": "ginger snaps", "also": null, "note": "thin ones"}},
+            {"step": "make-crumbs", "replace": ["Put the graham crackers,", "Put the ginger snaps,"]}
+          ]
+        },
+        {
+          "says": "Two readers have paired a Biscoff or other cookie crust with pumpkin pie, not this one, and it was a success. One says the crust would not need the added sugar.",
+          "said": [19, 21],
+          "change": [
+            {"step": "make-crumbs", "item": "graham crackers", "set": {"item": "Biscoff cookies", "also": null}},
+            {"step": "make-crumbs", "item": "sugar", "remove": true},
+            {"step": "make-crumbs", "replace": ["Put the graham crackers, sugar and salt", "Put the Biscoff cookies and salt"]}
+          ]
+        },
+        {
+          "says": "One reader used Kinnikinnick graham crackers to make the crust gluten free, and they worked perfectly.",
+          "tried": [4],
+          "change": [{"step": "make-crumbs", "item": "graham crackers", "set": {"note": "gluten-free, such as Kinnikinnick"}}]
+        },
+        {
+          "says": "One reader’s cookie crust stuck to the side of the dish. They wonder whether their scalloped-edge pie pan made a difference.",
+          "tried": [11]
+        },
+        {
+          "says": "One reader added spices to the crust, a blend of turmeric, cinnamon, ginger and black pepper that they keep mixed.",
+          "tried": [23],
+          "change": [
+            {"step": "make-crumbs", "add": {"item": "ground turmeric", "note": "amount not given"}},
+            {"step": "make-crumbs", "add": {"item": "ground cinnamon", "note": "amount not given"}},
+            {"step": "make-crumbs", "add": {"item": "ground ginger", "note": "amount not given"}},
+            {"step": "make-crumbs", "add": {"item": "black pepper", "note": "amount not given"}},
+            {"step": "make-crumbs", "replace": ["sugar and salt in the bowl", "sugar, salt and spices in the bowl"]}
+          ]
+        },
+        {
+          "says": "One reader’s pie was done after about 45 minutes in the oven.",
+          "tried": [23],
+          "change": [
+            {"step": "bake-pie", "replace": ["Fill and bake the pie for 1 hour", "Fill and bake the pie for 45 minutes"]},
+            {"step": "bake-pie", "replace": ["about 1 hour.", "about 45 minutes."]},
+            {"step": "bake-pie", "minutes": {"wait": 45}}
+          ]
+        },
+        {
+          "says": "The pie was a little too sweet for one reader, whose squash was sweet, and they will try a little less sugar next time. Another reduced the sugar a little, and found the flavor very good.",
+          "tried": [3, 23]
+        },
+        {
+          "says": "One reader found it not too sweet. They had roasted the squash, and otherwise made the pie as written.",
+          "tried": [7]
+        },
+        {
+          "says": "One reader used sweet potatoes instead of squash, and it was perfect. They microwaved them and weighed out 1 pound of flesh.",
+          "tried": [5],
+          "change": [
+            {"step": "steam-squash", "item": "delicata squash", "remove": true},
+            {"step": "steam-squash", "item": "water", "remove": true},
+            {"step": "steam-squash", "add": {"qty": "1 pound", "item": "sweet potatoes", "note": "flesh only, weighed after cooking"}},
+            {"step": "steam-squash", "replace": ["Steam the squash", "Microwave the sweet potatoes"]},
+            {
+              "step": "steam-squash",
+              "replace": [
+                "Trim off the ends of the squash and discard them, then quarter and core the squash. You do not have to peel it, because the skin is surprisingly delicate. Fill a large saucepan with 2 inches of water and put a steamer basket inside. Bring the water to a boil over high heat and add the squash quarters. Lower the heat to medium, cover with a fitted lid and steam until the squash is tender, about 15 minutes.",
+                "Microwave the sweet potatoes until tender, then weigh out {1 pound} of the flesh."
+              ]
+            },
+            {"step": "steam-squash", "minutes": {"wait": "until ready"}},
+            {"step": "steam-squash", "makes": "cooked sweet potatoes"},
+            {"step": "puree-squash", "item": "steamed squash", "remove": true},
+            {"step": "puree-squash", "add": {"from": "cooked sweet potatoes"}},
+            {"step": "puree-squash", "replace": ["Cool and purée the squash", "Cool and purée the sweet potatoes"]},
+            {"step": "puree-squash", "replace": ["Transfer the steamed squash", "Transfer the sweet potatoes"]},
+            {"step": "puree-squash", "replace": [" You should have about {1 cup}.", ""]},
+            {"step": "puree-squash", "makes": "sweet potato purée"},
+            {"step": "blend-filling", "item": "squash purée", "remove": true},
+            {"step": "blend-filling", "add": {"from": "sweet potato purée"}},
+            {"step": "blend-filling", "replace": ["to the squash in", "to the sweet potatoes in"]},
+            {"step": "blend-filling", "makes": "sweet potato filling"},
+            {"step": "bake-pie", "item": "squash filling", "remove": true},
+            {"step": "bake-pie", "add": {"from": "sweet potato filling"}},
+            {"step": "bake-pie", "replace": ["scrape the squash filling", "scrape the filling"]}
+          ]
+        },
+        {
+          "says": "One reader made it with kabocha squash and tiled the candied squash on top. They had not tasted it yet when they wrote.",
+          "tried": [12],
+          "change": [
+            {"step": "steam-squash", "item": "delicata squash", "set": {"item": "kabocha squash", "qty": null, "also": null, "note": "amount not given"}},
+            {"step": "cut-rings", "item": "delicata squash", "set": {"item": "kabocha squash", "qty": null, "also": null, "note": "amount not given"}}
+          ]
+        },
+        {
+          "says": "It is so much easier than using fresh pumpkin or butternut, one reader says.",
+          "tried": [3]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [13, 17]
+}

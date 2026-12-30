@@ -92,7 +92,7 @@ function problems(id: string): string[] {
 }
 
 const AMOUNT = /\d+\s*[½¼¾⅓⅔⅛⅜⅝⅞]|[½¼¾⅓⅔⅛⅜⅝⅞]|\d+\s+\d+\/\d+|\d+\/\d+|\d*\.\d+|\d+/g;
-const UNIT = /^[\s-]*(teaspoons?|tsp|tablespoons?|tbsp|tbs|cupfuls?|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kg|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|["”″]|cm|mm|(?:[°º]|degrees)\s?(?:celsius|fahrenheit|[CF](?![a-z]))|[°º]|[CF]|degrees|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
+const UNIT = /^[\s-]*(teaspoons?|tsps?|tablespoons?|tbsps?|tbs|cupfuls?|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kg|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|["”″]|cm|mm|(?:[°º]|degrees)\s?(?:celsius|fahrenheit|[CF](?![a-z]))|[°º]|[CF]|degrees|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
 const NUMBER_WORDS: Record<string, number> = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, 'forty-five': 45 };
 
 /** "two and a half hours" and "an hour" as digits, so times written in words are compared too. */
@@ -101,6 +101,10 @@ const digits = (s: string) => s
   .replace(/\bthree[- ]quarters of an? /gi, '3/4 ')
   .replace(/\b(?:the|an) (?:remaining|extra|additional|other) (?=(?:teaspoon|tablespoon|cup)\b)/gi, '1 ')
   .replace(/⁄/g, '/')
+  .replace(/\b(\d{2,}) ?[x×] ?(?=\d+ ?cm)/gi, '$1 cm x ')
+  .replace(/(\d)[oº] ?([CF])\b/g, '$1°$2')
+  .replace(/\bhalf an inch\b/gi, '1/2 inch')
+  .replace(/(\d) \((?:packed|loosely packed|heaping|scant)\) /gi, '$1 ')
   .replace(/\b(\d+)-(?=\d\/\d|[½¼¾⅓⅔⅛⅜⅝⅞])/g, '$1 ')
   .replace(/℉/g, '°F').replace(/℃/g, '°C').replace(/[- ]degrees? ?([CF])\b/g, '°$1')
   .replace(/^(\d\S*) (\w+) ([^(]*)\(up to (\d\S*) \2\)/, '$1 to $4 $2 $3')
@@ -108,7 +112,7 @@ const digits = (s: string) => s
   .replace(/\b(?:an|1|one) hour and a half\b/gi, '1 1/2 hours')
   .replace(/\b(one|two|three|four|five|six|\d+)[ -]and[ -](a[ -]|one[ -])?(half|quarter|third|three[ -]quarters?|two[ -]thirds?)s?(?=[ -])/gi, (m, n, _, f) => `${n} ${({ half: '1/2', quarter: '1/4', third: '1/3', 'three quarter': '3/4', 'two third': '2/3' } as Record<string, string>)[f.toLowerCase().replace('-', ' ').replace(/s$/, '')] ?? m}`)
   .replace(/(\d) ?°(?= ?(?:to|or|-|–) ?\d+ ?° ?([CF]))/g, '$1°$2')
-  .replace(/(\d)[- ]?in\b(?=[- ](?:round|square|deep|wide|long|thick|springform|cake|pie|tart|loaf|pan|skillet|tin|piece|dish|diameter|by|x)|[.,)]|$)/gi, '$1 inch')
+  .replace(/(\d)[- ]?in\b(?=[- ](?:round|square|deep|wide|long|thick|springform|cake|pie|tart|loaf|pan|skillet|tin|piece|dish|diameter|by|x)|[.,)/]|$)/gi, '$1 inch')
   .replace(/(\d) and (?=\d+ ?(?:°|degrees))/g, '$1 to ')
   .replace(/\b(forty-five|one|two|three|four|five|six|seven|eight|nine|ten|twelve|fifteen|twenty|thirty|forty)\b/gi, w => String(NUMBER_WORDS[w.toLowerCase()]))
   .replace(/(\d+)[ -]and[ -]a[ -]half\b/gi, '$1 1/2')
@@ -138,7 +142,7 @@ function measured(s: string): Array<{ n: string; text: string }> {
   const line = digits(s);
   return [...line.matchAll(AMOUNT)].flatMap(m => {
     const after = line.slice(m.index! + m[0].length);
-    const unit = after.match(UNIT) ?? after.replace(/^[\s-]*(?:to|or|by|x|×|-|–)[\s-]*[\d/.½¼¾⅓⅔]+(?:\s\d\/\d)?/, '').match(UNIT);
+    const unit = after.match(UNIT) ?? after.replace(/^[\s-]*(?:to|or|by|[x×](?=[^a-z]*(?:inch|in\b|["”″]))|-|–)[\s-]*[\d/.½¼¾⅓⅔]+(?:\s\d\/\d)?/, '').match(UNIT);
     return unit ? [{ n: `${key(m[0])} ${unitName(unit[1]!)}`, text: `${m[0]} ${unit[1]}` }] : [];
   });
 }
@@ -183,7 +187,7 @@ const FIELDS = {
   finding: ['says', 'tried', 'said', 'against', 'change'], change: ['step', 'recipe', 'minutes', 'addStep', 'removeStep', 'makes', 'replace', 'item', 'set', 'remove', 'add'],
   step: ['id', 'part', 'title', 'optional', 'instruction', 'during', 'minutes', 'ingredients', 'asides', 'makes', 'source'],
   advice: ['title', 'text', 'source'], aside: ['kind', 'text'],
-  misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait', 'atLeast', 'per'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional', 'unclear'], choice: ['or', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note', 'optional'],
+  misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait', 'atLeast', 'per'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional', 'unclear', 'recipe'], choice: ['or', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note', 'optional'],
 };
 
 /** `look` holds questions for the rereader. They do not fail a file. */
@@ -283,6 +287,7 @@ function check(overlay: Overlay, id: string): Result {
           if (b.unclear && !choices) errors.push(`${where}: "${b.item}" is not unclear; the catalog has only one`);
           const forms = unclearForms(b);
           if (forms.length) errors.push(`${where}: a cup of ${b.item} depends on how it is cut or packed; say which in the note: ${forms.join(', ')}`);
+          if (b.recipe && !links.some(l => l.id === b.recipe)) errors.push(`${where}: ${b.item} names a saved recipe that does not exist, ${b.recipe}`);
           if (/^\d/.test(b.item ?? '')) errors.push(`${where}: put the amount of "${b.item}" in qty`);
         }
       }
@@ -348,7 +353,9 @@ function check(overlay: Overlay, id: string): Result {
         if (first) boughtFrom.set(whole, [...(boughtFrom.get(whole) ?? []), item]);
         continue;
       }
-      const found = rows.map(r => ({ r, fit: fits(r.b) })).sort((a, b) => b.fit - a.fit)[0];
+      // Between two forms the line could mean, the row with the line's own amount is the likelier.
+      const same = (b: Bought) => Number(!!first && !!b.qty && [...numbers(b.qty)].join() === [...numbers(first)].join());
+      const found = rows.map(r => ({ r, fit: fits(r.b) })).sort((a, b) => b.fit - a.fit || same(b.r.b) - same(a.r.b))[0];
       if (!found?.fit) { errors.push(`no step uses: "${item}"`); continue; }
       const food = findFood(found.r.b.item) ?? found.r.b.item;
       linesOf.set(food, [...(linesOf.get(food) ?? []), item]);
@@ -387,7 +394,8 @@ function check(overlay: Overlay, id: string): Result {
         (explained ? look : errors).push(`the amounts of ${mine[0]!.item} do not add up to: ${lines.map(l => `"${l}"`).join(', ')}${explained ? '; does the correction explain it?' : ''}`);
       }
       const optional = (i: Bought | { optional?: boolean }) => !!i.optional;
-      if (lines.length === 1 && /\boptional\b/i.test(lines[0]!) !== rows.filter(r => mine.includes(r.b)).some(r => optional(r.b) || r.choice?.optional)) {
+      const extras = rows.filter(r => mine.includes(r.b)).map(r => optional(r.b) || !!r.choice?.optional);
+      if (lines.length === 1 && (/\boptional\b/i.test(lines[0]!) ? !extras.includes(true) : !extras.includes(false))) {
         // The word can be in a heading, which the saved lines lose.
         const headed = !/\boptional\b/i.test(lines[0]!) && /\boptional\b/i.test([...sourceSentences(id, scraped).values()].join(' '));
         (headed ? look : errors).push(`"optional" does not match the source: "${lines[0]}"`);
@@ -399,7 +407,7 @@ function check(overlay: Overlay, id: string): Result {
   for (const b of overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i)))) {
     // "French or helda beans" names French beans.
     const apart = (n: string) => { const w = n.split(' '); return w.length === 2 && new RegExp(`\\b${w[0]!.replace(/[^a-z']/g, '.')} ?(?:(?:or|and)|,[^.]{0,60}? (?:or|and)) [a-z -]{0,25}${w[1]!.replace(/[^a-z']/g, '.')}`).test(everything); };
-    if (!names(b.item).some(n => everything.includes(n) || apart(n))) errors.push(`the source never names ${b.item}`);
+    if (!names(b.item).some(n => everything.includes(n) || apart(n)) && !(overlay.corrections ?? []).some(c => c.includes(b.item))) errors.push(`the source never names ${b.item}`);
   }
   if (scraped.length === overlay.recipes.length) {
     scraped.forEach((s, n) => {

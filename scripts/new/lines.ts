@@ -17,6 +17,8 @@ export interface View {
   /** The same amount in other units. */
   also?: Quantity;
   note?: string;
+  /** The id of another saved recipe that makes it. */
+  recipe?: string;
   /** For a choice whose options differ in amount: the options in full. */
   detail?: Piece[];
 }
@@ -49,7 +51,7 @@ function counted(b: Bought): View['names'] {
 }
 
 export function view(i: Bought | Choice): View {
-  if (!isChoice(i)) return { food: i.item, names: counted(i), amount: quantity([i]), also: others(i.also, i.fixed), note: join([i.note, i.optional && 'optional', i.unclear && unclear(i)]) };
+  if (!isChoice(i)) return { food: i.item, names: counted(i), amount: quantity([i]), also: others(i.also, i.fixed), note: join([i.note, i.optional && 'optional', i.unclear && unclear(i)]), recipe: i.recipe };
   const options = i.or.map(o => [o].flat());
   const [first] = eachBought(i);
   const note = join([i.note, i.optional && 'optional']);

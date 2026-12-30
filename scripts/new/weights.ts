@@ -25,7 +25,7 @@ export function unclearForms(b: Bought): string[] {
   const forms = Object.keys(density);
   return forms.length > 1 && !forms.some(f => named(f, b)) ? forms : [];
 }
-const ALSO: Record<string, string> = { chopped: 'chopped|minced', leaves: 'leaves|torn', shredded: 'shredded|grated' };
+const ALSO: Record<string, string> = { chopped: 'chopped|minced|diced', leaves: 'leaves|torn', shredded: 'shredded|grated' };
 /** Looks at the amount too, for "1 packed cup". */
 const named = (form: string, b: Bought) => new RegExp(`\\b(?:${ALSO[form] ?? form})\\b`, 'i').test(`${b.qty ?? ''} ${b.note ?? ''} ${b.item}`);
 
@@ -41,7 +41,7 @@ export function grams(b: Bought): Grams | undefined {
   // Only the food's own numbers: lemon juice is a kind of lemon, but does not weigh like one.
   const { density, weights } = FOODS[key]!;
   const forms = typeof density === 'object' ? density : undefined;
-  const form = forms && Object.keys(forms).find(f => named(f, b));
+  const form = forms && (Object.keys(forms).find(f => new RegExp(`\\b${f}\\b`, 'i').test(b.note ?? '')) ?? Object.keys(forms).find(f => named(f, b)));
   const perMl = forms ? forms[form ?? Object.keys(forms)[0]!] : (density as number | undefined);
 
   const weigh = (p: Part) => {

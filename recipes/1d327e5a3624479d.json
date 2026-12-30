@@ -1,0 +1,285 @@
+{
+  "id": "1d327e5a3624479d",
+  "sourceHash": "e656b0cefbbc",
+  "recipes": [
+    {
+      "name": "Roasted White Bean and Tomato Pasta",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 30,
+      "equipment": [
+        {"item": "large pot", "qty": "1"},
+        {"item": "large baking sheet", "qty": "2", "grows": true},
+        {"item": "flexible spatula"}
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven and boil the water",
+          "instruction": "Heat the oven to 375°F. Bring a large pot of salted water to a boil over high heat.",
+          "ingredients": [{"item": "salt", "note": "for the pasta water"}],
+          "makes": "boiling salted water",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "dress-tomatoes",
+          "title": "Dress the tomatoes",
+          "instruction": "In a small bowl, stir together the olive oil, shallot, tomato paste, garlic, rosemary, red pepper flakes and sugar. Put the tomatoes on a large baking sheet and toss them with this dressing. Season generously with salt and pepper, then spread the tomatoes in an even layer.",
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "extra-virgin olive oil"},
+            {"qty": "1 large", "item": "shallot", "note": "finely minced"},
+            {"qty": "2 tablespoons", "item": "tomato paste"},
+            {"qty": "5 cloves", "item": "garlic", "note": "thinly sliced"},
+            {"or": [
+              {"qty": "1/2 teaspoon", "item": "fresh rosemary", "note": "finely chopped"},
+              {"qty": "1/4 teaspoon", "item": "dried rosemary"}
+            ]},
+            {"qty": "1/2 teaspoon", "item": "red pepper flakes"},
+            {"qty": "1/2 teaspoon", "item": "granulated sugar"},
+            {"qty": "16 ounces", "item": "cherry tomatoes", "note": "halved"},
+            {"item": "salt", "note": "to season generously"},
+            {"item": "black pepper", "note": "to season generously"}
+          ],
+          "makes": "dressed tomatoes",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "season-beans",
+          "title": "Season the beans",
+          "instruction": "Put the beans on a second baking sheet and toss them with the olive oil. Season generously with salt and pepper.",
+          "ingredients": [
+            {"or": [
+              {"qty": "1 (15-ounce) can", "item": "canned white beans", "note": "small, preferably navy or cannellini beans, rinsed"},
+              {"qty": "1 1/3 cups", "item": "white beans", "note": "cooked"}
+            ]},
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"item": "salt", "note": "to season generously"},
+            {"item": "black pepper", "note": "to season generously"}
+          ],
+          "makes": "seasoned beans",
+          "source": ["3.1"]
+        },
+        {
+          "id": "roast",
+          "title": "Roast the tomatoes and beans for 25 minutes",
+          "instruction": "Put both baking sheets in the oven and roast until the tomatoes slump and the beans are crisp, about 25 minutes. Stir both halfway through. The beans turn crispy, like croutons, and break down in a way that helps thicken the sauce.",
+          "minutes": {"wait": 25},
+          "ingredients": [{"from": "dressed tomatoes"}, {"from": "seasoned beans"}],
+          "makes": ["roasted tomatoes", "roasted beans"],
+          "source": ["4.1", "intro.3"]
+        },
+        {
+          "id": "cook-pasta",
+          "during": "roast",
+          "title": "Cook the pasta",
+          "instruction": "While the tomatoes and beans roast, cook the pasta in the boiling water until al dente. Reserve {1 cup} of the cooking water, then drain the pasta.",
+          "ingredients": [
+            {"from": "boiling salted water"},
+            {"qty": "1 pound", "item": "orecchiette", "note": "or other shaped pasta that will cup or grasp the sauce"}
+          ],
+          "makes": ["cooked pasta", "pasta water"],
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "scrape-pan",
+          "title": "Scrape the browned bits into the pot",
+          "instruction": "Transfer the beans and tomatoes to the pot. Pour {1/4 cup} of the pasta water onto the baking sheet that held the tomatoes, scrape the browned bits from the bottom with a flexible spatula, and transfer it all to the pot. Repeat with another {1/4 cup} of the pasta water.",
+          "ingredients": [
+            {"from": "roasted beans"},
+            {"from": "roasted tomatoes"},
+            {"from": "pasta water", "qty": "1/2 cup"}
+          ],
+          "asides": [{"kind": "careful", "text": "Never, ever discard the sucs, those browned bits at the bottom of the pan. They carry deep flavor, and saving them is one thing they teach you in French culinary school."}],
+          "makes": "tomatoes and beans",
+          "source": ["6.1", "6.2", "6.3"]
+        },
+        {
+          "id": "toss",
+          "title": "Stir until saucy and serve",
+          "instruction": "Add the pasta and the olive oil to the pot and stir vigorously until saucy. Season generously with salt and pepper, then add more of the pasta water as needed to moisten the pasta, until it is glossy. Divide among wide, shallow bowls and top with grated cheese, if you like.",
+          "ingredients": [
+            {"from": "tomatoes and beans"},
+            {"from": "cooked pasta"},
+            {"qty": "1/2 cup", "item": "extra-virgin olive oil"},
+            {"item": "salt", "note": "to season generously"},
+            {"item": "black pepper", "note": "to season generously"},
+            {"from": "pasta water", "note": "the rest, as needed"},
+            {"or": [{"item": "Parmesan"}, {"item": "pecorino"}], "note": "freshly grated, for serving", "optional": true}
+          ],
+          "source": ["7.1", "7.2", "7.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The flavors are inspired by pasta e fagioli, coaxed out of simple ingredients. There are essentially just three things to do: boil the pasta, roast the sauce ingredients, then stir them together until the pasta is glossy.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Vegan without the cheese",
+          "text": "Without the cheese, the dish is vegan. A flurry of it is welcome on top but not needed: the roasted tomato sauce is already rich and luscious from the starchy pasta water, the roasted beans and a good glug of extra-virgin olive oil.",
+          "source": ["intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers wanted more sauce for the pasta. One took out about a third of the cooked pasta, and will use only 8 ounces next time. Another used less pasta, to have more sauce in each bite, and found it absolutely delicious. A third says to use less too.",
+          "tried": [6, 17],
+          "said": [32],
+          "change": [{"step": "cook-pasta", "item": "orecchiette", "set": {"qty": "8 ounces"}}]
+        },
+        {
+          "says": "One reader who has made this a lot doubles the beans, uses 1 1/2 times the tomatoes and doubles the red pepper flakes.",
+          "tried": [16],
+          "change": [
+            {"step": "season-beans", "item": "canned white beans", "remove": true},
+            {"step": "season-beans", "add": {"or": [
+              {"qty": "2 (15-ounce) cans", "item": "canned white beans", "note": "small, preferably navy or cannellini beans, rinsed"},
+              {"qty": "2 2/3 cups", "item": "white beans", "note": "cooked"}
+            ]}},
+            {"step": "dress-tomatoes", "item": "cherry tomatoes", "set": {"qty": "24 ounces"}},
+            {"step": "dress-tomatoes", "item": "red pepper flakes", "set": {"qty": "1 teaspoon"}}
+          ]
+        },
+        {
+          "says": "Next time, one reader would double the tomatoes and use two cans of beans, to balance the carbs a bit more.",
+          "said": [1],
+          "change": [
+            {"step": "season-beans", "item": "canned white beans", "remove": true},
+            {"step": "season-beans", "add": {"qty": "2 (15-ounce) cans", "item": "canned white beans", "note": "small, preferably navy or cannellini beans, rinsed"}},
+            {"step": "dress-tomatoes", "item": "cherry tomatoes", "set": {"qty": "32 ounces"}}
+          ]
+        },
+        {"says": "Two more readers will use more tomatoes next time, because they liked them so much.", "said": [4, 28]},
+        {
+          "says": "One reader wanted more beans after seeing how much pasta a pound makes, so they quickly roasted a second can and tossed it in.",
+          "tried": [7],
+          "change": [
+            {"step": "season-beans", "item": "canned white beans", "remove": true},
+            {"step": "season-beans", "add": {"qty": "2 (15-ounce) cans", "item": "canned white beans", "note": "small, preferably navy or cannellini beans, rinsed"}}
+          ]
+        },
+        {
+          "says": "Three readers roasted the tomatoes and beans on one pan and were happy with it, two of them keeping the tomatoes at one side and the beans at the other. A fourth asks why the recipe does not do it that way.",
+          "tried": [4, 10, 21],
+          "said": [25],
+          "change": [
+            {"step": "dress-tomatoes", "replace": ["Put the tomatoes on a large baking sheet and toss them with this dressing.", "Put the tomatoes on one side of a large baking sheet and toss them with this dressing."]},
+            {"step": "dress-tomatoes", "replace": ["spread the tomatoes in an even layer.", "spread the tomatoes in an even layer on their side."]},
+            {"step": "season-beans", "replace": ["Put the beans on a second baking sheet", "Put the beans on the other side of the same baking sheet"]},
+            {"step": "roast", "replace": ["Put both baking sheets in the oven", "Put the baking sheet in the oven"]},
+            {"step": "scrape-pan", "replace": ["onto the baking sheet that held the tomatoes", "onto the baking sheet"]}
+          ]
+        },
+        {
+          "says": "Others argue for two sheet pans, saying the beans need space to crisp. One whose beans came out nice and crispy on their own pan thinks the tomato juice would have made them soggy. Another says the beans won’t crisp if they are crowded, especially if the tomatoes burst and their juices run, and a third wonders if there would be enough space between them.",
+          "tried": [28],
+          "said": [20, 30]
+        },
+        {
+          "says": "One reader roasted the tomatoes in an ovenproof skillet, then lifted the wet pasta straight out of its pot and mixed it in the skillet. It saved the awkward step of pouring pasta water over a sheet pan. The reader who suggests this bakes only the beans on a sheet pan, for which a quarter sheet is perfect, moves the skillet to the stovetop, adds the beans and then the pasta, with more pasta water if needed. They say it keeps all of the sucs, with far less mess. Another plans to try the skillet.",
+          "tried": [27],
+          "said": [18, 13],
+          "change": [
+            {"step": "dress-tomatoes", "replace": ["Put the tomatoes on a large baking sheet and toss them", "Put the tomatoes in a large ovenproof skillet and toss them"]},
+            {"step": "season-beans", "replace": ["Put the beans on a second baking sheet", "Put the beans on a baking sheet"]},
+            {"step": "roast", "replace": ["Put both baking sheets in the oven", "Put the skillet and the baking sheet in the oven"]},
+            {"step": "cook-pasta", "replace": ["Reserve {1 cup} of the cooking water, then drain the pasta.", "Leave the pasta in its water."]},
+            {"step": "scrape-pan", "replace": ["Scrape the browned bits into the pot", "Add the beans to the skillet"]},
+            {"step": "scrape-pan", "replace": ["Transfer the beans and tomatoes to the pot. Pour {1/4 cup} of the pasta water onto the baking sheet that held the tomatoes, scrape the browned bits from the bottom with a flexible spatula, and transfer it all to the pot. Repeat with another {1/4 cup} of the pasta water.", "Transfer the skillet of tomatoes to the stovetop and add the beans."]},
+            {"step": "scrape-pan", "item": "pasta water", "remove": true},
+            {"step": "toss", "replace": ["Add the pasta and the olive oil to the pot and stir", "Scoop the pasta directly into the skillet, with the water still clinging to it. Add the olive oil and stir"]}
+          ]
+        },
+        {"says": "One reader who cooked it as written thought it was delicious, but it reached the table lukewarm and left a kitchen full of dirty dishes.", "tried": [18]},
+        {
+          "says": "One reader roasted the tomatoes in a Dutch oven, and forgot to halve them. It didn’t matter, because they smashed up really well.",
+          "tried": [8]
+        },
+        {"says": "One reader used two glass baking dishes. The beans crisped, and the tomatoes cooked up nicely.", "tried": [26]},
+        {"says": "One reader lined the pan with parchment paper, so there was no deglazing. The dish was delicious.", "tried": [13]},
+        {
+          "says": "One reader creamed part of the tomatoes and beans with an immersion blender, then added pasta water as needed.",
+          "tried": [26],
+          "change": [{"step": "scrape-pan", "replace": ["Repeat with another {1/4 cup} of the pasta water.", "Repeat with another {1/4 cup} of the pasta water. Cream part of the mixture with an immersion blender."]}]
+        },
+        {"says": "One reader cooks the pasta in a stainless steel steamer set inside a Dutch oven. It helps with the straining and leaves plenty of pasta water.", "tried": [26]},
+        {
+          "says": "Two readers left out the last addition of olive oil, one of them by accident. That one didn’t miss it, and the other found the dish delicious.",
+          "tried": [8, 9],
+          "change": [
+            {"step": "toss", "item": "extra-virgin olive oil", "remove": true},
+            {"step": "toss", "replace": ["Add the pasta and the olive oil to the pot", "Add the pasta to the pot"]}
+          ]
+        },
+        {
+          "says": "One reader halved the oil, and it was still great. Another probably used a little less than all of it.",
+          "tried": [24, 29],
+          "change": [
+            {"step": "dress-tomatoes", "item": "extra-virgin olive oil", "set": {"qty": "2 tablespoons"}},
+            {"step": "season-beans", "item": "extra-virgin olive oil", "set": {"qty": "1 tablespoon"}},
+            {"step": "toss", "item": "extra-virgin olive oil", "set": {"qty": "1/4 cup"}}
+          ]
+        },
+        {
+          "says": "Two readers left out the sugar and enjoyed the dish. Another says to skip it.",
+          "tried": [8, 10],
+          "said": [32],
+          "change": [
+            {"step": "dress-tomatoes", "item": "granulated sugar", "remove": true},
+            {"step": "dress-tomatoes", "replace": ["rosemary, red pepper flakes and sugar", "rosemary and red pepper flakes"]}
+          ]
+        },
+        {
+          "says": "Readers disagree about adding sugar to a tomato sauce. One, who has lived in Italy, calls it a terrible habit, because the acidity of the fruit quickly cooks away. One found the little bit here definitely helpful with out-of-season tomatoes, and another thinks it is sometimes there to make up for the poor tomatoes in most American supermarkets.",
+          "tried": [17],
+          "said": [19, 23]
+        },
+        {
+          "says": "One reader says not to follow the recipe if the beans and tomatoes are not brown and crispy, but to leave them in a bit longer than 25 minutes.",
+          "said": [32],
+          "change": [{"step": "roast", "replace": ["about 25 minutes. Stir both halfway through.", "about 25 minutes. Stir both halfway through. If they are not brown and crispy by then, leave them in a bit longer."]}]
+        },
+        {
+          "says": "One reader would not call their beans crispy, but they had gotten so brown that they may have come out a little too soon. They still enjoyed what roasting did to them. Another found that the beans gave the sauce a smooth texture and kept a bit of their crispness.",
+          "tried": [31, 5]
+        },
+        {"says": "One reader is not sure the beans need to be roasted at all, and thinks the recipe is flexible.", "said": [13]},
+        {
+          "says": "One reader found the dish had no flavor, and that the beans added nothing but a poor texture. Another, who liked it, suspects that people who miss the flavor are used to a lot of seasoning or did not season it enough.",
+          "tried": [15, 24]
+        },
+        {
+          "says": "One reader recommends adding an anchovy to the tomato paste mixture before tossing in the tomatoes.",
+          "tried": [21],
+          "change": [
+            {"step": "dress-tomatoes", "add": {"qty": "1", "item": "anchovy"}},
+            {"step": "dress-tomatoes", "replace": ["tomato paste, garlic,", "tomato paste, anchovy, garlic,"]}
+          ]
+        },
+        {
+          "says": "One reader used Kashmiri chile in place of the red pepper flakes, and liked the added layer of red pepper flavor, with some heat.",
+          "tried": [4]
+        },
+        {"says": "Two readers used onion because they had no shallot, or in place of it. One used a little red onion.", "tried": [7, 10]},
+        {"says": "One reader used a small shallot and some extra garlic.", "tried": [8]},
+        {
+          "says": "One reader had no rosemary and used an Italian herb blend. It came out delicious.",
+          "tried": [31]
+        },
+        {
+          "says": "One reader forgot the rosemary, and the dish was still good.",
+          "tried": [13],
+          "change": [
+            {"step": "dress-tomatoes", "item": "fresh rosemary", "remove": true},
+            {"step": "dress-tomatoes", "replace": ["garlic, rosemary, red pepper flakes", "garlic, red pepper flakes"]}
+          ]
+        },
+        {"says": "One reader used chickpeas instead of cannellini beans, and it turned out wonderful.", "tried": [10]},
+        {"says": "One reader tossed the tomatoes and beans with farro instead of pasta, and topped it with plenty of shaved Parmesan. It was delicious.", "tried": [2]},
+        {"says": "Asked whether good canned tomatoes would work if well drained, one reader says of course, or even undrained, because there is a lot of pasta to soak up the liquid.", "said": [11]},
+        {"says": "One reader might add pancetta next time, and thinks they would roast it with the beans.", "said": [7]}
+      ]
+    }
+  ],
+  "readersSkipped": [3, 12, 14, 22]
+}

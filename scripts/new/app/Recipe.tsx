@@ -187,6 +187,7 @@ function Row({ v, how, changed }: { v: View; how: Reading; changed?: boolean }) 
         <b>{foodName(v, how)}</b>
         {v.also && !inGrams(v.amount, how) && `, ${say(v.also, how)}`}
         {v.note && <span className="note">, {words(v.note, how)}</span>}
+        {v.recipe && <>, <a href={`${v.recipe}.html`}>see its recipe</a></>}
         {v.amount?.fixed && <span className="note">, the same for any number of servings</span>}
         {v.detail && <span className="detail">{v.detail.map(p => piece(p, how)).join('')}</span>}
       </span>

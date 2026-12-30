@@ -1,0 +1,246 @@
+{
+  "id": "c4fb0ae6dd5d5ea4",
+  "sourceHash": "0b38646330ad",
+  "corrections": ["The page gives a total of 1 hour 15 minutes, which does not count the 6 hours or more that the chicken marinates."],
+  "recipes": [
+    {
+      "name": "Green Goddess Roasted Chicken",
+      "yield": "Serves 4",
+      "totalMinutes": 75,
+      "equipment": [
+        {"item": "blender", "qty": "1"},
+        {"item": "rimmed baking sheet", "qty": "1", "grows": true},
+        {"item": "large heavy-duty resealable plastic bag", "note": "or a bowl"}
+      ],
+      "buy": [{"qty": "1", "item": "lime", "note": "zested and juiced", "gives": ["lime zest", "lime juice"]}],
+      "steps": [
+        {
+          "id": "blend-marinade",
+          "title": "Blend the marinade",
+          "instruction": "In a blender, purée everything until smooth.",
+          "ingredients": [
+            {"or": [{"qty": "1 1/2 cups", "item": "buttermilk"}, {"qty": "1 1/2 cups", "item": "plain yogurt"}]},
+            {"qty": "1 cup", "item": "basil", "note": "packed leaves"},
+            {"qty": "1/4 cup", "item": "chives", "note": "packed"},
+            {"qty": "2 cloves", "item": "garlic", "note": "peeled"},
+            {"qty": "2", "item": "anchovy fillets", "optional": true},
+            {"qty": "1", "item": "scallion", "note": "white and green parts"},
+            {"item": "lime zest", "note": "finely grated"},
+            {"item": "lime juice"},
+            {"qty": "2 teaspoons", "item": "kosher salt", "note": "coarse"},
+            {"qty": "1 teaspoon", "item": "black pepper"}
+          ],
+          "makes": "Green Goddess marinade",
+          "source": ["1.1"]
+        },
+        {
+          "id": "marinate-chicken",
+          "title": "Marinate the chicken for at least 6 hours",
+          "instruction": "Put the chicken halves in a bowl or a large heavy-duty resealable plastic bag, and cover them with three-quarters of the marinade. Save the rest to serve as a sauce, which intensifies the herbal flavor. Refrigerate the chicken for at least 6 hours, or up to overnight.",
+          "minutes": {"wait": 360, "atLeast": true},
+          "ingredients": [
+            {"qty": "1 (4- to 5-pound)", "item": "whole chicken", "note": "halved through the breast and back bones, patted dry with paper towels"},
+            {"from": "Green Goddess marinade"}
+          ],
+          "makes": ["marinated chicken", "reserved sauce"],
+          "source": ["2.1", "2.2", "2.3", "intro.5"]
+        },
+        {
+          "id": "roast-chicken",
+          "title": "Roast the chicken",
+          "instruction": "Heat the oven to 500°F. Take the chicken out of the marinade, shaking off as much liquid as possible, and lay the halves on a rimmed baking sheet. Discard the used marinade. Pat the tops of the chicken dry with paper towels and drizzle with the oil. Roast until cooked through, about 30 to 45 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"from": "marinated chicken"},
+            {"qty": "1 to 2 tablespoons", "item": "extra-virgin olive oil", "note": "for drizzling"}
+          ],
+          "makes": "roasted chicken",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5"]
+        },
+        {
+          "id": "rest-serve",
+          "title": "Rest for 10 minutes and serve",
+          "instruction": "Let the chicken rest for 10 minutes before serving. Serve it with some of the reserved sauce, if you like.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"from": "roasted chicken"}, {"from": "reserved sauce", "note": "if you like"}],
+          "source": ["3.6"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What it is",
+          "text": "Green Goddess dressing is a creamy, piquant blend of herbs, garlic and anchovies. It is good on salad, and wonderful as a dipping sauce for vegetables, but its best use may be as a marinade for roast chicken. The mild chicken absorbs all of its zippy flavors, and comes out of the oven fragrant and golden, flecked with green.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.4"]
+        },
+        {
+          "title": "Using the sauce",
+          "text": "You could also pour a little of the reserved sauce on a salad or some vegetables on the side.",
+          "source": ["intro.6"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers use less heat than 500°F for some or all of the roasting. One roasts at 450°F. One roasted at 400°F for 40 minutes, then at 500°F for about 8, and the chicken was succulent, though the pan was a little scorched. One, whose chicken had great crispy skin, says you may need to go down to 400°F so that it does not char too much. Another thinks 500°F is nuts, and would follow Samin Nosrat’s buttermilk chicken: 15 minutes at 425°F, then 400°F, with a thermometer in the center of the breast.",
+          "tried": [6, 29],
+          "said": [2, 27]
+        },
+        {
+          "says": "One reader found 500°F way too hot for their oven. After 20 minutes the breast was already at 148°F. They finished it at 350°F for 7 minutes, and it was perfectly cooked. Keep an eye on the temperature, they say.",
+          "tried": [21],
+          "change": [
+            {"step": "roast-chicken", "replace": ["Roast until cooked through, about 30 to 45 minutes.", "Roast for 20 minutes, then lower the oven to 350°F and roast until cooked through, about 7 minutes more."]},
+            {"step": "roast-chicken", "minutes": {"wait": 27}}
+          ]
+        },
+        {
+          "says": "One reader roasted a 4.8-pound chicken at 450°F in a convection oven for 40 minutes, and it came out very pretty.",
+          "tried": [30],
+          "change": [
+            {"step": "roast-chicken", "replace": ["Heat the oven to 500°F.", "Heat a convection oven to 450°F."]},
+            {"step": "roast-chicken", "replace": ["about 30 to 45 minutes", "about 40 minutes"]},
+            {"step": "roast-chicken", "minutes": {"wait": 40}}
+          ]
+        },
+        {
+          "says": "One reader roasted it at 450°F for 35 minutes, then at 500°F for another 8 to 10 minutes, and loved the flavor and color. They say to watch it carefully at the end, so that the skin does not burn.",
+          "tried": [33],
+          "change": [
+            {"step": "roast-chicken", "replace": ["Heat the oven to 500°F.", "Heat the oven to 450°F."]},
+            {"step": "roast-chicken", "replace": ["Roast until cooked through, about 30 to 45 minutes.", "Roast for 35 minutes, then raise the oven to 500°F and roast until cooked through, another 8 to 10 minutes. Watch it carefully at the end, so that the skin does not burn."]},
+            {"step": "roast-chicken", "minutes": {"wait": 43}}
+          ]
+        },
+        {
+          "says": "At 500°F, an oven that is not really clean can fill the house with smoke. That happened to one reader, and it set off the fire alarm. In a newer, cleaner oven there was no smoke at all, and their 4-pound chicken came out perfectly. Another says to clean the oven the day before.",
+          "tried": [34],
+          "said": [28]
+        },
+        {
+          "says": "Line the pan with foil, several readers say. Two of them call it a must, one because the pan is such a mess.",
+          "tried": [30, 33],
+          "said": [24, 26],
+          "change": [{"step": "roast-chicken", "replace": ["on a rimmed baking sheet.", "on a rimmed baking sheet lined with foil."]}]
+        },
+        {
+          "says": "One reader found it too salty, though they usually find things not salty enough. They used 1 teaspoon of salt the next time.",
+          "tried": [31],
+          "change": [{"step": "blend-marinade", "item": "kosher salt", "set": {"qty": "1 teaspoon"}}]
+        },
+        {
+          "says": "One reader thought the salt was fine for a marinade, but a bit much for a sauce. They suggest blending it with 1 teaspoon of salt, reserving the sauce, then adding the rest of the salt before the chicken goes in.",
+          "said": [30],
+          "change": [
+            {"step": "blend-marinade", "item": "kosher salt", "set": {"qty": "1 teaspoon"}},
+            {"step": "marinate-chicken", "add": {"qty": "1 teaspoon", "item": "kosher salt", "note": "coarse"}},
+            {
+              "step": "marinate-chicken",
+              "replace": [
+                "Put the chicken halves in a bowl or a large heavy-duty resealable plastic bag, and cover them with three-quarters of the marinade. Save the rest to serve as a sauce, which intensifies the herbal flavor.",
+                "Set aside a quarter of the marinade to serve as a sauce, which intensifies the herbal flavor. Stir the salt into the rest. Put the chicken halves in a bowl or a large heavy-duty resealable plastic bag, and cover them with the salted marinade."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader left out the anchovies, and will add them next time because it needed a little salt.",
+          "tried": [29]
+        },
+        {
+          "says": "One reader marinated the chicken for a full 24 hours, and it was succulent and very moist. Another says 24 hours is fine.",
+          "tried": [29],
+          "said": [2],
+          "change": [
+            {"step": "marinate-chicken", "replace": ["for at least 6 hours, or up to overnight", "for 24 hours"]},
+            {"step": "marinate-chicken", "replace": ["Marinate the chicken for at least 6 hours", "Marinate the chicken for 24 hours"]},
+            {"step": "marinate-chicken", "minutes": {"wait": 1440}}
+          ]
+        },
+        {
+          "says": "The longer it marinates, the more succulent the chicken is, says one reader who makes this with thighs. The hardest part is remembering that it needs the time.",
+          "tried": [20]
+        },
+        {
+          "says": "One reader makes it with chicken thighs and roasts them for about 25 minutes at 500°F. Another also says to use thighs and cook them for 25 minutes.",
+          "tried": [20],
+          "said": [26],
+          "change": [
+            {"step": "marinate-chicken", "item": "whole chicken", "set": {"item": "chicken thighs", "qty": null, "note": "amount not given"}},
+            {"step": "marinate-chicken", "replace": ["Put the chicken halves in", "Put the chicken thighs in"]},
+            {"step": "roast-chicken", "replace": ["lay the halves on", "lay the thighs on"]},
+            {"step": "roast-chicken", "replace": ["about 30 to 45 minutes", "about 25 minutes"]},
+            {"step": "roast-chicken", "minutes": {"wait": 25}}
+          ]
+        },
+        {
+          "says": "One reader made it with parts: 2 bone-in breasts, 2 whole legs, and 2 extra thighs for leftovers.",
+          "tried": [18],
+          "change": [
+            {"step": "marinate-chicken", "item": "whole chicken", "set": {"item": "chicken breasts", "qty": "2", "note": "bone-in"}},
+            {"step": "marinate-chicken", "add": {"qty": "2", "item": "chicken legs", "note": "whole"}},
+            {"step": "marinate-chicken", "add": {"qty": "2", "item": "chicken thighs", "note": "for leftovers"}},
+            {"step": "marinate-chicken", "replace": ["Put the chicken halves in", "Put the chicken parts in"]},
+            {"step": "roast-chicken", "replace": ["lay the halves on", "lay the parts on"]}
+          ]
+        },
+        {
+          "says": "One reader used boneless, skinless breasts, pounded to an even thickness, and baked them uncovered at 375°F for 45 minutes. They were flavorful and succulent, and the hit of a party.",
+          "tried": [25],
+          "change": [
+            {"step": "marinate-chicken", "item": "whole chicken", "set": {"item": "chicken breasts", "qty": null, "note": "boneless and skinless, pounded to an even thickness, amount not given"}},
+            {"step": "marinate-chicken", "replace": ["Put the chicken halves in", "Put the chicken breasts in"]},
+            {"step": "roast-chicken", "replace": ["Heat the oven to 500°F.", "Heat the oven to 375°F."]},
+            {"step": "roast-chicken", "replace": ["lay the halves on", "lay the breasts on"]},
+            {"step": "roast-chicken", "replace": ["Roast until cooked through, about 30 to 45 minutes.", "Bake, uncovered, until cooked through, about 45 minutes."]},
+            {"step": "roast-chicken", "minutes": {"wait": 45}}
+          ]
+        },
+        {
+          "says": "One reader marinated chunks of boneless, skinless breast for a full day and grilled them on skewers. They were succulent. Whole boneless breasts, marinated for less time, were also fantastic.",
+          "tried": [23]
+        },
+        {"says": "One reader thinks this ought to work really well on a rotisserie.", "said": [17]},
+        {
+          "says": "One reader prefers Greek yogurt, which makes the marinade super thick and tangy.",
+          "tried": [23],
+          "change": [
+            {"step": "blend-marinade", "item": "buttermilk", "remove": true},
+            {"step": "blend-marinade", "add": {"qty": "1 1/2 cups", "item": "Greek yogurt"}}
+          ]
+        },
+        {
+          "says": "The dressing is quite thin, one reader says, especially if you use all buttermilk. For a less runny one, they say to replace some of the buttermilk with a dollop of mayonnaise.",
+          "said": [28]
+        },
+        {"says": "One reader buys the best buttermilk they can, and it seems to make a difference.", "tried": [20]},
+        {
+          "says": "One reader has no blender and made the sauce in a food processor, and it came out fine. It tasted a bit sour at first, but mellowed nicely in the fridge.",
+          "tried": [27],
+          "change": [{"step": "blend-marinade", "replace": ["In a blender, purée", "In a food processor, purée"]}]
+        },
+        {
+          "says": "Use a good blender, one reader says, or some basil leaves will not be fully processed. They are sure that this contributed to the scorching on their pan.",
+          "tried": [29]
+        },
+        {
+          "says": "One reader uses whatever greens they have on hand. Parsley tasted great.",
+          "tried": [34]
+        },
+        {
+          "says": "To halve the chicken, one reader takes out the backbone and cuts through the breast bone, which leaves one half with the whole breast bone and the other with none. They say that does not affect how long either half takes, and that you will not have a problem if you get good poultry shears. Be careful of little rib pieces that might break off, and save the wing tips and backbone for stock.",
+          "tried": [2, 3]
+        },
+        {
+          "says": "Two readers suggest boiling the used marinade before eating it. One would let it thicken into a dipping sauce, because throwing it out seems a waste. Others answer that the sauce is the part you reserve, not the part that has touched the chicken, and one says you should never eat marinade that has had raw chicken in it.",
+          "said": [5, 16, 13, 14, 15]
+        },
+        {
+          "says": "The chicken is even better the next day in a sandwich, one reader says. They put the dressing on both sides of squishy white bread, which sops it up best, with sliced white meat in between.",
+          "tried": [22]
+        },
+        {"says": "One reader doubled the dressing, to have it on salads over the following days.", "tried": [28]},
+        {"says": "One reader plans to use the leftover dressing on salad and roasted potatoes.", "said": [33]}
+      ]
+    }
+  ],
+  "readersSkipped": [1, 4, 7, 8, 9, 10, 11, 12, 19, 32]
+}

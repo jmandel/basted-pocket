@@ -3,7 +3,7 @@
   "sourceHash": "310c99bf225b",
   "corrections": [
     "The total time of 60 minutes leaves out at least 2 hours of cooling and 8 hours of chilling.",
-    "The page gives the recipe twice, once in shorthand for experienced bakers and once in full. This is the full one. It has the same amounts and times.",
+    "The page gives the recipe twice, once in shorthand for experienced bakers and once in full. This is the full one. The amounts and times agree, except that the shorthand starts the flour with 1/4 cup of cream and the full recipe with about a quarter of it, which is a little more.",
     "The recipe says to bang the pan and pop the bubbles 3 to 5 times, and the text above it says 2 or 3 times.",
     "The page gives the eggs as 220 g and as 200 ml, and says that this is because eggs are slightly lighter than water. That would make 220 g more than 200 ml, not less, so the reason is left out. Both amounts are kept.",
     "The numbered notes were not in the saved copy. They come from the page as read on 2026-12-30."
@@ -66,7 +66,7 @@
           "id": "beat-cream-cheese",
           "title": "Beat the cream cheese and sugar",
           "instruction": "Beat the cream cheese in a large bowl on medium speed for 2 minutes, scraping down the sides as needed, until smooth and free of lumps. Add the sugar and beat on low speed for 10 seconds, just until incorporated.",
-          "minutes": {"active": 3},
+          "minutes": {"active": 2},
           "ingredients": [
             {"qty": "750 g", "also": ["1.5 pounds", "3 (8-ounce) blocks"], "item": "cream cheese", "note": "at room temperature"},
             {"or": [
@@ -204,8 +204,10 @@
             {"step": "cool-cake", "replace": ["on the counter for at least 2 hours.", "on the counter for 1 1/2 hours."]},
             {"step": "cool-cake", "minutes": {"wait": 90}},
             {"step": "chill-cake", "removeStep": true},
-            {"step": "serve", "ingredient": "chilled cheesecake", "remove": true},
-            {"step": "serve", "add": {"from": "cooled cheesecake"}}
+            {"step": "serve", "item": "chilled cheesecake", "remove": true},
+            {"step": "serve", "add": {"from": "cooled cheesecake"}},
+            {"step": "serve", "replace": [" Let the cake come to room temperature for 30 minutes if you have time, though it is also great chilled.", ""]},
+            {"step": "serve", "replace": [" After a night in the refrigerator it is easy to handle.", ""]}
           ]
         },
         {
@@ -219,7 +221,9 @@
             {"step": "whisk-cream", "item": "all-purpose flour", "set": {"item": "cornstarch", "qty": "22 g"}},
             {"step": "whisk-cream", "replace": ["Whisk the flour, cream and vanilla", "Whisk the cornstarch, cream and vanilla"]},
             {"step": "whisk-cream", "replace": ["all the flour in a medium bowl", "all the cornstarch in a medium bowl"]},
-            {"step": "whisk-cream", "replace": ["Once the flour is incorporated", "Once the cornstarch is incorporated"]}
+            {"step": "whisk-cream", "replace": ["Once the flour is incorporated", "Once the cornstarch is incorporated"]},
+            {"step": "whisk-cream", "replace": ["whisk in the flour without lumps", "whisk in the cornstarch without lumps"]},
+            {"step": "whisk-cream", "replace": ["The flour stabilizes the filling, so it stays aerated and fluffy once baked. This is the least that works, because too much makes the filling drier.", ""]}
           ]
         },
         {
@@ -228,13 +232,14 @@
           "change": [{"step": "whisk-cream", "item": "all-purpose flour", "set": {"item": "gluten-free flour"}}]
         },
         {
-          "says": "One reader made a chocolate version, with half flour and half Dutch cocoa, and called it lovely. They planned to serve it with fresh berries and whipped cream.",
+          "says": "One reader made a chocolate version, with “1/2 flour and 1/2 Dutch cocoa”, which we read as cocoa in place of half the flour. They called it lovely. They planned to serve it with fresh berries and whipped cream.",
           "tried": ["live.43"],
           "change": [
             {"step": "whisk-cream", "item": "all-purpose flour", "set": {"qty": "2 tablespoons"}},
             {"step": "whisk-cream", "add": {"qty": "2 tablespoons", "item": "Dutch-process cocoa powder"}},
             {"step": "whisk-cream", "replace": ["all the flour in a medium bowl", "all the flour and cocoa in a medium bowl"]},
-            {"step": "whisk-cream", "replace": ["Once the flour is incorporated", "Once the flour and cocoa are incorporated"]}
+            {"step": "whisk-cream", "replace": ["Once the flour is incorporated", "Once the flour and cocoa are incorporated"]},
+            {"step": "whisk-cream", "replace": ["Whisk the flour, cream and vanilla", "Whisk the flour, cocoa, cream and vanilla"]}
           ]
         },
         {

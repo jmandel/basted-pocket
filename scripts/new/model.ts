@@ -17,6 +17,8 @@ export interface Bought {
   optional?: boolean;
   /** The source does not say which form it means, and nothing in the recipe settles it. The page says so. */
   unclear?: boolean;
+  /** Another saved link that says how to make it, by its id. */
+  recipe?: string;
 }
 /** Either/or. Every option is complete and none is the main one; a list is a set used together. */
 export interface Choice {

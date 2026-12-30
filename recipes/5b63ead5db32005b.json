@@ -1,0 +1,276 @@
+{
+  "id": "5b63ead5db32005b",
+  "sourceHash": "8847df98f909",
+  "recipes": [
+    {
+      "name": "Baked Cod With Crunchy Miso-Butter Bread Crumbs",
+      "yield": "Serves 4",
+      "totalMinutes": 30,
+      "equipment": [
+        {"item": "medium saucepan with a lid"},
+        {"item": "large rimmed baking sheet", "qty": "1", "grows": true, "note": "lined with parchment or foil"},
+        {"item": "thermometer"},
+        {"item": "large nonstick skillet"}
+      ],
+      "steps": [
+        {
+          "id": "cook-rice",
+          "part": "Rice",
+          "title": "Heat the oven and cook the rice for 30 minutes",
+          "instruction": "Heat the oven to 375°F. In a medium saucepan, combine the rice and water and bring to a boil. Cover and simmer gently over low heat until all of the liquid is absorbed, about 20 minutes. Turn off the heat and let the rice stand, still covered, for 10 minutes. Fluff with a fork.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "1 1/2 cups", "item": "short-grain brown rice"},
+            {"qty": "2 1/4 cups", "item": "water"}
+          ],
+          "makes": "cooked brown rice",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5"]
+        },
+        {
+          "id": "make-topping",
+          "during": "cook-rice",
+          "part": "Cod",
+          "title": "Mix the miso-butter bread crumbs",
+          "instruction": "In a small bowl, use a spoon to mash together the butter, ginger, garlic, miso and oil. Mix well, then fold in the panko.",
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "unsalted butter", "note": "at room temperature"},
+            {"qty": "2 teaspoons", "item": "fresh ginger", "note": "peeled and grated"},
+            {"qty": "1/4 teaspoon", "item": "garlic", "note": "grated"},
+            {"qty": "3 teaspoons", "item": "white miso", "note": "also called sweet or shiro miso"},
+            {"qty": "1 tablespoon", "item": "canola oil"},
+            {"qty": "1/2 cup", "item": "panko"}
+          ],
+          "makes": "miso-butter bread crumbs",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "top-cod",
+          "during": "cook-rice",
+          "part": "Cod",
+          "title": "Top the cod with miso and crumbs",
+          "instruction": "Arrange the cod on a large rimmed baking sheet lined with parchment or foil. Rub it with the oil and season lightly with salt and pepper. Using the back of a spoon or a butter knife, spread {=1 teaspoon} of miso over each fillet. Divide the miso-butter bread crumbs equally among the fillets, sprinkling them in an even layer on top. Press gently, but do not pack them down.",
+          "ingredients": [
+            {"qty": "4 (6-ounce) fillets", "item": "cod", "note": "skinless"},
+            {"qty": "1 tablespoon", "item": "canola oil"},
+            {"item": "kosher salt", "note": "a light seasoning"},
+            {"item": "black pepper", "note": "a light seasoning"},
+            {"qty": "4 teaspoons", "item": "white miso"},
+            {"from": "miso-butter bread crumbs"}
+          ],
+          "makes": "topped cod",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "roast-cod",
+          "during": "cook-rice",
+          "part": "Cod",
+          "title": "Roast the cod",
+          "instruction": "Roast until the top is golden and the fish is cooked through to an internal temperature of 145°F, about 12 to 14 minutes.",
+          "minutes": {"wait": 12},
+          "ingredients": [{"from": "topped cod"}],
+          "makes": "baked cod",
+          "source": ["3.5"]
+        },
+        {
+          "id": "char-broccoli",
+          "part": "Broccoli",
+          "title": "Char the broccoli and serve",
+          "instruction": "In a large nonstick skillet, heat the oil. Add the broccoli, season with salt and pepper, and cook over medium-high heat, stirring, until crisp-tender and charred, about 5 minutes. Stir in the lemon juice. Serve the cod with the charred broccoli and brown rice.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "canola oil"},
+            {"qty": "1 pound", "item": "broccoli", "note": "tough stem removed, cut into thin 2-inch florets"},
+            {"item": "kosher salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"},
+            {"qty": "1 tablespoon", "item": "lemon juice"},
+            {"from": "baked cod"},
+            {"from": "cooked brown rice"}
+          ],
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "White miso",
+          "text": "Shiro miso, or white miso, is a fermented mash of soybeans and rice with an incredibly rich, sweet flavor that packs a punch. It goes particularly well with ginger and garlic. As it bakes, the miso crust caramelizes and gives the mild cod an addictive flavor.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The brown rice took much longer than the recipe says: 45 minutes for one reader, and at least twice as long for another.",
+          "tried": [12, 28],
+          "change": [
+            {"step": "cook-rice", "replace": ["about 20 minutes", "about 45 minutes"]},
+            {"step": "cook-rice", "replace": ["cook the rice for 30 minutes", "cook the rice for 55 minutes"]},
+            {"step": "cook-rice", "minutes": {"wait": 55}}
+          ]
+        },
+        {"says": "Two readers found the dish too salty, one of them way too salty. The other thinks that using miso in the topping and spreading it on the fish as well is overkill, and will cut back on it considerably next time.", "tried": [5, 21]},
+        {
+          "says": "Two readers left out the layer of miso spread on the fish. One did not find the dish too salty at all, and called it “so good”. The other thought it was good, but would use that miso next time.",
+          "tried": [15, 23],
+          "change": [
+            {"step": "top-cod", "item": "white miso", "remove": true},
+            {"step": "top-cod", "replace": ["Top the cod with miso and crumbs", "Top the cod with the crumbs"]},
+            {"step": "top-cod", "replace": [" Using the back of a spoon or a butter knife, spread {=1 teaspoon} of miso over each fillet.", ""]}
+          ]
+        },
+        {
+          "says": "On a second attempt, one reader used 2 teaspoons of miso in the crumbs and none on the fillets, and added 1 teaspoon of brown sugar for a bit of sweetness. It was much better.",
+          "tried": [17],
+          "change": [
+            {"step": "make-topping", "item": "white miso", "set": {"qty": "2 teaspoons"}},
+            {"step": "make-topping", "add": {"qty": "1 teaspoon", "item": "brown sugar"}},
+            {"step": "make-topping", "replace": ["garlic, miso and oil", "garlic, miso, brown sugar and oil"]},
+            {"step": "top-cod", "item": "white miso", "remove": true},
+            {"step": "top-cod", "replace": ["Top the cod with miso and crumbs", "Top the cod with the crumbs"]},
+            {"step": "top-cod", "replace": [" Using the back of a spoon or a butter knife, spread {=1 teaspoon} of miso over each fillet.", ""]}
+          ]
+        },
+        {"says": "One reader, who used salmon, spread less miso on the fish under the crumbs, because too much miso gets cloying. They also used plenty of salt and pepper, since Trader Joe’s miso is not very salty.", "tried": [13]},
+        {
+          "says": "One reader thought the dish was OK overall, and would halve the miso and double the ginger.",
+          "said": [14],
+          "change": [
+            {"step": "make-topping", "item": "white miso", "set": {"qty": "1 1/2 teaspoons"}},
+            {"step": "make-topping", "item": "fresh ginger", "set": {"qty": "4 teaspoons"}},
+            {"step": "top-cod", "item": "white miso", "set": {"qty": "2 teaspoons"}},
+            {"step": "top-cod", "replace": ["{=1 teaspoon} of miso", "{=1/2 teaspoon} of miso"]}
+          ]
+        },
+        {
+          "says": "How salty white miso is depends on the maker, one reader says, so check labels for a low-sodium one, or use less. Another says that shiro miso is less salty and sweeter than red or barley miso, though not everything labeled “white miso” in the US is shiro.",
+          "said": [22, 24]
+        },
+        {"says": "Two readers used more ginger and garlic. One, who recommends it, felt the dish needed a little more oomph, and the other thought it brought some additional flavor.", "tried": [3, 4]},
+        {"says": "One reader found the dish bland, even with more garlic and ginger and the full amount of miso. They also used salted coconut rice in place of the plain rice, and added some of the miso crumbs to the broccoli.", "tried": [6]},
+        {
+          "says": "One reader baked the cod at 400°F for about 10 minutes, and called the dish excellent, with a very crunchy topping.",
+          "tried": [1],
+          "change": [
+            {"step": "cook-rice", "replace": ["Heat the oven to 375°F.", "Heat the oven to 400°F."]},
+            {"step": "roast-cod", "replace": ["about 12 to 14 minutes", "about 10 minutes"]},
+            {"step": "roast-cod", "minutes": {"wait": 10}}
+          ]
+        },
+        {
+          "says": "Fish took longer for several readers. Pieces of cod of different thicknesses all worked out perfectly at 16 minutes for one, and a thick piece of hake needed a couple of extra minutes. A 3/4-pound cod loin was not done after 14 minutes, so that reader raised the oven to 450°F for about 5 minutes more.",
+          "tried": [3, 8, 25]
+        },
+        {
+          "says": "One reader found the internal temperature spot on for telling when the fish is done, and much more accurate than the time. With the thick layer on top, they say, you really do not want to test it for flaking with a fork. Another used a meat thermometer too, and took the fish to 145 to 149°F.",
+          "tried": [11, 3]
+        },
+        {
+          "says": "The topping was crunchy for several readers, one of whom called it very crunchy and another a delicate crunch. One found their crumbs not all that crunchy, though they loved the flavors.",
+          "tried": [1, 10, 15],
+          "against": [7]
+        },
+        {
+          "says": "For a little extra crunch, one reader recommends sprinkling a little more panko on top of the miso-butter mixture.",
+          "tried": [3],
+          "change": [
+            {"step": "top-cod", "add": {"item": "panko", "note": "a little more, for the top"}},
+            {"step": "top-cod", "replace": ["but do not pack them down.", "but do not pack them down. Sprinkle a little more panko on top."]}
+          ]
+        },
+        {
+          "says": "One reader broiled the top of the fish for about 60 seconds once it was cooked.",
+          "tried": [3],
+          "change": [{"step": "roast-cod", "replace": ["about 12 to 14 minutes.", "about 12 to 14 minutes. Then broil the top for about 60 seconds."]}]
+        },
+        {
+          "says": "One reader mixed all of the miso with the garlic, ginger, butter and a few chile flakes, and coated the fish with oil, salt, pepper and that mixture. They then coated the fillets in the panko just before baking. The fish was very flavorful and the crust crispy.",
+          "tried": [18],
+          "change": [
+            {"step": "make-topping", "item": "white miso", "set": {"qty": "7 teaspoons"}},
+            {"step": "make-topping", "add": {"item": "chile flakes", "note": "a few"}},
+            {"step": "make-topping", "item": "panko", "remove": true},
+            {"step": "make-topping", "replace": ["Mix the miso-butter bread crumbs", "Mix the miso butter"]},
+            {"step": "make-topping", "replace": ["garlic, miso and oil. Mix well, then fold in the panko.", "garlic, miso, chile flakes and oil. Mix well."]},
+            {"step": "make-topping", "makes": "miso butter"},
+            {"step": "top-cod", "item": "white miso", "remove": true},
+            {"step": "top-cod", "item": "miso-butter bread crumbs", "remove": true},
+            {"step": "top-cod", "add": {"from": "miso butter"}},
+            {"step": "top-cod", "add": {"qty": "1/2 cup", "item": "panko"}},
+            {"step": "top-cod", "replace": ["Top the cod with miso and crumbs", "Coat the cod with miso butter and panko"]},
+            {
+              "step": "top-cod",
+              "replace": [
+                "Using the back of a spoon or a butter knife, spread {=1 teaspoon} of miso over each fillet. Divide the miso-butter bread crumbs equally among the fillets, sprinkling them in an even layer on top. Press gently, but do not pack them down.",
+                "Coat the fillets with the miso butter. Just before baking, coat them in the panko."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader thinks the fish is just as good or better without the bread crumbs. They spread a paste of the miso, butter, ginger and garlic on top, marinate it for an hour or so if there is time, bake it uncovered at 350°F, then blast it under the broiler to crunch up the paste. Another agrees that skipping the crumbs would be good, but says you would need to marinate the fish to really flavor it.",
+          "tried": [20],
+          "said": [4],
+          "change": [
+            {"step": "cook-rice", "replace": ["Heat the oven to 375°F.", "Heat the oven to 350°F."]},
+            {"step": "make-topping", "item": "white miso", "set": {"qty": "7 teaspoons"}},
+            {"step": "make-topping", "item": "panko", "remove": true},
+            {"step": "make-topping", "replace": ["Mix the miso-butter bread crumbs", "Mix the miso paste"]},
+            {"step": "make-topping", "replace": ["Mix well, then fold in the panko.", "Mix well into a paste."]},
+            {"step": "make-topping", "makes": "miso-butter paste"},
+            {"step": "top-cod", "item": "white miso", "remove": true},
+            {"step": "top-cod", "item": "miso-butter bread crumbs", "remove": true},
+            {"step": "top-cod", "add": {"from": "miso-butter paste"}},
+            {"step": "top-cod", "replace": ["Top the cod with miso and crumbs", "Top the cod with the paste"]},
+            {
+              "step": "top-cod",
+              "replace": [
+                "Using the back of a spoon or a butter knife, spread {=1 teaspoon} of miso over each fillet. Divide the miso-butter bread crumbs equally among the fillets, sprinkling them in an even layer on top. Press gently, but do not pack them down.",
+                "Spread the paste on top of the fish with your hands or the back of a spoon. Leave it to marinate for an hour or so if you have time."
+              ]
+            },
+            {
+              "step": "roast-cod",
+              "replace": [
+                "Roast until the top is golden and the fish is cooked through to an internal temperature of 145°F, about 12 to 14 minutes.",
+                "Bake uncovered until the fish is cooked through to an internal temperature of 145°F, then put it under the broiler to crunch up the miso paste."
+              ]
+            },
+            {"step": "roast-cod", "minutes": null}
+          ]
+        },
+        {
+          "says": "Two readers made this with salmon, and both found it delicious. One put the topping on a big fillet.",
+          "tried": [9, 13],
+          "change": [
+            {"step": "top-cod", "item": "cod", "set": {"item": "salmon"}},
+            {"step": "top-cod", "replace": ["Top the cod", "Top the salmon"]},
+            {"step": "top-cod", "replace": ["Arrange the cod", "Arrange the salmon"]},
+            {"step": "roast-cod", "replace": ["Roast the cod", "Roast the salmon"]},
+            {"step": "char-broccoli", "replace": ["Serve the cod", "Serve the salmon"]}
+          ]
+        },
+        {
+          "says": "One reader used hake, an inexpensive fish whose texture and flavor they far prefer to cod. A thick piece needed a couple of extra minutes.",
+          "tried": [25],
+          "change": [
+            {"step": "top-cod", "item": "cod", "set": {"item": "hake"}},
+            {"step": "top-cod", "replace": ["Top the cod", "Top the hake"]},
+            {"step": "top-cod", "replace": ["Arrange the cod", "Arrange the hake"]},
+            {"step": "roast-cod", "replace": ["Roast the cod", "Roast the hake"]},
+            {"step": "roast-cod", "replace": ["about 12 to 14 minutes", "about 12 to 14 minutes, or a couple of minutes more for a thick piece"]},
+            {"step": "char-broccoli", "replace": ["Serve the cod", "Serve the hake"]}
+          ]
+        },
+        {
+          "says": "Two readers cooked the broccoli another way while the fish baked. One roasted it on another sheet pan alongside, and one steamed it for as long as the cod took.",
+          "tried": [1, 23]
+        },
+        {"says": "Do not waste the tough broccoli stem, one reader says. You can cut it into small pieces, microwave it for a short time, and add it with the florets.", "said": [27]},
+        {"says": "Keep fresh ginger in the freezer, one reader says. It is surprisingly easy to peel and grate that way, best with a Microplane, without the stringiness.", "said": [16]},
+        {
+          "says": "Readers served the fish with brown basmati rice, with egg noodles and an iceberg wedge salad, with green beans in oyster sauce and red pepper flakes, and with charred carrots with orange and balsamic.",
+          "tried": [1, 9, 18, 21]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [2, 19, 26, 29, 30]
+}

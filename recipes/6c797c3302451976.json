@@ -1,31 +1,24 @@
 {
   "id": "6c797c3302451976",
   "sourceHash": "2deaedab6df3",
+  "basis": "maangchi.com, read on 2026-12-30",
   "description": "Savory Korean pancakes of ground mung beans and rice, with kimchi, pork, vegetables and egg, served with a soy dipping sauce.",
-  "incomplete": "The saved copy has no amounts for the mung beans, sweet rice, kimchi, pork, soy sauce or vinegar. It says only that the soaked beans and rice come to about 2¾ cups.",
   "corrections": [
-    "The saved copy lost the ingredient lines for the mung beans, sweet rice, kimchi, pork, soy sauce and vinegar, which are named only in its directions. The original page has them.",
-    "The saved copy does not say how to prepare the kimchi and pork before they go into the batter.",
-    "The page’s introduction is cut off in the saved copy."
-  ],
-  "misfits": [
-    {
-      "source": "Reader note 31: Mix 2 tablespoons soy sauce and 1 tablespoon vinegar.",
-      "problem": "The author gives an amount that the recipe lost, but in a comment. The recipe cannot cite a comment, so the amount stays out of the list until someone ticks the finding.",
-      "did": "Gave it as a finding with a change."
-    }
+    "The saved copy lost the ingredient lines for the mung beans, sweet rice, kimchi, pork, soy sauce and vinegar, and most of the introduction. They were read again from the original page.",
+    "The time of 44 minutes comes from the saved recipe data. It cannot include soaking the beans and rice for 8 hours."
   ],
   "recipes": [
     {
       "name": "Mung Bean Pancakes (Bindaetteok)",
-      "yield": "6 pancakes",
+      "yield": "Makes 6 pancakes",
       "totalMinutes": 44,
       "equipment": [
         {"item": "food processor"},
         {"item": "skillet"}
       ],
       "before": [
-        {"title": "Start the night before", "text": "The mung beans and sweet rice need to soak overnight, for 8 hours.", "source": ["1.2"]}
+        {"title": "Start the night before", "text": "The mung beans and sweet rice need to soak overnight, for 8 hours.", "source": ["1.2"]},
+        {"title": "Finding fernbrake", "text": "Fernbrake (gosari) is traditionally foraged in the wild, but these days most Korean supermarkets have it. It can take some effort to find, but it adds an earthy dimension that makes this dish unique. If you can’t find it, skip it.", "source": ["live.6"]}
       ],
       "steps": [
         {
@@ -35,12 +28,12 @@
           "instruction": "Combine the mung beans and sweet rice in a large bowl, then rinse and drain them in cold water a couple of times. Cover with water and soak overnight (8 hours). Drain. You should have about {2 3/4 cups} of beans and rice.",
           "minutes": {"wait": 480},
           "ingredients": [
-            {"item": "mung beans", "note": "skinned; amount not saved"},
-            {"item": "sweet rice", "note": "amount not saved"},
+            {"qty": "1 cup", "item": "mung beans", "note": "dried, skinned"},
+            {"qty": "1/4 cup", "item": "sweet rice", "note": "glutinous rice, chapssal in Korean"},
             {"item": "water", "note": "for rinsing and soaking"}
           ],
           "makes": "soaked beans and rice",
-          "source": ["1.1", "1.2", "1.3", "1.4"]
+          "source": ["live.193", "live.7", "1.1", "1.2", "1.3", "1.4"]
         },
         {
           "id": "make-dipping-sauce",
@@ -48,11 +41,11 @@
           "title": "Make the dipping sauce",
           "instruction": "Combine the soy sauce and vinegar in a small bowl. Set aside.",
           "ingredients": [
-            {"item": "soy sauce", "note": "amount not saved"},
-            {"item": "vinegar", "note": "amount not saved"}
+            {"qty": "2 tablespoons", "item": "soy sauce"},
+            {"qty": "1 tablespoon", "item": "vinegar"}
           ],
           "makes": "dipping sauce",
-          "source": ["2.1", "2.2"]
+          "source": ["live.194", "2.1", "2.2"]
         },
         {
           "id": "grind-beans",
@@ -71,19 +64,19 @@
           "instruction": "Add the kimchi, green onions, garlic, fernbrake (gosari), mung bean sprouts, pork, egg, salt, pepper and sesame oil to the ground beans and rice. Mix well.",
           "ingredients": [
             {"from": "ground beans and rice"},
-            {"item": "kimchi", "note": "amount not saved"},
+            {"qty": "4 ounces", "also": "about 3/4 cup", "item": "kimchi", "note": "well-fermented napa cabbage, chopped"},
             {"qty": "4", "item": "green onions", "note": "chopped"},
             {"qty": "2 cloves", "item": "garlic", "note": "minced"},
             {"qty": "4 ounces", "also": "about 1 cup", "item": "fernbrake", "note": "gosari, fresh, or soaked and drained"},
             {"qty": "6 ounces", "also": "about 2 1/2 cups", "item": "mung bean sprouts", "note": "washed and drained"},
-            {"item": "pork", "unclear": true, "note": "amount not saved"},
+            {"qty": "4 ounces", "item": "ground pork"},
             {"qty": "1 large", "item": "egg"},
             {"qty": "2 teaspoons", "item": "kosher salt"},
             {"qty": "1/4 teaspoon", "item": "black pepper", "note": "ground"},
             {"qty": "2 teaspoons", "item": "toasted sesame oil"}
           ],
           "makes": "batter",
-          "source": ["2.5", "2.6"]
+          "source": ["live.8", "live.195", "2.5", "2.6"]
         },
         {
           "id": "fry-pancakes",
@@ -111,18 +104,20 @@
       ],
       "readers": [
         {
-          "says": "For the dipping sauce, Maangchi told a reader who asked to mix 2 tablespoons of soy sauce with 1 tablespoon of vinegar, and to sprinkle in sesame seeds if you want.",
+          "says": "Asked about the dipping sauce, Maangchi says to sprinkle it with sesame seeds if you want.",
           "said": [31, 30],
           "change": [
-            {"step": "make-dipping-sauce", "item": "soy sauce", "set": {"qty": "2 tablespoons", "note": null}},
-            {"step": "make-dipping-sauce", "item": "vinegar", "set": {"qty": "1 tablespoon", "note": null}},
             {"step": "make-dipping-sauce", "add": {"item": "sesame seeds", "note": "to sprinkle in, if you want", "optional": true}},
             {"step": "make-dipping-sauce", "replace": ["in a small bowl. Set aside.", "in a small bowl. Sprinkle with sesame seeds if you want. Set aside."]}
           ]
         },
         {
-          "says": "One reader, asking whether mung bean flour and glutinous rice flour could stand in for the beans and rice, gave the ratio as 1/4 cup of rice flour to 1 cup of mung bean flour, and asked if it stays the same. Nobody answered.",
-          "said": [13]
+          "says": "One reader made a sauce with soy sauce, vinegar, mirin, honey, sesame seeds and sesame oil, and called it delicious.",
+          "tried": ["live.103.1"]
+        },
+        {
+          "says": "One reader asked whether mung bean flour and glutinous rice flour could stand in for the beans and rice, and whether the ratio would still be 1/4 cup of rice flour to 1 cup of mung bean flour. Nobody answered.",
+          "said": [12, 13]
         },
         {
           "says": "One reader could not find skinned mung beans nearby and ordered them online, from Amazon.",
@@ -160,9 +155,9 @@
           ]
         },
         {
-          "says": "Fernbrake can be hard to find. One reader could not find it anywhere, and another asked the Asian grocery near home to order it. A reader in Singapore took it for a seaweed, but it comes from the mountains, Maangchi says.",
-          "tried": [10],
-          "said": [36, 47, 48]
+          "says": "Fernbrake can be hard to find. Several readers could not get it, and another asked the Asian grocery near home to order it. A reader in Singapore took it for a seaweed, but it is a fern that grows in the woods, another reader says, and Maangchi agrees that it comes from the mountains.",
+          "tried": [10, 43],
+          "said": [25, 47, 36, "live.169", 48]
         },
         {
           "says": "To make dried fernbrake tender quickly, Maangchi boils it with lots of water in a pressure cooker for 30 minutes. A reader who did that found it soft and tender.",
@@ -178,15 +173,19 @@
           "tried": [5, 9],
           "said": [14],
           "change": [
-            {"step": "mix-batter", "item": "pork", "remove": true},
+            {"step": "mix-batter", "item": "ground pork", "remove": true},
             {"step": "mix-batter", "replace": ["mung bean sprouts, pork, egg", "mung bean sprouts, egg"]}
           ]
+        },
+        {
+          "says": "One reader used Pulmuone’s vegan napa cabbage kimchi, and the pancakes were yummy.",
+          "tried": ["live.42"]
         },
         {
           "says": "One reader finds pork tough and rubbery where they live, and asked about minced chicken. Maangchi says it sounds good.",
           "said": [17, 16],
           "change": [
-            {"step": "mix-batter", "item": "pork", "set": {"item": "ground chicken", "unclear": null, "note": "amount not given"}},
+            {"step": "mix-batter", "item": "ground pork", "set": {"item": "ground chicken"}},
             {"step": "mix-batter", "replace": ["mung bean sprouts, pork, egg", "mung bean sprouts, chicken, egg"]}
           ]
         },
@@ -196,6 +195,14 @@
           "change": [
             {"step": "mix-batter", "item": "egg", "remove": true},
             {"step": "mix-batter", "replace": ["pork, egg, salt", "pork, salt"]}
+          ]
+        },
+        {
+          "says": "One reader made this with a flaxseed egg, and it worked well.",
+          "tried": ["live.50"],
+          "change": [
+            {"step": "mix-batter", "item": "egg", "set": {"qty": null, "item": "flaxseed", "note": "made into a flaxseed egg; amount not given"}},
+            {"step": "mix-batter", "replace": ["pork, egg, salt", "pork, flaxseed egg, salt"]}
           ]
         },
         {
@@ -221,15 +228,17 @@
         },
         {"says": "One reader got seven big pancakes, without any meat.", "tried": [9]},
         {
-          "says": "One reader put the leftovers in the freezer, and another plans to make extra to freeze. One asked about freezing the mixed batter for a week, but nobody answered.",
+          "says": "One reader put the leftovers in the freezer, and another plans to make extra to freeze. Asked about freezing the mixed batter for a week, Maangchi said that you can freeze the cooked pancakes.",
           "tried": [49],
-          "said": [20, 4]
+          "said": [20, 4, "live.210"]
         }
       ],
       "notes": [
-        {"title": "Big batches", "text": "Maangchi makes these pancakes in big batches. The saved copy cuts off before it says what she does with them.", "source": ["intro.3"]}
+        {"title": "Freezing", "text": "Maangchi makes these pancakes in big batches and keeps the leftovers in the freezer. She wraps them individually in plastic wrap, then puts them in a zipper-lock bag. For a quick meal, she thaws one or two and pan-fries them with a few drops of vegetable oil.", "source": ["live.2"]},
+        {"title": "What to serve with it", "text": "These are a hearty meal in themselves. They go really well with makgeolli, and both are pretty filling.", "source": ["intro.1", "live.4"]},
+        {"title": "Where it comes from", "text": "Maangchi learned this from a friend, whose parents-in-law were born in North Korea and taught her their local version. It is the same recipe as in her cookbook.", "source": ["live.5"]}
       ]
     }
   ],
-  "readersSkipped": [1, 2, 3, 6, 12, 19, 21, 27, 37, 38, 39, 42, 44, 45, 46, 51, 52]
+  "readersSkipped": [1, 2, 3, 6, 19, 21, 27, 37, 38, 39, 42, 44, 45, 46, 51, 52]
 }
