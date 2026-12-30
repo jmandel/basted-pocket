@@ -1,6 +1,6 @@
 # Briefs
 
-Everyone reads [README.md](README.md) and [STYLE.md](STYLE.md) in full first. Everyone edits only the recipe files named in their task, runs no git commands that change anything, leaves the guide, scripts and `config/foods.json` alone, and never fills a gap from memory or general cooking knowledge. If `check` is wrong about a file, leave the file true to its source and report it. Other agents are working on other files.
+Everyone reads [README.md](README.md) and [STYLE.md](STYLE.md) in full first. Everyone edits only the recipe files named in their task, runs no git commands that change anything, leaves the guide, scripts and `config/foods.json` alone, and never fills a gap from memory or general cooking knowledge. If `check` is wrong about a file, leave the file true to its source and report it. Other agents are working on other files. Keep any scratch files in `../.agent-scratch/rounds/<your first recipe id>/`, not `/tmp`, and delete them at the end.
 
 ## Writer
 

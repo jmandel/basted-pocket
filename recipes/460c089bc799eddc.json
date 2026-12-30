@@ -1,0 +1,92 @@
+{
+  "id": "460c089bc799eddc",
+  "sourceHash": "5b472062f410",
+  "corrections": ["The avocado salsa, the homemade tomato salsa and the red rice are separate recipes on the original site and were not saved here. The original page links to them."],
+  "misfits": [
+    {
+      "source": "2 cups (or more) water … adding more water by 1/4 cupfuls if necessary",
+      "problem": "An amount with an optional, open-ended extra has no field.",
+      "did": "Gave the amount as 2 cups, put \"plus more if needed\" in the note, and said the size of each addition in the step."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Crispy Pork with Avocado Salsa and Tomato Salsa",
+      "yield": "Makes 8 servings",
+      "equipment": [{"item": "deep 12-inch skillet with a lid", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "cut-pork",
+          "title": "Cut up the pork",
+          "instruction": "Cut the pieces of pork crosswise into thirds. Cut off any big chunks of fat and keep them, because they go into the skillet too. Leave the small pieces of fat attached to the meat.",
+          "ingredients": [{"qty": "4 pounds", "item": "pork ribs", "note": "boneless, country-style"}],
+          "makes": "cut pork and reserved fat",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "simmer-pork",
+          "title": "Simmer the pork for about 1 hour 45 minutes",
+          "instruction": "Combine the pork, reserved fat, water, orange juice, garlic, salt and orange zest in a deep 12-inch skillet. Bring to a boil. Reduce the heat, cover, and simmer until the pork is tender, about 1 hour 45 minutes. Stir occasionally, and if necessary add more water, {=1/4 cup} at a time, to keep the pork partly submerged.",
+          "minutes": {"wait": 105},
+          "ingredients": [
+            {"from": "cut pork and reserved fat"},
+            {"qty": "2 cups", "item": "water", "note": "plus more if needed"},
+            {"qty": "1 1/2 cups", "item": "orange juice", "note": "fresh"},
+            {"qty": "6 cloves", "item": "garlic", "note": "peeled"},
+            {"qty": "2 teaspoons", "item": "fine sea salt"},
+            {"qty": "1 teaspoon", "item": "orange zest", "note": "grated"}
+          ],
+          "makes": "simmered pork",
+          "source": ["1.3", "1.4", "1.5"]
+        },
+        {
+          "id": "brown-pork",
+          "title": "Boil off the liquid and brown the pork",
+          "instruction": "Uncover the skillet and boil until the liquid is reduced by half, about 10 minutes. Stir in the brandy. Keep boiling, stirring often, until the liquid evaporates and the meat browns in its own fat and begins to get crisp, about 15 minutes.",
+          "minutes": {"active": 25},
+          "ingredients": [{"from": "simmered pork"}, {"qty": "1/4 cup", "item": "brandy"}],
+          "makes": "browned pork",
+          "source": ["2.1", "2.2", "intro.2"]
+        },
+        {
+          "id": "shred-pork",
+          "title": "Tear the pork into strips",
+          "instruction": "Let the meat cool slightly. Discard any loose pieces of fat. Tear the meat into strips and return it to the skillet.",
+          "ingredients": [{"from": "browned pork"}],
+          "asides": [{"kind": "know", "text": "You can stop here up to 1 day ahead. Cover the pork and chill it."}],
+          "makes": "shredded pork",
+          "source": ["2.3", "2.4", "2.5", "2.6", "2.7"]
+        },
+        {
+          "id": "rewarm-pork",
+          "title": "Rewarm the pork",
+          "instruction": "Add the water to the skillet. Cover and rewarm the pork over medium-low heat, stirring, about 5 minutes. Season with more salt, if you like, and transfer to a bowl.",
+          "minutes": {"active": 5},
+          "ingredients": [{"from": "shredded pork"}, {"qty": "2 tablespoons", "item": "water"}, {"item": "fine sea salt", "note": "to taste"}],
+          "makes": "carnitas",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Serve the pork with the warm tortillas, avocado salsa and tomato salsa.",
+          "ingredients": [
+            {"from": "carnitas"},
+            {"item": "corn tortillas", "note": "warm, for serving"},
+            {"item": "avocado salsa", "note": "for serving"},
+            {"item": "salsa", "note": "fresh tomato, bought or homemade with tomato, onion and serrano chile, for serving"}
+          ],
+          "source": ["3.5", "intro.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Carnitas",
+          "text": "In Spanish this is Carnitas con Salsa de Aguacate y Salsa Mexicana. In Uruapan and other parts of Michoacán, carnitas are fried in pork lard in large copper cauldrons made in Santa Clara del Cobre. This version is adapted for the home cook: meaty pork ribs are boiled, then fried in their own fat until browned.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {"title": "What to serve with it", "text": "Accompany the carnitas with red rice and beans.", "source": ["intro.4"]}
+      ]
+    }
+  ]
+}

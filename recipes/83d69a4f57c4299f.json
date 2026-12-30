@@ -1,0 +1,122 @@
+{
+  "id": "83d69a4f57c4299f",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "independent.co.uk, read on 2026-12-30",
+  "description": "Fish paired with tahini is a real treat. This version combines the tahini with herbaceous za’atar and sour sumac, two much-treasured staples of the Ottolenghi Test Kitchen.",
+  "corrections": [
+    "The ingredient list breaks “1 1/2 tablespoons roughly chopped coriander leaves” into two lines. They are read here as one ingredient."
+  ],
+  "misfits": [
+    {
+      "source": "Preheat the oven to 220C fan",
+      "problem": "The guide says fan settings can be left out, but this source gives only the fan setting, so leaving it out would change the temperature.",
+      "did": "Said in the instruction that 220°C is for a fan oven."
+    },
+    {
+      "source": "60ml olive oil",
+      "problem": "The oil is used 1, 2 and 1 tablespoons at a time, so the listed total in ml has no row to sit in.",
+      "did": "Left the ml out. The three amounts add up to it."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Za’atar Salmon and Tahini",
+      "yield": "Serves 4",
+      "equipment": [{"item": "large ovenproof sauté pan", "qty": "1", "grows": true}],
+      "before": [
+        {
+          "title": "Tahini",
+          "text": "The authors strongly recommend a creamy, nutty tahini from one of the countries of the Levant.",
+          "source": ["12.1"]
+        },
+        {
+          "title": "Eat it fresh",
+          "text": "Plan to eat this shortly after cooking. Cooked tahini doesn’t sit or reheat very well.",
+          "source": ["12.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 220°C on the fan setting.",
+          "source": ["28.2"]
+        },
+        {
+          "id": "crust-salmon",
+          "title": "Season the salmon",
+          "instruction": "Pat the salmon dry and sprinkle it with salt and pepper. In a small bowl, combine the za’atar and sumac, then sprinkle the mixture all over the top of the salmon to create a crust.",
+          "ingredients": [
+            {"qty": "4", "also": "600 g", "item": "salmon fillets", "note": "skin on, pin bones removed"},
+            {"item": "salt", "note": "for sprinkling"},
+            {"item": "black pepper", "note": "for sprinkling"},
+            {"qty": "2 tablespoons", "item": "za’atar"},
+            {"qty": "2 teaspoons", "item": "sumac"}
+          ],
+          "makes": "crusted salmon",
+          "source": ["16.1", "17.1", "18.1", "26.1", "29.2", "29.3"]
+        },
+        {
+          "id": "wilt-spinach",
+          "title": "Wilt the spinach",
+          "instruction": "Place a large ovenproof sauté pan over medium-high heat and add the oil. Once it is hot, add the spinach, salt and pepper and cook until just wilted, 2 to 3 minutes.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "olive oil"},
+            {"qty": "250 g", "item": "baby spinach"},
+            {"qty": "1 pinch", "item": "salt"},
+            {"qty": "1 pinch", "item": "black pepper"}
+          ],
+          "makes": "wilted spinach",
+          "source": ["20.1", "30.2", "30.3"]
+        },
+        {
+          "id": "bake-salmon",
+          "title": "Bake the salmon on the spinach 5 minutes",
+          "instruction": "Lay the salmon on top of the spinach, skin side down, and drizzle the oil over the top of the fish. Bake for 5 minutes.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"from": "wilted spinach"}, {"from": "crusted salmon"}, {"qty": "2 tablespoons", "item": "olive oil"}],
+          "makes": "part-baked salmon",
+          "source": ["31.2", "31.3"]
+        },
+        {
+          "id": "make-tahini-sauce",
+          "during": "bake-salmon",
+          "title": "Make the tahini sauce",
+          "instruction": "In a small bowl, whisk everything together until smooth and quite runny.",
+          "ingredients": [
+            {"qty": "90 g", "item": "tahini"},
+            {"qty": "3 cloves", "item": "garlic", "note": "crushed"},
+            {"qty": "2 1/2 tablespoons", "item": "lemon juice"},
+            {"qty": "1 generous pinch", "item": "salt"},
+            {"qty": "100 ml", "item": "water"}
+          ],
+          "makes": "tahini sauce",
+          "source": ["21.1", "22.1", "32.2"]
+        },
+        {
+          "id": "bake-with-tahini",
+          "title": "Add the tahini and bake 5 minutes more",
+          "instruction": "Remove the pan from the oven and pour the tahini sauce all around the salmon, but not on the fish at all. Bake until the fish is cooked through and the tahini is bubbling, another 5 minutes.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"from": "part-baked salmon"}, {"from": "tahini sauce"}],
+          "makes": "baked salmon",
+          "source": ["33.2", "33.3"]
+        },
+        {
+          "id": "finish",
+          "title": "Finish and serve",
+          "instruction": "Spoon over the lemon juice and oil, and top with the cilantro and sumac. Eat it shortly after cooking.",
+          "ingredients": [
+            {"from": "baked salmon"},
+            {"qty": "1 tablespoon", "item": "lemon juice"},
+            {"qty": "1 tablespoon", "item": "olive oil"},
+            {"qty": "1 1/2 tablespoons", "item": "cilantro", "note": "leaves, roughly chopped"},
+            {"qty": "1/2 teaspoon", "item": "sumac", "note": "for sprinkling"}
+          ],
+          "source": ["12.2", "18.1", "19.1", "23.1", "24.1", "25.1", "33.4"]
+        }
+      ]
+    }
+  ]
+}

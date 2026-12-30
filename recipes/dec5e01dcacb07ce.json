@@ -1,0 +1,152 @@
+{
+  "id": "dec5e01dcacb07ce",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "maangchi.com, read on 2026-12-30",
+  "description": "Seaweed paper coated with glutinous rice paste, dried until hard, then fried for a few seconds until it puffs up. It is very crispy, airy and savory, and full of the fresh flavor of the sea.",
+  "misfits": [
+    {
+      "source": "You can air-dry the bugak or use an electric dehydrator, and you can grill or fry it. All options are below.",
+      "problem": "The drying is two full methods of equal standing, 7 to 8 hours or 1 to 2 days, but a step has one \"minutes\" and one main way of doing it.",
+      "did": "Wrote the dehydrator as the step, with its time in \"minutes\", put air-drying in an \"or\" aside, and named both times in the title."
+    },
+    {
+      "source": "Vegetable oil for frying",
+      "problem": "Someone who grills the seaweed needs no oil, but an ingredient cannot follow the choice in an \"or\" aside.",
+      "did": "Listed the oil in the frying step as the source does."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Gim-bugak (Fried Seaweed Paper Coated with Glutinous Rice Paste, 김부각)",
+      "equipment": [
+        {"item": "electric dehydrator, or baskets for drying in the air"},
+        {"item": "skillet"},
+        {"item": "tongs and a spatula", "note": "for holding the seaweed flat as it fries"},
+        {"item": "strainer"}
+      ],
+      "before": [
+        {
+          "title": "Plan ahead",
+          "text": "The ingredients are very simple, but this takes time, effort and care. The coated seaweed has to dry before you cook it: 7 to 8 hours in an electric dehydrator, or 1 to 2 days in the air. After that you can fry it or grill it.",
+          "source": ["22.1", "39.1", "39.2", "39.3", "49.1", "53.1"]
+        },
+        {
+          "title": "Good gim",
+          "text": "For good, pretty gim-bugak, choose good-quality gim. It should be thick, shiny and smooth, without many holes, and well dried.",
+          "source": ["27.1", "27.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "make-rice-paste",
+          "title": "Make the rice paste and let it cool",
+          "instruction": "Mix the rice flour, salt and water in a pan with a wooden spoon until smooth. Stir over medium heat with the wooden spoon until the mixture thickens and starts to bubble. Keep stirring until the paste becomes a little translucent. Remove from the heat and let it cool thoroughly.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"qty": "1 cup", "item": "glutinous rice flour"},
+            {"qty": "1 teaspoon", "item": "kosher salt"},
+            {"qty": "2 1/2 cups", "item": "water"}
+          ],
+          "makes": "rice paste",
+          "source": ["32.1", "33.1", "34.1", "41.1", "42.1", "42.2", "43.1"]
+        },
+        {
+          "id": "coat-gim",
+          "title": "Coat and fold the gim",
+          "instruction": "Place a sheet of gim on your cutting board with the shiny side down. Cover one half of it evenly with rice paste, using a brush or your hand. Fold the sheet in half and spread some rice paste evenly on top. Place it in a basket or your electric dehydrator. When all the gim is coated, garnish it with the sesame seeds, and the silgochu if you’re using it.",
+          "ingredients": [
+            {"qty": "14 sheets", "item": "gim", "note": "seaweed paper"},
+            {"from": "rice paste"},
+            {"qty": "3 tablespoons", "item": "toasted sesame seeds"},
+            {"qty": "2 tablespoons", "item": "silgochu", "note": "dried shredded red pepper, cut into small pieces", "optional": true}
+          ],
+          "asides": [
+            {"kind": "repeat", "text": "Coat and fold the rest of the gim, one sheet at a time, adding more baskets as you need them."}
+          ],
+          "makes": "coated gim",
+          "source": ["31.1", "35.1", "36.1", "45.1", "45.2", "45.3", "45.4", "45.5", "46.1"]
+        },
+        {
+          "id": "dry-gim",
+          "title": "Dry the gim: 7 to 8 hours in a dehydrator, or 1 to 2 days in the air",
+          "instruction": "If you are using an electric dehydrator, close it and set it to drying for vegetables. Every 2 hours, turn off the machine, flip the bugak over, and flatten and shape them with your hands as needed. Then cover and turn the machine on again. Dry them until they’re very hard and breakable, 7 to 8 hours, depending on your machine and your local climate. Once they’re dry, keep them in the freezer until you’re ready to eat them.",
+          "minutes": {"wait": 420},
+          "ingredients": [{"from": "coated gim"}],
+          "asides": [
+            {
+              "kind": "or",
+              "text": "Dry them naturally. Spread the bugak out so they can air out, preferably in a sunny, breezy spot. Every 2 hours, flip them over, and flatten and shape them with your hands as needed. Dry them until they’re very hard and breakable, 1 to 2 days, depending on the weather and your local climate."
+            }
+          ],
+          "makes": "dried bugak",
+          "source": ["48.1", "48.2", "49.1", "50.1", "51.1", "51.2", "52.1", "53.1", "54.1", "55.1", "56.1", "58.1"]
+        },
+        {
+          "id": "fry-bugak",
+          "title": "Fry the bugak",
+          "instruction": "The dried bugak has to be cooked before you eat it. Heat some oil in a skillet to 330°F. To test it, dip the tip of one piece in the hot oil; if it bubbles, the oil is at the right temperature. Pick up a piece with your tongs and place it in the hot oil, garnished side down. It will expand rapidly. Fry it for 5 seconds, holding it down with the tongs on one side and pressing it with a spatula on the other, so that it fries flat and doesn’t curl up. Flip it over and fry for another 5 seconds, still holding it flat with the tongs and spatula. Keep flipping it every 5 seconds and holding it flat until it’s fried and crispy, 20 to 25 seconds. Put it in a strainer set over a bowl.",
+          "minutes": {"active": 1, "per": "piece"},
+          "ingredients": [{"from": "dried bugak"}, {"item": "vegetable oil", "note": "for frying"}],
+          "asides": [
+            {"kind": "repeat", "text": "Fry as many pieces as you want to serve, one at a time."},
+            {
+              "kind": "or",
+              "text": "Grill the bugak gently over any heat source until nicely cooked and a little scorched. The author says you can do this if you want, but bugak is really meant to be fried."
+            }
+          ],
+          "makes": "fried bugak",
+          "source": ["28.1", "37.1", "58.2", "58.3", "59.1", "60.1", "61.1", "62.1", "62.2", "63.1", "63.2", "63.3", "64.1", "65.1", "66.1"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Serve immediately, as a side dish, as a snack, or with beer.",
+          "ingredients": [{"from": "fried bugak"}],
+          "source": ["68.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Storing",
+          "text": "Dried, uncooked bugak keeps in the freezer until you’re ready to cook it. Once fried, it is good for a few hours. To keep it longer than that, put it in a ziplock bag in the freezer.",
+          "source": ["48.2", "58.1", "68.2"]
+        },
+        {
+          "title": "What to expect",
+          "text": "Coated, dried and fried, the seaweed expands like a blooming white flower. When you bite into it, it breaks softly and gently, but with a loud noise.",
+          "source": ["21.1", "21.2", "21.3", "21.4", "21.5"]
+        },
+        {
+          "title": "Bugak",
+          "text": "Bugak is a type of Korean dish, developed by the author’s ancestors to preserve fresh ingredients well past their peak season. The key is covering them in glutinous rice paste and then drying them out. That way they could be stored for a long time in a cool place, then brought out and fried in the winter, when food was scarce, so everyone could enjoy them again.",
+          "source": ["23.1", "23.2", "23.3", "23.4", "23.5"]
+        },
+        {
+          "title": "Other kinds",
+          "text": "Many vegetables and seaweeds can be made into bugak. Gim, green chiles (gochu-bugak) and perilla leaves (kkaennip-bugak) are very common. The author’s favorite is gim-bugak. The gochu-bugak a friend once gave her was painfully spicy.",
+          "source": ["24.1", "24.2", "24.3", "25.1", "26.1", "26.2", "26.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Purple water leaked from one reader’s seaweed as it dried in the sun. Maangchi, the author, thinks their rice paste must have been too thin, because it should be a thick paste. The seaweed is sometimes purple to begin with, so it is probably just the natural color leaking out. Don’t worry about it; as long as it’s all dry, it will be good.",
+          "tried": [7],
+          "said": [8]
+        },
+        {
+          "says": "For a spicy version, called gochujang gim-bugak, Maangchi says to just add some gochujang (Korean hot pepper paste) to the rice paste, put it on the seaweed and dry it. She does not say how much. A reader had asked about the one their grandmother used to dry on the roof in the summer sun.",
+          "said": [10, 9],
+          "change": [
+            {"step": "make-rice-paste", "add": {"item": "gochujang", "note": "amount not given"}},
+            {"step": "make-rice-paste", "replace": ["let it cool thoroughly.", "let it cool thoroughly. Add some gochujang to the paste."]}
+          ]
+        },
+        {
+          "says": "One reader who can’t eat spicy food wonders about other flavors: shrimp powder, especially inside the fold, or a coat of soy sauce or something like oyster sauce when the seaweed is nearly dry. They had not tried it.",
+          "said": [4]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 2, 3, 5, 6]
+}

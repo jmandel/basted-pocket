@@ -111,7 +111,11 @@
         {
           "says": "Five readers add espresso powder or instant coffee to the cocoa mixture, though none says how much. One of them still found the loaf a bit bland. Another reader might try it next time.",
           "tried": [2, 17, 23, 26, 8],
-          "said": [12]
+          "said": [12],
+          "change": [
+            {"step": "make-chocolate-batter", "add": {"item": "espresso powder", "note": "amount not given"}},
+            {"step": "make-chocolate-batter", "replace": ["whisk the cocoa powder and warm water", "whisk the cocoa powder, espresso powder and warm water"]}
+          ]
         },
         {
           "says": "Greek yogurt works in place of the sour cream. Four readers used it, one of them full-fat, and were happy with the loaf. Two others recommend it.",
@@ -135,7 +139,7 @@
           ]
         },
         {
-          "says": "One reader short of yogurt used half Greek yogurt and half ricotta for the sour cream. The flour and sugar were short in that batch too, and it came out like a soft, very buttery bread pudding.",
+          "says": "One reader short of yogurt used half Greek yogurt and half ricotta for the sour cream. They had also halved the sugar on purpose and forgotten to double the flour in a double batch, and it came out like a soft, very buttery bread pudding.",
           "tried": [10]
         },
         {
@@ -202,7 +206,7 @@
           "tried": [3, 5]
         },
         {
-          "says": "It may need longer in the oven. One reader’s took more than an hour, and another’s slightly longer than the recipe says. Be sure to test it, the first one says.",
+          "says": "It may need longer in the oven. One reader, who seems to have made two loaves at once, needed more than an hour and says to be sure to test. Another’s took slightly longer than the recipe says.",
           "tried": [30, 9]
         },
         {

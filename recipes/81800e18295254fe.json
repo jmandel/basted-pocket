@@ -1,0 +1,260 @@
+{
+  "id": "81800e18295254fe",
+  "sourceHash": "b551f6f09eb1",
+  "misfits": [
+    {
+      "source": "very aromatic, about 20 seconds … just set but still runny, about 45 seconds … aromatic, about 15 seconds",
+      "problem": "\"minutes\" has no seconds.",
+      "did": "Left \"minutes\" off the egg step, and counted only the 2 minutes of the tomatoes."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Chinese Stir-Fried Tomatoes and Eggs",
+      "yield": "2 or 3 servings, with rice",
+      "totalMinutes": 20,
+      "equipment": [{"item": "wide nonstick skillet", "qty": "1"}],
+      "before": [
+        {
+          "title": "Tomatoes",
+          "text": "When tomatoes are out of season, canned tomatoes in juice work best.",
+          "source": ["intro.4"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "beat-eggs",
+          "title": "Beat the eggs",
+          "instruction": "In a mixing bowl, beat the eggs well with the salt, the sesame oil and the rice wine or sherry.",
+          "ingredients": [
+            {"qty": "6", "item": "eggs"},
+            {"qty": "1 teaspoon", "item": "kosher salt"},
+            {"qty": "1/2 teaspoon", "item": "sesame oil"},
+            {"or": [{"qty": "1 tablespoon", "item": "Shaoxing rice wine"}, {"qty": "1 tablespoon", "item": "dry sherry"}]}
+          ],
+          "makes": "beaten eggs",
+          "source": ["1.1"]
+        },
+        {
+          "id": "mix-ketchup-sauce",
+          "title": "Mix the cornstarch and ketchup",
+          "instruction": "In a small bowl, stir together the cornstarch and water until well combined. Stir in the sugar and ketchup.",
+          "ingredients": [
+            {"qty": "1 teaspoon", "item": "cornstarch"},
+            {"qty": "2 tablespoons", "item": "water"},
+            {"qty": "1 teaspoon", "item": "sugar"},
+            {"qty": "2 tablespoons", "item": "ketchup"}
+          ],
+          "makes": "cornstarch mixture",
+          "source": ["1.2"]
+        },
+        {
+          "id": "cut-tomatoes",
+          "title": "Get the tomatoes ready",
+          "instruction": "If you are using fresh tomatoes, core them and cut them into 1/2-inch-wide wedges. If you are using canned tomatoes, keep the juice, because it goes into the pan as well.",
+          "ingredients": [
+            {"or": [
+              {"qty": "1 pound", "item": "fresh tomatoes", "note": "beefsteak, in season"},
+              {"qty": "1 (14.5-ounce) can", "item": "canned diced tomatoes", "note": "in juice"}
+            ]}
+          ],
+          "makes": "tomatoes",
+          "source": ["2.1", "4.4"]
+        },
+        {
+          "id": "scramble-eggs",
+          "title": "Scramble the eggs until just set",
+          "instruction": "Heat the oil in a wide nonstick skillet over high heat. When it shimmers, add most of the scallions, saving some for the top. Cook, stirring, until very aromatic, about 20 seconds. Add the beaten eggs and cook, stirring well with a spatula or chopsticks, until just set but still runny, about 45 seconds. Pour the eggs back into the mixing bowl and wipe out the pan.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "vegetable oil"},
+            {"qty": "3", "item": "scallions", "note": "sliced"},
+            {"from": "beaten eggs"}
+          ],
+          "makes": ["scrambled eggs", "scallions for the top"],
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5"]
+        },
+        {
+          "id": "cook-tomatoes",
+          "title": "Cook the tomatoes",
+          "instruction": "Reheat the pan over high heat with the oil. When it is hot, add the ginger and cook until aromatic, about 15 seconds. Add the tomatoes and salt to taste. Cook fresh tomatoes, stirring occasionally, until the flesh has softened but still has some shape and the juices have begun to form a sauce, 2 to 3 minutes. Cook canned tomatoes with their juice for about 4 minutes, to reduce it until it is like a sauce.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "vegetable oil"},
+            {"qty": "1 teaspoon", "also": "about 1 (1/4-inch) piece", "item": "fresh ginger", "note": "minced"},
+            {"from": "tomatoes"},
+            {"item": "kosher salt", "note": "to taste"}
+          ],
+          "makes": "cooked tomatoes",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "thicken-sauce",
+          "title": "Thicken the sauce",
+          "instruction": "Reduce the heat to medium. Give the cornstarch mixture a stir in its bowl, then stir it into the tomatoes. Cook, stirring, until the sauce returns to a boil and thickens. Taste it and adjust with salt, sugar or more ketchup. You want a savory, tart-sweet sauce.",
+          "ingredients": [
+            {"from": "cooked tomatoes"},
+            {"from": "cornstarch mixture"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "sugar", "note": "to taste"},
+            {"item": "ketchup", "note": "to taste"}
+          ],
+          "makes": "tomato sauce",
+          "source": ["5.1", "5.2", "5.3", "5.4"]
+        },
+        {
+          "id": "combine",
+          "title": "Return the eggs to the pan and serve",
+          "instruction": "Stir the eggs in the bowl to cut up the curds a bit, then return them to the pan with the sauce. Cook, stirring, for a few seconds, to finish cooking the eggs and combine everything. Top with the scallions you saved, and serve with lots of steamed rice.",
+          "ingredients": [
+            {"from": "scrambled eggs"},
+            {"from": "tomato sauce"},
+            {"from": "scallions for the top"},
+            {"item": "rice", "note": "steamed, for serving"}
+          ],
+          "source": ["5.5", "5.6", "5.7", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader left out the ketchup, mixed a little sriracha into the cornstarch for sweetness and spice, and found the dish delicious.",
+          "tried": [25],
+          "change": [
+            {"step": "mix-ketchup-sauce", "item": "ketchup", "remove": true},
+            {"step": "mix-ketchup-sauce", "add": {"item": "sriracha", "note": "a little"}},
+            {"step": "mix-ketchup-sauce", "replace": ["Mix the cornstarch and ketchup", "Mix the cornstarch and sriracha"]},
+            {"step": "mix-ketchup-sauce", "replace": ["the sugar and ketchup", "the sugar and a little sriracha"]},
+            {"step": "thicken-sauce", "item": "ketchup", "remove": true},
+            {"step": "thicken-sauce", "replace": ["with salt, sugar or more ketchup", "with salt or sugar"]}
+          ]
+        },
+        {
+          "says": "Ketchup is a matter of taste. One reader says that without it, the dish would not be much like the one their Hong Kong-born mother made. Another, used to the Taiwanese style, which has no ketchup or cornstarch, likes it both ways.",
+          "said": [27],
+          "tried": [29]
+        },
+        {
+          "says": "One reader left out the sugar, because the ketchup already has some.",
+          "tried": [12],
+          "change": [
+            {"step": "mix-ketchup-sauce", "item": "sugar", "remove": true},
+            {"step": "mix-ketchup-sauce", "replace": ["Stir in the sugar and ketchup", "Stir in the ketchup"]}
+          ]
+        },
+        {
+          "says": "One reader uses a can of San Marzano tomatoes, and says you wouldn’t even need the sugar with them.",
+          "tried": [14],
+          "change": [
+            {"step": "cut-tomatoes", "item": "fresh tomatoes", "remove": true},
+            {"step": "cut-tomatoes", "add": {"qty": "1 can", "item": "San Marzano tomatoes"}},
+            {"step": "cut-tomatoes", "replace": ["If you are using fresh tomatoes, core them and cut them into 1/2-inch-wide wedges. If you are using canned tomatoes, keep the juice", "Open the can of tomatoes and keep the juice"]},
+            {"step": "mix-ketchup-sauce", "item": "sugar", "remove": true},
+            {"step": "mix-ketchup-sauce", "replace": ["Stir in the sugar and ketchup", "Stir in the ketchup"]}
+          ]
+        },
+        {
+          "says": "The same reader uses 8 eggs and increases everything else to match. They say the dish does not need accurate measuring.",
+          "tried": [14]
+        },
+        {
+          "says": "One reader found it too sweet and soupy. A good dose of green sriracha really improved it.",
+          "tried": [10]
+        },
+        {
+          "says": "One reader learned the dish from two students from Shanghai, who always skin the tomatoes, use oyster sauce in place of the wine, and have never had to thicken it with cornstarch. The reader prefers it with the oyster sauce.",
+          "tried": [7]
+        },
+        {
+          "says": "One reader added 1 tablespoon of oyster sauce to the cornstarch mixture, and found it delicious.",
+          "tried": [15],
+          "change": [
+            {"step": "mix-ketchup-sauce", "add": {"qty": "1 tablespoon", "item": "oyster sauce"}},
+            {"step": "mix-ketchup-sauce", "replace": ["the sugar and ketchup", "the sugar, ketchup and oyster sauce"]}
+          ]
+        },
+        {
+          "says": "One reader seasoned the tomatoes with a little soy sauce in place of the salt, for extra umami.",
+          "tried": [25],
+          "change": [
+            {"step": "cook-tomatoes", "item": "kosher salt", "remove": true},
+            {"step": "cook-tomatoes", "add": {"item": "soy sauce", "note": "to taste"}},
+            {"step": "cook-tomatoes", "replace": ["Add the tomatoes and salt to taste.", "Add the tomatoes and a little soy sauce to taste."]}
+          ]
+        },
+        {
+          "says": "One reader adds some MSG to the pan with the tomatoes.",
+          "tried": [13],
+          "change": [
+            {"step": "cook-tomatoes", "add": {"item": "MSG", "note": "to taste"}},
+            {"step": "cook-tomatoes", "replace": ["Add the tomatoes and salt to taste.", "Add the tomatoes, some MSG, and salt to taste."]}
+          ]
+        },
+        {
+          "says": "One reader adds garlic to the pan with the ginger. Their partner, whose parents made this dish often in China, loves this version.",
+          "tried": [3],
+          "change": [
+            {"step": "cook-tomatoes", "add": {"item": "garlic", "note": "to taste"}},
+            {"step": "cook-tomatoes", "replace": ["add the ginger and cook", "add the ginger and garlic and cook"]}
+          ]
+        },
+        {
+          "says": "One reader mostly doesn’t bother with the ginger.",
+          "tried": [11],
+          "change": [
+            {"step": "cook-tomatoes", "item": "fresh ginger", "remove": true},
+            {"step": "cook-tomatoes", "replace": ["When it is hot, add the ginger and cook until aromatic, about 15 seconds. Add the tomatoes", "When it is hot, add the tomatoes"]}
+          ]
+        },
+        {
+          "says": "One reader uses mirin as the wine.",
+          "tried": [11],
+          "change": [
+            {"step": "beat-eggs", "item": "Shaoxing rice wine", "remove": true},
+            {"step": "beat-eggs", "add": {"qty": "1 tablespoon", "item": "mirin"}},
+            {"step": "beat-eggs", "replace": ["the rice wine or sherry", "the mirin"]}
+          ]
+        },
+        {
+          "says": "One reader keeps ginger frozen in a zip-top bag, peels a bit of the tip when they need some, and grates it on a fine grater. Ginger grates much more easily when it is frozen.",
+          "tried": [16]
+        },
+        {
+          "says": "One reader used half the oil for frying, and the dish was still a new favorite.",
+          "tried": [16],
+          "change": [
+            {"step": "scramble-eggs", "item": "vegetable oil", "set": {"qty": "1 1/2 tablespoons"}},
+            {"step": "cook-tomatoes", "item": "vegetable oil", "set": {"qty": "1/2 tablespoon"}}
+          ]
+        },
+        {
+          "says": "Two readers add leftover rice at the end, to heat up with the eggs and sauce. One uses about 1 cup of day-old cold rice, which makes a nice, eggy fried rice, and tops it with scallions and a dash of hot sauce or soy sauce.",
+          "tried": [4, 8],
+          "change": [
+            {"step": "combine", "item": "rice", "set": {"qty": "about 1 cup", "note": "cooked, day-old, cold"}},
+            {"step": "combine", "replace": ["Cook, stirring, for a few seconds, to finish cooking the eggs and combine everything.", "Cook, stirring, for a few seconds, to finish cooking the eggs. Add the rice and stir until it is hot and everything is combined."]},
+            {"step": "combine", "replace": [", and serve with lots of steamed rice", " and a dash of hot sauce or soy sauce, if you like"]}
+          ]
+        },
+        {"says": "One reader tossed in a few fresh holy basil leaves.", "tried": [12]},
+        {"says": "One reader ate it with a thick piece of dense, grainy toast, and found it delicious.", "tried": [16]},
+        {"says": "One reader suggests adding curry powder, for its aroma and complex flavors.", "said": [18]},
+        {
+          "says": "For something even simpler, one reader describes their mother’s Shanghai version. Sauté thinly sliced tomatoes with a sprinkle of sugar and a squeeze of lemon, and beat the eggs with Shaoxing wine and a pinch of salt. Nothing else goes in, and it is fresh and light.",
+          "said": [22]
+        },
+        {
+          "says": "One reader’s Taiwanese family makes it with only eggs, tomatoes, garlic, salt, sugar and olive oil.",
+          "said": [23]
+        },
+        {
+          "says": "Readers know close relatives of this dish from many places. In Greece, eggs are scrambled with tomatoes, olive oil, oregano and sometimes cheese. In northern India, a tomato omelet has cilantro, onion and green chiles, and is served over stuffed flatbread. In southern India it has curry leaves and chiles. In France, the eggs are gently scrambled in tomatoes cooked slowly with shallots or garlic, and topped with fresh herbs. In the former Yugoslavia it was served over boiled potatoes.",
+          "said": [21, 20, 18, 29, 30]
+        },
+        {
+          "says": "Others remember family versions. A Slovenian mother’s had garlic and onions, with a green salad on the side. A cook in Bogotá softened salted onions in oil before adding the tomatoes and then the eggs. One Italian mother cooked tomatoes down, broke in the eggs, and stirred only the whites. Another recipe from Italy browns bits of Parmesan first, then adds the eggs and a few tablespoons of tomato sauce, and is good hot or cold.",
+          "said": [5, 28, 17, 24]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 2, 6, 9, 19, 26]
+}

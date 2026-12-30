@@ -1,0 +1,86 @@
+{
+  "id": "b61382700cadfa1a",
+  "sourceHash": "d41207afb10d",
+  "corrections": ["The saved recipe data says it serves 4. The page itself says 2 to 4 servings, which is used here."],
+  "misfits": [
+    {
+      "source": "until fragrant and lightly golden, about 30 seconds; until fish sauce is fully absorbed into the cabbage, about 30 seconds",
+      "problem": "\"minutes\" has no seconds.",
+      "did": "Counted each 30 seconds as 1 minute."
+    },
+    {
+      "source": "1/2 small head green cabbage, cored, leaves separated and cut into 2-inch pieces (yielding about 7 ounces; 200g total)",
+      "problem": "The weight is what is left after coring and cutting. \"also\" cannot say which.",
+      "did": "Put both weights in \"also\"."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Galam Plee Pad Nam Pla (Thai Stir-Fried Cabbage With Fish Sauce and Garlic)",
+      "yield": "Serves 2 to 4",
+      "totalMinutes": 10,
+      "equipment": [{"item": "wok, or large carbon steel or stainless steel skillet", "qty": "1"}],
+      "steps": [
+        {
+          "id": "chop-garlic",
+          "title": "Smash and roughly chop the garlic",
+          "instruction": "Smash the peeled garlic cloves on a cutting board with the back of a knife, then give them a coarse chop. The pieces are meant to be rough and of varying sizes. Do not mince the garlic finely, or it will burn more easily.",
+          "ingredients": [{"qty": "5 cloves", "also": "20 g", "item": "garlic", "note": "peeled, crushed and roughly chopped"}],
+          "makes": "chopped garlic",
+          "source": ["page.25.1", "page.25.2"]
+        },
+        {
+          "id": "fry-garlic",
+          "title": "Fry the garlic off the heat",
+          "instruction": "Heat the oil in the wok or skillet over high heat until it is just smoking. Move the wok off the heat and add the garlic. Keep the wok off the heat and stir constantly, so the garlic does not burn, until it is fragrant and lightly golden, about 30 seconds. This draws out the garlic’s aroma and flavors the oil that will coat the cabbage.",
+          "minutes": {"active": 1},
+          "ingredients": [{"qty": "1 tablespoon", "also": "15 ml", "item": "vegetable oil"}, {"from": "chopped garlic"}],
+          "makes": "garlic and its oil",
+          "source": ["1.1", "1.2", "page.8"]
+        },
+        {
+          "id": "stir-fry-cabbage",
+          "title": "Stir-fry the cabbage",
+          "instruction": "Return the wok to high heat and add the cabbage. Stir and toss rapidly, so the garlic does not burn and the cabbage is evenly coated in oil. The oil keeps the leaves separate, so they do not clump and turn soggy. Keep cooking, stirring frequently, and begin to carefully add a few drops of water around the sides of the wok, {=1/4 teaspoon} at a time. Let the water evaporate fully between each addition. Cook until the cabbage is crisp-tender, 1 to 2 minutes. The drops of water lightly steam the cabbage, so it softens without losing its refreshing crunch.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "garlic and its oil"},
+            {"qty": "1/2 small head", "also": ["about 7 ounces", "200 g"], "item": "green cabbage", "note": "cored, leaves separated and cut into 2-inch pieces"},
+            {"item": "water", "note": "a few drops at a time"}
+          ],
+          "makes": "stir-fried cabbage",
+          "source": ["2.1", "2.2", "page.9", "page.12.2", "page.12.3"]
+        },
+        {
+          "id": "add-fish-sauce",
+          "title": "Add the fish sauce and serve right away",
+          "instruction": "Add the fish sauce around the sides of the hot wok, to give the cabbage a salty, savory punch. Keep cooking, tossing and stirring constantly, until the fish sauce is fully absorbed into the cabbage, about 30 seconds. Season to taste with white pepper. Its subtle “cold heat” balances the sweet bitterness of the garlic and cabbage. Transfer to a serving plate and serve immediately, with the rice on the side.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "stir-fried cabbage"},
+            {"qty": "1 tablespoon", "also": "15 ml", "item": "fish sauce"},
+            {"item": "white pepper", "note": "ground, to taste"},
+            {"item": "jasmine rice", "note": "cooked, for serving"}
+          ],
+          "source": ["3.1", "3.2", "page.10", "page.12.4", "page.12.5"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "Stir-fried cabbage is best enjoyed immediately.", "source": ["page.27"]},
+        {"title": "What to serve with it", "text": "This fits easily into a Thai meal of several dishes, where it is the perfect foil to a rich curry. It can also stand on its own as a light lunch, with jasmine rice.", "source": ["page.11.1", "page.11.2"]}
+      ],
+      "readers": [
+        {
+          "says": "One reader used napa cabbage because it was what they had. They thought the recipe was great, but will use a regular head next time for more crunch.",
+          "tried": [4],
+          "change": [{"step": "stir-fry-cabbage", "item": "green cabbage", "set": {"item": "napa cabbage", "qty": "about 7 ounces", "also": "200 g"}}]
+        },
+        {"says": "One reader found that the measurements and times worked perfectly on an outdoor wok setup.", "tried": [4]},
+        {"says": "One reader used Red Boat 50 fish sauce, and it turned out great.", "tried": [5]},
+        {"says": "At home, one reader would add chopped fresh tomatoes and an egg.", "said": [1]},
+        {"says": "One reader has a Vietnamese neighbor who brought some over with cubes of unfried tofu in it, and craves it all the time.", "said": [3]}
+      ]
+    }
+  ],
+  "readersSkipped": [2]
+}

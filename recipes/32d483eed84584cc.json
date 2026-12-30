@@ -1,0 +1,314 @@
+{
+  "id": "32d483eed84584cc",
+  "sourceHash": "6a01b1aec517",
+  "recipes": [
+    {
+      "name": "Herbed Chicken and Spinach Meatballs",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "ice cream scoop", "note": "or a spoon"},
+        {"item": "baking sheet"},
+        {"item": "small skillet"},
+        {"item": "large, wide skillet", "qty": "1"}
+      ],
+      "before": [
+        {"title": "Make ahead", "text": "You can make the meatball mixture a day or two in advance.", "source": ["intro.4"]}
+      ],
+      "steps": [
+        {
+          "id": "blanch-spinach",
+          "title": "Blanch and chop the spinach",
+          "instruction": "Bring a pot of water to a boil. Plunge the spinach leaves into it a handful at a time. Leave them just long enough to wilt, about 30 seconds, then drain in a colander and cool under running water. Squeeze the wilted leaves into a ball. On a cutting board, roughly chop the spinach with a large knife. You should have about {2 cups}. Squeeze it into a ball again to remove the excess water.",
+          "ingredients": [
+            {"item": "water", "note": "for boiling"},
+            {"qty": "1 pound", "item": "fresh spinach", "note": "washed"}
+          ],
+          "asides": [{"kind": "know", "text": "You can do this several hours or up to a day ahead. Keep the spinach in the fridge."}],
+          "makes": "chopped spinach",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5", "1.6"]
+        },
+        {
+          "id": "mix-meatballs",
+          "title": "Mix the meatballs and rest for 15 minutes",
+          "instruction": "Put everything in a large bowl. With clean hands, knead it all together, mixing well. Leave the mixture to absorb the seasoning for 15 minutes, or overnight.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"qty": "1 1/2 pounds", "item": "ground chicken"},
+            {"qty": "2 teaspoons", "item": "kosher salt"},
+            {"qty": "1/2 teaspoon", "item": "black pepper"},
+            {"qty": "1/2 teaspoon", "item": "lemon zest"},
+            {"qty": "1 pinch", "item": "cayenne"},
+            {"qty": "1 pinch", "item": "ground nutmeg"},
+            {"qty": "1/2 teaspoon", "item": "fennel seeds", "note": "crushed"},
+            {"qty": "1 pinch", "item": "ground cinnamon"},
+            {"from": "chopped spinach"},
+            {"qty": "1 cup", "item": "cilantro", "note": "leaves and tender stems, roughly chopped"},
+            {"qty": "1", "item": "serrano chile", "note": "with seeds, finely chopped"},
+            {"qty": "1", "item": "egg", "note": "beaten"},
+            {"qty": "1 cup", "also": "about 4 slices", "item": "fresh breadcrumbs", "note": "soft, from crustless sandwich bread"},
+            {"or": [
+              {"qty": "1/2 cup", "item": "heavy cream"},
+              {"qty": "1/2 cup", "item": "half-and-half"},
+              {"qty": "1/2 cup", "item": "milk"}
+            ]}
+          ],
+          "makes": "meatball mixture",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "test-seasoning",
+          "title": "Test the seasoning",
+          "instruction": "Take a small amount of the mixture and flatten it into a thin patty. Cook it quickly in a small skillet, about 1 minute per side. Taste it, then adjust the seasoning of the mixture if necessary.",
+          "minutes": {"active": 1, "per": "side"},
+          "ingredients": [{"from": "meatball mixture", "qty": "some"}],
+          "makes": "seasoned mixture",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "form-balls",
+          "title": "Form the meatballs",
+          "instruction": "With an ice cream scoop or a spoon, form the mixture into {24} rough balls and put them on a baking sheet. The mixture will be soft. Lightly sprinkle the balls with a very small amount of flour.",
+          "ingredients": [{"from": "seasoned mixture"}, {"item": "all-purpose flour", "note": "for dusting"}],
+          "makes": "raw meatballs",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "fry-meatballs",
+          "title": "Fry the meatballs and serve",
+          "instruction": "Set a large, wide skillet over medium-high heat and add olive oil to a depth of 1/4 inch. When the oil is wavy, slip in the balls, using a spoon to help, without crowding them. Fry them gently until golden brown but not too dark, about 4 minutes per side. Adjust the heat as you go, because high heat will make them tough. Serve with lime or lemon wedges.",
+          "minutes": {"active": 4, "per": "side"},
+          "ingredients": [
+            {"from": "raw meatballs"},
+            {"item": "extra-virgin olive oil", "note": "for frying"},
+            {"or": [{"item": "lime", "note": "cut into wedges"}, {"item": "lemon", "note": "cut into wedges"}], "note": "for serving"}
+          ],
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6", "5.7"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Serving",
+          "text": "The meatballs are light but highly seasoned, so they need no sauce. Serve them with a leafy salad or steamed rice.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Many readers baked the meatballs, at anything from 350°F to 425°F, for 20 to 30 minutes. Others plan to next time. One had expected baking all along, because the balls go on a baking sheet.",
+          "tried": [4, 5, 7, 9, 11, 12, 17, 19, 20, 28, 29],
+          "said": [1, 2, 8, 16, 25]
+        },
+        {
+          "says": "Baking at 425°F for 20 minutes, on baking sheets lined with parchment, worked for one reader.",
+          "tried": [28],
+          "change": [
+            {"step": "form-balls", "replace": ["on a baking sheet", "on baking sheets lined with parchment"]},
+            {"step": "fry-meatballs", "replace": ["Fry the meatballs", "Bake the meatballs"]},
+            {"step": "fry-meatballs", "replace": ["Set a large, wide skillet over medium-high heat and add olive oil to a depth of 1/4 inch. When the oil is wavy, slip in the balls, using a spoon to help, without crowding them. Fry them gently until golden brown but not too dark, about 4 minutes per side. Adjust the heat as you go, because high heat will make them tough.", "Bake the meatballs on their baking sheets at 425°F for 20 minutes."]},
+            {"step": "fry-meatballs", "item": "extra-virgin olive oil", "remove": true},
+            {"step": "fry-meatballs", "minutes": {"wait": 20}}
+          ]
+        },
+        {
+          "says": "One reader’s took only about 20 minutes at 400°F. Another baked them at 400°F for a little over 20 minutes, using turkey.",
+          "tried": [7, 20],
+          "change": [
+            {"step": "fry-meatballs", "replace": ["Fry the meatballs", "Bake the meatballs"]},
+            {"step": "fry-meatballs", "replace": ["Set a large, wide skillet over medium-high heat and add olive oil to a depth of 1/4 inch. When the oil is wavy, slip in the balls, using a spoon to help, without crowding them. Fry them gently until golden brown but not too dark, about 4 minutes per side. Adjust the heat as you go, because high heat will make them tough.", "Bake the meatballs on their baking sheet at 400°F for about 20 minutes."]},
+            {"step": "fry-meatballs", "item": "extra-virgin olive oil", "remove": true},
+            {"step": "fry-meatballs", "minutes": {"wait": 20}}
+          ]
+        },
+        {
+          "says": "One reader baked them at 400°F for 30 minutes and flipped them halfway.",
+          "tried": [11],
+          "change": [
+            {"step": "fry-meatballs", "replace": ["Fry the meatballs", "Bake the meatballs"]},
+            {"step": "fry-meatballs", "replace": ["Set a large, wide skillet over medium-high heat and add olive oil to a depth of 1/4 inch. When the oil is wavy, slip in the balls, using a spoon to help, without crowding them. Fry them gently until golden brown but not too dark, about 4 minutes per side. Adjust the heat as you go, because high heat will make them tough.", "Bake the meatballs on their baking sheet at 400°F for 30 minutes, flipping them halfway."]},
+            {"step": "fry-meatballs", "item": "extra-virgin olive oil", "remove": true},
+            {"step": "fry-meatballs", "minutes": {"wait": 30}}
+          ]
+        },
+        {
+          "says": "One reader baked them at 400°F for 30 minutes and drizzled some olive oil over them about halfway through. They were very flavorful and tender.",
+          "tried": [17],
+          "change": [
+            {"step": "fry-meatballs", "replace": ["Fry the meatballs", "Bake the meatballs"]},
+            {"step": "fry-meatballs", "replace": ["Set a large, wide skillet over medium-high heat and add olive oil to a depth of 1/4 inch. When the oil is wavy, slip in the balls, using a spoon to help, without crowding them. Fry them gently until golden brown but not too dark, about 4 minutes per side. Adjust the heat as you go, because high heat will make them tough.", "Bake the meatballs on their baking sheet at 400°F for 30 minutes, drizzling some olive oil over them about halfway through."]},
+            {"step": "fry-meatballs", "item": "extra-virgin olive oil", "set": {"note": "for drizzling"}},
+            {"step": "fry-meatballs", "minutes": {"wait": 30}}
+          ]
+        },
+        {
+          "says": "One reader made about 16 bigger meatballs, brushed them with a little olive oil and baked them at 425°F for about 30 minutes. At 3 each, that was enough for 5 servings, and they were good as leftovers.",
+          "tried": [9],
+          "change": [
+            {"recipe": {"yield": "Serves 5"}},
+            {"step": "form-balls", "replace": ["{24} rough balls", "about {16} rough balls"]},
+            {"step": "fry-meatballs", "replace": ["Fry the meatballs", "Bake the meatballs"]},
+            {"step": "fry-meatballs", "replace": ["Set a large, wide skillet over medium-high heat and add olive oil to a depth of 1/4 inch. When the oil is wavy, slip in the balls, using a spoon to help, without crowding them. Fry them gently until golden brown but not too dark, about 4 minutes per side. Adjust the heat as you go, because high heat will make them tough.", "Brush the meatballs with a little olive oil and bake them on their baking sheet at 425°F for about 30 minutes."]},
+            {"step": "fry-meatballs", "item": "extra-virgin olive oil", "set": {"note": "a little, for brushing"}},
+            {"step": "fry-meatballs", "minutes": {"wait": 30}}
+          ]
+        },
+        {
+          "says": "One reader baked them on convection at 425°F for 30 minutes.",
+          "tried": [4],
+          "change": [
+            {"step": "fry-meatballs", "replace": ["Fry the meatballs", "Bake the meatballs"]},
+            {"step": "fry-meatballs", "replace": ["Set a large, wide skillet over medium-high heat and add olive oil to a depth of 1/4 inch. When the oil is wavy, slip in the balls, using a spoon to help, without crowding them. Fry them gently until golden brown but not too dark, about 4 minutes per side. Adjust the heat as you go, because high heat will make them tough.", "Bake the meatballs on their baking sheet at 425°F on convection for 30 minutes."]},
+            {"step": "fry-meatballs", "item": "extra-virgin olive oil", "remove": true},
+            {"step": "fry-meatballs", "minutes": {"wait": 30}}
+          ]
+        },
+        {
+          "says": "One reader baked them at 375°F for about 25 minutes. They came out less brown and less round than fried ones, but probably healthier.",
+          "tried": [12],
+          "change": [
+            {"step": "fry-meatballs", "replace": ["Fry the meatballs", "Bake the meatballs"]},
+            {"step": "fry-meatballs", "replace": ["Set a large, wide skillet over medium-high heat and add olive oil to a depth of 1/4 inch. When the oil is wavy, slip in the balls, using a spoon to help, without crowding them. Fry them gently until golden brown but not too dark, about 4 minutes per side. Adjust the heat as you go, because high heat will make them tough.", "Bake the meatballs on their baking sheet at 375°F for about 25 minutes. They will be less brown and less round than fried ones."]},
+            {"step": "fry-meatballs", "item": "extra-virgin olive oil", "remove": true},
+            {"step": "fry-meatballs", "minutes": {"wait": 25}}
+          ]
+        },
+        {
+          "says": "One reader calls the 45 minutes ridiculous. They recommend spreading the work over a couple of days: form the balls and refrigerate them, let them come to room temperature, then bake at 425°F for about 22 minutes. They finished theirs with a few minutes under the broiler.",
+          "tried": [29],
+          "change": [
+            {"step": "form-balls", "replace": ["Lightly sprinkle the balls with a very small amount of flour.", "Lightly sprinkle the balls with a very small amount of flour. Refrigerate them until you want to cook."]},
+            {"step": "fry-meatballs", "replace": ["Fry the meatballs", "Bake the meatballs"]},
+            {
+              "step": "fry-meatballs",
+              "replace": ["Set a large, wide skillet over medium-high heat and add olive oil to a depth of 1/4 inch. When the oil is wavy, slip in the balls, using a spoon to help, without crowding them. Fry them gently until golden brown but not too dark, about 4 minutes per side. Adjust the heat as you go, because high heat will make them tough.", "Take the meatballs out of the fridge and let them come to room temperature. Bake them on their baking sheet at 425°F for about 22 minutes, then put them under the broiler for a few minutes."]
+            },
+            {"step": "fry-meatballs", "item": "extra-virgin olive oil", "remove": true},
+            {"step": "fry-meatballs", "minutes": {"wait": 22}}
+          ]
+        },
+        {
+          "says": "One reader cooked them in an air fryer at 400°F for 10 minutes. They were perfectly crisp outside and tender and moist inside, with no oil.",
+          "tried": [6],
+          "change": [
+            {"step": "fry-meatballs", "replace": ["Fry the meatballs", "Air-fry the meatballs"]},
+            {"step": "fry-meatballs", "replace": ["Set a large, wide skillet over medium-high heat and add olive oil to a depth of 1/4 inch. When the oil is wavy, slip in the balls, using a spoon to help, without crowding them. Fry them gently until golden brown but not too dark, about 4 minutes per side. Adjust the heat as you go, because high heat will make them tough.", "Cook the meatballs in an air fryer at 400°F for 10 minutes, until crisp on the outside, and tender and moist on the inside."]},
+            {"step": "fry-meatballs", "item": "extra-virgin olive oil", "remove": true},
+            {"step": "fry-meatballs", "minutes": {"wait": 10}}
+          ]
+        },
+        {
+          "says": "One reader found that frying is not as quick or efficient as the recipe makes out, and that the meatballs were soaked in oil. Another liked the crispy texture that frying gives. They used a wok and a mix of olive and canola oil, and drained the meatballs on paper towels.",
+          "tried": [8],
+          "against": [1]
+        },
+        {
+          "says": "Frozen spinach works. One reader used a 1-pound bag, just defrosted and wrung out in cheesecloth. Two others used frozen as well, one of them a package of chopped spinach with 1 pound of chicken.",
+          "tried": [28, 5, 6],
+          "change": [
+            {"step": "blanch-spinach", "item": "water", "remove": true},
+            {"step": "blanch-spinach", "item": "fresh spinach", "set": {"item": "frozen spinach", "note": null}},
+            {"step": "blanch-spinach", "replace": ["Blanch and chop the spinach", "Defrost the spinach and wring it out"]},
+            {
+              "step": "blanch-spinach",
+              "replace": [
+                "Bring a pot of water to a boil. Plunge the spinach leaves into it a handful at a time. Leave them just long enough to wilt, about 30 seconds, then drain in a colander and cool under running water. Squeeze the wilted leaves into a ball. On a cutting board, roughly chop the spinach with a large knife. You should have about {2 cups}. Squeeze it into a ball again to remove the excess water.",
+                "Defrost the spinach, then wring it out in cheesecloth to remove the excess water."
+              ]
+            }
+          ]
+        },
+        {"says": "The best thing for squeezing the water out of any cooked leafy green, one reader says, is a potato ricer.", "said": [18]},
+        {"says": "One reader would chop the spinach much finer next time.", "tried": [25]},
+        {
+          "says": "A food processor saves time. One reader used it for the pepper, cilantro, blanched spinach, herbs and bread before adding them to the meat, egg and milk.",
+          "tried": [7],
+          "change": [
+            {
+              "step": "mix-meatballs",
+              "replace": ["Put everything in a large bowl.", "Put the chile, cilantro, spinach and bread in a food processor and process them. Put them in a large bowl with everything else."]
+            }
+          ]
+        },
+        {
+          "says": "One reader soaked the slices of bread in the cream and broke them up by hand, as they do for Italian meatballs. They think it helps everything mix more easily.",
+          "tried": [28],
+          "change": [
+            {"step": "mix-meatballs", "item": "fresh breadcrumbs", "set": {"item": "sandwich bread", "qty": "about 4 slices", "also": null, "note": "crustless"}},
+            {
+              "step": "mix-meatballs",
+              "replace": ["Put everything in a large bowl.", "Soak the bread in the cream, half-and-half or milk, then break it up by hand. Put it in a large bowl with everything else."]
+            }
+          ]
+        },
+        {
+          "says": "One reader used panko in place of the fresh breadcrumbs.",
+          "tried": [5],
+          "change": [{"step": "mix-meatballs", "item": "fresh breadcrumbs", "set": {"item": "panko", "also": null, "note": null}}]
+        },
+        {
+          "says": "For a gluten-free family, one reader replaces the flour with wild rice, cooked and pulsed in the food processor. It adds a deeper flavor and good texture.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader had seen comments calling the meatballs bland, so they used the same amount of seasonings and greens with only 1 pound of chicken. The meatballs were superb and pleasantly flavorful.",
+          "tried": [29],
+          "change": [{"step": "mix-meatballs", "item": "ground chicken", "set": {"qty": "1 pound"}}]
+        },
+        {
+          "says": "One reader wanted them spicier. They added extra of all the seasonings and a healthy amount of berbere, plus a couple of glugs of olive oil in the mixture for flavor and fat.",
+          "tried": [20]
+        },
+        {"says": "One reader might use a bit less salt next time.", "said": [17]},
+        {
+          "says": "One reader says that 6 to 8 finely chopped mint leaves in the mixture take it to another level.",
+          "tried": [22],
+          "change": [{"step": "mix-meatballs", "add": {"qty": "6 to 8 leaves", "item": "fresh mint", "note": "finely chopped"}}]
+        },
+        {
+          "says": "One reader had no cilantro or serrano, and used sour cream for the dairy. The meatballs were still delicious.",
+          "tried": [12],
+          "change": [
+            {"step": "mix-meatballs", "item": "cilantro", "remove": true},
+            {"step": "mix-meatballs", "item": "serrano chile", "remove": true},
+            {"step": "mix-meatballs", "item": "heavy cream", "remove": true},
+            {"step": "mix-meatballs", "add": {"qty": "1/2 cup", "item": "sour cream"}}
+          ]
+        },
+        {
+          "says": "Ground turkey works in place of the chicken, two readers found. Another plans to use it next time.",
+          "tried": [20, 24],
+          "said": [25],
+          "change": [{"step": "mix-meatballs", "item": "ground chicken", "set": {"item": "ground turkey"}}]
+        },
+        {
+          "says": "One reader often grinds their own chicken in a food processor, because they dislike the texture of store-bought and want to know exactly which parts are in it.",
+          "tried": [26]
+        },
+        {
+          "says": "One reader made a vegan version and will make it over and over. They used crumbled tofu in place of the chicken and flaxseed in place of the egg, and skipped the cream. They baked the balls at 350°F for 30 minutes, turning them halfway, with no oil.",
+          "tried": [19]
+        },
+        {
+          "says": "The size is flexible. One reader made 12 meatballs instead of 24. Another halved the recipe and got 10 patties. A third made 20 from 1 pound of chicken, with less of everything else to match.",
+          "tried": [5, 14, 6]
+        },
+        {"says": "One reader made them as burgers, with turkey, and served them on buns with jack cheese, arugula and a mix of mayonnaise and hot sauce.", "tried": [24]},
+        {"says": "One reader thinks the mixture would also make two mini meat loaves.", "said": [12]},
+        {
+          "says": "Ground chicken is expensive and sometimes hard to find near one reader, so they made a soup with the same flavors. They made stock from the bones of a roasted whole chicken, then added the diced meat, thawed and drained spinach, chopped serranos and cilantro, all of the spices and the lemon zest, with lemon juice and salt to taste. It is even better with a spoonful of cooked rice or steel-cut oats.",
+          "tried": [10]
+        },
+        {
+          "says": "The recipe says no sauce is needed, but three readers made one with yogurt: Greek yogurt with the zest and juice of a lime; Greek yogurt with garlic, dill, lemon juice and cumin; and a plain yogurt sauce. One plans a light garlic yogurt sauce, another a light, lemony cream sauce, and a third just wants a sauce next time.",
+          "tried": [28, 20, 12],
+          "said": [25, 1, 14]
+        },
+        {
+          "says": "Readers served them with pita, on sautéed rainbow chard, with brown basmati rice, or with mashed potatoes, steamed green beans and carrots. One reader’s kids made pita sandwiches.",
+          "tried": [20, 28, 3, 12, 9]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [13, 15, 21, 23, 27, 30]
+}

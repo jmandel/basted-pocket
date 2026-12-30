@@ -58,12 +58,12 @@
       ],
       "readers": [
         {
-          "says": "The puff may not puff. It stayed flat for five readers, one of whom had followed the recipe precisely and another who had read the other comments first. Three of them say it was delicious all the same. It did puff for others.",
+          "says": "The puff may not puff. It did not puff for five readers, one of whom had followed the recipe precisely and another who had read the other comments first. Three of them say it was delicious all the same. It did puff for others.",
           "tried": [8, 9, 10, 14, 23],
           "against": [16, 22]
         },
         {
-          "says": "Measure the cheese by the cup, not by weight. Two readers found that 3 ounces is far more than 3/4 cup, and with that much cheese theirs did not puff.",
+          "says": "Measure the cheese by the cup, not by weight. Two readers went by the 3 ounces, and it was too much cheese: theirs did not puff. One says 3 ounces is far more than 3/4 cup.",
           "tried": [23, 10],
           "change": [{"step": "make-batter", "item": "Gruyère", "set": {"also": null}}]
         },
@@ -72,10 +72,9 @@
           "tried": [1]
         },
         {
-          "says": "Heat the skillet in the oven while the oven heats, so the batter goes into a very hot pan. Two readers call this the step the recipe leaves out, and one says it matters most for a good puff. Some melt the butter in the pan as it heats, and one who does so for a similar pancake warns not to let it burn. Two add the butter only once the pan is hot. Another heated the pan on the stovetop, and that turned out great too.",
+          "says": "Heat the skillet in the oven while the oven heats, so the batter goes into a very hot pan. Two readers call this the step the recipe leaves out, and one says it matters most for a good puff. Some melt the butter in the pan as it heats, and one who does so for a similar pancake warns not to let it burn. Two add the butter only once the pan is hot, and one of them says the pan can also be heated on the stovetop. Another did that, and it turned out great.",
           "tried": [16, 11, 15, 27],
-          "said": [6, 5, 2, 10],
-          "against": [12],
+          "said": [6, 5, 2, 10, 12],
           "change": [
             {"step": "heat-oven", "replace": ["Heat the oven to 400°F.", "Put the 9-inch skillet you will bake in into the oven, and heat the oven to 400°F."]},
             {"step": "bake", "replace": ["Melt the butter in a 9-inch", "Take the hot skillet out of the oven. Melt the butter in this 9-inch"]}
@@ -92,8 +91,7 @@
         {
           "says": "Mix everything but the cheese in a blender, to get more air into the batter. Two readers do, and a third, who does so for a similar pancake, recommends it here. Another is sure that it helps the puff, but whisked by hand and it turned out fine.",
           "tried": [16, 27],
-          "said": [6, 5],
-          "against": [12],
+          "said": [6, 5, 12],
           "change": [
             {"step": "make-batter", "replace": ["Whisk everything except the cheese together in a bowl until smooth.", "Mix everything except the cheese in a blender until smooth and full of air."]}
           ]
@@ -133,7 +131,7 @@
           ]
         },
         {
-          "says": "30 minutes can be too long. One reader, who used a preheated cast-iron pan, found the edges a bit dark and says 20 to 25 minutes at most. Another found 25 minutes perfect. A third was done in about 20, in a convection oven at 400°F.",
+          "says": "30 minutes can be too long. One reader, who used a preheated cast-iron pan, found the edges a bit dark and says 20 to 25 minutes at most. Another found 25 minutes perfect. A third was done in about 20, in a convection oven at 400°F. All three put the batter into a preheated pan.",
           "tried": [7, 11, 27],
           "change": [
             {"step": "bake", "replace": ["Bake the puff 30 minutes", "Bake the puff 20 to 25 minutes"]},
@@ -153,6 +151,11 @@
         {
           "says": "One reader found it a bit greasy and will use less butter next time.",
           "tried": [11]
+        },
+        {
+          "says": "One reader uses salted butter, and swirls it over the whole inside of the pan, sides included, before adding the batter.",
+          "tried": [15],
+          "change": [{"step": "bake", "item": "unsalted butter", "set": {"item": "salted butter"}}]
         },
         {
           "says": "One reader melts some oil along with the butter in the skillet.",

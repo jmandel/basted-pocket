@@ -96,8 +96,10 @@ const digits = (s: string) => s
   .replace(/\bthree[- ]quarters of an? /gi, '3/4 ')
   .replace(/\b(?:the|an) (?:remaining|extra|additional|other) (?=(?:teaspoon|tablespoon|cup)\b)/gi, '1 ')
   .replace(/⁄/g, '/')
+  .replace(/(\d)[- ]?in\b(?=[- ](?:round|square|deep|wide|long|thick|springform|cake|pie|tart|loaf|pan|skillet|tin|piece|dish|diameter|by|x)|[.,)]|$)/gi, '$1 inch')
+  .replace(/(\d) and (?=\d+ ?(?:°|degrees))/g, '$1 to ')
   .replace(/\b(forty-five|one|two|three|four|five|six|seven|eight|nine|ten|twelve|fifteen|twenty|thirty|forty)\b/gi, w => String(NUMBER_WORDS[w.toLowerCase()]))
-  .replace(/(\d+) and a half\b/gi, '$1 1/2')
+  .replace(/(\d+)[ -]and[ -]a[ -]half\b/gi, '$1 1/2')
   .replace(/\bhalf an hour\b/gi, '30 minutes')
   .replace(/\b(?:an? )?(half|third|quarter|eighth)(?:[- ]|(?: of)? an? )(?=(?:teaspoon|tablespoon|cup|pound)s?\b)/gi, (_, f) => ({ half: '1/2 ', third: '1/3 ', quarter: '1/4 ', eighth: '1/8 ' })[f.toLowerCase() as 'half'])
   .replace(/\b(?:an?|another|1 more) (?=(?:hour|minute|tablespoon|teaspoon|cup)\b)/gi, '1 ')
@@ -162,9 +164,9 @@ const FIELDS = {
   recipe: ['name', 'yield', 'totalMinutes', 'steps', 'equipment', 'before', 'notes', 'readers'],
   tool: ['item', 'qty', 'grows', 'note'],
   finding: ['says', 'tried', 'said', 'against', 'change'], change: ['step', 'recipe', 'minutes', 'addStep', 'removeStep', 'makes', 'replace', 'item', 'set', 'remove', 'add'],
-  step: ['id', 'part', 'title', 'instruction', 'during', 'minutes', 'ingredients', 'asides', 'makes', 'source'],
+  step: ['id', 'part', 'title', 'optional', 'instruction', 'during', 'minutes', 'ingredients', 'asides', 'makes', 'source'],
   advice: ['title', 'text', 'source'], aside: ['kind', 'text'],
-  misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait', 'atLeast', 'per'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional', 'unclear'], choice: ['or', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note'],
+  misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait', 'atLeast', 'per'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional', 'unclear'], choice: ['or', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note', 'optional'],
 };
 
 /** `look` holds questions for the rereader. They do not fail a file. */
@@ -242,7 +244,7 @@ function check(overlay: Overlay, id: string): Result {
           fields(i, 'choice', where);
           amountsOf(i, where);
           if (i.or.length < 2) errors.push(`${where} has a choice with only one option`);
-          const options = i.or.map(o => [o].flat().map(b => findFood(b.item) ?? b.item).join('+'));
+          const options = i.or.map(o => [o].flat().map(b => `${findFood(b.item) ?? b.item} ${b.qty ? b.note ?? '' : ''}`).join('+'));
           if (new Set(options).size < options.length) errors.push(`${where} offers the same food twice; put the difference in a note`);
         }
         for (const b of eachBought(i)) {
@@ -268,6 +270,7 @@ function check(overlay: Overlay, id: string): Result {
   }
 
   const corrected = numbers((overlay.corrections ?? []).join(' '));
+  const inCorrections = new Set(measured((overlay.corrections ?? []).join(' ')).map(m => m.n));
   const names = (item: string) => {
     const food = findFood(item);
     const all = food ? lineage(food).flatMap(k => [FOODS[k]!.name, FOODS[k]!.plural ?? '', ...(FOODS[k]!.aka ?? [])]) : [];
@@ -278,7 +281,15 @@ function check(overlay: Overlay, id: string): Result {
     return [item, f?.name, f?.plural, ...(f?.aka ?? [])].filter(n => n !== undefined).map(n => n.toLowerCase().replace(/[’‘]/g, "'").replace(/ \(.*/, '').replace(/s$/, ''));
   };
   // Pages with several recipes are compared one recipe at a time when the file has the same ones.
-  const pairs = scraped.length === overlay.recipes.length ? scraped.map((r, n) => ({ source: [r], written: [overlay.recipes![n]!] })) : [{ source: scraped, written: overlay.recipes }];
+  // When the saved data has only some of a page's recipes, each is compared with the written one whose foods its lines name most.
+  const like = (r: Recipe) => {
+    const score = (w: Recipe) => r.lines!.filter(l => w.steps.some(s => s.ingredients?.some(i => !isMade(i) && eachBought(i).some(b => names(b.item).some(n => l.item.toLowerCase().includes(n)))))).length;
+    return overlay.recipes!.reduce((best, w) => (score(w) > score(best) ? w : best));
+  };
+  const matched = scraped.map(like);
+  const pairs = scraped.length === overlay.recipes.length ? scraped.map((r, n) => ({ source: [r], written: [overlay.recipes![n]!] }))
+    : scraped.length < overlay.recipes.length && new Set(matched).size === scraped.length ? scraped.map((r, n) => ({ source: [r], written: [matched[n]!] }))
+    : [{ source: scraped, written: overlay.recipes }];
   for (const { source, written } of pairs) {
     const rows = written.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => ({ b, choice: isChoice(i) ? { also: i.also, note: i.note, optional: i.optional } : undefined }))));
     const totals = written.flatMap(shoppingList).flatMap(eachBought);
@@ -302,7 +313,7 @@ function check(overlay: Overlay, id: string): Result {
       const needed = line.replace(/\([^)]*\)/g, ' ').replace(/([a-z])\s*\/\s*\d[\d\s/.½¼¾⅓⅔]*[a-z]+/g, '$1 ');
       const lost = [...new Set([
         ...(needed.match(AMOUNT) ?? []).filter(n => !have.has(key(n)) && !corrected.has(key(n))),
-        ...measured(needed).filter(m => !haveUnits.has(m.n)).map(m => m.text),
+        ...measured(needed).filter(m => !haveUnits.has(m.n) && !inCorrections.has(m.n)).map(m => m.text),
       ])];
       const split = rows.filter(r => findFood(r.b.item) === food).map(r => r.b);
       if (lost.length && !(split.length > 1 && leadingAmount(item) && totalsAgree([item], split))) errors.push(`${lost.join(' and ')} is missing or changed: "${item}"`);
@@ -320,13 +331,16 @@ function check(overlay: Overlay, id: string): Result {
       const here = new Set(strings([mine, totals.filter(t => (findFood(t.item) ?? t.item) === food)]).flatMap(measured).map(m => m.n));
       const gone = agree === undefined && lines.length > 1 ? lines.flatMap(l => measured(leadingAmount(l) ?? '')).filter(m => !here.has(m.n)) : [];
       if (gone.length) errors.push(`${gone.map(m => m.text).join(' and ')} of ${mine[0]!.item} is missing or changed`);
-      if (!inChoice && agree === false) errors.push(`the amounts of ${mine[0]!.item} do not add up to: ${lines.map(l => `"${l}"`).join(', ')}`);
+      if (!inChoice && agree === false) {
+        const explained = names(mine[0]!.item).some(n => (overlay.corrections ?? []).join(' ').toLowerCase().includes(n));
+        (explained ? look : errors).push(`the amounts of ${mine[0]!.item} do not add up to: ${lines.map(l => `"${l}"`).join(', ')}${explained ? '; does the correction explain it?' : ''}`);
+      }
       const optional = (i: Bought | { optional?: boolean }) => !!i.optional;
       if (lines.length === 1 && /\boptional\b/i.test(lines[0]!) !== rows.filter(r => mine.includes(r.b)).some(r => optional(r.b) || r.choice?.optional)) errors.push(`"optional" does not match the source: "${lines[0]}"`);
     }
   }
   // Nothing the source never names, and no other yield or time without saying why.
-  const everything = [scraped.flatMap(r => [...r.lines!.map(l => l.item), ...r.steps.map(s => s.instruction)]), live?.text ?? '', readableText(loadScraped(id)?.main_html_content ?? '')].flat().join(' ').toLowerCase().replace(/[’‘]/g, "'");
+  const everything = [scraped.flatMap(r => [...r.lines!.map(l => l.item), ...r.steps.map(s => s.instruction)]), live?.text ?? '', readableText(loadScraped(id)?.main_html_content ?? ''), ...sourceSentences(id, scraped).values()].flat().join(' ').toLowerCase().replace(/[’‘]/g, "'");
   for (const b of overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i)))) {
     if (!names(b.item).some(n => everything.includes(n))) errors.push(`the source never names ${b.item}`);
   }
@@ -394,6 +408,11 @@ function check(overlay: Overlay, id: string): Result {
     const citing = parts.filter(x => x.source?.includes(n));
     // So is one that two steps share; the totals are compared with the source lines above.
     if (citing.length > 1 && !scraped.length && leadingAmount(sentenceText)) { look.push(`${n} "${sentenceText}" is shared by ${citing.length} steps; do their amounts add up?`); continue; }
+    if (!scraped.length && leadingAmount(sentenceText)) {
+      const bought = overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i))).filter(b => names(b.item).some(x => sentenceText.toLowerCase().includes(x)));
+      const same = Map.groupBy(bought, b => findFood(b.item) ?? b.item);
+      if ([...same.values()].some(rows => rows.length > 1 && totalsAgree([sentenceText], rows))) continue;
+    }
     const by = units(citing.map(({ source, ...x }) => x));
     for (const m of measured(stepText(sentenceText))) if (!by.has(m.n)) errors.push(`sentence ${n} says ${m.text}, but the step that cites it does not`);
   }

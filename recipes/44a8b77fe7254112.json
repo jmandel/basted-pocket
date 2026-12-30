@@ -1,0 +1,261 @@
+{
+  "id": "44a8b77fe7254112",
+  "sourceHash": "f0defa6473ff",
+  "corrections": [
+    "The steps keep the zested lemons for juicing but never say when to use the juice. The introduction says the lemon goes in at the end, so it is in the last step here. The source gives no amount."
+  ],
+  "misfits": [
+    {
+      "source": "The lemon at the end … but a splash of rice wine vinegar would also do the trick",
+      "problem": "\"or\" can only hold foods, so it cannot offer something an earlier step made (the zested lemons) against a bought food.",
+      "did": "Listed the zested lemons as made earlier and the rice vinegar as an optional row with a note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Spring Tofu Soup",
+      "yield": "Serves 4",
+      "totalMinutes": 20,
+      "steps": [
+        {
+          "id": "make-jalapeno-mixture",
+          "title": "Make the jalapeño mixture",
+          "instruction": "Combine the garlic and jalapeño in a small bowl. Finely zest the lemons and add the zest to the bowl. Keep the lemons for juicing. Season the mixture heavily with salt and pepper and set it aside.",
+          "ingredients": [
+            {"qty": "3 cloves", "item": "garlic", "note": "finely grated or chopped"},
+            {"qty": "1", "item": "jalapeño", "note": "finely grated or chopped"},
+            {"qty": "2", "item": "lemons"},
+            {"item": "kosher salt", "note": "to season heavily"},
+            {"item": "black pepper", "note": "freshly ground, to season heavily"}
+          ],
+          "makes": ["jalapeño mixture", "zested lemons"],
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5"]
+        },
+        {
+          "id": "simmer-broth",
+          "title": "Bring the broth to a simmer",
+          "instruction": "In a large pot, bring the broth and soy sauce to a simmer. Season with salt and pepper.",
+          "ingredients": [
+            {"or": [{"qty": "4 cups", "item": "vegetable broth"}, {"qty": "4 cups", "item": "chicken broth"}]},
+            {"qty": "1/4 cup", "item": "soy sauce"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "freshly ground, to taste"}
+          ],
+          "makes": "simmering broth",
+          "source": ["2.1"]
+        },
+        {
+          "id": "cook-vegetables",
+          "title": "Cook the vegetables in the broth",
+          "instruction": "Add the mushrooms and simmer until they are just tender, 3 to 5 minutes. Add the asparagus, the peas and half of the jalapeño mixture, and season the broth again with salt and pepper. Cook until the vegetables are bright green and starting to float, 2 to 4 minutes.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "simmering broth"},
+            {"qty": "10 ounces", "item": "fresh mushrooms", "note": "such as enoki, white button, cremini or oyster"},
+            {"qty": "1 bunch", "item": "asparagus", "note": "ends trimmed, thinly sliced"},
+            {"or": [{"qty": "1 1/2 cups", "item": "fresh peas"}, {"qty": "1 1/2 cups", "item": "frozen peas"}]},
+            {"from": "jalapeño mixture", "qty": "half"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "freshly ground, to taste"}
+          ],
+          "makes": "broth and vegetables",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve over the tofu",
+          "instruction": "Spoon a large piece of tofu into each bowl. Top it with more of the jalapeño mixture, then ladle the broth and vegetables over. Finish with juice from the zested lemons, or a splash of rice vinegar in its place. The broth is built mostly from pantry staples, and this breathes much-needed life into it. Drizzle with olive oil and scatter with the scallions before serving.",
+          "ingredients": [
+            {"or": [
+              {"qty": "1 (12- to 14-ounce) package", "item": "soft tofu", "note": "drained"},
+              {"qty": "1 (12- to 14-ounce) package", "item": "firm tofu", "note": "drained, cut in bite-size pieces"}
+            ]},
+            {"from": "jalapeño mixture", "note": "the rest, to taste"},
+            {"from": "broth and vegetables"},
+            {"from": "zested lemons", "note": "juiced; the source gives no amount"},
+            {"qty": "1 splash", "item": "rice vinegar", "note": "in place of the lemon juice", "optional": true},
+            {"item": "olive oil", "note": "for drizzling"},
+            {"qty": "4", "item": "scallions", "note": "very thinly sliced"}
+          ],
+          "asides": [{"kind": "or", "text": "Scoop the tofu into the pot, breaking it into large pieces."}],
+          "source": ["4.1", "4.2", "4.3", "intro.3", "5.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Other vegetables and tofu",
+          "text": "Most quick-cooking vegetables work here. The thinly sliced asparagus could easily be thinly sliced turnips or radishes. Use whatever tofu you have access to.",
+          "source": ["intro.1"]
+        },
+        {
+          "title": "Without tofu",
+          "text": "If tofu isn’t your thing, this is a great place to warm through leftover chicken, or to cook shrimp in the broth.",
+          "source": ["intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader added no salt beyond the soy sauce and still found the soup very salty.",
+          "tried": [12],
+          "change": [
+            {"step": "make-jalapeno-mixture", "item": "kosher salt", "remove": true},
+            {"step": "make-jalapeno-mixture", "replace": ["heavily with salt and pepper", "heavily with pepper"]},
+            {"step": "simmer-broth", "item": "kosher salt", "remove": true},
+            {"step": "simmer-broth", "replace": ["Season with salt and pepper", "Season with pepper"]},
+            {"step": "cook-vegetables", "item": "kosher salt", "remove": true},
+            {"step": "cook-vegetables", "replace": ["again with salt and pepper", "again with pepper"]}
+          ]
+        },
+        {
+          "says": "One reader finds the recipe far too salty as written. They left out the added salt and used low-sodium broth and low-sodium soy sauce.",
+          "tried": [27],
+          "change": [
+            {"step": "make-jalapeno-mixture", "item": "kosher salt", "remove": true},
+            {"step": "make-jalapeno-mixture", "replace": ["heavily with salt and pepper", "heavily with pepper"]},
+            {"step": "simmer-broth", "item": "vegetable broth", "set": {"note": "low-sodium"}},
+            {"step": "simmer-broth", "item": "chicken broth", "set": {"note": "low-sodium"}},
+            {"step": "simmer-broth", "item": "soy sauce", "set": {"item": "low-sodium soy sauce"}},
+            {"step": "simmer-broth", "item": "kosher salt", "remove": true},
+            {"step": "simmer-broth", "replace": ["Season with salt and pepper", "Season with pepper"]},
+            {"step": "cook-vegetables", "item": "kosher salt", "remove": true},
+            {"step": "cook-vegetables", "replace": ["again with salt and pepper", "again with pepper"]}
+          ]
+        },
+        {
+          "says": "One reader found it so salty that the other flavors were drowned out. They would use low-sodium broth.",
+          "said": [28],
+          "change": [
+            {"step": "simmer-broth", "item": "vegetable broth", "set": {"note": "low-sodium"}},
+            {"step": "simmer-broth", "item": "chicken broth", "set": {"note": "low-sodium"}}
+          ]
+        },
+        {
+          "says": "One reader added salt the first time the recipe calls for it and not again, and was delighted with the flavors.",
+          "tried": [15],
+          "change": [
+            {"step": "simmer-broth", "item": "kosher salt", "remove": true},
+            {"step": "simmer-broth", "replace": ["Season with salt and pepper", "Season with pepper"]},
+            {"step": "cook-vegetables", "item": "kosher salt", "remove": true},
+            {"step": "cook-vegetables", "replace": ["again with salt and pepper", "again with pepper"]}
+          ]
+        },
+        {
+          "says": "One reader always uses low-sodium soy sauce, and says that most Asian cooking calls for it.",
+          "said": [20],
+          "change": [{"step": "simmer-broth", "item": "soy sauce", "set": {"item": "low-sodium soy sauce"}}]
+        },
+        {"says": "One reader plans to use less salt and less fat, to let the broth and vegetables come through. They had not cooked it yet.", "said": [2]},
+        {
+          "says": "The quantities seemed off to one reader: there was not enough liquid for that much asparagus, peas and tofu. Their bunch of asparagus came to about 2 cups, thinly sliced.",
+          "tried": [6]
+        },
+        {
+          "says": "One reader, cooking for 2, used the full amount of broth with fewer vegetables, and thoroughly enjoyed it.",
+          "tried": [13]
+        },
+        {
+          "says": "One reader found the zest of 2 lemons way too much. It overwhelmed the soup and turned it unpleasantly sour. Two others loved the zest, garlic and jalapeño mixture, and one of them says it takes the soup to the next level.",
+          "tried": [6],
+          "against": [7, 13]
+        },
+        {
+          "says": "The recipe leaves out where the lemon juice goes, one reader points out. Another added it to the soup and thought it was very good.",
+          "tried": [11],
+          "said": [26]
+        },
+        {
+          "says": "One reader finished the soup with sesame oil in place of olive oil, and three more suggest it. Three others are glad of the olive oil, or of leaving out sesame: they say sesame would bury the delicate citrus, the fresh greens, and the jalapeño, lemon and garlic.",
+          "tried": [3],
+          "said": [9, 16, 17],
+          "against": [10, 19, 21],
+          "change": [
+            {"step": "serve", "item": "olive oil", "set": {"item": "sesame oil"}},
+            {"step": "serve", "replace": ["Drizzle with olive oil", "Drizzle with sesame oil"]}
+          ]
+        },
+        {
+          "says": "One reader wonders about settling the olive oil and sesame oil debate with chile oil.",
+          "said": [4],
+          "change": [
+            {"step": "serve", "item": "olive oil", "set": {"item": "chile oil"}},
+            {"step": "serve", "replace": ["Drizzle with olive oil", "Drizzle with chile oil"]}
+          ]
+        },
+        {
+          "says": "One reader forgot the oil, and the soup was still delicious.",
+          "tried": [1],
+          "change": [
+            {"step": "serve", "item": "olive oil", "remove": true},
+            {"step": "serve", "replace": ["Drizzle with olive oil and scatter with the scallions", "Scatter with the scallions"]}
+          ]
+        },
+        {
+          "says": "Add the peas and asparagus right before serving, one reader says. They soon turn from bright green to olive, and the soup loses its looks.",
+          "tried": [12]
+        },
+        {
+          "says": "In place of the asparagus, readers used bok choy, baby broccoli, thinly sliced kale, frozen spinach, sliced celery with radish, and cabbage chopped and sautéed in sesame oil. All of them liked the result.",
+          "tried": [3, 7, 10, 24, 25, 27]
+        },
+        {"says": "Two readers used sugar snap peas, one of them whole, and another used fresh chickpeas in place of the peas.", "tried": [13, 21, 25]},
+        {"says": "One reader cut leftover corn off the cob and added it.", "tried": [7]},
+        {"says": "One reader thinks sliced carrots would be nice, for a contrasting color.", "said": [29]},
+        {"says": "The recipe does not say whether to cut the mushrooms. One reader sliced them.", "tried": [10]},
+        {
+          "says": "Three readers added soba or other buckwheat noodles, which make it a filling dinner. One of them broke the noodles into the pot before the fresh vegetables.",
+          "tried": [5, 13, 27]
+        },
+        {"says": "For something heartier, one reader adds miso and a poached egg.", "tried": [14]},
+        {
+          "says": "One reader added red miso and rice vinegar to the broth and really enjoyed it.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader used red miso and a little vegetable bouillon paste in place of the soy sauce, and another used dashi powder, miso and tamari. Both found it delicious.",
+          "tried": [21, 25]
+        },
+        {"says": "One reader asks why not just start with a miso soup base.", "said": [23]},
+        {
+          "says": "One reader threw a handful of tiny frozen shrimp into the pot, with fantastic results.",
+          "tried": [22]
+        },
+        {"says": "One reader’s boyfriend cooked salmon in the broth and was very happy with it.", "tried": [11]},
+        {
+          "says": "With no jalapeños, one reader smashed red Sichuan peppercorns and tossed them straight into the broth.",
+          "tried": [22]
+        },
+        {
+          "says": "If you don’t eat chiles, one reader suggests replacing the jalapeño with any herbs you have, such as mint, parsley or cilantro. The zest mixture is like gremolata, which is zest, garlic and parsley. They do not say they have tried it.",
+          "said": [18]
+        },
+        {
+          "says": "One reader used green yuzu kosho in place of the lemon and jalapeño. Another had some from Trader Joe’s in theirs.",
+          "tried": [25, 21]
+        },
+        {
+          "says": "One reader added freshly grated ginger, and another thinks minced ginger might be nice.",
+          "tried": [12],
+          "said": [18]
+        },
+        {
+          "says": "One reader garnished it with cilantro.",
+          "tried": [12],
+          "change": [
+            {"step": "serve", "add": {"item": "cilantro", "note": "for garnish"}},
+            {"step": "serve", "replace": ["scatter with the scallions", "scatter with the scallions and cilantro"]}
+          ]
+        },
+        {"says": "One reader topped it with scallions fried in sesame oil.", "tried": [11]},
+        {
+          "says": "One reader finished it with lime juice and rice vinegar, drizzled it with pistachio oil, and topped it with celery leaves and Thai basil. They also put torn black garlic in the bowl with the tofu.",
+          "tried": [25]
+        },
+        {
+          "says": "One reader suggests putting all the condiments on the side, as is done with pho, so that everyone can add their own to taste.",
+          "said": [18]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [8]
+}

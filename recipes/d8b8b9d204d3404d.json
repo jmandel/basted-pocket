@@ -1,0 +1,285 @@
+{
+  "id": "d8b8b9d204d3404d",
+  "sourceHash": "222c58578921",
+  "recipes": [
+    {
+      "name": "Taiwanese Popcorn Chicken With Fried Basil",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 120,
+      "equipment": [
+        {"item": "medium pot", "qty": "1"},
+        {"item": "cooking thermometer"},
+        {"item": "spice grinder, or mortar and pestle"},
+        {"item": "slotted spoon or spider"}
+      ],
+      "before": [
+        {
+          "title": "Spices",
+          "text": "Two spices cannot be skipped: the five-spice powder and the white pepper. The Sichuan peppercorns are a bonus that adds a little numbing tingle. If you can’t find them, use black peppercorns. You won’t get the same tingly feeling, but the chicken will be just as good.",
+          "source": ["intro.3", "intro.4", "intro.5", "intro.6"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "marinate-chicken",
+          "title": "Marinate the chicken for 1 hour or overnight",
+          "instruction": "In a large bowl, season the chicken with the soy sauce, sugar, five-spice powder, white pepper and salt. Set it aside to marinate for about 1 hour at room temperature, or refrigerate it overnight.",
+          "minutes": {"wait": 60},
+          "ingredients": [
+            {"qty": "1 1/2 pounds", "item": "chicken thighs", "note": "boneless, skinless, cut into 1-inch pieces"},
+            {"qty": "2 tablespoons", "item": "soy sauce"},
+            {"qty": "2 teaspoons", "item": "granulated sugar"},
+            {"qty": "1 1/2 teaspoons", "item": "Chinese five-spice powder"},
+            {"qty": "1 teaspoon", "item": "white pepper", "note": "ground"},
+            {"qty": "2 teaspoons", "item": "kosher salt"}
+          ],
+          "makes": "marinated chicken",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "heat-oil",
+          "title": "Heat the oil",
+          "instruction": "When you are ready to cook, fit a medium pot with a cooking thermometer. Add the oil and heat it over medium heat to 350°F.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"qty": "6 cups", "item": "vegetable oil", "fixed": true}],
+          "makes": "hot oil",
+          "source": ["2.1"]
+        },
+        {
+          "id": "make-peppercorn-salt",
+          "during": "heat-oil",
+          "title": "Make the peppercorn salt",
+          "instruction": "Coarsely grind the peppercorns in a spice grinder or with a mortar and pestle. Mix them with the salt and set aside.",
+          "ingredients": [
+            {"or": [{"qty": "1 tablespoon", "item": "Sichuan peppercorns"}, {"qty": "1 tablespoon", "item": "black peppercorns", "note": "whole"}]},
+            {"qty": "2 teaspoons", "item": "kosher salt"}
+          ],
+          "makes": "peppercorn salt",
+          "source": ["2.2", "2.3"]
+        },
+        {
+          "id": "coat-chicken",
+          "title": "Coat the chicken in tapioca flour",
+          "instruction": "Wet your hands. Toss the marinated chicken with the tapioca flour and the water until the flour looks like small beads and clings to the chicken. The little bit of moisture helps the flour form small beads that also stick to the chicken, and they give it a very crunchy crust.",
+          "ingredients": [
+            {"from": "marinated chicken"},
+            {"qty": "1 cup", "also": "115 g", "item": "tapioca flour"},
+            {"qty": "about 1 tablespoon", "item": "water"}
+          ],
+          "makes": "coated chicken",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "fry-chicken",
+          "title": "Fry the chicken in batches",
+          "instruction": "Line a plate with paper towels. Add one batch of the coated chicken to the hot oil and fry until golden brown and crisp, 5 to 7 minutes. With a slotted spoon or spider, transfer the chicken to the lined plate and season it with some of the peppercorn salt.",
+          "minutes": {"active": 5, "per": "batch"},
+          "ingredients": [{"from": "coated chicken"}, {"from": "hot oil"}, {"from": "peppercorn salt", "note": "some for each batch"}],
+          "asides": [{"kind": "repeat", "text": "Fry the rest of the chicken in batches, seasoning each one with peppercorn salt."}],
+          "makes": "fried chicken",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "fry-basil",
+          "title": "Fry the basil and serve",
+          "instruction": "Fry the basil leaves in the hot oil until translucent and crisp, 1 to 2 minutes, then scatter them over the fried chicken. Serve with the leftover peppercorn salt, for sprinkling to taste.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "1 cup", "item": "basil", "note": "fresh leaves"},
+            {"from": "hot oil"},
+            {"from": "fried chicken"},
+            {"from": "peppercorn salt", "note": "what is left, to taste"}
+          ],
+          "source": ["5.1", "5.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "In Taiwan",
+          "text": "This chicken is a staple of Taiwan’s night markets. You can order it as a cutlet or in small bites like these, served in paper bags with wooden skewers.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Tapioca flour",
+          "text": "Tapioca flour gives the dish its signature crunch. It is also why the recipe happens to be gluten-free.",
+          "source": ["intro.7"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers found the chicken much too salty as written. For one, salt was the dominant taste.",
+          "tried": [9, 25, 26]
+        },
+        {
+          "says": "One reader halved the salt and it turned out beautifully, and another thinks half would have been enough. Two others found it too salty even with half. One of those says it depends on the soy sauce, and the other threw most of it out and wonders if they had the wrong salt.",
+          "tried": [18],
+          "said": [26],
+          "against": [3, 11],
+          "change": [
+            {"step": "marinate-chicken", "item": "kosher salt", "set": {"qty": "1 teaspoon"}},
+            {"step": "make-peppercorn-salt", "item": "kosher salt", "set": {"qty": "1 teaspoon"}}
+          ]
+        },
+        {
+          "says": "Two readers would halve the salt in the marinade only.",
+          "said": [9, 30],
+          "change": [{"step": "marinate-chicken", "item": "kosher salt", "set": {"qty": "1 teaspoon"}}]
+        },
+        {
+          "says": "One reader left the salt out of the marinade and put a little in the peppercorn mix dusted on at the end, to control the saltiness better.",
+          "tried": [6],
+          "change": [
+            {"step": "marinate-chicken", "item": "kosher salt", "remove": true},
+            {"step": "marinate-chicken", "replace": ["five-spice powder, white pepper and salt", "five-spice powder and white pepper"]},
+            {"step": "make-peppercorn-salt", "item": "kosher salt", "set": {"qty": null, "note": "a little"}},
+            {"step": "make-peppercorn-salt", "replace": ["with the salt", "with a little salt"]}
+          ]
+        },
+        {
+          "says": "Taste the cooked chicken before dusting it with more salt, one reader recommends, because the marinade is already pretty salty. Another was not sure the seasoning at the end was needed.",
+          "tried": [23],
+          "said": [25],
+          "change": [
+            {"step": "fry-chicken", "replace": ["and season it with some of the peppercorn salt", "and taste it before you season it with any of the peppercorn salt"]},
+            {"step": "fry-chicken", "item": "peppercorn salt", "remove": true},
+            {"step": "fry-chicken", "add": {"from": "peppercorn salt", "note": "only if the chicken needs it"}}
+          ]
+        },
+        {
+          "says": "One reader suspects that people who find it too salty are not using Diamond Crystal kosher salt, which most recipe writers use. Morton is more finely ground, so more of it packs into a spoon. Only weights of salt can be swapped evenly, not volumes.",
+          "said": [20]
+        },
+        {
+          "says": "One reader used sweet dark soy sauce in place of the sugar and soy sauce, with 1 tablespoon of shoyu and no salt, and says it was perfect.",
+          "tried": [8]
+        },
+        {
+          "says": "One reader used coconut aminos in place of the sugar and soy sauce, and thyme in place of the five-spice powder. They call the recipe forgiving and adaptable, and enjoyed the chicken cold too.",
+          "tried": [2]
+        },
+        {
+          "says": "With no five-spice powder, one reader used garam masala, and thinks the result was pretty similar.",
+          "tried": [26],
+          "change": [
+            {"step": "marinate-chicken", "item": "Chinese five-spice powder", "set": {"item": "garam masala"}},
+            {"step": "marinate-chicken", "replace": ["five-spice powder", "garam masala"]}
+          ]
+        },
+        {
+          "says": "To be gluten-free, this needs tamari or a gluten-free soy sauce, one reader points out. Regular soy sauce contains wheat.",
+          "said": [19],
+          "change": [
+            {"step": "marinate-chicken", "item": "soy sauce", "set": {"item": "tamari", "note": "or a gluten-free soy sauce"}},
+            {"step": "marinate-chicken", "replace": ["the soy sauce", "the tamari"]}
+          ]
+        },
+        {
+          "says": "Two readers suggest watching the video first, to see how the chicken is coated. One of them says it helped a lot to see what the beads of flour should look like.",
+          "tried": [9, 14]
+        },
+        {
+          "says": "Two readers saw in the video that the author wets her hands and adds no other water. One did the same, a few times, and it worked great. The other had added extra water, which made a mess that was very hard to handle and less crunchy, though it still turned out fine.",
+          "tried": [14, 24],
+          "change": [
+            {"step": "coat-chicken", "item": "water", "remove": true},
+            {"step": "coat-chicken", "replace": ["Wet your hands. Toss the marinated chicken with the tapioca flour and the water until", "Wet your hands and toss the marinated chicken with the tapioca flour, wetting your hands again a few times, until"]}
+          ]
+        },
+        {
+          "says": "One reader covered the chicken thoroughly with the tapioca flour, then misted it with a fine spray of water and a spray of avocado oil. It came out very crisp, though they are not sure that is why.",
+          "tried": [7]
+        },
+        {
+          "says": "One reader found 1 cup of tapioca flour too much, and would use 3/4 cup next time.",
+          "said": [9],
+          "change": [{"step": "coat-chicken", "item": "tapioca flour", "set": {"qty": "3/4 cup", "also": null}}]
+        },
+        {
+          "says": "Readers disagree on how much flour to use. One says to go easy, because fully coated chicken gets gummy, and to fry a test piece. Another, who used an air fryer, says that being generous with it made all the difference.",
+          "said": [13],
+          "against": [17]
+        },
+        {
+          "says": "The classic recipe uses sweet potato flour, not tapioca flour, a reader from Taiwan says. Another reader used it and it worked well.",
+          "tried": [4],
+          "said": [12],
+          "change": [
+            {"step": "coat-chicken", "item": "tapioca flour", "set": {"item": "sweet potato flour", "also": null}},
+            {"step": "coat-chicken", "replace": ["Coat the chicken in tapioca flour", "Coat the chicken in sweet potato flour"]},
+            {"step": "coat-chicken", "replace": ["the tapioca flour", "the sweet potato flour"]}
+          ]
+        },
+        {
+          "says": "One reader found rice flour a great substitute for the tapioca flour, and says you need only 1/2 cup.",
+          "tried": [23],
+          "change": [
+            {"step": "coat-chicken", "item": "tapioca flour", "set": {"item": "rice flour", "qty": "1/2 cup", "also": null}},
+            {"step": "coat-chicken", "replace": ["Coat the chicken in tapioca flour", "Coat the chicken in rice flour"]},
+            {"step": "coat-chicken", "replace": ["the tapioca flour", "the rice flour"]}
+          ]
+        },
+        {"says": "One reader used a mixture of tapioca starch and potato starch, and it worked well.", "tried": [6]},
+        {"says": "One reader tried it with cornstarch and found it just OK. With tapioca flour it was amazing.", "tried": [28]},
+        {
+          "says": "One reader often uses a mixture of cornstarch and rice flour, and says it always works well. Another lists cornstarch, rice flour, arrowroot, potato starch and cassava flour as substitutes, without saying they have tried them here.",
+          "said": [22, 16]
+        },
+        {"says": "One reader says you need only 1 to 2 cups of oil if you fry in a big wok.", "said": [13]},
+        {
+          "says": "In an air fryer: a Taiwanese reader coated both sides of the chicken with oil spray and cooked it at 400°F for 13 minutes in all. They put the flavor at 85 percent or more of the street food they used to buy a few times a week. Another gives it 8 minutes at 400°F and sprays it when it is done, before the seasoning. A third also says it worked out great.",
+          "tried": [17, 5, 3]
+        },
+        {
+          "says": "One reader baked some of the chicken at 425°F for about 20 minutes, turning it halfway. They oiled the baking sheet and brushed the chicken lightly with oil. It turned out beautifully.",
+          "tried": [18]
+        },
+        {
+          "says": "One reader cooked the chicken on a rack in the oven at 520°F, on convection roast, with a thin spray of oil on the coated pieces, and loved it. They do not say how long it took.",
+          "tried": [8]
+        },
+        {
+          "says": "Take care when you fry the basil. The moisture in it can make it pop, so stand back, one reader warns. Another had it explode and spray hot oil over them and the kitchen, and it became a slimy mess.",
+          "tried": [28, 11]
+        },
+        {
+          "says": "One reader found the basil overdone and tasteless after 2 minutes. They think 15 to 30 seconds might do, or fresh basil on top.",
+          "tried": [25]
+        },
+        {
+          "says": "Two readers crisped the basil without deep-frying. One brushed the leaves with olive oil and baked them at 275°F until crispy. The other sprayed them thinly with olive oil and gave them 2 minutes in an air fryer.",
+          "tried": [3, 8]
+        },
+        {"says": "One reader fries the basil first, then blends it with the Sichuan peppercorns and salt.", "tried": [5]},
+        {
+          "says": "In Taiwan this is made with Thai or Taiwanese basil, one reader says, and regular American basil is not the same.",
+          "said": [15],
+          "change": [{"step": "fry-basil", "item": "basil", "set": {"item": "Thai basil", "note": "fresh leaves, Thai or Taiwanese"}}]
+        },
+        {
+          "says": "Black pepper alone is good enough, the reader from Taiwan says, and Sichuan peppercorns are a spicier, modern change. Regular salt is fine too. Chicken breast is more popular there, though thighs are a good choice.",
+          "said": [12]
+        },
+        {
+          "says": "One reader skipped grinding the peppercorns and used freshly cracked pepper.",
+          "tried": [23],
+          "change": [
+            {"step": "make-peppercorn-salt", "item": "black peppercorns", "remove": true},
+            {"step": "make-peppercorn-salt", "add": {"qty": "1 tablespoon", "item": "black pepper", "note": "freshly cracked"}},
+            {"step": "make-peppercorn-salt", "replace": ["Coarsely grind the peppercorns in a spice grinder or with a mortar and pestle. Mix them with the salt", "Mix the pepper with the salt"]}
+          ]
+        },
+        {"says": "One reader says you can use sansho in place of the peppercorns, if you have some. They do not say they have tried it.", "said": [27]},
+        {
+          "says": "Two readers made it with tofu, and both recommend it. One used extra-firm. The other made both tofu and chicken and could not choose between them: the tofu was silky, like cheese, with a crisp outside.",
+          "tried": [10, 21]
+        },
+        {
+          "says": "One reader served it with a spicy mayonnaise for dipping: about 1 tablespoon sriracha and 3 tablespoons Kewpie mayonnaise, thinned with 1 tablespoon water.",
+          "tried": [23]
+        },
+        {"says": "One reader dips the chicken in rice vinegar, then dunks it in the salt and pepper mixture.", "tried": [28]}
+      ]
+    }
+  ],
+  "readersSkipped": [1, 29]
+}

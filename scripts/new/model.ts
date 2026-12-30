@@ -26,7 +26,7 @@ export interface Choice {
   optional?: boolean;
 }
 /** Something an earlier step made, by name. `qty` is set when only part of it is used. */
-export interface Made { from: string; qty?: string; also?: string | string[]; note?: string }
+export interface Made { from: string; qty?: string; also?: string | string[]; note?: string; optional?: boolean }
 export type StepIngredient = Bought | Choice | Made;
 export const isMade = (i: StepIngredient): i is Made => 'from' in i;
 export const isChoice = (i: StepIngredient): i is Choice => 'or' in i;
@@ -58,6 +58,8 @@ export interface Step {
   id?: string;
   part?: string;
   title?: string;
+  /** The whole step can be skipped. */
+  optional?: boolean;
   instruction: string;
   /** Id of an earlier, unattended step this one happens alongside. */
   during?: string;
@@ -173,7 +175,7 @@ export interface Change {
   replace?: [string, string];
   item?: string;
   /** New values for the fields of that ingredient; null takes a field away. */
-  set?: Partial<Record<keyof Bought, Bought[keyof Bought] | null>>;
+  set?: Partial<Record<keyof Bought | 'from', Bought[keyof Bought] | null>>;
   remove?: boolean;
   add?: StepIngredient;
 }
@@ -203,8 +205,9 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
     } else if (c.add) (step.ingredients ??= []).push(c.add);
     else if (at < 0) failed.push(c);
     else if (c.remove) step.ingredients!.splice(at, 1);
-    else if (c.set && !isMade(step.ingredients![at]!)) {
-      const row = eachBought(step.ingredients![at] as Bought | Choice).find(b => b.item === c.item)! as unknown as Record<string, unknown>;
+    else if (c.set) {
+      const found = step.ingredients![at]!;
+      const row = (isMade(found) ? found : eachBought(found).find(b => b.item === c.item)!) as unknown as Record<string, unknown>;
       for (const [field, value] of Object.entries(c.set)) if (value === null) delete row[field]; else row[field] = value;
     }
   }

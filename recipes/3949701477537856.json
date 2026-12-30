@@ -1,0 +1,121 @@
+{
+  "id": "3949701477537856",
+  "sourceHash": "24d5cd137adf",
+  "misfits": [
+    {
+      "source": "1 lime (1 teaspoon finely grated zest plus 1 tablespoon juice)",
+      "problem": "One lime gives both the zest and the juice. As two rows with their own amounts, neither can say \"1 lime\" in a way that scales, because a number in a note does not.",
+      "did": "Listed zest and juice separately, with \"from 1 lime\" in the note on the zest."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Smoky Tomato Pasta With Shrimp and Almonds",
+      "yield": "Serves 4",
+      "totalMinutes": 60,
+      "equipment": [
+        {"item": "medium saucepan", "qty": "1"},
+        {"item": "slotted spoon"},
+        {"item": "immersion blender", "note": "or a standing blender"}
+      ],
+      "steps": [
+        {
+          "id": "fry-shrimp",
+          "part": "Shrimp and almond topping",
+          "title": "Fry the almonds and shrimp",
+          "instruction": "Heat the oil in a medium saucepan over high heat. Once it is hot, add the almonds and fry just until they start to turn light brown, about 30 seconds. Add the shrimp and cook, stirring occasionally, until the almonds are lightly golden and the shrimp is cooked through, another 2 minutes. Take the pan off the heat. With a slotted spoon, transfer the shrimp and almonds to a bowl, leaving the oil in the pan.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"qty": "2/3 cup", "item": "extra-virgin olive oil"},
+            {"qty": "heaping 1/2 cup", "item": "sliced almonds"},
+            {"qty": "12 ounces", "item": "shrimp", "note": "large, peeled, deveined and cut into 3/4-inch pieces"}
+          ],
+          "asides": [{"kind": "know", "text": "The almonds and shrimp give the oil a rich, savory flavor, and that oil is the base of the sauce."}],
+          "makes": ["fried shrimp and almonds", "frying oil"],
+          "source": ["1.1", "1.2", "1.3", "intro.2", "intro.4"]
+        },
+        {
+          "id": "season-shrimp",
+          "part": "Shrimp and almond topping",
+          "title": "Season the topping",
+          "instruction": "Add everything to the bowl with the shrimp and almonds, spooning the oil out of the saucepan. Leave the rest of the oil in the pan for the sauce. Set the topping aside.",
+          "ingredients": [
+            {"from": "fried shrimp and almonds"},
+            {"from": "frying oil", "qty": "3 tablespoons"},
+            {"qty": "1 clove", "item": "garlic", "note": "finely grated"},
+            {"qty": "1/2 cup", "item": "cilantro", "note": "leaves, finely chopped"},
+            {"qty": "1/2 teaspoon", "item": "smoked paprika", "note": "sweet or hot"},
+            {"qty": "1 teaspoon", "item": "lime zest", "note": "finely grated, from 1 lime"},
+            {"qty": "1 tablespoon", "item": "lime juice", "note": "from the same lime"},
+            {"qty": "1/2 teaspoon", "item": "fine sea salt"}
+          ],
+          "makes": "shrimp topping",
+          "source": ["1.4", "1.5"]
+        },
+        {
+          "id": "cook-onions",
+          "part": "Tomato sauce and pasta",
+          "title": "Soften the onions",
+          "instruction": "Return the saucepan of oil to medium-high heat and add everything. Cook, stirring often, until the onions have softened and are starting to turn golden, about 8 minutes.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"from": "frying oil", "qty": "the rest"},
+            {"qty": "2 medium", "item": "onions", "note": "halved and thinly sliced"},
+            {"qty": "2 teaspoons", "item": "fennel seeds", "note": "lightly crushed"},
+            {"qty": "2 teaspoons", "item": "fine sea salt"},
+            {"qty": "2 tablespoons", "item": "water"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "softened onions",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "make-sauce",
+          "part": "Tomato sauce and pasta",
+          "title": "Cook and blend the tomato sauce",
+          "instruction": "Add the tomatoes to the onions and cook, stirring often, until the sauce has turned a deep red and the oil has started to split from it, 10 to 12 minutes more. Add the stock, which is half of the total. Tilt the pan slightly and blend with an immersion blender until smooth.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"from": "softened onions"},
+            {"qty": "1 (14-ounce) can", "item": "crushed tomatoes"},
+            {"or": [{"qty": "1 cup", "item": "chicken stock"}, {"qty": "1 cup", "item": "vegetable stock"}]}
+          ],
+          "asides": [{"kind": "or", "text": "Transfer the sauce to a standing blender and blend until smooth."}],
+          "makes": "blended tomato sauce",
+          "source": ["2.3", "2.4"]
+        },
+        {
+          "id": "cook-pasta",
+          "part": "Tomato sauce and pasta",
+          "title": "Cook the pasta in the sauce",
+          "instruction": "Add the rest of the stock and the water to the sauce and bring to a boil. Add the pasta. Once it has started to soften, stir, then shimmy the uncooked noodles into the sauce. Cook, stirring occasionally, until al dente, about 6 minutes.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"from": "blended tomato sauce"},
+            {"or": [{"qty": "1 cup", "item": "chicken stock"}, {"qty": "1 cup", "item": "vegetable stock"}]},
+            {"qty": "2 1/2 cups", "item": "water"},
+            {"qty": "12 ounces", "item": "angel hair pasta", "note": "or similar"}
+          ],
+          "asides": [{"kind": "know", "text": "The sauce is meant to be more soupy than thick. The pasta soaks up its flavor as it cooks."}],
+          "makes": "pasta in tomato sauce",
+          "source": ["3.1", "3.2", "intro.4", "intro.5"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve",
+          "instruction": "Divide the pasta among {4} bowls and spoon the sauce over it. Top with the shrimp and almonds and serve.",
+          "ingredients": [{"from": "pasta in tomato sauce"}, {"from": "shrimp topping"}],
+          "source": ["4.1", "4.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "It is comforting and familiar, pasta with tomato sauce, but brighter and bolder, with a zesty, crunchy topping.",
+          "source": ["intro.1", "intro.3", "intro.6"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": "1a5a77516427070d",
+  "sourceHash": "97b49987ef79",
+  "recipes": [
+    {
+      "name": "Gingery Meatballs in Tomato Sauce",
+      "yield": "Serves 4",
+      "totalMinutes": 30,
+      "equipment": [{"item": "large skillet with a lid", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "make-meatballs",
+          "part": "Meatballs",
+          "title": "Mix and shape the meatballs",
+          "instruction": "In a large bowl, mix together the ginger, garlic, cumin, salt and coriander. Add the meat, breadcrumbs and cilantro. Gently mix everything together with your hands, taking care not to overwork it, or the meatballs will be tough. Form the mixture into 1 1/4-inch balls.",
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "fresh ginger", "note": "finely grated or minced"},
+            {"qty": "3 cloves", "item": "garlic", "note": "finely grated or minced"},
+            {"qty": "1 teaspoon", "item": "ground cumin"},
+            {"or": [{"qty": "1 teaspoon", "item": "fine sea salt"}, {"qty": "1 teaspoon", "item": "table salt"}]},
+            {"qty": "1/2 teaspoon", "item": "ground coriander"},
+            {"or": [
+              {"qty": "1 pound", "item": "ground pork"},
+              {"qty": "1 pound", "item": "ground turkey"},
+              {"qty": "1 pound", "item": "ground chicken"},
+              {"qty": "1 pound", "item": "ground beef"},
+              {"qty": "1 pound", "item": "ground lamb"},
+              {"qty": "1 pound", "item": "vegan meat"}
+            ]},
+            {"or": [{"qty": "1/2 cup", "item": "panko"}, {"qty": "1/2 cup", "item": "plain breadcrumbs"}]},
+            {"qty": "2 tablespoons", "item": "cilantro", "note": "leaves and tender stems, finely chopped"}
+          ],
+          "makes": "raw meatballs",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5", "intro.4"]
+        },
+        {
+          "id": "brown-meatballs",
+          "part": "Meatballs",
+          "title": "Brown the meatballs",
+          "instruction": "Heat a large skillet over medium-high heat, then add the oil and let it heat until it thins out. Add the meatballs in one layer. Cook, turning them and shaking the pan, until they are browned all over, 5 to 7 minutes.",
+          "minutes": {"active": 5},
+          "ingredients": [{"qty": "2 tablespoons", "item": "extra-virgin olive oil"}, {"from": "raw meatballs"}],
+          "makes": "browned meatballs",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "simmer-sauce",
+          "part": "Tomato sauce",
+          "title": "Simmer the meatballs with the tomatoes",
+          "instruction": "Move the meatballs to one side of the pan, scraping up any browned bits. Add the ginger to the empty side and sauté for 1 minute. Add the tomatoes, the fish sauce or soy sauce, and the salt to the same side. When the tomatoes are simmering, cover the pan and lower the heat to medium. Cook until the meatballs are no longer pink at the center, about 5 to 8 minutes longer.",
+          "minutes": {"active": 1, "wait": 5},
+          "ingredients": [
+            {"from": "browned meatballs"},
+            {"qty": "1 tablespoon", "item": "fresh ginger", "note": "finely grated or minced"},
+            {"qty": "2 cups", "item": "fresh tomatoes", "note": "ripe or overripe, diced"},
+            {"or": [{"qty": "1 teaspoon", "item": "fish sauce"}, {"qty": "1 teaspoon", "item": "soy sauce"}]},
+            {"qty": "1 pinch", "item": "salt"}
+          ],
+          "makes": "meatballs in sauce",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "finish",
+          "part": "To serve",
+          "title": "Season and serve",
+          "instruction": "Uncover the pan and mix the scallions into the sauce. Squeeze lime juice all over everything, then stir together. Taste, and add salt and more lime juice as needed. Serve the meatballs sprinkled with cumin and topped with cilantro.",
+          "ingredients": [
+            {"from": "meatballs in sauce"},
+            {"qty": "4", "item": "scallions", "note": "thinly sliced"},
+            {"qty": "1", "item": "lime", "note": "halved"},
+            {"item": "salt", "note": "as needed"},
+            {"item": "ground cumin", "note": "more, for serving"},
+            {"item": "cilantro", "note": "more, for serving"}
+          ],
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Tomatoes",
+          "text": "This is a perfect place to use up overripe summer tomatoes, and just-ripe ones work well too. Because they are fresh and cook only briefly, the sauce is lighter and brighter than one made with canned tomatoes.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        },
+        {"title": "Serving", "text": "Serve it with crusty bread or rice to catch all of the zippy, fragrant sauce.", "source": ["intro.5"]}
+      ],
+      "readers": [
+        {
+          "says": "Every kind of ground meat that readers tried turned out well. Turkey is the most used, and the favorite of one reader who has made it with beef, turkey and pork. Others used chicken, beef, pork, lamb, and a mix of lamb and turkey. One reader who used pork does not think it would work well with anything else.",
+          "tried": [1, 2, 3, 5, 6, 7, 8, 9, 15, 22, 25, 29],
+          "said": [28]
+        },
+        {
+          "says": "Canned tomatoes work when there are no good fresh ones. Four readers used them, and three name a can of diced or chopped tomatoes. One of those gives the size, 14 ounces.",
+          "tried": [6, 10, 14, 25],
+          "change": [{"step": "simmer-sauce", "item": "fresh tomatoes", "set": {"item": "canned diced tomatoes", "qty": "1 (14-ounce) can", "note": null}}]
+        },
+        {
+          "says": "One reader had only enough fresh tomatoes for 1 cup, and used Trader Joe’s canned fire-roasted tomatoes for the second cup.",
+          "tried": [14],
+          "change": [
+            {"step": "simmer-sauce", "item": "fresh tomatoes", "set": {"qty": "1 cup"}},
+            {"step": "simmer-sauce", "add": {"qty": "1 cup", "item": "canned fire-roasted tomatoes"}}
+          ]
+        },
+        {
+          "says": "One reader used fresh cherry tomatoes.",
+          "tried": [1],
+          "change": [{"step": "simmer-sauce", "item": "fresh tomatoes", "set": {"item": "cherry tomatoes", "note": "diced"}}]
+        },
+        {"says": "Roasted tomatoes work too. One reader used summer tomatoes they had roasted and frozen, and another used packets of roasted tomatoes from Costco.", "tried": [4, 20]},
+        {
+          "says": "One reader uses Roma tomatoes, which are always available. They are sometimes bland, so the reader adds a bit of brown sugar and a squeeze of tomato paste.",
+          "tried": [9],
+          "change": [
+            {"step": "simmer-sauce", "item": "fresh tomatoes", "set": {"item": "Roma tomatoes", "note": "diced"}},
+            {"step": "simmer-sauce", "add": {"item": "brown sugar", "note": "a bit, if the tomatoes are bland"}},
+            {"step": "simmer-sauce", "add": {"item": "tomato paste", "note": "a squeeze, if the tomatoes are bland"}},
+            {
+              "step": "simmer-sauce",
+              "replace": [
+                "and the salt to the same side.",
+                "and the salt to the same side. If the tomatoes are bland, add the brown sugar and tomato paste."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "You may want more sauce. One reader would double it next time, and another would not hesitate to add more tomatoes.",
+          "said": [8, 30]
+        },
+        {
+          "says": "For even more sauce, one reader may use a 28-ounce can of tomatoes next time.",
+          "said": [1],
+          "change": [{"step": "simmer-sauce", "item": "fresh tomatoes", "set": {"item": "canned tomatoes", "qty": "1 (28-ounce) can", "note": null}}]
+        },
+        {
+          "says": "Three readers added an egg to the meatballs, one of them for texture. Two others suggest it, and one of those thinks it would make the meatballs more tender and help them hold together.",
+          "tried": [4, 13, 25],
+          "said": [12, 18],
+          "change": [
+            {"step": "make-meatballs", "add": {"qty": "1", "item": "egg"}},
+            {"step": "make-meatballs", "replace": ["Add the meat, breadcrumbs and cilantro.", "Add the meat, egg, breadcrumbs and cilantro."]}
+          ]
+        },
+        {
+          "says": "One reader put the shaped meatballs in the freezer for a few minutes to firm up. They browned beautifully and did not fall apart.",
+          "tried": [22],
+          "change": [{"step": "make-meatballs", "replace": ["into 1 1/4-inch balls.", "into 1 1/4-inch balls. Put them in the freezer for a few minutes to firm up."]}]
+        },
+        {
+          "says": "One reader refrigerated the meatballs for a couple of hours before cooking them, but is not sure it is necessary.",
+          "tried": [28],
+          "change": [{"step": "make-meatballs", "replace": ["into 1 1/4-inch balls.", "into 1 1/4-inch balls. Refrigerate them for a couple of hours before cooking."]}]
+        },
+        {
+          "says": "If your meatballs crumble, one reader suggests chilling the mixture for a little while, rolling the balls with wet hands, and cooking them before they get soft again. They do this with other meatballs and had not made these.",
+          "said": [19]
+        },
+        {
+          "says": "One reader leaves out the crumbs. They shape the meatballs with damp hands and let them rest a bit, and the meat stays in little balls.",
+          "tried": [9],
+          "change": [
+            {"step": "make-meatballs", "item": "panko", "remove": true},
+            {"step": "make-meatballs", "replace": ["Add the meat, breadcrumbs and cilantro.", "Add the meat and cilantro."]},
+            {"step": "make-meatballs", "replace": ["Form the mixture into 1 1/4-inch balls.", "With damp hands, form the mixture into 1 1/4-inch balls, then let them rest a bit."]}
+          ]
+        },
+        {
+          "says": "One reader argues that panko is wasted in a meatball. It costs a lot more than other breadcrumbs, and it breaks down completely once it absorbs liquid and cooks.",
+          "said": [23]
+        },
+        {
+          "says": "One reader has never had trouble with the meatballs sticking. They think that is because they heat the skillet first, then add the oil and let it spread, as the recipe says.",
+          "tried": [2]
+        },
+        {"says": "The best tool for mixing the meat gently, one reader says, is a Danish dough whisk.", "tried": [24]},
+        {
+          "says": "One reader put both tablespoons of ginger in the meatballs by accident, and grated more for the sauce. They loved it, and will do it on purpose next time.",
+          "tried": [14],
+          "change": [{"step": "make-meatballs", "item": "fresh ginger", "set": {"qty": "2 tablespoons"}}]
+        },
+        {"says": "The dish tastes quite gingery, which one reader liked. Another used the full amount of ginger and thought it was perfect.", "tried": [13, 22]},
+        {"says": "Soy sauce works well in place of fish sauce, say the four readers who used it.", "tried": [2, 3, 6, 16]},
+        {"says": "One reader says to use the fish sauce, and not to skimp on it, especially with turkey or chicken. Another used a little less, and the dish was fabulous.", "tried": [7], "against": [15]},
+        {
+          "says": "One reader used both, 1 teaspoon of fish sauce and 1 teaspoon of soy sauce, and it was wonderful. Another recommends the same.",
+          "tried": [29],
+          "said": [12],
+          "change": [
+            {"step": "simmer-sauce", "item": "fish sauce", "remove": true},
+            {"step": "simmer-sauce", "add": {"qty": "1 teaspoon", "item": "fish sauce"}},
+            {"step": "simmer-sauce", "add": {"qty": "1 teaspoon", "item": "soy sauce"}},
+            {"step": "simmer-sauce", "replace": ["the fish sauce or soy sauce, and the salt", "the fish sauce, the soy sauce and the salt"]}
+          ]
+        },
+        {
+          "says": "One reader suggests adding a splash of chicken broth to the sauce.",
+          "said": [12],
+          "change": [
+            {"step": "simmer-sauce", "add": {"item": "chicken broth", "note": "a splash"}},
+            {"step": "simmer-sauce", "replace": ["and the salt to the same side.", "the salt and the broth to the same side."]}
+          ]
+        },
+        {
+          "says": "One reader who used chicken and some fish sauce in the meatballs felt the dish needed more fat. They may add tomato paste and coconut milk next time, and like the idea of beans. Another also likes the idea of coconut.",
+          "said": [5, 6]
+        },
+        {"says": "One reader used less oil in the pan, with chicken.", "tried": [25]},
+        {"says": "One reader used lots of lime juice.", "tried": [1]},
+        {
+          "says": "One reader had no cilantro, and the dish was still fine without it.",
+          "tried": [1],
+          "change": [
+            {"step": "make-meatballs", "item": "cilantro", "remove": true},
+            {"step": "make-meatballs", "replace": ["Add the meat, breadcrumbs and cilantro.", "Add the meat and breadcrumbs."]},
+            {"step": "finish", "item": "cilantro", "remove": true},
+            {"step": "finish", "replace": ["sprinkled with cumin and topped with cilantro", "sprinkled with cumin"]}
+          ]
+        },
+        {
+          "says": "If cilantro tastes soapy to you, one reader suggests flat-leaf parsley, and would double the quantity because it is much milder.",
+          "said": [17],
+          "change": [
+            {"step": "make-meatballs", "item": "cilantro", "set": {"item": "flat-leaf parsley", "qty": "4 tablespoons"}},
+            {"step": "make-meatballs", "replace": ["breadcrumbs and cilantro", "breadcrumbs and parsley"]},
+            {"step": "finish", "item": "cilantro", "set": {"item": "flat-leaf parsley"}},
+            {"step": "finish", "replace": ["topped with cilantro", "topped with parsley"]}
+          ]
+        },
+        {"says": "One reader uses parsley and cilantro with a few basil leaves, blitzed in a mini food processor.", "tried": [9]},
+        {"says": "One reader is going to try it with mint.", "said": [26]},
+        {
+          "says": "One reader added a grated zucchini to the meatballs, and says a grated carrot could go in too.",
+          "tried": [11],
+          "change": [
+            {"step": "make-meatballs", "add": {"qty": "1", "item": "zucchini", "note": "grated"}},
+            {"step": "make-meatballs", "replace": ["Add the meat, breadcrumbs and cilantro.", "Add the meat, zucchini, breadcrumbs and cilantro."]}
+          ]
+        },
+        {
+          "says": "One reader added mushrooms along with the tomatoes.",
+          "tried": [3],
+          "change": [
+            {"step": "simmer-sauce", "add": {"item": "mushrooms"}},
+            {"step": "simmer-sauce", "replace": ["Add the tomatoes,", "Add the tomatoes, the mushrooms,"]}
+          ]
+        },
+        {"says": "One reader put the scallions in the meatballs, and also added roasted pine nuts and chile crisp.", "tried": [4]},
+        {
+          "says": "You can cook it ahead as far as the end of the simmering, then reheat and finish it. One reader did that about 2 hours ahead. The tomatoes had really cooked down and were delicious. Another would do the same and refrigerate it, to let the flavors meld.",
+          "tried": [30],
+          "said": [21]
+        },
+        {
+          "says": "One reader thinks the recipe really serves only 3. Each person had 5 or 6 meatballs. Another shaped the mixture into 6 little burgers, which fed two people dinner and lunch the next day.",
+          "tried": [13, 24]
+        },
+        {
+          "says": "Readers served it over rice, basmati rice or rice pilaf, with green beans and salad or a tossed salad. One may try a dollop of fresh ricotta, or some chopped ricotta salata, in the center of the rice.",
+          "tried": [4, 13, 14, 22]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [27]
+}

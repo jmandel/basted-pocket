@@ -277,15 +277,15 @@ function StepItem({ step: s, k, recipe: r, original, how, theirs, done, next, ch
     if (!isMade(i)) return [<li key={key}><Row v={view(i)} how={how} /></li>];
     const from = r.steps.findIndex(x => madeBy(x).includes(i.from));
     // What the last step just left in the bowl needs no reminder, unless only part of it is used.
-    if (from === k - 1 && madeBy(r.steps[from]!).length === 1 && !i.qty && !i.note) return [];
+    if (from === k - 1 && madeBy(r.steps[from]!).length === 1 && !i.qty && !i.note && !i.optional) return [];
     const also = others(i.also);
-    return [<li key={key}><span className="row">{i.qty && <span className="amount">{say({ text: tidy(i.qty) }, how)}</span>} <span className="food">{i.from} <span className="note">from step {from + 1}{also && `, ${say(also, how)}`}{i.note && `, ${i.note}`}</span></span></span></li>];
+    return [<li key={key}><span className="row">{i.qty && <span className="amount">{say({ text: tidy(i.qty) }, how)}</span>} <span className="food">{i.from} <span className="note">from step {from + 1}{also && `, ${say(also, how)}`}{i.note && `, ${i.note}`}{i.optional && ', optional'}</span></span></span></li>];
   });
   // Said where the waiting starts, so it is read in time to use it.
   const meanwhile = r.steps.flatMap((x, m) => (s.id && x.during === s.id ? [m + 1] : []));
   return (
     <li className={['step', done && 'done', next && 'next'].filter(Boolean).join(' ')}>
-      <label><input type="checkbox" checked={done} onChange={onTick} aria-label={`Step ${k + 1} done`} /><span className="n">{k + 1}</span>{s.title && <span className="title">{words(s.title, how)}</span>}</label>
+      <label><input type="checkbox" checked={done} onChange={onTick} aria-label={`Step ${k + 1} done`} /><span className="n">{k + 1}</span>{s.title && <span className="title">{words(s.title, how)}{s.optional && <span className="note">, optional</span>}</span>}</label>
       {!(done && s.title) && (
         <div>
           {changed && <p className="note">Changed by a note you ticked.</p>}

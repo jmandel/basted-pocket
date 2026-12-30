@@ -1,0 +1,294 @@
+{
+  "id": "e5de18b0cef7efff",
+  "sourceHash": "2ac3edb5298b",
+  "recipes": [
+    {
+      "name": "Coconut-Poached Fish With Bok Choy",
+      "yield": "Serves 4",
+      "totalMinutes": 25,
+      "equipment": [{"item": "large sauté pan with a lid", "qty": "1"}],
+      "steps": [
+        {
+          "id": "season-fish",
+          "title": "Season the fish",
+          "instruction": "Season the fish well with salt.",
+          "ingredients": [
+            {"qty": "4 (6-ounce) fillets", "item": "flaky white fish", "note": "such as cod"},
+            {"item": "kosher salt", "note": "to season well"}
+          ],
+          "makes": "seasoned fish",
+          "source": ["1.1"]
+        },
+        {
+          "id": "cook-aromatics",
+          "title": "Cook the shallot, garlic, ginger and chile",
+          "instruction": "Heat the oil in a large sauté pan over medium heat. Add the shallot, garlic, ginger and chile. Cook, stirring often, until they become translucent, about 2 minutes. Season with salt.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"or": [{"qty": "2 tablespoons", "item": "canola oil"}, {"qty": "2 tablespoons", "item": "vegetable oil"}]},
+            {"qty": "1 large", "item": "shallot", "note": "thinly sliced"},
+            {"qty": "2 cloves", "item": "garlic", "note": "thinly sliced"},
+            {"qty": "1 (2-inch) piece", "item": "fresh ginger", "note": "peeled and cut into thin matchsticks"},
+            {"or": [
+              {"qty": "1", "item": "Thai chile", "note": "fresh, thinly sliced"},
+              {"qty": "1", "item": "serrano chile", "note": "fresh, thinly sliced"}
+            ]},
+            {"item": "kosher salt", "note": "to taste"}
+          ],
+          "makes": "cooked aromatics",
+          "source": ["1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "make-broth",
+          "title": "Make the coconut broth",
+          "instruction": "Add the coconut milk, fish sauce and brown sugar to the pan. Whisk until everything is combined and the sugar dissolves. Bring to a gentle simmer.",
+          "ingredients": [
+            {"from": "cooked aromatics"},
+            {"qty": "2 (13 1/2-ounce) cans", "item": "coconut milk"},
+            {"qty": "1 1/2 teaspoons", "item": "fish sauce"},
+            {"qty": "1 teaspoon", "item": "light brown sugar"}
+          ],
+          "makes": "coconut broth",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "poach-fish",
+          "title": "Poach the fish",
+          "instruction": "Add the fish to the broth and turn the heat down to low. Cover and cook until the fish is just cooked through and opaque, about 6 to 8 minutes. Carefully take out the fish and put it in serving bowls. Leave the broth in the pan, because it does double duty: it cooks the fish gently, then wilts the bok choy.",
+          "minutes": {"wait": 6},
+          "ingredients": [{"from": "seasoned fish"}, {"from": "coconut broth"}],
+          "makes": ["poached fish", "hot coconut broth"],
+          "source": ["2.3", "2.4", "2.5", "intro.2"]
+        },
+        {
+          "id": "cook-bok-choy",
+          "title": "Cook the bok choy in the broth",
+          "instruction": "Add the bok choy to the broth and turn the heat to medium-low. Cook until the leaves are wilted and the stems are tender, about 1 to 2 minutes.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "hot coconut broth"},
+            {"qty": "about 7 ounces", "item": "baby bok choy", "note": "ends trimmed, stalks separated"}
+          ],
+          "asides": [{"kind": "or", "text": "If you can’t get bok choy, use another sturdy green, such as kale or napa cabbage."}],
+          "makes": "bok choy in broth",
+          "source": ["3.1", "3.2", "intro.3"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Divide the bok choy evenly among the bowls, alongside the fish, and ladle the coconut broth over each portion. Top with the cilantro, the scallions and a good squeeze of lime. Garnish with flaky salt, if you like, and serve with the rest of the lime wedges on the side.",
+          "ingredients": [
+            {"from": "poached fish"},
+            {"from": "bok choy in broth"},
+            {"qty": "1/4 cup", "item": "cilantro", "note": "leaves and tender stems, roughly chopped"},
+            {"qty": "2 tablespoons", "item": "scallions", "note": "greens only, thinly sliced"},
+            {"qty": "1", "item": "lime", "note": "cut into wedges"},
+            {"item": "flaky salt", "note": "for garnish", "optional": true}
+          ],
+          "source": ["4.1", "4.2", "4.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to serve with it",
+          "text": "Serve with steamed jasmine rice, to soak up some of the fragrant coconut broth.",
+          "source": ["intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The bok choy is awkward to eat whole. Two readers cut it into smaller pieces, one of them 2 inches long. Two more would slice or chop it next time, and another would trim off more of the stem.",
+          "tried": [6, 25],
+          "said": [8, 19, 29],
+          "change": [{"step": "cook-bok-choy", "item": "baby bok choy", "set": {"note": "ends trimmed, stalks separated and cut into 2-inch pieces"}}]
+        },
+        {
+          "says": "One reader weighed out the bok choy and found it was not enough for their taste. Next time they would use about twice as much.",
+          "said": [18],
+          "change": [{"step": "cook-bok-choy", "item": "baby bok choy", "set": {"qty": "about 14 ounces"}}]
+        },
+        {
+          "says": "For a smaller amount of coconut milk, one reader used one can of full-fat with a little water. Another found 2 cans overkill and would use one next time. A third would not reduce the liquid, because you need it to poach the fish well.",
+          "tried": [5],
+          "said": [3],
+          "against": [21],
+          "change": [
+            {"step": "make-broth", "item": "coconut milk", "set": {"qty": "1 (13 1/2-ounce) can", "note": "full-fat"}},
+            {"step": "make-broth", "add": {"item": "water", "note": "a little"}},
+            {"step": "make-broth", "replace": ["Add the coconut milk, fish sauce", "Add the coconut milk, a little water, the fish sauce"]}
+          ]
+        },
+        {
+          "says": "Cooking for 2, one reader used one can of coconut milk and salmon in place of the cod, and kept the shallot, garlic and ginger as written. They found it very satisfying.",
+          "tried": [15]
+        },
+        {
+          "says": "One reader liked it just the same with light coconut milk as with regular. Another says not to bother with light, and that a good full-fat coconut milk is the key to dishes like this.",
+          "tried": [20],
+          "said": [16]
+        },
+        {
+          "says": "Which coconut milk to buy: one reader recommends Chaokoh over American brands and store brands, and another suggests any Thai or Indian brand. A third used Thai Kitchen and found the dish delicious. A fourth bought Chaokoh and thought it tasted great, but won’t buy it again, because PETA reports that monkeys are mistreated to pick the coconuts.",
+          "tried": [7, 17],
+          "said": [16, 24]
+        },
+        {
+          "says": "Two readers left out the sugar and called the recipe delicious or great. Two more say it is not needed, one because coconut milk is sweet enough.",
+          "tried": [20, 27],
+          "said": [9, 16],
+          "change": [
+            {"step": "make-broth", "item": "light brown sugar", "remove": true},
+            {"step": "make-broth", "replace": ["Add the coconut milk, fish sauce and brown sugar to the pan. Whisk until everything is combined and the sugar dissolves.", "Add the coconut milk and fish sauce to the pan. Whisk until combined."]}
+          ]
+        },
+        {
+          "says": "Other readers wanted more sugar. One used 2 teaspoons. Another found the recipe perfect as written and asks why it would need more sugar or salt.",
+          "tried": [26, 18, 21, 25],
+          "against": [19],
+          "change": [{"step": "make-broth", "item": "light brown sugar", "set": {"qty": "2 teaspoons"}}]
+        },
+        {
+          "says": "One reader used 1 tablespoon of buckwheat honey in place of the brown sugar.",
+          "tried": [2],
+          "change": [
+            {"step": "make-broth", "item": "light brown sugar", "set": {"item": "honey", "qty": "1 tablespoon", "note": "buckwheat"}},
+            {"step": "make-broth", "replace": ["and brown sugar", "and honey"]},
+            {"step": "make-broth", "replace": ["the sugar dissolves", "the honey dissolves"]}
+          ]
+        },
+        {"says": "Three readers wanted more salt.", "tried": [9, 18, 21], "against": [19]},
+        {
+          "says": "One reader doubled the garlic, shallot and chile, and thinks it would have been a bit bland otherwise.",
+          "tried": [22],
+          "change": [
+            {"step": "cook-aromatics", "item": "shallot", "set": {"qty": "2 large"}},
+            {"step": "cook-aromatics", "item": "garlic", "set": {"qty": "4 cloves"}},
+            {"step": "cook-aromatics", "item": "Thai chile", "set": {"qty": "2"}},
+            {"step": "cook-aromatics", "item": "serrano chile", "set": {"qty": "2"}}
+          ]
+        },
+        {
+          "says": "One reader tripled the garlic, and it was delicious.",
+          "tried": [7],
+          "change": [{"step": "cook-aromatics", "item": "garlic", "set": {"qty": "6 cloves"}}]
+        },
+        {
+          "says": "One reader used 1 teaspoon of green curry paste, and the whole family loved the dish.",
+          "tried": [8]
+        },
+        {
+          "says": "Several others suggest curry paste. One says to stir in a dollop of green curry paste, such as Mae Ploy, while you cook the shallot and garlic, to amp up the flavor.",
+          "said": [16, 2, 4, 9, 24],
+          "change": [
+            {"step": "cook-aromatics", "add": {"item": "green curry paste", "note": "a dollop"}},
+            {"step": "cook-aromatics", "replace": ["Add the shallot, garlic, ginger and chile.", "Add the shallot, garlic, ginger, chile and curry paste."]}
+          ]
+        },
+        {
+          "says": "Two readers wanted more heat, and one of them added a dash of hot sauce. Another liked it even better with a generous squirt of sriracha and a little rice.",
+          "tried": [1, 9, 20]
+        },
+        {
+          "says": "Readers were generous with the lime, and one warns not to forget it, or the cilantro and scallions.",
+          "tried": [1, 5, 9, 25],
+          "said": [21]
+        },
+        {
+          "says": "The crunch and flavor of the ginger matchsticks are wonderful, one reader found, and well worth the small effort of cutting them.",
+          "tried": [13]
+        },
+        {
+          "says": "One reader used frozen minced garlic and ginger, and plenty of both.",
+          "tried": [5]
+        },
+        {
+          "says": "One reader used a jalapeño in place of the chile, because they had one.",
+          "tried": [20],
+          "change": [
+            {"step": "cook-aromatics", "item": "Thai chile", "remove": true},
+            {"step": "cook-aromatics", "add": {"qty": "1", "item": "jalapeño", "note": "thinly sliced"}},
+            {"step": "cook-aromatics", "replace": ["garlic, ginger and chile", "garlic, ginger and jalapeño"]}
+          ]
+        },
+        {
+          "says": "For a small child, one reader poached the fish with only a knob of ginger and no chile. They took out the fish and ladled off the child’s broth, then added the sliced serrano and chopped ginger with the vegetable. In those few minutes the chile still came through the broth wonderfully.",
+          "tried": [12]
+        },
+        {
+          "says": "One reader put frozen cod straight into the broth and cooked it a few extra minutes.",
+          "tried": [5],
+          "change": [
+            {"step": "season-fish", "item": "flaky white fish", "set": {"note": "such as cod, still frozen"}},
+            {"step": "poach-fish", "replace": ["about 6 to 8 minutes", "a few minutes longer than the usual 6 to 8 minutes"]},
+            {"step": "poach-fish", "minutes": {"wait": 6, "atLeast": true}}
+          ]
+        },
+        {"says": "One reader thawed frozen cod in a bowl of water while they got everything else ready. It cooked quickly. Another has made this twice with frozen cod.", "tried": [8, 20]},
+        {
+          "says": "Two readers used halibut, and both liked it.",
+          "tried": [7, 22],
+          "change": [{"step": "season-fish", "item": "flaky white fish", "set": {"item": "halibut", "note": null}}]
+        },
+        {"says": "One reader used orange roughy in place of the cod, with a mix of bok choy and napa cabbage. They found it delicious.", "tried": [29]},
+        {"says": "One reader guesses that pickerel, also called walleye, would be even better than cod.", "said": [13]},
+        {
+          "says": "One reader poached chicken breast in place of the fish, and it came out beautifully. They left it in the pan, simmered the bok choy on top for a few minutes, and took out the vegetables. The longer the chicken stays in the broth, the more tender it gets. They also used extra ginger, garlic, shallot and fish sauce, and a few drops of Maggi seasoning.",
+          "tried": [28]
+        },
+        {
+          "says": "One reader left out the fish sauce, because dishes with it work for them only half the time. They count this among their best three recipes from the site.",
+          "tried": [26],
+          "change": [
+            {"step": "make-broth", "item": "fish sauce", "remove": true},
+            {"step": "make-broth", "replace": ["Add the coconut milk, fish sauce and brown sugar", "Add the coconut milk and brown sugar"]}
+          ]
+        },
+        {
+          "says": "The same reader used 1 clove of garlic in place of 2.",
+          "tried": [26],
+          "change": [{"step": "cook-aromatics", "item": "garlic", "set": {"qty": "1 clove"}}]
+        },
+        {
+          "says": "With no fish sauce, one reader used a splash of soy sauce and a dollop of Trader Joe’s yuzu miso.",
+          "tried": [5],
+          "change": [
+            {"step": "make-broth", "item": "fish sauce", "remove": true},
+            {"step": "make-broth", "add": {"qty": "1 splash", "item": "soy sauce"}},
+            {"step": "make-broth", "add": {"item": "miso", "note": "a dollop of yuzu miso"}},
+            {"step": "make-broth", "replace": ["Add the coconut milk, fish sauce and brown sugar", "Add the coconut milk, soy sauce, miso and brown sugar"]}
+          ]
+        },
+        {
+          "says": "In place of the bok choy, readers used spinach, chard, which took longer to cook, and a mound of thinly sliced green cabbage, which took a few minutes.",
+          "tried": [5, 14, 12]
+        },
+        {
+          "says": "One reader added a handful of quartered white mushrooms with the garlic, ginger and shallot, and found it particularly delicious.",
+          "tried": [20],
+          "change": [
+            {"step": "cook-aromatics", "add": {"qty": "1 handful", "item": "white mushrooms", "note": "quartered"}},
+            {"step": "cook-aromatics", "replace": ["Add the shallot, garlic, ginger and chile.", "Add the shallot, garlic, ginger, chile and mushrooms."]}
+          ]
+        },
+        {"says": "One reader started by cooking small mushrooms in coconut fat, and another added shiitakes.", "tried": [27, 9]},
+        {"says": "One reader cooked matchsticks of red bell pepper with the shallot.", "tried": [5]},
+        {"says": "One reader added blanched broccoli florets, for more vegetables.", "tried": [1]},
+        {
+          "says": "With only one can of coconut milk, one reader added 14 ounces of canned chopped tomatoes with their juice, curry powder to taste and 1/4 cup of shiitakes. It was more like an Indian fish curry, and delicious.",
+          "tried": [30]
+        },
+        {"says": "One reader made it in a wok, otherwise exactly as written, and loved it.", "tried": [13]},
+        {
+          "says": "One reader served it with rice noodles tossed in the sauce, and another suggests rice noodles too.",
+          "tried": [15],
+          "said": [24]
+        },
+        {
+          "says": "It was even better the second night, one reader found, reheated over medium-low heat with the leftover rice. It turned into something like risotto.",
+          "tried": [25]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [10, 11, 23]
+}

@@ -1,0 +1,307 @@
+{
+  "id": "68c5081a2faf4afb",
+  "sourceHash": "d40542f7d646",
+  "corrections": [
+    "The page gives a total of 2 hours 10 minutes, but the chilling, baking and cooling alone take at least 3 hours.",
+    "The recipe points to a tip about slicing the apples that was not saved. The original page has it."
+  ],
+  "misfits": [
+    {
+      "source": "Ice water, as needed … Drizzle 1/4 cup ice water … You may need an additional tablespoon or two of ice water",
+      "problem": "The extra water is only for a dough that needs it. \"optional\" fails check, because the ingredient line does not use the word.",
+      "did": "Gave it a row of its own with the note \"only if needed\"."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Tahini Apple Tart",
+      "yield": "Serves 8",
+      "totalMinutes": 130,
+      "equipment": [
+        {"item": "rolling pin"},
+        {"item": "baking sheet", "qty": "1", "grows": true, "note": "lined with parchment"},
+        {"item": "pastry brush"}
+      ],
+      "steps": [
+        {
+          "id": "mix-dough",
+          "part": "Dough",
+          "title": "Coat and flatten the butter",
+          "instruction": "Whisk together the flour, sugar and salt in a large bowl. Dump in the cold butter and toss until it is coated in the flour mixture, separating any pieces that stick together. Use your fingers to smush and flatten each piece once.",
+          "ingredients": [
+            {"qty": "1 1/2 cups", "item": "all-purpose flour"},
+            {"qty": "1 tablespoon", "item": "sugar"},
+            {"qty": "1 1/4 teaspoons", "item": "kosher salt", "note": "such as Diamond Crystal"},
+            {"qty": "3/4 cup", "also": "170 g", "item": "unsalted butter", "note": "cut into small cubes, chilled"}
+          ],
+          "makes": "flour and butter mixture",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "knead-dough",
+          "part": "Dough",
+          "title": "Bring the dough together",
+          "instruction": "Drizzle the {1/4 cup} of ice water over the flour mixture. Run your fingers through it repeatedly, as if rummaging through a drawer, until combined. The dough will look dry at first, then become very shaggy. Transfer it to a clean work surface and knead it together with your palms, forming a ball with no dry spots. If it does not come together, add another {1 to 2 tablespoons} of ice water. Even then it will be shaggy, not smooth or shiny.",
+          "ingredients": [
+            {"from": "flour and butter mixture"},
+            {"qty": "1/4 cup", "item": "ice water"},
+            {"qty": "1 to 2 tablespoons", "item": "ice water", "note": "only if needed"}
+          ],
+          "makes": "shaggy dough",
+          "source": ["2.1", "2.2", "2.3", "2.4", "2.5"]
+        },
+        {
+          "id": "chill-dough",
+          "part": "Dough",
+          "title": "Chill the dough for 2 hours",
+          "instruction": "Wrap the dough in plastic wrap and flatten it with your hands into a round disc about 1 inch thick. Chill for 2 hours, or up to 3 days.",
+          "minutes": {"wait": 120},
+          "ingredients": [{"from": "shaggy dough"}],
+          "makes": "chilled dough",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "roll-dough",
+          "part": "Dough",
+          "title": "Roll out the dough",
+          "instruction": "Lightly dust a clean work surface with flour. Roll out the dough into a 14-inch round, turning it between rolls so that it does not stick. Gently gather both ends of the dough and transfer it to a baking sheet lined with parchment. Refrigerate it while you make the sesame spread and the apple filling.",
+          "ingredients": [{"from": "chilled dough"}, {"item": "all-purpose flour", "note": "more, as needed, for dusting"}],
+          "makes": "rolled dough",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "make-spread",
+          "part": "Sesame spread",
+          "title": "Make the sesame spread",
+          "instruction": "In a medium bowl, whisk everything together until smooth.",
+          "ingredients": [
+            {"qty": "1/3 cup", "item": "tahini"},
+            {"qty": "3 tablespoons", "item": "sugar"},
+            {"qty": "3 tablespoons", "item": "unsalted butter", "note": "at room temperature"},
+            {"qty": "1 large", "item": "egg"},
+            {"qty": "1/4 teaspoon", "item": "kosher salt"}
+          ],
+          "asides": [{"kind": "know", "text": "You can make the spread 5 days ahead. Bring it to room temperature before using it, so that it spreads easily."}],
+          "makes": "sesame spread",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "make-filling",
+          "part": "Apple filling",
+          "title": "Heat the oven and make the apple filling",
+          "instruction": "Heat the oven to 375°F. Peel, core and thinly slice the apples. In a large bowl, toss them with everything else until the sugar feels like it has dissolved.",
+          "ingredients": [
+            {"qty": "2 pounds", "also": "about 6 medium", "item": "apples", "note": "crisp and tart, such as Honeycrisp or Pink Lady"},
+            {"or": [{"qty": "1 tablespoon", "item": "cider vinegar"}, {"qty": "1 tablespoon", "item": "lemon juice"}]},
+            {"qty": "3 tablespoons", "item": "sugar"},
+            {"qty": "1 teaspoon", "item": "ground cardamom"}
+          ],
+          "makes": "apple filling",
+          "source": ["6.1", "6.2", "6.3"]
+        },
+        {
+          "id": "fill-tart",
+          "part": "Tart",
+          "title": "Fill and fold the tart",
+          "instruction": "Take the dough out of the fridge and plop the sesame spread in the center. Spread it out evenly with the back of a spoon, leaving a 2-inch border. Arrange the apples on top in whatever manner you like. Fold the edges of the dough over the apples to form the crust. Brush the dough with cream and sprinkle it with the sesame seeds and sugar.",
+          "ingredients": [
+            {"from": "rolled dough"},
+            {"from": "sesame spread"},
+            {"from": "apple filling"},
+            {"item": "heavy cream", "note": "for brushing"},
+            {"qty": "1 to 2 tablespoons", "item": "white sesame seeds"},
+            {"item": "sugar", "note": "more, for sprinkling"}
+          ],
+          "makes": "unbaked tart",
+          "source": ["7.1", "7.2", "7.3", "7.4"]
+        },
+        {
+          "id": "bake-tart",
+          "part": "Tart",
+          "title": "Bake the tart",
+          "instruction": "Bake on the bottom rack until the crust is deeply golden brown and the apples are tender, 40 to 50 minutes. Rotate the pan halfway through.",
+          "minutes": {"wait": 40},
+          "ingredients": [{"from": "unbaked tart"}],
+          "makes": "baked tart",
+          "source": ["8.1"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Cool for 20 minutes and serve",
+          "instruction": "Let the tart cool for 20 minutes before slicing. Serve with the topping of your choice.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"from": "baked tart"},
+            {"or": [{"item": "vanilla ice cream"}, {"item": "whipped cream"}, {"item": "crème fraîche"}], "note": "for serving"}
+          ],
+          "source": ["8.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This tart is packed with fruit and texture. The sesame spread turns almost halva-like under the apples, nutty and earthy against their sweetness, and the cardamom gives them a sweet, warm scent. The sesame seeds and sugar on the edges make a beautiful, textured crust.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.4", "intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Six apples are too many, seven readers found. One ended up with a dome, one had a third more filling than needed, and one could not fold the dough over them. The readers who say how many are right settle on about 4: one used 4 1/2 medium Fujis, and one says 4 smaller apples or 3 large.",
+          "tried": [3, 8, 10, 13, 15, 16, 29],
+          "change": [{"step": "make-filling", "item": "apples", "set": {"qty": "about 4 medium", "also": null}}]
+        },
+        {"says": "One reader weighed the apples, and it took only 4 Honeycrisps to reach 2 pounds.", "tried": [7]},
+        {
+          "says": "The tart may need longer in the oven. Six readers baked theirs for 55 to 70 minutes. One of them started checking at 40 minutes, kept adding time until the crust was golden, and took it out at 70.",
+          "tried": [7, 13, 15, 16, 24, 30],
+          "change": [
+            {"step": "bake-tart", "replace": ["40 to 50 minutes", "55 to 70 minutes"]},
+            {"step": "bake-tart", "minutes": {"wait": 55}}
+          ]
+        },
+        {
+          "says": "For a basic oven where things usually take longer, one reader heats it to 400°F, drops it to 375°F and bakes the tart for 55 to 60 minutes.",
+          "tried": [13],
+          "change": [
+            {"step": "make-filling", "replace": ["Heat the oven to 375°F.", "Heat the oven to 400°F."]},
+            {"step": "bake-tart", "replace": ["Bake on the bottom rack", "Lower the oven to 375°F and bake on the bottom rack"]},
+            {"step": "bake-tart", "replace": ["40 to 50 minutes", "55 to 60 minutes"]},
+            {"step": "bake-tart", "minutes": {"wait": 55}}
+          ]
+        },
+        {
+          "says": "One reader’s apples, a dense Golden Delicious, did not cook all the way. They wish they had covered the whole top with foil and baked it longer.",
+          "tried": [25]
+        },
+        {
+          "says": "One reader microwaved the sliced apples for a couple of minutes to get them started cooking.",
+          "tried": [7],
+          "change": [
+            {
+              "step": "make-filling",
+              "replace": ["thinly slice the apples. In a large bowl", "thinly slice the apples. Microwave the slices for a couple of minutes to get them started cooking. In a large bowl"]
+            }
+          ]
+        },
+        {
+          "says": "One reader found the dough far too salty. They used the 1 1/4 teaspoons of Diamond Crystal exactly as written. Everyone at the table found the tart unpleasantly salty, and most of it was thrown away. Other galette recipes they compared use far less salt.",
+          "tried": [1]
+        },
+        {"says": "The tahini made the tart bitter for three readers, one of whom had just opened the tub.", "tried": [15, 28, 31]},
+        {
+          "says": "Tahini varies a lot, and the best is not bitter at all, readers say. One used an Israeli brand from Whole Foods, given as “Soon,” and found it delicious. Another recommends Whole Foods 365, and a third says to avoid Trader Joe’s, which tends to be quite bitter.",
+          "tried": [4],
+          "said": [19, 22, 23]
+        },
+        {"says": "Bitter tahini might be rancid, one reader says. Keep it in the fridge once it is open.", "said": [27]},
+        {"says": "One reader’s tart was not bitter, but they wished they could taste the tahini more.", "tried": [5]},
+        {
+          "says": "In place of the tahini, one reader would try almond butter next time, another would prefer peanut butter, and a third might try other nut butters.",
+          "said": [28, 10, 24]
+        },
+        {
+          "says": "One reader did not find the cardamom pronounced enough, and would add another teaspoon next time.",
+          "said": [4],
+          "change": [{"step": "make-filling", "item": "ground cardamom", "set": {"qty": "2 teaspoons"}}]
+        },
+        {
+          "says": "One reader finds cardamom overpowering on its own and added a little cinnamon to the apples. Another would have preferred cinnamon to cardamom.",
+          "tried": [15],
+          "said": [10],
+          "change": [{"step": "make-filling", "add": {"item": "ground cinnamon", "note": "a little"}}]
+        },
+        {"says": "One reader used fresh cardamom from the pods, ground with a mortar and pestle.", "tried": [25]},
+        {
+          "says": "The tart is not very sweet, which these three readers liked.",
+          "tried": [16, 21, 24]
+        },
+        {
+          "says": "One reader used only 1 tablespoon of sugar in the spread and 1 tablespoon in the filling, and found it delicious.",
+          "tried": [17],
+          "change": [
+            {"step": "make-spread", "item": "sugar", "set": {"qty": "1 tablespoon"}},
+            {"step": "make-filling", "item": "sugar", "set": {"qty": "1 tablespoon"}}
+          ]
+        },
+        {"says": "The same reader used avocado oil in place of the butter, with a store-bought crust.", "tried": [17]},
+        {"says": "One reader plans to sprinkle sugar on the apples as well as the crust next time.", "said": [30]},
+        {
+          "says": "A store-bought crust worked for two readers, one with a rolled pie crust and one with a frozen pie shell. Another who made the dough says not to: the crust makes the dessert, and it is not that difficult.",
+          "tried": [15, 17],
+          "said": [3]
+        },
+        {"says": "Two readers made the dough in a food processor. It simplified the recipe a lot, and one of them calls it their favorite crust ever, crumbly and buttery.", "tried": [14, 20]},
+        {
+          "says": "One reader made the dough by a method from America’s Test Kitchen. It rolled out like a dream, and was nice and flaky. Part of the butter goes in as a paste made in the food processor, and the rest is grated, frozen and tossed in at the end.",
+          "tried": [7],
+          "change": [
+            {"step": "mix-dough", "item": "unsalted butter", "remove": true},
+            {"step": "mix-dough", "add": {"qty": "4 tablespoons", "item": "unsalted butter", "note": "grated and put in the freezer"}},
+            {"step": "mix-dough", "add": {"qty": "1 stick", "item": "unsalted butter", "note": "cold, cut into small pieces"}},
+            {"step": "mix-dough", "replace": ["Coat and flatten the butter", "Mix the flour and butter"]},
+            {
+              "step": "mix-dough",
+              "replace": [
+                "Whisk together the flour, sugar and salt in a large bowl. Dump in the cold butter and toss until it is coated in the flour mixture, separating any pieces that stick together. Use your fingers to smush and flatten each piece once.",
+                "In a food processor, combine half of the flour, sugar and salt with the stick of cold butter until it comes together in a ball, about 30 seconds. Break the ball apart and distribute it around the bowl of the food processor. Pulse in the rest of the flour until just combined. Turn out into a bowl, add the frozen grated butter and toss until it is coated."
+              ]
+            },
+            {"step": "knead-dough", "item": "ice water", "remove": true},
+            {"step": "knead-dough", "item": "ice water", "set": {"item": "water", "qty": "4 tablespoons", "note": "cold"}},
+            {
+              "step": "knead-dough",
+              "replace": [
+                "Drizzle the {1/4 cup} of ice water over the flour mixture. Run your fingers through it repeatedly, as if rummaging through a drawer, until combined. The dough will look dry at first, then become very shaggy. Transfer it to a clean work surface and knead it together with your palms, forming a ball with no dry spots. If it does not come together, add another {1 to 2 tablespoons} of ice water. Even then it will be shaggy, not smooth or shiny.",
+                "Add half of the water to the flour mixture and bring the dough together with a rubber spatula, then add the other half."
+              ]
+            },
+            {"step": "roll-dough", "replace": ["Lightly dust a clean work surface", "Let the dough rest at room temperature for 10 minutes. Lightly dust a clean work surface"]},
+            {"step": "roll-dough", "minutes": {"wait": 10}}
+          ]
+        },
+        {
+          "says": "Take the chilled dough out about 10 minutes before you roll it, one reader suggests. Another did, and it rolled out like a dream.",
+          "tried": [7],
+          "said": [13],
+          "change": [
+            {"step": "roll-dough", "replace": ["Lightly dust a clean work surface", "Take the dough out of the fridge and let it rest at room temperature for 10 minutes. Lightly dust a clean work surface"]},
+            {"step": "roll-dough", "minutes": {"wait": 10}}
+          ]
+        },
+        {
+          "says": "One reader baked the tart in a 9-inch glass pie dish, with a different sweet crust, pâte sucrée. They rolled the dough on parchment paper and dropped it straight into the dish. The reader who could not fold the dough over 6 apples plans to try a pie dish too.",
+          "tried": [4],
+          "said": [29],
+          "change": [
+            {"step": "roll-dough", "replace": ["Lightly dust a clean work surface with flour.", "Lightly dust a sheet of parchment paper with flour."]},
+            {
+              "step": "roll-dough",
+              "replace": ["Gently gather both ends of the dough and transfer it to a baking sheet lined with parchment.", "Drop the dough, still on its parchment, into a 9-inch glass pie dish."]
+            }
+          ]
+        },
+        {"says": "One reader’s tart spread a little in the oven and had a soggy bottom. It was still a really special dessert, and they cannot wait to make it again.", "tried": [6]},
+        {
+          "says": "Use firm apples that can handle the cooking, one reader says, or you will get an applesauce tart.",
+          "tried": [20]
+        },
+        {
+          "says": "Readers’ apples: Honeycrisp, which stayed bright and crisp after 50 minutes; a cross between Pink Lady and Honeycrisp; a mix of Honeycrisp, for sweetness, and Cosmic Crisp, for tartness; and Fuji.",
+          "tried": [4, 2, 13, 16]
+        },
+        {"says": "One reader sliced the apples about 1/8 inch thick, and would go thinner next time to make them easier to arrange. Another used a mandoline.", "tried": [30, 2]},
+        {
+          "says": "One reader packed the slices in a tight spiral, almost standing them up in the sticky spread. Another says there is no need to form a rose, because it does not change how delicious the tart is.",
+          "tried": [16, 2]
+        },
+        {
+          "says": "Readers served it with crème fraîche and a caramel sauce made with hard cider, with lightly sweetened whipped cream, and with both vanilla and salted caramel ice cream. One recommends vanilla ice cream in particular.",
+          "tried": [7, 6, 24, 2]
+        },
+        {"says": "One reader found the leftovers even better on the second day.", "tried": [4]}
+      ]
+    }
+  ],
+  "readersSkipped": [9, 11, 12, 18, 26]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "10fa45d79d53cf40",
+  "sourceHash": "6f1322602ba7",
+  "corrections": ["The saved recipe data says it serves 4. The notes on the page say 4 to 6, which is used here."],
+  "misfits": [
+    {
+      "source": "splash of cream or a dollop of creme fraiche",
+      "problem": "\"Dollop\" is not a unit the site can read, so only one of the two options can have an amount.",
+      "did": "Gave the cream \"1 splash\" and put \"a dollop\" in the note on the crème fraîche."
+    },
+    {
+      "source": "In the comments Jen mentions … Cat left a comment … Rachel mentioned",
+      "problem": "These are findings from readers, but the author retells them on the page and their comments were not saved, so there is no note for \"readers\" to cite and nothing to tick.",
+      "did": "Put them in \"notes\"."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Tempeh Curry",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "large pot with a steamer and a lid", "qty": "1", "note": "or see the other ways to cook the potatoes"},
+        {"item": "large skillet", "qty": "1"},
+        {"item": "hand blender", "note": "unless you leave the sauce chunky"}
+      ],
+      "before": [
+        {
+          "title": "Spice level",
+          "text": "This curry has a bit of a kick to it. If you are cooking for people who are sensitive to spice, scale the spices back a bit.",
+          "source": ["page.30.1"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "steam-potatoes",
+          "title": "Steam the potatoes",
+          "instruction": "Bring a few inches of water to a boil in a large pot. Put the potatoes in a steamer over the water, sprinkle them with the salt and cook until tender all the way through, 15 to 20 minutes, depending on how large the pieces are.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"item": "water", "note": "a few inches, for steaming"},
+            {"qty": "1 1/2 pounds", "item": "waxy potatoes", "note": "small, halved"},
+            {"qty": "1 teaspoon", "item": "fine sea salt"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "If you don’t have a steamer, suspend a metal strainer over a large pasta pot with a lid on. A pasta pot insert works too, with the water simmering below it."},
+            {"kind": "or", "text": "The potatoes just need to be cooked, so you can also boil them, or roast them in the oven at 375°F."}
+          ],
+          "makes": "steamed potatoes",
+          "source": ["1.1", "1.2", "page.30.3", "page.30.4", "page.30.5", "page.30.6", "page.30.7"]
+        },
+        {
+          "id": "cook-onion-and-spices",
+          "during": "steam-potatoes",
+          "title": "Cook the onion, spices and tomatoes",
+          "instruction": "In a large skillet, melt the butter in the olive oil. Add the onion and cook over low heat until soft, 5 to 7 minutes. Stir in the cumin seeds, curry powder, turmeric and cayenne and wait about 30 seconds. Then stir in the tomatoes, water and salt.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "unsalted butter"},
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1 medium", "item": "yellow onion", "note": "peeled and chopped"},
+            {"qty": "1 teaspoon", "item": "cumin seeds", "note": "whole"},
+            {"qty": "1 teaspoon", "item": "curry powder"},
+            {"qty": "1/4 teaspoon", "item": "ground turmeric"},
+            {"qty": "1/2 teaspoon", "item": "cayenne"},
+            {"qty": "1 cup", "item": "canned diced tomatoes"},
+            {"qty": "3/4 cup", "item": "water"},
+            {"qty": "1 teaspoon", "item": "fine sea salt"}
+          ],
+          "asides": [{"kind": "or", "text": "If you like to cook with ghee, clarified butter or even coconut oil, you can use that as the cooking fat."}],
+          "makes": "tomato and spice base",
+          "source": ["2.1", "2.2", "page.30.8"]
+        },
+        {
+          "id": "blend-sauce",
+          "during": "steam-potatoes",
+          "title": "Add the cream and blend the sauce",
+          "instruction": "Take the skillet off the heat and stir in the cream or crème fraîche. Blend with a hand blender, or leave the sauce chunky if you like. You might need to transfer it to a bowl to puree it, then return it to the skillet.",
+          "ingredients": [
+            {"from": "tomato and spice base"},
+            {"or": [{"qty": "1 splash", "item": "cream"}, {"item": "crème fraîche", "note": "a dollop"}]}
+          ],
+          "makes": "curry sauce",
+          "source": ["2.3", "2.4"]
+        },
+        {
+          "id": "simmer-tempeh",
+          "title": "Simmer the tempeh and add the potatoes",
+          "instruction": "With the curry sauce back in the skillet, add the tempeh and bring it barely to a simmer. Let the tempeh cook for about 5 minutes. Add the potatoes once they have finished steaming, and season to taste.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"from": "curry sauce"},
+            {"qty": "8 ounces", "item": "tempeh", "note": "cut into 3/4-inch pieces"},
+            {"from": "steamed potatoes"}
+          ],
+          "makes": "tempeh curry",
+          "source": ["3.1", "3.2", "page.30.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Transfer the curry to a large family-style bowl and sprinkle it with the cilantro before serving.",
+          "ingredients": [{"from": "tempeh curry"}, {"qty": "1 small handful", "item": "cilantro", "note": "loosely chopped"}],
+          "source": ["3.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Where it comes from",
+          "text": "This is an all-in-one-pot, vegetarian take on Potatoes with Tomato Curry, from Lora Zarubin’s book I Am Almost Always Hungry. It makes a vibrant, red-orange pot of feisty curry.",
+          "source": ["intro.1", "page.1.3", "page.1.4", "page.2.2", "page.47.1"]
+        },
+        {
+          "title": "If you are short of time",
+          "text": "Cauliflower might be a perfect, quick-to-cook alternative to the potatoes.",
+          "source": ["page.16.2"]
+        },
+        {
+          "title": "Vegan version",
+          "text": "The author passes on a vegan version from a reader, Jen, who loves it. She uses olive oil instead of the butter and coconut milk instead of the cream, and adds some freshly grated ginger. She also sautés the tempeh before adding it, so it is a little crispy.",
+          "source": ["page.17.1", "page.17.2", "page.17.3"]
+        },
+        {
+          "title": "With chickpeas",
+          "text": "Another reader, Cat, enjoyed a version made with chickpeas in place of the tempeh.",
+          "source": ["page.18"]
+        },
+        {
+          "title": "With greens",
+          "text": "The author passes on two more ideas from readers. Rachel, who isn’t a fan of cilantro, added some greens in the last 5 minutes instead. A reader named Can added some kale. The author imagines that shredded green cabbage would work well too.",
+          "source": ["page.19.1", "page.19.2"]
+        }
+      ]
+    }
+  ]
+}

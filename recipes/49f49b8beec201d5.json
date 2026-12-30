@@ -1,0 +1,264 @@
+{
+  "id": "49f49b8beec201d5",
+  "sourceHash": "2972294b52ab",
+  "corrections": ["The saved copy of the article breaks off just before the recipe itself, so a tip near the end may be missing. The ingredients and steps are complete."],
+  "misfits": [
+    {
+      "source": "2 ounces picked fresh cilantro, parsley, or mint leaves, or preferably a mixture of all three",
+      "problem": "\"or\" means one of the options, and cannot say that a mixture sharing the one amount is best.",
+      "did": "Used \"or\" with the full amount for each herb, put the mixture in the note, and said it in the step too."
+    },
+    {
+      "source": "Tahini sauce, hummus, and/or zhug (Yemenite hot sauce) for serving",
+      "problem": "This is any or all of them, and \"or\" means one.",
+      "did": "Used \"or\" with \"any or all\" in the note."
+    },
+    {
+      "source": "3/4 inch of oil … 2 to 3 cups (480 to 720ml) vegetable oil",
+      "problem": "The amount follows the pan. \"fixed\" stops it scaling, but nothing says what the range depends on.",
+      "did": "Marked the oil fixed and gave the depth in the step."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Homemade Falafel",
+      "yield": "Serves 4",
+      "totalMinutes": 530,
+      "equipment": [
+        {"item": "salad spinner", "qty": "1"},
+        {"item": "food processor", "qty": "1"},
+        {"item": "deep skillet or Dutch oven", "qty": "1", "note": "the skillet cast iron, carbon steel or nonstick"},
+        {"item": "instant-read thermometer", "qty": "1"}
+      ],
+      "before": [
+        {
+          "title": "Use dried chickpeas",
+          "text": "Dried chickpeas are essential here. Canned ones have already been cooked, so much of their sticky starch has washed away, and balls made from them completely fall apart in the oil. Adding flour holds them together but makes them dense and pasty. Dried chickpeas also have a cleaner, more straightforward flavor, while canned ones can taste tinny and skunky.",
+          "source": ["page.8", "page.19.1", "page.19.2", "page.19.3", "page.19.4", "page.19.5", "page.20", "page.24", "page.26.1", "page.26.2"]
+        },
+        {
+          "title": "Soak them, but keep them raw",
+          "text": "Start the day before, so the chickpeas can soak overnight. They must still be completely raw when you grind them, or they will not bind. The quick-soak method, where you bring the beans to a boil and let them sit for an hour, will not work with this recipe.",
+          "source": ["page.26.3", "page.27", "page.29"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soak-chickpeas",
+          "title": "Soak the chickpeas overnight",
+          "instruction": "Rinse the chickpeas and put them in a large bowl. Cover them with cold water, adding enough to let them at least triple in volume. Cover the bowl and let it stand at room temperature overnight.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"qty": "1/2 pound", "also": ["1 generous cup", "225 g"], "item": "dried chickpeas"},
+            {"item": "water", "note": "cold, for soaking"}
+          ],
+          "makes": "soaked chickpeas",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "dry-chickpeas",
+          "title": "Drain and dry the chickpeas",
+          "instruction": "The next day, drain and rinse the chickpeas, then carefully dry them in a salad spinner.",
+          "ingredients": [{"from": "soaked chickpeas"}],
+          "makes": "dried-off soaked chickpeas",
+          "source": ["1.4"]
+        },
+        {
+          "id": "grind-mixture",
+          "title": "Grind the falafel mixture",
+          "instruction": "Put the chickpeas, herbs, scallions, garlic, cumin, coriander and salt in the bowl of a food processor. A mixture of all three herbs is best. Pulse until the chickpeas are very finely minced, like a coarse meal, stopping to scrape down the sides as necessary. When you squeeze a handful of the mixture into a ball, it should barely hold together. If it does not, process it a little more.",
+          "ingredients": [
+            {"from": "dried-off soaked chickpeas"},
+            {
+              "or": [
+                {"qty": "2 ounces", "also": ["about 2 cups", "55 g"], "item": "cilantro", "note": "picked leaves"},
+                {"qty": "2 ounces", "also": ["about 2 cups", "55 g"], "item": "fresh parsley", "note": "picked leaves"},
+                {"qty": "2 ounces", "also": ["about 2 cups", "55 g"], "item": "fresh mint", "note": "picked leaves"}
+              ],
+              "note": "or preferably a mixture of all three"
+            },
+            {"qty": "6", "also": ["about 2 ounces", "55 g"], "item": "scallions", "note": "white and pale green parts only, sliced"},
+            {"qty": "2 medium cloves", "also": ["about 2 teaspoons", "10 ml"], "item": "garlic", "note": "minced"},
+            {"qty": "1 teaspoon", "also": "about 4 g", "item": "ground cumin"},
+            {"qty": "1/2 teaspoon", "also": "about 2 g", "item": "ground coriander"},
+            {"qty": "2 teaspoons", "also": "about 10 g", "item": "kosher salt"}
+          ],
+          "asides": [{"kind": "or", "text": "Push the mixture through a meat grinder fitted with a small die."}],
+          "makes": "falafel mixture",
+          "source": ["2.1", "2.2", "2.3", "2.4", "page.28.1", "page.28.2", "page.28.3"]
+        },
+        {
+          "id": "rest-mixture",
+          "title": "Chill the mixture for 15 minutes",
+          "instruction": "Transfer the mixture to a bowl, cover it and put it in the refrigerator for 15 minutes. This gives more starch time to seep out of the chickpeas, which helps the balls keep their shape once formed.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "falafel mixture"}],
+          "makes": "rested falafel mixture",
+          "source": ["3.1", "3.2", "page.9", "page.33.1", "page.33.2", "page.33.3"]
+        },
+        {
+          "id": "shape-balls",
+          "title": "Shape the balls",
+          "instruction": "Using a tablespoon measure, scoop a heaping spoonful of the mixture into your hand. Gently shape it into a ball and put it on a clean plate. You will not be able to roll the mixture like cookie dough, and this is okay. Shape the rest the same way.",
+          "ingredients": [{"from": "rested falafel mixture"}],
+          "asides": [{"kind": "know", "text": "Keep the balls quite small. That gives you a better ratio of crisp outside to moist inside."}],
+          "makes": "falafel balls",
+          "source": ["3.3", "3.4", "page.10", "page.34"]
+        },
+        {
+          "id": "fry-balls",
+          "title": "Fry the falafel",
+          "instruction": "Once all the balls are formed, line a plate with paper towels. Fill a deep cast iron, carbon steel or nonstick skillet, or a Dutch oven, with 3/4 inch of oil. Heat over high heat until the oil reaches 375°F (190°C) on an instant-read thermometer. Carefully lower the balls into the oil one at a time, leaving a little space between them. Adjust the heat as necessary to keep the oil between 350 and 375°F (175 and 190°C). Cook undisturbed until well browned on the bottom, then carefully flip the balls with a fork and cook until browned on the second side, about 4 minutes in total. Transfer them to the lined plate and season with salt.",
+          "minutes": {"active": 4, "per": "batch"},
+          "ingredients": [
+            {"qty": "2 to 3 cups", "also": "480 to 720 ml", "fixed": true, "item": "vegetable oil", "note": "for frying"},
+            {"from": "falafel balls"},
+            {"item": "kosher salt", "note": "for seasoning"}
+          ],
+          "asides": [
+            {"kind": "repeat", "text": "Cook in batches if necessary, frying the rest of the balls the same way."},
+            {"kind": "know", "text": "The chickpeas go into the oil raw, and that is right. Overnight they absorbed pretty much all the water they ever will, so the heat of the oil cooks them through in the few minutes it takes to crisp the outside."}
+          ],
+          "makes": "falafel",
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7", "page.31.3", "page.32.1", "page.32.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve right away",
+          "instruction": "Serve the falafel immediately, with tahini sauce, hummus or zhug on the side, or any mix of them. Or stuff it into pita bread with tahini sauce, tomatoes, cucumber, pickles and shredded cabbage.",
+          "ingredients": [
+            {"from": "falafel"},
+            {"or": [{"item": "tahini sauce"}, {"item": "hummus"}, {"item": "zhug", "note": "Yemenite hot sauce"}], "note": "for serving, any or all"},
+            {"item": "pita", "note": "for stuffing", "optional": true},
+            {"item": "fresh tomatoes", "note": "for the pita", "optional": true},
+            {"item": "cucumber", "note": "for the pita", "optional": true},
+            {"item": "pickles", "note": "for the pita", "optional": true},
+            {"item": "cabbage", "note": "shredded, for the pita", "optional": true}
+          ],
+          "source": ["5.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This falafel is shatteringly crisp on the outside and light, fluffy, almost crumbly on the inside, while still very moist. It is light enough to eat on its own with simple condiments, and holds up just as well in a sandwich.",
+          "source": ["intro.1", "page.2", "page.14.1", "page.14.2", "page.14.3", "page.14.5"]
+        },
+        {
+          "title": "Size and herbs",
+          "text": "The small size and the mix of three herbs follow the falafel at Taïm, where the balls are only about an inch and a half across. Most recipes call only for parsley and cilantro.",
+          "source": ["page.15.1", "page.15.2", "page.15.3", "page.15.4", "page.15.6"]
+        },
+        {
+          "title": "Scallions",
+          "text": "The author finds that scallions give better flavor and texture than the more common mix of onions and garlic.",
+          "source": ["page.28.1"]
+        },
+        {
+          "title": "Baking powder",
+          "text": "Some recipes add baking powder to lighten falafel bound with flour. It works, but the balls come out more like a deep-fried chickpea fritter or muffin than actual falafel.",
+          "source": ["page.21.3", "page.22.1", "page.22.4", "page.22.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The chickpeas need to be completely dry before you grind them. One reader has no salad spinner and let them air dry, but not enough, and the balls fell apart in the oil, which was also not hot enough that time. The next time they spread the chickpeas on a baking sheet lined with a clean dish towel until completely dry. The mixture held together much better, and stuck to itself even more when it hit the hot oil.",
+          "tried": [1],
+          "change": [
+            {
+              "step": "dry-chickpeas",
+              "replace": [
+                "then carefully dry them in a salad spinner.",
+                "then spread them on a baking sheet lined with a clean dish towel and leave them until they are completely dry."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader used a salad spinner, then laid the chickpeas on a half sheet pan to dry thoroughly while picking the cilantro leaves. The mixture was moist but crumbly, and the falafel turned out perfectly.",
+          "tried": [3],
+          "change": [
+            {
+              "step": "dry-chickpeas",
+              "replace": ["in a salad spinner.", "in a salad spinner. Lay them on a half sheet pan to dry thoroughly while you pick the herbs."]
+            }
+          ]
+        },
+        {
+          "says": "One reader who also says the chickpeas need to be dry used a blow dryer to save time, and it worked.",
+          "tried": [4],
+          "change": [{"step": "dry-chickpeas", "replace": ["in a salad spinner.", "with a blow dryer."]}]
+        },
+        {
+          "says": "One reader has no thermometer, and the first time the oil was not hot enough. The next time they dropped in a tiny test ball to check the oil, so as not to have a whole ball fall apart.",
+          "tried": [1],
+          "change": [
+            {
+              "step": "fry-balls",
+              "replace": [
+                "until the oil reaches 375°F (190°C) on an instant-read thermometer.",
+                "until the oil reaches 375°F (190°C). If you have no thermometer, drop in a tiny test ball to check that the oil is hot enough, rather than have a whole ball fall apart in it."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader soaked the chickpeas in the fridge the first time, and says that, from what they read online, this is no good. They soaked them at room temperature the second time, dried them better and checked that the oil was hot, and the falafel turned out great.",
+          "tried": [1]
+        },
+        {"says": "One reader made four times the recipe in one go, and it turned out great.", "tried": [1]},
+        {
+          "says": "You can fry these straight from the freezer. One reader froze the balls on a cookie sheet, then moved them to a freezer bag. They frosted a little and stuck together a bit, but were easy to separate. The reader added a few at a time to oil at 375°F, to limit the splattering from the frost, and fried them slightly longer, maybe 5 minutes in total. They were not as amazing as fresh, but pretty great for a quick midweek dinner.",
+          "tried": [2],
+          "change": [
+            {
+              "step": "shape-balls",
+              "addStep": {
+                "id": "freeze-balls",
+                "title": "Freeze the balls",
+                "instruction": "Freeze the balls on a cookie sheet, then transfer them to a freezer bag. They may frost a little and stick together, but they separate easily. Fry them straight from the freezer.",
+                "minutes": {"wait": "until ready"},
+                "ingredients": [{"from": "falafel balls"}],
+                "makes": "frozen falafel balls"
+              }
+            },
+            {"step": "fry-balls", "replace": ["Once all the balls are formed, line a plate", "Line a plate"]},
+            {
+              "step": "fry-balls",
+              "replace": [
+                "Carefully lower the balls into the oil one at a time, leaving a little space between them.",
+                "Carefully lower the frozen balls into the oil one at a time, only a few to a batch to limit splattering from the frost, leaving a little space between them."
+              ]
+            },
+            {"step": "fry-balls", "replace": ["about 4 minutes in total", "maybe 5 minutes in total"]},
+            {"step": "fry-balls", "item": "falafel balls", "remove": true},
+            {"step": "fry-balls", "add": {"from": "frozen falafel balls"}},
+            {"step": "fry-balls", "minutes": {"active": 5, "per": "batch"}}
+          ]
+        },
+        {
+          "says": "To watch the oil, one reader clipped a very long thermometer horizontally to the side of the pan, so that it stayed below the surface of the oil without touching the bottom. With 5 balls in at a time, the oil stayed at 375°F. They fried in a braiser, and it took very little time.",
+          "tried": [3]
+        },
+        {"says": "One reader thought the amount of salt was perfect.", "tried": [3]},
+        {
+          "says": "One reader had no mint, and used all of the parsley from their garden along with the cilantro. It was worth it, they say.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader served the falafel with tzatziki made the night before.",
+          "tried": [3],
+          "change": [
+            {"step": "serve", "add": {"item": "tzatziki", "note": "for serving"}},
+            {"step": "serve", "replace": ["with tahini sauce, hummus or zhug on the side", "with tzatziki, tahini sauce, hummus or zhug on the side"]}
+          ]
+        },
+        {
+          "says": "One reader worked at a Los Angeles restaurant in the 1970s that put a fair amount of chopped parsley in its falafel. They say it made small openings that let the oil seep in, so the insides were more done than in most falafel and not soggy, but the balls also tended to fall apart more easily.",
+          "tried": [5]
+        },
+        {"says": "One reader, who has seen other recipes, advises including roasted sesame seeds.", "said": [5]}
+      ]
+    }
+  ]
+}

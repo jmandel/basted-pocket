@@ -1,0 +1,310 @@
+{
+  "id": "f683e5e9da02435d",
+  "sourceHash": "cafa85292772",
+  "corrections": ["The ingredient list points to tips about the super-firm tofu, a gluten-free substitute for the black vinegar, and the gochugaru. They were not saved. The original page has them."],
+  "misfits": [
+    {
+      "source": "1 to 1 1/2 cups/190 to 285 grams uncooked white or brown rice (or 3 to 4 1/2 cups/425 to 650 grams cooked white or brown rice)",
+      "problem": "The cooked rice is the same food in another state with a different amount. A note cannot hold an amount, \"also\" cannot say \"cooked\", and \"or\" does not allow the same food twice.",
+      "did": "Listed the uncooked rice, and put the cooked amount in an aside."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "I Can’t Believe It’s Not Chicken (Super-Savory Grated Tofu)",
+      "yield": "Serves 4",
+      "totalMinutes": 30,
+      "equipment": [{"item": "box grater"}, {"item": "large nonstick skillet", "qty": "1", "grows": true}],
+      "before": [
+        {"title": "Make ahead", "text": "You can grate the tofu and prep the scallions, chiles and garlic the night before.", "source": ["intro.8"]}
+      ],
+      "steps": [
+        {
+          "id": "cook-rice",
+          "title": "Cook the rice",
+          "instruction": "Start by cooking the rice, using whatever method you prefer.",
+          "ingredients": [
+            {"or": [
+              {"qty": "1 to 1 1/2 cups", "also": "190 to 285 g", "item": "white rice", "note": "uncooked"},
+              {"qty": "1 to 1 1/2 cups", "also": "190 to 285 g", "item": "brown rice", "note": "uncooked"}
+            ]}
+          ],
+          "asides": [{"kind": "or", "text": "Get out leftover cooked rice, white or brown. You need {3 to 4 1/2 cups} ({425 to 650 g})."}],
+          "makes": "cooked rice",
+          "source": ["1.1"]
+        },
+        {
+          "id": "grate-tofu",
+          "during": "cook-rice",
+          "title": "Grate the tofu",
+          "instruction": "Wrap the tofu in a thin dish towel and gently squeeze it with your palms to remove some of the water, but don’t squish it. Grate it on the large holes of a box grater. If small pieces break off, slice them very thinly.",
+          "ingredients": [{"qty": "1 (10- to 12-ounce) package", "also": "280 to 340 g", "item": "super-firm tofu"}],
+          "asides": [{"kind": "know", "text": "Grated super-firm tofu is quick to prepare, because it needs no pressing, and it turns out deceptively meaty."}],
+          "makes": "grated tofu",
+          "source": ["2.1", "2.2", "2.3", "intro.1", "intro.2"]
+        },
+        {
+          "id": "cook-aromatics",
+          "title": "Cook the scallions, chiles and garlic",
+          "instruction": "Set aside the dark green tops of the scallions for the garnish. In a large nonstick skillet, heat the oil over medium-high heat. After a minute or two, add the rest of the scallions, the garlic, and the chiles if you are using them. Cook, stirring frequently, until the garlic is slightly golden and the scallions have softened, about 2 minutes.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"qty": "1 1/2 tablespoons", "item": "neutral oil", "note": "any kind you like"},
+            {"qty": "4", "item": "scallions", "note": "sliced at an angle, dark green tops kept separate"},
+            {
+              "or": [
+                {"qty": "1 to 2", "item": "Thai chiles", "note": "thinly sliced"},
+                {"qty": "1 small", "item": "serrano pepper", "note": "thinly sliced"}
+              ],
+              "note": "to make it spicy",
+              "optional": true
+            },
+            {"qty": "3 cloves", "item": "garlic", "note": "thinly sliced"}
+          ],
+          "makes": ["cooked aromatics", "scallion tops"],
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "fry-tofu",
+          "title": "Fry the tofu until golden",
+          "instruction": "Add the grated tofu to the pan and toss to coat it in the oil. Cook undisturbed for 2 minutes, then stir. Keep cooking, stirring every 2 minutes, until the tofu is golden brown in some spots, 10 to 14 minutes in total.",
+          "minutes": {"active": 10},
+          "ingredients": [{"from": "cooked aromatics"}, {"from": "grated tofu"}],
+          "makes": "fried tofu",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "make-sauce",
+          "during": "fry-tofu",
+          "title": "Make the sauce",
+          "instruction": "In a small bowl, whisk everything together until well combined.",
+          "ingredients": [
+            {"or": [{"qty": "3 tablespoons", "also": "52 g", "item": "tamari"}, {"qty": "3 tablespoons", "also": "52 g", "item": "soy sauce"}]},
+            {"qty": "1 tablespoon", "item": "Chinese black vinegar"},
+            {"or": [
+              {"qty": "1 teaspoon", "item": "cane sugar", "note": "organic"},
+              {"qty": "1 teaspoon", "item": "maple syrup", "note": "pure"},
+              {"qty": "1 teaspoon", "item": "agave nectar"}
+            ]},
+            {"qty": "1 tablespoon", "item": "gochugaru", "note": "Korean chile flakes"},
+            {"qty": "1 tablespoon", "item": "toasted sesame oil"}
+          ],
+          "makes": "sauce",
+          "source": ["5.1"]
+        },
+        {
+          "id": "add-sauce",
+          "title": "Coat the tofu in the sauce",
+          "instruction": "Pour the sauce into the pan. It will bubble rapidly. Stir with a silicone spatula to coat the tofu evenly, and cook for 1 minute. Remove from the heat and sprinkle with the sesame seeds.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "fried tofu"},
+            {"from": "sauce"},
+            {"or": [
+              {"qty": "1 tablespoon", "item": "black sesame seeds", "note": "roasted"},
+              {"qty": "1 tablespoon", "item": "white sesame seeds", "note": "roasted"}
+            ]}
+          ],
+          "makes": "sauced tofu",
+          "source": ["6.1", "6.2", "6.3"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Serve the tofu over the rice, topped with the reserved scallion tops and the cilantro.",
+          "ingredients": [
+            {"from": "cooked rice"},
+            {"from": "sauced tofu"},
+            {"from": "scallion tops"},
+            {"qty": "1 handful", "item": "cilantro", "note": "leaves and tender stems, roughly chopped"}
+          ],
+          "source": ["7.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "Keep leftovers in an airtight container in the fridge for 4 to 5 days.", "source": ["7.2"]},
+        {"title": "Serving", "text": "Serve it with stir-fried or steamed green beans or broccoli for a quick meal. It is also great at breakfast.", "source": ["intro.6", "intro.7"]},
+        {
+          "title": "What to expect",
+          "text": "The tofu comes out crispy, chewy, savory and meaty. People have described it as “spicy ground chicken” and “larb-esque.” In the sauce, the gochugaru is fruity yet smoky, the sesame oil nutty, and the black vinegar and soy sauce rich in umami.",
+          "source": ["intro.3", "intro.4", "intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The scallions, chiles and garlic can burn. After making this a few times, one reader now waits until the tofu is nicely browned and adds them for the last 3 to 5 minutes of cooking.",
+          "tried": [3],
+          "change": [
+            {
+              "step": "grate-tofu",
+              "addStep": {
+                "id": "slice-aromatics",
+                "title": "Slice the scallions, chiles and garlic",
+                "instruction": "Slice the scallions at an angle and set aside the dark green tops for the garnish. Thinly slice the garlic, and the chiles if you are using them.",
+                "ingredients": [
+                  {"qty": "4", "item": "scallions", "note": "sliced at an angle, dark green tops kept separate"},
+                  {
+                    "or": [
+                      {"qty": "1 to 2", "item": "Thai chiles", "note": "thinly sliced"},
+                      {"qty": "1 small", "item": "serrano pepper", "note": "thinly sliced"}
+                    ],
+                    "note": "to make it spicy",
+                    "optional": true
+                  },
+                  {"qty": "3 cloves", "item": "garlic", "note": "thinly sliced"}
+                ],
+                "makes": ["sliced aromatics", "scallion tops"],
+                "source": ["3.2"]
+              }
+            },
+            {"step": "cook-aromatics", "removeStep": true},
+            {"step": "fry-tofu", "item": "cooked aromatics", "remove": true},
+            {"step": "fry-tofu", "add": {"qty": "1 1/2 tablespoons", "item": "neutral oil", "note": "any kind you like"}},
+            {"step": "fry-tofu", "add": {"from": "sliced aromatics"}},
+            {
+              "step": "fry-tofu",
+              "replace": [
+                "Add the grated tofu to the pan and toss",
+                "In a large nonstick skillet, heat the oil over medium-high heat. After a minute or two, add the grated tofu and toss"
+              ]
+            },
+            {
+              "step": "fry-tofu",
+              "replace": [
+                "10 to 14 minutes in total.",
+                "10 to 14 minutes in total. For the last 3 to 5 minutes, once the tofu is nicely browned, add the rest of the scallions, the garlic, and the chiles if you are using them."
+              ]
+            }
+          ]
+        },
+        {"says": "Another reader learned not to let the scallions and garlic brown, because that led to burning.", "tried": [10]},
+        {
+          "says": "One reader had a smaller nonstick pan and cooked the full package of tofu in two batches. Each one browned nicely in less than 10 minutes.",
+          "tried": [10]
+        },
+        {
+          "says": "One reader needed longer than the recipe says, 16 to 18 minutes, to get a really good char on the tofu.",
+          "tried": [5],
+          "change": [
+            {"step": "fry-tofu", "replace": ["until the tofu is golden brown in some spots, 10 to 14 minutes in total", "until the tofu has a really good char, 16 to 18 minutes in total"]},
+            {"step": "fry-tofu", "minutes": {"active": 16}}
+          ]
+        },
+        {
+          "says": "The same reader recommends more oil, 2 to 3 tablespoons.",
+          "tried": [5],
+          "change": [{"step": "cook-aromatics", "item": "neutral oil", "set": {"qty": "2 to 3 tablespoons"}}]
+        },
+        {"says": "One reader has never gotten the tofu to brown, and says it does not matter. It is still really delicious with rice.", "tried": [1]},
+        {
+          "says": "To keep tofu from sticking, one reader suggests letting the pan heat up before you add the oil, then letting the oil heat a bit before you add anything else.",
+          "said": [25]
+        },
+        {
+          "says": "One reader prefers to crumble the tofu by hand for recipes like this. The pieces are craggier and catch more sauce. It takes a little longer, but there is nothing to wash other than your hands.",
+          "tried": [29],
+          "change": [
+            {"step": "grate-tofu", "replace": ["Grate the tofu", "Crumble the tofu"]},
+            {
+              "step": "grate-tofu",
+              "replace": ["Grate it on the large holes of a box grater. If small pieces break off, slice them very thinly.", "Crumble it with your hands into craggy pieces, which catch the sauce."]
+            }
+          ]
+        },
+        {
+          "says": "A Chinese chef taught one reader to squeeze the water out of tofu and then freeze it. It ends up crumbling like chopped beef, and crisps up fine. They do not say they have done it for this recipe.",
+          "said": [27]
+        },
+        {"says": "Trader Joe’s has a high-protein, super-firm tofu that one reader finds works really well here.", "tried": [22]},
+        {
+          "says": "Four readers used gochujang in place of the gochugaru, one of them without noticing the difference in name, and all of them liked it.",
+          "tried": [8, 26, 28, 30]
+        },
+        {
+          "says": "One of them used only half as much gochujang as the recipe has gochugaru, and it was still quite spicy.",
+          "tried": [8],
+          "change": [{"step": "make-sauce", "item": "gochugaru", "set": {"item": "gochujang", "qty": "1 1/2 teaspoons", "note": null}}]
+        },
+        {"says": "The two are not the same: gochugaru is more like red pepper flakes, and relatively mild, while gochujang is a spicy, sweet paste.", "said": [21]},
+        {
+          "says": "One reader first made this with regular red pepper flakes and paprika. When they found gochugaru for the second time, it put the flavor over the top.",
+          "tried": [5]
+        },
+        {
+          "says": "One reader made double the sauce for a 200 g block of tofu, and was glad, because it would have been overly dry otherwise.",
+          "tried": [8],
+          "change": [
+            {"step": "grate-tofu", "item": "super-firm tofu", "set": {"qty": "200 g", "also": null}},
+            {"step": "make-sauce", "item": "tamari", "set": {"qty": "6 tablespoons", "also": "104 g"}},
+            {"step": "make-sauce", "item": "soy sauce", "set": {"qty": "6 tablespoons", "also": "104 g"}},
+            {"step": "make-sauce", "item": "Chinese black vinegar", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-sauce", "item": "cane sugar", "set": {"qty": "2 teaspoons"}},
+            {"step": "make-sauce", "item": "maple syrup", "set": {"qty": "2 teaspoons"}},
+            {"step": "make-sauce", "item": "agave nectar", "set": {"qty": "2 teaspoons"}},
+            {"step": "make-sauce", "item": "gochugaru", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-sauce", "item": "toasted sesame oil", "set": {"qty": "2 tablespoons"}}
+          ]
+        },
+        {
+          "says": "One reader who is not very tolerant of spice used a quarter of a serrano pepper, and it was perfect. They think 2 Thai chiles would obliterate the taste buds.",
+          "tried": [7],
+          "change": [
+            {"step": "cook-aromatics", "item": "serrano pepper", "remove": true},
+            {"step": "cook-aromatics", "add": {"qty": "1/4", "item": "serrano pepper", "note": "thinly sliced", "optional": true}}
+          ]
+        },
+        {
+          "says": "One reader could not find scallions and used the white part of a leek.",
+          "tried": [4],
+          "change": [
+            {"step": "cook-aromatics", "item": "scallions", "set": {"item": "leek", "qty": "1", "note": "white part only, sliced at an angle"}},
+            {"step": "cook-aromatics", "replace": ["Cook the scallions, chiles", "Cook the leek, chiles"]},
+            {"step": "cook-aromatics", "replace": ["Set aside the dark green tops of the scallions for the garnish. ", ""]},
+            {"step": "cook-aromatics", "replace": ["the rest of the scallions", "the leek"]},
+            {"step": "cook-aromatics", "replace": ["the scallions have softened", "the leek has softened"]},
+            {"step": "serve", "item": "scallion tops", "remove": true},
+            {"step": "serve", "replace": ["the reserved scallion tops and the cilantro", "the cilantro"]}
+          ]
+        },
+        {
+          "says": "One reader used apple cider vinegar in place of the black vinegar.",
+          "tried": [4],
+          "change": [{"step": "make-sauce", "item": "Chinese black vinegar", "set": {"item": "apple cider vinegar"}}]
+        },
+        {
+          "says": "Most Chinese black vinegar is fermented with grains. One reader passes on a substitute: 2 parts rice vinegar to 1 part aged balsamic vinegar.",
+          "said": [20],
+          "change": [
+            {"step": "make-sauce", "item": "Chinese black vinegar", "set": {"item": "rice vinegar", "qty": "2 teaspoons"}},
+            {"step": "make-sauce", "add": {"qty": "1 teaspoon", "item": "balsamic vinegar", "note": "aged"}}
+          ]
+        },
+        {"says": "One reader found black vinegar worth getting to know. It was new to their family and is now a treasured ingredient.", "tried": [16]},
+        {"says": "One reader added chile oil.", "tried": [4]},
+        {"says": "Garlic chile crisp is a tasty topping, one reader says.", "said": [6]},
+        {"says": "One reader plans to try black bean sauce next time.", "said": [10]},
+        {
+          "says": "For extra vegetables, one reader adds green beans or asparagus, chopped small, just before the sauce.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader added sliced celery and some fresh kale, and topped the dish with sautéed zucchini for moisture. They say it will absorb all manner of vegetables.",
+          "tried": [15]
+        },
+        {"says": "One reader puts it on quinoa, which adds even more texture.", "tried": [12]},
+        {"says": "One reader has also served it with noodles stir-fried with baby bok choy. They say it is delicious with a fried egg.", "tried": [16]},
+        {
+          "says": "Something with cucumber goes well with it. One reader made the cucumber side dish from the author’s YouTube video. Another served basmati rice and a simple salad of cucumber, radishes and rice vinegar, a cool and crunchy contrast to the spice.",
+          "tried": [7, 8]
+        },
+        {"says": "Do not expect it to taste like chicken, say two readers who liked it.", "tried": [2, 9]},
+        {"says": "It can win over people who do not usually like tofu, one reader says. Another makes it for a family of mostly meat eaters.", "tried": [12, 16]},
+        {
+          "says": "Readers who like grating tofu also use it for tofu scrambles, and recommend two other NYT Cooking recipes: Crispy Tofu Tacos and chickpea picadillo.",
+          "said": [17, 18, 23]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [11, 13, 14, 19, 24]
+}

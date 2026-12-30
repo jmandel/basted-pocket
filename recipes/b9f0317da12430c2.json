@@ -1,0 +1,378 @@
+{
+  "id": "b9f0317da12430c2",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "maangchi.com, read on 2026-12-30",
+  "description": "Maangchi’s family’s all-time favorite: chicken noodle soup with chewy noodles made from scratch and cut with a knife, in a clear, garlicky broth.",
+  "misfits": [
+    {
+      "source": "½ cup potato starch … which is optional and can be replaced with flour. But you should use starch",
+      "problem": "\"or\" makes both options equal, but the author plainly wants the starch.",
+      "did": "Used \"or\", put her preference in the note on the flour, and gave her reason in an aside."
+    },
+    {
+      "source": "sautee with a few drops of vegetable oil",
+      "problem": "\"A few drops\" is not a shopping amount, and it does not scale.",
+      "did": "Put it in the note, without a qty."
+    },
+    {
+      "source": "111 Comments … Jump to page: < Previous 1 2",
+      "problem": "The page kept only the newer of two pages of comments, and nothing in a file can say so.",
+      "did": "Used the comments that were kept."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Chicken Noodle Soup from Scratch (Dak-kalguksu, 닭칼국수)",
+      "yield": "Serves 4",
+      "equipment": [{"item": "large stock pot"}, {"item": "rolling pin"}, {"item": "large cutting board, or a clean kitchen table"}, {"item": "plastic bag", "note": "for resting the dough"}],
+      "steps": [
+        {
+          "id": "boil-broth",
+          "part": "Broth",
+          "title": "Boil the broth for 1 hour",
+          "instruction": "Put everything in a large stock pot and boil over high heat for 1 hour. Make the noodle dough and the zucchini while it boils.",
+          "minutes": {"wait": 60},
+          "ingredients": [
+            {"qty": "16 cups", "item": "water"},
+            {"qty": "1 pound", "item": "chicken breast"},
+            {"qty": "16 cloves", "also": "about 1/2 cup", "item": "garlic", "note": "peeled, whole"},
+            {"qty": "1 medium", "item": "onion", "note": "cut into quarters"}
+          ],
+          "makes": "boiled broth",
+          "source": ["29.1", "30.1", "31.1", "32.1", "44.1", "45.1"]
+        },
+        {
+          "id": "make-dough",
+          "part": "Noodles",
+          "during": "boil-broth",
+          "title": "Make the dough and rest it 10 minutes",
+          "instruction": "Combine everything in a large bowl and mix with a wooden spoon until it forms a lump. Knead it by hand until it forms a ball. Put the dough in a plastic bag, seal it, and let it sit in the fridge or on the kitchen counter for 10 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "3 1/2 cups", "item": "all-purpose flour"},
+            {"or": [
+              {"qty": "1/2 cup", "item": "potato starch"},
+              {"qty": "1/2 cup", "item": "all-purpose flour", "note": "possible, but the author says you should use the starch"}
+            ]},
+            {"qty": "1 teaspoon", "item": "kosher salt"},
+            {"qty": "2 tablespoons", "item": "vegetable oil"},
+            {"qty": "1 1/4 cups", "item": "water"}
+          ],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "The starch makes a big difference. The author worked it out through a lot of experiments at home, after eating chewy, firm noodles at a kalguksu place in New York that never go soggy, however long they are in the broth. If you are a hardcore cook and noodle lover, you will absolutely be able to tell the difference."
+            }
+          ],
+          "makes": "rested dough",
+          "source": ["33.1", "34.1", "26.1", "26.2", "26.3", "26.4", "26.5", "26.6", "46.1", "47.1", "47.2", "47.3"]
+        },
+        {
+          "id": "knead-again",
+          "part": "Noodles",
+          "during": "boil-broth",
+          "title": "Knead the dough again",
+          "instruction": "Take the dough out of the plastic bag, knead it for 2 to 5 minutes, and put it back in the bag. Kneading in stages like this, and keeping the dough in the bag in between, makes it soft and pliable with a minimum of effort.",
+          "minutes": {"active": 2},
+          "ingredients": [{"from": "rested dough"}],
+          "makes": "kneaded dough",
+          "source": ["48.1", "48.2"]
+        },
+        {
+          "id": "prepare-zucchini",
+          "part": "Zucchini",
+          "during": "boil-broth",
+          "title": "Salt and sauté the zucchini",
+          "instruction": "Combine the zucchini with the salt and set it aside for 5 to 10 minutes. Squeeze out the excess water by hand, then sauté the zucchini in a pan with the oil. Set aside.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"qty": "1 medium", "also": "about 1 1/2 cups", "item": "zucchini", "note": "cut into matchsticks"},
+            {"qty": "1/4 teaspoon", "item": "kosher salt"},
+            {"item": "vegetable oil", "note": "just a few drops"}
+          ],
+          "makes": "sautéed zucchini",
+          "source": ["35.1", "37.1", "50.1", "51.1", "51.2"]
+        },
+        {
+          "id": "season-stock",
+          "part": "Broth",
+          "title": "Strain and season the stock",
+          "instruction": "After an hour of boiling, remove the broth from the heat and strain it, keeping the chicken and the garlic. You will have about {13 cups} of stock, and it should look clear but a little milky. Add the salt and the fish sauce or soup soy sauce, or season it to taste. Mix well, put the stock back in the stock pot and set it aside.",
+          "ingredients": [
+            {"from": "boiled broth"},
+            {"qty": "1 tablespoon", "item": "kosher salt", "note": "or to taste"},
+            {"or": [
+              {"qty": "2 teaspoons", "item": "fish sauce", "note": "or to taste"},
+              {"qty": "2 teaspoons", "item": "soup soy sauce", "note": "or to taste"}
+            ]}
+          ],
+          "makes": ["seasoned stock", "boiled chicken", "boiled garlic"],
+          "source": ["39.1", "40.1", "53.1", "53.2", "53.3", "54.1", "54.2", "54.3", "56.1"]
+        },
+        {
+          "id": "season-chicken",
+          "part": "Garlic chicken",
+          "title": "Mash the garlic and season the chicken",
+          "instruction": "Collect the cooked garlic in a small bowl and mash it with a spoon. Add the salt, pepper and sesame oil and mix well. Pull the chicken into thin strips with your fingers and mix it into the garlic paste. Set aside.",
+          "ingredients": [
+            {"from": "boiled garlic"},
+            {"qty": "1 teaspoon", "item": "kosher salt"},
+            {"qty": "1/2 teaspoon", "item": "black pepper", "note": "ground"},
+            {"qty": "2 teaspoons", "item": "toasted sesame oil"},
+            {"from": "boiled chicken"}
+          ],
+          "makes": "garlic chicken",
+          "source": ["38.1", "41.1", "56.1", "56.2", "56.3", "57.1", "57.2"]
+        },
+        {
+          "id": "divide-dough",
+          "part": "Noodles",
+          "title": "Knead and divide the dough",
+          "instruction": "Take the dough out of the bag and knead it again for a couple of minutes, until it’s really smooth. Divide it into {2} balls.",
+          "minutes": {"active": 2},
+          "ingredients": [{"from": "kneaded dough"}],
+          "makes": "dough balls",
+          "source": ["59.1", "59.2"]
+        },
+        {
+          "id": "cut-noodles",
+          "part": "Noodles",
+          "title": "Roll out and cut the noodles",
+          "instruction": "Dust a large cutting board or clean kitchen table with flour and put one ball of dough on it. Roll it out with a rolling pin to a circle about 18 inches wide and 1/16 inch (1 or 2 mm) thick. Flip it over occasionally to make it even, round and flat, and if you need to, sprinkle on some flour when you flip, to keep it from sticking. Spread some flour evenly over the dough and fold it over 3 or 4 times. Cut it into thin noodles, about 1/8 inch thick. Sprinkle some flour on the noodles and gently mix them up, to separate them and spread the flour evenly.",
+          "ingredients": [{"from": "dough balls"}, {"qty": "1/3 cup", "item": "all-purpose flour", "note": "for dusting"}],
+          "asides": [{"kind": "repeat", "text": "Roll out, flour, fold and cut each remaining ball of dough in the same way."}],
+          "makes": "fresh noodles",
+          "source": ["33.1", "60.1", "60.2", "60.3", "60.4", "61.1", "61.2", "61.3", "62.1"]
+        },
+        {
+          "id": "make-spicy-topping",
+          "part": "Spicy topping",
+          "title": "Mix a spicy topping",
+          "optional": true,
+          "instruction": "For a spicy version of the soup, combine the hot pepper flakes and sesame oil in a small bowl and mix well. Serve it alongside, and add some to your noodle soup as you eat.",
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "hot pepper flakes", "optional": true},
+            {"qty": "2 teaspoons", "item": "toasted sesame oil", "optional": true}
+          ],
+          "makes": "spicy topping",
+          "source": ["67.1", "68.1", "68.2", "68.3"]
+        },
+        {
+          "id": "cook-noodles",
+          "part": "To serve",
+          "title": "Cook the noodles in the stock",
+          "instruction": "Bring the stock to a boil and add the noodles. Stir with a wooden spoon and cover. Cook until all the noodles float and some bubbles form on the surface, 4 to 6 minutes. Remove from the heat.",
+          "minutes": {"active": 4},
+          "ingredients": [{"from": "seasoned stock"}, {"from": "fresh noodles"}],
+          "makes": "noodle soup",
+          "source": ["64.1", "64.2", "65.1", "65.2"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve",
+          "instruction": "Ladle the soup into large individual bowls. Put some zucchini in the center of each bowl and add some chicken. Sprinkle some green onion over the top. Serve immediately, with kimchi and a few more side dishes if you have them, and the spicy topping if you made it.",
+          "ingredients": [
+            {"from": "noodle soup"},
+            {"from": "sautéed zucchini"},
+            {"from": "garlic chicken"},
+            {"qty": "2", "item": "green onions", "note": "chopped"},
+            {"item": "kimchi", "note": "for serving", "optional": true},
+            {"from": "spicy topping", "note": "if you made it"}
+          ],
+          "source": ["36.1", "66.1", "66.2", "66.3", "68.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Making 2 servings",
+          "text": "Use only half of the dough, and keep the other half in the fridge for more kalguksu or something else. Divide the chicken stock too, and keep half of it in the fridge for later.",
+          "source": ["27.1", "27.2"]
+        },
+        {
+          "title": "The name",
+          "text": "Kal means knife and guksu means noodle soup, because the noodles are made by cutting them from the dough. Dak is chicken. There are many kinds of kalguksu.",
+          "source": ["21.2", "22.1"]
+        },
+        {
+          "title": "Many hands",
+          "text": "Kalguksu is a very social dish, one the author’s family used to make when they had a lot of people over. Everyone can pitch in and help, especially with the noodles.",
+          "source": ["21.1", "22.2", "25.1", "25.2", "25.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader found that this took a lot of time to prepare, and of the more than 50 Maangchi recipes they think they have tried, it was the one that made them proudest.",
+          "tried": [2]
+        },
+        {
+          "says": "Two readers were surprised that they could make the noodles, and by how well they turned out or how easy it was.",
+          "tried": [12, 28]
+        },
+        {"says": "Two readers loved how chewy the noodles are.", "tried": [15, 18]},
+        {
+          "says": "Maangchi, the author, says you can use cornstarch in place of the potato starch. Two readers had asked.",
+          "said": [26, 25, 37],
+          "change": [
+            {"step": "make-dough", "item": "potato starch", "remove": true},
+            {"step": "make-dough", "add": {"qty": "1/2 cup", "item": "cornstarch"}}
+          ]
+        },
+        {
+          "says": "One reader used cornstarch and 2 more tablespoons of water in the dough, and found the soup wonderful. They shaped the noodles differently, more like sujebi, and made other changes to the soup.",
+          "tried": [13],
+          "change": [
+            {"step": "make-dough", "item": "potato starch", "remove": true},
+            {"step": "make-dough", "add": {"qty": "1/2 cup", "item": "cornstarch"}},
+            {"step": "make-dough", "item": "water", "set": {"qty": "1 1/4 cups plus 2 tablespoons"}}
+          ]
+        },
+        {
+          "says": "One reader used cornstarch and the dough wouldn’t come together, so they added probably 1/4 cup more water. Then it looked good but was really hard to roll out. It kept shrinking back, and the noodles came out very thick. They wonder if that was too much water.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader could not roll out the dough, which was like a huge piece of chewing gum, though it did not stick to the board. They held it up in the air so that its own weight stretched it, and after that it rolled out. Once folded and cut, the noodles stuck together. They wonder if they used too much oil or water. The soup was still delicious.",
+          "tried": [38]
+        },
+        {
+          "says": "One reader can’t roll out a large amount of dough at once. They made noodles similar to sujebi instead, using the mandu-pi method.",
+          "tried": [13]
+        },
+        {
+          "says": "One reader used 1 cup of potato starch and 3 cups of flour to make the noodles chewier, and it worked.",
+          "tried": [41],
+          "change": [
+            {"step": "make-dough", "item": "potato starch", "remove": true},
+            {"step": "make-dough", "add": {"qty": "1 cup", "item": "potato starch"}},
+            {"step": "make-dough", "item": "all-purpose flour", "set": {"qty": "3 cups"}}
+          ]
+        },
+        {
+          "says": "One reader’s noodles came out a bit wide but so good. Another thinks they cut theirs too big, though Maangchi said they looked great.",
+          "tried": [23, 30],
+          "said": [24]
+        },
+        {
+          "says": "One reader’s noodles broke into pieces as they boiled. Maangchi’s advice is to add them when the stock is boiling hard and to cook them over high or medium-high heat. If the stock is not hot enough, the noodles stick together and don’t cook nicely.",
+          "tried": [20],
+          "said": [21],
+          "change": [
+            {
+              "step": "cook-noodles",
+              "replace": [
+                "Bring the stock to a boil and add the noodles. Stir with a wooden spoon and cover. Cook until",
+                "Bring the stock to a hard boil and only then add the noodles. If the stock is not hot enough, they will stick together and won’t cook nicely. Stir with a wooden spoon and cover. Cook over high or medium-high heat until"
+              ]
+            }
+          ]
+        },
+        {
+          "says": "You can freeze noodles you don’t use, Maangchi told a reader who asked. Spread them on a large tray or baking pan so they don’t stick to each other, sprinkle them with some flour, cover with plastic wrap and freeze.",
+          "said": [35, 34]
+        },
+        {"says": "One reader has made this three times with store-bought noodles.", "tried": [22]},
+        {
+          "says": "One reader cooks this every day without the noodles, with some cabbage or cauliflower to make up for them. They find it easy, and say it doesn’t need much attention.",
+          "tried": [43]
+        },
+        {
+          "says": "One reader used chicken legs in place of the breast. They do not say how much.",
+          "tried": [13],
+          "change": [{"step": "boil-broth", "item": "chicken breast", "set": {"item": "chicken legs", "qty": null, "note": "amount not given"}}]
+        },
+        {
+          "says": "The same reader cooks chicken by a Chinese method. Bring water with onion, or stock, to a boil and add the chicken, which should be submerged. Bring it back to a boil and cook it gently for 15 minutes. Turn off the heat and leave the chicken in the covered pot for 30 minutes or longer. Then take it out, let it cool and remove the bones.",
+          "tried": [13]
+        },
+        {"says": "One reader made the broth with a chicken carcass in place of the breast, and the soup was very tasty.", "tried": [18]},
+        {
+          "says": "One reader added more onions and a piece of leek to an already rich broth they had, and left out the zucchini and the green onions.",
+          "tried": [13]
+        },
+        {
+          "says": "One reader found the soup quite bland and rescued it with gochujang, regular soy sauce, chili sauce and flakes, which turned it dark, and two chicken broth cubes. These really added a lot of flavor, and next time they would add them much earlier.",
+          "tried": [40]
+        },
+        {
+          "says": "If you don’t like fish sauce and can’t find soup soy sauce, Maangchi says to use salt and some regular soy sauce.",
+          "said": [45, 44],
+          "change": [
+            {"step": "season-stock", "item": "fish sauce", "remove": true},
+            {"step": "season-stock", "add": {"item": "soy sauce", "note": "some, to taste"}},
+            {"step": "season-stock", "replace": ["the fish sauce or soup soy sauce", "some soy sauce"]}
+          ]
+        },
+        {
+          "says": "A reader could only find a sauce called “myolchi dashima gugmul” and asked if it would do for the fish sauce. Maangchi says no, it will be too salty, and suggests trying chicken or beef stock.",
+          "said": [33, 32]
+        },
+        {
+          "says": "One reader who hates celery in chicken soup will be using zucchini from now on. Maangchi says any tender green squash is good in a noodle soup, because it adds texture and flavor without overpowering the taste.",
+          "tried": [6],
+          "said": [7]
+        },
+        {
+          "says": "In place of the zucchini, one reader used a slaw of broccoli, carrot and cabbage, also stir-fried briefly.",
+          "tried": [50],
+          "change": [
+            {"step": "prepare-zucchini", "removeStep": true},
+            {
+              "step": "make-dough",
+              "addStep": {
+                "id": "fry-slaw",
+                "part": "Slaw",
+                "during": "boil-broth",
+                "title": "Stir-fry the slaw",
+                "instruction": "Stir-fry the broccoli, carrot and cabbage slaw briefly. Set aside.",
+                "ingredients": [
+                  {"item": "broccoli", "note": "for the slaw, amount not given"},
+                  {"item": "carrot", "note": "for the slaw, amount not given"},
+                  {"item": "cabbage", "note": "for the slaw, amount not given"}
+                ],
+                "makes": "stir-fried slaw"
+              }
+            },
+            {"step": "serve", "item": "sautéed zucchini", "remove": true},
+            {"step": "serve", "add": {"from": "stir-fried slaw"}},
+            {"step": "serve", "replace": ["Put some zucchini", "Put some slaw"]}
+          ]
+        },
+        {
+          "says": "The same reader added a few large pieces of thinly sliced ginger, then finely minced the ginger and a few pieces of onion and mashed them into the garlic paste.",
+          "tried": [50]
+        },
+        {
+          "says": "They also steeped enoki mushrooms in the chicken broth for about 30 seconds and put them in the bowls on top of the chicken.",
+          "tried": [50]
+        },
+        {
+          "says": "They finished the bowls with a sprinkle of black sesame seeds, for texture and color.",
+          "tried": [50],
+          "change": [
+            {"step": "serve", "add": {"item": "black sesame seeds", "note": "for sprinkling"}},
+            {"step": "serve", "replace": ["Sprinkle some green onion over the top.", "Sprinkle some green onion over the top, then some black sesame seeds."]}
+          ]
+        },
+        {
+          "says": "Three readers made it spicy. One of them calls the chile and sesame oil topping genius.",
+          "tried": [43, 6, 13]
+        },
+        {
+          "says": "One reader added a bit of sriracha and found it divine.",
+          "tried": [4],
+          "change": [
+            {"step": "serve", "add": {"item": "sriracha", "note": "just a bit"}},
+            {"step": "serve", "replace": ["Sprinkle some green onion over the top.", "Sprinkle some green onion over the top and add a bit of sriracha."]}
+          ]
+        },
+        {"says": "One reader served it with rice and homemade kimchi. Another also recommends homemade kimchi with it, and says the soup suits the winter months best.", "tried": [27], "said": [8]},
+        {
+          "says": "It goes down well with the family. It is the favorite food of one reader’s young daughter, and another’s hesitant American family left nothing in the pot.",
+          "tried": [47, 16]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [3, 5, 9, 10, 11, 14, 17, 19, 29, 31, 36, 39, 42, 46, 48, 49, 51, 52, 53, 54, 55, 56]
+}

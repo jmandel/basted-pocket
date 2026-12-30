@@ -1,0 +1,364 @@
+{
+  "id": "a6bb02dda9752ddd",
+  "sourceHash": "a797416f5a92",
+  "corrections": [
+    "Cod: the page lists 6 tablespoons of olive oil, but its steps use only 4: 2 for the rice and “the remaining two tablespoons” for the cod. The steps are given as written.",
+    "Cod: the page asks for 3 tablespoons of lime zest. Half of that goes into the salsa, and “the remaining two teaspoons” into the rice, though 4 1/2 teaspoons would be left. The steps are given as written."
+  ],
+  "misfits": [
+    {
+      "source": "4 limes zest finely grated and juiced, to get 3 tbsp of each",
+      "problem": "What to buy is 4 limes, but the steps use zest and juice as two foods with their own amounts. Nothing can say that both come from the same limes.",
+      "did": "Listed zest and juice where they are used, and put \"from the 4 limes\" in the notes in the first step, with the 4 marked to scale."
+    },
+    {
+      "source": "Put the first four ingredients in a food processor with … half the lime zest … half the ground coriander and cumin",
+      "problem": "Half of 3 tablespoons is 1 1/2 tablespoons, but the source later says the other half is 2 teaspoons, so one list line and two steps disagree.",
+      "did": "Gave each step the amount its own sentence says, and explained it in the corrections."
+    },
+    {
+      "source": "1 small cucumber … Cut off and set aside a quarter of the cucumber … put in a blender with all the other ingredients",
+      "problem": "The quarter is a bought food set aside, not something a step made.",
+      "did": "Put the whole cucumber in the first step that uses it, and made the \"reserved cucumber\" something that step leaves."
+    },
+    {
+      "source": "3 lemons, 2 juiced, to get 60ml, the other cut into wedges, to serve",
+      "problem": "The juice of 2 lemons is split between two steps, so the count of lemons to buy for juice fits neither row.",
+      "did": "Gave each step 2 tablespoons of juice, with \"from the 2 juiced lemons\" in the note, and the third lemon its own row."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Cod marinated in pepper and pumpkin seed salsa",
+      "yield": "Serves 4",
+      "totalMinutes": 80,
+      "equipment": [
+        {"item": "food processor", "qty": "1"},
+        {"item": "large, high-sided ovenproof sauté pan with a lid", "qty": "1", "grows": true},
+        {"item": "baking sheet", "qty": "1", "grows": true}
+      ],
+      "before": [
+        {
+          "title": "Extra salsa",
+          "text": "The salsa goes really well with all sorts of other things, such as roasted vegetables, grilled chicken or baked cubes of tofu, so double the amount if you like. It will keep in the fridge for 2 days.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "make-salsa",
+          "part": "Salsa and cod",
+          "title": "Make the salsa",
+          "instruction": "Put everything except the pumpkin seeds in a food processor and blitz. Add the pumpkin seeds and blitz again to a coarse salsa.",
+          "ingredients": [
+            {"qty": "2", "item": "romano peppers", "note": "red, stalks and seeds discarded, roughly chopped"},
+            {"qty": "2", "item": "fresh tomatoes", "note": "quartered and seeded"},
+            {"qty": "1", "item": "red chile", "note": "cut in half lengthwise and seeded"},
+            {"or": [{"qty": "1/2 teaspoon", "item": "chipotle flakes"}, {"qty": "1/2 teaspoon", "item": "smoked paprika"}]},
+            {"qty": "1 clove", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "1 1/2 tablespoons", "item": "lime zest", "note": "finely grated, from the {4} limes"},
+            {"qty": "1 tablespoon", "item": "lime juice", "note": "from the {4} limes"},
+            {"qty": "1 1/2 teaspoons", "item": "ground coriander"},
+            {"qty": "1 1/2 teaspoons", "item": "ground cumin"},
+            {"qty": "1 teaspoon", "item": "salt"},
+            {"qty": "100 g", "item": "pumpkin seeds", "note": "lightly toasted"}
+          ],
+          "makes": "salsa",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "marinate-cod",
+          "part": "Salsa and cod",
+          "title": "Marinate the cod",
+          "instruction": "Put the cod in a large bowl and season it with the salt. Pour over half of the salsa and toss with your hands to coat the fish. Put the rest of the salsa in a bowl, to serve. Leave the cod to marinate while you cook the rice.",
+          "ingredients": [
+            {"qty": "600 g", "item": "cod", "note": "sustainably sourced, skinless and boneless, cut into {4} equal pieces"},
+            {"qty": "1/4 teaspoon", "item": "salt"},
+            {"from": "salsa", "note": "half on the cod, the rest set aside to serve"}
+          ],
+          "makes": ["marinated cod", "salsa to serve"],
+          "source": ["2.1", "2.2", "2.3", "2.4"]
+        },
+        {
+          "id": "heat-oven",
+          "part": "Rice",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 450°F (230°C).",
+          "source": ["3.1"]
+        },
+        {
+          "id": "fry-onion",
+          "part": "Rice",
+          "title": "Fry the onion and spices",
+          "instruction": "Heat the olive oil over high heat in a large, high-sided ovenproof sauté pan that has a lid. Add the onion, garlic, coriander, cumin and salt and fry, stirring now and then, until dark golden brown, 6 to 8 minutes.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "1 large", "item": "onion", "note": "peeled and finely chopped"},
+            {"qty": "2 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "1 1/2 teaspoons", "item": "ground coriander"},
+            {"qty": "1 1/2 teaspoons", "item": "ground cumin"},
+            {"qty": "1/2 teaspoon", "item": "salt"}
+          ],
+          "makes": "spiced onion",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "bake-rice",
+          "part": "Rice",
+          "title": "Bake the rice for 25 to 30 minutes",
+          "instruction": "Stir the rice, stock, water, lime zest and lime juice into the onion. Cover the pan and bake until the rice is cooked, 25 to 30 minutes. Don’t worry if it goes crisp at the bottom. This just adds to the texture and flavor.",
+          "minutes": {"wait": 25},
+          "ingredients": [
+            {"from": "spiced onion"},
+            {"qty": "280 g", "item": "short-grain rice", "note": "white"},
+            {"qty": "500 ml", "item": "chicken stock"},
+            {"qty": "80 ml", "item": "water"},
+            {"qty": "2 teaspoons", "item": "lime zest", "note": "finely grated"},
+            {"qty": "1 tablespoon", "item": "lime juice"}
+          ],
+          "asides": [{"kind": "know", "text": "The page calls this the remaining lime zest, but after half went into the salsa, more than this should be left."}],
+          "makes": "baked rice",
+          "source": ["4.3", "4.4", "4.5"]
+        },
+        {
+          "id": "bake-cod",
+          "during": "bake-rice",
+          "part": "Salsa and cod",
+          "title": "Bake the cod, halfway through the rice",
+          "instruction": "About halfway through cooking the rice, line a baking sheet with parchment paper. Coat the pieces of cod with the olive oil and arrange them on the sheet. Bake for 10 minutes, until cooked through and beginning to crisp.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"from": "marinated cod"}, {"qty": "2 tablespoons", "item": "olive oil"}],
+          "asides": [{"kind": "know", "text": "The page calls this the remaining olive oil, but it lists more oil than its steps use."}],
+          "makes": "baked cod",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve the cod on the rice",
+          "instruction": "Arrange the cod, and any juices on the baking sheet, on top of the rice. Drizzle with the lime juice and scatter over the cilantro. Serve with the rest of the salsa on the side.",
+          "ingredients": [
+            {"from": "baked cod"},
+            {"from": "baked rice"},
+            {"qty": "1 tablespoon", "item": "lime juice"},
+            {"qty": "5 g", "item": "cilantro", "note": "leaves, finely shredded"},
+            {"from": "salsa to serve"}
+          ],
+          "source": ["5.2", "5.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Where it comes from",
+          "text": "This dish and the cured gurnard borrow ideas from Hartwood, a cookbook from a restaurant in Tulum, Mexico.",
+          "source": ["page.3.2", "page.3.3"]
+        },
+        {
+          "title": "Sustainable fish",
+          "text": "The Marine Conservation Society’s Good Fish Guide is a handy tool for finding environmentally sustainable fish. Generally, if fish such as British cod has the Marine Stewardship Council’s blue fish symbol, stocks should be at a sustainable level.",
+          "source": ["page.63.1", "page.63.2"]
+        }
+      ]
+    },
+    {
+      "name": "Cured gurnard with chamomile and cucumber water",
+      "yield": "Serves 4 as a starter",
+      "equipment": [
+        {"item": "food processor with a small bowl", "qty": "1"},
+        {"item": "container big enough to hold the fish in a single layer", "qty": "1", "grows": true},
+        {"item": "blender", "qty": "1"},
+        {"item": "fine-mesh sieve", "qty": "1"},
+        {"item": "very sharp knife", "qty": "1"}
+      ],
+      "steps": [
+        {
+          "id": "cure-gurnard",
+          "part": "Cured gurnard",
+          "title": "Cure the fish for 2 to 3 hours",
+          "instruction": "Blitz the chamomile tea, sugar, lime zest and salt in the small bowl of a food processor. Pour half of the mixture into a container big enough to hold the fish in a single layer. Lay the fish on top and pour over the rest of the cure. Cover with plastic wrap and refrigerate for 2 to 3 hours.",
+          "minutes": {"wait": 120},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "chamomile tea", "note": "from {2} tea bags"},
+            {"qty": "75 g", "item": "superfine sugar"},
+            {"qty": "1 tablespoon", "item": "lime zest", "note": "from {2} limes"},
+            {"qty": "50 g", "item": "flaky sea salt"},
+            {"qty": "3 to 4 fillets", "item": "gurnard", "note": "skinned and pin-boned"}
+          ],
+          "makes": "curing gurnard",
+          "source": ["page.26", "page.27", "page.28", "page.41.1", "page.41.2"]
+        },
+        {
+          "id": "make-cucumber-water",
+          "during": "cure-gurnard",
+          "part": "Cucumber water",
+          "title": "Make the cucumber water",
+          "instruction": "Cut off a quarter of the cucumber and set it aside. Roughly chop the rest and put it in a blender with everything else. Blitz on high speed for 1 minute, until the cucumber has broken down completely. Pass it through a fine-mesh sieve, which leaves a clear, green liquid, and discard the pulp.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "1 small", "also": "about 200 g", "item": "cucumber"},
+            {"qty": "1 tablespoon", "item": "chamomile tea", "note": "from {2} tea bags"},
+            {"qty": "5 g", "item": "cilantro", "note": "leaves"},
+            {"qty": "2 cm", "item": "fresh ginger", "note": "peeled and roughly chopped"},
+            {"qty": "1/2 small clove", "item": "garlic", "note": "peeled"},
+            {"qty": "50 ml", "item": "lime juice", "note": "from {3} limes"},
+            {"qty": "1 teaspoon", "item": "flaky sea salt"}
+          ],
+          "makes": ["cucumber water", "reserved cucumber"],
+          "source": ["page.30", "page.31", "page.32", "page.33", "page.34", "page.42.1", "page.42.2", "page.42.3", "page.42.4"]
+        },
+        {
+          "id": "fry-aromatics",
+          "during": "cure-gurnard",
+          "part": "Aromatics",
+          "title": "Fry the aromatics",
+          "instruction": "Heat the olive oil in a medium pan over medium heat. Gently fry the chiles, garlic, ginger and coriander seeds, stirring every now and then, for 5 minutes, until the garlic is just starting to brown. Add the cilantro stems and fry until the garlic is a light golden brown and the chile is aromatic, 1 to 2 minutes more. Use a slotted spoon to transfer the solids to a plate and sprinkle them with a little flaky salt. Keep the oil.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"qty": "60 ml", "item": "olive oil"},
+            {"qty": "1/2", "item": "red chile", "note": "seeded and finely sliced"},
+            {"qty": "1/2", "item": "green chile", "note": "seeded and finely sliced"},
+            {"qty": "1 large clove", "item": "garlic", "note": "peeled and thinly sliced"},
+            {"qty": "2 cm", "item": "fresh ginger", "note": "peeled and cut into julienne strips"},
+            {"qty": "1/2 teaspoon", "item": "coriander seeds", "note": "crushed"},
+            {"qty": "5 g", "item": "cilantro", "note": "stems, cut into 4 cm lengths"},
+            {"item": "flaky sea salt", "note": "a little, for sprinkling"}
+          ],
+          "makes": ["fried aromatics", "aromatic oil"],
+          "source": ["page.35", "page.36", "page.37", "page.38", "page.39", "page.40", "page.43.1", "page.43.2", "page.43.3"]
+        },
+        {
+          "id": "slice-gurnard",
+          "part": "Cured gurnard",
+          "title": "Rinse and slice the fish",
+          "instruction": "Lift the gurnard from its cure, rinse it well and pat it dry. With a very sharp knife, cut the fish against the grain into 5 mm-thick slices, a bit like sashimi.",
+          "ingredients": [{"from": "curing gurnard"}],
+          "makes": "sliced gurnard",
+          "source": ["page.44.1", "page.44.2"]
+        },
+        {
+          "id": "serve-gurnard",
+          "part": "To serve",
+          "title": "Put the bowls together",
+          "instruction": "Cut the reserved cucumber in half and scoop out the watery center. Cut the flesh finely into matchsticks and divide it between {4} shallow bowls. Pour over the cucumber water and top with the slices of gurnard. Pour {=1 teaspoon} of the aromatic oil over each bowl and finish with a scattering of the aromatics.",
+          "ingredients": [{"from": "reserved cucumber"}, {"from": "cucumber water"}, {"from": "sliced gurnard"}, {"from": "aromatic oil"}, {"from": "fried aromatics"}],
+          "source": ["page.45.1", "page.45.2", "page.45.3", "page.45.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Gurnard",
+          "text": "Gurnard is a sustainable fish with a subtle flavor that the chamomile and aromatic oil lift. Red mullet would also work well.",
+          "source": ["page.23.1"]
+        },
+        {"title": "Leftover oil", "text": "You will have some of the aromatic oil left over. It is great over pasta or eggs.", "source": ["page.23.2"]}
+      ]
+    },
+    {
+      "name": "Grilled sea bass with crushed celeriac and fennel and pistachio salad",
+      "yield": "Serves 2",
+      "equipment": [
+        {"item": "baking sheet", "qty": "1", "grows": true},
+        {"item": "potato masher", "qty": "1"},
+        {"item": "mandoline", "qty": "1", "note": "ideally"},
+        {"item": "small roasting dish, 28 cm x 18 cm", "qty": "1", "grows": true}
+      ],
+      "before": [
+        {
+          "title": "How much it makes",
+          "text": "This is a simple supper for two. Double all the quantities if you want to feed more people or want a more substantial portion.",
+          "source": ["page.47"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "heat-oven-for-celeriac",
+          "part": "Crushed celeriac",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 390°F (200°C).",
+          "source": ["page.56.1"]
+        },
+        {
+          "id": "roast-celeriac",
+          "part": "Crushed celeriac",
+          "title": "Roast the celeriac for 30 minutes",
+          "instruction": "Line a baking sheet with parchment paper. In a bowl, toss the celeriac with the olive oil, salt and pepper, then spread it out on the sheet. Roast for 30 minutes, until soft and golden.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "1 medium", "also": "550 g", "item": "celeriac", "note": "peeled and cut into 3 cm cubes; the weight is after peeling"},
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "1/4 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "roast celeriac",
+          "source": ["page.48", "page.49", "page.56.2", "page.56.3"]
+        },
+        {
+          "id": "dress-fennel",
+          "during": "roast-celeriac",
+          "part": "Fennel and pistachio salad",
+          "title": "Dress the fennel",
+          "instruction": "In a medium bowl, mix the fennel with the lemon juice and salt.",
+          "ingredients": [
+            {"qty": "1 small bulb", "item": "fennel", "note": "cut into 1 mm-thick slices, ideally with a mandoline; keep any fronds, to serve"},
+            {"qty": "2 tablespoons", "item": "lemon juice", "note": "from the {2} juiced lemons"},
+            {"qty": "1/8 teaspoon", "item": "salt"}
+          ],
+          "makes": ["dressed fennel", "fennel fronds"],
+          "source": ["page.52", "page.53", "page.57"]
+        },
+        {
+          "id": "crush-celeriac",
+          "part": "Crushed celeriac",
+          "title": "Crush the celeriac",
+          "instruction": "Transfer the celeriac to a small saucepan and roughly mash it with a potato masher. You want some texture, so don’t over-mash. Stir in the anchovies and parsley, and keep warm until ready to serve.",
+          "ingredients": [
+            {"from": "roast celeriac"},
+            {"qty": "2 fillets", "item": "anchovies", "note": "drained and finely chopped"},
+            {"qty": "15 g", "item": "fresh parsley", "note": "stems and leaves, finely chopped"}
+          ],
+          "makes": "warm celeriac mash",
+          "source": ["page.50", "page.51", "page.56.3", "page.56.4", "page.56.5"]
+        },
+        {
+          "id": "marinate-sea-bass",
+          "part": "Sea bass",
+          "title": "Marinate the fish for 5 minutes",
+          "instruction": "In a separate bowl, toss the fish fillets in the lemon juice and leave them to marinate for 5 minutes.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"qty": "2 fillets", "item": "sea bass", "note": "sustainably sourced, skin on, pin-boned, skin lightly scored on an angle {=3} times"},
+            {"qty": "2 tablespoons", "item": "lemon juice", "note": "from the {2} juiced lemons"}
+          ],
+          "makes": "marinated sea bass",
+          "source": ["page.53", "page.54", "page.58"]
+        },
+        {
+          "id": "broil-sea-bass",
+          "part": "Sea bass",
+          "title": "Broil the fish",
+          "instruction": "Line a small, 28 cm x 18 cm roasting dish with foil. Turn the broiler to its highest setting and put the rack close to the heat source. Rub each fillet with {=3/4 teaspoon} of olive oil and a pinch of salt, then lay them skin side up in the dish. Broil until the flesh has turned white and the skin is crisp, about 5 minutes. It is a good idea to keep the oven door slightly ajar, so you can keep a close eye on the fish while it cooks.",
+          "minutes": {"active": 5},
+          "ingredients": [{"from": "marinated sea bass"}, {"qty": "1 1/2 teaspoons", "item": "olive oil"}, {"qty": "2 pinches", "item": "salt"}],
+          "makes": "broiled sea bass",
+          "source": ["page.59.1", "page.59.2", "page.60.1", "page.60.2", "page.60.3"]
+        },
+        {
+          "id": "serve-sea-bass",
+          "part": "To serve",
+          "title": "Serve",
+          "instruction": "Mix the pistachios with the fennel and arrange it on {2} plates alongside a mound of the warm celeriac mash. Lay the sea bass fillets on top of the mash, garnish with the fennel fronds and serve with the lemon wedges.",
+          "ingredients": [
+            {"qty": "25 g", "item": "pistachios", "note": "lightly toasted and roughly chopped"},
+            {"from": "dressed fennel"},
+            {"from": "warm celeriac mash"},
+            {"from": "broiled sea bass"},
+            {"from": "fennel fronds"},
+            {"qty": "1", "item": "lemon", "note": "cut into wedges"}
+          ],
+          "source": ["page.53", "page.55", "page.61.1", "page.61.2"]
+        }
+      ]
+    }
+  ]
+}
