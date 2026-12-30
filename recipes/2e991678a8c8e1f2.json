@@ -124,13 +124,17 @@
       ],
       "readers": [
         {
-          "says": "Several readers used half of the turmeric, 1 teaspoon in all, or would next time. One found the full amount fine on the night but a bit overpowering in the leftovers the next day, and another says that too much makes the dish almost curried and less light. A reader who had it with the full amount did not find it at all overpowering, and one likes the touch of earthiness it adds.",
+          "says": "Several readers used half of the turmeric, 1 teaspoon in all, or would next time. One found the full amount fine on the night but a bit overpowering in the leftovers the next day, and another says that too much makes the dish almost curried and less light, and advises restraint. One suggests being cautious with it if you are not used to the flavor. A reader who had it with the full amount did not find it at all overpowering.",
           "tried": [1, 2, 9, 20, 22, 23],
-          "against": [27, 32],
+          "against": [27],
           "change": [
             {"step": "caramelize-corn", "item": "ground turmeric", "set": {"qty": "1/2 teaspoon"}},
             {"step": "make-sauce", "item": "ground turmeric", "set": {"qty": "1/2 teaspoon"}}
           ]
+        },
+        {
+          "says": "One reader says the turmeric adds a nice touch of earthiness, and finds the flavors fairly complex for such a straightforward dish. Another calls the flavor unique, and puts it down mostly to the earthy turmeric.",
+          "tried": [13, 32]
         },
         {
           "says": "One reader who is not a huge fan of turmeric used saffron instead, and found it delicious.",
@@ -143,7 +147,7 @@
           ]
         },
         {
-          "says": "Several readers thought there was too much butter or oil. One calls the dish way too oily as written, one used less than half of the butter and still found it delicious, and two left out the oil and used less butter.",
+          "says": "Several readers thought there was too much butter or oil, or used less of them. One calls the dish way too oily as written, one used less than half of the butter and still found it delicious, and two left out the oil and used less butter.",
           "tried": [1, 3, 17, 28]
         },
         {
@@ -185,7 +189,7 @@
           "tried": [24]
         },
         {
-          "says": "One reader let the cobs boil in the water for 10 minutes before adding the pasta. Another suggests starting early and cooking them a little longer for more flavor.",
+          "says": "One reader let the cobs boil in the water for 10 minutes before adding the pasta. Another suggests starting early and cooking them a little longer, to get more flavor in the broth.",
           "tried": [19],
           "said": [20],
           "change": [{"step": "cook-pasta", "replace": ["Once the water comes to a boil, add the pasta", "Once the water comes to a boil, let the cobs boil for 10 minutes. Add the pasta"]}]
@@ -229,8 +233,12 @@
           ]
         },
         {
-          "says": "Do not skip the lemon, several readers say. Two call it essential or not to be left out, and one of those needed more juice than the recipe calls for. Others say that the juice brings out the flavor, or that the lemon and ricotta really put the dish over the top.",
-          "tried": [8, 11, 13, 16, 19, 31]
+          "says": "Do not skip the lemon, several readers say. Two call it essential or not to be left out, and one of those needed more juice than the recipe calls for. One highly recommends both the zest and the juice, and one says to definitely spritz some over the pasta at the end. Others say that the juice brings out the flavor, or that the lemon and ricotta really put the dish over the top.",
+          "tried": [8, 11, 13, 16, 19, 31],
+          "change": [
+            {"step": "serve", "item": "lemon", "set": {"optional": null}},
+            {"step": "serve", "replace": ["If you are using the lemon, shower", "Shower"]}
+          ]
         },
         {
           "says": "One reader mixed the lemon zest and a little of the juice into the ricotta, which was delicious on top of the pasta. Another did the same with half of the ricotta, with salt and pepper.",
@@ -261,9 +269,10 @@
               "step": "serve",
               "replace": [
                 "Divide the pasta among plates. Dollop it with the ricotta and top with the remaining corn mixture. Drizzle with olive oil. If you are using the lemon, shower the pasta with the zest, then cut the lemon into quarters for squeezing on top.",
-                "Squeeze the lemon juice into the pasta, add the zest and toss in the ricotta. Divide the pasta among plates and top with the remaining corn mixture. Drizzle with olive oil."
+                "Add the lemon zest and juice to the pasta and toss in the ricotta. Divide the pasta among plates and top with the remaining corn mixture. Drizzle with olive oil."
               ]
-            }
+            },
+            {"step": "serve", "replace": ["Top with ricotta and corn, and serve", "Toss with lemon and ricotta, and serve"]}
           ]
         },
         {"says": "A more expensive, fresh ricotta makes a huge difference, one reader says.", "said": [25]},
@@ -287,14 +296,8 @@
           ]
         },
         {"says": "One reader made it as directed and found it a bit bland. They think bacon or guanciale would help.", "tried": [14]},
-        {
-          "says": "One reader added pancetta to the corn mixture, for a little protein and a salty punch.",
-          "tried": [3],
-          "change": [
-            {"step": "caramelize-corn", "add": {"item": "pancetta", "note": "amount not given"}},
-            {"step": "caramelize-corn", "replace": ["Stir in the asparagus,", "Stir in the pancetta, the asparagus,"]}
-          ]
-        },
+        {"says": "One reader left out the oil, used less butter, and added pancetta to the corn mixture for a little protein and a salty punch. They do not say how much, or when it went in.", "tried": [3]},
+        {"says": "One reader took care to season at every point where the recipe says to, and found the dish delicious.", "tried": [26]},
         {"says": "One reader added seared steak, for protein.", "tried": [15]},
         {
           "says": "Two readers used zucchini in place of the asparagus, one of them because asparagus was out of season. Both found the dish delicious. Another says zucchini is great too.",

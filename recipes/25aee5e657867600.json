@@ -144,7 +144,7 @@
       ],
       "readers": [
         {
-          "says": "In place of the jam glaze, several readers made one from miso and maple syrup. One calls it a must and the best part of the cake, and another says it is like a sweet and salty caramel glaze. One whisked 2 tablespoons of maple syrup and 1 tablespoon of miso over heat until bubbling and melted, and brushed it on once the cake had cooled. Another simmered a large spoonful of miso in maple syrup for a bit. One who had not made the cake also suggests it.",
+          "says": "In place of the jam glaze, several readers made one from miso and maple syrup. One calls it a must and the best part of the cake, and another says it is like a sweet and salty caramel glaze. One whisked 2 tablespoons of maple syrup and 1 tablespoon of miso over heat until bubbling and melted, and brushed it on once the cake had cooled, and says it feels grown up and savory. Another simmered a large spoonful of miso in maple syrup for a bit. One who had not made the cake also suggests it.",
           "tried": [1, 7, 30],
           "said": [24],
           "change": [
@@ -172,7 +172,7 @@
         {"says": "Two readers used the apricot glaze. One brushed on melted apricot jam, and the other thinks this glaze should be required.", "tried": [14, 26]},
         {"says": "One reader made the cake without a glaze, and loved the balance of sweet and savory.", "tried": [12]},
         {
-          "says": "Several readers found the maple too faint, and some the miso too. One of them found neither flavor strong at all. The tangerine zest came through most, though they had used a small one. They wondered about adding more syrup, but feared it would be too sweet, or that cutting the sugar to make up for it would spoil the texture.",
+          "says": "Several readers found the maple subtle or wanted more of it, and some say the same of the miso. One of them found neither flavor strong at all. The tangerine zest came through most, though they had used a small one. They wondered about adding more syrup, but feared it would be too sweet, or that cutting the sugar to make up for it would spoil the texture.",
           "tried": [15, 18, 23, 26]
         },
         {
@@ -201,7 +201,7 @@
           ]
         },
         {
-          "says": "One reader bought a bottle of Grade B after reading the comments, and its flavor came through proudly in the cake. Two others say that darker syrup has a stronger flavor than the light, delicate grades.",
+          "says": "One reader bought a bottle of Grade B after reading the comments, and its flavor came through proudly in the cake. Another explains that the darkest syrup is the lowest of the four grades, but has much more flavor than the light ones, and a third imagines that the grade will make a difference to this cake.",
           "tried": [6],
           "said": [25, 27]
         },
@@ -211,7 +211,7 @@
         },
         {"says": "One reader wonders about swapping some of the granulated sugar for maple sugar.", "said": [20]},
         {
-          "says": "The darker the miso, the saltier and more intense it is, one reader explains: red is intensely salty, white is sweeter and milder, and yellow is in between. As others found the miso and maple too faint, they would choose yellow.",
+          "says": "The darker the miso, the saltier and more intense it is, one reader explains: red is intensely salty, white is sweeter and milder, and yellow is in between. As others found the miso and maple too faint, they would choose yellow, if you can find it.",
           "said": [17],
           "change": [
             {"step": "beat-batter", "item": "white miso", "remove": true},
@@ -248,7 +248,7 @@
           ]
         },
         {
-          "says": "One reader stirred powdered buttermilk into the dry ingredients, in the amount that suits, and used 1/3 cup of juice from the zested orange in place of the liquid. The orange flavor was more prominent, and went perfectly with the maple and miso.",
+          "says": "One reader stirred powdered buttermilk into the dry ingredients, in the appropriate amount, and used 1/3 cup of juice from the zested orange in place of the liquid. The orange flavor was more prominent, and went perfectly with the maple and miso.",
           "tried": [13],
           "change": [
             {"step": "mix-dry", "add": {"item": "powdered buttermilk", "note": "the appropriate amount"}},
@@ -322,7 +322,11 @@
           "tried": [7],
           "said": [29],
           "change": [
-            {"step": "mix-dry", "item": "all-purpose flour", "set": {"item": "gluten-free flour blend", "also": null, "note": "a 1-to-1 kind"}}
+            {"step": "mix-dry", "item": "all-purpose flour", "set": {"item": "gluten-free flour blend", "also": null, "note": "a 1-to-1 kind"}},
+            {"step": "prepare-pan", "item": "unsalted butter", "remove": true},
+            {"step": "prepare-pan", "add": {"item": "unsalted butter", "note": "more, for the pan"}},
+            {"step": "prepare-pan", "add": {"item": "gluten-free flour blend", "note": "more, for the pan"}},
+            {"step": "prepare-pan", "replace": ["dust it with flour, or use baker’s spray.", "dust it with the gluten-free flour."]}
           ]
         },
         {

@@ -579,7 +579,11 @@ function check(overlay: Overlay, id: string): Result {
         if (twice) look.push(`${where}: two of these comments are by ${twice}, so that is one person`);
       }
       if (f.change?.some(c => c.replace && [...measured(c.replace[1])].some(m => /minute|hour/.test(m.n) && !measured(c.replace![0]).some(x => x.n === m.n))) && !f.change.some(c => c.minutes || c.recipe)) look.push(`${where} changes a time in the words but not "minutes"`);
-      for (const c of f.change ?? []) fields(c, 'change', where);
+      for (const c of f.change ?? []) {
+        fields(c, 'change', where);
+        const does = ['recipe', 'minutes', 'addStep', 'removeStep', 'makes', 'replace', 'set', 'remove', 'add'].filter(k => k in c);
+        if (does.length > 1) errors.push(`${where}: a change does one thing, but this one has ${does.join(' and ')}`);
+      }
       const tool = f.change?.some(c => c.recipe?.equipment) ? undefined : f.change?.filter(c => c.replace).map(c => c.replace!).flatMap(([a, b]) => [...b.toLowerCase().matchAll(/\b(?:skillet|wok|dutch oven|sheet pan|baking sheet|blender|food processor|slow cooker|instant pot|pressure cooker|air fryer|rice cooker|stand mixer|grill)\b/g)].map(m => m[0]).filter(t => !a.toLowerCase().includes(t))).find(t => !JSON.stringify([r.equipment, r.steps]).toLowerCase().includes(t));
       if (tool) look.push(`${where} brings in a ${tool} without changing "equipment"`);
       const quoted = (n: number | string) => (typeof n === 'number' ? comments[n - 1]?.text : original.get(n)) ?? '';

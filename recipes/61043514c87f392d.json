@@ -42,7 +42,7 @@
             {"qty": "2 tablespoons", "item": "neutral oil", "note": "such as safflower or canola oil"},
             {"qty": "2 cups", "also": "about 4 ribs", "item": "celery", "note": "finely chopped"},
             {"qty": "5 cloves", "item": "garlic", "note": "minced"},
-            {"qty": "4 ounces", "also": "1 1/4 cups", "item": "white mushrooms", "note": "whole, finely chopped"},
+            {"qty": "4 ounces", "also": "1 1/4 cups", "item": "white mushrooms", "note": "bought whole, then finely chopped"},
             {"item": "salt", "note": "to taste"},
             {"item": "black pepper", "note": "to taste"},
             {"qty": "2 tablespoons", "item": "fresh thyme", "note": "leaves"}
@@ -118,7 +118,7 @@
       ],
       "readers": [
         {
-          "says": "This is a lot of work, say several readers. Two of them thought it was not worth it: it turned out kind of mushy for one, and the other, who found the brown, lumpy stuffing very unappetizing to look at, saw it hardly touched at Thanksgiving. Another thought it was okay, and one calls it excellent but very labor- and time-intensive for a side dish.",
+          "says": "This is a lot of work, say several readers. Two of them thought it was not worth it: it turned out kind of mushy for one, who points to having to slice 4 pounds of onions, and the other, who found the brown, lumpy stuffing very unappetizing to look at, saw it hardly touched at Thanksgiving. Another thought it was okay, and one calls it excellent but very labor- and time-intensive for a side dish.",
           "tried": [2, 6, 9, 10]
         },
         {"says": "One reader, who wanted something simpler than their usual stuffing, made it as written and found it truly delicious, and sophisticated yet not complicated.", "tried": [3]},
@@ -132,8 +132,8 @@
           "tried": [21]
         },
         {
-          "says": "One reader makes the caramelized onions the week before Thanksgiving and freezes them, then thaws them the night before.",
-          "tried": [4]
+          "says": "One reader, who calls this their new Thanksgiving staple, says to make the caramelized onions the week before and freeze them, then thaw them the night before.",
+          "said": [4]
         },
         {
           "says": "One reader prepared the onions the night before Thanksgiving and put them in the slow cooker for 12 hours. They came out perfect.",
@@ -143,18 +143,26 @@
           "says": "To save some time, one reader suggests cooking the sliced onions in a slow cooker on low for 10 to 12 hours with a couple of tablespoons of butter. They say the onions come out beautifully caramelized, and that the liquid can be drained off and added to the mushroom broth.",
           "said": [19],
           "change": [
-            {"step": "caramelize-onions", "item": "neutral oil", "remove": true},
-            {"step": "caramelize-onions", "item": "unsalted butter", "set": {"qty": "2 tablespoons"}},
-            {"step": "caramelize-onions", "replace": ["Caramelize the onions", "Caramelize the onions in a slow cooker for 10 to 12 hours"]},
+            {"step": "caramelize-onions", "removeStep": true},
             {
-              "step": "caramelize-onions",
-              "replace": [
-                "In the same pot, add the remaining {2 tablespoons} of oil and melt {6 tablespoons} of the butter over medium heat. Add the onions and thyme sprig, season with salt and pepper, and stir to coat the onions evenly in the oil and butter. Cover and cook, stirring after 5 minutes, until the onions soften and reduce in volume, about 10 minutes. Raise the heat to medium-high and cook uncovered, stirring frequently to scrape up the browned bits, until the onions are very soft and deep golden, about 25 minutes.",
-                "Put the onions, thyme sprig and {2 tablespoons} of the butter in a slow cooker, and season with salt and pepper. Cook on low until beautifully caramelized, 10 to 12 hours. Drain off the liquid and keep it to add to the broth."
-              ]
+              "step": "start",
+              "addStep": {
+                "id": "caramelize-onions",
+                "title": "Caramelize the onions in a slow cooker for 10 to 12 hours",
+                "instruction": "Put the onions, thyme sprig and butter in a slow cooker, and season with salt and pepper. Cook on low until beautifully caramelized, 10 to 12 hours. Drain off the liquid and keep it to add to the broth. Set aside {1 cup} of the onions in a small bowl for the top.",
+                "minutes": {"wait": 600},
+                "ingredients": [
+                  {"qty": "4 pounds", "also": "16 packed cups", "item": "yellow onions", "note": "halved and thinly sliced"},
+                  {"qty": "1 sprig", "item": "fresh thyme"},
+                  {"qty": "2 tablespoons", "item": "unsalted butter"},
+                  {"item": "salt", "note": "to taste"},
+                  {"item": "black pepper", "note": "to taste"}
+                ],
+                "makes": ["caramelized onions", "reserved onions", "onion liquid"]
+              }
             },
-            {"step": "caramelize-onions", "replace": ["Steaming the big mound of raw onions first helps to soften them, which makes caramelizing them easier and faster.", ""]},
-            {"step": "caramelize-onions", "minutes": {"wait": 600}},
+            {"step": "cook-mushrooms", "replace": ["heat half of the oil", "heat the oil"]},
+            {"step": "simmer-broth", "add": {"from": "onion liquid"}},
             {"step": "simmer-broth", "replace": ["Add the wine to the onions in the pot", "Put the onions in the pot over medium heat. Add the wine"]},
             {"step": "simmer-broth", "replace": ["Add the broth and bring", "Add the broth and the liquid from the onions, and bring"]},
             {"recipe": {"equipment": [
@@ -180,7 +188,7 @@
           "change": [{"step": "caramelize-onions", "item": "yellow onions", "set": {"qty": "10", "also": null}}]
         },
         {
-          "says": "One reader baked the stuffing uncovered, and it was still on the moist side and just slightly soggy. They would not have wanted it any wetter, and say to cook it uncovered for sure. They had used gluten-free bread and 10 onions.",
+          "says": "One reader baked the stuffing uncovered, and it was still on the moist side and just slightly soggy, though the guests did not notice. They would not have wanted it any wetter, and say to cook it uncovered for sure. They had used gluten-free bread and 10 onions.",
           "tried": [15],
           "change": [
             {"step": "bake-stuffing", "replace": ["Cover the dish tightly with foil, put it in the oven and bake until", "Put the dish in the oven, uncovered, and bake until"]},
@@ -204,7 +212,7 @@
           "says": "One reader used a garlic loaf and left out the garlic. They also used dried thyme, and spilled in far more than they meant to, but the stuffing was very tasty.",
           "tried": [18],
           "change": [
-            {"step": "toast-bread", "item": "country bread", "set": {"note": "a garlic loaf, cut into 1- to 1 1/2-inch pieces"}},
+            {"step": "toast-bread", "item": "country bread", "set": {"item": "bread", "note": "a garlic loaf, cut into 1- to 1 1/2-inch pieces"}},
             {"step": "cook-mushrooms", "item": "garlic", "remove": true},
             {"step": "cook-mushrooms", "replace": [" Stir in the garlic until fragrant, 30 seconds.", ""]}
           ]
@@ -254,9 +262,12 @@
           "change": [
             {"step": "toast-bread", "replace": ["Grease a 9-by-13-inch baking dish", "Grease two 8-inch square baking pans"]},
             {"step": "toast-bread", "replace": ["grease the baking dish", "grease the baking pans"]},
+            {"step": "toast-bread", "makes": ["dried bread", "greased baking pans"]},
+            {"step": "fill-dish", "item": "greased baking dish", "set": {"from": "greased baking pans"}},
             {"step": "fill-dish", "replace": ["Transfer to the greased baking dish.", "Divide between the greased baking pans."]},
             {"step": "fill-dish", "replace": ["fill the dish", "fill the pans"]},
-            {"step": "bake-stuffing", "replace": ["Cover the dish tightly", "Cover each pan tightly"]}, {"step": "bake-stuffing", "replace": ["put it in the oven", "put them in the oven"]},
+            {"step": "bake-stuffing", "replace": ["Cover the dish tightly", "Cover each pan tightly"]},
+            {"step": "bake-stuffing", "replace": ["put it in the oven", "put them in the oven"]},
             {"recipe": {"equipment": [
               {"item": "rimmed baking sheet", "qty": "1", "grows": true},
               {"item": "8-inch square baking pan", "qty": "2", "grows": true},

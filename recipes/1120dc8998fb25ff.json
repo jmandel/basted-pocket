@@ -4,13 +4,6 @@
   "corrections": [
     "The ingredient list points to a tip about the pork that was not saved. The original page has it."
   ],
-  "misfits": [
-    {
-      "source": "Taste and add up to 1 1/2 teaspoons of fish sauce or 1 1/2 teaspoons sugar, or both, as needed",
-      "problem": "The site cannot read “up to 1 1/2 teaspoons” as an amount, so the shopping list counts the most anyone would add as if it were needed.",
-      "did": "Gave each 1 1/2 teaspoons with the note “more, at most, only as needed”, and kept “up to” in the instruction."
-    }
-  ],
   "recipes": [
     {
       "name": "Thit Heo Kho Trung (Pork and Eggs in Caramel Sauce)",
@@ -34,7 +27,7 @@
           "id": "make-caramel",
           "part": "Caramel sauce",
           "title": "Make the caramel sauce",
-          "instruction": "In a small saucepan over medium heat, stir together the sugar, vinegar and {1 tablespoon} of the water until the sugar nearly dissolves, 60 to 90 seconds. Cook without stirring until the mixture turns champagne yellow, about 3 minutes. Keep cooking for another 1 to 2 minutes, frequently picking up the pan and swirling it to control the caramelization. When the mixture is a dark tea color, turn off the heat but keep the pan on the burner. Expect it to smoke faintly. Let the caramelization continue until the mixture is burgundy in color, 1 to 2 minutes. Slide the pan to a cool burner and add the remaining {3 tablespoons} of water, stirring to dissolve the sugar. If the sauce needs loosening, warm it over medium heat.",
+          "instruction": "In a small saucepan over medium heat, stir together the sugar, vinegar and {1 tablespoon} of the water until the sugar nearly dissolves, 60 to 90 seconds. Cook without stirring until the mixture turns champagne yellow, about 3 minutes. Keep cooking for another 1 to 2 minutes, frequently picking up the pan and swirling it to control the caramelization. Expect it to smoke faintly. When the mixture is a dark tea color, turn off the heat but keep the pan on the burner. Let the caramelization continue until the mixture is burgundy in color, 1 to 2 minutes. Slide the pan to a cool burner and add the remaining {3 tablespoons} of water, stirring to dissolve the sugar. If the sauce needs loosening, warm it over medium heat.",
           "minutes": {"active": 6},
           "ingredients": [
             {"qty": "1/4 cup", "item": "granulated sugar"},
@@ -122,8 +115,8 @@
           "instruction": "Taste, and add up to {1 1/2 teaspoons} of fish sauce or {1 1/2 teaspoons} of sugar, or both, as needed for a pleasant savory-sweet finish. Transfer to a shallow bowl, and invite diners to halve the eggs themselves. If you would like spicy heat, gently smash the chiles in individual dipping sauce dishes with some sauce from the pot. Dip the pork and egg in it, or drizzle it into the bowls.",
           "ingredients": [
             {"from": "pork and eggs in sauce"},
-            {"qty": "1 1/2 teaspoons", "item": "fish sauce", "note": "more, at most, only as needed"},
-            {"qty": "1 1/2 teaspoons", "item": "granulated sugar", "note": "more, at most, only as needed"},
+            {"qty": "up to 1 1/2 teaspoons", "item": "fish sauce", "note": "more, only as needed"},
+            {"qty": "up to 1 1/2 teaspoons", "item": "granulated sugar", "note": "more, only as needed"},
             {"or": [
               {"qty": "2", "item": "Thai chiles", "note": "fresh, thinly sliced"},
               {"qty": "1", "item": "serrano chile", "note": "thinly sliced"}
@@ -151,11 +144,11 @@
       ],
       "readers": [
         {
-          "says": "The caramel did not darken for two readers. One tried twice and never saw a tea color or burgundy. The other found the flavors delicious, but their caramel was too thin and pale. They would turn the heat up quite a bit, let it boil until it is very dark, and only then thin it with small bits of water.",
+          "says": "The caramel did not darken for two readers. One tried twice and never saw a tea color or burgundy, and it never loosened. The other found the flavors delicious, but their caramel was too thin and pale. They would turn the heat up quite a bit, let it boil until it is very dark, and only then thin it with small bits of water.",
           "tried": [2, 6, 7]
         },
         {
-          "says": "One reader finds the caramel much easier with a little more water and some lemon juice. Everything goes in the pan at once over medium-high heat, without stirring, and then finishes over low heat.",
+          "says": "One reader finds the caramel much easier with a little more water and some lemon juice. The sugar, vinegar, about 1/4 cup of water and the juice of half a lemon go in the pan at once, and cook over medium-high heat without stirring until the edges start to brown, about 5 minutes. Then it goes over low heat, swirled now and then, until a deep golden brown, and the 3 tablespoons of water are stirred in off the heat.",
           "tried": [18],
           "change": [
             {"step": "make-caramel", "item": "water", "set": {"qty": "about 1/4 cup"}},
@@ -163,7 +156,7 @@
             {
               "step": "make-caramel",
               "replace": [
-                "In a small saucepan over medium heat, stir together the sugar, vinegar and {1 tablespoon} of the water until the sugar nearly dissolves, 60 to 90 seconds. Cook without stirring until the mixture turns champagne yellow, about 3 minutes. Keep cooking for another 1 to 2 minutes, frequently picking up the pan and swirling it to control the caramelization. When the mixture is a dark tea color, turn off the heat but keep the pan on the burner. Expect it to smoke faintly. Let the caramelization continue until the mixture is burgundy in color, 1 to 2 minutes. Slide the pan to a cool burner and add the remaining {3 tablespoons} of water, stirring to dissolve the sugar.",
+                "In a small saucepan over medium heat, stir together the sugar, vinegar and {1 tablespoon} of the water until the sugar nearly dissolves, 60 to 90 seconds. Cook without stirring until the mixture turns champagne yellow, about 3 minutes. Keep cooking for another 1 to 2 minutes, frequently picking up the pan and swirling it to control the caramelization. Expect it to smoke faintly. When the mixture is a dark tea color, turn off the heat but keep the pan on the burner. Let the caramelization continue until the mixture is burgundy in color, 1 to 2 minutes. Slide the pan to a cool burner and add the remaining {3 tablespoons} of water, stirring to dissolve the sugar.",
                 "Put the sugar, about {1/4 cup} of the water, the vinegar and the lemon juice in a small saucepan. Cook over medium-high heat, without stirring, until bubbly and starting to brown at the edges, about 5 minutes. Lower the heat to low and swirl the pan occasionally until the caramel is a deep golden brown. Once it is the right color, take the pan off the heat and stir in the remaining {3 tablespoons} of water."
               ]
             },
@@ -178,7 +171,7 @@
               "step": "braise-pork",
               "replace": [
                 "Add the caramel sauce, fish sauce, onion, garlic, peppercorns and coconut water.",
-                "If the caramel sauce has hardened, simmer the coconut water with it until it loosens. Add the caramel sauce, fish sauce, onion, garlic, peppercorns and coconut water."
+                "If the caramel sauce has hardened, simmer the coconut water with it in the saucepan until it loosens. Add the caramel sauce, fish sauce, onion, garlic, peppercorns and coconut water."
               ]
             }
           ]
@@ -234,7 +227,7 @@
           ]
         },
         {
-          "says": "For a perfect “gummy” texture, one reader boils the eggs for 7 minutes, ices and peels them, then cooks them for only 2 minutes more with the meat and sauce.",
+          "says": "For a perfect “gummy” texture, one reader boils the eggs for 7 minutes, ices and peels them, then cooks them for 2 minutes more with the meat and sauce.",
           "tried": [19],
           "change": [
             {"step": "glaze", "item": "eggs", "set": {"note": "boiled for 7 minutes, iced and peeled"}},

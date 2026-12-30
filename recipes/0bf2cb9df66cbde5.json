@@ -85,7 +85,7 @@
         {
           "id": "bake-cake",
           "title": "Bake the cheesecake in a water bath",
-          "instruction": "Place the cake pan in a roasting pan or another pan that is at least as deep as the cake pan, and transfer it to the oven. Fill the larger pan with enough hot tap water to come one-quarter of the way up the sides of the cake pan, and no more, because the cake is really light and may float. Bake until the top is golden and doesn’t give when you press it gently in the middle, 35 to 40 minutes.",
+          "instruction": "Place the cake pan in a roasting pan or another pan that is at least as deep as the cake pan, and transfer it to the oven. Fill the larger pan with enough hot tap water to come one-quarter of the way up the sides of the cake pan. The cake is really light, so if you pour in too much water, it may float. Bake until the top is golden and doesn’t give when you press it gently in the middle, 35 to 40 minutes.",
           "minutes": {"wait": 35},
           "ingredients": [{"from": "filled cake pan"}, {"item": "water", "note": "hot, from the tap, for the water bath"}],
           "makes": "baked cheesecake",
@@ -146,7 +146,7 @@
       ],
       "readers": [
         {
-          "says": "Several readers doubled the vanilla and used the zest and juice of a whole lemon. One had found the cake bland as written, and calls this version perfect. Another found it excellent, one says it is worth the effort and did not need any extra flour, and one found it delicious but perhaps a touch too much.",
+          "says": "Several readers doubled the vanilla and used the zest and juice of a whole lemon. One had found the cake bland as written, and calls this version perfect. Another found it excellent, one says it is worth the effort and did not add any extra flour, and one, who had made other swaps too, found the cake delicious but thought this might have been a touch too much.",
           "tried": [1, 3, 16, 29],
           "change": [
             {"step": "make-base", "item": "vanilla extract", "set": {"qty": "2 teaspoons"}},
@@ -206,8 +206,9 @@
           "change": [
             {
               "step": "bake-cake",
-              "replace": ["35 to 40 minutes.", "35 to 40 minutes. At the end, turn on the broiler for 3 minutes to brown the top. Watch it carefully, because it goes from golden to burnt very quickly."], "minutes": {"active": 3, "wait": 35}
-            }
+              "replace": ["35 to 40 minutes.", "35 to 40 minutes. At the end, turn on the broiler for 3 minutes to brown the top. Watch it carefully, because it goes from golden to burnt very quickly."]
+            },
+            {"step": "bake-cake", "minutes": {"active": 3, "wait": 35}}
           ]
         },
         {
@@ -220,7 +221,7 @@
           "said": [7]
         },
         {
-          "says": "One reader’s second cake was much better than the first, though it never rose like the one in the picture. Beating the whites longer seemed to help the rise.",
+          "says": "One reader’s second cake was much better than the first, though it never rose like the one in the picture. Beating the whites longer seemed to help the rise. They also had more success baking at 380°F than at 320°F.",
           "tried": [20]
         },
         {
@@ -268,14 +269,14 @@
           ]
         },
         {
-          "says": "In place of cake flour, one reader used a mix of 85 percent all-purpose flour and 15 percent cornstarch, and the cake was delicious. Another gives the same mix, sifted together: 85 grams of flour and 15 grams of cornstarch make 100 grams of cake flour.",
+          "says": "In place of cake flour, one reader used a mix of 85 percent all-purpose flour and 15 percent cornstarch, along with other changes, and the cake was delicious. Another gives the same mix, sifted together: 85 grams of flour and 15 grams of cornstarch make 100 grams of cake flour.",
           "tried": [29],
           "said": [18],
           "change": [
             {"step": "make-base", "item": "cake flour", "remove": true},
             {"step": "make-base", "add": {"qty": "55 g", "item": "all-purpose flour"}},
             {"step": "make-base", "add": {"qty": "10 g", "item": "cornstarch"}},
-            {"step": "make-base", "replace": ["Sprinkle the cake flour evenly over the top", "Sift together the all-purpose flour and cornstarch, sprinkle them evenly over the top"]}
+            {"step": "make-base", "replace": ["Sprinkle the cake flour evenly over the top, then whisk it in.", "Sift together the all-purpose flour and cornstarch, sprinkle them evenly over the top, then whisk them in."]}
           ]
         },
         {
@@ -287,7 +288,7 @@
           ]
         },
         {
-          "says": "One reader used half nonfat Greek yogurt and half heavy whipping cream in place of the crème fraîche, and found the cake delicious.",
+          "says": "One reader used half nonfat Greek yogurt and half heavy whipping cream in place of the crème fraîche, along with other changes, and found the cake delicious.",
           "tried": [29],
           "change": [
             {"step": "make-base", "item": "crème fraîche", "remove": true},
@@ -340,9 +341,9 @@
           "says": "The parchment does not go up the sides, readers explained when someone asked. One says the butter on the bottom is there to hold it in place, so any neutral-tasting fat will do, and with no fat on the sides the cake can rise like a soufflé. Another says butter on the sides gives off steam, which makes the sides doughy and the cake stick.",
           "said": [17, 25]
         },
-        {"says": "One reader looked up Joanne Chang’s original recipe. It says to butter only the bottom of the pan, or else to cover the bottom with parchment. They do not think that buttering the parchment would hurt.", "said": [21]},
+        {"says": "One reader looked up Joanne Chang’s original recipe. It says to butter only the bottom of the pan, or else to cover the bottom with parchment. They think that buttering the parchment probably would not hurt but may be unnecessary, and that neither the parchment nor the butter is meant to go up the sides.", "said": [21]},
         {
-          "says": "One reader always lines the entire pan with baking paper, because no cake they have made in a pan that was only buttered has come out unscathed.",
+          "says": "One reader always lines the entire pan with baking paper, because no cake they have made in a pan that was only buttered has come out of the oven’s heat unscathed.",
           "tried": [9],
           "change": [
             {
