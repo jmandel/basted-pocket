@@ -1,0 +1,244 @@
+{
+  "id": "4e01e6bec5545de4",
+  "sourceHash": "005a13813e0e",
+  "corrections": [
+    "The ingredient list gives 2 teaspoons of kosher salt, or to taste. The steps add 3/4 to 1 teaspoon twice, which comes to 1 1/2 to 2 teaspoons, and then more to taste."
+  ],
+  "recipes": [
+    {
+      "name": "Caramelized-Scallion Sauce",
+      "yield": "Makes 1 3/4 cups",
+      "totalMinutes": 40,
+      "buy": [{"qty": "1 pound", "also": "3 to 4 bunches", "item": "scallions", "note": "two-thirds for the purée, the rest minced", "gives": ["scallions"]}],
+      "equipment": [{"item": "tall-sided saucepan", "qty": "1"}, {"item": "food processor"}, {"item": "heatproof bowl", "qty": "1"}, {"item": "jar", "qty": "1"}],
+      "steps": [
+        {
+          "id": "warm-oil",
+          "title": "Warm the oil",
+          "instruction": "In a tall-sided saucepan, heat the oil over medium-low heat. It should be warm, not hot, when the purée goes in.",
+          "ingredients": [{"or": [{"qty": "1 cup", "item": "peanut oil"}, {"qty": "1 cup", "item": "vegetable oil"}]}],
+          "makes": "warm oil",
+          "source": ["1.1", "2.5"]
+        },
+        {
+          "id": "puree-scallions",
+          "during": "warm-oil",
+          "title": "Purée most of the scallions",
+          "instruction": "Trim the roots from two-thirds of the scallions, and cut the scallions into 1-inch pieces. Pulse them in a food processor until finely minced. You may need to scrape down the sides once or twice. Add the salt, and pulse until wet and puréed.",
+          "ingredients": [
+            {"qty": "2/3 pound", "item": "scallions"},
+            {"qty": "3/4 to 1 teaspoon", "item": "kosher salt"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "The scallions added at the end bring a fresh complexity to the sauce. To keep the whole thing mellow and sweet, leave out that step and cook all of the scallions at once."}
+          ],
+          "makes": "raw purée",
+          "source": ["2.1", "2.2", "2.3", "2.4", "intro.2"]
+        },
+        {
+          "id": "cook-puree",
+          "title": "Cook the purée slowly for about 35 minutes",
+          "instruction": "Carefully add the purée to the warm oil, watching for splatters. Raise the heat to high and cook, stirring, until it reaches a boil. Turn the heat down to maintain a mellow but insistent sizzle. Cook, stirring every few minutes to make sure the bottom and sides are not sticking and browning, around 35 minutes. The purée is ready when it is army green, just starting to take on brownish tones, and has gone from thick and clumpy to very liquid. In truth, it is ugly. You can cook it further for a more browned, caramelized flavor if you like, but do not let it get dark.",
+          "minutes": {"active": 35},
+          "ingredients": [{"from": "raw purée"}, {"from": "warm oil"}],
+          "makes": "cooked purée",
+          "source": ["2.5", "3.1", "3.2", "3.3", "3.4", "3.5"]
+        },
+        {
+          "id": "mince-scallions",
+          "during": "cook-puree",
+          "title": "Mince the rest of the scallions",
+          "instruction": "Trim the roots from the remaining scallions, and cut the scallions into 1-inch pieces. Pulse them in the food processor until they are finely minced but not puréed. Move them to a bowl and stir in the salt.",
+          "ingredients": [
+            {"qty": "1/3 pound", "item": "scallions"},
+            {"qty": "3/4 to 1 teaspoon", "item": "kosher salt"}
+          ],
+          "makes": "minced scallions",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "finish-sauce",
+          "title": "Add the minced scallions and cool the sauce",
+          "instruction": "When the purée is ready, carefully stir in the minced scallions and turn the heat up to high. Bring the sauce back to a boil, stirring, then move it to a heatproof bowl to cool to room temperature. When it has cooled, taste it, and add more salt if you like.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"from": "cooked purée"},
+            {"from": "minced scallions"},
+            {"item": "kosher salt", "note": "to taste"}
+          ],
+          "makes": "scallion sauce",
+          "source": ["4.4", "4.5", "4.6"]
+        },
+        {
+          "id": "store-sauce",
+          "title": "Store the sauce under oil",
+          "instruction": "Store the sauce in a jar, topping it with a little oil if necessary to keep everything submerged. It keeps, refrigerated and under oil, for a couple of weeks.",
+          "ingredients": [
+            {"from": "scallion sauce"},
+            {"or": [{"item": "peanut oil", "note": "a little more, if needed"}, {"item": "vegetable oil", "note": "a little more, if needed"}]}
+          ],
+          "source": ["5.1", "5.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What it is",
+          "text": "This aromatic purée is a twist on the Cantonese classic ginger-scallion sauce. It focuses on the flavor of the scallions, cooked slowly to draw out their gentle sweetness.",
+          "source": ["intro.1"]
+        },
+        {
+          "title": "How to use it",
+          "text": "It is great as a dressing for noodles, boiled or roasted vegetables, and simple meats and fish.",
+          "source": ["intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader followed the quantities carefully and found the sauce yummy but too oily, and will use 3/4 cup of oil next time. Two others recommend 3/4 cup, and one of those loved the result over grilled chicken. Another might reduce the oil slightly.",
+          "tried": [12, 22],
+          "said": [24, 28],
+          "change": [{"step": "warm-oil", "item": "peanut oil", "remove": true}, {"step": "warm-oil", "add": {"or": [{"qty": "3/4 cup", "item": "peanut oil"}, {"qty": "3/4 cup", "item": "vegetable oil"}]}}]
+        },
+        {
+          "says": "One reader drained off a lot of oil at the end, for a sauce for green beans, and that seemed to keep it from being too greasy.",
+          "tried": [3],
+          "change": [{"step": "finish-sauce", "replace": ["to cool to room temperature.", "to cool to room temperature. Drain off a lot of the oil."]}]
+        },
+        {
+          "says": "Several readers used olive oil. One found the sauce delicious with it, another says the same, and a third uses it because it tends to be what they have.",
+          "tried": [18, 26],
+          "said": [24],
+          "change": [
+            {"step": "warm-oil", "item": "peanut oil", "remove": true},
+            {"step": "warm-oil", "add": {"qty": "1 cup", "item": "olive oil"}},
+            {"step": "store-sauce", "item": "peanut oil", "remove": true},
+            {"step": "store-sauce", "add": {"item": "olive oil", "note": "a little more, if needed"}}
+          ]
+        },
+        {
+          "says": "Follow the little details, says one reader who has made this more than once. The oil needs to be warm, not hot, so that you can regulate the cooking and keep the sauce from becoming a scummy mess.",
+          "tried": [18]
+        },
+        {
+          "says": "It takes a solid hour of gentle cooking to bring out the truly rich umami, one reader found, so plan ahead.",
+          "tried": [21],
+          "change": [
+            {"step": "cook-puree", "replace": ["for about 35 minutes", "for about 1 hour"]},
+            {"step": "cook-puree", "replace": ["around 35 minutes", "around 1 hour"]},
+            {"step": "cook-puree", "minutes": {"active": 60}}
+          ]
+        },
+        {"says": "Go low and slow, one reader says. All of the bite goes out of the scallions, and you are left with a scallion elixir.", "tried": [12]},
+        {"says": "One reader was highly doubtful while it was cooking, but when they tasted it at the army-green stage it was wonderful: sweet, salty and savory.", "tried": [10]},
+        {
+          "says": "To use the food processor only once, one reader pulses all of the scallions together, adds the salt, takes out a third of them, and purées the rest. Another passes on the same tip.",
+          "tried": [18],
+          "said": [24],
+          "change": [
+            {"step": "puree-scallions", "item": "scallions", "set": {"qty": "1 pound"}},
+            {"step": "puree-scallions", "item": "kosher salt", "set": {"qty": "1 1/2 to 2 teaspoons"}},
+            {"step": "puree-scallions", "replace": ["Purée most of the scallions", "Mince the scallions and purée most of them"]},
+            {"step": "puree-scallions", "replace": ["from two-thirds of the scallions", "from all of the scallions"]},
+            {"step": "puree-scallions", "replace": ["Add the salt, and pulse until wet and puréed.", "Add the salt. Move a third of the scallions to a bowl, then pulse the rest until wet and puréed."]},
+            {"step": "puree-scallions", "makes": ["raw purée", "minced scallions"]},
+            {"step": "mince-scallions", "removeStep": true}
+          ]
+        },
+        {
+          "says": "Another reader finds the two separate preparations unnecessarily fussy. They mince all of the scallions together, scoop out about a fifth to add raw at the end, and purée the rest. They like the zing of the raw ones.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader does not use a food processor. They slice the scallions very thin, and add grated ginger, maybe half the volume of the scallions. They use olive oil, salt it generously with sea salt, and have been making it for several years.",
+          "tried": [26]
+        },
+        {
+          "says": "Hand blenders gave mixed results. One reader’s sauce did not turn out well, probably because they had to use one. Another used one to chop leeks, because the food processor was not working, and the sauce was sweet and tasty.",
+          "tried": [11, 20]
+        },
+        {
+          "says": "Readers do not agree about ginger. Two say to add about 2 inches of it to the purée, and one of them thinks the sauce is missing a whole world of flavor without it. One who made the sauce as written thinks it needs none. Another says you can add it, but that Francis Lam left it out on purpose, for reasons given in the article that goes with the recipe.",
+          "tried": [7],
+          "said": [15, 16, 24],
+          "change": [
+            {"step": "puree-scallions", "add": {"qty": "1 (2-inch) piece", "item": "fresh ginger"}},
+            {"step": "puree-scallions", "replace": ["Add the salt, and pulse", "Add the ginger and salt, and pulse"]}
+          ]
+        },
+        {
+          "says": "One reader added some garlic and ginger with the scallions at the end.",
+          "tried": [28],
+          "change": [
+            {"step": "finish-sauce", "add": {"item": "garlic", "note": "amount not given"}},
+            {"step": "finish-sauce", "add": {"item": "fresh ginger", "note": "amount not given"}},
+            {"step": "finish-sauce", "replace": ["carefully stir in the minced scallions and", "carefully stir in the minced scallions, garlic and ginger, and"]}
+          ]
+        },
+        {
+          "says": "For comparison, one reader gives the original ginger-scallion sauce, and another links to Lam’s own recipe for it at Salon. It has 2 ounces of ginger, 6 ounces of scallions, 2 teaspoons of sea salt and 1 cup of peanut oil. Mince the ginger, then the scallions, and mix them with the salt in a large, tall, heatproof bowl. It should taste too salty. Heat the oil until it smokes, pour it over, stir lightly and let it cool to room temperature.",
+          "said": [19, 27]
+        },
+        {
+          "says": "Two readers used leeks instead of scallions. One of them found the result sweet and tasty.",
+          "tried": [20, 24],
+          "change": [
+            {"step": "puree-scallions", "item": "scallions", "set": {"item": "leeks"}},
+            {"step": "puree-scallions", "replace": ["Purée most of the scallions", "Purée most of the leeks"]},
+            {"step": "puree-scallions", "replace": ["from two-thirds of the scallions, and cut the scallions into", "from two-thirds of the leeks, and cut the leeks into"]},
+            {"step": "mince-scallions", "item": "scallions", "set": {"item": "leeks"}},
+            {"step": "mince-scallions", "replace": ["Mince the rest of the scallions", "Mince the rest of the leeks"]},
+            {"step": "mince-scallions", "replace": ["from the remaining scallions, and cut the scallions into", "from the remaining leeks, and cut the leeks into"]},
+            {"step": "puree-scallions", "replace": ["The scallions added at the end bring", "The leeks added at the end bring"]},
+            {"step": "puree-scallions", "replace": ["cook all of the scallions at once", "cook all of the leeks at once"]},
+            {"step": "mince-scallions", "makes": "minced leeks"},
+            {"step": "finish-sauce", "item": "minced scallions", "remove": true},
+            {"step": "finish-sauce", "add": {"from": "minced leeks"}},
+            {"step": "finish-sauce", "replace": ["Add the minced scallions and", "Add the minced leeks and"]},
+            {"step": "finish-sauce", "replace": ["stir in the minced scallions", "stir in the minced leeks"]}
+          ]
+        },
+        {
+          "says": "One reader used a giant amount of garlic scapes, and added ginger, soy sauce and a little toasted sesame oil. They found it unbelievably delicious, though they say the sesame oil limits what the sauce goes with.",
+          "tried": [13]
+        },
+        {
+          "says": "One reader made a small batch in the Instant Pot, to use less oil and not have to watch it. They puréed 5 ounces of scallions and 1/8 cup of olive oil with enough water to make a slurry, and lots of salt. It went in a Pyrex dish, loosely covered with foil, for 30 minutes on manual, with a natural release. It came out army green, sweet and mellow. Another reader also says to make it in the Instant Pot, and calls that effortless.",
+          "tried": [17],
+          "said": [5]
+        },
+        {
+          "says": "One reader is skeptical that the sauce keeps for 2 weeks. Even covered in oil, in a 37°F refrigerator, theirs smelled and tasted off after a week.",
+          "tried": [21]
+        },
+        {
+          "says": "Two readers say the sauce freezes well. Another suggests freezing a few blobs on plastic wrap, or freezing it in an ice cube tray and keeping the cubes in a zip-top bag.",
+          "tried": [22],
+          "said": [23, 24],
+          "change": [
+            {
+              "step": "store-sauce",
+              "replace": [
+                "for a couple of weeks.",
+                "for a couple of weeks. You can also freeze it, in blobs on plastic wrap, or in an ice cube tray, keeping the frozen cubes in a zip-top bag in the freezer."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "For Shanghainese scallion oil noodles, one reader adds soy sauce while making the sauce, then tosses it with boiled Chinese dried noodles. They finish the noodles with the sauce in a hot pan or wok, for a better and less oily texture. Meat and vegetables are optional.",
+          "tried": [25]
+        },
+        {
+          "says": "One reader made dumplings with the sauce. For vegetarian ones, they sautéed mushrooms in it, and added soy sauce, cilantro, cabbage and toasted sesame oil. For pork, they sautéed the cabbage in the scallion sauce and soy sauce, let it cool, and added it to ground pork and cilantro.",
+          "tried": [28]
+        },
+        {
+          "says": "Readers used it on or in many things: green beans, roasted vegetables, steamed vegetables, eggs, fish, turkey burger mix, grilled chicken with a bit of chile crisp, pasta with melty cheese and peas, and rice with eggs and bok choy. One says it must go on a breakfast sandwich, with egg, avocado and bacon on brioche.",
+          "tried": [3, 6, 7, 8, 10, 12, 17, 21]
+        },
+        {"says": "When you chop off the roots, take about an inch and stick them in flowerpots, one reader says. They will grow lots of scallion greens.", "said": [14]}
+      ]
+    }
+  ],
+  "readersSkipped": [1, 2, 4]
+}

@@ -1,0 +1,276 @@
+{
+  "id": "c3ccced9c8533f18",
+  "sourceHash": "e6662d460379",
+  "recipes": [
+    {
+      "name": "Chicken and Chickpea Tray Bake",
+      "yield": "Serves 4 to 8",
+      "totalMinutes": 90,
+      "equipment": [
+        {"item": "13-by-18-inch sheet pan", "qty": "1", "grows": true},
+        {"item": "tongs"}
+      ],
+      "steps": [
+        {
+          "id": "season-chicken",
+          "title": "Heat the oven and season the chicken",
+          "instruction": "Heat the oven to 375°F. On a 13-by-18-inch sheet pan, season the chicken with the ras el hanout, salt and a good crack of black pepper. Leave to marinate for 10 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "8", "also": "about 3 1/4 pounds", "item": "chicken thighs", "note": "bone-in, skin-on"},
+            {"qty": "2 tablespoons", "item": "ras el hanout"},
+            {"qty": "2 teaspoons", "item": "fine sea salt"},
+            {"item": "black pepper", "note": "a good crack"}
+          ],
+          "makes": "seasoned chicken",
+          "source": ["1.1", "2.1"]
+        },
+        {
+          "id": "add-vegetables",
+          "title": "Add the vegetables and chickpeas",
+          "instruction": "Add the potatoes, chickpeas, tomatoes, peppers, garlic, oil and vinegar to the pan with the chicken, and gently mix so that everything is coated with oil. Spread the mixture as evenly as possible across the pan, and set the chicken on top, skin side up. The pan may look crowded, but everything melts together as it cooks.",
+          "ingredients": [
+            {"from": "seasoned chicken"},
+            {"qty": "3 small", "item": "Yukon Gold potatoes", "note": "or similar, each cut into 1-inch-thick wedges"},
+            {"qty": "1 (15-ounce) can", "item": "chickpeas", "note": "rinsed"},
+            {"qty": "3 medium", "item": "Roma tomatoes", "note": "halved lengthwise"},
+            {"or": [
+              {"qty": "4", "item": "romano peppers", "note": "halved lengthwise, stems removed"},
+              {"qty": "12", "item": "mini bell peppers", "note": "halved lengthwise, stems removed"}
+            ]},
+            {"qty": "1 head", "item": "garlic", "note": "top 1/2 inch removed to expose the tip of each clove"},
+            {"qty": "3/4 cup", "item": "extra-virgin olive oil"},
+            {"qty": "1 tablespoon", "item": "sherry vinegar"}
+          ],
+          "makes": "filled pan",
+          "source": ["3.1", "3.2", "intro.3"]
+        },
+        {
+          "id": "bake",
+          "title": "Bake for 65 minutes",
+          "instruction": "Bake for 30 minutes, then give the pan a gentle shake to encourage everything into an even layer. Bake until the chicken is tender and well browned, another 35 minutes.",
+          "minutes": {"wait": 65},
+          "ingredients": [{"from": "filled pan"}],
+          "makes": "baked chicken and vegetables",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "finish",
+          "title": "Crush the garlic and tomatoes into the sauce",
+          "instruction": "Use tongs to squeeze out the garlic cloves, and discard the papery skins. Crush the tomatoes and garlic cloves with a fork, then loosely mix them into the sauce. Sprinkle with the cilantro, and mix it in as well. Drizzle over the vinegar before serving. It adds a bright, tangy kick that balances the warm spices and brings out the deep roasted flavors.",
+          "ingredients": [
+            {"from": "baked chicken and vegetables"},
+            {"qty": "1/4 cup", "item": "fresh cilantro", "note": "roughly chopped"},
+            {"qty": "1 tablespoon", "item": "sherry vinegar"}
+          ],
+          "source": ["5.1", "5.2", "5.3", "5.4", "intro.6"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This dish has bold, warming flavors and practically makes its own sauce. The peppers, potatoes and chickpeas simmer gently in the oil, while the chicken sits halfway in, so its skin stays crispy as the juices mingle below. Any chickpeas that peek out get crisp, and the rest confit in the oil, becoming soft and smooth. The prep is simple and the oven does the rest, which makes it good for a cozy midweek dinner.",
+          "source": ["intro.1", "intro.2", "intro.4", "intro.5", "intro.7"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The full 3/4 cup of oil is more than many readers wanted. Several used less and liked the dish, one of them cutting it by more than half and planning to use less again. Three who seem to have used all or most of it would cut it down, and one of those thinks the potatoes might then have been as crispy as the chicken.",
+          "tried": [5, 14, 20],
+          "said": [2, 7, 26]
+        },
+        {
+          "says": "Two readers used 1/4 cup of oil. For one even that was too much. The other will use the full amount next time, because they think it will help the vegetables cook better and make the sauce. Two more recommend 1/4 cup, one of them saying that even less is plenty.",
+          "tried": [13, 16],
+          "said": [11, 21],
+          "change": [{"step": "add-vegetables", "item": "extra-virgin olive oil", "set": {"qty": "1/4 cup"}}]
+        },
+        {
+          "says": "One reader used 1/2 cup of oil by mistake, and the result was unbelievably good. Another suggests 1/3 to 1/2 cup.",
+          "tried": [12],
+          "said": [8],
+          "change": [{"step": "add-vegetables", "item": "extra-virgin olive oil", "set": {"qty": "1/2 cup"}}]
+        },
+        {
+          "says": "One reader used half the oil and double the garlic, and it came out perfectly.",
+          "tried": [19],
+          "change": [
+            {"step": "add-vegetables", "item": "extra-virgin olive oil", "set": {"qty": "6 tablespoons"}},
+            {"step": "add-vegetables", "item": "garlic", "set": {"qty": "2 heads"}}
+          ]
+        },
+        {"says": "One reader who used all the oil had some left over in the pan, but says it made the sheet pan very easy to clean.", "tried": [28]},
+        {
+          "says": "The potatoes came out undercooked for one reader, who would cut them smaller next time. Another worried that they would not cook, but all was well. For a third, who feels they did not reduce the oil enough, they were too soft, and they would cook them separately next time.",
+          "tried": [4, 7, 26]
+        },
+        {
+          "says": "One reader found that the potatoes take quite a bit longer to cook than the other vegetables, and may parboil them next time. They had used only 1/4 cup of oil.",
+          "tried": [13],
+          "change": [{"step": "add-vegetables", "replace": ["Add the potatoes,", "Parboil the potatoes first. Add the potatoes,"]}]
+        },
+        {
+          "says": "One reader, who added carrots and pumpkin, would roast them and the potatoes for 15 to 20 minutes next time before adding them.",
+          "said": [14],
+          "change": [
+            {"step": "add-vegetables", "add": {"item": "carrots", "note": "amount not given"}},
+            {"step": "add-vegetables", "add": {"item": "pumpkin", "note": "amount not given"}},
+            {"step": "add-vegetables", "replace": ["Add the potatoes,", "Roast the potatoes, carrots and pumpkin for 15 to 20 minutes first. Add them, the"]},
+            {"step": "add-vegetables", "minutes": {"wait": 15}}
+          ]
+        },
+        {
+          "says": "Ras el hanout is a North African spice mix. One reader lists cardamom, cumin, clove, cinnamon, nutmeg, mace, allspice, dried ginger, chiles, coriander seed, peppercorns, sweet and hot paprika, fenugreek, turmeric and sometimes rose petals. They say it has a kick if you are sensitive to spice, that most markets now carry it, and that it is easy to order online. Another had to work hard to find it in their local market, and says it was worth the search. One used the Spice Leaf brand.",
+          "tried": [12, 27],
+          "said": [25, 29]
+        },
+        {
+          "says": "Several readers made their own ras el hanout. One found the result fantastic, and another thanked the reader who wrote out the spices.",
+          "tried": [7, 10, 13, 17]
+        },
+        {
+          "says": "One reader gives this recipe for ras el hanout: 1 teaspoon each of salt, ground cumin, ground ginger and ground turmeric; 3/4 teaspoon each of ground cinnamon and black pepper; 1/2 teaspoon each of ground white pepper, coriander seed, cayenne, allspice and nutmeg; and 1/4 teaspoon of ground cloves.",
+          "said": [15]
+        },
+        {
+          "says": "Two readers used a Moroccan spice mix in place of the ras el hanout. One of them also added some powdered ginger and nutmeg, and got many compliments.",
+          "tried": [5, 14],
+          "change": [
+            {"step": "season-chicken", "item": "ras el hanout", "set": {"item": "Moroccan spice mix"}},
+            {"step": "season-chicken", "replace": ["with the ras el hanout,", "with the Moroccan spice mix,"]}
+          ]
+        },
+        {
+          "says": "One reader used za’atar instead of ras el hanout, because they had it to hand and liked the idea.",
+          "tried": [3],
+          "change": [
+            {"step": "season-chicken", "item": "ras el hanout", "set": {"item": "za’atar"}},
+            {"step": "season-chicken", "replace": ["with the ras el hanout,", "with the za’atar,"]}
+          ]
+        },
+        {
+          "says": "One reader recommends putting the spices under the skin as well as on top and all around the chicken. They worried that it might be too salty, but it was perfect, with juicy meat and crispy, flavorful skin.",
+          "tried": [11],
+          "change": [{"step": "season-chicken", "replace": ["and a good crack of black pepper.", "and a good crack of black pepper, under the skin as well as on top and all around."]}]
+        },
+        {
+          "says": "One reader let the rub marinate for 30 minutes.",
+          "tried": [10],
+          "change": [
+            {"step": "season-chicken", "replace": ["Leave to marinate for 10 minutes.", "Leave to marinate for 30 minutes."]},
+            {"step": "season-chicken", "minutes": {"wait": 30}}
+          ]
+        },
+        {
+          "says": "One reader who did not love the dish would add a few more spices, such as smoked paprika and Aleppo pepper, and more tomatoes and garlic. Another might add a few chile flakes for a touch of heat.",
+          "said": [4, 19]
+        },
+        {"says": "One reader found that the vegetables could use a bit more salt.", "tried": [27]},
+        {
+          "says": "Two readers used boneless, skinless thighs. One changed nothing else and found it incredible. The other, worried that the thighs would be dry, put them in the bottom of the serving bowl and piled everything else on top.",
+          "tried": [17, 28],
+          "change": [
+            {"step": "season-chicken", "item": "chicken thighs", "set": {"note": "boneless, skinless", "also": null}},
+            {"step": "add-vegetables", "replace": ["set the chicken on top, skin side up.", "set the chicken on top."]}
+          ]
+        },
+        {
+          "says": "One reader used chicken breasts cut into chunks, for a group meal, and it turned out well. Everyone went back for seconds.",
+          "tried": [13],
+          "change": [
+            {"step": "season-chicken", "item": "chicken thighs", "set": {"item": "chicken breasts", "qty": null, "also": null, "note": "cut into chunks, amount not given"}},
+            {"step": "add-vegetables", "replace": ["set the chicken on top, skin side up.", "set the chicken on top."]}
+          ]
+        },
+        {
+          "says": "One reader used pork tenderloin the second time, and preferred it to the chicken. Another made little chicken meatballs, seasoned with a version of the spice mix, and they turned out great.",
+          "tried": [9, 10]
+        },
+        {
+          "says": "For crisper skin, one reader suggests searing the chicken before roasting it.",
+          "said": [8],
+          "change": [{"step": "add-vegetables", "replace": ["Add the potatoes,", "Sear the chicken, then return it to the pan. Add the potatoes,"]}]
+        },
+        {
+          "says": "One reader had no peppers, so they doubled the tomatoes and put orange slices on the tray for color and sweetness. They will do it again even if they have peppers.",
+          "tried": [6],
+          "change": [
+            {"step": "add-vegetables", "item": "romano peppers", "remove": true},
+            {"step": "add-vegetables", "item": "Roma tomatoes", "set": {"qty": "6 medium"}},
+            {"step": "add-vegetables", "add": {"item": "orange", "note": "sliced, amount not given"}},
+            {"step": "add-vegetables", "replace": ["tomatoes, peppers, garlic,", "tomatoes, orange slices, garlic,"]}
+          ]
+        },
+        {
+          "says": "One reader used 2 red bell peppers.",
+          "tried": [12],
+          "change": [
+            {"step": "add-vegetables", "item": "romano peppers", "remove": true},
+            {"step": "add-vegetables", "add": {"qty": "2", "item": "red bell peppers"}}
+          ]
+        },
+        {
+          "says": "The mash of tomato and garlic was a favorite for two readers. One of them will add a few extra pieces of both next time, to have more of it on the side. Another added extra tomatoes, which was good, and would add still more.",
+          "tried": [7, 20, 27]
+        },
+        {
+          "says": "One reader suggests adding onion or fennel, scattering in extra garlic cloves, quartering the tomatoes so that they cook evenly, and finishing with lemon zest or juice.",
+          "said": [8]
+        },
+        {
+          "says": "One reader did not bother with the head of garlic. They put peeled cloves in with everything else, and they were ready to smash when the rest was done.",
+          "tried": [21],
+          "change": [
+            {"step": "add-vegetables", "item": "garlic", "set": {"note": "separated into cloves and peeled"}},
+            {"step": "finish", "replace": ["Use tongs to squeeze out the garlic cloves, and discard the papery skins. Crush", "Crush"]}
+          ]
+        },
+        {
+          "says": "For easier serving, one reader says, consider cooking the garlic as separate cloves with the skin on, and letting everyone deal with their own, if your guests are not too fussy.",
+          "said": [3],
+          "change": [
+            {"step": "add-vegetables", "item": "garlic", "set": {"note": "separated into cloves, skin on"}},
+            {"step": "finish", "replace": ["Crush the garlic and tomatoes into the sauce", "Crush the tomatoes into the sauce"]},
+            {"step": "finish", "replace": ["Use tongs to squeeze out the garlic cloves, and discard the papery skins. Crush the tomatoes and garlic cloves with a fork, then loosely mix them into the sauce.", "Crush the tomatoes with a fork, then loosely mix them into the sauce. Leave the garlic cloves in their skins for everyone to squeeze out."]}
+          ]
+        },
+        {
+          "says": "One reader put very thin slices of lemon under the chicken halfway through, then nestled in about 12 spears of asparagus, cut to about 1 1/2 inches. They also used less chicken and more chickpeas.",
+          "tried": [3],
+          "change": [
+            {"step": "bake", "add": {"item": "lemon", "note": "very thinly sliced, amount not given"}},
+            {"step": "bake", "add": {"qty": "about 12 spears", "item": "asparagus", "note": "cut into 1 1/2-inch pieces"}},
+            {"step": "bake", "replace": ["into an even layer.", "into an even layer. Put the lemon slices under the chicken, then nestle in the asparagus."]}
+          ]
+        },
+        {
+          "says": "Readers would add more vegetables next time. One, who had already added some more potatoes, will probably add other roasted vegetables, and one wants something green, such as green beans, asparagus or brussels sprouts.",
+          "said": [12, 27]
+        },
+        {
+          "says": "One reader used butter beans instead of the chickpeas, because that was what they had.",
+          "tried": [5],
+          "change": [
+            {"step": "add-vegetables", "item": "chickpeas", "set": {"item": "canned butter beans"}},
+            {"step": "add-vegetables", "replace": ["Add the vegetables and chickpeas", "Add the vegetables and beans"]},
+            {"step": "add-vegetables", "replace": ["potatoes, chickpeas,", "potatoes, butter beans,"]}
+          ]
+        },
+        {"says": "For someone who cannot have chickpeas, one reader suggests more potatoes, or perhaps some sliced carrots.", "said": [24]},
+        {
+          "says": "One reader used verjuice, lemon juice and lemon zest in place of the vinegar, and culantro in place of the cilantro.",
+          "tried": [14]
+        },
+        {"says": "One reader forgot the cilantro at the end, and still found the dish unbelievably good.", "tried": [12]},
+        {
+          "says": "For two people, one reader used only 4 thighs, with nearly everything else at the full quantity. They served it with good, crusty bread for sopping up. Another suggests bread or couscous.",
+          "tried": [21],
+          "said": [8],
+          "change": [{"step": "season-chicken", "item": "chicken thighs", "set": {"qty": "4", "also": null}}]
+        },
+        {"says": "One reader, an experienced cook, needed about 30 minutes for the prep.", "tried": [12]}
+      ]
+    }
+  ],
+  "readersSkipped": [1, 18, 22, 23]
+}

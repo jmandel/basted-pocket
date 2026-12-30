@@ -186,7 +186,7 @@ export interface Change {
   /** The step to edit. Left out when `recipe` is set. */
   step?: string;
   /** New values for the whole recipe, when a change alters how long it takes, how much it makes or what it needs. */
-  recipe?: { yield?: string; totalMinutes?: number; equipment?: Tool[] };
+  recipe?: { yield?: string; totalMinutes?: number; equipment?: Tool[]; buy?: Whole[] };
   /** New times for the step, or null when the new way gives none. */
   minutes?: Step['minutes'] | null;
   /** A new step to put after this one. */

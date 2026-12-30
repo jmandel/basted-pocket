@@ -1,0 +1,296 @@
+{
+  "id": "307f8e7c7448ef4c",
+  "sourceHash": "4e6ef38fa910",
+  "recipes": [
+    {
+      "name": "Slow-Roasted Salmon With Mushroom-Leek Broth",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 35,
+      "equipment": [
+        {"item": "baking sheet", "qty": "1", "grows": true},
+        {"item": "pot for the broth", "qty": "1"}
+      ],
+      "steps": [
+        {
+          "id": "roast-salmon",
+          "title": "Roast the salmon for 25 to 30 minutes",
+          "instruction": "Heat the oven to 325°F. Put the salmon on a baking sheet, drizzle it with the sesame oil and sprinkle it with salt. Roast until cooked, 25 to 30 minutes. Take the salmon out of the oven and let it rest for another 5 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "1 (1 1/2-pound) piece", "item": "salmon", "note": "skin-on or skinless"},
+            {"qty": "1 tablespoon", "item": "sesame oil"},
+            {"item": "kosher salt", "note": "for sprinkling"}
+          ],
+          "makes": "roasted salmon",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "cook-vegetables",
+          "during": "roast-salmon",
+          "title": "Cook the leeks and mushrooms",
+          "instruction": "While the salmon roasts, heat the sesame oil in a pot over medium heat. Add the leeks and mushrooms and season with salt. Cook, stirring occasionally, until they are lightly golden on the edges, 8 to 10 minutes. Don’t worry if the pan seems dry. The moisture that comes out of the mushrooms and leeks will help steam them and keep them from burning.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "sesame oil"},
+            {"qty": "2 medium", "also": "about 2 cups", "item": "leeks", "note": "trimmed, white and light green parts sliced crosswise into 1-inch rounds"},
+            {"qty": "8 ounces", "item": "fresh shiitake mushrooms", "note": "stems removed, sliced"},
+            {"item": "kosher salt", "note": "to season"}
+          ],
+          "makes": "cooked leeks and mushrooms",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "simmer-broth",
+          "during": "roast-salmon",
+          "title": "Simmer the broth for 20 to 25 minutes",
+          "instruction": "Add the chicken broth to the leeks and mushrooms. Simmer until the broth is infused with mushroom flavor and the leeks are tender, 20 to 25 minutes. Season with salt.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"from": "cooked leeks and mushrooms"},
+            {"qty": "4 cups", "item": "chicken broth"},
+            {"item": "kosher salt", "note": "to season"}
+          ],
+          "makes": "mushroom-leek broth",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Put the bowls together",
+          "instruction": "Divide the rice among bowls. Scoop the salmon onto the rice by the spoonful, then ladle the vegetables and broth over the salmon and rice. Top with the ginger and a drizzle of sesame oil.",
+          "ingredients": [
+            {"qty": "2 cups", "item": "short-grain white rice", "note": "cooked"},
+            {"from": "roasted salmon"},
+            {"from": "mushroom-leek broth"},
+            {"item": "fresh ginger", "note": "peeled and cut into very thin matchsticks, for serving"},
+            {"item": "sesame oil", "note": "more, for drizzling"}
+          ],
+          "source": ["4.1", "4.2", "4.3", "intro.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Where it comes from",
+          "text": "This warming dish is inspired by Japanese ochazuke, a comforting bowl of rice with green tea poured on top. Traditionally it may also be finished with grilled fish, sashimi or other toppings, but there is room for variation. You could swap the hot tea for dashi, broth or other liquids.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Slow roasting",
+          "text": "Roasting the salmon slowly helps render some of its fat and keeps it meltingly tender, while the light shiitake and leek broth simmers.",
+          "source": ["intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Readers differ on whether it is bland. Several made it with little or no change and enjoyed it. One of them says it is not bland at all, one thought it looked too simple and bland, then found it absolutely perfect as written, and another says that following it exactly really brought out the flavors of the mushrooms, leeks and salmon. A further reader says that doctoring it is fine but not necessary, because the style is about the natural flavors of simple, fresh foods. Two disagree: one found it a waste for the only seasoning to be salt, and one thinks it would be too bland as is. Both added to it.",
+          "tried": [17, 20, 22, 23, 27, 28, 29],
+          "said": [16]
+        },
+        {
+          "says": "Two readers roasted the salmon at 300°F. One says it worked out well, and the other broiled it at the end. Another reader, whose salmon was overcooked, says to try 300°F, and one more says a lower temperature, or sous vide, gives a better texture.",
+          "tried": [9, 12, 21],
+          "said": [26],
+          "change": [{"step": "roast-salmon", "replace": ["325°F", "300°F"]}]
+        },
+        {
+          "says": "One reader likes salmon more medium-rare than well done, and will roast it for less time next time. They will also let the broth simmer longer, for depth.",
+          "said": [7]
+        },
+        {
+          "says": "One reader ground a little Sichuan pepper on the salmon, and broiled the top for 3 more minutes after cooking.",
+          "tried": [4],
+          "change": [
+            {"step": "roast-salmon", "add": {"item": "ground Sichuan peppercorns", "note": "a little"}},
+            {"step": "roast-salmon", "replace": ["Take the salmon out of the oven", "Grind a little Sichuan pepper over it and broil the top for 3 minutes more. Take the salmon out of the oven"]},
+            {"step": "roast-salmon", "minutes": {"wait": 33}}
+          ]
+        },
+        {
+          "says": "One reader pats the salmon dry, brushes chunks of it with sesame oil and sears them on one side in a hot cast-iron pan, then flips them and moves them to a hot oven.",
+          "tried": [10]
+        },
+        {"says": "You need high-fat salmon to get nice flakes, one reader says. Otherwise it will dry out.", "said": [26]},
+        {
+          "says": "One reader glazed the salmon before roasting it at 350°F, and found it delicious. The glaze was 1 tablespoon of brown sugar, 1 teaspoon of garlic powder, 1 teaspoon of ginger, 1 tablespoon of soy sauce, 1 teaspoon of roasted sesame oil and, if you like, sesame seeds.",
+          "tried": [24]
+        },
+        {
+          "says": "Readers seasoned the salmon in other ways. One used white miso, mirin, soy sauce and ginger on top. One used olive oil, sesame oil, ponzu paste, garlic powder, salt, soy sauce, white pepper and black sesame seeds. One used curry and garlic, by the tablespoon, and blackened it.",
+          "tried": [1, 5, 12]
+        },
+        {
+          "says": "One reader used Chilean sea bass, steamed for 15 minutes, and poured the broth over it. They had made it with salmon the first time, and think the sea bass pairs better.",
+          "tried": [13]
+        },
+        {
+          "says": "Start cooking the mushrooms and leeks, and then the broth, 10 minutes before the salmon goes into the oven, one reader says.",
+          "said": [18]
+        },
+        {
+          "says": "Several readers used dashi in place of the chicken broth, one of them brewed from packets.",
+          "tried": [12, 13, 30],
+          "change": [
+            {"step": "simmer-broth", "item": "chicken broth", "set": {"item": "dashi"}},
+            {"step": "simmer-broth", "replace": ["Add the chicken broth", "Add the dashi"]}
+          ]
+        },
+        {
+          "says": "One reader does not understand using chicken broth rather than fish broth or a simple dashi, and used homemade fish-bone broth with some bonito flakes.",
+          "tried": [26],
+          "change": [
+            {"step": "simmer-broth", "item": "chicken broth", "set": {"item": "fish broth", "note": "homemade"}},
+            {"step": "simmer-broth", "add": {"item": "bonito flakes", "note": "some"}},
+            {"step": "simmer-broth", "replace": ["Add the chicken broth", "Add the fish broth and bonito flakes"]}
+          ]
+        },
+        {
+          "says": "One reader added a tablespoon of miso paste to the broth. Another used miso paste with vegetable broth, and a third added a bit of white miso to the mushrooms and leeks, for a more robust flavor.",
+          "tried": [10, 13, 26],
+          "change": [
+            {"step": "simmer-broth", "add": {"qty": "1 tablespoon", "item": "miso"}},
+            {"step": "simmer-broth", "replace": ["Add the chicken broth", "Add the chicken broth and miso"]}
+          ]
+        },
+        {
+          "says": "One reader added 2 tablespoons of sake and 1 tablespoon of mirin to the broth. Another did the same after reading that comment, and calls them nice touches.",
+          "tried": [17, 19],
+          "change": [
+            {"step": "simmer-broth", "add": {"qty": "2 tablespoons", "item": "sake"}},
+            {"step": "simmer-broth", "add": {"qty": "1 tablespoon", "item": "mirin"}},
+            {"step": "simmer-broth", "replace": ["Add the chicken broth", "Add the chicken broth, sake and mirin"]}
+          ]
+        },
+        {"says": "One reader added 1/4 cup of mirin, and found the dish so delicious.", "tried": [2]},
+        {
+          "says": "One reader made the broth in advance with unsalted chicken stock, green tea, ginger, hondashi (instant dashi), mirin and sake, and calls it a game changer.",
+          "tried": [25],
+          "change": [
+            {"step": "simmer-broth", "item": "chicken broth", "set": {"item": "chicken stock", "note": "unsalted"}},
+            {"step": "simmer-broth", "add": {"qty": "2 teaspoons", "item": "genmaicha", "note": "green tea"}},
+            {"step": "simmer-broth", "add": {"qty": "2 inches", "item": "fresh ginger", "note": "julienned"}},
+            {"step": "simmer-broth", "add": {"qty": "2 teaspoons", "item": "instant dashi", "note": "hondashi"}},
+            {"step": "simmer-broth", "add": {"qty": "2 tablespoons", "item": "mirin"}},
+            {"step": "simmer-broth", "add": {"qty": "2 tablespoons", "item": "sake"}},
+            {
+              "step": "simmer-broth",
+              "replace": [
+                "Add the chicken broth to the leeks and mushrooms.",
+                "Boil the chicken stock, then take it off the heat. Steep the tea in it for 1 minute, and discard the tea. Add the stock to the leeks and mushrooms, with the ginger, hondashi, mirin and sake."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Several readers put ginger in the broth. Two of them grated it, and one used much more ginger and left it off the top. Two others think ginger in the broth would be good.",
+          "tried": [5, 12, 14, 15, 19],
+          "said": [17, 30],
+          "change": [
+            {"step": "simmer-broth", "add": {"item": "fresh ginger", "note": "amount not given"}},
+            {"step": "simmer-broth", "replace": ["Add the chicken broth", "Add the chicken broth and ginger"]}
+          ]
+        },
+        {
+          "says": "Several readers added garlic. Two used 3 cloves, one of them minced, and two others used only a little. Another thinks a clove or two, minced, would help the broth.",
+          "tried": [3, 4, 5, 12, 19, 22],
+          "said": [17]
+        },
+        {
+          "says": "Three readers deglazed the leeks and mushrooms with rice vinegar.",
+          "tried": [3, 12, 22],
+          "change": [
+            {"step": "cook-vegetables", "add": {"item": "rice vinegar", "note": "amount not given"}},
+            {"step": "cook-vegetables", "replace": ["keep them from burning.", "keep them from burning. Deglaze the pot with the rice vinegar."]}
+          ]
+        },
+        {
+          "says": "One reader used fish sauce and black rice vinegar, along with mirin and a little garlic.",
+          "tried": [4]
+        },
+        {"says": "Two readers wanted some heat. One added 1/4 teaspoon of chili sauce to the broth, which made the salt a non-issue for them. The other added chile flakes, with half a shallot.", "tried": [19, 22]},
+        {"says": "One reader added a teaspoon of garam masala, and says it is definitely not needed.", "tried": [1]},
+        {
+          "says": "One reader cooked some bok choy with the leeks and mushrooms, one adds baby bok choy, and a third plans to add some next time for the greens.",
+          "tried": [4, 6],
+          "said": [7],
+          "change": [
+            {"step": "cook-vegetables", "add": {"item": "bok choy", "note": "amount not given"}},
+            {"step": "cook-vegetables", "replace": ["Add the leeks and mushrooms", "Add the leeks, mushrooms and bok choy"]}
+          ]
+        },
+        {
+          "says": "One reader added as much sliced cremini as shiitake.",
+          "tried": [17],
+          "change": [
+            {"step": "cook-vegetables", "add": {"qty": "8 ounces", "item": "cremini mushrooms", "note": "sliced"}},
+            {"step": "cook-vegetables", "replace": ["Add the leeks and mushrooms", "Add the leeks and both mushrooms"]}
+          ]
+        },
+        {
+          "says": "One reader used three kinds of mushrooms, black, orange chanterelle and shiitake, and added frozen spinach and a bit of wakame. The broth also had a dashi packet, a little mirin, ginger, garlic, and Japanese chili powder and sesame oil at the end. They say it keeps the clean flavor and adds nuance.",
+          "tried": [5]
+        },
+        {
+          "says": "One reader added diced daikon to the broth.",
+          "tried": [13],
+          "change": [
+            {"step": "simmer-broth", "add": {"item": "daikon", "note": "diced, amount not given"}},
+            {"step": "simmer-broth", "replace": ["Add the chicken broth", "Add the chicken broth and daikon"]}
+          ]
+        },
+        {"says": "One reader added half a carrot. Another wishes they had thought to put in some parsnip or carrot at the beginning.", "tried": [3], "said": [17]},
+        {
+          "says": "One reader made it two days in a row, with rice and then without, and liked it much more without. The flavor of the mushrooms really came through, and the balance of liquid and solid was perfect. Another had the broth and salmon separately, without rice, and found it wonderful.",
+          "tried": [15, 28],
+          "change": [
+            {"step": "serve", "item": "short-grain white rice", "remove": true},
+            {
+              "step": "serve",
+              "replace": [
+                "Divide the rice among bowls. Scoop the salmon onto the rice by the spoonful, then ladle the vegetables and broth over the salmon and rice.",
+                "Scoop the salmon into bowls by the spoonful, then ladle the vegetables and broth over the salmon."
+              ]
+            }
+          ]
+        },
+        {"says": "One reader is going to have vegetable dumplings in place of the rice next time, and thinks they will suit the dish so well.", "said": [11]},
+        {
+          "says": "One reader used jasmine rice.",
+          "tried": [14],
+          "change": [{"step": "serve", "item": "short-grain white rice", "set": {"item": "jasmine rice"}}]
+        },
+        {
+          "says": "One reader fried the ginger matchsticks in sesame oil, and used the cooled oil for the salmon.",
+          "tried": [29],
+          "change": [
+            {"step": "roast-salmon", "add": {"item": "fresh ginger", "note": "peeled and cut into very thin matchsticks"}},
+            {"step": "roast-salmon", "replace": ["Put the salmon on a baking sheet, drizzle it with the sesame oil", "Fry the ginger matchsticks in the sesame oil, then set the ginger aside and let the oil cool. Put the salmon on a baking sheet, drizzle it with the cooled oil"]},
+            {"step": "roast-salmon", "makes": ["roasted salmon", "fried ginger"]},
+            {"step": "serve", "item": "fresh ginger", "remove": true},
+            {"step": "serve", "add": {"from": "fried ginger"}},
+            {"step": "serve", "replace": ["Top with the ginger", "Top with the fried ginger"]}
+          ]
+        },
+        {
+          "says": "One reader did not like the grated ginger on top, which tasted harsh. Next time they might try a piece of pickled ginger instead, or put some ginger in the broth.",
+          "tried": [30]
+        },
+        {
+          "says": "One reader topped each bowl with 1/2 tablespoon of toasted sesame oil.",
+          "tried": [30],
+          "change": [
+            {"step": "serve", "item": "sesame oil", "set": {"item": "toasted sesame oil", "note": "for topping each bowl"}},
+            {"step": "serve", "replace": ["a drizzle of sesame oil", "{=1/2 tablespoon} of toasted sesame oil for each bowl"]}
+          ]
+        },
+        {
+          "says": "The recipe does not say whether the sesame oil is toasted. One reader has always used the toasted kind, added just before serving, because they were taught that it turns bitter when it is cooked. They asked which kind to cook with here, and no answer was saved.",
+          "said": [8]
+        },
+        {"says": "Readers also topped the bowls with sesame seeds, or a little cilantro. Another put a little chile crisp on the rice.", "tried": [4, 14, 15]},
+        {"says": "One reader had only a pound of salmon and a 3.8-ounce package of shiitakes, with a full 32-ounce carton of low-sodium chicken broth, and found it absolutely delicious.", "tried": [28]},
+        {"says": "One reader halved everything for two people.", "tried": [30]},
+        {"says": "The leftover broth was sensational the next day, one reader says.", "tried": [28]}
+      ]
+    }
+  ],
+  "readersSkipped": []
+}

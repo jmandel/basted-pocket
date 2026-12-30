@@ -1,6 +1,13 @@
 {
   "id": "760d275229f20f8e",
   "sourceHash": "fa811527f106",
+  "misfits": [
+    {
+      "source": "I doubled the dressing",
+      "problem": "A reader change cannot edit \"buy\", so ticking the doubled dressing leaves 1 lime in the list where it takes 2. Ticking leeks or parsnips in place of fennel meets the same limit.",
+      "did": "Changed the rows and the instruction in the steps, and left \"buy\" as it is."
+    }
+  ],
   "recipes": [
     {
       "name": "Roasted Vegetables With Creamy Coconut Dressing",
@@ -69,7 +76,7 @@
       ],
       "readers": [
         {
-          "says": "Many readers doubled the dressing. One likes a little sauce with each bite, and says the vegetables absorb a lot of it as the recipe is written. Another did it because one can of coconut cream held twice what the recipe needs, and had dressing left for more vegetables. One who doubled it, with yogurt in place of the coconut cream, says it was not necessary.",
+          "says": "Several readers doubled the dressing. One likes a little sauce with each bite, and says the vegetables absorb a lot of it as the recipe is written. Another did it because one can of coconut cream held twice what the recipe needs, and had dressing left for more vegetables. One who doubled it, with yogurt in place of the coconut cream, says it was not necessary.",
           "tried": [1, 2, 6, 7, 26],
           "against": [13],
           "change": [
@@ -142,8 +149,27 @@
           ]
         },
         {
-          "says": "The vegetables did not all finish together for two readers. For one, the fennel was very tough even cut into eighths, and was not done at the same time as the carrots and beets. They would roast it on its own for 10 to 15 minutes first. For the other, the fennel and beets were done in 40 minutes, and the carrots needed another 10.",
-          "tried": [10, 28]
+          "says": "The fennel was very tough for one reader, even cut into eighths, and was not done at the same time as the carrots and beets. They would put it in on its own first, for 10 to 15 minutes.",
+          "tried": [10],
+          "change": [
+            {
+              "step": "roast-vegetables",
+              "replace": [
+                "On a half-sheet pan, drizzle them with the oil and toss to coat evenly. Season lightly with salt and pepper, and spread the pieces out evenly on the pan.",
+                "Keeping the fennel apart, drizzle them with the oil, toss to coat evenly, and season lightly with salt and pepper. Spread the fennel out on a half-sheet pan and roast it on its own for 10 to 15 minutes, then add the carrots and beets and spread everything out evenly."
+              ]
+            },
+            {"step": "roast-vegetables", "replace": ["Roast the vegetables for 40 minutes", "Roast the fennel for 10 minutes, then all the vegetables for 40"]},
+            {"step": "roast-vegetables", "minutes": {"wait": 50}}
+          ]
+        },
+        {
+          "says": "For another reader the fennel and beets were done in 40 minutes, and the carrots needed another 10.",
+          "tried": [28],
+          "change": [
+            {"step": "roast-vegetables", "replace": ["Roast until the vegetables are tender and golden brown, about 40 minutes.", "Roast until the fennel and beets are tender and golden brown, about 40 minutes, then take them out and give the carrots about 10 minutes more."]},
+            {"step": "roast-vegetables", "minutes": {"wait": 50}}
+          ]
         },
         {
           "says": "One reader thinks the fennel is cut too large. They cut theirs into pieces of about 1 inch, which take 12 to 15 minutes at 200°C with the fan on, on a pan that is not crowded. They give the same time for bell peppers, carrots, onions and parsnips.",
