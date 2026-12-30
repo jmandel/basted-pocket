@@ -201,7 +201,7 @@ function leadingAmount(line: string): string | undefined {
 }
 
 const FIELDS = {
-  file: ['id', 'sourceHash', 'basis', 'title', 'description', 'totalMinutes', 'yield', 'corrections', 'incomplete', 'misfits', 'readersSkipped', 'recipes'],
+  file: ['id', 'sourceHash', 'basis', 'title', 'description', 'totalMinutes', 'yield', 'corrections', 'incomplete', 'full', 'misfits', 'readersSkipped', 'recipes'],
   recipe: ['name', 'yield', 'totalMinutes', 'steps', 'buy', 'equipment', 'before', 'notes', 'readers'], whole: ['qty', 'also', 'item', 'note', 'gives', 'part'],
   tool: ['item', 'qty', 'grows', 'note'],
   finding: ['says', 'tried', 'said', 'against', 'change'], change: ['step', 'recipe', 'minutes', 'addStep', 'removeStep', 'makes', 'replace', 'item', 'set', 'remove', 'add'],
@@ -361,7 +361,7 @@ function check(overlay: Overlay, id: string): Result {
     // brackets or after a slash may be left out, since it says the same thing again.
     // One line can name two foods, "3 eggs plus 2 egg yolks", and each is then a line of its own.
     const lines = source.flatMap(r => r.lines!).flatMap(({ item }) => {
-      const pieces = item.split(/,?\s+(?:plus|and)\s+(?=[\d½¼¾⅓⅔⅛])/);
+      const pieces = item.split(/,?\s+(?:plus|and|(?:then )?(?:stirred into|dissolved in|mixed with|beaten with|soaked in|whisked with|rehydrated in))\s+(?=[\d½¼¾⅓⅔⅛])/);
       return pieces.length > 1 && pieces.every(p => foodsIn(p).length) ? pieces : [item];
     });
     const buys = written.flatMap(r => r.buy ?? []);

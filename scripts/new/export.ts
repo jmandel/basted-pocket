@@ -49,6 +49,8 @@ function full(e: Entry) {
     recipes: e.recipes.map(r => recipeJson(r, e.original)),
     corrections: e.corrections.length ? e.corrections : undefined,
     incomplete: e.incomplete,
+    wholeRecipe: e.full,
+    noRecipe: e.held,
     writtenFrom: e.basis,
     originalWording: e.structured && e.scraped.length ? e.scraped.map(r => recipeJson(r)) : undefined,
     text: e.text.length ? e.text : undefined,
@@ -96,6 +98,7 @@ function markdown(e: Entry): string {
     `# ${e.title}\n`,
     e.description && `${e.description}\n`,
     e.incomplete && `**This recipe is incomplete.** ${e.incomplete}\n`,
+    e.held && `**There is no recipe to cook from here.** ${e.held}\n`,
     facts + '\n',
     ...e.recipes.map(r => recipeMarkdown(r, e.recipes.length > 1)),
     e.corrections.length ? `## About this version\n\n${e.corrections.join('\n\n')}\n` : '',
@@ -128,7 +131,7 @@ Everything is a static file, read with a plain GET. There is no API key and no s
 - \`content\` is \`recipe\` (${count(e => e.recipes.length > 0)} links), \`text\` (${count(e => !e.recipes.length && e.text.length > 0)} links: article text without separate ingredients), or \`link\` (${count(e => !e.recipes.length && !e.text.length)} links: only the original address is known).
 - A link can hold several recipes, so \`recipes\` is a list. Time and yield are then on each recipe, not on the link.
 - \`ingredients\` is the shopping list. \`ingredients[].text\` is the full line and is always present.
-- \`stepIngredients: true\` (${count(e => e.structured)} links so far) means the recipe was rewritten so that each step lists its own \`ingredients\`, with an amount or \`from\` an earlier step. \`during\` names a step it can be done alongside, and \`minutes\` separates hands-on time from waiting, but only for times the source states, so it does not add up to a total: \`atLeast\` marks a minimum, \`per\` a time for one side or batch, and a wait of \"until ready\" has no stated time. \`equipment\` lists tools, and \`before\` is advice to read first. \`incomplete\` says what a damaged copy is missing; do not cook from it alone. A row with \`or\` is a choice: every option is complete, and an option that is a list is used together.
+- \`stepIngredients: true\` (${count(e => e.structured)} links so far) means the recipe was rewritten so that each step lists its own \`ingredients\`, with an amount or \`from\` an earlier step. \`during\` names a step it can be done alongside, and \`minutes\` separates hands-on time from waiting, but only for times the source states, so it does not add up to a total: \`atLeast\` marks a minimum, \`per\` a time for one side or batch, and a wait of \"until ready\" has no stated time. \`equipment\` lists tools, and \`before\` is advice to read first. \`incomplete\` says what a damaged copy is missing; do not cook from it alone, and \`wholeRecipe\` is the id of a saved link that has all of it. \`noRecipe\` says why a link has no recipe. A row with \`or\` is a choice: every option is complete, and an option that is a list is used together.
 - Those recipes also give each ingredient a \`food\` key, defined in [foods.json](${SITE}foods.json) with its aisle, allergens (\`contains\`), broader \`kind\` and whether it is a pantry \`staple\`. A food without \`contains\` has no allergen recorded, which does not mean it has none. Two lines with the same \`food\` are the same thing to buy. foods.json also lists the recipes that use each food.
 - \`tags\` were chosen by hand. \`tried-and-true\` marks recipes cooked and liked. \`veg\` is vegetarian and \`gf\` is gluten free, but check the ingredients before relying on either for an allergy.
 - \`totalMinutes\` includes waiting, such as marinating and chilling. If it is missing, the time is unknown.

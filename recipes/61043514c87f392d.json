@@ -1,0 +1,286 @@
+{
+  "id": "61043514c87f392d",
+  "sourceHash": "41569a13832e",
+  "recipes": [
+    {
+      "name": "French Onion Stuffing",
+      "yield": "Serves 6 to 8",
+      "totalMinutes": 105,
+      "equipment": [
+        {"item": "rimmed baking sheet", "qty": "1", "grows": true},
+        {"item": "9-by-13-inch baking dish", "qty": "1", "grows": true},
+        {"item": "large pot with a lid", "qty": "1"},
+        {"item": "foil"}
+      ],
+      "before": [
+        {
+          "title": "Make ahead",
+          "text": "The onions take some time to cook. You can cook them the day before, through “Caramelize the onions”, and refrigerate them. Rewarm them before using.",
+          "source": ["intro.2", "intro.5"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "toast-bread",
+          "title": "Dry the bread and grease the baking dish",
+          "instruction": "Heat the oven to 350°F. Spread the bread on a rimmed baking sheet and bake until very dry and light golden, about 15 minutes. Take the bread out and raise the oven temperature to 425°F. Grease a 9-by-13-inch baking dish with butter.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"qty": "1 (1-pound) loaf", "item": "country bread", "note": "cut into 1- to 1 1/2-inch pieces"},
+            {"item": "unsalted butter", "note": "more, for greasing"}
+          ],
+          "makes": ["dried bread", "greased baking dish"],
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "cook-mushrooms",
+          "during": "toast-bread",
+          "title": "Cook the celery and mushrooms",
+          "instruction": "In a large pot with a lid, heat half of the oil over medium. Add the celery and cook, stirring occasionally, until softened, 5 minutes. Stir in the garlic until fragrant, 30 seconds. Add the mushrooms, season with salt and pepper, and cook, stirring occasionally, until the mushrooms are tender and the mixture is dry, about 5 minutes. Stir in the thyme leaves and transfer the mixture to a large bowl.",
+          "minutes": {"active": 11},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "neutral oil", "note": "such as safflower or canola oil"},
+            {"qty": "2 cups", "also": "about 4 ribs", "item": "celery", "note": "finely chopped"},
+            {"qty": "5 cloves", "item": "garlic", "note": "minced"},
+            {"qty": "4 ounces", "also": "1 1/4 cups", "item": "white mushrooms", "note": "whole, finely chopped"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"},
+            {"qty": "2 tablespoons", "item": "fresh thyme", "note": "leaves"}
+          ],
+          "makes": "mushroom mixture",
+          "source": ["2.1", "2.2", "2.3", "2.4", "2.5"]
+        },
+        {
+          "id": "caramelize-onions",
+          "title": "Caramelize the onions",
+          "instruction": "In the same pot, add the remaining {2 tablespoons} of oil and melt {6 tablespoons} of the butter over medium heat. Add the onions and thyme sprig, season with salt and pepper, and stir to coat the onions evenly in the oil and butter. Cover and cook, stirring after 5 minutes, until the onions soften and reduce in volume, about 10 minutes. Raise the heat to medium-high and cook uncovered, stirring frequently to scrape up the browned bits, until the onions are very soft and deep golden, about 25 minutes. Set aside {1 cup} of the onions in a small bowl for the top.",
+          "minutes": {"active": 25, "wait": 10},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "neutral oil"},
+            {"qty": "6 tablespoons", "item": "unsalted butter"},
+            {"qty": "4 pounds", "also": "16 packed cups", "item": "yellow onions", "note": "halved and thinly sliced"},
+            {"qty": "1 sprig", "item": "fresh thyme"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Steaming the big mound of raw onions first helps to soften them, which makes caramelizing them easier and faster."}
+          ],
+          "makes": ["caramelized onions", "reserved onions"],
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "intro.4"]
+        },
+        {
+          "id": "simmer-broth",
+          "title": "Simmer the onions with the wine and broth",
+          "instruction": "Add the wine to the onions in the pot and stir until all of the liquid is absorbed, about 1 minute. Add the broth and bring to a boil over high heat. Lower the heat to medium and simmer for 5 minutes to let the flavors meld. Throw away the thyme sprig and remove the pot from the heat.",
+          "minutes": {"active": 1, "wait": 5},
+          "ingredients": [
+            {"from": "caramelized onions"},
+            {"qty": "1/4 cup", "item": "dry white wine"},
+            {"qty": "3 cups", "item": "mushroom broth"}
+          ],
+          "makes": "onion and broth mixture",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "fill-dish",
+          "title": "Mix the stuffing and fill the dish",
+          "instruction": "Add the eggs to the mushroom mixture in the large bowl and mix well. Add the bread, then pour the onion and broth mixture over it. Season with salt and pepper, and gently toss until well combined. Transfer to the greased baking dish. Top with the reserved onions and dot with the remaining {2 tablespoons} of butter.",
+          "ingredients": [
+            {"qty": "3 large", "item": "eggs", "note": "beaten"},
+            {"from": "mushroom mixture"},
+            {"from": "dried bread"},
+            {"from": "onion and broth mixture"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"},
+            {"from": "greased baking dish"},
+            {"from": "reserved onions"},
+            {"qty": "2 tablespoons", "item": "unsalted butter"}
+          ],
+          "makes": "unbaked stuffing",
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5"]
+        },
+        {
+          "id": "bake-stuffing",
+          "title": "Bake the stuffing",
+          "instruction": "Cover the dish tightly with foil, put it in the oven and bake until the stuffing is hot throughout, 30 minutes. Uncover and keep baking until crisp in spots, about 15 minutes longer. Garnish with chives and serve warm.",
+          "minutes": {"wait": 45},
+          "ingredients": [{"from": "unbaked stuffing"}, {"item": "chives", "note": "chopped, for garnish"}],
+          "source": ["6.1", "6.2", "6.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This vegetarian stuffing is inspired by French onion soup, and golden caramelized onions and mushrooms are its building blocks. The onions turn meltingly tender and bring a rich sweetness. The mushrooms are there for their texture, and the mushroom broth gives the stuffing more depth.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "This is a lot of work, say several readers. Two of them thought it was not worth it: it turned out kind of mushy for one, and the other, who found the brown, lumpy stuffing very unappetizing to look at, saw it hardly touched at Thanksgiving. Another thought it was okay, and one calls it excellent but very labor- and time-intensive for a side dish.",
+          "tried": [2, 6, 9, 10]
+        },
+        {"says": "One reader, who wanted something simpler than their usual stuffing, made it as written and found it truly delicious, and sophisticated yet not complicated.", "tried": [3]},
+        {
+          "says": "One reader thinks they should have stopped once the caramelized onions and mushroom broth were combined, because the finished stuffing gave very little in return for the work.",
+          "tried": [6]
+        },
+        {"says": "For one reader, caramelizing the onions took longer than 25 minutes. Another, who loved the stuffing, says the recipe’s time is way off.", "tried": [8, 23]},
+        {
+          "says": "Do not leave this for Thanksgiving Day, one reader says, because nobody wants to be babysitting a pot of caramelizing onions while tending to everything else.",
+          "tried": [21]
+        },
+        {
+          "says": "One reader makes the caramelized onions the week before Thanksgiving and freezes them, then thaws them the night before.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader prepared the onions the night before Thanksgiving and put them in the slow cooker for 12 hours. They came out perfect.",
+          "tried": [5]
+        },
+        {
+          "says": "To save some time, one reader suggests cooking the sliced onions in a slow cooker on low for 10 to 12 hours with a couple of tablespoons of butter. They say the onions come out beautifully caramelized, and that the liquid can be drained off and added to the mushroom broth.",
+          "said": [19],
+          "change": [
+            {"step": "caramelize-onions", "item": "neutral oil", "remove": true},
+            {"step": "caramelize-onions", "item": "unsalted butter", "set": {"qty": "2 tablespoons"}},
+            {"step": "caramelize-onions", "replace": ["Caramelize the onions", "Caramelize the onions in a slow cooker for 10 to 12 hours"]},
+            {
+              "step": "caramelize-onions",
+              "replace": [
+                "In the same pot, add the remaining {2 tablespoons} of oil and melt {6 tablespoons} of the butter over medium heat. Add the onions and thyme sprig, season with salt and pepper, and stir to coat the onions evenly in the oil and butter. Cover and cook, stirring after 5 minutes, until the onions soften and reduce in volume, about 10 minutes. Raise the heat to medium-high and cook uncovered, stirring frequently to scrape up the browned bits, until the onions are very soft and deep golden, about 25 minutes.",
+                "Put the onions, thyme sprig and {2 tablespoons} of the butter in a slow cooker, and season with salt and pepper. Cook on low until beautifully caramelized, 10 to 12 hours. Drain off the liquid and keep it to add to the broth."
+              ]
+            },
+            {"step": "caramelize-onions", "replace": ["Steaming the big mound of raw onions first helps to soften them, which makes caramelizing them easier and faster.", ""]},
+            {"step": "caramelize-onions", "minutes": {"wait": 600}},
+            {"step": "simmer-broth", "replace": ["Add the wine to the onions in the pot", "Put the onions in the pot over medium heat. Add the wine"]},
+            {"step": "simmer-broth", "replace": ["Add the broth and bring", "Add the broth and the liquid from the onions, and bring"]},
+            {"recipe": {"equipment": [
+              {"item": "rimmed baking sheet", "qty": "1", "grows": true},
+              {"item": "9-by-13-inch baking dish", "qty": "1", "grows": true},
+              {"item": "large pot with a lid", "qty": "1"},
+              {"item": "slow cooker", "qty": "1"},
+              {"item": "foil"}
+            ]}}
+          ]
+        },
+        {
+          "says": "One reader found it a huge amount of onions, and would use fewer of them and more mushrooms.",
+          "tried": [10]
+        },
+        {
+          "says": "One reader followed the recipe exactly, and all they could taste was bread infused with caramelized onions. To save the leftovers, they mixed in a pound of sausage with chopped sage, fennel seed and a small pinch of crushed red pepper, and put it all under the broiler for 10 minutes. It then tasted the way they think dressing should.",
+          "tried": [25]
+        },
+        {
+          "says": "One reader used 10 onions, along with a loaf of gluten-free bread, and it was the hit of Thanksgiving.",
+          "tried": [[14, 15]],
+          "change": [{"step": "caramelize-onions", "item": "yellow onions", "set": {"qty": "10", "also": null}}]
+        },
+        {
+          "says": "One reader baked the stuffing uncovered, and it was still on the moist side and just slightly soggy. They would not have wanted it any wetter, and say to cook it uncovered for sure. They had used gluten-free bread and 10 onions.",
+          "tried": [15],
+          "change": [
+            {"step": "bake-stuffing", "replace": ["Cover the dish tightly with foil, put it in the oven and bake until", "Put the dish in the oven, uncovered, and bake until"]},
+            {"step": "bake-stuffing", "replace": ["Uncover and keep baking", "Keep baking"]},
+            {"recipe": {"equipment": [
+              {"item": "rimmed baking sheet", "qty": "1", "grows": true},
+              {"item": "9-by-13-inch baking dish", "qty": "1", "grows": true},
+              {"item": "large pot with a lid", "qty": "1"}
+            ]}}
+          ]
+        },
+        {
+          "says": "Gluten-free bread worked well for two readers, one with Mountain White from Canyon Bakery and one with a loaf of Franz. The second, who eats gluten every day, barely noticed. A third used a very good mixed-grain one that tasted great as bread or toast, but it ruined the flavor and texture of the onions, and most of the stuffing was thrown out. They will probably try half of it and half regular bread.",
+          "tried": [11, [14, 15]],
+          "against": [1],
+          "change": [{"step": "toast-bread", "item": "country bread", "set": {"item": "gluten-free bread"}}]
+        },
+        {"says": "One reader found the stuffing so heavy with the country bread that nobody at the table ate it. They had used vegetable broth instead of mushroom broth, but do not think that made the difference.", "tried": [13]},
+        {"says": "It is even better with a homemade loaf, one reader says, if you have the time.", "tried": [12]},
+        {
+          "says": "One reader used a garlic loaf and left out the garlic. They also used dried thyme, and spilled in far more than they meant to, but the stuffing was very tasty.",
+          "tried": [18],
+          "change": [
+            {"step": "toast-bread", "item": "country bread", "set": {"note": "a garlic loaf, cut into 1- to 1 1/2-inch pieces"}},
+            {"step": "cook-mushrooms", "item": "garlic", "remove": true},
+            {"step": "cook-mushrooms", "replace": [" Stir in the garlic until fragrant, 30 seconds.", ""]}
+          ]
+        },
+        {
+          "says": "One reader had no white wine left and used cooking sherry. The stuffing was very tasty, though they had made other changes too.",
+          "tried": [18],
+          "change": [
+            {"step": "simmer-broth", "item": "dry white wine", "set": {"item": "cooking sherry"}},
+            {"step": "simmer-broth", "replace": ["Add the wine", "Add the sherry"]},
+            {"step": "simmer-broth", "replace": ["with the wine and broth", "with the sherry and broth"]}
+          ]
+        },
+        {"says": "One reader cooked it for 15 minutes longer than the recipe calls for.", "tried": [18]},
+        {
+          "says": "One reader could not get mushroom broth and used Imagine portobello soup instead. The result was absolutely delicious, and a hit with the crowd.",
+          "tried": [5],
+          "change": [
+            {"step": "simmer-broth", "item": "mushroom broth", "set": {"item": "portobello mushroom soup"}},
+            {"step": "simmer-broth", "replace": ["Add the broth", "Add the soup"]},
+            {"step": "simmer-broth", "replace": ["with the wine and broth", "with the wine and mushroom soup"]}
+          ]
+        },
+        {
+          "says": "For the mushroom broth, one reader used Better Than Bouillon’s mushroom base and loved the stuffing. Another says it is a decent base if you don’t want to make broth from scratch, and that some of the brand’s flavors come in organic and low-sodium versions.",
+          "tried": [23],
+          "said": [17]
+        },
+        {"says": "Various brands of mushroom broth powder are sold on Amazon, one reader says, and it adds a lot of umami to all sorts of dishes.", "said": [20]},
+        {
+          "says": "One reader freezes the stems whenever they cook shiitakes, to simmer in water for a quick, light mushroom broth. The idea is from David Tanis’s recipe for vegan mapo tofu. They also point to two slightly more complex mushroom broths on NYT Cooking, one of them Mark Bittman’s mushroom stock.",
+          "said": [16]
+        },
+        {
+          "says": "One reader used turkey stock instead of mushroom broth, and found the stuffing delicious.",
+          "tried": [29],
+          "change": [
+            {"step": "simmer-broth", "item": "mushroom broth", "set": {"item": "turkey stock"}},
+            {"step": "simmer-broth", "replace": ["Add the broth", "Add the stock"]},
+            {"step": "simmer-broth", "replace": ["with the wine and broth", "with the wine and stock"]}
+          ]
+        },
+        {"says": "One reader is sure that chicken or vegetable broth would work just fine, but does not say they tried it.", "said": [24]},
+        {
+          "says": "One reader divided the stuffing between two 8-inch square pans. They baked one to have with a roast chicken, and froze the other for Thanksgiving.",
+          "tried": [21],
+          "change": [
+            {"step": "toast-bread", "replace": ["Grease a 9-by-13-inch baking dish", "Grease two 8-inch square baking pans"]},
+            {"step": "toast-bread", "replace": ["grease the baking dish", "grease the baking pans"]},
+            {"step": "fill-dish", "replace": ["Transfer to the greased baking dish.", "Divide between the greased baking pans."]},
+            {"step": "fill-dish", "replace": ["fill the dish", "fill the pans"]},
+            {"step": "bake-stuffing", "replace": ["Cover the dish tightly", "Cover each pan tightly"]}, {"step": "bake-stuffing", "replace": ["put it in the oven", "put them in the oven"]},
+            {"recipe": {"equipment": [
+              {"item": "rimmed baking sheet", "qty": "1", "grows": true},
+              {"item": "8-inch square baking pan", "qty": "2", "grows": true},
+              {"item": "large pot with a lid", "qty": "1"},
+              {"item": "foil"}
+            ]}}
+          ]
+        },
+        {
+          "says": "One reader made the stuffing ahead for Thanksgiving. They baked it, cooled it completely, cut it into squares, vacuum-sealed them and put them in the freezer. Fresh from the oven, it was superb.",
+          "tried": [23]
+        },
+        {"says": "Leftover stuffing and leftover broth make a nice soup, one reader says. Grate Gruyère over the top and broil it to melt the cheese.", "said": [7]},
+        {
+          "says": "With some Comté grated over it, one reader says, this is a main course.",
+          "said": [27],
+          "change": [
+            {"step": "bake-stuffing", "add": {"item": "Comté", "note": "some, grated over the top"}},
+            {"step": "bake-stuffing", "replace": ["Garnish with chives", "Grate the Comté over the top, garnish with chives"]}
+          ]
+        },
+        {"says": "Readers had it with smoked turkey and with roast chicken. One thinks it would be great with roast beef.", "tried": [5, 21], "said": [3]}
+      ]
+    }
+  ],
+  "readersSkipped": [22, 26, 28]
+}

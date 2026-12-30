@@ -70,7 +70,7 @@ const foodsOf = (e: Entry): string[] => [...new Set(ownFoods(e).flatMap(lineage)
 
 const card = (e: Entry): Card => ({
   id: e.id, href: e.saved ? `${e.id}.html` : e.url, title: e.title, source: e.source, tags: e.tags, minutes: e.totalMinutes,
-  image: widthsOf.get(e.id), saved: e.saved, about: e.description.slice(0, 180) || undefined, lines: e.recipes.flatMap(searchLines), foods: foodsOf(e),
+  image: widthsOf.get(e.id), saved: e.saved, about: e.held ?? (e.description.slice(0, 180) || undefined), lines: e.recipes.flatMap(searchLines), foods: foodsOf(e),
 });
 
 /** Counts people, not comments, since some comment more than once. */
@@ -93,7 +93,7 @@ function recipeData(e: Entry, uses: Map<string, number>): RecipeData {
     id: e.id, title: e.title, url: e.url, source: e.source, author: e.author, description: e.description || undefined, tags: e.tags, image: widthsOf.get(e.id),
     minutes: e.totalMinutes, yield: e.yield, video: e.video, recipes, structured: e.structured,
     original: Object.fromEntries([...e.original].filter(([n]) => cited.has(n))),
-    corrections: e.corrections, incomplete: e.incomplete, basis: e.basis,
+    corrections: e.corrections, incomplete: e.incomplete, full: e.full, held: e.held, basis: e.basis,
     sourceLines: e.structured ? e.scraped.map(r => ({ name: r.name, lines: (r.lines ?? []).map(l => l.item) })) : [],
     notes: e.notes.length,
     // The rarer foods say more about a recipe than onions do.

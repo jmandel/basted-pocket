@@ -3,15 +3,9 @@
   "sourceHash": "4f53cda18c2b",
   "basis": "seriouseats.com, read on 2026-12-30",
   "description": "Egg-yolk custards infused with soba-cha, the roasted buckwheat used for tea in Japan, and served cold with whipped cream.",
-  "incomplete": "The page explains how to make these custards but gives no amounts for the soba-cha, cream, egg yolks or sugar, and does not say how many ramekins to use. They are on a separate page, “Roasted-Buckwheat Custards (Soba-Cha Puddings) Recipe”, which is also one of the links saved here.",
+  "incomplete": "The page explains how to make these custards but gives no amounts for the soba-cha, cream, egg yolks or sugar, and does not say how many ramekins to use.",
+  "full": "214a24d7d5696fec",
   "corrections": ["The page gives no amounts. It names its ingredients only as it describes the cooking."],
-  "misfits": [
-    {
-      "source": "Roasted-Buckwheat Custards (Soba-Cha Puddings) Recipe",
-      "problem": "This page is the article that goes with a recipe saved as another link (214a24d7d5696fec). \"recipe\" can point to it only from an ingredient row, not from the whole page.",
-      "did": "Named the other recipe in \"incomplete\", without a link."
-    }
-  ],
   "recipes": [
     {
       "name": "Roasted-Buckwheat Custards (Soba Purin)",
@@ -39,12 +33,13 @@
         {
           "id": "steep-soba-cha",
           "title": "Steep the soba-cha in hot cream",
-          "instruction": "Steep the soba-cha in the hot cream for about 5 minutes, which is more than enough time for its flavor to infuse into the cream.",
+          "instruction": "Heat the cream, then steep the soba-cha in the hot cream for about 5 minutes, which is more than enough time for its flavor to infuse into the cream.",
           "minutes": {"wait": 5},
           "ingredients": [
-            {"item": "cream", "note": "hot; amount not given"},
+            {"item": "cream", "note": "amount not given"},
             {"item": "soba-cha", "note": "amount not given"}
           ],
+          "asides": [{"kind": "know", "text": "The page does not say how hot the cream should be."}],
           "makes": "steeped cream",
           "source": ["16.1"]
         },
@@ -71,7 +66,7 @@
         {
           "id": "heat-custard",
           "title": "Heat the custard to 140°F",
-          "instruction": "Heat the custard mixture to 140°F (60°C) in a saucier, if you have one, or a saucepan. Stir and scrape the pot the entire time it is heating, or any custard near the pot’s surface can overheat and set. A flexible silicone spatula is your best bet, because it molds itself to the contours of the pot and leaves no patch untouched. Remove the pot from the heat.",
+          "instruction": "Put the custard mixture in a saucier, if you have one, or a saucepan, and heat it to 140°F (60°C). Stir and scrape the pot the entire time it is heating, or any custard near the pot’s surface can overheat and set. A flexible silicone spatula is your best bet, because it molds itself to the contours of the pot and leaves no patch untouched. Remove the pot from the heat.",
           "ingredients": [{"from": "custard mixture"}],
           "makes": "heated custard",
           "source": ["18.1", "18.2", "18.3", "18.4"]
@@ -123,7 +118,7 @@
         {
           "title": "What to expect",
           "text": "Soba-cha tastes nutty and sweet, almost like chestnuts, with deep woodsy and toasted notes. Like chestnuts, it pairs beautifully with cream. It adds something savory and earthy, and is still a perfect partner to something sweet.",
-          "source": ["1.2", "12.1", "12.2"]
+          "source": ["12.1", "12.2"]
         },
         {
           "title": "Eggs or gelatin",

@@ -4,6 +4,13 @@
   "basis": "cooking.nytimes.com, saved on 2025-05-23",
   "incomplete": "The page is a guide to this dish and gives no amounts, no heat level and no times. It also does not say how to brown the butter for the sauce, or how to clarify butter. Those are in two separate recipes that it names, “Sole Meunière” and “Clarified Butter”.",
   "corrections": ["The page gives no amounts and no numbered steps. The method here is put together from what it says about the dish and from its tips."],
+  "misfits": [
+    {
+      "source": "Or you could use ghee, which is basically clarified butter in which the milk solids have been allowed to brown before being removed.",
+      "problem": "The source offers clarified butter and ghee as two choices, but the food list has \"clarified butter\" as another name for ghee.",
+      "did": "Wrote one option, \"clarified butter\", with \"or ghee\" in its note, and gave the difference in an aside."
+    }
+  ],
   "recipes": [
     {
       "name": "Sole Meunière",
@@ -14,8 +21,8 @@
       "before": [
         {
           "title": "Have everything ready",
-          "text": "This moves quickly once you start cooking, so have the ingredients ready before you begin and give it your full attention.",
-          "source": ["23.1", "23.2"]
+          "text": "This needs almost no advance preparation and very little time at the stove. It moves quickly once you start cooking, so have the ingredients ready before you begin and give it your full attention.",
+          "source": ["7.1", "23.1", "23.2"]
         },
         {
           "title": "The butter",
@@ -39,7 +46,7 @@
         {
           "id": "season-fish",
           "title": "Dry and season the fish",
-          "instruction": "Pat the fish dry, so that the flour will cling evenly to the fillets and not clump in the damp spots. Season the fish itself with salt and the white or black pepper, and not the flour, which gives you more precision and control over the seasoning.",
+          "instruction": "Pat the fish dry, so that the flour will cling evenly to the fillets and not clump in the damp spots. Season the fish itself with salt and the white or black pepper, rather than seasoning the flour. This gives you more precision and control over the seasoning.",
           "ingredients": [
             {"item": "sole fillets", "note": "or another flaky, mild white fish; amount not given"},
             {"item": "salt", "note": "amount not given"},
@@ -75,7 +82,7 @@
             {"kind": "know", "text": "The page does not say how hot the pan should be or how long the fish takes."}
           ],
           "makes": "fried fish",
-          "source": ["5.1", "10.1", "18.1", "18.3", "25.1", "25.2", "25.3", "25.4", "25.5", "29.1", "29.2", "29.3", "29.4", "30.1", "30.2", "30.3"]
+          "source": ["5.1", "10.1", "18.1", "18.2", "18.3", "19.1", "25.1", "25.2", "25.3", "25.4", "25.5", "29.1", "29.2", "29.3", "29.4", "30.1", "30.2", "30.3"]
         },
         {
           "id": "brown-butter",

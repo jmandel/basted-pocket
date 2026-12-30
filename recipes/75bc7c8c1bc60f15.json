@@ -1,0 +1,347 @@
+{
+  "id": "75bc7c8c1bc60f15",
+  "sourceHash": "c2ea76066add",
+  "recipes": [
+    {
+      "name": "Fried Tagliatelle With Chickpeas and Smoky Tomatoes",
+      "yield": "Serves 4",
+      "totalMinutes": 540,
+      "equipment": [
+        {"item": "medium sauté pan", "qty": "1"},
+        {"item": "large, high-sided sauté pan with a lid", "qty": "1", "grows": true}
+      ],
+      "before": [
+        {"title": "Start the night before", "text": "Dried chickpeas have to soak for 8 to 24 hours, so be sure to start them the night before. If you’re short of time, use canned ones instead.", "source": ["intro.5", "intro.6"]},
+        {"title": "Keeping it vegan", "text": "This is a vegan main, but some tagliatelle contains egg, so check the ingredient list on the package.", "source": ["intro.1", "intro.2"]}
+      ],
+      "steps": [
+        {
+          "id": "soak-chickpeas",
+          "part": "Chickpeas and pasta",
+          "title": "Soak the chickpeas 8 to 24 hours",
+          "instruction": "Put the dried chickpeas in plenty of cold water with {1/2 teaspoon} of the baking soda and leave them to soak for 8 to 24 hours.",
+          "minutes": {"wait": 480},
+          "ingredients": [
+            {"or": [
+              {"qty": "1 cup", "also": "200 g", "item": "dried chickpeas"},
+              {"qty": "2 (14-ounce) cans", "item": "canned chickpeas", "note": "drained"}
+            ]},
+            {"qty": "1/2 teaspoon", "item": "baking soda", "note": "for soaking dried chickpeas"},
+            {"item": "water", "note": "cold, plenty of it, for soaking dried chickpeas"}
+          ],
+          "asides": [{"kind": "or", "text": "If you’re running low on time, use two drained 14-ounce cans of chickpeas, and adjust the amount of liquid you cook them in as necessary."}],
+          "makes": "chickpeas",
+          "source": ["line.9", "intro.5", "intro.6"]
+        },
+        {
+          "id": "char-tomatoes",
+          "part": "Smoky tomato oil",
+          "title": "Char the tomatoes",
+          "instruction": "Put a medium sauté pan over high heat. Once it is hot, add the tomatoes and cook, shaking the pan as needed, until they are charred on the outside but still holding their shape, 4 minutes. Take the pan off the heat and set it aside to cool for 5 minutes.",
+          "minutes": {"active": 4, "wait": 5},
+          "ingredients": [
+            {"or": [
+              {"qty": "8 ounces", "also": "250 g", "item": "datterini tomatoes"},
+              {"qty": "8 ounces", "also": "250 g", "item": "cherry tomatoes"}
+            ]}
+          ],
+          "makes": "charred tomatoes",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "cook-oil",
+          "part": "Smoky tomato oil",
+          "title": "Cook the tomato oil and leave it to infuse",
+          "instruction": "Stir {1/2 cup} of the olive oil, the tomato paste, chipotle flakes, paprika and salt into the tomatoes in the pan, and return it to medium-low heat. Cook for 15 minutes, stirring occasionally, as it bubbles very gently. Take it off the heat and set it aside to infuse.",
+          "minutes": {"active": 15},
+          "ingredients": [
+            {"from": "charred tomatoes"},
+            {"qty": "1/2 cup", "also": "120 ml", "item": "olive oil"},
+            {"qty": "1 tablespoon", "item": "tomato paste"},
+            {"qty": "2 1/2 teaspoons", "item": "chipotle chile flakes"},
+            {"qty": "1 1/2 teaspoons", "item": "sweet paprika"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt"}
+          ],
+          "makes": "smoky tomato oil",
+          "source": ["1.4", "1.5", "1.6"]
+        },
+        {
+          "id": "fry-nests",
+          "part": "Chickpeas and pasta",
+          "title": "Fry the tagliatelle nests",
+          "instruction": "While the tomato oil infuses, heat {2 tablespoons} of olive oil in a large, high-sided sauté pan over medium-high heat. Once it is hot, add the tagliatelle nests and cook them for 1 1/2 to 2 minutes on each side, or until nicely golden. Don’t worry if the sides of the nests don’t color. Set the toasted nests aside and rinse out the pan.",
+          "minutes": {"active": 1, "per": "side"},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "8", "item": "tagliatelle nests", "note": "dried"}
+          ],
+          "makes": "fried tagliatelle nests",
+          "source": ["2.1", "2.2", "2.3", "2.4"]
+        },
+        {
+          "id": "cook-chickpeas",
+          "part": "Chickpeas and pasta",
+          "title": "Cook the chickpeas",
+          "instruction": "Drain the soaked chickpeas and put them in the same pan with the measured water and the other {1/2 teaspoon} of baking soda. Return the pan to medium-high heat and bring it to a boil, skimming off the scum as needed. Turn the heat down to medium-low, cover, and cook for 10 to 15 minutes. Add the salt and test the chickpeas: they should be soft but still hold their shape. Turn the heat up to medium-high and bring everything to a simmer.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "chickpeas"},
+            {"qty": "4 1/4 cups", "also": "1 liter", "item": "water"},
+            {"qty": "1/2 teaspoon", "item": "baking soda"},
+            {"qty": "1 1/2 teaspoons", "item": "salt"}
+          ],
+          "makes": "simmering chickpeas",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6"]
+        },
+        {
+          "id": "cook-pasta",
+          "part": "Chickpeas and pasta",
+          "title": "Cook the pasta in with the chickpeas",
+          "instruction": "Stir the garlic into the chickpeas, then nestle in the fried tagliatelle nests. Put the lid back on and cook, undisturbed, until the pasta is tender and most of the liquid has been absorbed, about 5 to 10 minutes, or as the package directs. Take off the lid and, without stirring, squeeze the juice from the lemon halves over everything.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"from": "simmering chickpeas"},
+            {"qty": "2 cloves", "item": "garlic", "note": "minced"},
+            {"from": "fried tagliatelle nests"},
+            {"qty": "1", "item": "lemon", "note": "halved"}
+          ],
+          "makes": "pasta and chickpeas",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Top with the tomato oil and serve",
+          "instruction": "Spoon the smoky tomato oil on top, sprinkle with the parsley and serve straight from the pan, with the lemon wedges to squeeze over to taste.",
+          "ingredients": [
+            {"from": "pasta and chickpeas"},
+            {"from": "smoky tomato oil"},
+            {"qty": "1 tablespoon", "item": "fresh parsley", "note": "roughly chopped"},
+            {"qty": "1", "item": "lemon", "note": "cut into {=4} wedges"}
+          ],
+          "source": ["5.1", "5.2"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "Two pantry staples, chickpeas and pasta, make a hearty main. Frying the pasta nests before cooking them gives plenty of texture, even as the pasta softens and releases its starches into the chickpeas and their cooking water.", "source": ["intro.1", "intro.3"]},
+        {"title": "Make it your own", "text": "Feel free to play around with the smoky tomato oil, adding different chiles or spices, such as cumin or coriander seeds.", "source": ["intro.4"]}
+      ],
+      "readers": [
+        {
+          "says": "Can dried chickpeas really soften in such a short time? Three readers doubted it, and all three say they did. Each of them says to trust the recipe. For one, the baking soda is the magic ingredient. Another has made it several times for impressed guests.",
+          "tried": [1, 2, 24]
+        },
+        {
+          "says": "One reader, who had not made this yet, passes on what they read in a Food52 article: baking soda in the cooking water cuts the cooking time of beans by about half, and its writer supposed that adding it to the soaking water cuts it further.",
+          "said": [22]
+        },
+        {
+          "says": "The same reader who calls the baking soda the magic ingredient says to be prepared to lower the heat once the pasta is in, and to cook it just a little longer than the recipe says, so that it gets tender without absorbing all the sauce. It will be a little chewy where it was fried, but that is part of the charm.",
+          "tried": [2],
+          "change": [{"step": "cook-pasta", "replace": ["Put the lid back on and cook, undisturbed, until the pasta is tender and most of the liquid has been absorbed, about 5 to 10 minutes, or as the package directs.", "Put the lid back on, lower the heat and cook, undisturbed, until the pasta is tender and most of the liquid has been absorbed, just a little longer than 5 to 10 minutes, or than the package directs."]}]
+        },
+        {
+          "says": "Another reader says the opposite about time: don’t cook the pasta for more than 10 minutes, because too much water evaporates. They found the dish pretty good, and very hearty.",
+          "tried": [11],
+          "change": [{"step": "cook-pasta", "replace": ["or as the package directs.", "or as the package directs, but no more than 10 minutes, or too much of the water evaporates."]}]
+        },
+        {
+          "says": "The pasta did not soften for everyone. One reader followed the recipe and the nests were raw and inedible, and cooking them longer turned the chickpeas to mush. They might try again with the sauce spooned over pasta cooked properly. For another, who used canned chickpeas, the nests didn’t cook, and they think they got the liquid wrong. A third had trouble getting the nests deep into the liquid, and they came out stiff and hard to eat without splashing sauce, though the flavors were great. A fourth had worried because the nests were not fully submerged, and theirs were not crunchy at all.",
+          "tried": [4, 14, 15],
+          "against": [24]
+        },
+        {
+          "says": "For the reader who found the nests stiff, the plan for next time is to fry about 1/3 pound of rotini instead, and stir it into the chickpeas so that it cooks deeper in the liquid.",
+          "said": [4],
+          "change": [
+            {"step": "fry-nests", "item": "tagliatelle nests", "remove": true},
+            {"step": "fry-nests", "add": {"qty": "1/3 pound", "item": "rotini", "note": "dried"}},
+            {"step": "fry-nests", "replace": ["Fry the tagliatelle nests", "Fry the rotini"]},
+            {"step": "fry-nests", "replace": ["add the tagliatelle nests and cook them for 1 1/2 to 2 minutes on each side, or until nicely golden. Don’t worry if the sides of the nests don’t color. Set the toasted nests aside", "add the rotini and cook until nicely golden. Set the toasted rotini aside"]},
+            {"step": "fry-nests", "minutes": null, "makes": "fried rotini"},
+            {"step": "cook-pasta", "item": "fried tagliatelle nests", "remove": true},
+            {"step": "cook-pasta", "add": {"from": "fried rotini"}},
+            {"step": "cook-pasta", "replace": ["then nestle in the fried tagliatelle nests. Put the lid back on and cook, undisturbed,", "then stir in the fried rotini. Put the lid back on and cook"]}
+          ]
+        },
+        {
+          "says": "For one reader every part turned out very well on its own, but the finished dish became mush. The chickpeas did not seem overcooked, but it was too mushy by the time the pasta had cooked and the water had been absorbed. The flavors were good.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader found the sauce separated and almost grainy, until it had infused and came together.",
+          "tried": [24]
+        },
+        {
+          "says": "Canned chickpeas worked for several readers. One says they are fine and has made this many times, another found the dish delicious, and one says to cook them a little less.",
+          "tried": [10, 12, 13, 18, 28]
+        },
+        {
+          "says": "How much water do canned chickpeas need? One reader used only 3 cups and doubled the smoky tomato oil, and found the ratio perfect.",
+          "tried": [13],
+          "change": [
+            {"step": "cook-chickpeas", "item": "water", "set": {"qty": "3 cups", "also": null}},
+            {"step": "char-tomatoes", "item": "datterini tomatoes", "set": {"qty": "16 ounces", "also": "500 g"}},
+            {"step": "char-tomatoes", "item": "cherry tomatoes", "set": {"qty": "16 ounces", "also": "500 g"}},
+            {"step": "cook-oil", "item": "olive oil", "set": {"qty": "1 cup", "also": "240 ml"}},
+            {"step": "cook-oil", "replace": ["{1/2 cup} of the olive oil", "{1 cup} of the olive oil"]},
+            {"step": "cook-oil", "item": "tomato paste", "set": {"qty": "2 tablespoons"}},
+            {"step": "cook-oil", "item": "chipotle chile flakes", "set": {"qty": "5 teaspoons"}},
+            {"step": "cook-oil", "item": "sweet paprika", "set": {"qty": "3 teaspoons"}},
+            {"step": "cook-oil", "item": "kosher salt", "set": {"qty": "1 teaspoon"}}
+          ]
+        },
+        {
+          "says": "With canned chickpeas, 3 1/2 cups of liquid is enough, says another reader, who has made this twice and prefers dried ones for more bite.",
+          "tried": [3],
+          "change": [{"step": "cook-chickpeas", "item": "water", "set": {"qty": "3 1/2 cups", "also": null}}]
+        },
+        {
+          "says": "One reader who used canned chickpeas was at a loss about the water. They measured out the full liter, started with half, and ended up using most of it to get the pasta to soften.",
+          "tried": [28]
+        },
+        {
+          "says": "One reader finds canned chickpeas infinitely easier and faster, and thinks that beside such powerful flavors chickpeas are all about the texture anyway, though it becomes tricky to know how much water or stock to add. Another says dried are really better, but that canned ones, drained and left out overnight, will do in a pinch.",
+          "said": [7, 30]
+        },
+        {
+          "says": "On the water in general, one reader who seems to cook dried beans often says there only has to be enough to cover them. They bring it to about 1 to 2 centimeters above the beans, which will absorb it, and drain them once they have softened.",
+          "said": [16]
+        },
+        {
+          "says": "One reader doesn’t see the point of frying the pasta. They make the tomato oil as written, add the garlic and canned chickpeas to it toward the end, boil the pasta separately and mix it in. They have made it this way several times. Once they added fresh spinach to the tomatoes and chickpeas, and it was really good.",
+          "tried": [10]
+        },
+        {
+          "says": "One reader mentions a suggestion not to fry the nests, and thinks that seems fine.",
+          "said": [11],
+          "change": [
+            {"step": "fry-nests", "removeStep": true},
+            {"step": "cook-chickpeas", "replace": ["put them in the same pan with", "put them in a large, high-sided sauté pan with"]},
+            {"step": "cook-chickpeas", "replace": ["Return the pan to medium-high heat", "Put the pan over medium-high heat"]},
+            {"step": "cook-pasta", "item": "fried tagliatelle nests", "remove": true},
+            {"step": "cook-pasta", "add": {"qty": "8", "item": "tagliatelle nests", "note": "dried"}},
+            {"step": "cook-pasta", "replace": ["the fried tagliatelle nests", "the tagliatelle nests"]}
+          ]
+        },
+        {
+          "says": "One reader says this also works with regular pasta shapes such as penne. Another, on a tight budget, plans to try loose penne, and figures that the worst case is penne cooked the regular way with a delicious sauce.",
+          "tried": [12],
+          "said": [23]
+        },
+        {
+          "says": "One reader used what was in the pantry, and it came out amazing: a can of diced tomatoes in place of the fresh ones, loose rotini, dried parsley, chili powder in place of the chipotle flakes, and some oregano. If you use loose pasta, they say, keep a close eye on it and stir it often so it doesn’t burn.",
+          "tried": [31]
+        },
+        {
+          "says": "One reader who has made this twice uses about 9 ounces of pasta, and gluten-free works fine.",
+          "tried": [3],
+          "change": [{"step": "fry-nests", "item": "tagliatelle nests", "set": {"qty": "9 ounces"}}]
+        },
+        {
+          "says": "The same reader uses 1/3 cup of oil in the tomato oil in place of 1/2 cup.",
+          "tried": [3],
+          "change": [{"step": "cook-oil", "item": "olive oil", "set": {"qty": "1/3 cup", "also": null}}, {"step": "cook-oil", "replace": ["{1/2 cup} of the olive oil", "{1/3 cup} of the olive oil"]}]
+        },
+        {
+          "says": "The same reader uses vegetable stock in place of the water.",
+          "tried": [3],
+          "change": [
+            {"step": "cook-chickpeas", "item": "water", "set": {"item": "vegetable stock"}},
+            {"step": "cook-chickpeas", "replace": ["the measured water", "the vegetable stock"]}
+          ]
+        },
+        {
+          "says": "The same reader uses 1/4 teaspoon of chipotle powder in place of the flakes.",
+          "tried": [3],
+          "change": [
+            {"step": "cook-oil", "item": "chipotle chile flakes", "set": {"qty": "1/4 teaspoon", "item": "chipotle powder"}},
+            {"step": "cook-oil", "replace": ["chipotle flakes", "chipotle powder"]}
+          ]
+        },
+        {
+          "says": "Another reader, who has never come across chipotle flakes, suggests 2 teaspoons of chipotle powder instead, or more if you want more heat and smoke.",
+          "said": [7],
+          "change": [
+            {"step": "cook-oil", "item": "chipotle chile flakes", "set": {"qty": "2 teaspoons", "item": "chipotle powder", "note": "or more for more heat and smoke"}},
+            {"step": "cook-oil", "replace": ["chipotle flakes", "chipotle powder"]}
+          ]
+        },
+        {
+          "says": "One reader used 1 teaspoon of ground chipotle and 1/2 teaspoon of ancho. It was slightly too hot for a friend, and the reader found the dish pretty plain.",
+          "tried": [8],
+          "change": [
+            {"step": "cook-oil", "item": "chipotle chile flakes", "set": {"qty": "1 teaspoon", "item": "chipotle powder"}},
+            {"step": "cook-oil", "add": {"qty": "1/2 teaspoon", "item": "ancho chile powder"}},
+            {"step": "cook-oil", "replace": ["chipotle flakes", "chipotle powder, ancho powder"]}
+          ]
+        },
+        {
+          "says": "One reader used a chopped dried chipotle pepper, and finished the dish with the juice of half a lemon.",
+          "tried": [27],
+          "change": [
+            {"step": "cook-oil", "item": "chipotle chile flakes", "set": {"qty": "1", "item": "dried chipotle chile", "note": "chopped"}},
+            {"step": "cook-oil", "replace": ["chipotle flakes", "dried chipotle"]},
+            {"step": "cook-pasta", "item": "lemon", "set": {"qty": "1/2", "note": null}},
+            {"step": "cook-pasta", "replace": ["the lemon halves", "the lemon half"]}
+          ]
+        },
+        {
+          "says": "One reader used ordinary red pepper flakes and found it a little too spicy. They will scale them back a smidge next time.",
+          "tried": [28],
+          "change": [
+            {"step": "cook-oil", "item": "chipotle chile flakes", "set": {"item": "red pepper flakes", "note": "or a smidge less"}},
+            {"step": "cook-oil", "replace": ["chipotle flakes", "red pepper flakes"]}
+          ]
+        },
+        {
+          "says": "Where to buy them: one reader gets chipotle flakes, also called crushed chipotle pepper, at Safeway in Northern California. Two others found pasta nests at an ordinary supermarket. Colavita makes fettuccine nests, which one of them used for this, and angel-hair nests.",
+          "tried": [28],
+          "said": [6, 23]
+        },
+        {
+          "says": "One reader who makes this often was out of tomato paste and used gochujang from a tube, which gave it another depth of richness.",
+          "tried": [5],
+          "change": [
+            {"step": "cook-oil", "item": "tomato paste", "set": {"item": "gochujang"}},
+            {"step": "cook-oil", "replace": ["tomato paste", "gochujang"]}
+          ]
+        },
+        {
+          "says": "One reader added fresh thyme, rosemary and some spare anchovies to the oil, and it turned out really great.",
+          "tried": [19],
+          "change": [
+            {"step": "cook-oil", "add": {"item": "fresh thyme", "note": "amount not given"}},
+            {"step": "cook-oil", "add": {"item": "fresh rosemary", "note": "amount not given"}},
+            {"step": "cook-oil", "add": {"item": "anchovies", "note": "amount not given"}},
+            {"step": "cook-oil", "replace": ["paprika and salt into", "paprika, salt, thyme, rosemary and anchovies into"]}
+          ]
+        },
+        {
+          "says": "One reader says to use fresh lemon juice, and even add a little zest.",
+          "tried": [12],
+          "change": [
+            {"step": "cook-pasta", "add": {"item": "lemon zest", "note": "a little"}},
+            {"step": "cook-pasta", "replace": ["over everything.", "over everything, and add a little lemon zest."]}
+          ]
+        },
+        {
+          "says": "Each summer one reader oven-roasts tomatoes from the garden and freezes the oil from the pan, which is salty and tastes of tomato. They stir it into sauces, stews and soups, and see it as an easy way to have tomato oil on hand all year.",
+          "said": [17]
+        },
+        {
+          "says": "After the first time through, it is easy and quick enough for a good weeknight dinner, says the reader who used canned chickpeas and 3 cups of water.",
+          "tried": [13]
+        }
+      ]
+    }
+  ],
+  "misfits": [
+    {
+      "source": "you can also use two drained 14-ounce cans of chickpeas",
+      "problem": "The canned chickpeas replace the soaked ones, so they skip the soaking step, but \"or\" cannot hold a \"from\" at the step where the two meet.",
+      "did": "Put the choice in the soaking step, with an \"or\" aside."
+    }
+  ],
+  "readersSkipped": [20, 21, 25, 26, 29]
+}

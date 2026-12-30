@@ -32,6 +32,10 @@ export interface RecipeData {
   original: Record<string, string>;
   corrections: string[];
   incomplete?: string;
+  /** The id of the saved link with the whole recipe. */
+  full?: string;
+  /** Why there is no recipe here. */
+  held?: string;
   basis?: string;
   /** The source's own ingredient lines, for recipes we rewrote. */
   sourceLines: Array<{ name: string; lines: string[] }>;
@@ -95,7 +99,8 @@ export function RecipePage({ data: d }: { data: RecipeData }) {
             )}
           </div>
         </div>
-        {d.incomplete && <p className="warning"><b>This recipe is incomplete.</b> {d.incomplete} <a href={d.url}>Open the original at {d.source}.</a></p>}
+        {d.incomplete && <p className="warning"><b>This recipe is incomplete.</b> {d.incomplete} {d.full ? <a href={`${d.full}.html`}>Open the whole recipe.</a> : <a href={d.url}>Open the original at {d.source}.</a>}</p>}
+        {d.held && <p className="warning"><b>There is no recipe to cook from here.</b> {d.held} <a href={d.url}>Open the page at {d.source}.</a></p>}
         {recipes.map((r, n) => <RecipeSection key={n} n={n} data={d} base={d.recipes[n]!} {...r} only={only} useCooking={useCooking} />)}
         <Origin data={d} />
         {!d.recipes.length && d.text.length > 0 && <section className="saved"><h2>Text saved from the page</h2>{d.text.map((t, k) => <p key={k}>{t}</p>)}</section>}

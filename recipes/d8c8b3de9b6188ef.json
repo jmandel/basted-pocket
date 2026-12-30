@@ -1,0 +1,297 @@
+{
+  "id": "d8c8b3de9b6188ef",
+  "sourceHash": "da70eecb78e9",
+  "recipes": [
+    {
+      "name": "Stuffed Onions",
+      "yield": "Serves 6 to 8",
+      "totalMinutes": 90,
+      "equipment": [
+        {"item": "large pot", "qty": "1"},
+        {"item": "baking sheet", "qty": "1"},
+        {"item": "high-sided, 12-inch ovenproof skillet with a lid", "qty": "1", "grows": true}
+      ],
+      "before": [
+        {"title": "Make ahead", "text": "You can prepare the onion layers and the rice a day ahead and keep them refrigerated.", "source": ["intro.3"]}
+      ],
+      "steps": [
+        {
+          "id": "simmer-onions",
+          "title": "Slit and simmer the onions",
+          "instruction": "Bring a large pot of salted water to a boil over high heat. Make a lengthwise cut into each onion from the top to the root end, slicing only halfway through, to the middle of the onion. This makes it easier to separate the layers. Add the onions to the pot, lower the heat to medium-high and simmer briskly until the onions are softened through the middle and the layers separate easily, about 25 minutes. Transfer the onions to a cutting board and let them cool.",
+          "minutes": {"wait": 25},
+          "ingredients": [
+            {"item": "water", "note": "for the pot"},
+            {"item": "kosher salt", "note": "such as Diamond Crystal, for the water"},
+            {"qty": "3 large", "also": "2 pounds", "item": "yellow onions", "note": "ends trimmed, peeled"}
+          ],
+          "makes": "softened onions",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5"]
+        },
+        {
+          "id": "toast-almonds",
+          "during": "simmer-onions",
+          "title": "Toast the almonds",
+          "instruction": "Heat the oven to 350°F. Spread the almonds on a baking sheet and toast until lightly golden, 6 to 7 minutes. Transfer them to a plate to cool. Raise the oven temperature to 400°F.",
+          "minutes": {"wait": 6},
+          "ingredients": [{"qty": "1/4 cup", "item": "almonds", "note": "sliced"}],
+          "makes": "toasted almonds",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "soak-saffron",
+          "during": "simmer-onions",
+          "title": "Soak the saffron",
+          "instruction": "In a small bowl, combine the saffron and lemon juice, and let sit.",
+          "ingredients": [
+            {"qty": "1/2 teaspoon", "item": "saffron", "note": "loosely packed, crumbled"},
+            {"qty": "1 tablespoon", "item": "lemon juice"}
+          ],
+          "makes": "saffron-lemon juice",
+          "source": ["3.1"]
+        },
+        {
+          "id": "separate-layers",
+          "title": "Separate the onion layers",
+          "instruction": "Separate the onion layers until just the centers remain. If the layers don’t completely separate, you may have to trim the root ends a bit more. Cut the {=2} largest outer layers from each onion in half, to make {12} equal pieces. Then count out more of the inner layers until you have enough for {20 to 24} stuffed onions in all. The number will vary with the size of the onions. Finely chop the onion centers and any layers that are left to make {1 cup}. A little less or more is OK.",
+          "ingredients": [{"from": "softened onions"}],
+          "makes": ["onion layers", "chopped onion"],
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5"]
+        },
+        {
+          "id": "cook-filling",
+          "title": "Cook the rice filling",
+          "instruction": "In a high-sided, 12-inch ovenproof skillet with a lid, heat half of the oil over medium. Add the chopped onion and cook, stirring occasionally, until tender, 3 minutes. Add the rice and half of the melted butter, and stir until evenly coated. Stir in the salt, pepper, saffron-lemon juice, cinnamon stick, cumin, cardamom and water. Bring to a boil over high heat, then cover and lower the heat to medium-low. Cook until the liquid is just absorbed, about 3 minutes. The rice will still be undercooked. Stir in the toasted almonds, pistachios, raisins, cherries and parsley.",
+          "minutes": {"active": 3, "wait": 3},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"from": "chopped onion"},
+            {"qty": "1 cup", "item": "basmati rice", "note": "rinsed until the water runs clear"},
+            {"qty": "2 tablespoons", "item": "unsalted butter", "note": "melted"},
+            {"qty": "1 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"},
+            {"qty": "1/4 teaspoon", "item": "black pepper"},
+            {"from": "saffron-lemon juice"},
+            {"qty": "1 (3-inch) stick", "item": "cinnamon stick"},
+            {"qty": "1/2 teaspoon", "item": "ground cumin"},
+            {"qty": "1/8 teaspoon", "item": "ground cardamom", "note": "green"},
+            {"qty": "1 cup", "item": "water"},
+            {"from": "toasted almonds"},
+            {"qty": "1/4 cup", "item": "pistachios", "note": "shelled, salted, chopped"},
+            {"qty": "2 tablespoons", "item": "golden raisins", "note": "chopped"},
+            {"qty": "2 tablespoons", "item": "dried tart cherries", "note": "chopped"},
+            {"qty": "1/4 cup", "item": "parsley", "note": "chopped"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "Use any mix of chopped dried fruit you prefer. Apricots, dates and currants are all nice alternatives."}
+          ],
+          "makes": "rice filling",
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6", "5.7", "intro.5"]
+        },
+        {
+          "id": "stuff-onions",
+          "title": "Stuff the onion layers",
+          "instruction": "Spoon {=2 tablespoons} of the rice filling into the center of each onion layer, so that the onion loosely covers the filling. The bundles should be partly open, because the rice will expand. Scrape any remaining rice out of the skillet, and discard it or keep it for another use. Clean out the skillet.",
+          "ingredients": [{"from": "rice filling"}, {"from": "onion layers"}],
+          "makes": "stuffed onions",
+          "source": ["6.1", "6.2", "6.3"]
+        },
+        {
+          "id": "bake-onions",
+          "title": "Bake the stuffed onions",
+          "instruction": "Coat the bottom of the skillet with the remaining {2 tablespoons} of oil, and arrange the onions in it seam side up, in a single layer. Add the water to the pan, season the onions with salt and pepper, and drizzle them with the remaining {2 tablespoons} of melted butter. Bring to a boil over high heat, then cover tightly and transfer to the oven. Bake until all the liquid has been absorbed, the rice is cooked through and the onions are tender, about 30 to 40 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"from": "stuffed onions"},
+            {"qty": "1 cup", "item": "water"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "more, to taste"},
+            {"qty": "2 tablespoons", "item": "unsalted butter", "note": "melted"}
+          ],
+          "makes": "baked onions",
+          "source": ["7.1", "7.2", "7.3"]
+        },
+        {
+          "id": "serve",
+          "title": "Garnish and serve",
+          "instruction": "Garnish the onions with parsley and drizzle them with oil. Serve warm.",
+          "ingredients": [
+            {"from": "baked onions"},
+            {"item": "parsley", "note": "chopped, more for garnish"},
+            {"item": "extra-virgin olive oil", "note": "more, for drizzling"}
+          ],
+          "source": ["8.1", "8.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "These are elegant onions stuffed with saffron-tinged basmati rice. The rice is fluffy and infused with fragrant spices, and the toasted nuts and dried fruit give it a vibrant, textured, jeweled look.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Serving",
+          "text": "These festive onions go well with any large roast, such as fish, chicken or steak, and make a stunning vegetarian main dish.",
+          "source": ["intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers found the onions as written short on flavor. One was underwhelmed the first time, and agrees with doubling all of the spices. One found them pretty bland and not very balanced, mostly tasting of boiled onion, and thinks the ratio of onion to filling may be hard to get right. One barely tasted the tart cherries and missed some acidity, and thinks they may need lemon juice.",
+          "tried": [1, 4, 24]
+        },
+        {"says": "One reader followed the directions as written and thought the dish was perfect as it is.", "tried": [12]},
+        {
+          "says": "One reader doubled the cumin and cardamom, along with several other changes, and calls the result spectacular.",
+          "tried": [18],
+          "change": [
+            {"step": "cook-filling", "item": "ground cumin", "set": {"qty": "1 teaspoon"}},
+            {"step": "cook-filling", "item": "ground cardamom", "set": {"qty": "1/4 teaspoon"}}
+          ]
+        },
+        {"says": "One reader increased the spices, without saying by how much, and used vegetable stock. Another says to quadruple the spices, and added sumac and Aleppo pepper.", "tried": [13, 27]},
+        {
+          "says": "Two readers used vegetable stock, one of them saying it was in place of the water. Both also used more spices, and were very happy with the dish.",
+          "tried": [13, 18],
+          "change": [
+            {"step": "cook-filling", "item": "water", "set": {"item": "vegetable stock"}},
+            {"step": "cook-filling", "replace": ["cardamom and water", "cardamom and stock"]},
+            {"step": "bake-onions", "item": "water", "set": {"item": "vegetable stock"}},
+            {"step": "bake-onions", "replace": ["Add the water", "Add the stock"]}
+          ]
+        },
+        {
+          "says": "One reader who had not made the dish would use the water that the onions simmered in for the two cups of water added later.",
+          "said": [15],
+          "change": [
+            {"step": "simmer-onions", "replace": ["let them cool.", "let them cool. Keep the simmering water."]},
+            {"step": "cook-filling", "item": "water", "set": {"note": "from simmering the onions"}},
+            {"step": "bake-onions", "item": "water", "set": {"note": "from simmering the onions"}}
+          ]
+        },
+        {
+          "says": "Two readers added Aleppo pepper and sumac. One used 1/2 teaspoon of mild Aleppo pepper and 1/4 teaspoon of sumac; the other gave no amounts.",
+          "tried": [18, 27],
+          "change": [
+            {"step": "cook-filling", "add": {"qty": "1/2 teaspoon", "item": "Aleppo pepper", "note": "mild"}},
+            {"step": "cook-filling", "add": {"qty": "1/4 teaspoon", "item": "sumac"}},
+            {"step": "cook-filling", "replace": ["cinnamon stick, cumin,", "cinnamon stick, Aleppo pepper, sumac, cumin,"]}
+          ]
+        },
+        {
+          "says": "One reader added 3 cloves of garlic, grated on a Microplane, when sautéing the onion.",
+          "tried": [18],
+          "change": [
+            {"step": "cook-filling", "add": {"qty": "3 cloves", "item": "garlic", "note": "grated on a Microplane"}},
+            {"step": "cook-filling", "replace": ["Add the chopped onion and cook", "Add the chopped onion and garlic and cook"]}
+          ]
+        },
+        {
+          "says": "One reader sprinkled the onions with za’atar instead of salt before baking.",
+          "tried": [18],
+          "change": [
+            {"step": "bake-onions", "item": "kosher salt", "remove": true},
+            {"step": "bake-onions", "add": {"item": "za’atar", "note": "for sprinkling"}},
+            {"step": "bake-onions", "replace": ["season the onions with salt and pepper", "season the onions with za’atar and pepper"]}
+          ]
+        },
+        {
+          "says": "One reader used pistachios, slivered almonds, currants and diced dried apricots for the nuts and fruit.",
+          "tried": [18],
+          "change": [
+            {"step": "toast-almonds", "item": "almonds", "set": {"note": "slivered"}},
+            {"step": "cook-filling", "item": "golden raisins", "set": {"item": "dried currants", "note": null}},
+            {"step": "cook-filling", "item": "dried tart cherries", "set": {"item": "dried apricots", "note": "diced"}},
+            {"step": "cook-filling", "replace": ["raisins, cherries and parsley", "currants, apricots and parsley"]}
+          ]
+        },
+        {
+          "says": "One reader, cooking around veganism and serious allergies to cinnamon and dried fruit, used chopped sweet baby carrots and fresh ginger in place of the dried fruit, and thought it was terrific. The ginger added bites of zest, and the onions and carrots were all the sweetness the family needed.",
+          "tried": [9],
+          "change": [
+            {"step": "cook-filling", "item": "golden raisins", "remove": true},
+            {"step": "cook-filling", "item": "dried tart cherries", "remove": true},
+            {"step": "cook-filling", "add": {"item": "baby carrots", "note": "chopped, amount not given"}},
+            {"step": "cook-filling", "add": {"item": "fresh ginger", "note": "chopped, amount not given"}},
+            {"step": "cook-filling", "replace": ["raisins, cherries and parsley", "carrots, ginger and parsley"]},
+            {"step": "cook-filling", "replace": ["Use any mix of chopped dried fruit you prefer. Apricots, dates and currants are all nice alternatives.", ""]}
+          ]
+        },
+        {
+          "says": "One reader would not bother to chop the raisins next time, and would probably use more cherries. Another thinks the dish may need more cherries, but fears it would be too sweet.",
+          "tried": [24, 25]
+        },
+        {"says": "One reader might add a bit more salt to the rice next time. Another found it hard to judge how much salt to use.", "tried": [3, 24]},
+        {
+          "says": "The rice does not need the onion shells, two readers say. One of them found that the dish looks impressive but adds up to no more than the sum of its parts. Next time they will make the rice, which was delicious, on its own, and top it with freshly fried onions, toasted nuts and fresh herbs. They think mint would go especially well.",
+          "tried": [10, 27]
+        },
+        {
+          "says": "Several readers could not picture how to cut the onions. One points to a video for Lebanese roasted stuffed onions, which shows how to cut and roll them in a way very close to this recipe. Another looked up videos of similar stuffed onions on YouTube and links to three: youtube.com/watch?v=vC7S908x94I (up to about 1:10), youtube.com/watch?v=G1eXZOt_-V (from about 0:49 to 1:19, and 1:41 to 1:52) and youtube.com/watch?v=rDSuRL0H6hY (0:42 to 1:17, 1:55 to 2:20 and 2:50 to 3:15).",
+          "said": [16, 22, 29, [19, 28]]
+        },
+        {
+          "says": "One reader, who had not made it yet, planned to treat the onions like stuffed cabbage. You separate the layers as if they were leaves, cut the larger outside ones in half, and roll them around the filling.",
+          "said": [26]
+        },
+        {"says": "One reader’s onions turned out just like the photo, which they found helpful for seeing what the onions should look like.", "tried": [7]},
+        {
+          "says": "One reader says that 25 minutes is too long to simmer the onions, and suggests 15 to 20.",
+          "said": [19],
+          "change": [
+            {"step": "simmer-onions", "replace": ["about 25 minutes", "15 to 20 minutes"]},
+            {"step": "simmer-onions", "minutes": {"wait": 15}}
+          ]
+        },
+        {
+          "says": "Instead of boiling the onions, one reader wraps the slit onions in a couple of layers of plastic wrap and microwaves them until they start to feel soft. They find it much easier, and say it keeps more of the flavor. Another did the same, and found the dish easy to make. Be careful, because the insides will be hot.",
+          "tried": [21, 25],
+          "change": [
+            {"step": "simmer-onions", "item": "water", "remove": true},
+            {"step": "simmer-onions", "item": "kosher salt", "remove": true},
+            {"step": "simmer-onions", "replace": ["Slit and simmer the onions", "Slit and microwave the onions"]},
+            {"step": "simmer-onions", "replace": ["Bring a large pot of salted water to a boil over high heat. ", ""]},
+            {
+              "step": "simmer-onions",
+              "replace": [
+                "Add the onions to the pot, lower the heat to medium-high and simmer briskly until the onions are softened through the middle and the layers separate easily, about 25 minutes. Transfer the onions",
+                "Wrap the onions in a couple of layers of plastic wrap and microwave until they start to feel soft. Be careful, because the insides will be hot. Unwrap the onions, transfer them"
+              ]
+            },
+            {"step": "simmer-onions", "minutes": null},
+            {"recipe": {"equipment": [
+              {"item": "microwave"},
+              {"item": "plastic wrap"},
+              {"item": "baking sheet", "qty": "1"},
+              {"item": "high-sided, 12-inch ovenproof skillet with a lid", "qty": "1", "grows": true}
+            ]}}
+          ]
+        },
+        {"says": "For the microwave, one reader suggests a glass casserole lid instead of plastic wrap.", "said": [20]},
+        {"says": "One reader without a microwave might try roasting the onions in the oven instead of boiling them, to keep the flavor.", "said": [29]},
+        {"says": "Two readers prepared the onions the day before, and it helped. One of them, who boiled and separated them ahead, would still keep the dish for special occasions, because it takes time and planning.", "tried": [2, 8]},
+        {
+          "says": "One reader made the dish ahead, up to the point of adding the water and baking, and refrigerated it overnight. An hour or so before dinner they added boiling water and put it in the oven. It worked perfectly.",
+          "tried": [25]
+        },
+        {"says": "One reader has made this for several dinner parties, and says it is great to make ahead: the stuffed onions can go in the oven whenever there is time. In a Dutch oven they stay warm for a good 20 to 30 minutes after they come out.", "tried": [1]},
+        {"says": "One reader made a double recipe for Easter dinner for 10, and it was a hit.", "tried": [8]},
+        {"says": "It takes a lot of time and effort, one reader says, but is well worth it. Another calls it fun, or fussy, to make.", "tried": [9, 24]},
+        {
+          "says": "Readers served it as a side dish, with lamb, or as a main dish for vegetarians. One made it for Afghan friends at a big Thanksgiving, and thinks it is perfect for a crowd where some would rather have a vegetarian dish than meat that may not be halal.",
+          "tried": [2, 3, 8, 13]
+        },
+        {
+          "says": "Yogurt goes with it. One reader’s tzatziki suited both the onions and the lamb they were served with, and one served garlicky yogurt or tzatziki, and a garnish of parsley and mint. One rescued the flavor with za’atar yogurt, made with Greek yogurt, lemon juice, olive oil and za’atar, and a garlicky cumin-coriander carrot salad.",
+          "tried": [8, 18, 24]
+        },
+        {"says": "One reader sprinkled a little feta on the leftovers. It was quite nice, but absolutely not necessary.", "tried": [12]},
+        {
+          "says": "Green cardamom is just the regular cardamom, two readers explain, and the ground kind sold in almost all grocery stores will do. Indian and other specialty food markets have it as whole pods and ground, and Penzeys has whole green pods, which you grind in a mortar and pestle. Do not use black cardamom instead, one of them warns: it is smoky, and the flavors are too different.",
+          "said": [23, 30]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [5, 6, 11, 14, 17]
+}

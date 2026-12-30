@@ -1,0 +1,384 @@
+{
+  "id": "636207d5f2a227dc",
+  "sourceHash": "67771683e7a1",
+  "misfits": [
+    {
+      "source": "2 1/2 to 3 tablespoons doubanjiang … add the remaining 1/2 tablespoon doubanjiang",
+      "problem": "The last 1/2 tablespoon is only for a sauce that needs it. Two rows add up to 3 tablespoons, which check does not accept for a range of 2 1/2 to 3.",
+      "did": "Gave each step its own amount, and the second the note “only if needed, for heat”."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Mapo Tofu Spaghetti",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 40,
+      "equipment": [
+        {"item": "stand blender or immersion blender"},
+        {"item": "medium (3- or 4-quart) pot with a lid", "qty": "1", "grows": true},
+        {"item": "mortar and pestle or spice grinder"},
+        {"item": "large pot", "qty": "1", "grows": true, "note": "for the spaghetti"},
+        {"item": "tongs"}
+      ],
+      "before": [
+        {
+          "title": "What to buy",
+          "text": "For velvety results, choose silken tofu that is molded into its refrigerated tub. Shop at a Chinese market for the doubanjiang, a fermented chile bean sauce or paste. Look for the kind from Pixian, either in a jar labeled toban djan or in plastic-sealed paper cubes. Get some Sichuan peppercorns there too, and some douchi, which are fermented black beans, for extra umami oomph.",
+          "source": ["intro.2", "intro.3", "intro.4", "intro.5"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "blend-tofu",
+          "part": "Mapo tofu sauce",
+          "title": "Blend the tofu",
+          "instruction": "If the tofu came as a block in water, discard the water. Cut the tofu into large chunks, then use a stand blender or immersion blender to whirl it into an ivory smoothie.",
+          "ingredients": [{"qty": "1 (14- or 16-ounce) package", "item": "silken tofu"}],
+          "makes": "blended tofu",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "toast-peppercorns",
+          "part": "Mapo tofu sauce",
+          "title": "Toast and crush the Sichuan peppercorns",
+          "instruction": "Put the Sichuan peppercorns in a medium (3- or 4-quart) pot over medium heat. Toast them for 2 to 3 minutes, until super fragrant and slightly darkened. A wisp of smoke is OK. Let them cool briefly, then pound them with a mortar and pestle or pulse them in a spice grinder.",
+          "minutes": {"active": 2},
+          "ingredients": [{"qty": "1 1/2 teaspoons", "item": "Sichuan peppercorns"}],
+          "makes": "crushed Sichuan peppercorns",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "fry-meat",
+          "part": "Mapo tofu sauce",
+          "title": "Fry the meat with the doubanjiang",
+          "instruction": "Before you start, prepare the rest of the sauce ingredients and set them near the stove. Warm the oil in the pot over high heat. When it shimmers, add the meat. Stir and mash it into cooked and crumbly pieces, 1 to 2 minutes. Add {2 1/2 tablespoons} of the doubanjiang and the ginger, and the douchi and red-pepper flakes if you are using them. Fry about 2 minutes longer, stirring constantly, until the mixture is a rich reddish brown.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "neutral oil", "note": "such as canola oil"},
+            {"or": [
+              {"qty": "8 ounces", "item": "ground beef", "note": "preferably 80 or 85 percent lean, roughly chopped to loosen"},
+              {"qty": "8 ounces", "item": "ground pork", "note": "preferably 80 or 85 percent lean, roughly chopped to loosen"},
+              {"item": "ground turkey", "note": "amount not given"},
+              {"item": "ground lamb", "note": "amount not given"},
+              {"item": "plant-based meat", "note": "amount not given"}
+            ]},
+            {"qty": "2 1/2 tablespoons", "item": "doubanjiang", "note": "fermented chile bean sauce or paste"},
+            {"qty": "1 tablespoon", "item": "douchi", "note": "fermented black beans", "optional": true},
+            {"qty": "1 teaspoon", "item": "fresh ginger", "note": "minced"},
+            {"qty": "1/2 teaspoon", "item": "red-pepper flakes", "optional": true}
+          ],
+          "makes": "fried meat mixture",
+          "source": ["3.1", "4.1", "4.2", "4.3", "4.4", "4.5", "intro.6"]
+        },
+        {
+          "id": "simmer-sauce",
+          "part": "Mapo tofu sauce",
+          "title": "Add the tofu and simmer the sauce",
+          "instruction": "Reduce the heat to medium-low, then stir in the soy sauce and sugar. Scrape in the blended tofu. If there is much left in the blender jar, add the water and whirl to loosen it. Stir to combine well, partly cover the pot and bring to a simmer. Cook for about 3 minutes, stirring occasionally, to develop flavor throughout. Expect orange oil to appear on top.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "fried meat mixture"},
+            {"qty": "2 teaspoons", "item": "regular soy sauce"},
+            {"qty": "1 rounded teaspoon", "item": "granulated sugar"},
+            {"from": "blended tofu"},
+            {"qty": "1 tablespoon", "item": "water", "note": "only if needed, to loosen the last of the tofu"}
+          ],
+          "makes": "simmered tofu sauce",
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6"]
+        },
+        {
+          "id": "season-sauce",
+          "part": "Mapo tofu sauce",
+          "title": "Taste and season the sauce",
+          "instruction": "Taste the sauce. If it needs it, add the remaining {1/2 tablespoon} of doubanjiang for heat, a pinch of salt for savoriness, or a pinch of sugar to tame the heat.",
+          "ingredients": [
+            {"from": "simmered tofu sauce"},
+            {"qty": "1/2 tablespoon", "item": "doubanjiang", "note": "only if needed, for heat"},
+            {"qty": "1 pinch", "item": "fine sea salt", "note": "only if needed, for savoriness"},
+            {"qty": "1 pinch", "item": "granulated sugar", "note": "more, only if needed, to tame the heat"}
+          ],
+          "makes": "seasoned tofu sauce",
+          "source": ["6.1"]
+        },
+        {
+          "id": "thicken-sauce",
+          "part": "Mapo tofu sauce",
+          "title": "Thicken the sauce and let it sit for 5 to 10 minutes",
+          "instruction": "Dissolve the cornstarch in the water to make a slurry. Stir the scallion into the sauce, then add the slurry and stir until thickened. Turn off the heat. Stir in half of the crushed Sichuan peppercorns to seed a bit of zing. Let the sauce sit for 5 to 10 minutes to deepen its flavor and color before using it. A little lingering orange oiliness is normal. You should have about {2 1/2 cups}.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "cornstarch"},
+            {"qty": "2 tablespoons", "item": "water"},
+            {"from": "seasoned tofu sauce"},
+            {"qty": "1 large", "item": "scallion", "note": "trimmed, sliced on a sharp bias into 2-inch-long pieces"},
+            {"from": "crushed Sichuan peppercorns", "qty": "half"}
+          ],
+          "makes": "mapo tofu sauce",
+          "source": ["line.13", "7.1", "7.2", "7.3", "7.4", "7.5"]
+        },
+        {
+          "id": "boil-spaghetti",
+          "part": "Spaghetti",
+          "title": "Boil the spaghetti",
+          "instruction": "Fill a large pot about halfway with water and add the salt, no more than {1 tablespoon}, to season it lightly. Bring to a boil over high heat, then add the spaghetti and boil until al dente, following the package instructions. Ladle out about {3/4 cup} of the pasta cooking water, then drain the spaghetti. Rinse it briefly to remove some of the starch, and shake off the excess water.",
+          "ingredients": [
+            {"item": "water", "note": "to fill a large pot about halfway"},
+            {"qty": "1 tablespoon", "item": "fine sea salt"},
+            {"qty": "12 ounces", "item": "spaghetti", "note": "dried"}
+          ],
+          "makes": ["cooked spaghetti", "pasta cooking water"],
+          "source": ["8.1", "8.2", "8.3", "8.4"]
+        },
+        {
+          "id": "toss-spaghetti",
+          "part": "Spaghetti",
+          "title": "Toss the spaghetti with the sauce",
+          "instruction": "In the same pot, or a clean large skillet if you wish, warm the tofu sauce and {1/3 cup} of the pasta cooking water over medium heat. When it is hot and bubbling, add the spaghetti to the sauce. Use tongs to stir and coat the strands. For a creamier, silkier finish, stir in extra pasta water by the tablespoon, if you like.",
+          "ingredients": [{"from": "mapo tofu sauce"}, {"from": "pasta cooking water"}, {"from": "cooked spaghetti"}],
+          "asides": [{"kind": "know", "text": "The page says “the same pot” but not whether it means the one with the sauce or the one the spaghetti boiled in."}],
+          "makes": "sauced spaghetti",
+          "source": ["9.1", "9.2", "9.3", "9.4"]
+        },
+        {
+          "id": "serve",
+          "part": "Spaghetti",
+          "title": "Add the scallion and serve",
+          "instruction": "When you are satisfied with the texture, stir in the scallion and cook very briefly, until just softened. Divide the pasta among plates or shallow bowls. Serve topped with the cheese and the rest of the crushed Sichuan peppercorns.",
+          "ingredients": [
+            {"from": "sauced spaghetti"},
+            {"qty": "1 large", "item": "scallion", "note": "trimmed, cut on a sharp bias into 2-inch-long pieces"},
+            {"qty": "2 to 3 tablespoons", "item": "Parmesan", "note": "grated"},
+            {"from": "crushed Sichuan peppercorns", "qty": "the rest"}
+          ],
+          "source": ["10.1", "10.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Conventional mapo tofu calls for cubed tofu. Blending silken tofu instead turns this Sichuan favorite into a creamy pasta sauce with deep numbing, spicy mala flavor.",
+          "source": ["intro.1"]
+        },
+        {
+          "title": "Where it comes from",
+          "text": "Chefs and home cooks alike have tinkered with mapo tofu, pushing its definition and inspiring this cross-cultural version. They include Mei Lin of Nightshade in Los Angeles, Yu Bo of Yu’s Family Kitchen in Chengdu, and the family of Zhong Yi, a former graduate student at Sichuan University.",
+          "source": ["intro.7"]
+        },
+        {
+          "title": "Make ahead",
+          "text": "You can cool the sauce completely, then refrigerate it in an airtight container for up to 3 days.",
+          "source": ["7.6"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers used mushrooms in place of the meat. One used assorted wild mushrooms, fried until caramelized and crisp, and found it amazing. One used chunky mushrooms, and one chopped mushrooms cooked until nicely brown, though that reader found the finished dish bland. Another suggests wild mushrooms, fried and caramelized.",
+          "tried": [2, 16, 22],
+          "said": [11],
+          "change": [
+            {"step": "fry-meat", "item": "ground beef", "remove": true},
+            {"step": "fry-meat", "add": {"item": "fresh mushrooms", "note": "assorted wild ones, amount not given"}},
+            {"step": "fry-meat", "replace": ["Fry the meat with the doubanjiang", "Fry the mushrooms with the doubanjiang"]},
+            {"step": "fry-meat", "replace": ["add the meat. Stir and mash it into cooked and crumbly pieces, 1 to 2 minutes.", "add the mushrooms. Fry them until caramelized and crisp."]},
+            {"step": "fry-meat", "minutes": null}
+          ]
+        },
+        {
+          "says": "Two readers used beans in place of the meat, and both liked it. One used 8 ounces of black beans.",
+          "tried": [6, 9],
+          "change": [
+            {"step": "fry-meat", "item": "ground beef", "remove": true},
+            {"step": "fry-meat", "add": {"qty": "8 ounces", "item": "black beans", "note": "the reader does not say whether canned or dried and cooked", "unclear": true}},
+            {"step": "fry-meat", "replace": ["Fry the meat with the doubanjiang", "Fry the beans with the doubanjiang"]},
+            {"step": "fry-meat", "replace": ["add the meat. Stir and mash it into cooked and crumbly pieces, 1 to 2 minutes.", "add the beans."]},
+            {"step": "fry-meat", "minutes": {"active": 2}}
+          ]
+        },
+        {
+          "says": "Two readers used Beyond Meat or Beyond Beef, and it was excellent, or worked great. Another who used Beyond Meat was terribly disappointed. The dish was numbing but had no other significant flavor, and once it was out of the pan for more than a few minutes, the creamy tofu turned pasty. A fourth used a vegan ground beef, among other substitutions, and found it delicious.",
+          "tried": [3, 7, 14, 17]
+        },
+        {
+          "says": "One reader was surprised by how bland it was, hot but with little depth. They had used gochujang and mushrooms in place of the doubanjiang and meat. Next time they would add lime juice, fish sauce, and more ginger and garlic.",
+          "tried": [22]
+        },
+        {
+          "says": "Two readers had only firm tofu, and added some water when blending it. One of them got a pretty silky purée, and the other’s dish was delicious.",
+          "tried": [3, 22],
+          "change": [
+            {"step": "blend-tofu", "item": "silken tofu", "set": {"item": "firm tofu"}},
+            {"step": "blend-tofu", "add": {"item": "water", "note": "some, for blending"}},
+            {"step": "blend-tofu", "replace": ["to whirl it into an ivory smoothie.", "to whirl it into an ivory smoothie, adding some water."]}
+          ]
+        },
+        {
+          "says": "One reader needed a bit more than a tablespoon of water to get all the tofu out of the blender.",
+          "tried": [7]
+        },
+        {
+          "says": "Two readers left out the cornstarch. For one the texture was perfect, and the other’s sauce was already very thick.",
+          "tried": [2, 22],
+          "change": [
+            {"step": "thicken-sauce", "item": "cornstarch", "remove": true},
+            {"step": "thicken-sauce", "item": "water", "remove": true},
+            {"step": "thicken-sauce", "replace": ["Thicken the sauce and let it sit", "Finish the sauce and let it sit"]},
+            {"step": "thicken-sauce", "replace": ["Dissolve the cornstarch in the water to make a slurry. ", ""]},
+            {"step": "thicken-sauce", "replace": ["Stir the scallion into the sauce, then add the slurry and stir until thickened.", "Stir the scallion into the sauce."]}
+          ]
+        },
+        {
+          "says": "One reader used gochujang in place of the doubanjiang because that is what they had, and found the dish hot but bland. Another also “subbed in gochujang”, without saying what for.",
+          "tried": [4, 22]
+        },
+        {
+          "says": "One reader used Thai green curry paste in place of the doubanjiang, with firm tofu and vegan ground beef, and it turned out delicious.",
+          "tried": [3],
+          "change": [
+            {"step": "fry-meat", "item": "doubanjiang", "set": {"item": "Thai green curry paste", "note": null}},
+            {"step": "fry-meat", "replace": ["Fry the meat with the doubanjiang", "Fry the meat with the curry paste"]},
+            {"step": "fry-meat", "replace": ["of the doubanjiang and the ginger", "of the curry paste and the ginger"]},
+            {"step": "season-sauce", "item": "doubanjiang", "set": {"item": "Thai green curry paste"}},
+            {"step": "season-sauce", "replace": ["of doubanjiang for heat", "of curry paste for heat"]}
+          ]
+        },
+        {
+          "says": "One reader says to use miso instead of “black bean paste”, for an extra umami kick. They do not say whether they mean the doubanjiang or the douchi.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader used Fly By Jing’s chile crisp in place of the douchi, and that brand’s doubanjiang. They were pricey but well worth it. Another says chile crisp can stand in for the fermented bean paste and beans.",
+          "tried": [20],
+          "said": [8],
+          "change": [
+            {"step": "fry-meat", "item": "douchi", "set": {"item": "chile crisp", "note": null}},
+            {"step": "fry-meat", "replace": ["and the douchi and red-pepper flakes", "and the chile crisp and red-pepper flakes"]}
+          ]
+        },
+        {
+          "says": "For one reader the hardest part was finding the ingredients. They ordered the bean paste on Amazon. Another says that Asian groceries have the fermented bean paste and beans.",
+          "tried": [1],
+          "said": [8]
+        },
+        {
+          "says": "One reader used black pepper and coriander in place of the Sichuan peppercorns, and the dish was delicious.",
+          "tried": [1]
+        },
+        {
+          "says": "Readers differ on the Sichuan peppercorns. One thinks there was a bit too much, because the dish was more numbing than they usually like. Another says not to forget them, for the wonderful, slightly numbing sensation, and a third calls the dusting before serving a very happy addition.",
+          "tried": [8, 9, 17]
+        },
+        {
+          "says": "One reader says to put the crushed Sichuan peppercorns through a small strainer, to remove the sharp husks.",
+          "said": [11],
+          "change": [{"step": "toast-peppercorns", "replace": ["or pulse them in a spice grinder.", "or pulse them in a spice grinder. Put them through a small strainer to remove the sharp husks."]}]
+        },
+        {
+          "says": "The same reader would double the doubanjiang and douchi, and blend 1 tablespoon of the douchi with the tofu. For more heat, they say, you can add gochujang.",
+          "said": [11],
+          "change": [
+            {"step": "blend-tofu", "add": {"qty": "1 tablespoon", "item": "douchi", "note": "fermented black beans"}},
+            {"step": "blend-tofu", "replace": ["Cut the tofu into large chunks, then use", "Cut the tofu into large chunks and add the douchi, then use"]},
+            {"step": "fry-meat", "item": "doubanjiang", "set": {"qty": "5 tablespoons"}},
+            {"step": "fry-meat", "replace": ["{2 1/2 tablespoons} of the doubanjiang", "{5 tablespoons} of the doubanjiang"]},
+            {"step": "season-sauce", "item": "doubanjiang", "set": {"qty": "1 tablespoon"}},
+            {"step": "season-sauce", "replace": ["{1/2 tablespoon} of doubanjiang", "{1 tablespoon} of doubanjiang"]}
+          ]
+        },
+        {
+          "says": "One reader, who loves spice, used all of the doubanjiang.",
+          "tried": [16],
+          "change": [
+            {"step": "fry-meat", "item": "doubanjiang", "set": {"qty": "3 tablespoons"}},
+            {"step": "fry-meat", "replace": ["{2 1/2 tablespoons} of the doubanjiang", "all of the doubanjiang"]},
+            {"step": "season-sauce", "item": "doubanjiang", "remove": true},
+            {"step": "season-sauce", "replace": ["add the remaining {1/2 tablespoon} of doubanjiang for heat, a pinch of salt for savoriness, or a pinch of sugar to tame the heat.", "add a pinch of salt for savoriness, or a pinch of sugar to tame the heat."]}
+          ]
+        },
+        {
+          "says": "Leave the first scallion out of the sauce, one reader says, and add both at the end or on top, for brightness.",
+          "said": [11],
+          "change": [
+            {"step": "thicken-sauce", "item": "scallion", "remove": true},
+            {"step": "thicken-sauce", "replace": ["Stir the scallion into the sauce, then add the slurry", "Add the slurry to the sauce"]},
+            {"step": "serve", "item": "scallion", "set": {"qty": "2 large"}},
+            {"step": "serve", "replace": ["Add the scallion and serve", "Add the scallions and serve"]},
+            {"step": "serve", "replace": ["stir in the scallion and cook", "stir in the scallions and cook"]}
+          ]
+        },
+        {
+          "says": "One reader says to start the spaghetti water sooner, so that you do not have to reheat the sauce, and to use your largest saucepan.",
+          "said": [11]
+        },
+        {
+          "says": "One reader added a squeeze of lemon to the sauce, and had a little sauce left over.",
+          "tried": [1],
+          "change": [
+            {"step": "season-sauce", "add": {"item": "lemon juice", "note": "a squeeze"}},
+            {"step": "season-sauce", "replace": ["or a pinch of sugar to tame the heat.", "or a pinch of sugar to tame the heat. Add a squeeze of lemon."]}
+          ]
+        },
+        {
+          "says": "One reader used the douchi, Korean red pepper and extra ginger, with mushrooms instead of meat and no cornstarch, and says it really hit the spot.",
+          "tried": [2]
+        },
+        {
+          "says": "One reader liked it a lot, especially with hot chile oil on top.",
+          "tried": [12],
+          "change": [
+            {"step": "serve", "add": {"item": "chile oil", "note": "hot, for the top"}},
+            {"step": "serve", "replace": ["topped with the cheese and", "topped with the cheese, the chile oil and"]}
+          ]
+        },
+        {
+          "says": "One reader left out the Parmesan, and the dish was delicious.",
+          "tried": [1],
+          "change": [
+            {"step": "serve", "item": "Parmesan", "remove": true},
+            {"step": "serve", "replace": ["topped with the cheese and the rest", "topped with the rest"]}
+          ]
+        },
+        {
+          "says": "Parmesan seems a little strange here to one reader. They think toasted sesame seeds would suit the flavors better, and you could even blitz them in a food processor to be more like the cheese.",
+          "said": [18],
+          "change": [
+            {"step": "serve", "item": "Parmesan", "set": {"item": "sesame seeds", "note": "toasted"}},
+            {"step": "serve", "replace": ["topped with the cheese and", "topped with the sesame seeds and"]}
+          ]
+        },
+        {
+          "says": "One reader used ramen noodles instead of spaghetti, which made it extra delightful. Another says it is really good on rice noodles too.",
+          "tried": [8, 19],
+          "change": [
+            {"step": "boil-spaghetti", "item": "spaghetti", "set": {"item": "ramen noodles", "note": null, "unclear": true}},
+            {"step": "boil-spaghetti", "replace": ["spaghetti", "ramen"]},
+            {"step": "boil-spaghetti", "makes": ["cooked ramen", "pasta cooking water"]},
+            {"step": "toss-spaghetti", "item": "cooked spaghetti", "remove": true},
+            {"step": "toss-spaghetti", "add": {"from": "cooked ramen"}},
+            {"step": "toss-spaghetti", "replace": ["spaghetti", "ramen"]},
+            {"step": "toss-spaghetti", "makes": "sauced ramen"},
+            {"step": "serve", "item": "sauced spaghetti", "remove": true},
+            {"step": "serve", "add": {"from": "sauced ramen"}}
+          ]
+        },
+        {
+          "says": "One reader plans to try a short pasta next time, such as casarecce or medium shells, because they like to eat creamy pasta with a spoon.",
+          "said": [2]
+        },
+        {
+          "says": "For gluten-free pasta, one reader says that Jovial brown rice pasta has the best taste and texture by a mile.",
+          "said": [13]
+        },
+        {
+          "says": "One reader is annoyed that the recipe calls for 12 ounces of pasta when packages hold 16. Another says to save the rest for next time, or to cook the whole pound and have leftovers. A third found that De Cecco sells its organic spaghetti in a 12-ounce package, and says its rough, bronze-cut surface is a marvel at absorbing sauce.",
+          "tried": [17, 20],
+          "said": [10]
+        },
+        {
+          "says": "One reader’s children ate it up, even the 7-year-old who spurns tofu and did not know it was there.",
+          "tried": [9]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [5, 15, 21]
+}

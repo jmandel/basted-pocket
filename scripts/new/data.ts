@@ -23,6 +23,8 @@ export interface Overlay {
   corrections?: string[];
   /** What a cook would be missing, when the saved page lost part of the recipe. Shown first on the page. */
   incomplete?: string;
+  /** The id of another saved link that has the whole recipe, when this one is incomplete. */
+  full?: string;
   /** What this format could not say cleanly, collected by `recipes misfits` to improve it. Not published. */
   misfits?: Misfit[];
   /** Numbers of the reader notes that hold nothing a cook would want to know. */
@@ -53,6 +55,9 @@ export interface Entry {
   original: Map<string, string>;
   corrections: string[];
   incomplete?: string;
+  full?: string;
+  /** Why there is no recipe for this link, from recipes/held.json. */
+  held?: string;
   basis?: string;
   notes: Note[];
   video?: string;
@@ -270,6 +275,8 @@ function readNotes(scraped: any): Note[] {
   return [...notes.values()];
 }
 
+const HELD: Record<string, string> = existsSync('recipes/held.json') ? JSON.parse(readFileSync('recipes/held.json', 'utf8')) : {};
+
 export function buildEntry(link: ParsedLink, linksLine: number): Entry {
   const data = loadScraped(link.id);
   const saved = data?.scraping_status === 'scraped';
@@ -322,6 +329,8 @@ export function buildEntry(link: ParsedLink, linksLine: number): Entry {
     original: overlay?.recipes ? sourceSentences(link.id, scraped) : new Map(),
     corrections: overlay?.corrections ?? [],
     incomplete: overlay?.incomplete,
+    full: overlay?.full,
+    held: HELD[link.id],
     basis: overlay?.basis,
     notes: readNotes(data),
     video,

@@ -110,7 +110,7 @@ function RecipeCard({ card: c, uses, photo, chosen, onTag }: Found & { photo: bo
       <p className="meta">{c.minutes ? <b>{formatMinutes(c.minutes)}</b> : null}<span>{c.source}</span></p>
       {uses.length > 0 ? <p className="match">Uses {uses.join('; ')}</p>
         : c.saved ? c.about && <p className="about">{c.about}</p>
-          : <p className="about">This page could not be saved. The link opens {c.source}.</p>}
+          : <p className="about">{c.about ?? 'This page could not be saved.'} The link opens {c.source}.</p>}
       {tags.length > 0 && <p className="in">{tags.map(t => <a key={t} href={`./?tag=${encodeURIComponent(t)}`} onClick={e => { e.preventDefault(); onTag(t); }}>{t}</a>)}</p>}
     </li>
   );
