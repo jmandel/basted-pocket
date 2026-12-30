@@ -1,0 +1,324 @@
+{
+  "id": "d10c5cfeffad6cda",
+  "sourceHash": "59c841f7ca1b",
+  "misfits": [
+    {
+      "source": "1 bunch scallions (about 6), whites and greens separated … 2 medium heads baby bok choy … stems and leaves divided",
+      "problem": "One ingredient is used in two steps, by part. A second row would either have no amount or buy more of it.",
+      "did": "Put the whole amount in the step that uses the first part, which also \"makes\" the greens or leaves for the later step."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Rice Cake Soup With Bok Choy and Edamame",
+      "yield": "Serves 4",
+      "totalMinutes": 30,
+      "equipment": [{"item": "soup pot", "qty": "1"}],
+      "steps": [
+        {
+          "id": "soften-leeks",
+          "title": "Soften the leeks, scallion whites and ginger",
+          "instruction": "In a pot, heat the oil over medium-high heat. Add the leeks, scallion whites and ginger, and season with salt and pepper. Cook, stirring occasionally, until lightly golden at the edges and softened, 7 to 8 minutes. Keep the scallion greens for serving.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "vegetable oil"},
+            {"qty": "2 medium", "item": "leeks", "note": "trimmed, white and light green parts cut into 1/4-inch rounds"},
+            {"qty": "1 bunch", "also": "about 6", "item": "scallions", "note": "whites and greens separated, thinly sliced"},
+            {"qty": "1 (1-inch) piece", "item": "fresh ginger", "note": "peeled and thinly sliced"},
+            {"item": "kosher salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"}
+          ],
+          "makes": ["softened leeks", "scallion greens"],
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "simmer-broth",
+          "title": "Simmer the broth",
+          "instruction": "Add the chicken stock and bok choy stems to the pot, and bring to a boil over high heat. Reduce the heat and simmer until the broth is flavorful, about 10 minutes. Keep the bok choy leaves for the end.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "softened leeks"},
+            {"qty": "4 cups", "item": "chicken stock"},
+            {"qty": "2 medium heads", "also": "about 8 ounces", "item": "baby bok choy", "note": "trimmed, stems and leaves divided, stems cut into bite-size pieces"}
+          ],
+          "makes": ["broth", "bok choy leaves"],
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "simmer-rice-cakes",
+          "title": "Simmer the rice cakes in the broth",
+          "instruction": "Add the rice cakes, or the cooked rice, to the broth. Simmer rice cakes until plump, about 8 minutes. They are precooked, but will rehydrate and soak up more liquid. If you find that they have soaked up too much, simply add a little more broth or water to thin out the soup.",
+          "minutes": {"wait": 8},
+          "ingredients": [
+            {"from": "broth"},
+            {"or": [
+              {"qty": "2 cups", "also": "about 10 ounces", "item": "rice cakes", "note": "fresh or frozen"},
+              {"qty": "1 to 2 cups", "item": "rice", "note": "cooked"}
+            ]},
+            {"or": [{"item": "chicken stock"}, {"item": "water"}], "note": "a little more, if the soup needs thinning"}
+          ],
+          "makes": "rice cake soup",
+          "source": ["2.3", "intro.3", "intro.4", "intro.5"]
+        },
+        {
+          "id": "finish-soup",
+          "title": "Add the greens and eggs, and serve",
+          "instruction": "Add the edamame and bok choy leaves, and stir until bright green, about 1 minute. Swirl in the beaten eggs in a slow, steady stream, stirring gently so that the eggs form long ribbons. Stir in the vinegar, and season with salt and pepper. Divide among bowls and top with the scallion greens.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "rice cake soup"},
+            {"qty": "1 cup", "item": "frozen shelled edamame"},
+            {"from": "bok choy leaves"},
+            {"qty": "2 large", "item": "eggs", "note": "lightly beaten"},
+            {"qty": "1 tablespoon", "item": "apple cider vinegar"},
+            {"item": "kosher salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"},
+            {"from": "scallion greens"}
+          ],
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Rice cakes",
+          "text": "Look for the white, oval disks, which you can find in most Asian supermarkets. They are made with glutinous rice flour and have a chewy texture. If you don’t have access to an Asian grocery store, cooked rice works well in their place.",
+          "source": ["intro.2", "intro.5"]
+        },
+        {
+          "title": "About the soup",
+          "text": "This fresh soup is a riff on something that a Chinese or Korean mom might make, with rice cakes added to bulk it up.",
+          "source": ["intro.1"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Two readers found the soup bland. One says it needed more seasoning than salt, pepper and a splash of vinegar. The other kept adding salt, then fish sauce, sesame oil and chile sauce, and never really got there. Several others do not find it bland, and one says it needs no changes, a soothing, delicately flavored light soup. Another compares its flavor and comfort to an Asian riff on chicken noodle soup.",
+          "tried": [24, 25],
+          "against": [8, 11, 22, 23]
+        },
+        {
+          "says": "Several readers added garlic, some at the beginning or with the ginger. One used 2 cloves, and one “a healthy amount”. Another suggests 6 cloves, diced.",
+          "tried": [1, 5, 18, 20, 23],
+          "said": [9],
+          "change": [
+            {"step": "soften-leeks", "add": {"qty": "2 cloves", "item": "garlic"}},
+            {"step": "soften-leeks", "replace": ["Add the leeks, scallion whites and ginger,", "Add the leeks, scallion whites, ginger and garlic,"]}
+          ]
+        },
+        {
+          "says": "Several readers added sesame oil, and those who say when put it in at the end, one of them with the vinegar. All of them liked the soup.",
+          "tried": [1, 2, 4, 5, 18, 20, 23],
+          "change": [
+            {"step": "finish-soup", "add": {"item": "sesame oil", "note": "a splash"}},
+            {"step": "finish-soup", "replace": ["Stir in the vinegar,", "Stir in the vinegar and sesame oil,"]}
+          ]
+        },
+        {
+          "says": "Two readers put sesame oil in at the start instead. One loves a little of it with the regular oil. The other replaces 1 tablespoon of the oil with toasted sesame oil.",
+          "tried": [8, 26],
+          "change": [
+            {"step": "soften-leeks", "item": "vegetable oil", "set": {"qty": "3 tablespoons"}},
+            {"step": "soften-leeks", "add": {"qty": "1 tablespoon", "item": "toasted sesame oil"}},
+            {"step": "soften-leeks", "replace": ["heat the oil over medium-high heat", "heat both oils over medium-high heat"]}
+          ]
+        },
+        {
+          "says": "Soy sauce, added after the first taste, did wonders to bring it all together for one reader. Two others add it too, one of them just a dash.",
+          "tried": [2, 15, 26],
+          "change": [
+            {"step": "finish-soup", "add": {"item": "soy sauce", "note": "to taste"}},
+            {"step": "finish-soup", "replace": ["and season with salt and pepper.", "and season with salt and pepper. Taste, and add soy sauce."]}
+          ]
+        },
+        {
+          "says": "For more flavor, one reader suggests a couple of tablespoons of good Korean soup soy sauce.",
+          "said": [8],
+          "change": [
+            {"step": "finish-soup", "add": {"qty": "2 tablespoons", "item": "Korean soup soy sauce"}},
+            {"step": "finish-soup", "replace": ["Stir in the vinegar,", "Stir in the vinegar and soup soy sauce,"]}
+          ]
+        },
+        {
+          "says": "One reader added fish sauce at the end, along with sesame oil. Another suggests adding two spoonfuls while the leeks, scallions and ginger cook down.",
+          "tried": [1],
+          "said": [9],
+          "change": [
+            {"step": "finish-soup", "add": {"item": "fish sauce", "note": "amount not given"}},
+            {"step": "finish-soup", "replace": ["Stir in the vinegar,", "Stir in the vinegar and fish sauce,"]}
+          ]
+        },
+        {
+          "says": "One reader made it as written, and thinks that what’s missing is white pepper.",
+          "tried": [7],
+          "change": [
+            {"step": "finish-soup", "add": {"item": "white pepper", "note": "to season"}},
+            {"step": "finish-soup", "replace": ["and season with salt and pepper.", "and season with salt, black pepper and white pepper."]}
+          ]
+        },
+        {
+          "says": "The ginger is key to the flavor, one reader says. Another doubled it.",
+          "tried": [3, 20],
+          "change": [{"step": "soften-leeks", "item": "fresh ginger", "set": {"qty": "2 (1-inch) pieces"}}]
+        },
+        {
+          "says": "One reader grates the ginger.",
+          "tried": [8],
+          "change": [{"step": "soften-leeks", "item": "fresh ginger", "set": {"note": "peeled and grated"}}]
+        },
+        {
+          "says": "One reader suggests adding 1/4 cup of julienned ginger, leaving out the vinegar and the eggs, and finishing the soup with sesame seeds and seaweed, with kimchi on the side.",
+          "said": [9]
+        },
+        {
+          "says": "Two readers brown the leeks well. For one of them it is a key to the recipe, because it brings out the umami.",
+          "tried": [1, 28],
+          "change": [
+            {"step": "soften-leeks", "replace": ["Soften the leeks, scallion whites and ginger", "Brown the leeks, scallion whites and ginger"]},
+            {"step": "soften-leeks", "replace": ["until lightly golden at the edges and softened, 7 to 8 minutes.", "until softened and well browned."]},
+            {"step": "soften-leeks", "minutes": null}
+          ]
+        },
+        {
+          "says": "One reader found nowhere near enough broth, and nearly doubled it so that everything fit and it was still like a soup.",
+          "tried": [4],
+          "change": [{"step": "simmer-broth", "item": "chicken stock", "set": {"qty": "7 to 8 cups"}}]
+        },
+        {"says": "One reader uses Swanson chicken broth, and adds more water to the soup.", "tried": [8]},
+        {"says": "One reader’s soup turned out with a porridge-like texture, which they thought was perfect for a rainy day.", "tried": [14]},
+        {
+          "says": "Three readers used vegetable broth or stock, and all of them loved the soup. One used a higher-end broth, with some ground pepper.",
+          "tried": [15, 22, 28],
+          "change": [
+            {"step": "simmer-broth", "item": "chicken stock", "set": {"item": "vegetable stock"}},
+            {"step": "simmer-broth", "replace": ["Add the chicken stock and", "Add the vegetable stock and"]},
+            {"step": "simmer-rice-cakes", "item": "chicken stock", "remove": true},
+            {"step": "simmer-rice-cakes", "add": {"item": "vegetable stock", "note": "or water, a little more if the soup needs thinning, amount not given"}}
+          ]
+        },
+        {
+          "says": "A Korean reader says that this type of dish is typically made with an anchovy-based broth, which might add flavor for those who find it a bit bland. It can include dried anchovies, dried shrimp or dashima, which is kelp, along with various vegetables, all taken out when the broth is done.",
+          "said": [19]
+        },
+        {
+          "says": "To make it vegan, one reader used vegetable broth and replaced the eggs with chopped bean curd sticks. They also used rice vinegar instead of apple cider vinegar.",
+          "tried": [15],
+          "change": [
+            {"step": "simmer-broth", "item": "chicken stock", "set": {"item": "vegetable stock"}},
+            {"step": "simmer-broth", "replace": ["Add the chicken stock and", "Add the vegetable stock and"]},
+            {"step": "simmer-rice-cakes", "item": "chicken stock", "remove": true},
+            {"step": "simmer-rice-cakes", "add": {"item": "vegetable stock", "note": "or water, a little more if the soup needs thinning, amount not given"}},
+            {"step": "finish-soup", "item": "eggs", "remove": true},
+            {"step": "finish-soup", "add": {"item": "bean curd sticks", "note": "chopped, amount not given"}},
+            {"step": "finish-soup", "replace": ["Add the greens and eggs, and serve", "Add the greens and bean curd sticks, and serve"]},
+            {"step": "finish-soup", "replace": ["Swirl in the beaten eggs in a slow, steady stream, stirring gently so that the eggs form long ribbons.", "Add the bean curd sticks."]},
+            {"step": "finish-soup", "item": "apple cider vinegar", "set": {"item": "rice vinegar"}}
+          ]
+        },
+        {
+          "says": "One reader is not certain that the vinegar does anything for their taste. They add it at the end with the eggs, and sometimes leave it out when they are not adding eggs.",
+          "tried": [8]
+        },
+        {
+          "says": "Two readers bought snack rice cakes, or thought they were what the recipe meant. One of them got the wrong kind, and could not really judge the soup.",
+          "tried": [16],
+          "said": [6]
+        },
+        {
+          "says": "The right kind of rice cake matters, one reader says, because some are not good in texture or taste. They recommend Pulmuone, a Korean brand. Another gets the Sam Hak brand, in a clear plastic bag in the freezer case at an Asian grocery store.",
+          "tried": [8, 18]
+        },
+        {
+          "says": "One reader rinses the rice cakes under hot water for a while, or soaks them in hot tap water, before adding them. They should be nicely soft by the time they go into the soup.",
+          "tried": [8],
+          "change": [
+            {"step": "simmer-rice-cakes", "replace": ["Add the rice cakes, or the cooked rice, to the broth.", "Rinse the rice cakes under hot water for a while, or soak them in hot tap water, until they are nicely soft. Add the rice cakes, or the cooked rice, to the broth."]},
+            {"step": "simmer-rice-cakes", "add": {"item": "water", "note": "hot, for rinsing or soaking the rice cakes"}}
+          ]
+        },
+        {
+          "says": "Rice cakes are chewy by nature, two readers say, even though they look as if they should turn soft and pillowy. If you want them less rubbery, one says to cook them for less time. The longer they cook, the more starch they release, which at a delicate balance can make a rich, creamy broth without any butter or cream.",
+          "said": [17, 21]
+        },
+        {"says": "Add plenty of salt, one reader says, or the rice cakes will be bland.", "tried": [20]},
+        {
+          "says": "One reader who usually makes tteokbokki loved how clearly this recipe celebrates the texture of the rice cakes. Another says they add a wonderful texture, and to try to find them.",
+          "tried": [10, 18]
+        },
+        {
+          "says": "One reader could not find rice cakes and used white rice. They found it delicious, and were amazed by how much flavor develops in such a short time.",
+          "tried": [12],
+          "change": [
+            {"step": "simmer-rice-cakes", "item": "rice cakes", "remove": true},
+            {"step": "simmer-rice-cakes", "add": {"qty": "1 to 2 cups", "item": "white rice", "note": "cooked"}},
+            {"step": "simmer-rice-cakes", "replace": ["Simmer the rice cakes in the broth", "Add the rice to the broth"]},
+            {"step": "simmer-rice-cakes", "replace": ["Add the rice cakes, or the cooked rice, to the broth. Simmer rice cakes until plump, about 8 minutes. They are precooked, but will rehydrate and soak up more liquid. If you find that they have soaked up too much, simply", "Add the cooked rice to the broth. If you find that it has soaked up too much, simply"]},
+            {"step": "simmer-rice-cakes", "minutes": null},
+            {"step": "simmer-rice-cakes", "makes": "rice soup"},
+            {"step": "finish-soup", "item": "rice cake soup", "remove": true},
+            {"step": "finish-soup", "add": {"from": "rice soup"}}
+          ]
+        },
+        {
+          "says": "Another who could not find rice cakes added frozen udon noodles, and it was delicious.",
+          "tried": [13],
+          "change": [
+            {"step": "simmer-rice-cakes", "item": "rice cakes", "remove": true},
+            {"step": "simmer-rice-cakes", "add": {"item": "udon noodles", "note": "frozen, amount not given"}},
+            {"step": "simmer-rice-cakes", "replace": ["Simmer the rice cakes in the broth", "Cook the udon in the broth"]},
+            {"step": "simmer-rice-cakes", "replace": ["Add the rice cakes, or the cooked rice, to the broth. Simmer rice cakes until plump, about 8 minutes. They are precooked, but will rehydrate and soak up more liquid. If you find that they have soaked up too much, simply", "Add the udon to the broth and simmer until cooked. If you find that the noodles have soaked up too much, simply"]},
+            {"step": "simmer-rice-cakes", "minutes": null},
+            {"step": "simmer-rice-cakes", "makes": "udon soup"},
+            {"step": "finish-soup", "item": "rice cake soup", "remove": true},
+            {"step": "finish-soup", "add": {"from": "udon soup"}}
+          ]
+        },
+        {
+          "says": "One reader is not a fan of the texture of rice cakes, and adds frozen wontons instead. This is one of their favorite soups. Another plans to use tofu in place of the rice cakes.",
+          "tried": [26],
+          "said": [27],
+          "change": [
+            {"step": "simmer-rice-cakes", "item": "rice cakes", "remove": true},
+            {"step": "simmer-rice-cakes", "add": {"item": "wontons", "note": "frozen, amount not given"}},
+            {"step": "simmer-rice-cakes", "replace": ["Simmer the rice cakes in the broth", "Cook the wontons in the broth"]},
+            {"step": "simmer-rice-cakes", "replace": ["Add the rice cakes, or the cooked rice, to the broth. Simmer rice cakes until plump, about 8 minutes. They are precooked, but will rehydrate and soak up more liquid. If you find that they have soaked up too much, simply", "Add the wontons to the broth and simmer until cooked. If you find that they have soaked up too much, simply"]},
+            {"step": "simmer-rice-cakes", "minutes": null},
+            {"step": "simmer-rice-cakes", "makes": "wonton soup"},
+            {"step": "finish-soup", "item": "rice cake soup", "remove": true},
+            {"step": "finish-soup", "add": {"from": "wonton soup"}}
+          ]
+        },
+        {
+          "says": "Two readers eat it with chile crisp. One puts a bit on the spoon with a bite, for a kick where they want it.",
+          "tried": [10, 15],
+          "change": [
+            {"step": "finish-soup", "add": {"item": "chile crisp", "note": "for serving"}},
+            {"step": "finish-soup", "replace": ["top with the scallion greens.", "top with the scallion greens. Serve with the chile crisp."]}
+          ]
+        },
+        {"says": "One reader experimented with chile oil, and another adds Huy Fong garlic chile paste.", "tried": [4, 26]},
+        {
+          "says": "One reader added precooked shrimp at the end.",
+          "tried": [3],
+          "change": [
+            {"step": "finish-soup", "add": {"item": "shrimp", "note": "cooked, amount not given"}},
+            {"step": "finish-soup", "replace": ["Stir in the vinegar,", "Stir in the shrimp and vinegar,"]}
+          ]
+        },
+        {
+          "says": "One reader added enoki mushrooms, along with sesame oil, and it was very tasty. Another added pan-cooked shiitakes, to make it a little meatier.",
+          "tried": [4, 10]
+        },
+        {"says": "One reader used vegetable stock and added some soy puffs. It tasted exactly like the one their mother makes.", "tried": [22]},
+        {
+          "says": "Two readers found the soup hearty, one much more so than an average vegetable soup, and the other more than they expected. The second still thought it was too low in protein to be really satisfying. For them it was much better on the second day than on the first.",
+          "tried": [5, 24]
+        },
+        {
+          "says": "One reader says that if you have no Asian grocery store, you should find all the ingredients at Trader Joe’s.",
+          "said": [2]
+        },
+        {"says": "Two readers say their children liked it. One 7-year-old said it tastes like ramen, and the other family’s children devour it and ask for more.", "tried": [1, 8]}
+      ]
+    }
+  ]
+}

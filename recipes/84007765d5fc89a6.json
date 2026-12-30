@@ -7,11 +7,6 @@
       "source": "¾ tsp urfa chilli flakes (or half that if using a different chilli)",
       "problem": "The other option's amount is given only as a fraction of the first, and an amount has to be a number.",
       "did": "Worked it out as 3/8 teaspoon and said \"half as much\" in the note."
-    },
-    {
-      "source": "This traditional Turkish breakfast is delicious even without the milk crumbs",
-      "problem": "The step can be skipped, but its ingredient lines are not marked optional, and check wants the two to agree.",
-      "did": "Said so in an aside and left the step unmarked."
     }
   ],
   "recipes": [
@@ -28,7 +23,7 @@
       "before": [
         {"title": "The right tray", "text": "The author’s husband, Karl, makes this in a high-sided baking tray that is as happy on the stove top as in the oven. If you don’t have one, wilt the leaves in a large, heavy pan, then transfer them to an ovenproof dish.", "source": ["7.2"]},
         {"title": "Make ahead", "text": "You can wilt the greens in advance, even the day before. When you want to eat, break in the eggs and bake.", "source": ["7.3"]},
-        {"title": "Choosing the chile", "text": "The kind of chile changes both the shade of red and the heat of the butter. The author uses Aleppo or Urfa at home. Aleppo pepper is burgundy with a medium-sweet heat, while Urfa is dark crimson, almost black, with a sweet, smoky taste. Kirmizi biber, a sweet-hot dried red chile, is especially popular in Turkey. See what you can find; Middle Eastern food stores and online are especially good places to look. Experiment, and use more or less chile to suit your taste.", "source": ["5.2", "5.3", "5.4", "5.5"]}
+        {"title": "Choosing the chile", "text": "The kind of chile changes both the shade of red and the heat of the butter. The author tends to use Aleppo or Urfa at home. Aleppo pepper is burgundy with a medium-sweet heat, while Urfa is dark crimson, almost black, with a sweet, smoky taste. Kirmizi biber, a sweet-hot dried red chile, is especially popular in Turkey. See what you can find; Middle Eastern food stores and online are especially good places to look. Experiment, and use more or less chile to suit your taste.", "source": ["5.2", "5.3", "5.4", "5.5"]}
       ],
       "steps": [
         {
@@ -227,7 +222,8 @@
       ],
       "notes": [
         {"title": "The idea", "text": "This uses oil to carry the chile, rather than butter, though the effect is much the same.", "source": ["26.1"]},
-        {"title": "To serve with it", "text": "Serve it just as it is or as part of a meze spread. Either way, you’ll need good bread on the side.", "source": ["26.2"]}
+        {"title": "To serve with it", "text": "Serve it just as it is or as part of a meze spread. Either way, you’ll need good bread on the side.", "source": ["26.2"]},
+        {"title": "Choosing the chile", "text": "Aleppo pepper is burgundy in color and has a medium-sweet heat. Use more or less chile to suit your taste.", "source": ["5.4", "5.5"]}
       ]
     },
     {
@@ -235,7 +231,7 @@
       "yield": "Serves 4",
       "equipment": [
         {"item": "small saucepan", "qty": "2"},
-        {"item": "baking tray lined with paper towels"},
+        {"item": "baking tray lined with paper towels", "note": "for the milk crumbs"},
         {"item": "large frying pan"},
         {"item": "slotted spoon"}
       ],
@@ -247,12 +243,13 @@
           "id": "make-milk-crumbs",
           "part": "Milk crumbs",
           "title": "Make the milk crumbs",
+          "optional": true,
           "instruction": "Combine the butter, milk powder and salt in a small saucepan. Cook over low heat, stirring constantly so it doesn’t catch, until golden, about 10 minutes. Spread the mixture out on a baking tray lined with paper towels and leave to cool. It will set and harden.",
           "minutes": {"active": 10, "wait": "until ready"},
           "ingredients": [
-            {"qty": "50 g", "item": "unsalted butter"},
-            {"qty": "25 g", "item": "milk powder"},
-            {"qty": "1/8 teaspoon", "item": "flaky sea salt"}
+            {"qty": "50 g", "item": "unsalted butter", "optional": true},
+            {"qty": "25 g", "item": "milk powder", "optional": true},
+            {"qty": "1/8 teaspoon", "item": "flaky sea salt", "optional": true}
           ],
           "asides": [{"kind": "know", "text": "Cilbir is delicious even without the milk crumbs, but the author has loved them since coming across them at Tulum in Melbourne."}],
           "makes": "milk crumbs",
@@ -262,7 +259,7 @@
           "id": "make-butter",
           "part": "Chile butter",
           "title": "Make the chile butter",
-          "instruction": "Wipe the saucepan clean, then melt the butter in it over medium heat until it starts to foam and turn golden brown, 1 to 2 minutes. Whisk in the Aleppo pepper or other chile flakes, then take off the heat.",
+          "instruction": "Wipe the saucepan clean if you made the milk crumbs in it, then melt the butter in it over medium heat until it starts to foam and turn golden brown, 1 to 2 minutes. Whisk in the Aleppo pepper or other chile flakes, then take off the heat.",
           "minutes": {"active": 1},
           "ingredients": [
             {"qty": "60 g", "item": "unsalted butter"},
@@ -318,13 +315,13 @@
           "id": "serve-cilbir",
           "part": "To serve",
           "title": "Assemble and serve just warm",
-          "instruction": "Divide the warm yogurt between {4} bowls and top each portion with two poached eggs. Spoon over the chile butter and dill, sprinkle the milk crumbs on top and serve with the bread for mopping up. Eat it just warm, not piping hot.",
+          "instruction": "Divide the warm yogurt between {4} bowls and top each portion with two poached eggs. Spoon over the chile butter and dill, sprinkle the milk crumbs on top, if you made them, and serve with the bread for mopping up. Eat it just warm, not piping hot.",
           "ingredients": [
             {"from": "warm garlic yogurt"},
             {"from": "poached eggs"},
             {"from": "chile butter"},
             {"qty": "2 teaspoons", "item": "fresh dill", "note": "roughly chopped"},
-            {"from": "milk crumbs"},
+            {"from": "milk crumbs", "optional": true},
             {"item": "bread", "note": "soft Turkish bread, or other good-quality white bread, for serving"}
           ],
           "source": ["41.2", "41.3", "48.1", "49.1", "60.1", "60.2"]

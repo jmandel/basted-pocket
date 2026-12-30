@@ -1,0 +1,370 @@
+{
+  "id": "0bf2cb9df66cbde5",
+  "sourceHash": "40a3ac0312c2",
+  "corrections": [
+    "The page gives a total of 1 hour 30 minutes, but after baking the cake cools for 4 hours and then chills for at least 2 more."
+  ],
+  "recipes": [
+    {
+      "name": "Japanese Cheesecake",
+      "yield": "Serves 8",
+      "totalMinutes": 90,
+      "equipment": [
+        {"item": "8-by-3-inch round cake pan or springform pan", "qty": "1", "grows": true},
+        {"item": "parchment paper"},
+        {"item": "foil", "note": "only for a springform pan"},
+        {"item": "roasting pan", "qty": "1", "note": "or another pan at least as deep as the cake pan"},
+        {"item": "electric mixer with a whisk attachment"},
+        {"item": "double boiler", "note": "or a large metal bowl set over a pot"},
+        {"item": "wire rack"}
+      ],
+      "before": [
+        {
+          "title": "Make ahead",
+          "text": "This cheesecake is best made the day before you plan to serve it. After baking, it cools for 2 hours in the oven and 2 hours on a rack, then chills for at least 2 hours.",
+          "source": ["intro.3", "7.2", "8.2", "10.1"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "title": "Heat the oven and line the pan",
+          "instruction": "Place a rack in the center of the oven and heat the oven to 400°F. Line the bottom of an 8-by-3-inch round cake pan with parchment paper. Butter only the bottom of the pan, not the sides, so that the cheesecake can rise.",
+          "ingredients": [{"item": "unsalted butter", "note": "more, for greasing"}],
+          "asides": [
+            {"kind": "or", "text": "You can use a springform pan instead. Wrap its bottom and sides with a double layer of foil, so that the seams are covered."}
+          ],
+          "makes": "lined pan",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "separate-eggs",
+          "title": "Separate the eggs",
+          "instruction": "Separate the eggs. Put the whites in the bowl of an electric mixer fitted with the whisk attachment, and the yolks in a small bowl.",
+          "ingredients": [{"qty": "5 large", "item": "eggs", "note": "at room temperature"}],
+          "makes": ["egg whites", "egg yolks"],
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "make-base",
+          "title": "Melt the cream cheese and make the yolk mixture",
+          "instruction": "Put the cream cheese in a large metal bowl or the insert of a double boiler, and place it over a pot filled with 1 inch of simmering water. Stir until the cream cheese is melted and smooth. Whisk in the crème fraîche and butter until well combined and smooth. Remove from the heat and whisk in the lemon zest, vanilla and salt. Whisk in the egg yolks and {3 tablespoons} of the sugar. Sprinkle the cake flour evenly over the top, then whisk it in.",
+          "ingredients": [
+            {"qty": "1 cup", "also": "225 g", "item": "cream cheese"},
+            {"qty": "1/2 cup", "also": "120 g", "item": "crème fraîche"},
+            {"qty": "3 tablespoons", "also": "45 g", "item": "unsalted butter", "note": "at room temperature"},
+            {"qty": "1 teaspoon", "item": "lemon zest", "note": "grated"},
+            {"qty": "1 teaspoon", "item": "vanilla extract"},
+            {"qty": "1/4 teaspoon", "item": "kosher salt"},
+            {"from": "egg yolks"},
+            {"qty": "3 tablespoons", "also": "40 g", "item": "superfine sugar"},
+            {"qty": "1/2 cup", "also": "65 g", "item": "cake flour"}
+          ],
+          "makes": "yolk mixture",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6"]
+        },
+        {
+          "id": "beat-whites",
+          "title": "Beat the egg whites to soft peaks",
+          "instruction": "Beat the egg whites on medium speed until you start to see the wires of the whisk leave a trail in them. Still beating, slowly add the rest of the sugar, {=1 tablespoon} at a time. Keep beating until the whites are fluffy and hold a soft peak when you lift the beaters.",
+          "ingredients": [
+            {"from": "egg whites"},
+            {"qty": "6 tablespoons", "item": "superfine sugar"}
+          ],
+          "makes": "beaten whites",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "fold-batter",
+          "title": "Fold in the whites and fill the pan",
+          "instruction": "Gently fold about one-quarter of the whites into the yolk mixture to lighten it. Then gently fold in the remaining whites, taking care not to deflate the batter. Pour the batter into the lined pan.",
+          "ingredients": [{"from": "beaten whites"}, {"from": "yolk mixture"}, {"from": "lined pan"}],
+          "makes": "filled cake pan",
+          "source": ["4.4", "4.5", "4.6"]
+        },
+        {
+          "id": "bake-cake",
+          "title": "Bake the cheesecake in a water bath",
+          "instruction": "Place the cake pan in a roasting pan or another pan that is at least as deep as the cake pan, and transfer it to the oven. Fill the larger pan with enough hot tap water to come one-quarter of the way up the sides of the cake pan, and no more, because the cake is really light and may float. Bake until the top is golden and doesn’t give when you press it gently in the middle, 35 to 40 minutes.",
+          "minutes": {"wait": 35},
+          "ingredients": [{"from": "filled cake pan"}, {"item": "water", "note": "hot, from the tap, for the water bath"}],
+          "makes": "baked cheesecake",
+          "source": ["5.1", "5.2", "5.3", "6.1"]
+        },
+        {
+          "id": "cool-in-oven",
+          "title": "Cool in the oven for 2 hours",
+          "instruction": "Turn off the oven and crack the door open so that the oven cools off. Leave the cheesecake inside for 2 hours. Cooling slowly keeps the top from cracking.",
+          "minutes": {"wait": 120},
+          "ingredients": [{"from": "baked cheesecake"}],
+          "source": ["7.1", "7.2"]
+        },
+        {
+          "id": "cool-on-rack",
+          "title": "Cool on a rack for 2 hours",
+          "instruction": "Lift the cheesecake pan out of the water and place it on a wire rack. Let it cool for another 2 hours. The cheesecake will deflate slightly.",
+          "minutes": {"wait": 120},
+          "makes": "cooled cheesecake",
+          "source": ["8.1", "8.2", "8.3"]
+        },
+        {
+          "id": "unmold-cake",
+          "title": "Take the cheesecake out of the pan",
+          "instruction": "Run a knife around the edges of the cheesecake to loosen it from the sides of the pan. If you used a regular cake pan, invert the cake onto a plate, lift off the pan and peel off the parchment. Then invert the cake right side up onto a serving plate. If you used a springform pan, remove its sides.",
+          "ingredients": [{"from": "cooled cheesecake"}],
+          "makes": "unmolded cheesecake",
+          "source": ["9.1", "9.2", "9.3"]
+        },
+        {
+          "id": "chill-serve",
+          "title": "Chill for at least 2 hours and serve",
+          "instruction": "Chill the cake for at least 2 hours. Just before serving, sift the confectioners’ sugar over the top.",
+          "minutes": {"wait": 120, "atLeast": true},
+          "ingredients": [
+            {"from": "unmolded cheesecake"},
+            {"qty": "1 tablespoon", "item": "confectioners’ sugar", "note": "for garnish"}
+          ],
+          "source": ["10.1", "10.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Japanese cheesecakes are sometimes called soufflé or cotton cheesecakes. They have a melt-in-the-mouth texture, like a classic cheesecake crossed with an ethereal sponge cake. This one, adapted from Joanne Chang of Boston’s Flour Bakery, also has a bright lemon tang and the richness of crème fraîche.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Serving",
+          "text": "Serve it plain and minimalist, with a sprinkle of confectioners’ sugar on top, or with fresh berries for more color and juiciness.",
+          "source": ["intro.4"]
+        },
+        {
+          "title": "Storing",
+          "text": "The cake keeps, well wrapped, for up to 4 days in the refrigerator.",
+          "source": ["10.2", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers doubled the vanilla and used the zest and juice of a whole lemon. One had found the cake bland as written, and calls this version perfect. Another found it excellent, one says it is worth the effort and did not need any extra flour, and one found it delicious but perhaps a touch too much.",
+          "tried": [1, 3, 16, 29],
+          "change": [
+            {"step": "make-base", "item": "vanilla extract", "set": {"qty": "2 teaspoons"}},
+            {"step": "make-base", "item": "lemon zest", "remove": true},
+            {"step": "make-base", "add": {"qty": "1", "item": "lemon", "note": "zest grated, then juiced"}},
+            {"step": "make-base", "replace": ["whisk in the lemon zest, vanilla and salt", "whisk in the lemon zest and juice, vanilla and salt"]}
+          ]
+        },
+        {
+          "says": "One reader doubled the vanilla and added the juice of one lemon on their second try, and the flavor was significantly better. Another increased the lemon juice and vanilla, without saying by how much, and the cake was a big hit.",
+          "tried": [20, 26],
+          "change": [
+            {"step": "make-base", "item": "vanilla extract", "set": {"qty": "2 teaspoons"}},
+            {"step": "make-base", "add": {"item": "lemon juice", "note": "from 1 lemon"}},
+            {"step": "make-base", "replace": ["whisk in the lemon zest, vanilla and salt", "whisk in the lemon zest and juice, vanilla and salt"]}
+          ]
+        },
+        {
+          "says": "One reader says to add the zest of a whole lemon.",
+          "said": [27],
+          "change": [{"step": "make-base", "item": "lemon zest", "set": {"qty": null, "note": "grated from 1 whole lemon"}}]
+        },
+        {
+          "says": "Two readers who followed the recipe exactly found the cake bland, and served it with lemon curd for more flavor. One of them, a lover of cheesecakes, also calls it dull and will not make it again. The other made it again with more lemon and vanilla.",
+          "tried": [15, 16]
+        },
+        {
+          "says": "400°F was too hot for several readers. For one, whose oven runs a little cool, the cake burned at 30 minutes. One got a cake like the one in the picture, but darker than they would have liked, and it fell more than expected; they suspect they should have used 350°F at the most. One baked at 25 degrees lower, and the cake was golden brown at 35 minutes. One did better at 380°F than at 320°F, and says the full 40 minutes at 400°F would have burnt the cake in their oven. One started at 400°F and turned it down to 350°F.",
+          "tried": [3, 11, 12, 20, 26]
+        },
+        {
+          "says": "One reader lowered the oven by 25 degrees. After 35 minutes the cake was golden brown on top, where the one in the photo looks borderline burnt to them.",
+          "tried": [3],
+          "change": [{"step": "prepare-pan", "replace": ["heat the oven to 400°F", "heat the oven to 375°F"]}]
+        },
+        {
+          "says": "One reader baked at 400°F for about 20 minutes, then turned the oven down to 350°F for the final 15 minutes, until the cake didn’t jiggle so much.",
+          "tried": [26],
+          "change": [
+            {
+              "step": "bake-cake",
+              "replace": [
+                "Bake until the top is golden and doesn’t give when you press it gently in the middle, 35 to 40 minutes.",
+                "Bake for about 20 minutes, then turn the oven down to 350°F. Bake until the top is golden, doesn’t jiggle so much and doesn’t give when you press it gently in the middle, about 15 minutes more."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader’s cake was just slightly dry. Next time they would check it 3 to 5 minutes before the minimum time.",
+          "tried": [1],
+          "change": [{"step": "bake-cake", "replace": ["35 to 40 minutes.", "35 to 40 minutes. Start checking 3 to 5 minutes before the 35 minutes are up."]}]
+        },
+        {
+          "says": "In a gas oven, one reader could only get the golden top in the photo by turning on the broiler for 3 minutes at the end. Watch it carefully, they say, because the time between golden and burnt is tiny.",
+          "tried": [10],
+          "change": [
+            {
+              "step": "bake-cake",
+              "replace": ["35 to 40 minutes.", "35 to 40 minutes. At the end, turn on the broiler for 3 minutes to brown the top. Watch it carefully, because it goes from golden to burnt very quickly."], "minutes": {"active": 3, "wait": 35}
+            }
+          ]
+        },
+        {
+          "says": "One reader thinks that whites they had not folded in made their cake crack. Next time they would be a little more aggressive when folding.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader recommends stopping the mixer before the whites get too stiff and meringue-like. In videos of Japanese chefs making this cake, the whites were softer and easier to fold in, which also helps prevent overmixing. Another slightly overbeat the whites, and managed to fold them in, but it was a bit of work.",
+          "tried": [29],
+          "said": [7]
+        },
+        {
+          "says": "One reader’s second cake was much better than the first, though it never rose like the one in the picture. Beating the whites longer seemed to help the rise.",
+          "tried": [20]
+        },
+        {
+          "says": "A good meringue is critical if the cheesecake is not to deflate, one reader says. Wait for the white peaks to form.",
+          "said": [30]
+        },
+        {"says": "One reader got some yolk in the whites. They did not whip up, and the cake did not rise. Fresh strawberries on top saved it.", "tried": [8]},
+        {
+          "says": "One reader learned, on their third cake, to let the warm cream cheese and crème fraîche mixture cool a bit and then add it slowly to the yolks.",
+          "tried": [22],
+          "change": [
+            {
+              "step": "make-base",
+              "replace": ["Whisk in the egg yolks and {3 tablespoons} of the sugar.", "Let the mixture cool a bit, then add it slowly to the egg yolks, whisking. Whisk in {3 tablespoons} of the sugar."]
+            }
+          ]
+        },
+        {"says": "Make sure the cheese mixture is not too warm when the yolks go in, one reader warns inexperienced bakers, or the eggs may scramble.", "said": [23]},
+        {
+          "says": "Do not forget to whisk the flour into the yolks. One reader did, and says that adding it at the end either knocks the air out of the cake or leaves large chunks of flour in it.",
+          "tried": [27]
+        },
+        {
+          "says": "One reader left out the flour by mistake. The cake didn’t rise, but it was creamy, light and fantastic, like a New York cheesecake but less heavy. Made again with flour, it was taller and more impressive, but ate more like cake than cheesecake. They liked both, and suggest the flourless one to people who avoid gluten.",
+          "tried": [5],
+          "change": [
+            {"step": "make-base", "item": "cake flour", "remove": true},
+            {"step": "make-base", "replace": [" Sprinkle the cake flour evenly over the top, then whisk it in.", ""]}
+          ]
+        },
+        {
+          "says": "One reader replaced the flour with cornstarch in one of two cakes, to make it gluten-free. Both turned out great, and they think they liked the cornstarch one even better, because it was softer and more like custard.",
+          "tried": [26],
+          "change": [
+            {"step": "make-base", "item": "cake flour", "set": {"item": "cornstarch"}},
+            {"step": "make-base", "replace": ["Sprinkle the cake flour", "Sprinkle the cornstarch"]}
+          ]
+        },
+        {
+          "says": "One reader used regular all-purpose flour in one of two cakes, and it turned out great.",
+          "tried": [26],
+          "change": [
+            {"step": "make-base", "item": "cake flour", "set": {"item": "all-purpose flour"}},
+            {"step": "make-base", "replace": ["Sprinkle the cake flour", "Sprinkle the flour"]}
+          ]
+        },
+        {
+          "says": "In place of cake flour, one reader used a mix of 85 percent all-purpose flour and 15 percent cornstarch, and the cake was delicious. Another gives the same mix, sifted together: 85 grams of flour and 15 grams of cornstarch make 100 grams of cake flour.",
+          "tried": [29],
+          "said": [18],
+          "change": [
+            {"step": "make-base", "item": "cake flour", "remove": true},
+            {"step": "make-base", "add": {"qty": "55 g", "item": "all-purpose flour"}},
+            {"step": "make-base", "add": {"qty": "10 g", "item": "cornstarch"}},
+            {"step": "make-base", "replace": ["Sprinkle the cake flour evenly over the top", "Sift together the all-purpose flour and cornstarch, sprinkle them evenly over the top"]}
+          ]
+        },
+        {
+          "says": "One reader made superfine sugar by grinding regular sugar in a coffee grinder.",
+          "tried": [29],
+          "change": [
+            {"step": "make-base", "item": "superfine sugar", "set": {"item": "sugar", "note": "ground in a coffee grinder to make it superfine"}},
+            {"step": "beat-whites", "item": "superfine sugar", "set": {"item": "sugar", "note": "ground in a coffee grinder to make it superfine"}}
+          ]
+        },
+        {
+          "says": "One reader used half nonfat Greek yogurt and half heavy whipping cream in place of the crème fraîche, and found the cake delicious.",
+          "tried": [29],
+          "change": [
+            {"step": "make-base", "item": "crème fraîche", "remove": true},
+            {"step": "make-base", "add": {"qty": "1/4 cup", "item": "Greek yogurt", "note": "nonfat"}},
+            {"step": "make-base", "add": {"qty": "1/4 cup", "item": "heavy cream"}},
+            {"step": "make-base", "replace": ["Whisk in the crème fraîche and butter", "Whisk in the yogurt, cream and butter"]}
+          ]
+        },
+        {
+          "says": "One reader used orange zest instead of lemon, for a creamsicle cheesecake.",
+          "tried": [22],
+          "change": [
+            {"step": "make-base", "item": "lemon zest", "set": {"item": "orange zest"}},
+            {"step": "make-base", "replace": ["the lemon zest", "the orange zest"]}
+          ]
+        },
+        {"says": "One reader flavored the cake with Meyer lemon zest and rose water, and found it light and tasty.", "tried": [14]},
+        {"says": "The recipe worked at 6,200 feet, where baking is complicated, for one reader. They also say it is the first cake from a US cookbook where they did not have to cut the sugar.", "tried": [14]},
+        {
+          "says": "One reader had no 8-inch pan, so they used a 9-inch one and increased the ingredients by a quarter. That left them short of cream cheese, and they made up the difference with more crème fraîche.",
+          "tried": [14]
+        },
+        {"says": "One reader used a 7-inch springform pan, which did not quite hold all the batter. The cake turned out great.", "tried": [13]},
+        {"says": "One reader had no cake pan of the right size and used an oven-safe saucepan, which worked great.", "tried": [4]},
+        {"says": "By their third cake, one reader had decided that the 8-by-3-inch pan is critical for the rise.", "tried": [22]},
+        {
+          "says": "Not everyone has an 8-inch pan that is 3 inches deep, one reader notes. If you use a springform pan in the water bath, they say to cover the bottom tightly with foil. Another used one wrapped in foil, and found the cake delicious.",
+          "tried": [29],
+          "said": [23]
+        },
+        {
+          "says": "If water has leaked into your springform pan, one reader suggests wrapping it in a plastic roasting bag instead of foil.",
+          "said": [2],
+          "change": [{"step": "prepare-pan", "replace": ["Wrap its bottom and sides with a double layer of foil, so that the seams are covered.", "Wrap it in a plastic roasting bag, so that the seams are covered."]}]
+        },
+        {
+          "says": "Asked whether to butter the parchment, one reader explained that they butter the bottom of the pan, lay in a round of parchment that fits only the bottom, and butter the top of that. Another also buttered both the pan and the parchment.",
+          "tried": [25, 29],
+          "change": [
+            {
+              "step": "prepare-pan",
+              "replace": [
+                "Line the bottom of an 8-by-3-inch round cake pan with parchment paper. Butter only the bottom of the pan, not the sides, so that the cheesecake can rise.",
+                "Butter the bottom of an 8-by-3-inch round cake pan, lay in a round of parchment paper that fits only the bottom, and butter the top of the parchment. Do not butter the sides, so that the cheesecake can rise."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "The parchment does not go up the sides, readers explained when someone asked. One says the butter on the bottom is there to hold it in place, so any neutral-tasting fat will do, and with no fat on the sides the cake can rise like a soufflé. Another says butter on the sides gives off steam, which makes the sides doughy and the cake stick.",
+          "said": [17, 25]
+        },
+        {"says": "One reader looked up Joanne Chang’s original recipe. It says to butter only the bottom of the pan, or else to cover the bottom with parchment. They do not think that buttering the parchment would hurt.", "said": [21]},
+        {
+          "says": "One reader always lines the entire pan with baking paper, because no cake they have made in a pan that was only buttered has come out unscathed.",
+          "tried": [9],
+          "change": [
+            {
+              "step": "prepare-pan",
+              "replace": [
+                "Line the bottom of an 8-by-3-inch round cake pan with parchment paper. Butter only the bottom of the pan, not the sides, so that the cheesecake can rise.",
+                "Butter only the bottom of an 8-by-3-inch round cake pan, not the sides, so that the cheesecake can rise. Line the entire pan with parchment paper."
+              ]
+            }
+          ]
+        },
+        {"says": "Read the whole recipe before you start, one reader says, because the cooling times are very long.", "said": [9]},
+        {"says": "One reader’s cake cracked around the outside edge, though not on top. The crack disappeared once the cake cooled.", "tried": [12]},
+        {"says": "One reader’s cake had a crack on top, so they turned it upside down and decorated it with almond slivers and confectioners’ sugar.", "tried": [14]},
+        {"says": "The cake can be served chilled or at room temperature, one reader says, answering a question.", "said": [28]},
+        {
+          "says": "Readers served it with berry sauce and a drizzle of the leftover crème fraîche, with raspberry sauce, with raspberry whipped cream, and with fresh strawberries. One thinks it is best with confectioners’ sugar and strawberries.",
+          "tried": [3, 26, 16, 8, 27]
+        },
+        {"says": "One reader found the cake still excellent two days later.", "tried": [3]}
+      ]
+    }
+  ],
+  "readersSkipped": [6, 19, 24]
+}

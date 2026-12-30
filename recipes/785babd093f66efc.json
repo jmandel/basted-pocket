@@ -1,0 +1,306 @@
+{
+  "id": "785babd093f66efc",
+  "sourceHash": "25b1fccd222b",
+  "corrections": ["The ingredient list points to a note about the pork that was not saved. The original page has it."],
+  "misfits": [
+    {
+      "source": "Taste and add up to 1 1/2 teaspoons of fish sauce or 1 1/2 teaspoons sugar, or both, as needed",
+      "problem": "An amount that is a ceiling, \"up to 1 1/2 teaspoons\", cannot be said in \"qty\".",
+      "did": "Gave the ceiling as the \"qty\", with the note \"at most, only if needed\"."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Pressure Cooker Vietnamese Caramel Pork and Eggs",
+      "yield": "Serves 4",
+      "totalMinutes": 75,
+      "equipment": [
+        {"item": "6-quart multicooker", "qty": "1"},
+        {"item": "small saucepan", "qty": "1"},
+        {"item": "mesh strainer"},
+        {"item": "paper towels"}
+      ],
+      "steps": [
+        {
+          "id": "make-caramel",
+          "part": "Caramel sauce",
+          "title": "Make the caramel sauce",
+          "instruction": "In a small saucepan, stir together the sugar, vinegar and {1 tablespoon} of water over medium heat until the sugar nearly dissolves, 60 to 90 seconds. Cook without stirring until champagne yellow, about 3 minutes. Continue cooking for another 1 to 2 minutes, frequently picking up the pan and swirling it to control the caramelization. When the mixture is a dark tea color, turn off the heat and keep the pan on the burner. Expect faint smoking. Let the caramelization continue until the mixture is burgundy in color, 1 to 2 minutes. Slide the pan to a cool burner and add another {3 tablespoons} of water, stirring to dissolve the sugar. If needed, warm the sauce over medium heat to loosen it.",
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "granulated sugar"},
+            {"or": [{"qty": "1/8 teaspoon", "item": "unseasoned rice vinegar"}, {"qty": "1/8 teaspoon", "item": "distilled white vinegar"}]},
+            {"qty": "1 tablespoon", "item": "water", "note": "to start the caramel"},
+            {"qty": "3 tablespoons", "item": "water", "note": "to finish it"}
+          ],
+          "makes": "caramel sauce",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5", "1.6"]
+        },
+        {
+          "id": "brown-pork",
+          "part": "Pork and eggs",
+          "title": "Cut and brown the pork",
+          "instruction": "Cut the pork into chunks about 1 inch thick and 2 to 3 inches long, making sure each piece has both lean meat and fat. Warm the oil in a 6-quart multicooker on the highest heat setting, such as “Saute.” Working in 2 or 3 batches, cook the pork on all sides until lightly browned, about 2 minutes per side. Hold the seared meat on a plate while you brown the rest.",
+          "minutes": {"active": 2, "per": "side"},
+          "ingredients": [
+            {"or": [
+              {"qty": "1 1/2 pounds", "item": "pork shoulder", "note": "boneless"},
+              {"qty": "1 1/2 pounds", "item": "pork belly", "note": "boneless"},
+              {"qty": "1 1/2 pounds", "item": "pork leg", "note": "boneless"}
+            ]},
+            {"qty": "2 tablespoons", "item": "canola oil", "note": "or other neutral oil"}
+          ],
+          "asides": [{"kind": "know", "text": "The page has a note about the pork, but it was not saved."}],
+          "makes": "browned pork",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "pressure-cook",
+          "part": "Pork and eggs",
+          "title": "Pressure-cook the pork for 12 minutes",
+          "instruction": "Return all the pork and any accumulated juices to the pot. Add the caramel sauce, fish sauce, onion, garlic, peppercorns and coconut water. Lock the lid, then set the cooker to high pressure for 12 minutes.",
+          "minutes": {"wait": 12},
+          "ingredients": [
+            {"from": "browned pork"},
+            {"from": "caramel sauce"},
+            {"qty": "2 1/2 tablespoons", "item": "fish sauce"},
+            {"qty": "1/2 medium", "item": "yellow onion", "note": "thinly sliced"},
+            {"qty": "5 cloves", "item": "garlic", "note": "smashed"},
+            {"qty": "1 1/2 teaspoons", "item": "black peppercorns"},
+            {"qty": "2 cups", "item": "unsweetened coconut water", "note": "strained if pulpy"}
+          ],
+          "makes": "pork in cooking liquid",
+          "source": ["2.4", "2.5"]
+        },
+        {
+          "id": "strain-liquid",
+          "part": "Pork and eggs",
+          "title": "Let the pressure drop for 10 minutes, then strain the liquid",
+          "instruction": "Let the cooker depressurize naturally for 10 minutes before you release the pressure. Lift out the pork with tongs and hold it in a bowl, loosely covered so that it does not dry out. If peppercorns cling to the pork, leave them for zing, or knock them off and discard them. To filter the cooking liquid quickly and remove its fat, set a mesh strainer over a large heatproof bowl, line it with a double layer of paper towels, and pour the liquid through. When most of the liquid has passed through and a layer of fat remains above the solids, set the strainer aside. Save the fat for cooking, if you like.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"from": "pork in cooking liquid"}],
+          "makes": ["cooked pork", "strained cooking liquid"],
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6"]
+        },
+        {
+          "id": "reduce-sauce",
+          "part": "Pork and eggs",
+          "title": "Boil down the sauce for 15 to 18 minutes",
+          "instruction": "Return the liquid to the pot and bring it to a boil on the highest heat setting (Saute). Cook until it has reduced to {1 cup}, 15 to 18 minutes.",
+          "minutes": {"active": 15},
+          "ingredients": [{"from": "strained cooking liquid"}],
+          "makes": "dark sauce",
+          "source": ["4.1"]
+        },
+        {
+          "id": "coat-pork",
+          "part": "Pork and eggs",
+          "title": "Coat the pork and eggs in the sauce",
+          "instruction": "Lower the heat to maintain a simmer, then add the pork and eggs. Cook, gently stirring now and then, until they are heated through and coated with the dark sauce, 3 to 5 minutes. Turn off the heat and let rest for 5 minutes, uncovered, to concentrate the flavors. Taste, and add fish sauce or sugar, or both, as needed for a pleasant savory-sweet finish.",
+          "minutes": {"active": 3, "wait": 5},
+          "ingredients": [
+            {"from": "dark sauce"},
+            {"from": "cooked pork"},
+            {"qty": "4 large", "item": "eggs", "note": "hard-boiled, peeled"},
+            {"qty": "1 1/2 teaspoons", "item": "fish sauce", "note": "at most, only if needed"},
+            {"qty": "1 1/2 teaspoons", "item": "granulated sugar", "note": "at most, only if needed"}
+          ],
+          "makes": "caramel pork and eggs",
+          "source": ["4.2", "4.3", "4.4", "4.5"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve, with chiles if you like",
+          "instruction": "Transfer the pork and eggs to a shallow bowl for serving, and invite diners to halve the eggs themselves. If you’d like spicy heat, make a dipping sauce: gently smash the chiles in individual dishes with some sauce from the pot. Use it to dip the pork and egg, or to drizzle into the bowls.",
+          "ingredients": [
+            {"from": "caramel pork and eggs"},
+            {"or": [
+              {"qty": "2", "item": "fresh Thai chiles", "note": "thinly sliced"},
+              {"qty": "1", "item": "serrano chile", "note": "thinly sliced"}
+            ], "optional": true}
+          ],
+          "source": ["4.6", "4.7", "4.8"]
+        }
+      ],
+      "notes": [
+        {"title": "What to serve with it", "text": "Serve it with crunchy pickled bean sprout salad, stir-fried greens and steamed rice.", "source": ["intro.4"]},
+        {
+          "title": "About the dish",
+          "text": "This rich combination of pork and eggs in bittersweet caramel sauce and coconut water is called thit heo kho trung in Vietnamese. It is a must-have on many southern Vietnamese Tet menus, though people enjoy it as cozy year-round fare, too. It is typically made on the stovetop, well in advance of Lunar New Year, so that you’re free to relax when the holiday comes around. This pressure cooker version makes the braise in a flash if you didn’t plan ahead.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Plan on more time than the recipe says. It took one reader a good hour and a half, so they would not call it a regular weeknight recipe, and another almost two hours. One says that it takes time and focus, so don’t start it with friends due in half an hour. Another found the estimated time a bit low.",
+          "tried": [6, 7, 8, 22],
+          "change": [{"recipe": {"totalMinutes": 90}}]
+        },
+        {
+          "says": "The caramel took longer than the recipe says for two readers. For one, who made it in a skillet, the steps took more like 10 to 15 minutes longer.",
+          "tried": [11, 15]
+        },
+        {
+          "says": "One reader’s first caramel ended up burnt and bitter, and they had to make a second batch. The color depends on how deep the caramel is and is not an absolute guide, so they recommend tasting it to make sure it’s not burnt.",
+          "tried": [22]
+        },
+        {
+          "says": "One reader worried that the sauce would be too bitter, but with the pork and rice it was perfect. The pork did not come out too dry, either.",
+          "tried": [14]
+        },
+        {
+          "says": "The second time, one reader “cheated” with bottled kecap manis or coconut caramel sauce in place of the caramel. It cut the cooking time down a ton.",
+          "tried": [15],
+          "change": [
+            {"step": "make-caramel", "removeStep": true},
+            {"step": "pressure-cook", "item": "caramel sauce", "remove": true},
+            {"step": "pressure-cook", "add": {"or": [{"item": "kecap manis", "note": "amount not given"}, {"item": "coconut caramel sauce", "note": "bottled, amount not given"}]}},
+            {"step": "pressure-cook", "replace": ["Add the caramel sauce, fish sauce,", "Add the kecap manis or coconut caramel sauce, fish sauce,"]},
+            {"recipe": {"equipment": [{"item": "6-quart multicooker", "qty": "1"}, {"item": "mesh strainer"}, {"item": "paper towels"}]}}
+          ]
+        },
+        {
+          "says": "Boiling down the liquid took one reader a lot longer than 18 minutes to get near a cup. They had used a bit of extra pork. Another did not reduce theirs enough, but it was still good.",
+          "tried": [22, 10]
+        },
+        {
+          "says": "The yolks are not meant to be runny or jammy, say several readers who know the dish. The point is for the eggs to cook in the sauce and soak up its flavor, so they go in early, one says, and the whites should be brown when you are done, says another. Normally you break up the dry yolk and mix it with the rice and what is left of the sauce, a third says, and it is super tasty.",
+          "said": [2, 20, 21]
+        },
+        {
+          "says": "Next time, one reader will add the eggs while the sauce is reducing.",
+          "said": [11],
+          "change": [
+            {"step": "reduce-sauce", "add": {"qty": "4 large", "item": "eggs", "note": "hard-boiled, peeled"}},
+            {"step": "reduce-sauce", "replace": ["Return the liquid to the pot and bring", "Return the liquid to the pot, add the eggs and bring"]},
+            {"step": "reduce-sauce", "makes": "dark sauce with eggs"},
+            {"step": "coat-pork", "item": "eggs", "remove": true},
+            {"step": "coat-pork", "item": "dark sauce", "remove": true},
+            {"step": "coat-pork", "add": {"from": "dark sauce with eggs"}},
+            {"step": "coat-pork", "replace": ["then add the pork and eggs. Cook", "then add the pork. Cook"]},
+            {"step": "coat-pork", "replace": ["until they are heated through", "until the pork and eggs are heated through"]}
+          ]
+        },
+        {
+          "says": "If you want creamy, buttery yolks, one reader says, do not add the eggs to the pan, because that will overcook them. Boil them for 6 minutes, cool them under cold water, peel them, and set them aside until you serve.",
+          "said": [17],
+          "change": [
+            {"step": "coat-pork", "item": "eggs", "remove": true},
+            {"step": "coat-pork", "replace": ["Coat the pork and eggs in the sauce", "Coat the pork in the sauce"]},
+            {"step": "coat-pork", "replace": ["then add the pork and eggs. Cook, gently stirring now and then, until they are heated through and coated", "then add the pork. Cook, gently stirring now and then, until it is heated through and coated"]},
+            {"step": "coat-pork", "makes": "caramel pork"},
+            {"step": "serve", "item": "caramel pork and eggs", "remove": true},
+            {"step": "serve", "add": {"from": "caramel pork"}},
+            {"step": "serve", "add": {"qty": "4 large", "item": "eggs", "note": "boiled for 6 minutes, cooled under cold water and peeled"}},
+            {"step": "serve", "replace": ["Transfer the pork and eggs to a shallow bowl for serving,", "Transfer the pork to a shallow bowl for serving, add the eggs,"]}
+          ]
+        },
+        {
+          "says": "One reader boiled the eggs for 7 minutes and added them to the sauce only for the final 5 minutes, to keep them creamy. They used plenty of sauce when eating them.",
+          "tried": [14],
+          "change": [{"step": "coat-pork", "item": "eggs", "set": {"note": "boiled for 7 minutes, peeled"}}]
+        },
+        {
+          "says": "One reader cooked the eggs to a creamy yolk, cooled them fully in ice water, and added them 30 minutes before the dish was done. They did not overcook, and the whites took on the flavor and color of the sauce.",
+          "tried": [5]
+        },
+        {
+          "says": "One reader did not want the eggs overcooked, and cooked them in the sauce just enough to glaze them.",
+          "tried": [24]
+        },
+        {
+          "says": "One reader made this exactly as written, and it tasted like nothing but peppercorns.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader found the flavor not exciting enough to be worth the work, and another thought it needed a little something more. That reader added the juice of 1 lime and some red pepper flakes, and it was perfect.",
+          "tried": [7, 12],
+          "change": [
+            {"step": "coat-pork", "add": {"qty": "1", "item": "lime", "note": "juiced"}},
+            {"step": "coat-pork", "add": {"item": "red pepper flakes", "note": "amount not given"}},
+            {"step": "coat-pork", "replace": ["Taste, and add", "Stir in the lime juice and red pepper flakes. Taste, and add"]}
+          ]
+        },
+        {
+          "says": "One reader salted the pork before browning it, and added 1/2 teaspoon of crushed red pepper flakes to the sauce before reducing it. They thought the dish was really excellent.",
+          "tried": [9],
+          "change": [
+            {"step": "brown-pork", "add": {"item": "salt", "note": "amount not given"}},
+            {"step": "brown-pork", "replace": ["making sure each piece has both lean meat and fat.", "making sure each piece has both lean meat and fat. Salt the pork."]},
+            {"step": "reduce-sauce", "add": {"qty": "1/2 teaspoon", "item": "crushed red pepper flakes"}},
+            {"step": "reduce-sauce", "replace": ["Return the liquid to the pot and bring it to a boil", "Return the liquid to the pot, add the red pepper flakes and bring it to a boil"]}
+          ]
+        },
+        {
+          "says": "One reader used a picnic-cut pork shoulder, a fatty cut with the skin on. It is cheaper than Boston butt, and in their opinion better. The skin, crisped, then pressure-cooked and coated in the sauce, was “just divine”.",
+          "tried": [9],
+          "change": [
+            {"step": "brown-pork", "item": "pork shoulder", "remove": true},
+            {"step": "brown-pork", "add": {"qty": "1 1/2 pounds", "item": "pork shoulder", "note": "picnic cut, skin on"}}
+          ]
+        },
+        {
+          "says": "Use only a fatty portion of the pig, one reader says. The fat gives the dish its richness, and keeps the pork from tasting dry and tough.",
+          "said": [21]
+        },
+        {
+          "says": "One reader used pork shoulder and another used pork leg, and both liked the dish. The one with shoulder will try belly next time, because that is what their Vietnamese grandmother uses. They found the flavors very similar to hers.",
+          "tried": [13, 8]
+        },
+        {
+          "says": "Other recipes parboil the pork first, one reader notes, and asks what it does. It gets rid of impurities in the meat, another answers. Their mother often parboils pork with ginger, to mute its “porkiness”.",
+          "said": [3, 4]
+        },
+        {
+          "says": "One reader used coconut milk instead of the coconut water. It was good the first night and amazing the second, which they put down to warming it up again.",
+          "tried": [19],
+          "change": [
+            {"step": "pressure-cook", "item": "unsweetened coconut water", "set": {"item": "coconut milk", "note": null}},
+            {"step": "pressure-cook", "replace": ["peppercorns and coconut water.", "peppercorns and coconut milk."]}
+          ]
+        },
+        {
+          "says": "One reader used half coconut milk and half coconut water, 1 cup of each, and thought the recipe was outstanding.",
+          "tried": [24],
+          "change": [
+            {"step": "pressure-cook", "item": "unsweetened coconut water", "set": {"qty": "1 cup"}},
+            {"step": "pressure-cook", "add": {"qty": "1 cup", "item": "coconut milk"}},
+            {"step": "pressure-cook", "replace": ["peppercorns and coconut water.", "peppercorns, coconut water and coconut milk."]}
+          ]
+        },
+        {
+          "says": "Several readers say not to use coconut milk. Two of them say it makes a completely different dish, and one that it would add too much fat and richness.",
+          "said": [9, 18, 20, 21]
+        },
+        {
+          "says": "If you don’t have coconut water, one reader suggests water, plain or slightly sweetened. That is more like what a Vietnamese cook would do, they say, and closer to coconut water than coconut milk is.",
+          "said": [18],
+          "change": [
+            {"step": "pressure-cook", "item": "unsweetened coconut water", "set": {"item": "water", "note": "plain or slightly sweetened"}},
+            {"step": "pressure-cook", "replace": ["peppercorns and coconut water.", "peppercorns and water."]}
+          ]
+        },
+        {
+          "says": "One reader used Coco Rico, a coconut soda, in place of the coconut water, as their father does, and it tasted just like they remembered. Another’s mother has always used coconut soda, and that reader says it makes the pork more tender.",
+          "tried": [25],
+          "said": [20],
+          "change": [
+            {"step": "pressure-cook", "item": "unsweetened coconut water", "set": {"item": "coconut soda", "note": "such as Coco Rico"}},
+            {"step": "pressure-cook", "replace": ["peppercorns and coconut water.", "peppercorns and coconut soda."]}
+          ]
+        },
+        {
+          "says": "Make more, readers say. One got 3 servings and wished they had doubled it for leftovers, and another ate the whole thing with one other person. A third says to double the recipe.",
+          "tried": [6, 14],
+          "said": [16]
+        },
+        {"says": "Two readers call this an authentic or pretty accurate version of the dish.", "said": [2, 21]},
+        {"says": "One reader gives the address of the page’s stovetop recipe, “Thit Heo Kho Trung (Pork and Eggs in Caramel Sauce)”, also on NYT Cooking.", "said": [23]},
+        {
+          "says": "Readers served it with coconut rice, white rice, or jasmine rice with lime and coconut, and with bok choy, broccoli rabe or steamed broccoli. One left out the eggs and sprinkled it with cilantro.",
+          "tried": [6, 8, 24, 17, 12]
+        }
+      ]
+    }
+  ]
+}

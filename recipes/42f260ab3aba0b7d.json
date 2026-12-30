@@ -1,0 +1,136 @@
+{
+  "id": "42f260ab3aba0b7d",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "seriouseats.com, read on 2026-12-30",
+  "description": "Egg-yolk custards infused with soba-cha, the roasted buckwheat used for tea in Japan, and served cold with whipped cream.",
+  "incomplete": "The page explains how to make these custards but gives no amounts for the soba-cha, cream, egg yolks or sugar, and does not say how many ramekins to use. They are on a separate page, “Roasted-Buckwheat Custards (Soba-Cha Puddings) Recipe”, which is also one of the links saved here.",
+  "corrections": ["The page gives no amounts. It names its ingredients only as it describes the cooking."],
+  "misfits": [
+    {
+      "source": "Roasted-Buckwheat Custards (Soba-Cha Puddings) Recipe",
+      "problem": "This page is the article that goes with a recipe saved as another link (214a24d7d5696fec). \"recipe\" can point to it only from an ingredient row, not from the whole page.",
+      "did": "Named the other recipe in \"incomplete\", without a link."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Roasted-Buckwheat Custards (Soba Purin)",
+      "equipment": [
+        {"item": "saucier or saucepan", "note": "a saucier if possible, because its curved sides make it easier to stir and scrape than a straight-sided pot with a hard right angle at its base"},
+        {"item": "flexible silicone spatula"},
+        {"item": "fine-mesh strainer"},
+        {"item": "ramekins", "note": "number not given"},
+        {"item": "baking dish", "note": "large enough to hold the ramekins"}
+      ],
+      "before": [
+        {
+          "title": "Make ahead",
+          "text": "The custards have to cool and then chill completely before you serve them. They hold in the fridge for at least a few days, which makes them an excellent make-ahead dessert.",
+          "source": ["20.2", "20.3"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 300°F (150°C).",
+          "source": ["19.1"]
+        },
+        {
+          "id": "steep-soba-cha",
+          "title": "Steep the soba-cha in hot cream",
+          "instruction": "Steep the soba-cha in the hot cream for about 5 minutes, which is more than enough time for its flavor to infuse into the cream.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"item": "cream", "note": "hot; amount not given"},
+            {"item": "soba-cha", "note": "amount not given"}
+          ],
+          "makes": "steeped cream",
+          "source": ["16.1"]
+        },
+        {
+          "id": "strain-cream",
+          "title": "Strain the cream and top it up",
+          "instruction": "Strain out the buckwheat seeds. Top up the cream with more, to make up for any that the buckwheat absorbed.",
+          "ingredients": [{"from": "steeped cream"}, {"item": "cream", "note": "to top up"}],
+          "makes": "hot infused cream",
+          "source": ["16.2"]
+        },
+        {
+          "id": "temper-yolks",
+          "title": "Whisk the hot cream slowly into the yolks",
+          "instruction": "Whisk the egg yolks with the sugar, then slowly whisk the hot infused cream into them. Adding the hot cream slowly to the yolks, and not the yolks to the cream, warms them gently, so that they don’t seize up and scramble as soon as they meet the cream. This is called tempering, and it is just some insurance against a worst-case scenario.",
+          "ingredients": [
+            {"item": "egg yolks", "note": "amount not given"},
+            {"item": "sugar", "note": "amount not given"},
+            {"from": "hot infused cream"}
+          ],
+          "makes": "custard mixture",
+          "source": ["17.1", "17.2", "17.3"]
+        },
+        {
+          "id": "heat-custard",
+          "title": "Heat the custard to 140°F",
+          "instruction": "Heat the custard mixture to 140°F (60°C) in a saucier, if you have one, or a saucepan. Stir and scrape the pot the entire time it is heating, or any custard near the pot’s surface can overheat and set. A flexible silicone spatula is your best bet, because it molds itself to the contours of the pot and leaves no patch untouched. Remove the pot from the heat.",
+          "ingredients": [{"from": "custard mixture"}],
+          "makes": "heated custard",
+          "source": ["18.1", "18.2", "18.3", "18.4"]
+        },
+        {
+          "id": "fill-ramekins",
+          "title": "Strain into ramekins",
+          "instruction": "Pour the custard through a fine-mesh strainer, just in case any egg has scrambled. That is pretty unlikely, but it is also nice to remove the stray chalazae. Divide the custard among the ramekins and put them in a larger baking dish.",
+          "ingredients": [{"from": "heated custard"}],
+          "makes": "filled ramekins in their baking dish",
+          "source": ["18.1", "19.1"]
+        },
+        {
+          "id": "bake-custards",
+          "title": "Bake in a water bath about 45 minutes",
+          "instruction": "Set the baking dish on the oven rack, and only then pour boiling water into it, since you’re less likely to slosh it around that way. The water bath buffers the custards against the oven’s strong heat. After about 45 minutes, the custards should be just set.",
+          "minutes": {"wait": 45},
+          "ingredients": [{"from": "filled ramekins in their baking dish"}, {"item": "water", "note": "boiling, for the water bath"}],
+          "makes": "baked custards",
+          "source": ["19.1", "19.2", "20.1"]
+        },
+        {
+          "id": "chill-custards",
+          "title": "Cool, then chill completely",
+          "instruction": "Let the custards cool in the baking dish, then transfer them to the fridge to chill completely.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "baked custards"}],
+          "makes": "chilled custards",
+          "source": ["20.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Whenever you’re ready to serve the custards, pull them from the fridge and top them with whipped cream and a small sprinkling of soba-cha grains.",
+          "ingredients": [
+            {"from": "chilled custards"},
+            {"item": "whipped cream", "note": "for topping"},
+            {"item": "soba-cha", "note": "a small sprinkling"}
+          ],
+          "source": ["21.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Soba-cha",
+          "text": "Soba-cha is roasted buckwheat, typically used for brewing tea (cha means “tea” in Japanese). You can find it at well-stocked Japanese groceries, good tea shops or online.",
+          "source": ["11.1", "11.2"]
+        },
+        {
+          "title": "What to expect",
+          "text": "Soba-cha tastes nutty and sweet, almost like chestnuts, with deep woodsy and toasted notes. Like chestnuts, it pairs beautifully with cream. It adds something savory and earthy, and is still a perfect partner to something sweet.",
+          "source": ["1.2", "12.1", "12.2"]
+        },
+        {
+          "title": "Eggs or gelatin",
+          "text": "In Japan these custards are called soba purin, from the English word “pudding”. Some recipes set them with eggs, as here, and others with gelatin, for something more like panna cotta. The author tried both and clearly preferred the egg version, which is richer by far.",
+          "source": ["13.1", "13.3", "14.1"]
+        }
+      ]
+    }
+  ]
+}

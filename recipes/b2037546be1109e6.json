@@ -1,0 +1,102 @@
+{
+  "id": "b2037546be1109e6",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "instructables.com, saved on 2025-05-23",
+  "title": "Brain Food (Jello Brain)",
+  "description": "A gray gelatin brain, set in a brain-shaped mold, to carve up in front of your guests. It looks quite unappetizing but tastes pretty good.",
+  "recipes": [
+    {
+      "name": "Jello Brain",
+      "equipment": [
+        {"item": "brain-shaped gelatin mold", "qty": "1", "grows": true, "note": "the author’s holds approximately 6 1/2 cups"},
+        {"item": "flat-bottomed mixing bowl and a towel", "note": "to hold the mold steady"}
+      ],
+      "before": [
+        {
+          "title": "The mold",
+          "text": "The author used a “Qwiggle-gel” Brain Mold from the SKS Sibley Company, bought over 20 years earlier, and the recipe came with it. At approximately 6 1/2 cups it is the largest they have found. Similar molds are sold on Amazon, eBay and elsewhere online.",
+          "source": ["13.1", "13.2", "13.3", "13.4", "14.1"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "dissolve-gelatin",
+          "title": "Dissolve the gelatin",
+          "instruction": "Empty the gelatin powder into a mixing bowl and add the boiling water. Stir until dissolved.",
+          "ingredients": [
+            {"qty": "3 large (6-ounce) boxes", "also": "6 (3-ounce) boxes", "item": "flavored gelatin", "note": "Jell-O or similar; the author uses watermelon, whose light color tints nicely to a grayish hue"},
+            {"qty": "2 1/2 cups", "item": "water", "note": "boiling"}
+          ],
+          "makes": "dissolved gelatin",
+          "source": ["15.1", "15.2", "16.1", "20.1", "24.1", "25.1"]
+        },
+        {
+          "id": "add-milk",
+          "title": "Add the cold water and evaporated milk",
+          "instruction": "Add the cold water to the dissolved gelatin and mix. Then add the evaporated milk and mix again. The milk is what makes the finished brain opaque, and the fat-free type gives the best results.",
+          "ingredients": [
+            {"from": "dissolved gelatin"},
+            {"qty": "1 cup", "item": "water", "note": "cold"},
+            {"qty": "1 (12-ounce) can", "item": "evaporated milk", "note": "fat-free"}
+          ],
+          "asides": [{"kind": "or", "text": "If you want a transparent brain, leave out the milk."}],
+          "makes": "milky gelatin",
+          "source": ["17.1", "17.2", "21.1", "27.1", "28.1", "32.2", "32.3"]
+        },
+        {
+          "id": "color-gelatin",
+          "title": "Color it gray",
+          "instruction": "Add drops of liquid food coloring to get the shade you want. To get gray, the author used {6 drops} each of green and blue.",
+          "ingredients": [
+            {"from": "milky gelatin"},
+            {"qty": "6 drops", "item": "green food coloring", "note": "liquid"},
+            {"qty": "6 drops", "item": "blue food coloring", "note": "liquid"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "For a flesh color, start with watermelon or peach gelatin and use only the green coloring, sparingly."},
+            {"kind": "know", "text": "Feel free to experiment with other gelatin flavors and food colors."}
+          ],
+          "makes": "colored gelatin",
+          "source": ["18.1", "30.1", "30.2", "31.1", "31.2", "32.1"]
+        },
+        {
+          "id": "fill-mold",
+          "title": "Spray and fill the mold",
+          "instruction": "First, spray the mold with cooking spray, covering all the surfaces, to keep the gelatin from sticking. Set the mold in a flat-bottomed mixing bowl with a towel, so it is stable. Pour in the colored gelatin, stopping at the level where the folded bulges of the brain’s surface stop. About {1 cup} of liquid gelatin will be left over.",
+          "ingredients": [{"item": "nonstick cooking spray", "note": "for the mold"}, {"from": "colored gelatin"}],
+          "asides": [
+            {"kind": "careful", "text": "Do not fill the mold past the folds. Its smooth, flat sides would give the brain smooth sides, which look odd. If you stop early, the folds look as if they continue underneath the brain."},
+            {"kind": "know", "text": "The leftover gelatin makes some nice parfaits, though the color does nothing for food."}
+          ],
+          "makes": "filled mold",
+          "source": ["19.1", "34.2", "35.1", "36.1", "36.2", "36.3", "36.4", "39.1", "39.2"]
+        },
+        {
+          "id": "chill-brain",
+          "title": "Refrigerate overnight",
+          "instruction": "Refrigerate the brain overnight, until set.",
+          "minutes": {"wait": "overnight"},
+          "ingredients": [{"from": "filled mold"}],
+          "makes": "set brain",
+          "source": ["38.1", "41.1"]
+        },
+        {
+          "id": "unmold-brain",
+          "title": "Unmold the brain",
+          "instruction": "Take the brain out of the refrigerator and hold the mold upside down over your hand. Give the gelatin and the mold a few jiggles, and the brain will break loose and drop into your hand.",
+          "ingredients": [{"from": "set brain"}],
+          "makes": "unmolded brain",
+          "source": ["41.1", "42.1"]
+        },
+        {
+          "id": "serve",
+          "title": "Slice and serve",
+          "instruction": "Set the brain out on a cutting board. Guests just think it is a prop, until you slice off a bit, eat it and offer some to them.",
+          "ingredients": [{"from": "unmolded brain"}],
+          "asides": [{"kind": "know", "text": "The author believes the finished brain is larger than a real one, so don’t try to fit it into a skull to serve it."}],
+          "source": ["13.5", "44.1"]
+        }
+      ]
+    }
+  ]
+}

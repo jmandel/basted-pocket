@@ -1,0 +1,334 @@
+{
+  "id": "7192ba62e5724b04",
+  "sourceHash": "af1cf93b03a9",
+  "recipes": [
+    {
+      "name": "Savory Mixed-Nut Shortbread",
+      "yield": "One 9-by-13 pan (About 8 servings)",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "9-by-13-by-2-inch pan", "qty": "1", "grows": true, "note": "ungreased"},
+        {"item": "medium saucepan"},
+        {"item": "heavy skillet or mallet", "note": "for crushing the nuts"}
+      ],
+      "steps": [
+        {
+          "id": "melt-butter",
+          "title": "Heat the oven and melt the rosemary butter",
+          "instruction": "Heat the oven to 325°F. In a medium saucepan, combine the butter, rosemary sprig and {1/4 teaspoon} of the pepper. Cook over medium heat, swirling occasionally, until the butter is just melted. Set aside to cool slightly. Take a whiff of the butter: it smells like rosemary!",
+          "ingredients": [
+            {"qty": "1 cup", "also": "227 g", "item": "salted butter"},
+            {"qty": "1 sprig", "item": "fresh rosemary"},
+            {"qty": "1/4 teaspoon", "item": "black pepper", "note": "freshly ground"}
+          ],
+          "asides": [{"kind": "or", "text": "Melt everything in a bowl in the microwave, stirring between 30-second bursts."}],
+          "makes": "rosemary butter",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5", "1.6"]
+        },
+        {
+          "id": "mix-dough",
+          "title": "Mix the dough in the pan",
+          "instruction": "In an ungreased 9-by-13-by-2-inch pan, use a fork to stir together the flour, {2/3 cup} of the sugar and the cayenne until combined. Take the rosemary sprig out of the butter and discard it. Pour the melted butter into the dry ingredients and stir with the fork to combine. Then use your hands to mix until no dry spots remain.",
+          "ingredients": [
+            {"qty": "2 1/2 cups", "also": "300 g", "item": "all-purpose flour"},
+            {"qty": "2/3 cup", "also": "132 g", "item": "granulated sugar"},
+            {"qty": "1/4 teaspoon", "item": "ground cayenne"},
+            {"from": "rosemary butter"}
+          ],
+          "makes": "shortbread dough",
+          "source": ["2.1", "2.2", "2.3", "2.4"]
+        },
+        {
+          "id": "press-dough",
+          "title": "Press in the dough, then the nuts",
+          "instruction": "Press the dough evenly into the pan and prick it all over with a fork. Sprinkle the nuts and rosemary leaves on top and shake them into a single layer. Press firmly into the dough until the sides of the nuts are surrounded by dough. This is important, because otherwise the nuts will not stick. Sprinkle evenly with the remaining sugar and pepper.",
+          "ingredients": [
+            {"from": "shortbread dough"},
+            {"qty": "1 1/2 cups", "also": "115 g", "item": "mixed nuts", "note": "salted, lightly crushed with a heavy skillet or mallet; avoid peanuts if possible"},
+            {"qty": "2 tablespoons", "item": "fresh rosemary", "note": "leaves"},
+            {"qty": "1 teaspoon", "item": "granulated sugar", "note": "for sprinkling"},
+            {"qty": "1/2 teaspoon", "item": "black pepper", "note": "freshly ground"}
+          ],
+          "makes": "unbaked shortbread",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5"]
+        },
+        {
+          "id": "bake",
+          "title": "Bake the shortbread",
+          "instruction": "Put the pan in the oven and bake until the shortbread is golden brown, including in the center, and the edges start to pull away from the sides, 35 to 40 minutes.",
+          "minutes": {"wait": 35},
+          "ingredients": [{"from": "unbaked shortbread"}],
+          "makes": "baked shortbread",
+          "source": ["4.1"]
+        },
+        {
+          "id": "break-up",
+          "title": "Cool completely and break up",
+          "instruction": "Let the shortbread cool completely, then gently break it up with your hands into jagged pieces. Nuts along the edge may fall out. Those are yours to eat.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "baked shortbread"}],
+          "source": ["5.1", "5.2", "5.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is not a persnickety cookie, and it is a joy to make: a press-in shortbread that needs no mixer. It is inspired by the cocktail nuts served at Union Square Cafe in New York City, which are butter-rich, toasty warm and fragrant with rosemary and cayenne.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.4"]
+        },
+        {
+          "title": "Serving and giving",
+          "text": "Enjoy it on a cheese board, with cocktails, or after dinner with tea and dark chocolate. Or pack it in a cellophane bag tied with a bow to share as a gift.",
+          "source": ["intro.5", "intro.6"]
+        },
+        {
+          "title": "Storing",
+          "text": "The shortbread will keep in an airtight container at room temperature for up to a week.",
+          "source": ["5.4", "intro.7"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers mixed the nuts into the dough instead of pressing them on top. One did it to help the nuts stick, and says it helped a lot.",
+          "tried": [2, 9, 17],
+          "change": [
+            {"step": "press-dough", "item": "mixed nuts", "remove": true},
+            {"step": "mix-dough", "add": {"qty": "1 1/2 cups", "also": "115 g", "item": "mixed nuts", "note": "salted, lightly crushed with a heavy skillet or mallet; avoid peanuts if possible"}},
+            {"step": "mix-dough", "replace": ["mix until no dry spots remain.", "mix until no dry spots remain, and mix in the nuts."]},
+            {"step": "press-dough", "replace": ["Press in the dough, then the nuts", "Press in the dough"]},
+            {
+              "step": "press-dough",
+              "replace": [
+                "Sprinkle the nuts and rosemary leaves on top and shake them into a single layer. Press firmly into the dough until the sides of the nuts are surrounded by dough. This is important, because otherwise the nuts will not stick.",
+                "Sprinkle the rosemary leaves on top and press them into the dough."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Several readers mixed both the nuts and the rosemary into the dough. One liked how easily it all went, and one still found the shortbread very crumbly. Another stirred in all of the rosemary but only most of the nuts.",
+          "tried": [5, 13, 18, 21],
+          "change": [
+            {"step": "press-dough", "item": "mixed nuts", "remove": true},
+            {"step": "press-dough", "item": "fresh rosemary", "remove": true},
+            {"step": "mix-dough", "add": {"qty": "1 1/2 cups", "also": "115 g", "item": "mixed nuts", "note": "salted, lightly crushed with a heavy skillet or mallet; avoid peanuts if possible"}},
+            {"step": "mix-dough", "add": {"qty": "2 tablespoons", "item": "fresh rosemary", "note": "leaves"}},
+            {"step": "mix-dough", "replace": ["mix until no dry spots remain.", "mix until no dry spots remain, and mix in the nuts and rosemary leaves."]},
+            {"step": "press-dough", "replace": ["Press in the dough, then the nuts", "Press in the dough"]},
+            {
+              "step": "press-dough",
+              "replace": [
+                " Sprinkle the nuts and rosemary leaves on top and shake them into a single layer. Press firmly into the dough until the sides of the nuts are surrounded by dough. This is important, because otherwise the nuts will not stick.",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader mixed half of the nuts into the dough, and many still did not stick. After pressing and pricking the dough, they could not push in the nuts on top as much as they wanted. They think they should have left the dough a little looser, and pressed it tightly once the nuts were on.",
+          "tried": [26],
+          "change": [{"step": "press-dough", "replace": ["Press the dough evenly into the pan and prick", "Press the dough evenly into the pan, leaving it a little loose, and prick"]}]
+        },
+        {
+          "says": "One reader brushed the dough with an egg wash, pressed the nuts in hard, and brushed on more egg wash. The nuts stayed on, and it broke into nice pieces without crumbling. They also used sea salt instead of the sugar on top, and doubled the rosemary. Another may try an egg wash next time, but wonders whether it would cause other problems with the texture.",
+          "tried": [24],
+          "said": [19],
+          "change": [
+            {"step": "press-dough", "add": {"item": "egg", "note": "for an egg wash, amount not given"}},
+            {"step": "press-dough", "replace": ["prick it all over with a fork.", "prick it all over with a fork. Brush it with egg wash."]},
+            {"step": "press-dough", "replace": ["otherwise the nuts will not stick.", "otherwise the nuts will not stick. Brush with egg wash again."]}
+          ]
+        },
+        {
+          "says": "One reader ground the nuts slightly in a mini food processor, and had little problem with them sticking. Theirs was a gluten-free version.",
+          "tried": [16],
+          "change": [{"step": "press-dough", "item": "mixed nuts", "set": {"note": "salted, slightly ground in a mini food processor; avoid peanuts if possible"}}]
+        },
+        {
+          "says": "One reader’s home-roasted walnuts and pistachios stuck to the shortbread much better than bought pre-roasted cashews, and they will not use pre-roasted nuts again.",
+          "tried": [12]
+        },
+        {
+          "says": "The weight and volume of the nuts do not match, two readers say. One weighed 1 1/2 cups of Kirkland mixed nuts and got 189 g, not 115 g. Both went by the volume, one of them because they like it nuttier.",
+          "tried": [8, 9],
+          "change": [{"step": "press-dough", "item": "mixed nuts", "set": {"also": "189 g"}}]
+        },
+        {
+          "says": "One reader’s salted mixed nuts, from Costco, did not taste too roasted or burnt after baking. Another also doubts that nuts would burn at such a low temperature.",
+          "tried": [19],
+          "said": [27]
+        },
+        {"says": "One reader buys raw nuts from the bulk bins at Sprouts.", "tried": [23]},
+        {
+          "says": "One reader has made it as written, and also with smoked almonds and with Trader Joe’s nut, olive and herb mix. All were great.",
+          "tried": [6]
+        },
+        {
+          "says": "The shortbread is crumbly, several readers found. One could hardly pick up a piece without it falling apart, though it was good enough to make again. Another says breaking it up makes lots of crumbs that can only be eaten with a spoon.",
+          "tried": [3, 5, 18]
+        },
+        {
+          "says": "For one reader, even gentle breaking knocked far more nuts loose than cutting with a knife, so they switched to cutting it like other bar cookies.",
+          "tried": [22],
+          "change": [
+            {"step": "break-up", "replace": ["Cool completely and break up", "Cool completely and cut up"]},
+            {"step": "break-up", "replace": ["then gently break it up with your hands into jagged pieces.", "then cut it into bars with a knife."]}
+          ]
+        },
+        {
+          "says": "One reader scored the dough into squares before baking and again midway through. They also put the nuts in the dough, with more nuts and rosemary on top. They would like to try individual cookies, which take longer but are prettier.",
+          "tried": [10],
+          "change": [
+            {"step": "press-dough", "replace": ["with the remaining sugar and pepper.", "with the remaining sugar and pepper. Score the dough into squares."]},
+            {"step": "bake", "replace": ["35 to 40 minutes.", "35 to 40 minutes. Score it again midway through."]}
+          ]
+        },
+        {
+          "says": "Several readers baked the shortbread a second time, after cutting or breaking it up, some of them for a crisper result. One broke it up and gave it 5 or so more minutes. Others gave it 10 more: one after cutting it in the pan, one at 300°F as separate pieces, one at 300°F as small bars, and one at 310°F as squares. The last two had underbaked it the first time. Another reader may try it for more crunch, like biscotti.",
+          "tried": [2, 3, 13, 17, 21],
+          "said": [19]
+        },
+        {
+          "says": "One reader baked it for 20 minutes at 325°F, cut it into small bars, then baked it for another 10 minutes at 300°F. The texture was perfect, crispy and chewy. They had stirred most of the nuts and all the rosemary into the dough.",
+          "tried": [13],
+          "change": [
+            {
+              "step": "bake",
+              "replace": [
+                "Put the pan in the oven and bake until the shortbread is golden brown, including in the center, and the edges start to pull away from the sides, 35 to 40 minutes.",
+                "Put the pan in the oven and bake for 20 minutes. Take it out and cut the shortbread into small bars. Lower the oven to 300°F and bake for another 10 minutes."
+              ]
+            },
+            {"step": "bake", "minutes": {"wait": 30}},
+            {"step": "break-up", "replace": ["Cool completely and break up", "Cool completely"]},
+            {"step": "break-up", "replace": ["Let the shortbread cool completely, then gently break it up with your hands into jagged pieces.", "Let the shortbread cool completely."]}
+          ]
+        },
+        {
+          "says": "To make it extra crispy, one reader broke it into pieces and baked those on a separate sheet pan for an additional 10 minutes at 300°F.",
+          "tried": [17],
+          "change": [
+            {
+              "step": "break-up",
+              "addStep": {
+                "id": "crisp-pieces",
+                "title": "Bake the pieces again",
+                "instruction": "Heat the oven to 300°F. Spread the pieces on a separate sheet pan and bake for 10 minutes to make them extra crispy.",
+                "minutes": {"wait": 10}
+              }
+            },
+            {"recipe": {"equipment": [
+              {"item": "9-by-13-by-2-inch pan", "qty": "1", "grows": true, "note": "ungreased"},
+              {"item": "medium saucepan"},
+              {"item": "heavy skillet or mallet", "note": "for crushing the nuts"},
+              {"item": "sheet pan", "qty": "1", "grows": true}
+            ]}}
+          ]
+        },
+        {
+          "says": "One reader baked it for 5 to 10 minutes too long, until it was a bit browner than a classic shortbread should be. It was deliciously crispy, and they think it held together better, though there were still plenty of delicious crumbs.",
+          "tried": [18],
+          "change": [
+            {"step": "bake", "replace": ["35 to 40 minutes.", "35 to 40 minutes. Then bake for 5 to 10 minutes more, until it is a bit browner than a classic shortbread."]},
+            {"step": "bake", "minutes": {"wait": 40}}
+          ]
+        },
+        {
+          "says": "Two readers lined the pan with a parchment sling, and one says the shortbread came out easily. Another will do it next time, for the same reason and so that it falls apart less.",
+          "tried": [7, 21],
+          "said": [19],
+          "change": [
+            {"step": "mix-dough", "replace": ["In an ungreased 9-by-13-by-2-inch pan, use a fork", "Line a 9-by-13-by-2-inch pan with a parchment sling. In the pan, use a fork"]},
+            {"recipe": {"equipment": [
+              {"item": "9-by-13-by-2-inch pan", "qty": "1", "grows": true, "note": "lined with a parchment sling"},
+              {"item": "medium saucepan"},
+              {"item": "heavy skillet or mallet", "note": "for crushing the nuts"}
+            ]}}
+          ]
+        },
+        {"says": "One reader mixed everything together in a large bowl, and used a parchment sling in the pan. It was delicious.", "tried": [7]},
+        {
+          "says": "Two readers cut the sugar in the dough to 1/2 cup. One calls the result outstanding, having also replaced half the butter with olive oil. The other’s guests loved it, and they will probably take out more next time.",
+          "tried": [1, 12],
+          "change": [
+            {"step": "mix-dough", "item": "granulated sugar", "set": {"qty": "1/2 cup", "also": null}},
+            {"step": "mix-dough", "replace": ["{2/3 cup} of the sugar", "{1/2 cup} of the sugar"]}
+          ]
+        },
+        {
+          "says": "Two others would use less sugar next time, one of them to make it more savory.",
+          "said": [4, 10]
+        },
+        {
+          "says": "One reader used half butter and half olive oil, and cut the sugar to 1/2 cup. It was outstanding.",
+          "tried": [1],
+          "change": [
+            {"step": "melt-butter", "item": "salted butter", "set": {"qty": "1/2 cup", "also": null}},
+            {"step": "mix-dough", "add": {"qty": "1/2 cup", "item": "olive oil"}},
+            {"step": "mix-dough", "replace": ["Pour the melted butter into the dry ingredients", "Pour the melted butter and the olive oil into the dry ingredients"]},
+            {"step": "mix-dough", "item": "granulated sugar", "set": {"qty": "1/2 cup", "also": null}},
+            {"step": "mix-dough", "replace": ["{2/3 cup} of the sugar", "{1/2 cup} of the sugar"]}
+          ]
+        },
+        {
+          "says": "The ratio of flour to butter is wrong, one reader says. They think 2 cups of flour to 225 g of butter is better, as in the rosemary shortbread.",
+          "said": [14, 15],
+          "change": [{"step": "mix-dough", "item": "all-purpose flour", "set": {"qty": "2 cups", "also": null}}]
+        },
+        {
+          "says": "One reader doubled the rosemary, and calls the result absolutely fabulous. Another would add even more than the recipe has, because they love the herby taste.",
+          "tried": [24],
+          "said": [2],
+          "change": [
+            {"step": "melt-butter", "item": "fresh rosemary", "set": {"qty": "2 sprigs"}},
+            {"step": "melt-butter", "replace": ["rosemary sprig and", "rosemary sprigs and"]},
+            {"step": "mix-dough", "replace": ["Take the rosemary sprig out of the butter and discard it.", "Take the rosemary sprigs out of the butter and discard them."]},
+            {"step": "press-dough", "item": "fresh rosemary", "set": {"qty": "4 tablespoons"}}
+          ]
+        },
+        {
+          "says": "One reader sprinkled the top with sea salt instead of sugar.",
+          "tried": [24],
+          "change": [
+            {"step": "press-dough", "item": "granulated sugar", "remove": true},
+            {"step": "press-dough", "add": {"item": "sea salt", "note": "for sprinkling"}},
+            {"step": "press-dough", "replace": ["with the remaining sugar and pepper.", "with the sea salt and the remaining pepper."]}
+          ]
+        },
+        {
+          "says": "One reader might sprinkle a little flaky sea salt on top next time, as well as the sugar.",
+          "said": [17],
+          "change": [
+            {"step": "press-dough", "add": {"item": "flaky sea salt", "note": "a little"}},
+            {"step": "press-dough", "replace": ["with the remaining sugar and pepper.", "with the remaining sugar and pepper and a little flaky sea salt."]}
+          ]
+        },
+        {
+          "says": "One reader made it gluten free, and it was great. They used mostly Bob’s Red Mill gluten-free flour, and a quarter gluten-free oat flour, and say not to forget xanthan gum to bind it in place of the gluten.",
+          "tried": [16]
+        },
+        {
+          "says": "One reader, who lives at about 6,500 feet, does not think the recipe needs adjusting for altitude, since it has no baking powder or soda. They had not made it yet.",
+          "said": [25]
+        },
+        {
+          "says": "It may come across as a dessert. One reader’s guests were not keen on it as an appetizer with wine, and preferred it as a slightly sweet dessert. Another’s husband thought it was a dessert.",
+          "tried": [4, 16]
+        },
+        {
+          "says": "Others found it went well with drinks. It was so good with a glass of wine or bourbon for one reader, an excellent bite with cocktails for another, and a third made it for a wine tasting, where people loved it.",
+          "tried": [2, 6, 12]
+        },
+        {
+          "says": "One reader was seriously worried about black pepper, cayenne and rosemary in a shortbread, but it was way tastier than they had imagined.",
+          "tried": [22]
+        },
+        {
+          "says": "It was the hit of an afternoon tea for one reader, and an excellent addition to the sweet Christmas cookies for another.",
+          "tried": [13, 21]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [11, 20]
+}

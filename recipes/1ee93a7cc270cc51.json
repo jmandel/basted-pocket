@@ -1,0 +1,575 @@
+{
+  "id": "1ee93a7cc270cc51",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "smittenkitchen.com, read on 2026-12-30",
+  "description": "A vegetarian chow mein from Hetty McKinnon’s “To Asia, With Love”. The oven, in place of a wok, gives the noodles their signature crisp, and you add the ingredients and walk away.",
+  "recipes": [
+    {
+      "name": "Sheet Pan Chow Mein",
+      "yield": "Serves 4",
+      "totalMinutes": 40,
+      "equipment": [{"item": "large baking sheet", "qty": "1", "grows": true}, {"item": "large saucepan"}],
+      "before": [
+        {"title": "Vegetables", "text": "These are the vegetables the author used, but use what you have for all or some of them. McKinnon encourages making this with whatever leftover vegetables or seasonal produce you’ve got. Chinese broccoli or other greens would be great here, or shredded cabbage, or thinly sliced mushrooms.", "source": ["4.6", "9.1", "9.2", "9.3"]},
+        {"title": "Noodles", "text": "Thin egg noodles, dried or fresh, crisp up best for chow mein. If you’re okay with it being less crisp, use whatever noodles you have on hand, including rice noodles if wheat is an issue.", "source": ["9.4"]}
+      ],
+      "steps": [
+        {
+          "id": "roast-vegetables",
+          "title": "Roast the first vegetables 10 minutes",
+          "instruction": "Heat the oven to 425°F. On a large baking sheet, toss the bell pepper, carrot, and broccoli or broccolini with the oil, and season with salt. Roast for 10 minutes, until the vegetables start to soften.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "1", "item": "bell pepper", "note": "any color, finely sliced"},
+            {"qty": "1", "item": "carrot", "note": "peeled and finely sliced diagonally"},
+            {"or": [{"qty": "1 head", "item": "broccoli", "note": "cut into florets"}, {"qty": "1 bundle", "item": "broccolini", "note": "cut into 1- to 2-inch segments"}]},
+            {"or": [{"item": "olive oil", "note": "a splash"}, {"item": "neutral oil", "note": "a splash"}]},
+            {"item": "kosher salt", "note": "for seasoning"}
+          ],
+          "makes": "softened vegetables",
+          "source": ["10.1", "11.1", "12.1", "13.1", "14.1", "27.1", "27.2", "27.3"]
+        },
+        {
+          "id": "boil-noodles",
+          "during": "roast-vegetables",
+          "title": "Boil, cool and dry the noodles",
+          "instruction": "Bring a large saucepan of salted water to a boil. Add the noodles and cook according to the package instructions, or until al dente, about 4 to 5 minutes. Drain them and cool them under cold running water. Drain well again and pat dry with a clean dish towel.",
+          "ingredients": [
+            {"item": "water", "note": "for boiling"},
+            {"item": "kosher salt", "note": "for the water"},
+            {"qty": "1 (250-gram) package", "also": "8.8 ounces", "item": "egg noodles", "note": "dried, thin"}
+          ],
+          "makes": "cooked noodles",
+          "source": ["13.1", "15.1", "28.1", "28.2", "28.3", "28.4"]
+        },
+        {
+          "id": "mix-seasoning",
+          "during": "roast-vegetables",
+          "title": "Mix the soy seasoning",
+          "instruction": "Combine everything in a small bowl, keeping back the sesame oil that you will drizzle over the noodles.",
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "toasted sesame oil"},
+            {"or": [{"qty": "3 tablespoons", "item": "soy sauce"}, {"qty": "3 tablespoons", "item": "tamari"}, {"qty": "3 tablespoons", "item": "coconut aminos"}]},
+            {"qty": "1 tablespoon", "item": "vegetarian stir-fry sauce", "note": "such as vegetarian oyster or hoisin sauce", "optional": true},
+            {"qty": "1/4 teaspoon", "item": "white pepper", "note": "ground"},
+            {"qty": "1 small clove", "item": "garlic", "note": "grated or minced"}
+          ],
+          "makes": "soy seasoning",
+          "source": ["21.1", "22.1", "23.1", "24.1", "25.1", "26.1", "29.1"]
+        },
+        {
+          "id": "bake-noodles",
+          "title": "Bake the noodles until crispy, 15 to 18 minutes",
+          "instruction": "Take the baking sheet out of the oven and push the vegetables to the side. Add the noodles, the corn, and the asparagus, sugar snaps or snow peas. Drizzle the noodles with the sesame oil, season with more salt and toss well to coat. Return the sheet to the oven and bake until the noodles are crispy on the top and bottom, another 15 to 18 minutes. You are looking for a combination of crispy and non-crispy noodles.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"from": "softened vegetables"},
+            {"from": "cooked noodles"},
+            {"qty": "1 small can", "item": "baby corn", "note": "drained"},
+            {"or": [
+              {"qty": "6 ounces", "item": "asparagus", "note": "trimmed and cut into 1- to 2-inch segments"},
+              {"qty": "6 ounces", "item": "sugar snap peas", "note": "trimmed and cut into 1- to 2-inch segments"},
+              {"qty": "6 ounces", "item": "snow peas", "note": "trimmed and cut into 1- to 2-inch segments"}
+            ]},
+            {"qty": "1 tablespoon", "item": "toasted sesame oil"},
+            {"item": "kosher salt", "note": "for seasoning"}
+          ],
+          "makes": "crisped noodles and vegetables",
+          "source": ["13.1", "16.1", "17.1", "20.1", "30.1", "30.2", "30.3", "30.4", "30.5"]
+        },
+        {
+          "id": "finish",
+          "title": "Season, top and serve",
+          "instruction": "Take the sheet out of the oven, drizzle the soy seasoning over everything and toss well. Scatter the shallot or scallions and the sesame seeds on top, and serve.",
+          "ingredients": [
+            {"from": "crisped noodles and vegetables"},
+            {"from": "soy seasoning"},
+            {"or": [{"qty": "1 medium", "item": "shallot", "note": "thinly sliced"}, {"qty": "3", "item": "scallions", "note": "thinly sliced"}]},
+            {"qty": "2 tablespoons", "item": "toasted sesame seeds"}
+          ],
+          "source": ["18.1", "19.1", "31.1", "31.2"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "What sets chow mein apart from lo mein is its crisp: a mixture of crispy fried strands and soft noodles, smothered in a robust and aromatic sauce.", "source": ["4.5"]},
+        {"title": "Wok or sheet pan", "text": "In Mandarin, “chǎo miàn” means “stir-fried noodles”. It’s always made in a wok, and it’s still the best and quickest from one, says McKinnon. The sheet pan makes it easier in a different way: you can add the ingredients and walk away, and let the oven give the noodles their crisp.", "source": ["4.1", "4.2", "4.3"]},
+        {"title": "Video", "text": "The author has shown this recipe being made in an Instagram Story, a TikTok and a Reel.", "source": ["32.1"]}
+      ],
+      "readers": [
+        {
+          "says": "The vegetables that go in first can overcook. For several readers they burned, and for others they ended up too soft. Two whose vegetables burned had cut the carrots or peppers very thin with a mandoline, though one of them lost broccolini and sugar snaps too. One reader did the opposite, and cooked the vegetables longer, turning them over so they cooked evenly.",
+          "tried": ["272.2", "308.4", "345.3", ["363.3", "367.1"], ["365.1", "369.1"], "371.1", "449.2"],
+          "against": ["237.3"]
+        },
+        {
+          "says": "One reader found all the vegetables far overcooked, and would roast the first ones for 5 minutes, add the noodles for 5 more, then add the rest of the vegetables for only 10. Another reader did that, and everything cooked perfectly.",
+          "tried": ["348.1"],
+          "said": [["345.3", "345.4", "345.5"]],
+          "change": [
+            {"step": "roast-vegetables", "replace": ["Roast the first vegetables 10 minutes", "Roast the first vegetables 5 minutes"]},
+            {"step": "roast-vegetables", "replace": ["Roast for 10 minutes, until the vegetables start to soften.", "Roast for 5 minutes."]},
+            {"step": "roast-vegetables", "minutes": {"wait": 5}},
+            {"step": "bake-noodles", "replace": ["Add the noodles, the corn, and the asparagus, sugar snaps or snow peas.", "Add the noodles."]},
+            {"step": "bake-noodles", "replace": ["Return the sheet to the oven and bake until the noodles are crispy on the top and bottom, another 15 to 18 minutes.", "Return the sheet to the oven and bake for 5 minutes. Add the corn, and the asparagus, sugar snaps or snow peas, and bake until the noodles are crispy on the top and bottom, another 10 minutes."]}
+          ]
+        },
+        {
+          "says": "Several readers keep the vegetables and noodles apart. Two roast the vegetables first, take them off the pan and into a bowl, then give the noodles their own round in the oven and mix everything with the sauce at the end. One of these puts it all back in for a few more minutes with the sauce on, and thinks everything cooks more evenly. Another roasted in two steps to have a whole tray of vegetables, not just what could be pushed to the side. One finds it easier to roast them separately, after the vegetables burned while the noodles didn’t quite get crispy. One more would take the vegetables out to keep them crisp.",
+          "tried": [["351.1", "351.2", "351.3"], ["372.2", "372.3"], ["544.1", "544.2"], ["449.1", "449.2"]],
+          "said": ["434.4"]
+        },
+        {
+          "says": "One reader who had burned broccoli and peppers now either puts the vegetables and noodles in at the same time or does them on separate pans. Another puts everything on the pan at once because they like their vegetables with a little crunch: 20 minutes, and everything was perfection.",
+          "tried": [["371.1", "371.2"], ["470.4", "470.5"]],
+          "change": [
+            {"step": "roast-vegetables", "replace": ["Roast the first vegetables 10 minutes", "Season the first vegetables"]},
+            {"step": "roast-vegetables", "replace": [" Roast for 10 minutes, until the vegetables start to soften.", ""]},
+            {"step": "roast-vegetables", "minutes": null},
+            {"step": "roast-vegetables", "makes": "seasoned vegetables"},
+            {"step": "bake-noodles", "item": "softened vegetables", "remove": true},
+            {"step": "bake-noodles", "add": {"from": "seasoned vegetables"}},
+            {"step": "bake-noodles", "replace": ["Take the baking sheet out of the oven and push the vegetables to the side.", "Push the vegetables on the baking sheet to the side."]},
+            {"step": "bake-noodles", "replace": ["Return the sheet to the oven and bake until the noodles are crispy on the top and bottom, another 15 to 18 minutes.", "Put the sheet in the oven and bake everything together until the noodles are crispy on the top and bottom, 20 minutes."]},
+            {"step": "bake-noodles", "replace": ["Bake the noodles until crispy, 15 to 18 minutes", "Bake everything together 20 minutes"]},
+            {"step": "bake-noodles", "minutes": {"wait": 20}}
+          ]
+        },
+        {
+          "says": "Asked what “push the vegetables to the side” means, the author says to leave them in a jumbled pile, where they will cook further.",
+          "said": ["318.1"]
+        },
+        {
+          "says": "To decide what goes in when, one reader’s rule of thumb is that woody vegetables such as carrots and broccoli need more time, and those with more water, such as mushrooms and peas, not so much.",
+          "said": [["280.1", "280.2"]]
+        },
+        {
+          "says": "Not everyone’s noodles crisped. One reader’s missed the mix of crispy and chewy, and they will cook them longer next time. Another would have liked them crisper. A third, frustrated, took them out not quite crispy enough and was blown away all the same.",
+          "tried": ["460.4", "308.4", ["274.1", "274.2", "274.3"]]
+        },
+        {
+          "says": "With ramen noodles that were still a little soggy after 18 minutes, one reader took the vegetables off and baked just the noodles for another 8 to 10 minutes. They came out perfect, chewy and crunchy.",
+          "tried": [["540.1", "547.1"]],
+          "change": [
+            {"step": "bake-noodles", "replace": ["another 15 to 18 minutes.", "another 15 to 18 minutes. If they are still soggy, take the vegetables off and bake just the noodles for another 8 to 10 minutes."]}
+          ]
+        },
+        {
+          "says": "How thickly to spread the noodles is a matter of taste. One reader, who made it with fewer noodles the second time, says they came out crispier in a thinner layer, and that it was even tastier with more vegetables and sauce to the noodles. Another says not to spread them too thin, so that some stay soft on the bottom while others crisp on top.",
+          "tried": [["333.4", "333.5"]],
+          "against": ["394.3"]
+        },
+        {
+          "says": "One reader found there were about double the noodles needed, and another thought there may have been a tad too many for everything else. A third used more than the recipe calls for, because that is what the package held, and it was a hit.",
+          "tried": ["286.2", "333.3"],
+          "against": [["320.1", "320.3"]]
+        },
+        {
+          "says": "The noodles can clump or stick. One reader’s husband suggested cutting them with scissors so they clump less. Another’s, which were brown rice pad thai noodles, stuck together out of the oven but not at all the next day. A third had a bunch of ramen stick to the pan, even though it had been tossed in oil.",
+          "tried": ["286.3", ["306.2", "306.5"], ["386.2", "386.3"]]
+        },
+        {
+          "says": "One reader has always hated stir-frying noodles because they stick to the wok, and finds crisping them in the oven the perfect solution. Another says it is a great way to make a pile of noodles without that.",
+          "tried": [["357.1", "357.2"], "503.3"]
+        },
+        {
+          "says": "One reader crisped part of the finished noodles again for 10 minutes before eating, then mixed them with the rest. They were extra crispy and delicious.",
+          "tried": [["501.1"]]
+        },
+        {
+          "says": "Many readers used dried ramen, the kind sold as soup, without the flavor packets, and the author says it would be perfect. Some used 2 packs and some 3; one gives the size as 3 ounces each. Two cooked it for a minute less than usual, and one of them, who was surprised at how good it was, thinks real egg noodles would probably have been better. For another the ramen got somewhat crispy.",
+          "tried": [["179.1", "266.2"], "268.2", ["237.2", "237.9"], ["276.1", "276.2", "276.5"], "299.3", "308.2", "327.3", "288.1", "386.2", ["539.1", "540.1"], "491.1"],
+          "said": ["258.1"],
+          "change": [
+            {"step": "boil-noodles", "item": "egg noodles", "set": {"item": "dried ramen noodles", "qty": "3 (3-ounce) packages", "also": null, "note": "without the flavor packets"}}
+          ]
+        },
+        {
+          "says": "Three readers boiled their noodles for a minute less than the package says before they went in the oven, one with Chinese egg noodles and two with ramen.",
+          "tried": ["282.3", "237.2", "276.2"],
+          "change": [
+            {"step": "boil-noodles", "replace": ["cook according to the package instructions, or until al dente, about 4 to 5 minutes.", "cook them for 1 minute less than the package says."]}
+          ]
+        },
+        {
+          "says": "Rice noodles are the gluten-free choice for several readers. One used maifun-style rice noodles several times, and they worked perfectly. Another used rice noodles with cubed tempeh, and it was delicious. The author doesn’t know whether they will crisp as well, but says they will work.",
+          "tried": ["82.2", ["270.2", "270.3"]],
+          "said": ["66.1"],
+          "change": [
+            {"step": "boil-noodles", "item": "egg noodles", "set": {"item": "rice noodles", "note": null}}
+          ]
+        },
+        {
+          "says": "Other gluten-free noodles readers used: brown rice ramen, which tasted great but broke up more than they wanted, a millet and brown rice ramen that is fantastic, and a corn and rice spaghetti. One reader’s gluten-free ramen needed a lot more sauce than the recipe gives.",
+          "tried": [["62.1", "62.2", "99.1"], "437.3", "80.4", "444.2"]
+        },
+        {
+          "says": "Two readers warn that rice noodles may dry out in the oven. One thinks it best to soak dried ones in hot water and toss them with the roasted vegetables at the end. A family with two children under 4 did much the same: they found the oven an unnecessary step for rice noodles, since the children couldn’t chew the crunchy ones, and just roasted the vegetables, made the noodles and stirred up the sauce.",
+          "tried": [["435.1", "435.2", "435.3"]],
+          "said": [["64.1", "64.2"], "76.3"]
+        },
+        {
+          "says": "Fresh noodles are fine, the author says; if they need any boiling, do that first. One reader put fresh lo mein noodles straight on the sheet pan, and they got hard and burned. Another points out that fresh noodles still need cooking, just for less time than dried. One used a 454-gram package of fresh chow mein noodles and doubled the sauce, and couldn’t believe how good it was.",
+          "tried": [["295.2", "295.3", "295.5"], ["442.2", "442.3"]],
+          "said": [["54.1", "54.2"], ["297.1", "297.2"]]
+        },
+        {
+          "says": "Thin egg noodles were best for a reader who also tried others they had on hand, including fresh Korean jja-jang wheat noodles and flat rice noodles: the crunchy bits are still crunchy and satisfying, but tender. The ones they liked best are thin, dried and yellow, and labeled “Cantonese style noodles” at their Asian market. Another used Cantonese egg noodles the first time and thin Pennsylvania Dutch-style egg noodles the second, with almost the same results. A third needed a trip to an Asian grocery for the egg noodles, and found them a good choice, with just the right amount of crisp.",
+          "tried": [["450.1", "450.2", "456.1", "456.2", "456.3"], "394.4", "353.2"]
+        },
+        {
+          "says": "Two readers could not find egg noodles with any egg in them. One could find only regular noodles colored with yellow dye, even at an Asian grocery store.",
+          "tried": ["376.2", "472.4"]
+        },
+        {
+          "says": "One reader’s daughter has an egg allergy, so they used udon, and it crisped up fabulously.",
+          "tried": ["549.3"],
+          "change": [
+            {"step": "boil-noodles", "item": "egg noodles", "set": {"item": "udon", "note": null}}
+          ]
+        },
+        {
+          "says": "Italian pasta stands in too. Whole wheat capellini crisped up nicely for one reader. One used leftover spaghetti, and one whole wheat spaghetti. The author sees no reason why regular spaghetti would not work.",
+          "tried": ["246.2", "374.2", "435.1"],
+          "said": ["150.1"]
+        },
+        {
+          "says": "One reader used soba. Asked about soba or ramen, the author thinks ramen might be better at getting crisp in places, but that it depends on the kind.",
+          "tried": ["503.4"],
+          "said": ["537.1"]
+        },
+        {
+          "says": "One reader used thin German spaetzle noodles and says they were quite thirsty: with them they would make half again as much sauce.",
+          "tried": [["406.4", "406.8"]]
+        },
+        {
+          "says": "Asked about mung bean noodles, the author is not sure they would get crisp, but says they will work.",
+          "said": ["390.1"]
+        },
+        {
+          "says": "For a low-carb version, one reader used spaghetti squash in place of the noodles. It stayed moist even after roasting twice, and never got crispy. They ate it and thought the flavors great, but will try something else next time. Another added spaghetti squash along with the noodles, and says it works great as one more vegetable but wouldn’t be at all the same without the noodles.",
+          "tried": [["198.2", "198.3", "198.4"], ["216.2", "216.3"]]
+        },
+        {
+          "says": "One reader suggests leaving out the noodles and adding marinated chicken strips to the roasted vegetables, because the bites they had without noodles were just as good. Another suggests shirataki noodles, without knowing how they would do on a sheet pan.",
+          "tried": [["190.1", "190.2"]],
+          "said": [["192.1", "192.3"]]
+        },
+        {
+          "says": "Several readers want more sauce. Two doubled it, one of them with nearly twice the noodles, and a third says to double it if you have lots of vegetables. One who used gluten-free ramen will double it next time. One doubled the noodles and tripled the sauce. Another found theirs less saucy than the photo and will make a little more.",
+          "tried": ["442.2", "505.2", "331.3", ["444.2", "444.5"], "355.2", "288.4"],
+          "change": [
+            {"step": "mix-seasoning", "item": "toasted sesame oil", "set": {"qty": "2 tablespoons"}},
+            {"step": "mix-seasoning", "item": "soy sauce", "set": {"qty": "6 tablespoons"}},
+            {"step": "mix-seasoning", "item": "tamari", "set": {"qty": "6 tablespoons"}},
+            {"step": "mix-seasoning", "item": "coconut aminos", "set": {"qty": "6 tablespoons"}},
+            {"step": "mix-seasoning", "item": "vegetarian stir-fry sauce", "set": {"qty": "2 tablespoons"}},
+            {"step": "mix-seasoning", "item": "white pepper", "set": {"qty": "1/2 teaspoon"}},
+            {"step": "mix-seasoning", "item": "garlic", "set": {"qty": "2 small cloves"}}
+          ]
+        },
+        {
+          "says": "It was too salty for one reader, who wouldn’t salt the vegetables first, given the soy sauce that comes after. Another found the soy seasoning a little on the salty side.",
+          "tried": [["434.2", "434.3"], "384.1"],
+          "change": [
+            {"step": "roast-vegetables", "item": "kosher salt", "remove": true},
+            {"step": "roast-vegetables", "replace": [", and season with salt.", "."]}
+          ]
+        },
+        {
+          "says": "The white pepper completely overpowered the sauce for one reader, who couldn’t make out the garlic and will leave the pepper out next time. A second could taste nothing else. Theirs is a funky Chinese one, and they once read that French white pepper is totally different, so they wonder whether the author has that. A third has Chinese white pepper and found it did not overwhelm the sauce at all. They had mixed the sauce first and then prepped everything, and wonder if it needs to sit.",
+          "tried": [["416.4", "416.5", "416.6"], ["418.1", "418.2", "419.1", "419.2"]],
+          "against": [["422.2", "422.3"]],
+          "change": [
+            {"step": "mix-seasoning", "item": "white pepper", "remove": true}
+          ]
+        },
+        {
+          "says": "One reader kept thinking the dish needed acid, and will add rice vinegar next time, or perhaps a squeeze of lime. Another added a splash of rice vinegar and chile oil to the sauce, and it was great. The reader who used spaghetti squash added some vinegar and chile paste.",
+          "tried": ["299.1", "293.2", "198.4"],
+          "said": ["299.2"],
+          "change": [
+            {"step": "mix-seasoning", "add": {"item": "rice vinegar", "note": "a splash"}},
+            {"step": "mix-seasoning", "add": {"item": "chile oil", "note": "a splash"}}
+          ]
+        },
+        {
+          "says": "Several readers wanted heat. In the sauce they put a bit of chile garlic paste, or a bit of crushed red pepper; others had chile flakes and extra hoisin on their own portion, or sriracha.",
+          "tried": ["308.2", "470.7", "346.1", "544.3"]
+        },
+        {
+          "says": "A teaspoon of honey in the sauce is one reader’s addition, if you like a little sweet with your savory. Another calls it a great idea, and had been thinking of raw sugar.",
+          "tried": ["451.1"],
+          "said": [["460.1", "460.2"]],
+          "change": [
+            {"step": "mix-seasoning", "add": {"qty": "1 teaspoon", "item": "honey"}}
+          ]
+        },
+        {
+          "says": "Several readers put ginger in the sauce. One added a smidge, one grated some in, and one used it in place of the garlic.",
+          "tried": ["331.4", "323.4", "343.2", "503.5"],
+          "change": [
+            {"step": "mix-seasoning", "add": {"item": "fresh ginger", "note": "grated, amount not given"}}
+          ]
+        },
+        {
+          "says": "The garlic was a bit raw for one reader, since the sauce goes on at the end. They might try garlic powder. Another went up to 3 cloves.",
+          "tried": ["345.6", "286.2"]
+        },
+        {
+          "says": "Readers changed the stir-fry sauce. One used a mix of oyster and hoisin sauces, and another fish sauce in place of the hoisin. One had neither hoisin nor garlic and still found the dish really good.",
+          "tried": ["228.3", "525.2", ["306.1", "306.3"]]
+        },
+        {
+          "says": "One reader made their own marinade, and calls it stellar because of the broad bean paste and fresh five-spice powder. It had 1 tablespoon broad bean paste, 2 tablespoons five-spice, brown sugar, soy sauce, rice wine vinegar, sesame oil, a splash of hot sauce, garlic and ginger.",
+          "tried": [["493.1", "494.1", "495.1", "497.1"]]
+        },
+        {
+          "says": "One reader, who often makes noodles in the oven for a large family, gives a really easy sauce: equal parts oyster sauce, cooking oil and soy sauce, and a dash of sesame oil.",
+          "tried": [["232.2", "232.4"]]
+        },
+        {
+          "says": "One reader put the soy seasoning on the noodles and asparagus by accident before baking, and it still turned out great. Another baked the noodles with all of their marinade on. A third thinks the author’s TikTok shows the soy mixture poured over before the oven, unlike the written recipe.",
+          "tried": [["291.3", "291.4"], "499.1"],
+          "said": ["86.1"]
+        },
+        {
+          "says": "Asked about using the sauce from the author’s takeout-style sesame noodles, she says that she wouldn’t heat it, but that you could add it just before serving or serve it on the side.",
+          "said": ["70.1"]
+        },
+        {
+          "says": "One reader doesn’t like sesame oil and used sunflower oil in its place, and was blown away by the flavors.",
+          "tried": [["274.3", "274.5"]],
+          "change": [
+            {"step": "mix-seasoning", "item": "toasted sesame oil", "set": {"item": "sunflower oil"}},
+            {"step": "mix-seasoning", "replace": ["the sesame oil", "the sunflower oil"]},
+            {"step": "bake-noodles", "item": "toasted sesame oil", "set": {"item": "sunflower oil"}},
+            {"step": "bake-noodles", "replace": ["the sesame oil", "the sunflower oil"]}
+          ]
+        },
+        {
+          "says": "Another reader had no toasted sesame oil and used canola oil, and it was still great.",
+          "tried": ["301.2"],
+          "change": [
+            {"step": "mix-seasoning", "item": "toasted sesame oil", "set": {"item": "canola oil"}},
+            {"step": "mix-seasoning", "replace": ["the sesame oil", "the canola oil"]},
+            {"step": "bake-noodles", "item": "toasted sesame oil", "set": {"item": "canola oil"}},
+            {"step": "bake-noodles", "replace": ["the sesame oil", "the canola oil"]}
+          ]
+        },
+        {
+          "says": "Two people asked about cooking for a sesame allergy. One reader answers that olive oil will do, since with the soy sauce and garlic it shouldn’t matter too much. One who used sesame thinks there is plenty of flavor without it. Another might try the oil from a jar of natural peanut butter.",
+          "said": [["171.1", "171.2"], ["175.1", "175.2"], "169.1"]
+        },
+        {
+          "says": "One reader’s husband thought there was a little too much sesame oil. The reader liked it, but will probably use a little less next time.",
+          "tried": [["327.5", "327.6"]]
+        },
+        {
+          "says": "To suit a very low-fat diet, one reader used just a spray of canola oil on the vegetables and another on the noodles, and only 1 teaspoon of sesame oil in the sauce. It was still very flavorful.",
+          "tried": [["337.3", "337.4", "338.1"]],
+          "change": [
+            {"step": "roast-vegetables", "item": "olive oil", "remove": true},
+            {"step": "roast-vegetables", "add": {"item": "canola oil", "note": "a spray"}},
+            {"step": "mix-seasoning", "item": "toasted sesame oil", "set": {"qty": "1 teaspoon"}},
+            {"step": "mix-seasoning", "replace": [", keeping back the sesame oil that you will drizzle over the noodles.", "."]},
+            {"step": "bake-noodles", "item": "toasted sesame oil", "remove": true},
+            {"step": "bake-noodles", "add": {"item": "canola oil", "note": "a spray"}},
+            {"step": "bake-noodles", "replace": ["Drizzle the noodles with the sesame oil", "Spray the noodles with the canola oil"]}
+          ]
+        },
+        {
+          "says": "The dish can take more vegetables, several readers say. One doubled the bell pepper and carrot, and it came out perfectly. Another wished they had used more carrot and cabbage.",
+          "tried": [["303.1", "303.2"], "248.4", "301.4", "306.6"],
+          "change": [
+            {"step": "roast-vegetables", "item": "bell pepper", "set": {"qty": "2"}},
+            {"step": "roast-vegetables", "item": "carrot", "set": {"qty": "2"}}
+          ]
+        },
+        {
+          "says": "Cabbage is a favorite here: napa, savoy and purple have all gone in. One reader used it in place of the broccoli. Another put half a head, sliced, on a second pan along with the noodles, in a double batch.",
+          "tried": ["248.3", "310.2", "470.6", "186.1", "331.4", ["406.3", "406.5"], "80.3", "374.2", "542.2", "549.2"]
+        },
+        {
+          "says": "Many readers added mushrooms or used them in place of something else. One used quartered mushrooms in place of the corn, and another a mix of oyster, beech and shimeji.",
+          "tried": ["179.2", "228.3", "237.2", "343.1", "374.2", "384.2", "402.2", "406.3", "444.4", "503.4", "517.2", "481.2", "525.2", "542.2"]
+        },
+        {
+          "says": "Bok choy goes in with the second round of vegetables, two readers say. One of them also used Chinese broccoli in place of regular broccoli. Others used bok choy too, and one of those sautés it in a pan.",
+          "tried": ["353.1", "515.1", "228.3", "464.2", "500.1"],
+          "change": [
+            {"step": "bake-noodles", "add": {"item": "bok choy", "note": "amount not given"}},
+            {"step": "bake-noodles", "replace": ["sugar snaps or snow peas.", "sugar snaps or snow peas, along with the bok choy."]}
+          ]
+        },
+        {
+          "says": "Water chestnuts replaced the baby corn for one reader, and another uses both.",
+          "tried": ["355.3", "464.2"],
+          "change": [
+            {"step": "bake-noodles", "item": "baby corn", "set": {"item": "water chestnuts", "qty": null, "note": "amount not given"}},
+            {"step": "bake-noodles", "replace": ["the corn,", "the water chestnuts,"]}
+          ]
+        },
+        {
+          "says": "Other vegetables readers used: summer squash, zucchini, kohlrabi, brussels sprouts, beet greens, a beet, leeks, turnips, onions, green beans, bean sprouts and green peas. Steamed, shelled edamame scattered over the top is particularly delicious in this sauce, says one. Another adds fresh mung beans just before eating, for crunch.",
+          "tried": ["179.2", "343.1", "374.2", "308.2", "237.2", "498.1", "503.4", "282.2", "320.2", "406.5", "306.2", ["98.3"], "444.4", "485.4", "510.1"]
+        },
+        {
+          "says": "One reader had neither the corn nor the asparagus or peas, and still found the dish delicious and very satisfying.",
+          "tried": ["165.2"],
+          "change": [
+            {"step": "bake-noodles", "item": "baby corn", "remove": true},
+            {"step": "bake-noodles", "item": "asparagus", "remove": true},
+            {"step": "bake-noodles", "replace": ["Add the noodles, the corn, and the asparagus, sugar snaps or snow peas.", "Add the noodles."]}
+          ]
+        },
+        {
+          "says": "One family turned out not to like warm peppers, and the cook will leave them out next time.",
+          "tried": ["515.2"],
+          "change": [
+            {"step": "roast-vegetables", "item": "bell pepper", "remove": true},
+            {"step": "roast-vegetables", "replace": ["the bell pepper, carrot, and broccoli or broccolini", "the carrot, and broccoli or broccolini"]}
+          ]
+        },
+        {
+          "says": "Asked about frozen vegetables, three readers disagree about thawing. One would defrost them first so the water can drain. One adjusts the time to account for defrosting, and says they come out softer and soggier than fresh. The third says not to thaw them. Don’t crowd them, use high heat such as 450°F, and best of all put them on a pan already heated in the oven. That reader would not mix them with the noodles, for fear that they won’t brown, and would roast the noodles afterwards at a lower heat. In this recipe, one reader just threw frozen cauliflower on the sheet with the other vegetables, and another used half a bag of green peas, thawed.",
+          "tried": ["549.2", "444.4"],
+          "said": ["109.1", ["111.1", "111.2", "111.3"], ["113.1", "113.2", "113.4", "114.1", "114.2"]]
+        },
+        {
+          "says": "Many readers added chicken. Several cooked it apart, on its own pan in the oven or in a skillet. One marinated strips in some of the soy seasoning, roasted them on a second pan and cut them into bite-size pieces before adding them. Another basted diced thighs in hoisin, soy sauce, avocado oil and rice wine vinegar and roasted them. Another marinated it in soy sauce, cooked it with the noodles and vegetables, and made a second batch of the sauce to pour on top.",
+          "tried": [["179.3", "179.4"], "479.3", "466.2", "505.2", ["340.2"], "533.4", "246.3", "402.2", "481.2"]
+        },
+        {
+          "says": "One reader marinated chicken in hoisin sauce, tamari and sesame oil for 30 minutes, browned it in a pan and added it at the end when everything gets mixed together. It turned out wonderfully.",
+          "tried": ["440.3"],
+          "change": [
+            {"step": "start", "addStep": {
+              "id": "brown-chicken",
+              "title": "Marinate the chicken 30 minutes and brown it",
+              "instruction": "Marinate the chicken in the hoisin sauce, tamari and sesame oil for 30 minutes, then brown it in a pan.",
+              "minutes": {"wait": 30},
+              "ingredients": [
+                {"item": "chicken", "unclear": true, "note": "amount not given"},
+                {"item": "hoisin sauce", "note": "amount not given"},
+                {"item": "tamari", "note": "amount not given"},
+                {"item": "sesame oil", "note": "amount not given"}
+              ],
+              "makes": "browned chicken"
+            }},
+            {"step": "finish", "add": {"from": "browned chicken"}},
+            {"step": "finish", "replace": ["drizzle the soy seasoning over everything and toss well", "add the chicken, drizzle the soy seasoning over everything and toss well"]}
+          ]
+        },
+        {
+          "says": "Tofu is a popular addition, and several readers add it. One bakes slabs, with a splash of stir-fry sauce on top, for an extra 10 minutes while chopping the vegetables. One always adds marinated cubes. One put marinated tofu in with the noodles.",
+          "tried": ["117.1", "98.3", ["301.4", "301.5"], "414.1", "499.1"]
+        },
+        {
+          "says": "Two readers added crispy tofu, one of them on top.",
+          "tried": ["282.4", "529.3"],
+          "change": [
+            {"step": "finish", "add": {"item": "tofu", "unclear": true, "note": "crispy, amount not given"}},
+            {"step": "finish", "replace": [", and serve.", ". Put the crispy tofu on top, and serve."]}
+          ]
+        },
+        {
+          "says": "One reader added frozen shrimp for the last round in the oven. Another put a little shrimp on top.",
+          "tried": ["483.2", "525.2"],
+          "change": [
+            {"step": "bake-noodles", "add": {"item": "shrimp", "note": "frozen, amount not given"}},
+            {"step": "bake-noodles", "replace": ["Return the sheet to the oven", "Add the frozen shrimp. Return the sheet to the oven"]}
+          ]
+        },
+        {
+          "says": "Ground pork cooked with a bit of ginger is an addition two readers made. One family’s children, 3 and 6, declared the dish their favorite meal ever.",
+          "tried": [["310.2", "310.3"], "470.3"],
+          "change": [
+            {"step": "finish", "add": {"item": "ground pork", "note": "cooked with a bit of ginger, amount not given"}},
+            {"step": "finish", "replace": ["drizzle the soy seasoning over everything and toss well", "add the pork, drizzle the soy seasoning over everything and toss well"]}
+          ]
+        },
+        {
+          "says": "Asked about skirt steak, the author would cook it separately, so it isn’t overcooked or underbrowned, and slice it on at the end. One reader did that with a steak: cooked it while the rest was in the oven, sliced it into strips and mixed them in.",
+          "tried": ["293.3"],
+          "said": ["262.1"]
+        },
+        {
+          "says": "Eggs go well with it. Two readers topped leftovers with an egg, runny for one, and one stirred in 4 scrambled eggs before the soy seasoning. Another scrambled some with a few drops of the soy mixture, chopped them and mixed them in.",
+          "tried": ["357.4", "369.3", "237.5", "361.1"],
+          "change": [
+            {"step": "finish", "add": {"qty": "4", "item": "eggs", "note": "scrambled"}},
+            {"step": "finish", "replace": ["drizzle the soy seasoning over everything", "add the scrambled eggs, drizzle the soy seasoning over everything"]}
+          ]
+        },
+        {
+          "says": "Other proteins readers added: salmon, leftover ham, leftover pork loin, cubed tempeh, and turkey kielbasa roasted at the end with the noodles.",
+          "tried": ["468.3", "533.4", "80.4", "503.4", "270.2", "511.1"]
+        },
+        {
+          "says": "Asked about adding a can of chickpeas, the author says the pan might be too crowded to crisp them. If you just want them warm, they need maybe 5 minutes. One reader would crisp them in the oven beforehand and toss them on each bowl at serving time.",
+          "said": [["426.2", "426.3", "426.4"], "430.1"]
+        },
+        {
+          "says": "Fry the shallot slices before adding them, says one reader, who did it for extra flavor and found it very tasty.",
+          "tried": ["335.1"],
+          "change": [
+            {"step": "finish", "item": "shallot", "set": {"note": "thinly sliced and fried"}},
+            {"step": "finish", "replace": ["Scatter the shallot or scallions", "Scatter the fried shallot or the scallions"]}
+          ]
+        },
+        {
+          "says": "Don’t skip the toasted sesame seeds and the shallot on top, one reader says; they are the perfect finishing touch.",
+          "tried": ["475.1"]
+        },
+        {
+          "says": "The servings can be small. Two people felt the recipe made less than 4 servings, one of them calling it 3, and another found it not enough for four. One reader’s husband had 4 servings himself. Others had plenty: one had enough for a couple of days, and one had lots of leftovers, with a little shrimp added.",
+          "tried": [["234.4", "234.5"], ["248.5", "248.6"], "386.1", "333.3"],
+          "against": ["200.1", "525.3"]
+        },
+        {
+          "says": "For 6 or 8 people, the author would use two trays, and says you could even put the vegetables on one and the noodles on the other to make it easier. One reader doubled the recipe on two pans and tossed it all in a bowl at the end. Another made a double batch for a party. One tripled it, with chicken, for a family of five, and it made more than two meals.",
+          "tried": [["406.3", "406.6"], "80.1", "402.2"],
+          "said": ["94.1"]
+        },
+        {
+          "says": "Leftovers are good cold, two readers say, and one finds them even better than the day it was made. Another had them for lunch and they tasted great.",
+          "tried": ["228.2", "474.2", "246.4"]
+        },
+        {
+          "says": "Asked whether it can wait an hour in a turned-off oven, the author doesn’t think it will stay crisp, but thinks it could be rewarmed. One reader who left the pan in the turned-off oven for a late husband found that it stayed hot, with the noodles still crispy.",
+          "tried": ["237.6"],
+          "said": ["380.1"]
+        },
+        {
+          "says": "The author thinks you can freeze it, but you will lose the difference between crunchy and soft. For new parents, one reader suggests bringing it fresh in a container, for them to cook in a pan themselves.",
+          "said": ["220.1", "222.1"]
+        },
+        {
+          "says": "With a broken oven, one reader made this on the stove in a skillet, sometimes putting it in the air fryer for a couple of minutes to crisp the noodles. It comes out great, they say.",
+          "tried": ["463.1"]
+        },
+        {
+          "says": "One reader turned this into sheet pan fried rice. They defrosted frozen jasmine rice in the microwave, tossed it with the sauce, which had grated ginger in it, and went on with the recipe. They call it delicious and easy. They tossed in some frozen shrimp too, roasted on their own and left undercooked by a couple of minutes.",
+          "tried": [["323.1", "323.2", "323.3", "323.4", "323.5"]]
+        },
+        {
+          "says": "Slicing the vegetables as the author does in her video really makes a difference, one reader says, especially with the scallions, and getting all the chopping done at once makes it come together quickly. Another says the prep is the most time-consuming part.",
+          "tried": [["533.5", "533.6"]],
+          "said": ["222.2"]
+        },
+        {
+          "says": "Several readers compare it with restaurant food. One says it tasted like takeout and not like a homemade substitute, one puts it above any takeout they’ve had, one husband says the same, and one more calls it better than restaurant food.",
+          "tried": ["268.3", "329.1", "322.4", "237.8"]
+        },
+        {
+          "says": "Children ate it happily in several homes, including some picky ones. In one, the picky kids declared it “not terrible”, their highest praise for anything that isn’t pizza.",
+          "tried": ["101.1", "185.2", "254.3", "404.1", "440.2", "546.2"]
+        },
+        {
+          "says": "One reader served it with a spinach, orange and carrot salad with sesame.",
+          "tried": ["237.8"]
+        }
+      ]
+    }
+  ]
+}

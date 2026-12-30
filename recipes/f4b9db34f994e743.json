@@ -1,0 +1,188 @@
+{
+  "id": "f4b9db34f994e743",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "wishbonekitchen.com, read on 2026-12-30",
+  "description": "A saucy celebration of peak-summer Sungold tomatoes, with all-day flavor from caramelized shallots and garlic, Parmesan and butter.",
+  "corrections": ["The saved copy held only a reader’s comment. The recipe was read again from the original page."],
+  "recipes": [
+    {
+      "name": "Sungold Tomato Pasta",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "large Dutch oven or pot", "note": "for the sauce"},
+        {"item": "large pot", "note": "for the pasta"},
+        {"item": "immersion blender or blender"},
+        {"item": "tongs"}
+      ],
+      "before": [
+        {
+          "title": "Bronze-cut spaghetti",
+          "text": "The added texture on the outside of bronze-cut spaghetti helps it cling to the tomato sauce. You should be able to find it at your regular grocery store, but regular pasta will work too.",
+          "source": ["7.1", "7.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "caramelize-shallots",
+          "part": "Sauce",
+          "title": "Caramelize the shallots and garlic",
+          "instruction": "Heat a large Dutch oven or pot over low heat. Add the olive oil and shallots and cook, stirring, until the shallots begin to caramelize, 5 to 7 minutes. Add the garlic and cook until just barely golden brown, about 1 minute more.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "extra-virgin olive oil"},
+            {"qty": "2 small", "item": "shallots", "note": "peeled and thinly sliced"},
+            {"qty": "5 medium cloves", "item": "garlic", "note": "peeled and thinly sliced"}
+          ],
+          "makes": "caramelized shallots and garlic",
+          "source": ["21.1", "22.1", "23.1", "31.1", "31.2", "31.3"]
+        },
+        {
+          "id": "cook-tomatoes",
+          "part": "Sauce",
+          "title": "Cook the tomatoes until jammy",
+          "instruction": "Add the tomatoes and red pepper flakes to the pot. Increase the heat to medium-high and cook, smushing the tomatoes with the back of a spoon to release their juices, until the sauce is slightly thickened and jammy, about 10 minutes. Turn off the heat.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"from": "caramelized shallots and garlic"},
+            {"qty": "4 cups", "item": "Sungold tomatoes", "note": "halved"},
+            {"qty": "1/4 teaspoon", "item": "crushed red pepper flakes"}
+          ],
+          "makes": "chunky sauce",
+          "source": ["24.1", "25.1", "32.1", "32.2", "32.3"]
+        },
+        {
+          "id": "blend-sauce",
+          "part": "Sauce",
+          "title": "Let the sauce cool, then blend it",
+          "instruction": "Let the sauce cool first. Then process it with an immersion blender or in a blender until smooth. The author begs you not to skip the blending: it is what makes sure each noodle is perfectly coated in the golden sauce.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "chunky sauce"}],
+          "makes": "smooth sauce",
+          "source": ["6.2", "32.4"]
+        },
+        {
+          "id": "boil-pasta",
+          "part": "Pasta",
+          "title": "Boil the spaghetti, but not all the way",
+          "instruction": "Fill a large pot with the water. Bring it to a boil and add the salt. Cook the spaghetti for 2 minutes less than the package instructions say. Keep the cooking water, because the sauce needs some of it.",
+          "ingredients": [
+            {"qty": "5 quarts", "item": "water"},
+            {"qty": "2 tablespoons", "item": "salt"},
+            {"qty": "1 pound", "item": "spaghetti", "note": "thick-cut, preferably bronze-cut"}
+          ],
+          "makes": ["almost-cooked spaghetti", "pasta cooking water"],
+          "source": ["26.1", "33.1", "33.2", "33.3", "34.2"]
+        },
+        {
+          "id": "finish-pasta",
+          "part": "Pasta",
+          "title": "Finish the spaghetti in the sauce",
+          "instruction": "Bring the sauce to a simmer over medium-low heat before you add the spaghetti. Using tongs, transfer the spaghetti directly to the sauce and add {1/4 cup} of the cooking water. Cook the spaghetti in the sauce for 2 minutes, stirring occasionally. Turn off the heat.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"from": "smooth sauce"},
+            {"from": "almost-cooked spaghetti"},
+            {"from": "pasta cooking water", "qty": "1/4 cup"}
+          ],
+          "makes": "sauced spaghetti",
+          "source": ["34.1", "34.2", "34.3", "35.1"]
+        },
+        {
+          "id": "add-butter",
+          "part": "Pasta",
+          "title": "Stir in the butter, Parmesan and basil",
+          "instruction": "With the heat off, add the butter, Parmesan and another {1/4 cup} of the cooking water. Stir until the sauce is glossy and emulsified, adding more cooking water as needed. Fold in the packed basil leaves.",
+          "ingredients": [
+            {"from": "sauced spaghetti"},
+            {"qty": "1/2 stick", "also": "4 tablespoons", "item": "unsalted butter"},
+            {"qty": "1 ounce", "also": "about 1/4 cup", "item": "Parmesan", "note": "freshly grated"},
+            {"from": "pasta cooking water", "qty": "1/4 cup, plus more as needed"},
+            {"qty": "1 cup", "item": "fresh basil", "note": "leaves, packed"}
+          ],
+          "makes": "finished pasta",
+          "source": ["27.1", "28.1", "29.1", "35.1", "35.2", "35.3"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve",
+          "instruction": "Plate the pasta, top with more basil and serve.",
+          "ingredients": [{"from": "finished pasta"}, {"item": "fresh basil", "note": "leaves, for garnish"}],
+          "source": ["29.1", "36.1"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "When one reader doesn’t have enough Sungolds, they add regular cherry tomatoes, and it is still delicious. They make this all summer, and freeze their extra Sungolds so they can make it in the winter.",
+          "tried": [["48.2", "48.4", "48.5"]]
+        },
+        {
+          "says": "One reader used bucatini in place of the spaghetti, their only change. They and their husband thought it probably one of the best pasta dishes they had ever had.",
+          "tried": [["49.1", "49.4"]],
+          "change": [
+            {"step": "boil-pasta", "item": "spaghetti", "set": {"item": "bucatini", "note": null}},
+            {"step": "boil-pasta", "replace": ["Boil the spaghetti", "Boil the bucatini"]},
+            {"step": "boil-pasta", "replace": ["Cook the spaghetti", "Cook the bucatini"]},
+            {"step": "boil-pasta", "makes": ["almost-cooked bucatini", "pasta cooking water"]},
+            {"step": "finish-pasta", "item": "almost-cooked spaghetti", "remove": true},
+            {"step": "finish-pasta", "add": {"from": "almost-cooked bucatini"}},
+            {"step": "finish-pasta", "replace": ["spaghetti", "bucatini"]},
+            {"step": "finish-pasta", "makes": "sauced bucatini"},
+            {"step": "add-butter", "item": "sauced spaghetti", "remove": true},
+            {"step": "add-butter", "add": {"from": "sauced bucatini"}}
+          ]
+        },
+        {
+          "says": "One reader now makes this with tagliatelle, and finds the sauce goes a lot better with it.",
+          "tried": ["56.3"],
+          "change": [
+            {"step": "boil-pasta", "item": "spaghetti", "set": {"item": "tagliatelle", "note": null}},
+            {"step": "boil-pasta", "replace": ["Boil the spaghetti", "Boil the tagliatelle"]},
+            {"step": "boil-pasta", "replace": ["Cook the spaghetti", "Cook the tagliatelle"]},
+            {"step": "boil-pasta", "makes": ["almost-cooked tagliatelle", "pasta cooking water"]},
+            {"step": "finish-pasta", "item": "almost-cooked spaghetti", "remove": true},
+            {"step": "finish-pasta", "add": {"from": "almost-cooked tagliatelle"}},
+            {"step": "finish-pasta", "replace": ["spaghetti", "tagliatelle"]},
+            {"step": "finish-pasta", "makes": "sauced tagliatelle"},
+            {"step": "add-butter", "item": "sauced spaghetti", "remove": true},
+            {"step": "add-butter", "add": {"from": "sauced tagliatelle"}}
+          ]
+        },
+        {
+          "says": "The same reader who uses tagliatelle adds a pinch of nutmeg at the tomato stage.",
+          "tried": ["56.4"],
+          "change": [
+            {"step": "cook-tomatoes", "add": {"qty": "1 pinch", "item": "nutmeg", "unclear": true}},
+            {"step": "cook-tomatoes", "replace": ["Add the tomatoes and red pepper flakes to the pot.", "Add the tomatoes, red pepper flakes and nutmeg to the pot."]}
+          ]
+        },
+        {
+          "says": "One reader had only 2 cups of Sungolds, so they halved the recipe. That worked fine, and the pasta was truly delicious. They also changed the onion and the pasta.",
+          "tried": [["51.1", "51.2", "51.3"]]
+        },
+        {
+          "says": "The same reader who halved the recipe had no shallots, and used half of a Vidalia onion. For the whole recipe, that is 1 onion.",
+          "tried": [["51.1", "51.2"]],
+          "change": [
+            {"step": "caramelize-shallots", "item": "shallots", "set": {"qty": "1", "item": "onion", "note": "Vidalia, peeled and thinly sliced"}},
+            {"step": "caramelize-shallots", "replace": ["Add the olive oil and shallots and cook, stirring, until the shallots begin", "Add the olive oil and onion and cook, stirring, until the onion begins"]},
+            {"step": "caramelize-shallots", "replace": ["Caramelize the shallots and garlic", "Caramelize the onion and garlic"]},
+            {"step": "caramelize-shallots", "makes": "caramelized onion and garlic"},
+            {"step": "cook-tomatoes", "item": "caramelized shallots and garlic", "remove": true},
+            {"step": "cook-tomatoes", "add": {"from": "caramelized onion and garlic"}}
+          ]
+        },
+        {
+          "says": "The same reader used a third of a box of whole-wheat spaghetti for their half recipe.",
+          "tried": ["51.2"]
+        },
+        {
+          "says": "One reader, who gives this 11 out of 10, says the only thing to change is to add salt.",
+          "tried": [["53.2", "53.3"]]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": ["page.50", "page.52"]
+}

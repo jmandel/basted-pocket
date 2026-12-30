@@ -1,0 +1,84 @@
+{
+  "id": "bfd3185653aa3713",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "seriouseats.com, read on 2026-12-30",
+  "description": "A quick, light spring supper of blanched fava beans and raw carrots with lemon and shallot, served on ricotta with toast.",
+  "incomplete": "The page describes how to make this salad but gives no amounts for anything in it. They are on a separate page, “Easy Fava Bean and Carrot Salad With Ricotta Recipe”.",
+  "corrections": [
+    "The page gives no amounts. It names its ingredients only as it describes the cooking.",
+    "The page says a squeeze pops the blanched beans out of their skins, but not whether to do it before or after the carrots go into the ice bath. It is given here once everything is drained."
+  ],
+  "recipes": [
+    {
+      "name": "Fava Bean and Carrot Salad with Fresh Ricotta",
+      "equipment": [{"item": "very sharp, thin knife", "note": "to slice the carrots; a vegetable peeler or a mandoline will also do"}],
+      "before": [
+        {
+          "title": "Do very little",
+          "text": "Spring produce benefits from lazy cooking. Generally, the less you do to it, the better.",
+          "source": ["11.2", "11.3", "12.1"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "blanch-favas",
+          "title": "Shell and blanch the fava beans",
+          "instruction": "Pop the fava beans out of their pods, but leave the skin on each bean. Blanch them in boiling water for just about 1 minute, then shock them in ice water. Leave them in the ice bath for now. Beans blanched in their skins turn a better-looking emerald green and also taste better. Without the skin they come out pale.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"item": "fresh fava beans", "note": "in their pods; amount not given"},
+            {"item": "water", "note": "for boiling"},
+            {"item": "ice water", "note": "for the ice bath"}
+          ],
+          "asides": [{"kind": "know", "text": "The page links to the author’s guide to blanching spring vegetables, which has more details."}],
+          "makes": "blanched fava beans in their ice bath",
+          "source": ["13.1", "13.2", "14.2", "15.1", "15.2"]
+        },
+        {
+          "id": "slice-carrots",
+          "title": "Slice the carrots into the ice bath",
+          "instruction": "Slice the carrots thinly with a very sharp, thin knife, or with a vegetable peeler or a mandoline if you’d like. Drop them straight into the same ice bath as the fava beans. The ice water helps the uncooked carrots curl nicely and gives them a crisper texture.",
+          "ingredients": [{"from": "blanched fava beans in their ice bath"}, {"item": "carrots", "note": "amount not given"}],
+          "makes": "chilled fava beans and carrots",
+          "source": ["16.1"]
+        },
+        {
+          "id": "skin-favas",
+          "title": "Drain, then pop the beans out of their skins",
+          "instruction": "Drain the fava beans and carrots. Each bean has a skin around it, which is far easier to remove now that the beans have been blanched. A little squeeze should pop the bean right out.",
+          "ingredients": [{"from": "chilled fava beans and carrots"}],
+          "asides": [{"kind": "know", "text": "The page does not say whether to skin the beans before or after the carrots go into the ice bath."}],
+          "makes": "skinned fava beans and drained carrots",
+          "source": ["14.1", "16.2"]
+        },
+        {
+          "id": "dress-salad",
+          "title": "Dress the salad",
+          "instruction": "Toss the fava beans and carrots with some olive oil, the lemon juice, lemon zest and shallot. If the carrots have attractive, tender greens, you can add those too.",
+          "ingredients": [
+            {"from": "skinned fava beans and drained carrots"},
+            {"item": "extra-virgin olive oil", "note": "some; amount not given"},
+            {"item": "lemon juice", "note": "amount not given"},
+            {"item": "lemon zest", "note": "amount not given"},
+            {"qty": "1", "item": "shallot", "note": "thinly sliced"},
+            {"item": "carrot greens", "optional": true, "note": "from the carrots, if attractive and tender"}
+          ],
+          "makes": "salad",
+          "source": ["16.2", "16.3"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve on ricotta with toast",
+          "instruction": "As it is, this is a side salad. To make it a light lunch or supper, serve it on top of a healthy dollop of ricotta, along with some slices of hearty toast drizzled with olive oil.",
+          "ingredients": [
+            {"from": "salad"},
+            {"item": "ricotta", "note": "good quality, a healthy dollop"},
+            {"item": "bread", "note": "hearty, some slices, toasted"},
+            {"item": "olive oil", "note": "to drizzle on the toast"}
+          ],
+          "source": ["17.1"]
+        }
+      ]
+    }
+  ]
+}

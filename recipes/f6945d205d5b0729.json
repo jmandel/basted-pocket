@@ -1,0 +1,302 @@
+{
+  "id": "f6945d205d5b0729",
+  "sourceHash": "ea1eb842bf52",
+  "corrections": [
+    "The page gives a total of 2 hours, but the oxtails alone simmer for 2 to 3 hours.",
+    "The page says to cover the oxtails with liquid, but never says what liquid. We have kept its words."
+  ],
+  "misfits": [
+    {
+      "source": "enough liquid to completely cover the meat",
+      "problem": "A liquid the page never names cannot be an ingredient row, so nothing for it appears in the list.",
+      "did": "Kept \"liquid\" in the instruction, and said in an aside and in corrections that the page does not name it."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Oxtail and Butter Beans",
+      "yield": "Serves 4",
+      "totalMinutes": 120,
+      "equipment": [{"item": "large pot", "qty": "1"}],
+      "steps": [
+        {
+          "id": "season-oxtails",
+          "title": "Season the oxtails",
+          "instruction": "Season the oxtails with the salt and pepper. Set aside.",
+          "ingredients": [
+            {"qty": "4 pounds", "item": "oxtails"},
+            {"qty": "2 teaspoons", "item": "kosher salt", "note": "coarse"},
+            {"qty": "2 teaspoons", "item": "black pepper"}
+          ],
+          "makes": "seasoned meat",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "brown-oxtails",
+          "title": "Brown the oxtails in batches",
+          "instruction": "In a large pot, heat the oil over medium heat. Add a batch of the oxtails, taking care not to crowd the pot. Brown them for about 3 minutes per side, scraping the bits off the bottom of the pot. You want a deep-brown crust to form on the outside. Move the oxtails to a plate. When all of them are browned, drain some of the oil, leaving about {=2 tablespoons} in the pot.",
+          "minutes": {"active": 3, "per": "side"},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "vegetable oil"},
+            {"from": "seasoned meat"}
+          ],
+          "asides": [{"kind": "repeat", "text": "Brown the rest of the oxtails in batches, moving each batch to the plate as it is done."}],
+          "makes": ["browned meat", "oil left in the pot"],
+          "source": ["2.1", "2.2", "2.3", "2.4"]
+        },
+        {
+          "id": "cook-aromatics",
+          "title": "Cook the onions, spices and peppers",
+          "instruction": "Add the scallions, onions, Worcestershire sauce, curry powder, paprika, allspice berries and thyme to the pot, and sauté until the onions are translucent, about 5 minutes. Add the Scotch bonnet peppers, the stock paste or bouillon cube, the tomato paste and the browning sauce, and stir for 1 minute. Add the garlic and ginger, and sauté for another 30 seconds.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"from": "oil left in the pot"},
+            {"qty": "4", "item": "scallions", "note": "trimmed and chopped"},
+            {"qty": "2 large", "item": "yellow onions", "note": "chopped"},
+            {"qty": "2 tablespoons", "item": "Worcestershire sauce"},
+            {"qty": "2 tablespoons", "item": "curry powder", "note": "Jamaican"},
+            {"qty": "2 teaspoons", "item": "smoked paprika"},
+            {"qty": "12", "item": "allspice berries", "note": "whole, also called pimento seeds"},
+            {"qty": "4 sprigs", "item": "fresh thyme"},
+            {"qty": "2", "item": "Scotch bonnet peppers", "note": "pierced through the flesh with a paring knife"},
+            {"or": [
+              {"qty": "2 tablespoons", "item": "chicken stock concentrated paste", "note": "concentrated paste"},
+              {"qty": "1", "item": "chicken bouillon cube", "note": "in cube form"}
+            ]},
+            {"qty": "2 tablespoons", "item": "tomato paste"},
+            {"qty": "4 teaspoons", "item": "browning sauce", "note": "preferably Grace brand"},
+            {"qty": "4 large cloves", "item": "garlic", "note": "grated"},
+            {"qty": "1 teaspoon", "item": "fresh ginger", "note": "freshly grated"}
+          ],
+          "asides": [{"kind": "know", "text": "Worcestershire sauce is traditional, and balances the dish’s earthy, spicy and sweet flavors."}],
+          "makes": "seasoned onion base",
+          "source": ["3.1", "3.2", "3.3", "intro.3"]
+        },
+        {
+          "id": "simmer-oxtails",
+          "title": "Simmer the oxtails for 2 to 3 hours",
+          "instruction": "Return the oxtails to the pot, along with enough liquid to completely cover them. Bring to a boil, then let simmer, stirring occasionally, until tender, about 2 to 3 hours. The time depends on the size of the oxtails and how tender you like them.",
+          "minutes": {"wait": 120},
+          "ingredients": [{"from": "seasoned onion base"}, {"from": "browned meat"}],
+          "asides": [
+            {"kind": "know", "text": "The page does not say what liquid to use."},
+            {"kind": "know", "text": "This step alone takes as long as the page’s total time of 2 hours, or longer."}
+          ],
+          "makes": "tender stew",
+          "source": ["4.1", "4.2", "intro.2"]
+        },
+        {
+          "id": "add-beans",
+          "title": "Heat the butter beans in the stew",
+          "instruction": "Add the butter beans and heat them through, about 5 minutes, or up to 10 or 15 if you like a more tender bean.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "tender stew"},
+            {"qty": "2 (15-ounce) cans", "item": "canned butter beans", "note": "drained and rinsed"}
+          ],
+          "makes": "stew with beans",
+          "source": ["5.1"]
+        },
+        {
+          "id": "finish",
+          "title": "Take out the whole spices and serve",
+          "instruction": "Remove the thyme sprigs and Scotch bonnet peppers. Remove the allspice berries as you see them, if you like. Taste and adjust the seasoning. Serve hot, with rice and peas, and sweet plantains.",
+          "ingredients": [
+            {"from": "stew with beans"},
+            {"item": "rice and peas", "note": "for serving"},
+            {"item": "sweet plantains", "note": "for serving"}
+          ],
+          "source": ["5.2", "5.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is a hearty, warming dish inspired by Jamaican and West Indian oxtail stews. Oxtail benefits from a long cooking time: here it falls off the bone, in an incredibly rich gravy with a lot of body. The butter beans add a slight bite to counter the tender meat.",
+          "source": ["intro.1", "intro.2", "intro.4"]
+        },
+        {
+          "title": "Serving",
+          "text": "Sop up the gravy with naan or roti, or serve it over coconut rice and peas.",
+          "source": ["intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One Scotch bonnet pepper gave plenty of heat for one reader.",
+          "tried": [10],
+          "change": [
+            {"step": "cook-aromatics", "item": "Scotch bonnet peppers", "set": {"qty": "1"}},
+            {"step": "cook-aromatics", "replace": ["Add the Scotch bonnet peppers", "Add the Scotch bonnet pepper"]},
+            {"step": "finish", "replace": ["Scotch bonnet peppers", "Scotch bonnet pepper"]}
+          ]
+        },
+        {
+          "says": "If you do not tolerate much heat, one reader used 1 Scotch bonnet pepper, did not pierce it, simmered it with the oxtails for only 30 minutes, and then took it out. The heat was still strong in the finished dish, but not too spicy for them.",
+          "tried": [3],
+          "change": [
+            {"step": "cook-aromatics", "item": "Scotch bonnet peppers", "set": {"qty": "1", "note": "whole, not pierced"}},
+            {"step": "cook-aromatics", "replace": ["Add the Scotch bonnet peppers", "Add the Scotch bonnet pepper"]},
+            {"step": "simmer-oxtails", "replace": ["how tender you like them.", "how tender you like them. Take out the Scotch bonnet pepper after 30 minutes of simmering."]},
+            {"step": "finish", "replace": ["Remove the thyme sprigs and Scotch bonnet peppers.", "Remove the thyme sprigs."]}
+          ]
+        },
+        {
+          "says": "Do not cut the Scotch bonnets or let them burst, says a Jamaican-born reader who puts a whole one in everything they cook. They warn that two in 4 pounds of oxtails makes a very spicy pot. Another reader thinks that piercing them is a great way to add the heat.",
+          "tried": [22],
+          "against": [5],
+          "change": [{"step": "cook-aromatics", "item": "Scotch bonnet peppers", "set": {"note": "whole, not cut or pierced"}}]
+        },
+        {
+          "says": "One reader, who does not like it too spicy, used jalapeño in place of the Scotch bonnets, and it was delicious.",
+          "tried": [7],
+          "change": [
+            {"step": "cook-aromatics", "item": "Scotch bonnet peppers", "set": {"item": "jalapeño"}},
+            {"step": "cook-aromatics", "replace": ["Scotch bonnet peppers", "jalapeños"]},
+            {"step": "finish", "replace": ["Scotch bonnet peppers", "jalapeños"]}
+          ]
+        },
+        {
+          "says": "In place of the Scotch bonnets, one reader uses habaneros or serranos. Another used fresh chipotles, and an Indian curry powder because that is what they had, and found it had enough heat and plenty of umami.",
+          "tried": [12, 28]
+        },
+        {
+          "says": "Two Jamaican readers say there is no need for curry powder.",
+          "said": [18, 20],
+          "change": [
+            {"step": "cook-aromatics", "item": "curry powder", "remove": true},
+            {"step": "cook-aromatics", "replace": ["Worcestershire sauce, curry powder, paprika", "Worcestershire sauce, paprika"]}
+          ]
+        },
+        {"says": "One reader feels that the Jamaican spice really adds something to the flavor.", "tried": [5]},
+        {
+          "says": "For a Jamaican country-style oxtail, one Jamaican reader says you can use molasses instead of the Worcestershire and browning sauces. They also mention using ketchup instead, but not in place of what.",
+          "said": [20]
+        },
+        {"says": "One comment just names Gravy Master browning sauce.", "said": [4]},
+        {
+          "says": "Have everything measured and prepped before you start, one reader says, because once the browning sauce goes in, things begin to burn quickly.",
+          "tried": [10]
+        },
+        {
+          "says": "You do not need all the oil to start, one reader says. A Jamaican reader likes to brown oxtails with no oil at all, because they have a lot of their own.",
+          "tried": [10, 18]
+        },
+        {
+          "says": "One Jamaican reader calls the browning crucial, and says it helps to release the oxtail’s natural flavor as it boils, and makes the dish even more delicious. They add the oxtails to oil in the pan and stir them a few times for about 5 to 10 minutes.",
+          "said": [20]
+        },
+        {
+          "says": "The oxtails need longer, two readers say. One found it took a bit more than 3 hours for the meat to be fall-off-the-bone tender. The other says a good oxtail needs 4 hours one day, a night in the fridge, and 3 hours the next, at a low temperature the whole time.",
+          "tried": [28],
+          "said": [25]
+        },
+        {
+          "says": "One Jamaican reader browns the oxtails, then puts them in a pressure cooker with the seasonings for 20 minutes. They take out the juices and freeze them for 15 minutes to set the fat, then continue the recipe with the gravy and the oxtails. The key, they say, is a touch of Sweet Baby Ray’s.",
+          "tried": [18]
+        },
+        {
+          "says": "One reader starts the stew in a Dutch oven on the stove, brings it to a boil, and moves it to a 325°F oven for 2 1/2 hours. They make it with short ribs or lamb shanks.",
+          "tried": [23],
+          "change": [
+            {"step": "season-oxtails", "replace": ["Season the oxtails with", "Heat the oven to 325°F. Season the oxtails with"]},
+            {"step": "simmer-oxtails", "replace": ["Simmer the oxtails for 2 to 3 hours", "Cook the oxtails in the oven for 2 1/2 hours"]},
+            {
+              "step": "simmer-oxtails",
+              "replace": [
+                "Bring to a boil, then let simmer, stirring occasionally, until tender, about 2 to 3 hours. The time depends on the size of the oxtails and how tender you like them.",
+                "Bring to a boil on the stove, then move the pot to the oven and cook until tender, 2 1/2 hours. The time depends on the size of the oxtails and how tender you like them."
+              ]
+            },
+            {"step": "simmer-oxtails", "minutes": {"wait": 150}},
+            {"recipe": {"equipment": [{"item": "Dutch oven", "qty": "1"}]}}
+          ]
+        },
+        {
+          "says": "The recipe works very well, one reader says, but for a much thicker sauce they suggest taking the meat out after cooking, straining the liquid through a sieve, and reducing it for about 30 minutes. Add it back when you put the beans in, ideally the following day.",
+          "said": [2],
+          "change": [
+            {
+              "step": "simmer-oxtails",
+              "addStep": {
+                "id": "reduce-gravy",
+                "title": "Strain and reduce the gravy",
+                "instruction": "Take the meat out of the pot. Strain the liquid through a sieve, then return it to the heat and reduce it for about 30 minutes, to make a much thicker sauce. If you can, stop here and finish the dish the following day.",
+                "minutes": {"active": 30},
+                "ingredients": [{"from": "tender stew"}],
+                "makes": ["cooked meat", "thick gravy"]
+              }
+            },
+            {"step": "add-beans", "item": "tender stew", "remove": true},
+            {"step": "add-beans", "add": {"from": "cooked meat"}},
+            {"step": "add-beans", "add": {"from": "thick gravy"}},
+            {"step": "add-beans", "replace": ["Add the butter beans and heat them through,", "Put the meat and gravy together in the pot, add the butter beans, and heat them through,"]},
+            {"step": "finish", "replace": ["Take out the whole spices and serve", "Season and serve"]},
+            {"step": "finish", "replace": ["Remove the thyme sprigs and Scotch bonnet peppers. Remove the allspice berries as you see them, if you like. ", ""]}
+          ]
+        },
+        {
+          "says": "Readers have used short ribs in place of the oxtails, and one found the dish delicious with either. Others suggest them too: one calls trimmed short ribs the best substitute, one says English-cut ones with the bone should work, and one calls them decent.",
+          "tried": [23, 28],
+          "said": [16, 21, 24, 29],
+          "change": [
+            {"step": "season-oxtails", "item": "oxtails", "set": {"item": "beef short ribs"}},
+            {"step": "season-oxtails", "replace": ["oxtails", "short ribs"]},
+            {"step": "brown-oxtails", "replace": ["oxtails", "short ribs"]},
+            {"step": "simmer-oxtails", "replace": ["oxtails", "short ribs"]}
+          ]
+        },
+        {
+          "says": "Beef neck bones are another substitute. One reader says they are great, far cheaper, and easy to find at Asian supermarkets, and another uses them instead of oxtail.",
+          "tried": [32],
+          "said": [31],
+          "change": [
+            {"step": "season-oxtails", "item": "oxtails", "set": {"item": "beef neck bones"}},
+            {"step": "season-oxtails", "replace": ["oxtails", "neck bones"]},
+            {"step": "brown-oxtails", "replace": ["oxtails", "neck bones"]},
+            {"step": "simmer-oxtails", "replace": ["oxtails", "neck bones"]}
+          ]
+        },
+        {
+          "says": "Flanken is an idea from two readers who do not say they tried it. One keeps a kosher kitchen and cannot get anything from the back end of the cow, and thinks it is beefy, fatty and bony like oxtail. The other also wonders about beef shank.",
+          "said": [29, 30]
+        },
+        {
+          "says": "One reader makes it with short ribs or lamb shanks, and with dried butter beans soaked overnight. They leave out the browning sauce and Scotch bonnets, use 2 tablespoons of Better Than Bouillon beef paste instead of chicken, and add 2 diced carrots. It is very hearty, and delicious the second day.",
+          "tried": [23]
+        },
+        {
+          "says": "Oxtails are easy to find in Mexican markets, says one reader in Orange County, California, who cannot find butter beans anywhere. Another says any good meat market can order oxtails.",
+          "said": [9, 13]
+        },
+        {
+          "says": "One reader used to find cheap and very good oxtails in a “dog food” freezer at a Whole Foods outside Boston. Another, who has worked in the meat industry, says never to buy meat marked “dog food” for people. They say it often comes from diseased animals, and is very old or close to rotten.",
+          "tried": [26],
+          "said": [6]
+        },
+        {"says": "If you cannot get butter beans, one reader says similar beans will do. They think these are called lima beans in the US, and are almost the same.", "said": [8]},
+        {
+          "says": "One reader used fresh lima beans the second time they made it, and cooked them before adding them to the oxtails. It was delicious.",
+          "tried": [14],
+          "change": [
+            {"step": "add-beans", "item": "canned butter beans", "set": {"item": "fresh lima beans", "qty": null, "note": "cooked, amount not given"}},
+            {"step": "add-beans", "replace": ["Heat the butter beans in the stew", "Heat the lima beans in the stew"]},
+            {"step": "add-beans", "replace": ["Add the butter beans", "Add the lima beans"]}
+          ]
+        },
+        {
+          "says": "One reader suggests cooking your own beans instead of using canned, and adding some of their cooking liquid to the stew.",
+          "said": [29]
+        },
+        {
+          "says": "One reader likes to add an extra can of butter beans, and serves the stew with coconut rice. The leftovers are fantastic, they say.",
+          "tried": [28],
+          "change": [{"step": "add-beans", "item": "canned butter beans", "set": {"qty": "3 (15-ounce) cans"}}]
+        },
+        {"says": "One reader made a beef stew with the remaining gravy, and it was scrumptious. Another thinks the aromatic base could easily be the start of a soup.", "tried": [11], "said": [3]},
+        {"says": "For a different oxtail stew, without hot peppers or curry, one reader suggests Craig Claiborne’s, in the New York Times cookbook. It is the best they have eaten.", "said": [13]}
+      ]
+    }
+  ],
+  "readersSkipped": [1, 15, 17, 19, 27]
+}

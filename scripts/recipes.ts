@@ -109,7 +109,7 @@ const digits = (s: string) => s
   .replace(/\ban? (minute|hour|day) or (?:so|two)\b/gi, '1 or 2 $1s')
   .replace(/\bthree[- ]quarters of an? /gi, '3/4 ')
   .replace(/\b(?:the|an) (?:remaining|extra|additional|other) (?=(?:teaspoon|tablespoon|cup)\b)/gi, '1 ')
-  .replace(/⁄/g, '/')
+  .replace(/[\u200b-\u200d\ufeff]/g, '').replace(/⁄/g, '/')
   .replace(/\b(?:an? |the (?:remaining|other) )?(teaspoon|tablespoon|cup) and a (half|quarter|third)\b/gi, (_, u, f) => `1 ${({ half: '1/2', quarter: '1/4', third: '1/3' } as Record<string, string>)[f.toLowerCase()]} ${u}s`)
   .replace(/^([\d½¼¾][\d/ ½¼¾]*) C (?=[A-Z])/, '$1 cups ')
   .replace(/([\d½¼¾⅓⅔]) ?T\b/g, '$1 tablespoons').replace(/(\d) ?gr\b/g, '$1 g')
@@ -322,11 +322,11 @@ function check(overlay: Overlay, id: string): Result {
     });
     for (const step of r.steps) if (/(?:^|[.;,] |\band )(?:bake|roast)\b(?! in\b)/i.test(step.instruction) && !/\boven\b|\brack\b|\bbroiler\b|\bgrill\b/i.test(step.instruction)) look.push(`"${step.title}" bakes or roasts; do the words say to put it in the oven?`);
     r.steps.forEach((step, n) => {
-      if (!/\beverything\b|\ball (?:of )?the (?:ingredients|rest)\b/i.test(step.instruction)) return;
+      // Someone who measured from the list at the top has all of it in front of them.
       const later = new Set(r.steps.slice(n + 1).filter(s => s.part === step.part).flatMap(s => s.ingredients ?? []).flatMap(i => (isMade(i) ? [] : eachBought(i).filter(b => b.qty).map(b => b.item))));
-      const shared = (step.ingredients ?? []).flatMap(i => (isMade(i) ? [] : eachBought(i).filter(b => b.qty && later.has(b.item)).map(b => b.item)));
-      const said = shared.filter(b => !new RegExp(`(?:half|third|quarter|some|part|most|rest|remaining|of) (?:of )?(?:the )?[a-z ,]*${b.toLowerCase().split(' ').at(-1)!.replace(/s$/, '')}`, 'i').test(step.instruction));
-      if (said.length) look.push(`"${step.title}" says "everything", but a later step uses more ${[...new Set(said)].join(' and ')}; do the words say to keep some back?`);
+      const shared = [...new Set((step.ingredients ?? []).flatMap(i => (isMade(i) ? [] : eachBought(i).filter(b => b.qty && later.has(b.item)).map(b => b.item))))].filter(b => !/\b(?:salt|pepper|water)$/.test(b));
+      const said = shared.filter(b => !new RegExp(`(?:\\}|half|halves|third|thirds|quarter|some|part|most|rest|remaining|each|more|all but) ?(?:of |each )*(?:of )?(?:the )?[a-z ,'’-]*${b.toLowerCase().split(' ').at(-1)!.replace(/s$/, '')}`, 'i').test(step.instruction));
+      if (said.length) look.push(`"${step.title}" uses only part of the ${said.join(' and ')}, and a later step uses more; do the words say so?`);
     });
     for (const [name, used] of made) if (!used) errors.push(`${at}"${name}" is made but never used`);
   }

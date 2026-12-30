@@ -104,7 +104,7 @@
           "id": "bake-cake",
           "part": "Cake",
           "title": "Bake the cake",
-          "instruction": "Pour the batter into the prepared pan. Bake for 40 to 50 minutes, until a skewer inserted into the center comes out clean. Rotate the pan at 30 minutes, so that the cake cooks evenly.",
+          "instruction": "Pour the batter into the prepared pan. Bake in the oven for 40 to 50 minutes, until a skewer inserted into the center comes out clean. Rotate the pan at 30 minutes, so that the cake cooks evenly.",
           "minutes": {"wait": 40},
           "ingredients": [{"from": "batter"}, {"from": "prepared pan"}],
           "makes": "baked cake",
@@ -286,7 +286,7 @@
             {"step": "prepare-pan", "replace": ["Heat the oven and prepare the pan", "Heat the oven and prepare the muffin tins"]},
             {"step": "prepare-pan", "replace": ["Grease the inside of a 12-cup Bundt pan with butter and dust it with the flour and cocoa, taking care to coat the pan entirely.", "Grease the muffin tins with butter and dust them with the flour and cocoa, taking care to coat them entirely."]},
             {"step": "bake-cake", "replace": ["Bake the cake", "Bake the cupcakes"]},
-            {"step": "bake-cake", "replace": ["Pour the batter into the prepared pan. Bake for 40 to 50 minutes, until a skewer inserted into the center comes out clean. Rotate the pan at 30 minutes, so that the cake cooks evenly.", "Pour the batter into the prepared muffin tins. Bake for 17 minutes, until a skewer inserted into the center comes out clean."]},
+            {"step": "bake-cake", "replace": ["Pour the batter into the prepared pan. Bake in the oven for 40 to 50 minutes, until a skewer inserted into the center comes out clean. Rotate the pan at 30 minutes, so that the cake cooks evenly.", "Pour the batter into the prepared muffin tins. Bake in the oven for 17 minutes, until a skewer inserted into the center comes out clean."]},
             {"step": "bake-cake", "minutes": {"wait": 17}}
           ]
         },

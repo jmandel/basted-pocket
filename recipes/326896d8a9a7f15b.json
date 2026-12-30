@@ -1,0 +1,313 @@
+{
+  "id": "326896d8a9a7f15b",
+  "sourceHash": "2adc61fbf0e3",
+  "recipes": [
+    {
+      "name": "Chickpea and Herb Fatteh",
+      "yield": "Serves 6",
+      "totalMinutes": 570,
+      "equipment": [
+        {"item": "large saucepan", "qty": "1", "grows": true},
+        {"item": "baking sheet", "qty": "1", "grows": true, "note": "lined with parchment"},
+        {"item": "small frying pan"},
+        {"item": "food processor"},
+        {"item": "garlic press"},
+        {"item": "sieve"},
+        {"item": "large platter with a lip", "qty": "1", "grows": true}
+      ],
+      "before": [
+        {
+          "title": "Plan ahead",
+          "text": "Be sure to soak the chickpeas the night before. You can also cook the chickpeas and prepare all the toppings in advance. Make the herb paste and toss everything together just before serving, so that it stays green and vibrant and the fatteh is the right consistency.",
+          "source": ["intro.2", "intro.3"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soak-chickpeas",
+          "part": "Chickpeas",
+          "title": "Soak the chickpeas for at least 8 hours",
+          "instruction": "Put the dried chickpeas and {1 1/2 teaspoons} of the baking soda in a large bowl. Pour in enough cold water to cover them by about 1 inch (3 cm). Let them soak at room temperature for at least 8 hours or up to overnight.",
+          "minutes": {"wait": 480, "atLeast": true},
+          "ingredients": [
+            {"qty": "12 ounces", "also": "350 g", "item": "dried chickpeas"},
+            {"qty": "1 1/2 teaspoons", "item": "baking soda"},
+            {"item": "water", "note": "cold, for soaking"}
+          ],
+          "makes": "soaked chickpeas",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "simmer-chickpeas",
+          "part": "Chickpeas",
+          "title": "Heat the oven and simmer the chickpeas",
+          "instruction": "Heat the oven to 375°F (190°C) for the pita. Drain the chickpeas well and put them in a large saucepan with the remaining baking soda and the water. Bring to a simmer over medium-high heat, then lower the heat to medium. Cook until the chickpeas are soft but keep a slight bite, 30 to 35 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"from": "soaked chickpeas"},
+            {"qty": "1 teaspoon", "item": "baking soda"},
+            {"qty": "6 cups", "also": "1 1/2 liters", "item": "water"}
+          ],
+          "asides": [{"kind": "careful", "text": "The cooking time can vary greatly depending on your chickpeas. Check them at the 20-minute mark to see how long you need."}],
+          "makes": "simmered chickpeas",
+          "source": ["2.1", "3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "finish-chickpeas",
+          "part": "Chickpeas",
+          "title": "Salt and finish the chickpeas",
+          "instruction": "Add the salt and keep cooking until the chickpeas are supertender, 5 to 10 minutes more. Use a slotted spoon to lift out {2/3 cup} ({100 g}) of the chickpeas, drained, and set them aside. Keep the rest warm in their liquid over low heat until you are ready to serve.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"from": "simmered chickpeas"}, {"qty": "1 1/4 teaspoons", "item": "kosher salt"}],
+          "makes": ["reserved chickpeas", "warm chickpeas in their liquid"],
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "bake-pita",
+          "during": "simmer-chickpeas",
+          "part": "Toppings",
+          "title": "Bake the pita",
+          "instruction": "Toss the pita with {2 tablespoons} of the oil, the za’atar, salt and pepper, and spread it out on a baking sheet lined with parchment. Bake in the hot oven until golden and crisp, about 12 minutes, tossing halfway through. Set aside to cool.",
+          "minutes": {"wait": 12},
+          "ingredients": [
+            {"qty": "1", "also": ["about 3 1/2 ounces", "100 g"], "item": "pita", "note": "round, white or whole-wheat, pocket opened up, roughly torn into small 1-inch (2 to 3 cm) pieces"},
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "1 tablespoon", "item": "za’atar"},
+            {"qty": "1/4 teaspoon", "item": "kosher salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "toasted pita",
+          "source": ["5.1", "5.2", "5.3"]
+        },
+        {
+          "id": "make-tahini-sauce",
+          "during": "simmer-chickpeas",
+          "part": "Toppings",
+          "title": "Make the tahini sauce",
+          "instruction": "In a medium bowl, whisk everything together until smooth and pourable. The sauce will thicken as it sits.",
+          "ingredients": [
+            {"qty": "1/3 cup", "also": "80 g", "item": "tahini"},
+            {"qty": "1 1/2 tablespoons", "item": "lemon juice", "note": "fresh"},
+            {"qty": "1 clove", "item": "garlic", "note": "crushed with a garlic press"},
+            {"qty": "1/3 cup", "also": "70 ml", "item": "water"},
+            {"qty": "1/4 teaspoon", "item": "kosher salt"}
+          ],
+          "makes": "tahini sauce",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "make-chile-oil",
+          "during": "simmer-chickpeas",
+          "part": "Toppings",
+          "title": "Make the chile oil",
+          "instruction": "Put the oil and red-pepper flakes in a small frying pan. Heat over medium heat until gently bubbling and fragrant, about 4 minutes. Add the paprika, take the pan off the heat and set it aside.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "2 1/2 tablespoons", "item": "olive oil"},
+            {"qty": "1/2 teaspoon", "item": "red-pepper flakes"},
+            {"qty": "1/4 teaspoon", "item": "sweet paprika"}
+          ],
+          "makes": "chile oil for drizzling",
+          "source": ["7.1", "7.2", "7.3"]
+        },
+        {
+          "id": "make-herb-paste",
+          "part": "To serve",
+          "title": "Blitz the herb paste",
+          "instruction": "When you are ready to serve, put the reserved chickpeas in a food processor with the herbs, lemon juice, garlic, cumin, salt, pepper and oil. Blitz until smooth, then transfer to a large mixing bowl.",
+          "ingredients": [
+            {"from": "reserved chickpeas"},
+            {"qty": "3/4 cup", "also": "30 g", "item": "cilantro", "note": "packed, leaves and tender stems, roughly chopped"},
+            {"qty": "2/3 cup", "also": "30 g", "item": "fresh parsley", "note": "packed, leaves and tender stems, roughly chopped"},
+            {"qty": "2/3 cup", "also": "30 g", "item": "chives", "note": "fresh, roughly chopped"},
+            {"qty": "2 1/2 tablespoons", "item": "lemon juice", "note": "fresh"},
+            {"qty": "2 cloves", "item": "garlic", "note": "crushed with a garlic press"},
+            {"qty": "1 teaspoon", "item": "cumin seeds", "note": "toasted, then roughly crushed"},
+            {"qty": "1/4 teaspoon", "item": "kosher salt"},
+            {"item": "black pepper", "note": "a good grind"},
+            {"qty": "3 tablespoons", "item": "olive oil"}
+          ],
+          "makes": "herb paste",
+          "source": ["8.1", "8.2"]
+        },
+        {
+          "id": "mix-chickpeas",
+          "part": "To serve",
+          "title": "Mix the chickpeas with the herb paste",
+          "instruction": "Drain the warm chickpeas in a sieve set over a bowl, to catch their liquid. Add the chickpeas and {3/4 cup} ({170 ml}) of the liquid to the herb paste, and mix well to combine. You want the chickpeas to be well coated and the whole mixture to be saucy, but not overly wet. Add a couple more tablespoons of the liquid if you wish, then discard the rest.",
+          "ingredients": [{"from": "warm chickpeas in their liquid"}, {"from": "herb paste"}],
+          "makes": "herbed chickpeas",
+          "source": ["9.1", "9.2", "9.3"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Top and serve",
+          "instruction": "Transfer the chickpeas to a large platter with a lip. Drizzle lightly with some of the tahini sauce, then with all of the chile oil. Sprinkle with half of the pita. Serve warm, with the rest of the tahini sauce and pita alongside.",
+          "ingredients": [
+            {"from": "herbed chickpeas"},
+            {"from": "tahini sauce"},
+            {"from": "chile oil for drizzling"},
+            {"from": "toasted pita"}
+          ],
+          "source": ["10.1", "10.2", "10.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What fatteh is",
+          "text": "Fatteh is a popular Middle Eastern dish made with stale bread and accompanied by a host of hearty ingredients.",
+          "source": ["intro.1"]
+        },
+        {
+          "title": "What to serve with it",
+          "text": "Serve it for brunch, with eggs, or as a vegetarian main course with cooked seasonal vegetables.",
+          "source": ["intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader forgot to soak the chickpeas and boiled them from dried. It turned out just fine. They do not say how long that took.",
+          "tried": [1],
+          "change": [
+            {"step": "soak-chickpeas", "removeStep": true},
+            {"step": "simmer-chickpeas", "item": "soaked chickpeas", "remove": true},
+            {"step": "simmer-chickpeas", "add": {"qty": "12 ounces", "also": "350 g", "item": "dried chickpeas"}},
+            {"step": "simmer-chickpeas", "replace": ["Drain the chickpeas well and put them", "Put the dried chickpeas"]},
+            {"step": "simmer-chickpeas", "replace": ["keep a slight bite, 30 to 35 minutes.", "keep a slight bite."]},
+            {"step": "simmer-chickpeas", "minutes": {"wait": "until ready"}}
+          ]
+        },
+        {
+          "says": "One reader’s chickpeas overcooked and broke down, and they wish they had checked them at 10 and 15 minutes. The flavors were good, but the texture was lacking, and the herb sauce was voluminous and fluffy, almost like a chunky curry.",
+          "tried": [8],
+          "change": [{"step": "simmer-chickpeas", "replace": ["Check them at the 20-minute mark", "Check them at 10 and 15 minutes"]}]
+        },
+        {
+          "says": "Three readers cooked the chickpeas in an Instant Pot. One used garlic cloves, salt and bay leaves, with no soaking, and found the dish amazing. Another says to do 30 minutes next time, and a third overcooked theirs, though the dish was still delicious.",
+          "tried": [5, 9, 15]
+        },
+        {
+          "says": "If you use an Instant Pot, leave out the baking soda, one reader warns. Their chickpeas foamed up and started coming out of the vent.",
+          "tried": [15]
+        },
+        {
+          "says": "The baking soda helps remove the outer skins of the chickpeas, one reader explains, which makes them smoother. For canned chickpeas, they rinse them well, then warm them in a dry skillet over low heat with about a tablespoon of baking soda until dry and coated. They then rinse them several times in a bowl, skimming off the skins as they float up. They recommend this for hummus, and say the difference in texture is amazing.",
+          "said": [17]
+        },
+        {
+          "says": "One reader used canned chickpeas for a faster weeknight meal, and it was great. Another plans to try them to speed things up.",
+          "tried": [19],
+          "said": [12]
+        },
+        {
+          "says": "How many cans? One reader found that one was not enough and that two still left it too saucy. They think 3 would have been right for the amount of sauce.",
+          "tried": [23]
+        },
+        {
+          "says": "One reader’s chickpeas simmered until nearly dry, so they put the herb mixture straight into the pot instead of straining the chickpeas and mixing them again. The flavors were terrific.",
+          "tried": [7]
+        },
+        {
+          "says": "It is a lot of work, several readers say. For two it was almost worth it, or something to do again when there is time, and one took longer than they had allowed but found it worth it. Another thinks it needs too many bowls and pans, and would make it for a party but not as an everyday dish.",
+          "tried": [3, 10, 11, 12, 15, 24]
+        },
+        {
+          "says": "One reader does not bother with the purée. They just add the herbs, tahini and chile oil to the chickpeas, and top each bowlful with za’atar croutons. It is simpler, still super delicious, and has become a standard weeknight dish.",
+          "tried": [14]
+        },
+        {
+          "says": "After cooking this, one reader feels strongly that there is a simpler way. Heat a few cans of chickpeas with a little cumin, garlic, salt and a dash of superfine sugar, and pour them over decent store-bought pita chips. Buzz herbs, garlic, lemon and tahini together and drizzle that on top, sprinkle with za’atar, and scoop it up with more pita.",
+          "said": [20]
+        },
+        {
+          "says": "One reader suggests a looser version. Toss oven-toasted pita chunks with a third of a can of chickpeas, and make the rest of the can into a hearty hummus, with lots of parsley and any Middle Eastern spice mix you have. Drizzle with chile oil and with tahini thinned with lemon juice. They would add roasted cauliflower florets, or even a few scrambled eggs.",
+          "said": [22]
+        },
+        {
+          "says": "One reader says to use only a third of the salt, because otherwise the dish is way too salty.",
+          "said": [13]
+        },
+        {
+          "says": "One reader enjoyed it quite a bit, but it needed very generous squeezes of lemon to bring out the flavors. Another felt it needed preserved lemon, or something, to bring it to life.",
+          "tried": [6, 8]
+        },
+        {
+          "says": "One reader had only parsley, and it was enough to make the dish really delicious.",
+          "tried": [3],
+          "change": [
+            {"step": "make-herb-paste", "item": "cilantro", "remove": true},
+            {"step": "make-herb-paste", "item": "chives", "remove": true},
+            {"step": "make-herb-paste", "replace": ["with the herbs, lemon juice", "with the parsley, lemon juice"]}
+          ]
+        },
+        {
+          "says": "Two readers had no chives. It tasted good without them, says one, who thinks scallions would be a good substitute. The other also had not nearly enough parsley, and the herb purée was voluminous all the same.",
+          "tried": [5, 15],
+          "change": [{"step": "make-herb-paste", "item": "chives", "remove": true}]
+        },
+        {
+          "says": "One reader could find neither za’atar nor sumac, so they made their own za’atar with amchur powder in place of the sumac, and loved it.",
+          "tried": [25]
+        },
+        {
+          "says": "Double the pita, two readers did. A third would make much more of it to go alongside, especially since you have bought the whole package, and just warmed up extra.",
+          "tried": [12, 24, 25],
+          "change": [{"step": "bake-pita", "item": "pita", "set": {"qty": "2", "also": ["about 7 ounces", "200 g"]}}]
+        },
+        {
+          "says": "The pita can be stale, one reader points out, since fatteh is traditionally made with stale bread, but it does not have to be.",
+          "said": [26]
+        },
+        {
+          "says": "Two readers used naan instead of pita. One of them used Trader Joe’s garlic naan, with a bought sesame chile oil, and would take the same shortcuts again.",
+          "tried": [5, 8]
+        },
+        {
+          "says": "The chile oil is pretty zippy, one reader says. They put only a small amount on each portion, and the rest in a bowl with a spoon so that people could add more.",
+          "tried": [25],
+          "change": [
+            {
+              "step": "serve",
+              "replace": ["then with all of the chile oil.", "then with a small amount of the chile oil. Put the rest in a bowl with a spoon, so that people can add more."]
+            }
+          ]
+        },
+        {
+          "says": "One reader served it in separate bowls, about 2 cups each, and added the toppings to each one.",
+          "tried": [25]
+        },
+        {
+          "says": "One reader added merguez sausage, and it was a good addition.",
+          "tried": [19]
+        },
+        {
+          "says": "One reader, who calls the dish a much elevated hummus, might add a drizzle of pomegranate molasses for one more kick.",
+          "said": [24],
+          "change": [
+            {"step": "serve", "add": {"item": "pomegranate molasses", "note": "a drizzle"}},
+            {"step": "serve", "replace": ["then with all of the chile oil.", "then with all of the chile oil and the pomegranate molasses."]}
+          ]
+        },
+        {
+          "says": "One reader found that it made 3 or 4 servings, not 6, and will double it next time.",
+          "tried": [2],
+          "change": [{"recipe": {"yield": "Serves 3 to 4"}}]
+        },
+        {
+          "says": "One reader cooked a whole pound of chickpeas and froze half for another day.",
+          "tried": [3]
+        },
+        {
+          "says": "For several readers the dish did not look like the photo. Three of them still found it delicious or enjoyed it, and the fourth, whose chickpeas overcooked, says the flavors were good.",
+          "tried": [2, 5, 8, 15]
+        },
+        {
+          "says": "One family, including children of 10 and 12, ate it up with crudités and cauliflower rice. Another reader served it with kale.",
+          "tried": [5, 8]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [4, 16, 18, 21, 27]
+}
