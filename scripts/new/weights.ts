@@ -9,11 +9,15 @@ const sum = (all: Array<{ low: number; high: number } | undefined>) =>
   all.length && all.every(x => x !== undefined) ? all.reduce((a, b) => ({ low: a.low + b.low, high: a.high + b.high })) : undefined;
 const times = (p: Part, by: number | undefined) => (by ? { low: p.low * by, high: p.high * by } : undefined);
 
+/** The size of one, read as an amount: "15-ounce", "roughly 7-ounce", "3- to 6-inch". */
+const sizeOf = (p: Part) => (p.size ? readAmount(p.size.replace(/^roughly /, 'about ').replace(/-(?=[a-z])/g, ' ').replace(/-(?= to)/, ''))?.parts[0] : undefined);
+const timesSize = (p: Part, size: Part, by: number) => ({ low: p.low * size.low * by, high: p.high * size.high * by });
+
 /** The weight an amount states itself: "6 ounces", or the ounces in "2 (15-ounce) cans". */
 function stated(p: Part) {
   if (p.unit?.g) return times(p, p.unit.g);
-  const size = p.size && readAmount(p.size.replace(/-(?=[a-z])/g, ' ').replace(/-(?= to)/, ''))?.parts[0];
-  return size && size.unit?.g ? { low: p.low * size.low * size.unit.g, high: p.high * size.high * size.unit.g } : undefined;
+  const size = sizeOf(p);
+  return size?.unit?.g ? timesSize(p, size, size.unit.g) : undefined;
 }
 
 /** The ways a cup of this food can be cut or packed, when they weigh differently and the recipe names none of them. */
@@ -55,6 +59,9 @@ export function grams(b: Bought): Grams | undefined {
     if (tiny && !weights?.[p.unit!.one]) return times(p, perMl && perMl * tiny);
     if (p.unit?.ml) return times(p, perMl && perMl * p.unit.ml);
     if (stated(p)) return stated(p);
+    // "1 (2-inch) piece" of a food with a weight per inch, such as ginger.
+    const size = sizeOf(p);
+    if (size?.unit?.one === 'inch' && weights?.inch) return timesSize(p, size, weights.inch);
     // "2 large", "3 cloves", "1 small clove", "4".
     const sizes = [p.unit?.one, ...p.words].filter(w => w && w !== 'whole') as string[];
     return times(p, weights && (sizes.length ? [[...p.words, p.unit?.one].filter(Boolean).join(' '), ...sizes].map(w => weights[w]).find(w => w !== undefined) : Object.values(weights)[0]));

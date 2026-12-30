@@ -3,7 +3,7 @@ import './catalog.ts';
 import { FOODS } from './foods.ts';
 import { grams, unclearForms } from './weights.ts';
 
-const table = { name: 'testfood', aisle: 'none', density: { chopped: 0.5, sliced: 0.25 }, weights: { medium: 110, large: 150, clove: 3 } };
+const table = { name: 'testfood', aisle: 'none', density: { chopped: 0.5, sliced: 0.25 }, weights: { medium: 110, large: 150, clove: 3, inch: 8 } };
 
 const onion = { ...FOODS.onion };
 Object.assign(FOODS.onion!, { density: table.density, weights: table.weights });
@@ -22,6 +22,10 @@ test('grams', () => {
   expect(o('1', undefined, ['3 pounds 12 ounces'])).toEqual([1701, 1701, 'recipe']);
   expect(o('1 1/2 to 2 pounds')).toEqual([680, 907, 'recipe']);
   expect(o('2 (15-ounce) cans')).toEqual([851, 851, 'recipe']);
+  expect(o('1 (roughly 7-ounce)')).toEqual([198, 198, 'recipe']);
+  expect(o('2 (1 1/2-inch) pieces')).toEqual([24, 24, 'table']);
+  expect(o('1 (3- to 6-inch) piece')).toEqual([24, 48, 'table']);
+  expect(o('1 (6 x 4-inch) piece')).toBeUndefined();
   expect(o('1 cup + 1 large')).toEqual([268, 268, 'table']);
   expect(o('1 sprig')).toBeUndefined();
   expect(unclearForms({ qty: '1 cup', item: 'onion' })).toEqual(['chopped', 'sliced']);
