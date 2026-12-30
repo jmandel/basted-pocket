@@ -1,5 +1,6 @@
 import { expect, test } from 'bun:test';
 import { scaleText, scaleYield } from './scale.ts';
+import { severalOf } from './lines.ts';
 
 const cases: Array<[string, number, string]> = [
   ['1 cup/126 grams all-purpose flour', 2, '2 cups/252 grams all-purpose flour'],
@@ -37,4 +38,11 @@ test('yield', () => {
   expect(scaleYield('8 to 10 servings (about 4 quarts)', 0.5)).toBe('4 to 5 servings (about 2 quarts)');
   expect(scaleYield('Makes 16 (6 to 8 servings)', 2)).toBe('Makes 32 (12 to 16 servings)');
   expect(scaleYield('One 9-inch loaf', 2)).toBe('One 9-inch loaf');
+});
+
+test('several pans', () => {
+  for (const [one, many] of [
+    ['large roasting pan', 'large roasting pans'], ['9-by-13-inch baking dish', '9-by-13-inch baking dishes'], ['sheet pan', 'sheet pans'],
+    ['Dutch oven or stockpot, at least 10 quarts', 'Dutch ovens or stockpots, at least 10 quarts'], ['cast-iron pan with a lid, such as a 12-inch pan', 'cast-iron pans with a lid, such as a 12-inch pan'],
+  ]) expect(severalOf(one!)).toBe(many!);
 });

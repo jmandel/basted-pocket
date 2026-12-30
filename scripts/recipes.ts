@@ -101,7 +101,7 @@ function problems(id: string): string[] {
 }
 
 const AMOUNT = /\d+\s*[½¼¾⅓⅔⅛⅜⅝⅞]|[½¼¾⅓⅔⅛⅜⅝⅞]|\d+\s+\d+\/\d+|\d+\/\d+|\d*\.\d+|\d+/g;
-const UNIT = /^[\s-]*(teaspoons?|tsps?|tablespoons?|tbsps?|tbs|cupfuls?|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kg|millilit(?:er|re)s?|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|["”″]|centim(?:eter|etre)s?|cm|mm|(?:[°º]|degrees)\s?(?:celsius|fahrenheit|[CF](?![a-z]))|[°º]|[CF]|degrees?|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
+const UNIT = /^[\s-]*(teaspoons?|tsps?|tablespoons?|tbsps?|tbs|cupfuls?|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kilograms?|kg|millilit(?:er|re)s?|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|["”″]|centim(?:eter|etre)s?|cm|mm|(?:[°º]|degrees)\s?(?:celsius|fahrenheit|[CF](?![a-z]))|[°º]|[CF]|degrees?|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
 const NUMBER_WORDS: Record<string, number> = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, 'forty-five': 45 };
 
 /** "two and a half hours" and "an hour" as digits, so times written in words are compared too. */
@@ -118,7 +118,7 @@ const digits = (s: string) => s
   .replace(/\ba (?=\d[\d/ ½¼¾]*-(?:inch|cm) (?:piece|knob|stick))/gi, '1 x ')
   .replace(/\b(one|two|three|four) (?=(?:[½¼¾⅓⅔⅛]|\d\/\d)-(?:ounce|pound|inch))/gi, '$1 x ')
   .replace(/(?<!half )\ban inch\b/gi, '1 inch')
-  .replace(/([\d½¼¾⅓⅔]) (?:heaping|heaped|rounded|level|scant|loosely packed|packed|loose) (?=tea|table|tsp|tbsp|cup)/gi, '$1 ')
+  .replace(/([\d½¼¾⅓⅔]) (?:heaping|heaped|rounded|level|scant|loosely packed|lightly packed|firmly packed|packed|loose) (?=tea|table|tsp|tbsp|cup)/gi, '$1 ')
   .replace(/\b(\d{2,}) ?[x×] ?(?=\d+ ?cm)/gi, '$1 cm x ')
   .replace(/(\d)[oº] ?([CF])\b/g, '$1°$2')
   .replace(/\bhalf an inch\b/gi, '1/2 inch')
@@ -153,6 +153,7 @@ function unitName(text: string): string {
   if (/^cup/i.test(text)) return 'cup';
   if (/^centi/i.test(text)) return 'cm';
   if (/^milli/i.test(text)) return 'ml';
+  if (/^kilo/i.test(text)) return 'kg';
   if (/^["”″]$/.test(text)) return 'inch';
   const one = text.toLowerCase().replace(/s$/, '');
   return findUnit(text)?.one ?? findUnit(one)?.one ?? TIMES[one] ?? one;

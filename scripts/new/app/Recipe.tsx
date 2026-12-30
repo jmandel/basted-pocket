@@ -3,7 +3,7 @@
 import { Fragment, useEffect, useMemo, useState } from 'react';
 import { readAmount, scaleAmount, writeGrams } from '../amount.ts';
 import type { Food } from '../foods.ts';
-import { others, sentence, tidy, view, type Piece, type Quantity, type View } from '../lines.ts';
+import { severalOf, others, sentence, tidy, view, type Piece, type Quantity, type View } from '../lines.ts';
 import { applyChanges, formatMinutes, isMade, madeBy, shoppingList, type Advice, type Aside, type Finding, type Note, type Recipe, type Step } from '../model.ts';
 import { scaleText, scaleYield } from '../scale.ts';
 import { Header } from './Header.tsx';
@@ -228,7 +228,7 @@ function RecipeSection({ n, data: d, base, recipe: r, failed, chosen, only, useC
       {r.before && r.before.length > 0 && <div className="before"><h3>Before you start</h3><AdviceList list={r.before} say={t => wordsOf(t.text, t.source, d.original, how, wording === 'theirs')} /></div>}
       {r.equipment && r.equipment.length > 0 && (
         <div className="before"><h3>Equipment</h3><ul>{r.equipment.map((t, k) => (
-          <li key={k}>{t.qty && `${scaleAmount(t.qty, t.grows ? Math.max(1, factor) : 1)} `}{t.item}{t.note && <span className="note">, {t.note}</span>}</li>
+          <li key={k}>{t.qty && `${scaleAmount(t.qty, t.grows ? Math.max(1, factor) : 1)} `}{t.grows && factor > 1 && t.qty === '1' ? severalOf(t.item) : t.item}{t.note && <span className="note">, {t.note}</span>}</li>
         ))}</ul></div>
       )}
       <div className="cook">

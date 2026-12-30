@@ -101,3 +101,9 @@ export function sentence(text: string): Piece[] {
   });
 }
 export const plainSentence = (text: string) => sentence(text).map(p => p.text ?? p.amount!.text).join('');
+
+/** "2 large roasting pans", for a tool the recipe names in the singular. A pan named as an example ("such as a 12-inch pan") stays. */
+export function severalOf(tool: string): string {
+  return tool.replace(/\b(?:sheet|pan|skillet|tray|pot|stockpot|Dutch oven|dish|plate|bowl|platter|tin|mold|cake round|cake form|casserole|ramekin|bag|container|saucepan|planter)(?=$|,| (?:with|or|lined|that|about|big|and)\b| \()/g,
+    (word, at: number) => (/\b(?:a|an|1) [^,]*$/.test(tool.slice(0, at)) ? word : `${word}${/sh$/.test(word) ? 'es' : 's'}`));
+}
