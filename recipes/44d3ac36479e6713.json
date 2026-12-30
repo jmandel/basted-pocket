@@ -2,8 +2,7 @@
   "id": "44d3ac36479e6713",
   "sourceHash": "7f9bbb5e5533",
   "corrections": [
-    "The saved recipe data says it serves 6. The page itself says 4 to 6 servings, which is used here.",
-    "The ingredient list points to notes about the meat, the farro and the Aleppo pepper that were not saved. The original page has them. What the page says elsewhere about the meat and the farro is in the notes here."
+    "The saved recipe data says it serves 6. The page itself says 4 to 6 servings, which is used here."
   ],
   "misfits": [
     {
@@ -39,28 +38,29 @@
             {"qty": "4 cups", "also": "960 ml", "item": "chicken stock", "note": "homemade or store-bought"},
             {"qty": "2 cups", "also": "480 ml", "item": "water", "note": "less in a pressure cooker"},
             {"or": [
-              {"qty": "1 pound", "item": "chicken thighs", "note": "boneless and skinless, cut in half crosswise"},
-              {"qty": "1 pound", "item": "lamb stew meat", "note": "boneless, cut into 1-inch cubes"}
+              {"qty": "1 pound", "item": "chicken thighs", "note": "boneless and skinless, fat left on, cut in half crosswise"},
+              {"qty": "1 pound", "item": "lamb stew meat", "note": "boneless, fat left on, cut into 1-inch cubes"}
             ]},
             {"qty": "1 1/2 cups", "also": "276 g", "item": "pearled farro"},
             {"qty": "1 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"}
           ],
           "asides": [
+            {"kind": "careful", "text": "Don’t trim the fat or sinew from the meat. It adds flavor and richness to the porridge, and breaks down completely by the end of cooking."},
             {
               "kind": "or",
-              "text": "To use a pressure cooker, put the stock, only {1 cup} ({240 ml}) water, the chicken, lamb or beef, the farro and the salt in the cooker. Seal it and bring it to high pressure, over medium-high heat for a stovetop model, or by setting an electric multi-cooker to pressure-cooker mode. Cook at high pressure for 40 minutes. On a stovetop model, adjust the heat as needed to maintain high pressure; an electric one regulates itself. Let the cooker depressurize naturally, about 15 minutes, then carefully remove the lid, letting the steam escape away from you."
+              "text": "To use a pressure cooker, put the stock, only {1 cup} ({240 ml}) water, the chicken, lamb or beef, the farro and the salt in the cooker. It takes less water because so little evaporates. Seal it and bring it to high pressure, over medium-high heat for a stovetop model, or by setting an electric multi-cooker to pressure-cooker mode. Cook at high pressure for 40 minutes. On a stovetop model, adjust the heat as needed to maintain high pressure; an electric one regulates itself. Let the cooker depressurize naturally, about 15 minutes, then carefully remove the lid, letting the steam escape away from you."
             },
-            {"kind": "careful", "text": "The starches released by the wheat start threatening to stick to the bottom of the pot at about the halfway mark. The author finds you needn’t worry too much about stirring until then."},
+            {"kind": "careful", "text": "After the first hour on the stovetop, stir more often to prevent sticking and scorching. At about the halfway mark, the starches released by the wheat start threatening to stick to the bottom of the pot. The author finds you needn’t worry too much about stirring until then."},
             {"kind": "know", "text": "You are deliberately cooking the meat long past the point of overcooked. The point is to break it down until it is pure flavor."}
           ],
           "makes": "cooked farro and meat",
-          "source": ["1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7", "1.8", "2.1", "page.18.2", "page.18.3", "page.23.3"]
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7", "1.8", "2.1", "page.18.2", "page.18.3", "page.23.3", "page.20.2", "live.5", "live.7", "live.8"]
         },
         {
           "id": "mash-porridge",
           "part": "Harissa",
           "title": "Mash to a thick porridge",
-          "instruction": "With a potato masher, vigorously mash the mixture until most of the meat is reduced to fine shreds and the harissa is very thick and starchy, about 2 minutes. You are looking for a thick, oatmeal-like consistency that just barely stands on its own. Don’t worry if it seems a little loose at first. It will thicken further as it sits. Season with more salt to taste.",
+          "instruction": "With a potato masher, vigorously mash the mixture until most of the meat is reduced to fine shreds and the harissa is very thick and starchy, about 2 minutes. The masher works better than a spatula here, because it helps release the starch. You are looking for a thick, oatmeal-like consistency that just barely stands on its own. Don’t worry if it seems a little loose at first. It will thicken further as it sits. Season with more salt to taste.",
           "minutes": {"active": 2},
           "ingredients": [{"from": "cooked farro and meat"}, {"item": "kosher salt", "note": "more, to taste"}],
           "asides": [{"kind": "or", "text": "To speed things along, blend the mixture with an immersion blender for about 30 seconds, then finish with the potato masher."}],
@@ -79,7 +79,7 @@
             {"qty": "2 tablespoons", "also": "16 g", "item": "Aleppo pepper"}
           ],
           "asides": [
-            {"kind": "know", "text": "The olive oil stretches the topping so there is enough to go around without an excess of butter, and adds some floral notes."},
+            {"kind": "know", "text": "The olive oil stretches the topping so there is enough to go around without an excess of butter, and adds some floral notes. Browning the butter and oil before the Aleppo pepper goes in adds toasty notes."},
             {"kind": "or", "text": "Many recipes skip the browning. You form a well in the center of the porridge and put a pat of butter in it to melt. The author prefers the brown butter."}
           ],
           "makes": "spiced brown butter",
@@ -98,12 +98,22 @@
         {
           "title": "Which grain",
           "text": "Harissa is usually made with korkot, or \"shelled\" wheat: wheat berries with their tough hulls removed, so that they cook somewhat faster. If you can find korkot, at an Armenian or Middle Eastern grocery store or online, you should definitely use it. Pearled farro is a very good, easily available alternative with a similar flavor, and pearled barley is an excellent backup if you can’t find that. The harissa looks slightly different with farro, whose hulls are red-hued, than with korkot, whose hulls are white.",
-          "source": ["page.14.2", "page.21.1", "page.21.2", "page.21.3", "page.21.4", "page.21.5", "page.21.6"]
+          "source": ["page.14.2", "page.21.1", "page.21.2", "page.21.3", "page.21.4", "page.21.5", "page.21.6", "live.6"]
+        },
+        {
+          "title": "Aleppo pepper",
+          "text": "Aleppo chiles are quite mild, with a hint of raisin-like, sun-dried tomato sweetness. True Aleppo pepper from Syria can no longer be imported, but chiles grown in neighboring Turkey can. Look for it at Middle Eastern markets or online. In its place you can use Korean gochugaru, or paprika plus {1/8 teaspoon} of cayenne for heat.",
+          "source": ["live.9"]
+        },
+        {
+          "title": "Storing",
+          "text": "Cool the harissa to room temperature and refrigerate it for up to 3 days. Reheat it on the stovetop, adding water {=1 tablespoon} at a time to restore its original consistency.",
+          "source": ["live.10"]
         },
         {
           "title": "Which meat",
-          "text": "The recipe was tested with both boneless chicken thighs and lamb stew meat, and both are delicious. Chicken is definitely milder. Leave the bits of fat on the thighs, because they add richness here. Cutting the meat into smaller pieces speeds up the cooking and helps the meat blend into the porridge at the end.",
-          "source": ["page.9", "page.19.3", "page.19.4", "page.19.5", "page.20.2"]
+          "text": "The recipe was tested with both boneless chicken thighs and lamb stew meat, and both are delicious. Chicken is definitely milder. Cutting the meat into smaller pieces speeds up the cooking and helps the meat blend into the porridge at the end.",
+          "source": ["page.9", "page.19.3", "page.19.4", "page.19.5"]
         },
         {
           "title": "What to serve with it",

@@ -3,7 +3,7 @@
   "sourceHash": "cd4e47c79f52",
   "corrections": [
     "Pita: the page gives no oven temperature for roasting the tomatoes and pepper. It heats the oven to 425°F (220°C) only later, for the pita.",
-    "Pineapple: the page asks for 1 teaspoon of vanilla bean paste, but its saved recipe data says 1/4 teaspoon. The page’s amount is used.",
+    "Pineapple: the page asks for 1 teaspoon of vanilla bean paste, but its saved recipe data says 1/4 teaspoon. The amount printed on the page is used.",
     "Pineapple: the page cuts one of the 2 limes into wedges, but no step uses them. They are listed with the last step so they are not lost.",
     "Rougaille: the page does not say how to prepare the garlic."
   ],
@@ -17,11 +17,6 @@
       "source": "60g unsalted butter, melted … (you’ll use up about two-thirds of the melted butter while stacking the discs) … some of the remaining melted butter",
       "problem": "One amount is brushed on in two steps, with only \"about two-thirds\" to say how it splits.",
       "did": "Listed all of it in the first of the two, and made what is left something that step makes."
-    },
-    {
-      "source": "2 limes, 1 juiced, to get 1 tbsp, the other cut into wedges",
-      "problem": "What to buy is 2 limes, but one of them is listed as its juice, and nothing adds the two together.",
-      "did": "Listed the juice, with \"from 1 lime\" in the note, and the other lime in its own row."
     },
     {
       "source": "30g coriander, leaves picked and stalks finely chopped … stir in the coriander leaves",
@@ -75,7 +70,7 @@
           "id": "raise-dough",
           "part": "Dough",
           "title": "Let the dough rise for at least 1 hour",
-          "instruction": "Oil a large bowl well and transfer the dough to it. Cover tightly, with reusable food wrap if you have it, and leave in a warm place to rise until doubled in size, at least 1 hour.",
+          "instruction": "Oil a large bowl well and transfer the dough to it. Cover tightly (the author uses reusable food wrap) and leave in a warm place to rise until doubled in size, at least 1 hour.",
           "minutes": {"wait": 60, "atLeast": true},
           "ingredients": [
             {"qty": "1/2 teaspoon", "item": "olive oil", "note": "for the bowl"},
@@ -156,7 +151,8 @@
           "instruction": "Lay one of the two large discs on a lightly floured surface and brush the top with melted butter. You will use about two-thirds of the butter while stacking the discs. Stack a smaller disc on top, brush it with butter and repeat with the remaining four small discs. Lay the second large disc on top, but do not butter the top of it. Stretch out the edges of the top and bottom discs, then pinch them together all around, so that they encase the smaller discs.",
           "ingredients": [
             {"from": "dough discs"},
-            {"qty": "60 g", "item": "unsalted butter", "note": "melted, then cooled to room temperature"}
+            {"qty": "60 g", "item": "unsalted butter", "note": "melted, then cooled to room temperature"},
+            {"item": "bread flour", "note": "extra, for dusting the work surface"}
           ],
           "makes": ["dough stack", "remaining melted butter"],
           "source": ["6.1", "6.2", "6.3", "6.4"]
@@ -176,7 +172,8 @@
           "ingredients": [
             {"from": "dough stack"},
             {"from": "remaining melted butter"},
-            {"from": "leek and cheese filling"}
+            {"from": "leek and cheese filling"},
+            {"item": "bread flour", "note": "extra, for dusting the work surface and rolling pin"}
           ],
           "makes": "filled strips",
           "source": ["7.2", "7.3", "7.4", "7.5"]
@@ -213,6 +210,7 @@
       "name": "Grilled pineapple with maple lime dressing and chile salt",
       "yield": "Serves 4",
       "totalMinutes": 55,
+      "buy": [{"qty": "2", "item": "lime", "note": "{1} juiced, {1} cut into wedges", "gives": ["lime juice", "lime"]}],
       "equipment": [{"item": "ridged grill pan", "qty": "1"}, {"item": "mortar and pestle"}],
       "before": [
         {"title": "Get ahead", "text": "If you would like to get ahead, you can grill the pineapple the day before and leave it to marinate overnight.", "source": ["page.42.3"]}
@@ -235,7 +233,7 @@
           "minutes": {"active": 2, "per": "side"},
           "ingredients": [
             {"from": "pineapple wedges"},
-            {"qty": "1 tablespoon", "item": "lime juice", "note": "from {1} lime"}
+            {"qty": "1 tablespoon", "item": "lime juice"}
           ],
           "makes": "grilled pineapple",
           "source": ["10.1"]
@@ -256,7 +254,7 @@
             ]}
           ],
           "asides": [
-            {"kind": "know", "text": "The page and its saved recipe data give different amounts of vanilla bean paste. The amount here is the page’s."}
+            {"kind": "know", "text": "The page asks for four times as much vanilla bean paste as its saved recipe data does. The amount here is the one printed on the page."}
           ],
           "makes": "warm maple syrup",
           "source": ["11.1", "page.46"]

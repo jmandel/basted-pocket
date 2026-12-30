@@ -6,11 +6,6 @@
       "source": "Omit the anchovies and use vegetarian parmesan to make this vegetarian.",
       "problem": "An alternative by the author that changes two ingredients together. Only reader findings can carry a change.",
       "did": "Put it in \"before\"."
-    },
-    {
-      "source": "1 lemon, zest finely grated, to get 2 tsp, then juiced, to get 1 tbsp",
-      "problem": "One lemon gives two foods used in three steps, and nothing says that one lemon is enough for all of them.",
-      "did": "Said \"from 1 lemon\" on the zest and \"from the same lemon\" on the juice."
     }
   ],
   "recipes": [
@@ -106,6 +101,7 @@
       "yield": "Serves 4",
       "totalMinutes": 60,
       "equipment": [{"item": "large sauté pan with a lid"}],
+      "buy": [{"qty": "1", "item": "lemon", "note": "zested, then juiced", "gives": ["lemon zest", "lemon juice"]}],
       "before": [
         {"title": "To make it vegetarian", "text": "Leave out the anchovies and use a vegetarian Parmesan.", "source": ["page.16.3"]}
       ],
@@ -131,7 +127,7 @@
             {"from": "garlic in its oil"},
             {"qty": "2", "item": "anchovies", "note": "salted, roughly chopped"},
             {"qty": "2 heads", "also": "500 g", "item": "broccoli", "note": "broken into 2 cm florets, stalks saved for another use; the weight is of the florets"},
-            {"qty": "1 teaspoon", "item": "lemon zest", "note": "finely grated, from 1 lemon"},
+            {"qty": "1 teaspoon", "item": "lemon zest", "note": "finely grated"},
             {"qty": "1/2 teaspoon", "item": "salt"},
             {"item": "black pepper", "note": "plenty"}
           ],
@@ -190,7 +186,7 @@
             {"from": "herbed pasta"},
             {"qty": "15 g", "item": "Parmesan", "note": "finely grated"},
             {"qty": "2 tablespoons", "item": "olive oil"},
-            {"qty": "1 tablespoon", "item": "lemon juice", "note": "from the same lemon"},
+            {"qty": "1 tablespoon", "item": "lemon juice"},
             {"or": [{"qty": "1/2 teaspoon", "item": "Aleppo pepper"}, {"qty": "1/4 teaspoon", "item": "chile flakes"}]}
           ],
           "source": ["13.1"]

@@ -1,0 +1,203 @@
+{
+  "id": "e38aad063639dd47",
+  "sourceHash": "02f3c6cb2f7d",
+  "corrections": [
+    "The page points to a \"tips\" section that was not in the saved copy. The tips here come from the page as read on 2026-12-30."
+  ],
+  "misfits": [
+    {
+      "source": "1 batch Japanese Milk Bread, prepared through the first rise (step 5)",
+      "problem": "An ingredient that is another recipe on the same site. Nothing links to it, and its time and its own ingredients are missing from this page and the shopping list.",
+      "did": "Listed \"milk bread dough\" and said in the note that it is a separate recipe."
+    },
+    {
+      "source": "Lightly grease an 8\" round pan … and lightly grease the parchment",
+      "problem": "The page never says what to grease with, so there is no food to list.",
+      "did": "Said \"grease\" in the step, with no ingredient row."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Ube Bibingka Custard Buns",
+      "yield": "12 filled buns",
+      "totalMinutes": 145,
+      "equipment": [
+        {"item": "baking sheet"},
+        {"item": "8-inch round pan", "qty": "1", "grows": true},
+        {"item": "parchment paper"},
+        {"item": "stand mixer with flat beater"},
+        {"item": "pastry bag with a round tip, or a plastic bag"},
+        {"item": "heavy-bottomed saucepan", "note": "for the caramel"},
+        {"item": "digital thermometer"}
+      ],
+      "before": [
+        {
+          "title": "Make ahead",
+          "text": "These buns take skill and care, but most of the parts can be made ahead, so that you only have to assemble them when you’re ready to serve. Make the pastry cream up to 4 days ahead and keep it in the refrigerator. Make the ube bibingka and the milk bread buns up to 2 days ahead and store them, well wrapped, at room temperature. When it’s time to assemble, mix the bibingka and pastry cream together, fill the buns and make the caramel.",
+          "source": ["intro.3", "live.18"]
+        },
+        {
+          "title": "Dip at the last minute",
+          "text": "The caramel loses its crunch over time because of the moisture in the air, so for the best results dip the buns only just before serving. Filled buns can wait in the refrigerator for several hours before they are dipped.",
+          "source": ["16.1", "16.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "shape-buns",
+          "part": "Buns",
+          "title": "Shape the buns and let them rise 30 to 40 minutes",
+          "instruction": "Line a baking sheet with parchment. Gently deflate the milk bread dough and divide it into {12} equal pieces, about {=56 g} each. Roll the pieces into balls and place them on the baking sheet. Cover the pan and let the buns rise until puffy, 30 to 40 minutes. Make the pastry cream and bibingka while they rise.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"qty": "1 batch", "item": "milk bread dough", "note": "Japanese milk bread, a separate recipe, prepared through the first rise (its step 5)"}],
+          "makes": "risen buns",
+          "source": ["1.1", "1.2", "1.3", "2.1"]
+        },
+        {
+          "id": "mix-pastry-cream",
+          "during": "shape-buns",
+          "part": "Pastry cream",
+          "title": "Mix the pastry cream base",
+          "instruction": "In a medium saucepan, whisk together the sugar, cornstarch, flour and salt. Add the egg yolks and stir them into the sugar mixture with a flexible spatula until it looks like coarse, wet sand. Add about {1/4 cup} (roughly {57 g}) of the milk, whisking to break up any large clumps of dry ingredients. Then gradually stream in the rest of the milk, whisking until the mixture is uniform, with no dry bits at the bottom of the pot.",
+          "ingredients": [
+            {"qty": "1/2 cup", "also": "99 g", "item": "granulated sugar"},
+            {"qty": "2 tablespoons", "also": "14 g", "item": "cornstarch"},
+            {"qty": "2 tablespoons", "also": "15 g", "item": "bread flour", "note": "unbleached"},
+            {"qty": "1 pinch", "item": "table salt"},
+            {"qty": "2 large", "item": "egg yolks"},
+            {"qty": "1 cup", "also": "227 g", "item": "milk", "note": "whole preferred"}
+          ],
+          "makes": "pastry cream base",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "cook-pastry-cream",
+          "during": "shape-buns",
+          "part": "Pastry cream",
+          "title": "Cook the pastry cream",
+          "instruction": "Set the pan over medium heat and whisk until the pastry cream begins to bubble and thickens dramatically, 6 to 8 minutes. Take it off the heat and whisk in the vanilla and cold butter until the mixture is silky and smooth. Pour it into a bowl or container and cover it with plastic wrap or parchment touching the surface directly, which keeps a skin from forming. Leave it covered until you make the filling.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"from": "pastry cream base"},
+            {"or": [
+              {"qty": "1/2 teaspoon", "item": "vanilla bean paste"},
+              {"qty": "1/2 teaspoon", "item": "vanilla extract", "note": "pure"}
+            ]},
+            {"qty": "2 tablespoons", "also": "28 g", "item": "unsalted butter", "note": "cold, cut into 1/2-inch pieces"}
+          ],
+          "makes": "pastry cream",
+          "source": ["3.4", "3.5", "4.1"]
+        },
+        {
+          "id": "mix-bibingka",
+          "during": "shape-buns",
+          "part": "Bibingka",
+          "title": "Heat the oven and mix the bibingka batter",
+          "instruction": "Heat the oven to 350°F. Lightly grease an 8-inch round pan, line the bottom with a round of parchment, and lightly grease the parchment. In a medium bowl, mix the rice flour, sugar, baking powder and salt until combined. In a large bowl, mix the egg, coconut milk, milk, melted butter and ube extract until combined. Gradually add the dry ingredients to the wet ones, whisking constantly, and keep whisking until the batter is completely uniform and free of lumps. Pour it into the pan.",
+          "ingredients": [
+            {"qty": "1/2 cup", "also": "60 g", "item": "glutinous rice flour", "note": "sweet"},
+            {"qty": "5 tablespoons", "also": "62 g", "item": "granulated sugar"},
+            {"qty": "3/4 teaspoon", "item": "baking powder"},
+            {"qty": "1 pinch", "item": "table salt"},
+            {"qty": "1 large", "item": "egg"},
+            {"qty": "1/4 cup", "also": "60 g", "item": "coconut milk"},
+            {"qty": "3 tablespoons", "also": "43 g", "item": "milk", "note": "whole preferred"},
+            {"qty": "1 tablespoon", "also": "14 g", "item": "unsalted butter", "note": "melted"},
+            {"qty": "1/2 teaspoon", "item": "ube extract"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "You can even bake the bibingka in cupcake molds. The page gives no time for that."}
+          ],
+          "makes": "bibingka batter",
+          "source": ["5.1", "6.1", "6.2", "6.3", "6.4", "6.5", "live.19.2"]
+        },
+        {
+          "id": "bake-bibingka",
+          "during": "shape-buns",
+          "part": "Bibingka",
+          "title": "Bake the bibingka 12 to 14 minutes and let it cool",
+          "instruction": "Bake for 12 to 14 minutes, or until the bibingka is firm to the touch and the center no longer jiggles. It will be a very thin cake. Let it cool completely in the pan. Leave the oven on for the buns.",
+          "minutes": {"wait": 12},
+          "ingredients": [{"from": "bibingka batter"}],
+          "makes": "cooled bibingka",
+          "source": ["7.1", "7.2", "7.3", "7.4"]
+        },
+        {
+          "id": "bake-buns",
+          "part": "Buns",
+          "title": "Bake the buns 14 to 16 minutes and let them cool",
+          "instruction": "Brush the risen buns with milk. Bake, still at 350°F, until golden brown, 14 to 16 minutes. A digital thermometer inserted into the center should read at least 190°F. Let the buns cool to room temperature on the baking sheet.",
+          "minutes": {"wait": 14},
+          "ingredients": [{"from": "risen buns"}, {"item": "milk", "note": "for brushing"}],
+          "makes": "cooled buns",
+          "source": ["8.1", "8.2"]
+        },
+        {
+          "id": "hollow-buns",
+          "part": "Filling",
+          "title": "Hollow out the buns",
+          "instruction": "Insert a piping tip, the handle of a spoon or a chopstick into the side of each bun, about halfway through. Wiggle it around assertively to make a cavity for the filling. You are aiming to push aside a lot of the bread in the center to make room.",
+          "ingredients": [{"from": "cooled buns"}],
+          "makes": "hollowed buns",
+          "source": ["9.1", "9.2"]
+        },
+        {
+          "id": "make-filling",
+          "part": "Filling",
+          "title": "Mix the filling",
+          "instruction": "Fit a pastry bag with a round tip, or cut the corner of a plastic bag to make a 1/2-inch opening. Crumble or tear the cooled bibingka into pieces and put them in the bowl of a stand mixer fitted with the flat beater. Add the pastry cream and mix on medium speed until uniform, 3 to 4 minutes. Some small pieces of bibingka are fine, but the mixture should be mostly smooth.",
+          "minutes": {"active": 3},
+          "ingredients": [{"from": "cooled bibingka"}, {"from": "pastry cream"}],
+          "makes": "ube filling",
+          "source": ["9.3", "10.1", "10.2"]
+        },
+        {
+          "id": "fill-buns",
+          "part": "Filling",
+          "title": "Fill the buns",
+          "instruction": "Work quickly, because the filling thickens as it sits. Fill the pastry bag about half full. Start with the tip of the bag inside a bun, and release the pressure as you pull it out. Repeat with the rest of the buns. Try to get about {=2 to 3 tablespoons} of filling, roughly {=35 to 40 g}, into each one.",
+          "ingredients": [{"from": "ube filling"}, {"from": "hollowed buns"}],
+          "makes": "filled buns",
+          "source": ["11.1", "11.2"]
+        },
+        {
+          "id": "make-caramel",
+          "part": "Caramel topping",
+          "title": "Make the caramel",
+          "instruction": "Set a heavy-bottomed saucepan over medium heat and sprinkle in about {=1/4 cup} (roughly {=50 g}) of the sugar. As it melts, tilt the pan to spread it evenly across the surface. Sprinkle in more sugar as the granules melt, and repeat until all the sugar has been added. Keep cooking until the caramel is light amber, with no chunks of sugar left. When you tilt the pan, it should move like syrup.",
+          "ingredients": [{"qty": "1 1/4 cups", "also": "250 g", "item": "granulated sugar"}],
+          "asides": [
+            {"kind": "careful", "text": "If the caramel is too hot, it will smoke and burn, and move around the pan like water. If it is too cold, it will stay thick and be difficult to dip into. Adjust the heat to suit."}
+          ],
+          "makes": "caramel",
+          "source": ["12.1", "12.2", "12.3", "13.1", "13.2", "13.3"]
+        },
+        {
+          "id": "dip-buns",
+          "part": "Caramel topping",
+          "title": "Dip the buns in the caramel",
+          "instruction": "Keep the heat on the lowest setting possible. Take a bun in your dominant hand and hold it face down. Tilt the pan so that the caramel pools to one side. Using tongs or your hands, quickly dip the top of the bun into the caramel. Lift it up and let the excess drip back into the pan, then very carefully transfer the bun back to a baking sheet to cool.",
+          "ingredients": [{"from": "filled buns"}, {"from": "caramel"}],
+          "asides": [
+            {"kind": "careful", "text": "Take care with the hot caramel. If it touches your skin, it will burn you."},
+            {"kind": "repeat", "text": "Dip the rest of the buns, one at a time."}
+          ],
+          "makes": "dipped buns",
+          "source": ["14.1", "14.2", "14.3", "14.4", "14.5"]
+        },
+        {
+          "id": "crack-and-serve",
+          "part": "Caramel topping",
+          "title": "Crack the caramel and serve",
+          "instruction": "Once the caramel has cooled, smack the tops of the buns with a serving spoon to crack it. Serve the buns immediately, when they are at their best.",
+          "ingredients": [{"from": "dipped buns"}],
+          "source": ["15.1", "15.2"]
+        }
+      ],
+      "notes": [
+        {"title": "Ube", "text": "The purple color of the filling comes from ube extract, which replicates the flavor of the beloved Filipino purple yam.", "source": ["intro.2"]},
+        {"title": "Bibingka", "text": "Bibingka is typically baked in banana leaf. Here it is baked directly in a greased pan, and mixed with pastry cream it makes a dense, creamy custard.", "source": ["live.19.1", "intro.1"]}
+      ]
+    }
+  ]
+}

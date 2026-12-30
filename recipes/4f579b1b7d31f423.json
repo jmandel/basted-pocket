@@ -14,7 +14,12 @@
     {
       "source": "Heat the oven to 190C (180C fan)/390F/gas 6 … turn down the temperature to 170C (160C fan)/375F/gas 4",
       "problem": "The scales disagree. Writing the temperature once with Celsius after it makes the pair look exact.",
-      "did": "Wrote both as given and explained it in an aside and in \"corrections\"."
+      "did": "Wrote both as given and explained it in an aside at each step and in \"corrections\"."
+    },
+    {
+      "source": "2 tsp grated orange zest … 1 orange – zest finely grated, to get ½ tsp, and juiced, to get 1½ tbsp",
+      "problem": "\"buy\" finds its rows by name in every step, so one orange for the icing would also take in the 2 teaspoons of zest in the dough, which the page does not say how to get.",
+      "did": "Left \"buy\" out and said \"from 1 orange\" on the icing’s rows."
     }
   ],
   "recipes": [
@@ -27,6 +32,7 @@
         {"item": "clean jar with a lid", "note": "for the rayu"},
         {"item": "piping bag", "note": "or a sandwich bag"}
       ],
+      "buy": [{"qty": "2", "item": "tangerines", "note": "zested, then juiced", "gives": ["tangerine zest", "tangerine juice"]}],
       "steps": [
         {
           "id": "fry-aromatics",
@@ -57,8 +63,8 @@
             {"qty": "1 1/2 tablespoons", "item": "red bell pepper flakes"},
             {"qty": "1 3/4 tablespoons", "item": "sesame seeds", "note": "toasted"},
             {"qty": "1 1/4 tablespoons", "item": "black sesame seeds", "note": "toasted"},
-            {"qty": "2 1/2 teaspoons", "item": "tangerine zest", "note": "finely grated, from 2 tangerines"},
-            {"qty": "1 teaspoon", "item": "tangerine juice", "note": "from the same tangerines"},
+            {"qty": "2 1/2 teaspoons", "item": "tangerine zest", "note": "finely grated"},
+            {"qty": "1 teaspoon", "item": "tangerine juice"},
             {"qty": "2 1/2 tablespoons", "item": "soy sauce"}
           ],
           "makes": ["rayu", "reserved sesame seeds"],
@@ -268,6 +274,7 @@
         {"item": "instant-read thermometer"},
         {"item": "wire rack"}
       ],
+      "buy": [{"qty": "5 large", "item": "eggs", "note": "{3} left whole, {2} separated for their yolks", "gives": ["eggs", "egg yolks", "egg"]}],
       "before": [
         {
           "title": "Start a day ahead",
@@ -354,9 +361,9 @@
           "instruction": "Take the pan out of the fridge about 30 minutes before baking, and heat the oven to 390°F (190°C).",
           "minutes": {"wait": 30},
           "ingredients": [{"from": "shaped bread"}],
-          "asides": [{"kind": "know", "text": "The page gives 390°F and 190°C here, which are not the same. The second oven temperature it gives, 375°F and 170°C, does not match either."}],
+          "asides": [{"kind": "know", "text": "The page gives 390°F and 190°C here, which are not the same."}],
           "makes": "bread ready to bake",
-          "source": ["27.1", "28.2"]
+          "source": ["27.1"]
         },
         {
           "id": "bake-bread",
@@ -365,6 +372,7 @@
           "instruction": "Discard the plastic wrap. Beat the egg and brush it liberally all over the surface of the bread. Bake for 15 minutes, then turn the oven down to 375°F (170°C) and bake for 15 minutes more. Rotate the pan and bake until the bread is a deep golden brown and springs back to the touch, 30 to 35 minutes more. An instant-read thermometer should show around 95 to 100°C.",
           "minutes": {"wait": 60},
           "ingredients": [{"from": "bread ready to bake"}, {"qty": "1 large", "item": "egg"}],
+          "asides": [{"kind": "know", "text": "The page gives 375°F and 170°C for the second part of the baking, which are not the same."}],
           "makes": "baked bread",
           "source": ["28.1", "28.2", "29.1"]
         },

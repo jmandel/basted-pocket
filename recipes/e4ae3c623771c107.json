@@ -20,11 +20,6 @@
       "source": "5 cardamom pods bashed in a mortar, empty pods reserved and seeds ground to get ¼ tsp",
       "problem": "The quarter teaspoon is only the ground seeds, not the pods said another way.",
       "did": "Put it in \"also\" and explained it in the note."
-    },
-    {
-      "source": "2 limes 1 juiced, to get 1½ tsp, the other cut into 4 wedges",
-      "problem": "What to buy is 2 limes, but one of them is listed as its juice, and nothing adds the two together.",
-      "did": "Listed the juice, with \"from 1 lime\" in the note, and the other lime in its own row."
     }
   ],
   "recipes": [
@@ -32,6 +27,7 @@
       "name": "Ginataang kalabasa with ginger and shrimp oil",
       "yield": "Serves 4",
       "totalMinutes": 85,
+      "buy": [{"qty": "2", "item": "lime", "note": "{1} juiced, {1} cut into wedges", "gives": ["lime juice", "lime"]}],
       "equipment": [
         {"item": "large baking sheet", "qty": "1", "grows": true},
         {"item": "large sauté pan with a lid", "qty": "1", "grows": true},
@@ -138,7 +134,7 @@
             {"from": "squash stew"},
             {"from": "peeled shrimp"},
             {"qty": "1 1/2 teaspoons", "item": "fish sauce"},
-            {"qty": "1 1/2 teaspoons", "item": "lime juice", "note": "from {1} lime"},
+            {"qty": "1 1/2 teaspoons", "item": "lime juice"},
             {"qty": "20 g", "item": "cilantro", "note": "leaves and soft stems"}
           ],
           "makes": "finished stew",
@@ -342,7 +338,7 @@
           "id": "chill-custard",
           "part": "Custard",
           "title": "Cool the custard, then chill for at least 1 hour",
-          "instruction": "Divide the custard between {4} small shallow bowls or ramekins, each holding about {=170 ml}. Cover tightly, ideally with reusable wrap, to prevent a skin from forming, and set aside to cool. Once cool, put in the fridge to set for at least 1 hour, or overnight.",
+          "instruction": "Divide the custard between {4} small shallow bowls or ramekins, each holding about {=170 ml}. Cover tightly, ideally with reusable kitchen wrap, to prevent a skin from forming, and set aside to cool. Once cool, put in the fridge to set for at least 1 hour, or overnight.",
           "minutes": {"wait": 60, "atLeast": true},
           "ingredients": [{"from": "strained custard"}],
           "makes": "set custards",

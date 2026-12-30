@@ -6,16 +6,6 @@
   ],
   "misfits": [
     {
-      "source": "2 lemons, skin finely shaved to get 10 strips; 1 small orange, skin finely shaved to get 4 strips",
-      "problem": "What to buy is the whole fruit, but the recipe uses only strips of its zest.",
-      "did": "Listed the strips of zest, with the fruit they come from in the note."
-    },
-    {
-      "source": "5 eggs, 2 whole, the rest separated to get 3 yolks",
-      "problem": "What to buy is 5 eggs, but eggs and yolks are two foods and nothing adds them together.",
-      "did": "Listed 2 eggs and 3 yolks, with \"from 3 more eggs\" in the note."
-    },
-    {
       "source": "400g ripe datterini (or cherry) tomatoes, halved",
       "problem": "The brackets make the cherry tomatoes a fallback, but \"or\" makes both options equal.",
       "did": "Used \"or\" with the same amount for each."
@@ -131,6 +121,11 @@
       "name": "Italian rice cake",
       "yield": "Serves 8",
       "totalMinutes": 225,
+      "buy": [
+        {"qty": "2", "item": "lemon", "gives": ["lemon zest"]},
+        {"qty": "1 small", "item": "orange", "gives": ["orange zest"]},
+        {"qty": "5", "item": "eggs", "note": "{2} left whole, {3} separated for their yolks", "gives": ["eggs", "egg yolks"]}
+      ],
       "equipment": [
         {"item": "23 cm round springform pan", "qty": "1", "grows": true},
         {"item": "stand mixer with a whisk attachment"}
@@ -146,8 +141,8 @@
             {"qty": "200 ml", "item": "heavy cream"},
             {"qty": "200 g", "item": "arborio rice"},
             {"qty": "2", "item": "vanilla beans", "note": "split and seeds scraped out; the seeds and the pods both go in"},
-            {"qty": "10 strips", "item": "lemon zest", "note": "finely shaved from {2} lemons"},
-            {"qty": "4 strips", "item": "orange zest", "note": "finely shaved from {1} small orange"},
+            {"qty": "10 strips", "item": "lemon zest", "note": "finely shaved"},
+            {"qty": "4 strips", "item": "orange zest", "note": "finely shaved"},
             {"qty": "110 g", "item": "superfine sugar"},
             {"qty": "1/3 teaspoon", "item": "salt"}
           ],
@@ -157,7 +152,7 @@
         {
           "id": "cool-rice",
           "title": "Cool the rice for about 1 hour",
-          "instruction": "Leave the rice to cool, stirring occasionally, until it is lukewarm, about 1 hour. It will seem as if there is still a lot of liquid, but the rice will continue to absorb it as it cools. Remove and discard the vanilla pods.",
+          "instruction": "Leave the rice to cool, stirring occasionally, until it is lukewarm, about 1 hour. It will seem as if there is still a lot of liquid, but the rice will continue to absorb it as it cools. Remove and discard the vanilla bean pods.",
           "minutes": {"wait": 60},
           "ingredients": [{"from": "hot milky rice"}],
           "makes": "lukewarm rice",
@@ -178,7 +173,7 @@
           "minutes": {"active": 3},
           "ingredients": [
             {"qty": "2", "item": "eggs", "note": "whole"},
-            {"qty": "3", "item": "egg yolks", "note": "from {3} more eggs; save the whites for another use"},
+            {"qty": "3", "item": "egg yolks", "note": "save the whites for another use"},
             {"qty": "50 g", "item": "superfine sugar"},
             {"qty": "2 teaspoons", "item": "tapioca starch"},
             {"from": "lukewarm rice"},

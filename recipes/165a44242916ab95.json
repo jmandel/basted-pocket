@@ -10,11 +10,6 @@
       "source": "If you don’t have a spice grinder, … leave it out or use chopped toasted peanuts instead.",
       "problem": "A fallback that depends on equipment and gives no amount. \"or\" would make the peanuts an equal option.",
       "did": "Put it in \"before\", so the peanuts are not on the shopping list."
-    },
-    {
-      "source": "1 lime – zest finely grated, to get 1 tsp, then cut into 4 wedges",
-      "problem": "One piece of fruit gives two foods, zest and wedges. Two rows make it look as if more than one lime is needed.",
-      "did": "Wrote a row for each and said in the notes that it is the same lime."
     }
   ],
   "recipes": [
@@ -27,6 +22,7 @@
         {"item": "small frying pan"},
         {"item": "spice grinder"}
       ],
+      "buy": [{"qty": "1", "item": "lime", "note": "zested, then cut into {4} wedges", "gives": ["lime zest", "lime"]}],
       "before": [
         {"title": "Bananas", "text": "The bananas should have almost completely yellow skins, with only the faintest bit of brown spotting.", "source": ["1.1"]},
         {"title": "No spice grinder?", "text": "Without one it is virtually impossible to grind the rice finely enough, so leave the rice out, or use chopped toasted peanuts instead.", "source": ["1.2"]}
@@ -97,9 +93,9 @@
           "instruction": "Sprinkle the lime zest and {1 tablespoon} of the rice topping over the bananas. Serve hot, straight from the pan, with the lime wedges, the remaining crème fraîche and some extra crunchy topping alongside.",
           "ingredients": [
             {"from": "sticky bananas"},
-            {"qty": "1 teaspoon", "item": "lime zest", "note": "finely grated, from the lime for the wedges"},
+            {"qty": "1 teaspoon", "item": "lime zest", "note": "finely grated"},
             {"from": "rice topping"},
-            {"qty": "1", "item": "lime", "note": "zested first, then cut into {4} wedges"},
+            {"qty": "1", "item": "lime", "note": "zested, then cut into {4} wedges"},
             {"from": "remaining crème fraîche"}
           ],
           "asides": [{"kind": "know", "text": "The crème fraîche is essential. This is a punchy dessert with sweetness, acidity, saltiness and umami, and the crème fraîche rounds out the flavors and mellows them a little."}],
@@ -223,7 +219,7 @@
           "id": "trim-leeks",
           "part": "Leeks",
           "title": "Clean and trim the leeks",
-          "instruction": "Take off the tough outer layers of the leeks and wash the leeks well to remove any grit. Cut off the green tops, so that each leek is about 22 cm long, and keep the tops. Finely slice {60 g} of the tops into thin strips 8 cm long. Rinse the strips again, to be sure you have removed any grit, then drain them and dry them thoroughly with a kitchen towel.",
+          "instruction": "Take off the tough outer layers of the leeks and wash the leeks well to remove any grit. Cut off the green tops, so that each leek is about 22 cm long, and keep the tops. Finely slice {60 g} of the tops into thin strips 8 cm long. Rinse the strips again, to be sure you have removed any grit, then drain them and dry them thoroughly with paper towels.",
           "ingredients": [{"qty": "12 medium", "item": "leeks", "note": "trimmed, with some of the green tops left intact"}],
           "makes": ["trimmed leeks", "leek top strips"],
           "source": ["11.1", "11.2", "page.29.3", "11.3"]

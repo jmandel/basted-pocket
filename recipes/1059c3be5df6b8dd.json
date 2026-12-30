@@ -1,0 +1,118 @@
+{
+  "id": "1059c3be5df6b8dd",
+  "sourceHash": "61b38959078a",
+  "recipes": [
+    {
+      "name": "Barbecue Carrots with Yogurt and Pecans",
+      "yield": "Serves 4",
+      "equipment": [
+        {"item": "grill or grill pan"},
+        {"item": "rimmed baking sheet"}
+      ],
+      "steps": [
+        {
+          "id": "mix-spices",
+          "part": "Carrots",
+          "title": "Mix the spices",
+          "instruction": "Combine the brown sugar, paprika, cumin, celery salt, granulated garlic, onion powder, cayenne, salt and black pepper in a small bowl.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "dark brown sugar"},
+            {"qty": "1 tablespoon", "item": "smoked paprika"},
+            {"qty": "2 teaspoons", "item": "ground cumin"},
+            {"qty": "1 teaspoon", "item": "celery salt"},
+            {"qty": "1 teaspoon", "item": "granulated garlic"},
+            {"qty": "1 teaspoon", "item": "onion powder"},
+            {"qty": "1/4 teaspoon", "item": "cayenne pepper"},
+            {"qty": "1 tablespoon", "item": "kosher salt"},
+            {"qty": "1 teaspoon", "item": "black pepper", "note": "freshly ground"}
+          ],
+          "makes": "spice mixture",
+          "source": ["1.1"]
+        },
+        {
+          "id": "parboil-carrots",
+          "part": "Carrots",
+          "title": "Parboil the carrots",
+          "instruction": "Bring a large pot of generously salted water to a boil. Cook the carrots until they are crisp-tender, about 4 minutes. Drain them and transfer them to a medium bowl.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "1 pound", "item": "carrots", "note": "small, scrubbed, halved lengthwise"},
+            {"item": "kosher salt", "note": "for the cooking water, generously"}
+          ],
+          "asides": [{"kind": "know", "text": "Parboiling the carrots before you grill them makes sure they will be tender without burning the sugars in the spice mixture, and primes them to absorb those flavors."}],
+          "makes": "parboiled carrots",
+          "source": ["intro.1", "2.1", "2.2"]
+        },
+        {
+          "id": "coat-carrots",
+          "part": "Carrots",
+          "title": "Rub with the spices and let sit 1 to 3 hours",
+          "instruction": "Add the oil and the spice mixture to the carrots and rub to coat them. Let them sit at room temperature for 1 to 3 hours.",
+          "minutes": {"wait": 60},
+          "ingredients": [
+            {"from": "parboiled carrots"},
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"from": "spice mixture"}
+          ],
+          "makes": "spiced carrots",
+          "source": ["2.3", "2.4"]
+        },
+        {
+          "id": "toast-pecans",
+          "during": "coat-carrots",
+          "part": "Pecans",
+          "title": "Toast the pecans",
+          "instruction": "Heat the oven to 350°F. Toast the pecans on a rimmed baking sheet, tossing them once, until they are fragrant and slightly darkened, 10 to 15 minutes. Let them cool, then coarsely chop them.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"qty": "1/3 cup", "item": "pecans"}],
+          "makes": "toasted pecans",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "mix-dressing",
+          "during": "toast-pecans",
+          "part": "Dressing",
+          "title": "Mix the dressing",
+          "instruction": "Mix the yogurt, buttermilk, dill and lemon juice in a small bowl. Season with salt and pepper.",
+          "ingredients": [
+            {"qty": "1/2 cup", "item": "Greek yogurt", "note": "plain"},
+            {"qty": "2 tablespoons", "item": "buttermilk"},
+            {"qty": "1 tablespoon", "item": "fresh dill", "note": "chopped"},
+            {"qty": "2 teaspoons", "item": "lemon juice", "note": "fresh"},
+            {"item": "kosher salt", "note": "to season"},
+            {"item": "black pepper", "note": "freshly ground, to season"}
+          ],
+          "makes": "yogurt dressing",
+          "source": ["4.1"]
+        },
+        {
+          "id": "grill-carrots",
+          "part": "To finish",
+          "title": "Grill the carrots",
+          "instruction": "Prepare a grill for medium-high heat. Grill the carrots, cut side down, until they are lightly charred and the sugar begins to caramelize and bubble, about 3 minutes.",
+          "minutes": {"active": 3},
+          "ingredients": [{"from": "spiced carrots"}],
+          "asides": [{"kind": "or", "text": "Use a grill pan over medium-high heat."}],
+          "makes": "grilled carrots",
+          "source": ["5.1", "5.2", "5.3"]
+        },
+        {
+          "id": "serve",
+          "part": "To finish",
+          "title": "Dress and serve",
+          "instruction": "Arrange the carrots on a platter, drizzle them with the dressing and more lemon juice, and top with the pecans.",
+          "ingredients": [
+            {"from": "grilled carrots"},
+            {"from": "yogurt dressing"},
+            {"item": "lemon juice", "note": "fresh, for drizzling"},
+            {"from": "toasted pecans"}
+          ],
+          "source": ["6.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Make ahead", "text": "You can make the dressing 3 days ahead. Cover and chill it.", "source": ["7.1", "7.2"]}
+      ]
+    }
+  ]
+}

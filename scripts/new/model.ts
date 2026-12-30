@@ -122,6 +122,13 @@ function addAlso(a?: string | string[], b?: string | string[]): string[] | undef
   return x.length && x.length === y.length && !sums.some(s => s.includes('+')) ? sums : undefined;
 }
 
+/** "freshly ground, to season" and "freshly ground, to serve" say "freshly ground" once. */
+function joinNotes(a?: string, b?: string): string | undefined {
+  const said = a?.split(/[,;] /) ?? [];
+  const more = b?.split(', ').filter(x => !said.includes(x)).join(', ');
+  return [a, more].filter(Boolean).join('; ') || undefined;
+}
+
 function addBought(a: Bought, b: Bought): Bought {
   if (a.qty && !b.qty) return { ...a, note: [a.note, `plus more ${(b.note ?? '').replace(/^(plus )?more\b\s*/, '')}`.trim()].filter(Boolean).join(', ') };
   if (b.qty && !a.qty) return addBought(b, a);
@@ -129,7 +136,7 @@ function addBought(a: Bought, b: Bought): Bought {
     ...a,
     qty: addAmounts(a.qty, b.qty),
     also: addAlso(a.also, b.also),
-    note: [...new Set([a.note, b.note].filter(Boolean))].join('; ') || undefined,
+    note: joinNotes(a.note, b.note),
   };
 }
 

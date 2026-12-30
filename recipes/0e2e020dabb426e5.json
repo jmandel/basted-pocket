@@ -1,7 +1,6 @@
 {
   "id": "0e2e020dabb426e5",
   "sourceHash": "be32ddfcdea3",
-  "corrections": ["The ingredient list points to a note about the Stracchino that was not saved. The original page has it. What the page says elsewhere about the cheese is under \"Stracchino\"."],
   "misfits": [
     {
       "source": "for table salt use half as much by volume or an equal amount by weight",
@@ -32,13 +31,19 @@
         {"item": "large bowl to set the tray on"},
         {"item": "wire rack set inside a rimmed baking sheet"}
       ],
+      "before": [
+        {"title": "Making just one", "text": "The recipe makes {2} focacce. You can halve it to make one.", "source": ["live.20", "page.16.4"]}
+      ],
       "steps": [
         {
           "id": "heat-oven",
           "part": "Dough",
           "title": "Heat the oven as hot as it goes",
           "instruction": "Adjust an oven rack to the lower-middle position and place a Baking Steel or stone on it. Heat the oven to its highest possible temperature, 500° to 550°F (260° to 290°C).",
-          "source": ["1.1", "1.2"]
+          "asides": [
+            {"kind": "or", "text": "A Baking Steel or stone browns the bottom crust the most, but you can make this without one. The bottom crust just won’t be as crisp."}
+          ],
+          "source": ["1.1", "1.2", "page.22.2", "live.19"]
         },
         {
           "id": "mix-dough",
@@ -79,9 +84,9 @@
           "instruction": "Work with one portion at a time. Cup the dough between the palms of your hands and work it in circular motions to form a smooth ball. Do the same with the rest. Cover the balls with a clean kitchen towel or with the overturned bowl you made the dough in, or put them in a lidded proofing container. Let them rest at room temperature for at least 45 minutes and up to 1 hour. The rest lets the dough relax, so it is easier to handle, roll out and stretch.",
           "minutes": {"wait": 45, "atLeast": true},
           "ingredients": [{"from": "portions of dough"}],
-          "asides": [{"kind": "or", "text": "Put the dough balls in an airtight container and refrigerate them for up to 24 hours."}],
+          "asides": [{"kind": "or", "text": "Put the dough balls in an airtight container and refrigerate them for up to 24 hours. Bring them to room temperature before rolling them out."}],
           "makes": ["larger dough balls", "smaller dough balls"],
-          "source": ["4.1", "4.2", "4.3", "4.4", "page.10", "page.16.5"]
+          "source": ["4.1", "4.2", "4.3", "4.4", "page.10", "page.16.5", "live.21"]
         },
         {
           "id": "stretch-bottom",
@@ -144,13 +149,18 @@
       "notes": [
         {
           "title": "Stracchino",
-          "text": "Stracchino, also called Crescenza or Stracchino di Crescenza, is a creamy, soft cow’s milk cheese from Lombardy with a mild, slightly tart flavor. You can find it at plenty of cheese shops, at Italian specialty markets such as Eataly, and online. If you can’t find it, the author tested both Taleggio, a more aged and funky washed-rind cheese, and a Camembert-style cheese, and found them decent substitutes. Because they are more aged, they have a more assertive flavor and a firmer texture.",
-          "source": ["page.19.1", "page.19.3", "page.19.4", "page.19.5"]
+          "text": "Stracchino, also called Crescenza or Stracchino di Crescenza, is a creamy, soft cow’s milk cheese from Lombardy with a mild, slightly tart flavor. You can find it at plenty of cheese shops, at Italian specialty markets such as Eataly, and online. If you can’t find it, the author tested both Taleggio, a more aged and funky washed-rind cheese, and a Camembert-style cheese, and found them decent substitutes. Because they are more aged, they have a funkier, more assertive flavor and a firmer texture. The result won’t be quite the same, but still makes a tasty focaccia col formaggio.",
+          "source": ["page.19.1", "page.19.3", "page.19.4", "page.19.5", "live.18"]
         },
         {
           "title": "Focaccia di Recco",
           "text": "This is not the plush, yeasted focaccia of Genoa. The dough is unleavened, and closer to paratha or flour tortilla dough. It bakes into a cracker-thin, crunchy crust that still has a tender chew, with a bubbling, cheesy center.",
           "source": ["page.15.2", "page.15.4"]
+        },
+        {
+          "title": "Storing",
+          "text": "The finished focaccia is best enjoyed immediately. Wrap leftovers in foil and refrigerate them for up to 2 days. Reheat them in a 325°F (165°C) oven.",
+          "source": ["live.21"]
         },
         {"title": "Serving", "text": "Serve it as a snack with aperitivo.", "source": ["page.22.3"]}
       ],

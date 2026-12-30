@@ -235,6 +235,9 @@
       "yield": "Serves 4",
       "totalMinutes": 50,
       "equipment": [{"item": "large oven tray", "qty": "1", "grows": true}, {"item": "parchment paper"}, {"item": "large saucepan with a lid"}],
+      "buy": [
+        {"qty": "3", "item": "lemons", "note": "{1} zested and juiced for the croutons, {1} juiced for the soup, {1} cut into wedges", "gives": ["lemon zest", "lemon juice", "lemon"]}
+      ],
       "steps": [
         {
           "id": "heat-oven",
@@ -251,8 +254,8 @@
           "minutes": {"wait": 12},
           "ingredients": [
             {"qty": "110 ml", "item": "olive oil"},
-            {"qty": "1 teaspoon", "item": "lemon zest", "note": "finely grated, from 1 lemon"},
-            {"qty": "1 tablespoon", "item": "lemon juice", "note": "from the same lemon"},
+            {"qty": "1 teaspoon", "item": "lemon zest", "note": "finely grated"},
+            {"qty": "1 tablespoon", "item": "lemon juice"},
             {"qty": "4 cloves", "item": "garlic", "note": "peeled and crushed"},
             {"qty": "1 loaf", "also": "500 g", "item": "sourdough bread", "note": "crusts removed, torn into bite-sized pieces"},
             {"item": "flaky sea salt", "note": "to sprinkle"}
@@ -307,7 +310,7 @@
             {"qty": "15 g", "item": "fresh dill", "note": "roughly chopped"},
             {"qty": "400 g", "item": "baby spinach"},
             {"qty": "15 g", "item": "dried dulse", "note": "or any other dried seaweed, such as wakame or torn nori sheets"},
-            {"qty": "2 tablespoons", "item": "lemon juice", "note": "from 1 lemon"},
+            {"qty": "2 tablespoons", "item": "lemon juice"},
             {"from": "croutons"},
             {"qty": "1", "item": "lemon", "note": "cut into wedges, to serve"}
           ],

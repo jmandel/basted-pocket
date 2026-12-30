@@ -9,7 +9,8 @@ Finished means it passes `check`, and an agent that did not write it has compare
 | Round | Recipes | Audit | Notes |
 |---|---|---|---|
 | 0 | the first 22, brought up to the final format | 3 of 22: no wrong amount, temperature or time and no lost warning. Reader findings miscounted or overstated who said what in all three, so the rule was tightened, `recipes findings` was added, and every finding written so far is being compared again. | About 40,000 tokens a recipe to write and 30,000 to compare |
-| 1 | the 16 tried-and-true, and 3 read live | after the findings are compared again | |
+| 1 | the 16 tried-and-true, and 3 read live | 3 of 19: no wrong amount, temperature or time and no lost warning. Advice was counted as experience in two recipes, and an added food lacked an amount in two, so `check` now asks about both, and every finished file was gone over for them. | |
+| 2 | 26 pages from the Guardian, Serious Eats and Epicurious, about 45 recipes | | 57 saved pages had been cut off at 50,000 characters. Those that could be read again now give `live.N` paragraphs. |
 
 ## Decisions, for later review
 
@@ -21,3 +22,4 @@ Finished means it passes `check`, and an agent that did not write it has compare
 - **Someone counts towards a finding only if their own comment says it.** Set after round 0's audit. The page works out how many people that is.
 - **A contradiction on the page, or an ingredient it never uses, is pointed out at the step** as well as in `corrections`.
 - **Whole steps can be optional,** and so can a later step's use of what they make.
+- **`buy`** says what to buy when the steps split one thing, such as a lemon that gives zest and juice.

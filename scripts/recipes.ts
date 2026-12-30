@@ -60,7 +60,7 @@ async function source(id: string, live: boolean) {
     // The numbered sentences hold all of this when the recipe was saved or the page was read live, so it is not printed twice.
     ...(recipes.length ? {} : { savedText: readableText(data?.main_html_content ?? '').join('\n').slice(0, 60000) || plainText(data?.main_text_content) }),
     ...(loadLive(id) && { liveRead: loadLive(id)!.readOn, liveRecipes: recipes.length ? undefined : loadLive(id)!.recipes }),
-    sentences: Object.fromEntries([...sourceSentences(id, recipes)].filter(([n]) => !/^page\.\d+\.\d+$/.test(n))),
+    sentences: Object.fromEntries([...sourceSentences(id, recipes)].filter(([n]) => !/^(page|live)\.\d+\.\d+$/.test(n))),
     readerNotes: Object.fromEntries(entry.notes.map((n, i) => [i + 1, `${n.author ?? 'no name'}: ${n.text}`])),
   }, null, 1));
 }
@@ -319,19 +319,20 @@ function check(overlay: Overlay, id: string): Result {
       return pieces.length > 1 && pieces.every(p => foodsIn(p).length) ? pieces : [item];
     });
     const buys = written.flatMap(r => r.buy ?? []);
+    const boughtFrom = new Map<(typeof buys)[number], string[]>();
     for (const item of lines) {
       if (/^(?:special )?equipment\b/i.test(item)) continue;
       const line = item.toLowerCase().replace(/[’‘]/g, "'");
       // A row's own names count before those of the broader foods above it, so dried sage does not claim the fresh sage.
       const fits = (b: Bought) => Math.max(0, ...names(b.item).filter(n => line.includes(n)).map(n => n.length + (ownNames(b.item).includes(n) ? 100 : 0)));
       // A line for something split into several rows is compared with what the file says to buy.
-      const whole = buys.find(w => fits(w));
+      const first = leadingAmount(item);
+      const whole = first && readAmount(first)?.parts.some(p => p.unit?.ml || p.unit?.g) ? undefined : buys.find(w => foodsIn(item).some(k => [w.item, ...w.gives].some(g => findFood(g) === k)));
       if (whole) {
         const mentioned = numbers(JSON.stringify([whole, rows.filter(r => whole.gives.includes(r.b.item)).map(r => r.b), written.flatMap(r => r.steps).map(s => s.instruction)]));
         const lost = [...numbers(line)].filter(n => !mentioned.has(n) && !corrected.has(n));
         if (lost.length) look.push(`"${item}" has ${lost.map(Number).join(' and ')}, which neither "buy" nor the rows it gives say`);
-        const first = leadingAmount(item);
-        if (first && ![...numbers(whole.qty)].some(n => numbers(first).has(n))) errors.push(`"buy" says ${whole.qty} ${whole.item}, but the source says "${item}"`);
+        if (first) boughtFrom.set(whole, [...(boughtFrom.get(whole) ?? []), item]);
         continue;
       }
       const found = rows.map(r => ({ r, fit: fits(r.b) })).sort((a, b) => b.fit - a.fit)[0];
@@ -351,10 +352,11 @@ function check(overlay: Overlay, id: string): Result {
       const split = rows.filter(r => findFood(r.b.item) === food).map(r => r.b);
       if (lost.length && !(split.length > 1 && leadingAmount(item) && totalsAgree([item], split))) errors.push(`${lost.join(' and ')} is missing or changed: "${item}"`);
     }
+    for (const [whole, from] of boughtFrom) if (totalsAgree(from, [whole]) === false) errors.push(`"buy" says ${whole.qty} ${whole.item}, but the source says ${from.map(l => `"${l}"`).join(' and ')}`);
     for (const [food, lines] of linesOf) {
       const mine = rows.filter(r => (findFood(r.b.item) ?? r.b.item) === food).map(r => r.b);
       // A second amount may be left out, but when it is given it has to be this food's.
-      const inLines = numbers([...lines, ...[...sourceSentences(id, scraped)].filter(([n]) => n.startsWith('page.')).map(([, t]) => t)].join(' '));
+      const inLines = numbers([...lines, ...[...sourceSentences(id, scraped)].filter(([n]) => /^(page|live)\./.test(n)).map(([, t]) => t)].join(' '));
       for (const b of mine) for (const n of numbers([b.also ?? []].flat().join(' '))) if (!inLines.has(n) && mine.length <= lines.length) errors.push(`${[b.also].flat().join(', ')} of ${b.item} is not in: ${lines.map(l => `"${l}"`).join(', ')}`);
       const inChoice = rows.some(r => r.choice && mine.includes(r.b));
       // Water or oil that only a step mentions is a row too, but not part of the listed amount.
@@ -463,11 +465,11 @@ function check(overlay: Overlay, id: string): Result {
   const pageNumbers = numbers([...original.values()].join(' ') + ' ' + scraped.flatMap(r => [r.yield, r.totalMinutes, ...r.lines!.map(l => l.item)]).join(' '));
   for (const c of overlay.corrections ?? []) for (const n of numbers(c)) if (!pageNumbers.has(n)) look.push(`a correction says ${Number(n)}, which is nowhere in the source: "${c.slice(0, 120)}"`);
   const pointer = [...original.values()].concat(scraped.flatMap(r => r.lines!.map(l => l.item))).find(t => /\bsee (?:the )?(?:tips?|notes?)\b/i.test(t));
-  if (pointer && !/\b(?:tip|note)s?\b/i.test([...(overlay.corrections ?? []), ...(overlay.recipes.flatMap(r => [...(r.notes ?? []), ...(r.before ?? [])]).map(n => n.text))].join(' '))) look.push(`the source points to a tip or note ("${pointer.slice(0, 90)}"); if it was not saved, say so in corrections`);
+  if (pointer && ![...carried].some(n => n.startsWith('live.')) && !/\b(?:tip|note)s?\b/i.test([...(overlay.corrections ?? []), ...(overlay.recipes.flatMap(r => [...(r.notes ?? []), ...(r.before ?? [])]).map(n => n.text))].join(' '))) look.push(`the source points to a tip or note ("${pointer.slice(0, 90)}"); if it was not saved, say so in corrections`);
   // Paragraphs around the recipe that no step or note uses, leaving out those that only repeat the recipe itself.
   const said = new Set(scraped.flatMap(r => [...r.lines!.map(l => l.item), ...r.steps.map(s => s.instruction)]).join(' ').toLowerCase().match(/[a-z]{4,}/g) ?? []);
   for (const [n, paragraph] of original) {
-    if (!/^(page|live)\.\d+$/.test(n) || carried.has(n) || [...carried].some(c => c.startsWith(`${n}.`))) continue;
+    if (!/^(page|live)\.\d+$/.test(n) || carried.has(n) || overlay.recipes.some(r => r.readers?.some(f => citedNotes(f).includes(n))) || overlay.readersSkipped?.includes(n) || [...carried].some(c => c.startsWith(`${n}.`))) continue;
     // The page read again can differ from the saved copy only in its quotation marks.
     if (n.startsWith('live.') && letters([...original].filter(([k]) => k.startsWith('page.')).map(([, t]) => t).join(' ')).includes(letters(paragraph))) continue;
     const own = paragraph.toLowerCase().match(/[a-z]{4,}/g) ?? [];
@@ -510,6 +512,20 @@ function check(overlay: Overlay, id: string): Result {
       }
       if (f.change?.some(c => c.replace && [...measured(c.replace[1])].some(m => /minute|hour/.test(m.n) && !measured(c.replace![0]).some(x => x.n === m.n))) && !f.change.some(c => c.minutes || c.recipe)) look.push(`${where} changes a time in the words but not "minutes"`);
       for (const c of f.change ?? []) fields(c, 'change', where);
+      const quoted = (n: number | string) => (typeof n === 'number' ? comments[n - 1]?.text : original.get(n)) ?? '';
+      for (const n of f.tried ?? []) if (typeof n === 'number' && !/\b(?:I|we|my|our|I['’]\w+|we['’]\w+|made|used|added|was|were|turned|came|did|didn['’]?t|subbed|substituted|swapped|doubled|cooked|baked|tried|skipped|loved|served|tasted|took|had|got|threw|went|put|cut|left|omitted|replaced|roasted|worked|needed|followed)\b/i.test(quoted(n))) look.push(`${where}: comment ${n} is counted as having tried it, but only tells others what to do or what it is: "${quoted(n).slice(0, 120)}"`);
+      // An amount in a change has to be the reader's own, or come from the row it changes.
+      const spoken = citedNotes(f).map(quoted).join(' ');
+      // A straight swap keeps the amount of a row in that step, and half or double is worked out from it.
+      const theirs = new Set([...numbers(`${spoken} ${/\ban?\b/i.test(spoken) ? 1 : ''}`), ...numbers(JSON.stringify(r.steps.filter(x => f.change?.some(c => c.step === x.id)).map(x => x.ingredients)))]);
+      const scaled = /\bhal(?:f|ve|ved)\b|1\/2|doubl|tripl|twice|times|\dx\b/i.test(`${spoken} ${f.says}`);
+      for (const c of f.change ?? []) {
+        for (const b of c.add && !isMade(c.add) ? eachBought(c.add) : []) {
+          if (!b.qty && !b.note) errors.push(`${where} adds ${b.item} with no amount; say "amount not given" in its note`);
+          for (const n of numbers(b.qty ?? '')) if (!theirs.has(n)) look.push(`${where} adds ${b.qty} of ${b.item}, an amount its comments do not say`);
+        }
+        if (typeof c.set?.qty === 'string' && !scaled) for (const n of numbers(c.set.qty)) if (!theirs.has(n)) look.push(`${where} sets ${c.item} to ${c.set.qty}, an amount its comments do not say; is it worked out from what they do say?`);
+      }
       const { recipe: changed, failed } = applyChanges(r, f.change ?? []);
       for (const c of failed) errors.push(`${where}: this change does not fit the recipe: ${JSON.stringify(c)}`);
       if (f.change) look.push(`${where} makes this: ${[...changed.steps.filter(x => JSON.stringify(x) !== JSON.stringify(r.steps.find(y => y.id === x.id))).map(x => `"${plainSentence(`${x.title}. ${x.instruction}`)}"${x.asides?.length ? ` (${x.asides.map(a => plainSentence(a.text)).join(' ')})` : ''} [${(x.ingredients ?? []).map(i => (isMade(i) ? i.from : plain(i))).join('; ')}]`), ...(f.change.some(c => c.recipe) ? [JSON.stringify(f.change.find(c => c.recipe)!.recipe)] : [])].join(' ')}`);
@@ -571,7 +587,7 @@ if (command === 'source' && args[0]) {
     const comments = buildEntry(links.find(l => l.id === id)!, 0).notes;
     const original = sourceSentences(id, findRecipes(loadScraped(id)));
     // On a page read live, the whole paragraph is shown for the line cited, since the rest of the comment often qualifies it.
-    const comment = (n: number | string) => (typeof n === 'number' ? `${n} ${comments[n - 1]?.author ?? ''}: ${comments[n - 1]?.text}` : `${n}: ${[...original].filter(([k]) => k.split('.')[0] === n.split('.')[0]).map(([, t]) => t).join(' ')}`);
+    const comment = (n: number | string) => (typeof n === 'number' ? `${n} ${comments[n - 1]?.author ?? ''}: ${comments[n - 1]?.text}` : `${n}: ${[...original].filter(([k]) => (/^\d/.test(n) ? k.split('.')[0] === n.split('.')[0] : k === n)).map(([, t]) => t).join(' ')}`);
     for (const f of (overlay?.recipes ?? []).flatMap(r => r.readers ?? [])) {
       console.log(`\n## ${f.says}`);
       if (f.change) console.log(`   change: ${JSON.stringify(f.change)}`);

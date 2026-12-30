@@ -1,13 +1,6 @@
 {
   "id": "3949701477537856",
   "sourceHash": "24d5cd137adf",
-  "misfits": [
-    {
-      "source": "1 lime (1 teaspoon finely grated zest plus 1 tablespoon juice)",
-      "problem": "One lime gives both the zest and the juice. As two rows with their own amounts, neither can say \"1 lime\" in a way that scales, because a number in a note does not.",
-      "did": "Listed zest and juice separately, with \"from 1 lime\" in the note on the zest."
-    }
-  ],
   "recipes": [
     {
       "name": "Smoky Tomato Pasta With Shrimp and Almonds",
@@ -18,6 +11,7 @@
         {"item": "slotted spoon"},
         {"item": "immersion blender", "note": "or a standing blender"}
       ],
+      "buy": [{"qty": "1", "item": "lime", "note": "zest finely grated, then juiced", "gives": ["lime zest", "lime juice"]}],
       "steps": [
         {
           "id": "fry-shrimp",
@@ -45,8 +39,8 @@
             {"qty": "1 clove", "item": "garlic", "note": "finely grated"},
             {"qty": "1/2 cup", "item": "cilantro", "note": "leaves, finely chopped"},
             {"qty": "1/2 teaspoon", "item": "smoked paprika", "note": "sweet or hot"},
-            {"qty": "1 teaspoon", "item": "lime zest", "note": "finely grated, from 1 lime"},
-            {"qty": "1 tablespoon", "item": "lime juice", "note": "from the same lime"},
+            {"qty": "1 teaspoon", "item": "lime zest", "note": "finely grated"},
+            {"qty": "1 tablespoon", "item": "lime juice"},
             {"qty": "1/2 teaspoon", "item": "fine sea salt"}
           ],
           "makes": "shrimp topping",

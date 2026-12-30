@@ -1,0 +1,138 @@
+{
+  "id": "5a924896bd3f165e",
+  "sourceHash": "a2b8c5560319",
+  "corrections": ["The halva has an asterisk in the ingredient list, but the note it points to was not saved. The original page may have it."],
+  "recipes": [
+    {
+      "name": "Black Sesame Halva Coffee Cake",
+      "yield": "Makes an 8-inch square coffee cake",
+      "totalMinutes": 105,
+      "equipment": [
+        {"item": "8-inch square pan", "qty": "1", "grows": true},
+        {"item": "stand mixer with a flat beater"},
+        {"item": "cooling rack"}
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven and grease the pan",
+          "instruction": "Put a rack in the center of the oven and heat the oven to 350°F. Lightly grease an 8-inch square pan.",
+          "makes": "greased pan",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "mix-filling",
+          "part": "Filling",
+          "title": "Mix the filling",
+          "instruction": "In a small bowl, toss together the flour and black sesame seeds. Set aside. The halva goes in separately when you layer the cake.",
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "all-purpose flour", "note": "unbleached"},
+            {"qty": "1 tablespoon", "item": "black sesame seeds"}
+          ],
+          "makes": "sesame filling",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "make-streusel",
+          "part": "Streusel",
+          "title": "Make the streusel",
+          "instruction": "In a medium bowl, thoroughly combine all the streusel ingredients with your fingers or a spoon, mixing until crumbly. Set aside.",
+          "ingredients": [
+            {"qty": "4 tablespoons", "also": "57 g", "item": "unsalted butter", "note": "at room temperature"},
+            {"qty": "1/4 cup", "also": "30 g", "item": "all-purpose flour", "note": "unbleached"},
+            {"qty": "1/4 cup", "also": "53 g", "item": "light brown sugar", "note": "packed"},
+            {"qty": "1/2 cup", "also": "57 g", "item": "pecans", "note": "chopped"},
+            {"qty": "2 tablespoons", "also": "18 g", "item": "black sesame seeds"},
+            {"qty": "1 tablespoon", "item": "ground cinnamon"},
+            {"qty": "1 teaspoon", "item": "toasted sesame oil"},
+            {"qty": "1/4 teaspoon", "item": "table salt"}
+          ],
+          "makes": "streusel",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "beat-butter",
+          "part": "Cake",
+          "title": "Beat the butter and sugars",
+          "instruction": "Put the butter, both sugars, vanilla, baking powder and salt in the bowl of a stand mixer. With the flat beater, beat at medium-high speed until pale and fluffy, about 3 minutes. Stop and scrape down the sides of the bowl as needed.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "8 tablespoons", "also": "113 g", "item": "unsalted butter", "note": "at room temperature"},
+            {"qty": "3/4 cup", "also": "160 g", "item": "light brown sugar", "note": "packed"},
+            {"qty": "1/2 cup", "also": "99 g", "item": "granulated sugar"},
+            {"qty": "1 tablespoon", "also": "14 g", "item": "vanilla extract"},
+            {"qty": "1 1/2 teaspoons", "item": "baking powder"},
+            {"qty": "3/4 teaspoon", "item": "table salt"}
+          ],
+          "makes": "creamed butter",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "add-eggs",
+          "part": "Cake",
+          "title": "Beat in the eggs",
+          "instruction": "Add the eggs to the creamed butter one at a time. After each egg, beat at medium-high speed for 1 minute and scrape down the sides of the bowl.",
+          "minutes": {"active": 1, "per": "egg"},
+          "ingredients": [
+            {"from": "creamed butter"},
+            {"qty": "2 large", "item": "eggs", "note": "at room temperature"}
+          ],
+          "makes": "egg mixture",
+          "source": ["5.1"]
+        },
+        {
+          "id": "finish-batter",
+          "part": "Cake",
+          "title": "Add the flour and sour cream",
+          "instruction": "With the mixer on low speed, stir about {2/3 cup} of the flour into the egg mixture, followed by roughly {1/2 cup} of the sour cream. Add the rest of the flour, then the rest of the sour cream, mixing just until combined. Don’t overmix.",
+          "ingredients": [
+            {"from": "egg mixture"},
+            {"qty": "1 2/3 cups", "also": "200 g", "item": "all-purpose flour", "note": "unbleached"},
+            {"qty": "1 cup", "also": "227 g", "item": "sour cream", "note": "at room temperature"}
+          ],
+          "asides": [{"kind": "know", "text": "The sour cream makes the cake fine-grained and tender."}],
+          "makes": "batter",
+          "source": ["6.1", "6.2", "intro.3"]
+        },
+        {
+          "id": "layer-cake",
+          "part": "Assembling and baking",
+          "title": "Layer the cake in the pan",
+          "instruction": "Transfer about half the batter to the greased pan and spread it to the corners. Sprinkle the sesame filling evenly across the batter and top with the halva. Resist the urge to poke the halva down into the batter. Spread the remaining batter on top of the halva, then top with the streusel.",
+          "ingredients": [
+            {"from": "greased pan"},
+            {"from": "batter"},
+            {"from": "sesame filling"},
+            {"qty": "heaping 1/2 cup", "also": "100 g", "item": "halva", "note": "plain or vanilla, cut into 1/2-inch cubes"},
+            {"from": "streusel"}
+          ],
+          "makes": "assembled cake",
+          "source": ["7.1", "8.1", "8.2", "9.1"]
+        },
+        {
+          "id": "bake-cake",
+          "part": "Assembling and baking",
+          "title": "Bake for 45 to 50 minutes",
+          "instruction": "Bake the cake for 40 minutes, then tent it with foil to keep the top from over-browning. Bake until golden brown on top and a knife inserted in the center comes out clean, 5 to 10 minutes more. You may have melted halva or small crumbs stuck to the knife, but you shouldn’t see any wet batter.",
+          "minutes": {"wait": 45},
+          "ingredients": [{"from": "assembled cake"}],
+          "asides": [{"kind": "know", "text": "The halva filling caramelizes and becomes gooey as it bakes, and the sesame seeds and pecans on top add a nutty crunch."}],
+          "makes": "baked cake",
+          "source": ["10.1", "10.2", "10.3", "intro.3"]
+        },
+        {
+          "id": "cool-cake",
+          "part": "Assembling and baking",
+          "title": "Cool for at least 1 hour",
+          "instruction": "Take the cake out of the oven and set it on a rack to cool for at least 1 hour before cutting and serving.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [{"from": "baked cake"}],
+          "source": ["11.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "Store the cake, securely covered, at room temperature for several days. Freeze it for longer storage.", "source": ["12.1"]}
+      ]
+    }
+  ]
+}

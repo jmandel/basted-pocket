@@ -1,0 +1,106 @@
+{
+  "id": "733a4250ec6b9939",
+  "sourceHash": "4997a40b79b0",
+  "corrections": ["The page never says how to cut the celery before it goes into the salad."],
+  "recipes": [
+    {
+      "name": "Roasted Salmon with Celery and Bulgur Salad",
+      "yield": "Serves 4",
+      "equipment": [
+        {"item": "small rimmed baking sheet"},
+        {"item": "shallow baking dish"}
+      ],
+      "steps": [
+        {
+          "id": "toast-walnuts",
+          "title": "Toast the walnuts",
+          "instruction": "Heat the oven to 350°F. Toast the walnuts on a small rimmed baking sheet, tossing once, until golden brown, 5 to 8 minutes. Let them cool slightly, then finely chop them.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"qty": "1/2 cup", "item": "walnuts", "note": "whole"}],
+          "makes": "toasted walnuts",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "heat-dish",
+          "title": "Heat the baking dish and season the salmon",
+          "instruction": "Increase the oven temperature to 450°F. Put a shallow baking dish in the oven to heat. Season the salmon generously with salt and set it aside.",
+          "ingredients": [
+            {"qty": "1 (1 1/2-pound) fillet", "item": "salmon", "note": "in one piece, skin on"},
+            {"item": "kosher salt", "note": "for seasoning generously"}
+          ],
+          "makes": ["hot baking dish", "seasoned salmon"],
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "cook-bulgur",
+          "title": "Cook the bulgur",
+          "instruction": "Cook the bulgur according to the package directions. Set it aside.",
+          "ingredients": [{"qty": "1/2 cup", "item": "bulgur", "note": "coarse whole grain, not quick-cooking"}],
+          "makes": "cooked bulgur",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "roast-turnips",
+          "title": "Roast the turnips",
+          "instruction": "Halve the turnips, or cut them into quarters or sixths if they are larger. Toss them in a large bowl with the olive oil and season with salt. Arrange them cut side down in the hot baking dish. Roast until deep brown underneath, 15 to 20 minutes.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"qty": "2 bunches", "also": "about 1 1/2 pounds", "item": "turnips", "note": "small and white, trimmed"},
+            {"qty": "1 tablespoon", "item": "olive oil"},
+            {"item": "kosher salt", "note": "for seasoning"},
+            {"from": "hot baking dish"}
+          ],
+          "makes": "browned turnips",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "roast-salmon",
+          "title": "Roast the salmon beside the turnips",
+          "instruction": "Reduce the oven temperature to 325°F. Toss the turnips and push them to one side of the baking dish. Place the salmon on the other side. Roast until the flesh is opaque and nearly cooked through, 12 to 15 minutes.",
+          "minutes": {"wait": 12},
+          "ingredients": [{"from": "browned turnips"}, {"from": "seasoned salmon"}],
+          "makes": ["roasted turnips", "roasted salmon"],
+          "source": ["4.5", "4.6", "4.7"]
+        },
+        {
+          "id": "make-salad",
+          "title": "Make the bulgur salad",
+          "instruction": "In a medium bowl, whisk the yogurt, vinegar, lemon juice and olive oil to combine. Add the walnuts, celery, preserved lemon and raisins and toss to coat. Season with salt. Fold in the bulgur.",
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "Greek yogurt", "note": "plain"},
+            {"qty": "1 tablespoon", "item": "white wine vinegar"},
+            {"qty": "2 tablespoons", "item": "lemon juice", "note": "fresh"},
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"from": "toasted walnuts"},
+            {"qty": "4 stalks", "item": "celery", "note": "from the heart"},
+            {"qty": "1/4", "item": "preserved lemon", "note": "flesh removed, rind finely chopped"},
+            {"qty": "1/4 cup", "item": "golden raisins", "note": "finely chopped"},
+            {"item": "kosher salt", "note": "for seasoning"},
+            {"from": "cooked bulgur"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Finely chopping the walnuts, preserved lemon and raisins gets them into every mouthful."},
+            {"kind": "know", "text": "The page does not say how to cut the celery."}
+          ],
+          "makes": "bulgur salad",
+          "source": ["5.1", "5.2", "5.3", "intro.1"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Arrange the turnips on a serving platter and drizzle them with lemon juice. Scatter the bulgur salad over the platter. Break the salmon into large pieces and arrange it over the salad. Top with the celery leaves and parsley, and drizzle with more olive oil, if you like.",
+          "ingredients": [
+            {"from": "roasted turnips"},
+            {"item": "lemon juice", "note": "fresh, for drizzling"},
+            {"from": "bulgur salad"},
+            {"from": "roasted salmon"},
+            {"item": "celery", "note": "leaves, for serving"},
+            {"qty": "1/4 cup", "item": "fresh parsley", "note": "leaves with tender stems"},
+            {"item": "olive oil", "note": "for drizzling", "optional": true}
+          ],
+          "source": ["6.1", "6.2", "6.3", "6.4"]
+        }
+      ]
+    }
+  ]
+}

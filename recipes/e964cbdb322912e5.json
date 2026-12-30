@@ -79,9 +79,12 @@
             {"or": [{"item": "kosher salt", "note": "to taste"}, {"item": "sea salt", "note": "to taste"}]},
             {"item": "water", "note": "more, if needed to thin the porridge"}
           ],
-          "asides": [{"kind": "know", "text": "Adding rice that is already cooked, instead of cooking it in the yogurt from the beginning, lets you control the consistency."}],
+          "asides": [
+            {"kind": "know", "text": "The dish falls somewhere between risotto and congee. The grains keep some of their texture, but you don’t have to worry about keeping them al dente as you would for risotto."},
+            {"kind": "know", "text": "Adding rice that is already cooked, instead of cooking it in the yogurt from the beginning, lets you control the consistency."}
+          ],
           "makes": "porridge",
-          "source": ["4.1", "4.2", "page.9"]
+          "source": ["4.1", "4.2", "page.9", "page.10.1", "page.10.2", "page.10.3"]
         },
         {
           "id": "serve",
@@ -116,13 +119,13 @@
         {"title": "Leftovers", "text": "This dish is most often made with leftover rice or leftover cooked yogurt sauce, but it is simple enough to make from scratch.", "source": ["page.13.1"]},
         {
           "title": "Serving",
-          "text": "The mint and nuts add some contrasting crunch. In the summer, the author likes to serve this with dagga, a Gazan relish that is essentially a salsa of very finely chopped tomatoes and green chiles dressed with lemon, olive oil, salt and crushed dill seeds.",
-          "source": ["page.14.3", "page.14.5"]
+          "text": "The author likes to finish this with crushed dried mint and a sprinkle of nuts for some contrasting crunch. The nuts are most often fried pine nuts, but slivered almonds would work just as well. In the summer, the author likes to serve this with dagga, a Gazan relish that is essentially a salsa of very finely chopped tomatoes and green chiles dressed with lemon, olive oil, salt and crushed dill seeds.",
+          "source": ["page.14.3", "page.14.4", "page.14.5"]
         }
       ],
       "readers": [
         {
-          "says": "One reader followed the recipe exactly the first time, then found a way that was much easier for them: simmer the rice and water first, reduce the heat, add the yogurt and simmer on low. This avoids the risk of curdling and the constant watching. It also needs no cornstarch, whose texture they dislike, because much of the water has evaporated before the yogurt goes in and the consistency is easier to judge. They say the taste does not change.",
+          "says": "One reader followed the recipe exactly the first time, then found a way that was much easier for them: simmer the rice and water first, reduce the heat, add the yogurt and simmer on low. They did it to avoid the risk of curdling, and the constant watching that boiling the yogurt needs. They say you don’t need cornstarch either, whose texture they dislike, because much of the water evaporates before the yogurt goes in and the consistency is easier to judge. They found the taste did not change. They do not give times, or say whether their rice was already cooked.",
           "tried": [1],
           "change": [
             {"step": "boil-yogurt", "replace": ["Bring the yogurt to a boil, whisking", "Simmer the rice and water"]},
@@ -133,6 +136,7 @@
                 "Combine the rice and water in a 3- to 4-quart stainless-steel saucepan or enameled Dutch oven. Simmer until much of the water has evaporated."
               ]
             },
+            {"step": "boil-yogurt", "replace": ["You do not want the yogurt to break into curds, so constant whisking until it boils is absolutely essential.", ""]},
             {"step": "boil-yogurt", "item": "plain yogurt", "remove": true},
             {"step": "boil-yogurt", "item": "cornstarch", "remove": true},
             {

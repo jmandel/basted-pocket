@@ -1,0 +1,268 @@
+{
+  "id": "fb019079b980c8d4",
+  "sourceHash": "73d0909061e2",
+  "corrections": ["The page says to “sauce” the carrots and scallions. This is taken as a slip for “sauté”, as one of the comments also guessed."],
+  "misfits": [
+    {
+      "source": "3 cups of bite-sized mixed vegetables: asparagus, peas, cherry tomatoes, summer squash, baby artichokes (trimmed and quartered), baby radish",
+      "problem": "This is a mixture that adds up to 3 cups, not a choice of one vegetable. \"or\" reads as if you pick one.",
+      "did": "Used \"or\" with 3 cups on each option and a note that they are a mixture."
+    },
+    {
+      "source": "if you don’t have a pan this large … use a 9 1/2-inch pan, and cut the recipe in half - 1 cup rice x 2.5 vegetable stock, 1/2 cup sofrito, etc.",
+      "problem": "The pan size decides the servings, and the page has no way to tie the two together.",
+      "did": "Said it at the top and in the equipment, without the halved amounts, because the site can scale the recipe."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Vegetarian Paella",
+      "yield": "Serves 10",
+      "totalMinutes": 50,
+      "equipment": [
+        {"item": "wide ovenproof skillet or paella pan, ideally 11 1/2 inches", "note": "for half the recipe, 9 1/2 inches"}
+      ],
+      "before": [
+        {
+          "title": "Use a wide pan",
+          "text": "This matters. The pan should ideally be 11 1/2 inches wide. If you do not have one that large, or do not want leftovers, use a 9 1/2-inch pan and cut the whole recipe in half. You do not need a special paella pan, though a traditional one is great if you have it. The author has had success with copper (a favorite), stainless steel and cast iron. Use what you have, the wider the better.",
+          "source": ["intro.2", "page.4", "page.31"]
+        },
+        {
+          "title": "Choose the right rice",
+          "text": "The rice is key. Look for a short-grain, stubby paella rice, such as Bomba. It can absorb more broth than other rices and still keep its structure, so the grains stay separate and not mushy. If you try another kind, you will need to experiment a bit and adjust the liquid.",
+          "source": ["page.8"]
+        },
+        {
+          "title": "Choose the vegetables",
+          "text": "Load up on seasonal vegetables, and experiment. The author likes ones with a bit of structure that can handle some cooking time, such as asparagus (thicker stems, not skinny ones), baby artichokes, summer squash, fava beans, cherry tomatoes and peas.",
+          "source": ["page.14"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 300°F.",
+          "source": ["1.1"]
+        },
+        {
+          "id": "soften-vegetables",
+          "title": "Soften the carrots, scallions and garlic",
+          "instruction": "Heat the olive oil in a large (11 1/2-inch) skillet over medium heat. For half the recipe, use a 9 1/2-inch skillet. Sauté the carrots and scallions until translucent. Stir in the garlic and let it cook a little longer.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "2", "item": "carrots", "note": "spring carrots, cut into 1/4-inch dice"},
+            {"qty": "1 bunch", "item": "scallions", "note": "or spring onions, cut into 1-inch pieces"},
+            {"qty": "3 cloves", "item": "garlic", "note": "chopped"}
+          ],
+          "makes": "softened vegetables",
+          "source": ["1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "toast-rice",
+          "title": "Toast the rice and add the seasonings",
+          "instruction": "Add the rice to the softened vegetables and stir well. Cook until the grains are translucent too, a few minutes, being mindful not to let the rice burn. Stir in the sofrito. Add the paprika, then crush the saffron with your fingers and add that as well.",
+          "ingredients": [
+            {"from": "softened vegetables"},
+            {"qty": "2 cups", "item": "paella rice", "note": "short-grain"},
+            {"qty": "1 cup", "item": "sofrito"},
+            {"qty": "1 1/2 teaspoons", "item": "smoked paprika"},
+            {"qty": "1/2 teaspoon", "item": "saffron", "note": "threads"}
+          ],
+          "makes": "seasoned rice",
+          "source": ["1.5", "1.6", "1.7", "1.8"]
+        },
+        {
+          "id": "simmer",
+          "title": "Add the vegetables and broth, and simmer 17 minutes without stirring",
+          "instruction": "Stir the mixed vegetables into the seasoned rice. Pour the hot broth over all of it, stir, and bring to a moderate simmer. From here on, do not stir again. Set a timer and simmer for exactly 17 minutes. Taste the broth and season again if necessary.",
+          "minutes": {"wait": 17},
+          "ingredients": [
+            {"from": "seasoned rice"},
+            {
+              "or": [
+                {"qty": "3 cups", "item": "asparagus"},
+                {"qty": "3 cups", "item": "peas", "unclear": true},
+                {"qty": "3 cups", "item": "cherry tomatoes"},
+                {"qty": "3 cups", "item": "summer squash"},
+                {"qty": "3 cups", "item": "artichokes", "note": "baby ones, trimmed and quartered"},
+                {"qty": "3 cups", "item": "radishes", "note": "baby ones"}
+              ],
+              "note": "a mixture of these, in bite-sized pieces, for this amount in all"
+            },
+            {"qty": "5 cups", "item": "vegetable broth", "note": "hot"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Leaving the paella alone once everything is in the pan is half the battle in getting a golden-crusted bottom."}
+          ],
+          "makes": "simmered paella",
+          "source": ["2.1", "2.2", "2.3", "2.4", "2.5", "page.10"]
+        },
+        {
+          "id": "bake",
+          "title": "Bake 12 minutes",
+          "instruction": "Move the pan to the oven and bake for another 12 minutes. Take it out of the oven.",
+          "minutes": {"wait": 12},
+          "ingredients": [{"from": "simmered paella"}],
+          "makes": "baked paella",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "crisp-bottom",
+          "title": "Crisp the bottom on a burner",
+          "optional": true,
+          "instruction": "If you want to try for a bit more crust on the bottom, and you are confident that your paella won’t burn, return the pan to a burner for another minute or so. Take it off the heat.",
+          "minutes": {"active": 1},
+          "ingredients": [{"from": "baked paella", "optional": true}],
+          "asides": [
+            {"kind": "know", "text": "The golden crust on the bottom of the rice is called socarrat. The skill is in getting just the right amount of toastiness: not too little, and not burned. It takes some practice."}
+          ],
+          "source": ["3.2", "3.3", "page.12"]
+        },
+        {
+          "id": "rest-and-serve",
+          "title": "Rest, top and serve",
+          "instruction": "Let the paella rest off the heat for another few minutes. Top it with anything else you like, such as olives, nuts, lemons or herbs. Serve it family style, in the pan.",
+          "ingredients": [
+            {"from": "baked paella"},
+            {"item": "lemon", "note": "sliced, for topping"},
+            {"item": "olives", "note": "for topping"},
+            {"item": "sliced almonds", "note": "toasted, for topping"},
+            {"item": "fresh herbs", "note": "chopped, for topping"}
+          ],
+          "source": ["3.3", "3.4", "3.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "On a weeknight",
+          "text": "Keep sofrito on hand, some ready in the refrigerator and more in the freezer as a backup. With that and a bit of saffron and paprika, some broth, rice and seasonal vegetables, you are ready to make paella.",
+          "source": ["page.6"]
+        },
+        {
+          "title": "Brown rice",
+          "text": "The author tested this with all brown rice and with blends, and advises against it. Brown rice takes so much longer to cook that the vegetables end up overcooked.",
+          "source": ["page.10"]
+        },
+        {
+          "title": "Japanese rice",
+          "text": "The cook Russ Moore, of Camino in Oakland, California, makes a beautiful paella with a well-rinsed, local, Japanese short-grain rice.",
+          "source": ["page.8"]
+        },
+        {
+          "title": "Paella verde",
+          "text": "For a green version, stir in {1/4 pound} of well-chopped spinach or kale with the other vegetables.",
+          "source": ["page.16"]
+        },
+        {
+          "title": "Leftovers",
+          "text": "Leftovers are excellent. Paella is also a great way to use up odds and ends of seasonal vegetables from the crisper.",
+          "source": ["page.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers used arborio rice, because it was what they had. Two of them cut the broth to about 4 cups. For one it came out perfectly. The other, who also added extra vegetables, thought it was great. The third found it fine, but thought it needed less liquid than the recipe calls for, and plans to use 4 cups next time. They had also used more vegetables.",
+          "tried": [1, 4, "live.38"],
+          "change": [
+            {"step": "toast-rice", "item": "paella rice", "set": {"item": "arborio rice", "note": null}},
+            {"step": "simmer", "item": "vegetable broth", "set": {"qty": "4 cups"}}
+          ]
+        },
+        {
+          "says": "One reader used 4 cups of vegetables in place of 3, and called it the perfect amount. Theirs were a mix of zucchini, yellow squash, asparagus, cherry tomatoes and bell pepper.",
+          "tried": [4],
+          "change": [
+            {"step": "simmer", "item": "asparagus", "remove": true},
+            {
+              "step": "simmer",
+              "add": {
+                "or": [
+                  {"qty": "4 cups", "item": "zucchini", "note": "cut up"},
+                  {"qty": "4 cups", "item": "yellow squash"},
+                  {"qty": "4 cups", "item": "asparagus"},
+                  {"qty": "4 cups", "item": "cherry tomatoes"},
+                  {"qty": "4 cups", "item": "bell pepper", "note": "cut up"}
+                ],
+                "note": "a mixture of these, in bite-sized pieces, for this amount in all"
+              }
+            }
+          ]
+        },
+        {
+          "says": "One reader added extra vegetables from the garden, and raised the smoked paprika and saffron a bit to match. They do not say by how much. They found the recipe very flexible.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader, who has made this several times, really likes adding baby corn and sugar snap peas.",
+          "tried": [2],
+          "change": [
+            {"step": "simmer", "add": {"item": "baby corn", "note": "amount not given"}},
+            {"step": "simmer", "add": {"item": "sugar snap peas", "note": "amount not given"}}
+          ]
+        },
+        {
+          "says": "One reader dotted the top with butter before the pan went into the oven, and it gave the top a nice bit of crust.",
+          "tried": [4],
+          "change": [
+            {"step": "bake", "add": {"item": "butter", "note": "amount not given"}},
+            {"step": "bake", "replace": ["Move the pan to the oven", "Dot the top of the paella with butter. Move the pan to the oven"]}
+          ]
+        },
+        {"says": "One reader would season it with a touch more salt next time.", "said": [4]},
+        {
+          "says": "One reader was a little scared by how much broth goes in, but it turned out completely fine.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader finished it with fresh sheep’s cheese, chopped Marcona almonds, herbs and nasturtium leaves, and served it with a huge salad of arugula and late-summer tomatoes.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader thought that making and simmering the sofrito really makes a difference. They used canned tomatoes in it, and plan to use fresh ones next time.",
+          "tried": [4]
+        },
+        {
+          "says": "The author’s separate sofrito recipe makes more than you need here. One reader made it as directed and had about 4 cups, four times the amount for this paella. Another had a huge quantity left over and planned to freeze it.",
+          "tried": ["live.29", "live.43"]
+        },
+        {"says": "One reader loves the leftover sofrito cold, spread on olive bread.", "tried": [2]},
+        {"says": "One reader found it a huge amount of food, and enjoyed the leftovers.", "tried": [1]},
+        {"says": "One reader found it a little time-consuming, but actually quite easy to make.", "tried": [4]},
+        {
+          "says": "One reader has made paella with brown rice by partly cooking the rice first. They add it to cold water, bring it to a boil, simmer it for 15 minutes, drain it, and then carry on with the recipe. They call it a qualified success: not much crust, but it cooks up well and is very tasty. Another reader wished they had read the comments on types of rice before making this, because the author is right about substitutions, especially brown rice.",
+          "tried": ["live.15"],
+          "against": ["live.43"],
+          "change": [
+            {
+              "step": "heat-oven",
+              "addStep": {
+                "id": "parcook-rice",
+                "title": "Partly cook the brown rice",
+                "instruction": "Put the brown rice in a pan of cold water, bring it to a boil and simmer for 15 minutes. Drain it.",
+                "minutes": {"wait": 15},
+                "ingredients": [{"qty": "2 cups", "item": "brown rice"}, {"item": "water", "note": "for cooking the rice"}],
+                "makes": "partly cooked brown rice"
+              }
+            },
+            {"step": "toast-rice", "item": "paella rice", "remove": true},
+            {"step": "toast-rice", "add": {"from": "partly cooked brown rice"}}
+          ]
+        },
+        {
+          "says": "One reader, who is Spanish, says you can make paella entirely on the stovetop and avoid heating the oven. They do not say how to change the timing.",
+          "said": ["live.32"]
+        },
+        {
+          "says": "One reader asked whether a pan with a Teflon coating can go in the oven. The author, Heidi, was not sure about Teflon pans or their handles, and suggested looking for a big cast iron or stainless steel pan at yard sales.",
+          "said": ["live.40"]
+        },
+        {
+          "says": "Asked whether tomatillos could replace the cherry tomatoes in a green version, the author, Heidi, said it might be worth a try. She had not tried it.",
+          "said": ["live.24"]
+        }
+      ]
+    }
+  ]
+}

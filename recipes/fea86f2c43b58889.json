@@ -1,0 +1,165 @@
+{
+  "id": "fea86f2c43b58889",
+  "sourceHash": "6d29595fde17",
+  "misfits": [
+    {
+      "source": "1 gram (1/4 teaspoon) fine sea salt … 1 drop tamari … add a drop of tamari",
+      "problem": "A drop is a real amount that should grow with the batch, but it is so small that a scaled \"2 drops\" is only a guess.",
+      "did": "Kept \"1 drop\" as the amount."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Hannah Bae’s Toasted Rice Ice Cream",
+      "yield": "Makes 1 quart (2 pints)",
+      "totalMinutes": 320,
+      "equipment": [
+        {"item": "ice cream maker"},
+        {"item": "baking sheet, or a pan for roasting on the stove"},
+        {"item": "4-quart saucepan"},
+        {"item": "1-gallon ziplock bag", "qty": "1", "grows": true},
+        {"item": "large saucepan", "note": "for the optional rice pudding"}
+      ],
+      "steps": [
+        {
+          "id": "roast-rice",
+          "part": "Ice cream",
+          "title": "Dry-roast the rice",
+          "instruction": "Dry-roast the brown rice in a pan over medium-low heat, or on a baking sheet in a 450°F (232°C) oven, until most of the kernels are browned and look almost burnt, about 20 to 30 minutes. While it roasts, do “Pour the milk into a bowl”, because the hot rice goes straight onto the milk.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"qty": "60 g", "item": "brown rice"}],
+          "makes": "hot roasted rice",
+          "source": ["1.1"]
+        },
+        {
+          "id": "pour-milk",
+          "during": "roast-rice",
+          "part": "Ice cream",
+          "title": "Pour the milk into a bowl",
+          "instruction": "While the rice roasts, pour the milk into a bowl. The bowl will go into the freezer, so make sure it is not too big.",
+          "ingredients": [{"qty": "500 g", "item": "whole milk"}],
+          "makes": "bowl of milk",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "steep-rice",
+          "part": "Ice cream",
+          "title": "Steep the rice in the freezer for 35 minutes",
+          "instruction": "As soon as the rice is roasted, carefully pour it onto the milk. The milk will sizzle a bit at first from the heat of the rice. Cover the bowl and put it in the freezer for 35 minutes.",
+          "minutes": {"wait": 35},
+          "ingredients": [{"from": "hot roasted rice"}, {"from": "bowl of milk"}],
+          "makes": "rice steeped in milk",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "cook-cream",
+          "during": "steep-rice",
+          "part": "Ice cream",
+          "title": "Cook the cream mixture",
+          "instruction": "While the rice and milk cool, combine the cream, sugar, malted milk powder, guar gum and dextrose in a 4-quart saucepan and whisk until smooth. Leave out the tamari and salt, which go in once the ice cream is churning. Bring to a rolling boil over medium-high heat, then simmer until the mixture has thickened slightly. Take the pan off the heat.",
+          "ingredients": [
+            {"qty": "240 g", "item": "heavy cream"},
+            {"qty": "150 g", "item": "sugar"},
+            {"qty": "15 g", "item": "malted milk powder"},
+            {"qty": "1 g", "item": "guar gum"},
+            {"qty": "20 g", "item": "dextrose", "note": "also called grape sugar"}
+          ],
+          "makes": "cream mixture",
+          "source": ["4.1", "4.2", "5.1", "5.2"]
+        },
+        {
+          "id": "strain-milk",
+          "part": "Ice cream",
+          "title": "Strain out the rice",
+          "instruction": "The rice milk in the freezer should be cold by now. Strain out the rice, pressing on it with a spatula to get all of the liquid out. Keep the strained rice in the refrigerator if you want to make the rice pudding.",
+          "ingredients": [{"from": "rice steeped in milk"}],
+          "makes": ["toasted rice milk", "strained toasted rice"],
+          "source": ["6.1", "6.2", "6.3", "6.4", "intro.3"]
+        },
+        {
+          "id": "chill-base",
+          "part": "Ice cream",
+          "title": "Combine the base and freeze it until cold",
+          "instruction": "Combine the toasted rice milk with the cream mixture. Pour it into a 1-gallon ziplock bag and put it in the freezer until cold.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "toasted rice milk"}, {"from": "cream mixture"}],
+          "makes": "cold ice cream base",
+          "source": ["7.1", "7.2"]
+        },
+        {
+          "id": "churn",
+          "part": "Ice cream",
+          "title": "Churn, adding the tamari and then the salt",
+          "instruction": "When you are ready to churn, take the ice cream base out of the freezer and start churning it. When the ice cream is soft and gaining texture and body, add the tamari. When it is almost ready, add the salt. Keep churning until it is creamy and thick.",
+          "ingredients": [
+            {"from": "cold ice cream base"},
+            {"qty": "1 drop", "item": "tamari"},
+            {"qty": "1 g", "also": "1/4 teaspoon", "item": "fine sea salt"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The tamari and salt wait until the ice cream is churning because they can affect how fast it freezes. The tamari is there for a subtle umami."}
+          ],
+          "makes": "churned ice cream",
+          "source": ["8.1", "8.2", "9.1", "10.1", "11.1", "4.2", "intro.2"]
+        },
+        {
+          "id": "freeze",
+          "part": "Ice cream",
+          "title": "Freeze at least 4 hours",
+          "instruction": "Put the ice cream in a container and freeze it in the coldest part of your freezer for at least 4 hours.",
+          "minutes": {"wait": 240, "atLeast": true},
+          "ingredients": [{"from": "churned ice cream"}],
+          "source": ["11.1", "11.2"]
+        },
+        {
+          "id": "cook-pudding",
+          "part": "Rice pudding",
+          "title": "Simmer the leftover rice into a pudding, 50 to 60 minutes",
+          "optional": true,
+          "instruction": "In a large saucepan, combine the milk, strained toasted rice, sugar and salt. Bring to a boil over medium-high heat, then reduce the heat to low, adjusting it so that the pudding stays at a gentle simmer. Cook, stirring occasionally, until it thickens to the consistency of yogurt, 50 to 60 minutes. Take the pan off the heat.",
+          "minutes": {"active": 50},
+          "ingredients": [
+            {"qty": "360 g", "item": "whole milk", "optional": true},
+            {"from": "strained toasted rice", "optional": true},
+            {"qty": "30 g", "item": "sugar", "optional": true},
+            {"qty": "1 g", "item": "fine sea salt", "optional": true}
+          ],
+          "makes": "hot rice pudding",
+          "source": ["intro.3", "intro.4", "12.1", "12.2", "12.3", "12.4", "12.5", "12.6", "12.7"]
+        },
+        {
+          "id": "chill-pudding",
+          "part": "Rice pudding",
+          "title": "Cool and refrigerate the pudding",
+          "optional": true,
+          "instruction": "Let the rice pudding cool, then refrigerate it.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "hot rice pudding", "optional": true}],
+          "makes": "chilled rice pudding",
+          "source": ["12.8"]
+        },
+        {
+          "id": "serve-pudding",
+          "part": "Rice pudding",
+          "title": "Stir in the last of the milk and serve",
+          "optional": true,
+          "instruction": "Just before serving, stir the last of the milk into the rice pudding. Sprinkle it with anything your heart desires. The author likes to rotate between cinnamon, matcha, ground vanilla, and tamari for umami.",
+          "ingredients": [
+            {"from": "chilled rice pudding", "optional": true},
+            {"qty": "60 g", "item": "whole milk", "optional": true},
+            {"or": [
+              {"item": "ground cinnamon"},
+              {"item": "matcha"},
+              {"item": "ground vanilla"},
+              {"item": "tamari"}
+            ], "note": "to finish, or anything else you like", "optional": true}
+          ],
+          "source": ["12.9", "12.10", "12.11"]
+        }
+      ],
+      "notes": [
+        {"title": "Dextrose and guar gum", "text": "These make an ice cream base without eggs and with a balanced sweetness.", "source": ["intro.1"]}
+      ]
+    }
+  ]
+}

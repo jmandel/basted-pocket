@@ -13,11 +13,6 @@
       "did": "Kept the source’s order and put \"during\" on the mushrooms."
     },
     {
-      "source": "1tbsp lemon juice … Squeeze whatever is left of the lemons into the same bowl, to get an extra tablespoon of juice",
-      "problem": "The juice comes from the lemons already listed, but the source gives it a line of its own. As a row it is bought twice; as something an earlier step made it loses its line.",
-      "did": "Kept it as a row, with a note that it comes from the same lemons."
-    },
-    {
       "source": "70g unsalted butter melted … 20g melted butter … brush the surface with a little butter … Keep the remaining tablespoon or so",
       "problem": "One amount is shared between greasing a pan, as much as needed, and a leftover spoonful.",
       "did": "Listed the other 50 g with the crepes, and made the leftover something that step makes."
@@ -286,6 +281,7 @@
         {"item": "sieve", "qty": "1"},
         {"item": "round, shallow 26 cm baking dish", "qty": "1", "grows": true}
       ],
+      "buy": [{"qty": "2", "item": "lemons", "note": "cut into segments, and the rest squeezed for juice", "gives": ["lemons", "lemon juice"]}],
       "before": [
         {
           "title": "Crepes to spare",
@@ -341,7 +337,7 @@
           "instruction": "Put the sugar in a small saucepan over medium-high heat and cook, swirling the pan gently, until it melts and turns to an amber caramel. Take the pan off the heat and add the lemon juice. Add the water, salt and thyme sprigs and whisk until smooth and melted. Add the vanilla, then pour the syrup over the lemon segments and stir to combine.",
           "ingredients": [
             {"qty": "75 g", "item": "superfine sugar"},
-            {"qty": "1 tablespoon", "item": "lemon juice", "note": "squeezed from the same lemons"},
+            {"qty": "1 tablespoon", "item": "lemon juice"},
             {"qty": "1 tablespoon", "item": "water"},
             {"qty": "1 pinch", "item": "salt"},
             {"qty": "3 to 4 sprigs", "item": "fresh thyme"},

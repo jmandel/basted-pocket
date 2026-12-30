@@ -26,7 +26,7 @@ export interface Overlay {
   /** What this format could not say cleanly, collected by `recipes misfits` to improve it. Not published. */
   misfits?: Misfit[];
   /** Numbers of the reader notes that hold nothing a cook would want to know. */
-  readersSkipped?: number[];
+  readersSkipped?: Array<number | string>;
   recipes?: Recipe[];
 }
 
@@ -228,12 +228,12 @@ export function sourceSentences(id: string, scraped: Recipe[]): Map<string, stri
   // The scraper kept only the first 50,000 characters of a page. When the page has been read again, "live.N" is what it has beyond that.
   const had = page.join('\n').toLowerCase();
   const again = scraped.length ? [...new Set((loadLive(id)?.text ?? '').split('\n').map(t => t.trim()))].filter(t => t.length > 40 && !had.includes(t.toLowerCase())).slice(0, 250) : [];
-  const beyond = again.map((t, k) => [`live.${k + 1}`, t] as const);
-  return new Map([...steps, ...[...first].map(([n, s]) => [n.replace(/^1\./, 'intro.'), s] as const), ...page.flatMap((t, k) => {
-    // A whole paragraph, or one sentence of it: "page.12" and "page.12.2".
+  // A whole paragraph, or one sentence of it: "page.12" and "page.12.2".
+  const numbered = (paragraphs: string[], kind: string) => paragraphs.flatMap((t, k) => {
     const parts = [...sentences([{ name: '', steps: [{ instruction: t }] }]).values()];
-    return [[`page.${k + 1}`, t] as const, ...(parts.length > 1 ? parts.map((p, m) => [`page.${k + 1}.${m + 1}`, p] as const) : [])];
-  }), ...beyond]);
+    return [[`${kind}.${k + 1}`, t] as const, ...(parts.length > 1 ? parts.map((p, m) => [`${kind}.${k + 1}.${m + 1}`, p] as const) : [])];
+  });
+  return new Map([...steps, ...[...first].map(([n, s]) => [n.replace(/^1\./, 'intro.'), s] as const), ...numbered(page, 'page'), ...numbered(again, 'live')]);
 }
 
 export const hashRecipes = (recipes: Recipe[]) =>

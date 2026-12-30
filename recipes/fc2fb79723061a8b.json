@@ -1,0 +1,265 @@
+{
+  "id": "fc2fb79723061a8b",
+  "sourceHash": "9ae9c7eec2ed",
+  "title": "Kimchi Sundubu-jjigae (Spicy Soft Tofu Stew with Kimchi and Pork Belly)",
+  "description": "A hot, spicy, filling Korean soft tofu stew with kimchi and pork belly.",
+  "incomplete": "The saved copy has no amounts for the dried anchovies, radish and dried kelp in the stock, or for the hot pepper flakes and sesame oil.",
+  "corrections": [
+    "The saved copy lost the ingredient lists for the stock and the hot pepper mixture. The dried anchovies, radish, dried kelp, hot pepper flakes and sesame oil are named only in its directions, without amounts. The original page has them."
+  ],
+  "recipes": [
+    {
+      "name": "Kimchi Sundubu-jjigae (김치순두부찌개)",
+      "yield": "Serves 1 or 2",
+      "totalMinutes": 43,
+      "equipment": [
+        {"item": "3-cup earthenware pot (ttukbaegi) or small heavy pan or pot, with a lid", "qty": "1"},
+        {"item": "wooden spoon"},
+        {"item": "strainer"}
+      ],
+      "steps": [
+        {
+          "id": "make-stock",
+          "part": "Anchovy stock",
+          "title": "Make the anchovy stock",
+          "instruction": "Put the dried anchovies, radish, dried kelp and water in a pot. Cover and boil over medium-high heat for 10 minutes, until it starts boiling. Reduce the heat to low and boil for another 20 minutes. Remove from the heat and strain. It will make about {2 cups} of stock.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"item": "dried anchovies", "note": "amount not saved"},
+            {"item": "radish", "note": "amount not saved"},
+            {"item": "dried kelp", "note": "amount not saved"},
+            {"qty": "4 cups", "item": "water"}
+          ],
+          "makes": "anchovy stock",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "mix-pepper",
+          "during": "make-stock",
+          "part": "Stew",
+          "title": "Mix the hot pepper flakes with sesame oil",
+          "instruction": "Combine the hot pepper flakes and the sesame oil in a small bowl and mix well.",
+          "ingredients": [
+            {"item": "gochugaru", "note": "Korean hot pepper flakes; amount not saved"},
+            {"item": "sesame oil", "note": "amount not saved"}
+          ],
+          "makes": "hot pepper mixture",
+          "source": ["2.1"]
+        },
+        {
+          "id": "cook-pork",
+          "part": "Stew",
+          "title": "Cook the onion, garlic and pork",
+          "instruction": "Heat a 3-cup earthenware pot (ttukbaegi) on the stove over medium-high heat for about 3 to 4 minutes. A small heavy pan or pot will take less time. Add the vegetable oil, onion and garlic, and stir with a wooden spoon for 1 minute. Add the pork and stir for 3 minutes, until it is no longer pink.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"qty": "1 teaspoon", "item": "vegetable oil"},
+            {"qty": "1/4 cup", "item": "onion", "note": "chopped"},
+            {"qty": "1 clove", "item": "garlic", "note": "minced"},
+            {"qty": "1/2 cup", "also": "2.5 ounces", "item": "pork belly", "note": "or any cut of pork, cut into small pieces"}
+          ],
+          "makes": "cooked pork and onion",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6"]
+        },
+        {
+          "id": "simmer-kimchi",
+          "part": "Stew",
+          "title": "Add the kimchi and stock, and cook 7 minutes",
+          "instruction": "Add the kimchi to the pork and keep stirring for a minute. Add the anchovy stock. Cover and cook over medium heat for 7 minutes.",
+          "minutes": {"active": 1, "wait": 7},
+          "ingredients": [
+            {"from": "cooked pork and onion"},
+            {"qty": "1/2 cup", "also": "4 ounces", "item": "kimchi", "note": "well-fermented, chopped"},
+            {"from": "anchovy stock", "qty": "1/2 cup"}
+          ],
+          "makes": "kimchi stew",
+          "source": ["3.7", "3.8", "3.9"]
+        },
+        {
+          "id": "add-tofu",
+          "part": "Stew",
+          "title": "Season the stew and add the tofu",
+          "instruction": "Add the salt and sugar and mix well. Cut the tube of tofu in half and squeeze the tofu out into the pot. Gently break it up with a wooden spoon. If you want, add a few tablespoons of stock. Put the hot pepper mixture on top and spread it with the spoon.",
+          "ingredients": [
+            {"from": "kimchi stew"},
+            {"qty": "1 teaspoon", "item": "kosher salt"},
+            {"qty": "1/2 teaspoon", "item": "sugar"},
+            {"qty": "1 tube", "item": "soft tofu", "note": "sundubu"},
+            {"from": "anchovy stock", "qty": "a few tablespoons", "optional": true},
+            {"from": "hot pepper mixture"}
+          ],
+          "makes": "tofu stew",
+          "source": ["3.10", "3.11", "3.12", "3.13", "3.14"]
+        },
+        {
+          "id": "add-egg",
+          "part": "Stew",
+          "title": "Top with the egg and serve",
+          "instruction": "Crack the egg and put it on top, in the center of the stew. Let it bubble and sizzle for 1 minute. Sprinkle with the green onion and serve with rice and a few more side dishes.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "tofu stew"},
+            {"qty": "1", "item": "egg"},
+            {"qty": "1", "item": "green onion", "note": "chopped"},
+            {"item": "rice", "note": "cooked, for serving"}
+          ],
+          "source": ["4.1", "4.2", "4.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Make your own stock, one reader says after following the recipe exactly for the first time. Every time before, they had used chicken stock or anchovy bouillon (ground dried anchovies), which still tastes good, but homemade is much better. Maangchi agrees. Another reader had asked whether dried anchovy powder would taste similar to the stock.",
+          "tried": [3],
+          "said": [4, 2]
+        },
+        {
+          "says": "One reader made a huge batch of anchovy stock to use in other dishes later. Maangchi does that too: she freezes the stock and uses it when she needs it. She says this stew will be delicious as long as the broth is.",
+          "tried": [18],
+          "said": [19]
+        },
+        {
+          "says": "Asked about vegetable broth, one reader says they made this with mushroom stock. It is not the same as with fish stock, but it isn’t bad. They know people who use vegetable stock, but to them it changes the character of the dish too much, because it lacks a lot of the umami that fish or mushroom stock gives.",
+          "tried": [13],
+          "said": [12],
+          "change": [
+            {"step": "make-stock", "removeStep": true},
+            {"step": "simmer-kimchi", "item": "anchovy stock", "remove": true},
+            {"step": "simmer-kimchi", "add": {"qty": "1/2 cup", "item": "mushroom stock"}},
+            {"step": "simmer-kimchi", "replace": ["Add the anchovy stock.", "Add the mushroom stock."]},
+            {"step": "add-tofu", "item": "anchovy stock", "remove": true},
+            {"step": "add-tofu", "add": {"qty": "a few tablespoons", "item": "mushroom stock", "optional": true}}
+          ]
+        },
+        {
+          "says": "Anchovy stock is a must, one reader says. They use ground pork, because pork belly tends to be tough and chewy.",
+          "tried": [40],
+          "change": [
+            {"step": "cook-pork", "item": "pork belly", "set": {"item": "ground pork", "note": null}}
+          ]
+        },
+        {
+          "says": "One reader used lean pork leg in place of the pork belly, and liked it.",
+          "tried": [35],
+          "change": [
+            {"step": "cook-pork", "item": "pork belly", "set": {"item": "pork leg", "note": "lean, cut into small pieces"}}
+          ]
+        },
+        {
+          "says": "One reader used mushrooms in place of the pork belly, and it was delightful.",
+          "tried": [31],
+          "change": [
+            {"step": "cook-pork", "item": "pork belly", "set": {"qty": null, "also": null, "item": "fresh mushrooms", "note": "amount not given"}},
+            {"step": "cook-pork", "replace": ["Add the pork and stir for 3 minutes, until it is no longer pink.", "Add the mushrooms and stir for 3 minutes."]},
+            {"step": "cook-pork", "replace": ["Cook the onion, garlic and pork", "Cook the onion, garlic and mushrooms"]},
+            {"step": "cook-pork", "makes": "cooked mushrooms and onion"},
+            {"step": "simmer-kimchi", "replace": ["Add the kimchi to the pork", "Add the kimchi to the mushrooms"]},
+            {"step": "simmer-kimchi", "item": "cooked pork and onion", "remove": true},
+            {"step": "simmer-kimchi", "add": {"from": "cooked mushrooms and onion"}}
+          ]
+        },
+        {
+          "says": "One reader made it without pork or egg, and it was great. In place of the pork they used king oyster mushroom, cut very small and browned in oil for a long time until very brown and crispy, with little chunks of Korean radish for the pork’s cubes and chunky texture. Indian black salt, which smells a bit like sulfur, replaced the egg really well. They used Maangchi’s vegetarian broth, and threw some enoki mushrooms on top near the end.",
+          "tried": [21]
+        },
+        {
+          "says": "One reader used fresh clams in place of the pork, for their all-time favorite meal.",
+          "tried": [20]
+        },
+        {
+          "says": "One reader adds some shrimp at the end, along with the pork belly, and says it really deepens the flavor. Another would like to try that.",
+          "tried": [41],
+          "said": [42],
+          "change": [
+            {"step": "add-egg", "add": {"item": "shrimp", "note": "amount not given"}},
+            {"step": "add-egg", "replace": ["Crack the egg", "Add the shrimp. Crack the egg"]}
+          ]
+        },
+        {
+          "says": "One reader added many tiny clams, more of the green onion leaves, and mushrooms. It turned out really great, and they finished the whole big pot.",
+          "tried": [25]
+        },
+        {
+          "says": "Two readers like very sour kimchi here. One can’t imagine this dish without it, and another used extra-fermented kimchi and called the result a nuclear flavor explosion. That reader’s store-bought kimchi was once so sour and fizzy that it was too strong for kimchi pancakes, but it was just perfect in this stew with a little extra sugar.",
+          "tried": [40, 16, 23]
+        },
+        {
+          "says": "Several readers made it with homemade kimchi from Maangchi’s recipes, and it was delicious. Another, who used store-bought, says that homemade is so much better, and Maangchi says it is the best.",
+          "tried": [8, 10],
+          "said": [23, 24]
+        },
+        {
+          "says": "One reader used half cabbage kimchi and half homemade chive kimchi (buchu-kimchi), from another of Maangchi’s recipes. It turned out rich and delicious.",
+          "tried": [7],
+          "change": [
+            {"step": "simmer-kimchi", "item": "kimchi", "set": {"qty": "1/4 cup", "also": "2 ounces", "note": "cabbage, well-fermented, chopped"}},
+            {"step": "simmer-kimchi", "add": {"qty": "1/4 cup", "also": "2 ounces", "item": "chive kimchi", "note": "buchu-kimchi, chopped"}},
+            {"step": "simmer-kimchi", "replace": ["Add the kimchi to the pork", "Add both kinds of kimchi to the pork"]}
+          ]
+        },
+        {
+          "says": "One reader had no kimchi left and skipped it. The stew still turned out fine.",
+          "tried": [18],
+          "change": [
+            {"step": "simmer-kimchi", "item": "kimchi", "remove": true},
+            {"step": "simmer-kimchi", "replace": ["Add the kimchi to the pork and keep stirring for a minute. Add the anchovy stock.", "Add the anchovy stock to the pork."]},
+            {"step": "simmer-kimchi", "replace": ["Add the kimchi and stock, and cook 7 minutes", "Add the stock and cook 7 minutes"]},
+            {"step": "simmer-kimchi", "minutes": {"wait": 7}},
+            {"step": "simmer-kimchi", "makes": "pork stew"},
+            {"step": "add-tofu", "item": "kimchi stew", "remove": true},
+            {"step": "add-tofu", "add": {"from": "pork stew"}}
+          ]
+        },
+        {
+          "says": "If you can’t find tofu in a tube, one reader has learned that soft tofu works best, not silken.",
+          "tried": [40]
+        },
+        {
+          "says": "One reader in Sri Lanka could find neither kimchi nor soft tofu. They used the tofu sold at their local market, and it was delicious.",
+          "tried": [38]
+        },
+        {
+          "says": "One reader needed over 3 months to find all the ingredients. It was worth the effort, they say, and they made the stew twice in one week.",
+          "tried": [44]
+        },
+        {
+          "says": "One reader had no tofu or green onions, and the stew was still very delicious. They put regular onions in the anchovy broth in place of green onions, though the stock here lists neither.",
+          "tried": [1],
+          "change": [
+            {"step": "make-stock", "add": {"item": "onion", "note": "amount not given"}},
+            {"step": "make-stock", "replace": ["radish, dried kelp and water", "radish, dried kelp, onion and water"]},
+            {"step": "add-tofu", "item": "soft tofu", "remove": true},
+            {"step": "add-tofu", "replace": [" Cut the tube of tofu in half and squeeze the tofu out into the pot. Gently break it up with a wooden spoon.", ""]},
+            {"step": "add-tofu", "replace": ["Season the stew and add the tofu", "Season the stew"]},
+            {"step": "add-tofu", "makes": "seasoned stew"},
+            {"step": "add-egg", "item": "tofu stew", "remove": true},
+            {"step": "add-egg", "add": {"from": "seasoned stew"}},
+            {"step": "add-egg", "item": "green onion", "remove": true},
+            {"step": "add-egg", "replace": ["Sprinkle with the green onion and serve", "Serve"]}
+          ]
+        },
+        {
+          "says": "One reader found the taste complex: sour, sweet, spicy and “hot hot hot”. Another almost broke a sweat eating it.",
+          "tried": [32, 31]
+        },
+        {
+          "says": "One reader finds the recipe easy to follow. Another had always thought this stew was difficult, and it had flopped once with a cookbook’s recipe, but with Maangchi’s demonstration and tips it came out well.",
+          "tried": [11, 26]
+        },
+        {
+          "says": "One reader did not know whether to put rice in the stew or the stew on top of rice, and put the rice in. A salad on the side, though not Korean, went surprisingly well with it.",
+          "tried": [18]
+        },
+        {
+          "says": "For side dishes, one reader also made Maangchi’s bok choy seasoned with fermented soybean paste. Another asked about the bean sprout and bok choy dishes in the video.",
+          "tried": [46],
+          "said": [17]
+        },
+        {
+          "says": "One reader’s favorite restaurant in Jinju, Korea, served it as a plain soft tofu soup, and brought out accompaniments to add for flavor.",
+          "said": [45]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [5, 6, 9, 14, 15, 22, 27, 28, 29, 30, 33, 34, 36, 37, 39, 43, 47, 48, 49, 50, 51]
+}

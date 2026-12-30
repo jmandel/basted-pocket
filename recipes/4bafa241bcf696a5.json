@@ -1,0 +1,75 @@
+{
+  "id": "4bafa241bcf696a5",
+  "sourceHash": "6fc9252efbd6",
+  "recipes": [
+    {
+      "name": "Halibut Confit With Leeks, Coriander, and Lemon",
+      "yield": "Serves 12",
+      "equipment": [
+        {"item": "large roasting pan"},
+        {"item": "spice mill, or mortar and pestle", "note": "or chop the coriander seeds with a knife"},
+        {"item": "large heatproof measuring cup"}
+      ],
+      "before": [
+        {"title": "Buying the halibut", "text": "Ask for a thick center-cut piece of halibut. It makes for the nicest presentation.", "source": ["intro.1"]}
+      ],
+      "steps": [
+        {
+          "id": "grind-coriander",
+          "title": "Heat the oven and grind the coriander",
+          "instruction": "Heat the oven to 375°F. Coarsely grind the coriander seeds in a spice mill or with a mortar and pestle.",
+          "ingredients": [{"qty": "1 tablespoon", "item": "coriander seeds"}],
+          "asides": [{"kind": "or", "text": "Coarsely chop the coriander seeds with a knife."}],
+          "makes": "ground coriander",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "roast-leeks",
+          "title": "Roast the leeks and infuse the oil",
+          "instruction": "In a large roasting pan, toss the leeks, cilantro sprigs, olive oil, half of the lemon slices and {2 teaspoons} of the ground coriander. Season with salt. Roast, tossing occasionally, until the leeks are tender and starting to brown, 15 to 20 minutes. Take the roasting pan out of the oven and carefully pour the infused oil into a large heatproof measuring cup.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"qty": "4", "item": "leeks", "note": "white and pale-green parts only, halved lengthwise, then cut crosswise into 2-inch pieces"},
+            {"qty": "8 sprigs", "item": "cilantro", "note": "cut into 2-inch pieces"},
+            {"qty": "1 cup", "item": "olive oil"},
+            {"qty": "1/2", "item": "lemon", "note": "thinly sliced, seeds removed"},
+            {"from": "ground coriander", "qty": "2 teaspoons"},
+            {"item": "kosher salt", "note": "for seasoning"}
+          ],
+          "makes": ["roasted leeks", "infused oil"],
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "roast-halibut",
+          "title": "Roast the halibut at 275°F",
+          "instruction": "Reduce the oven temperature to 275°F. Season the halibut with salt and arrange it over the leeks in the roasting pan. Top the fish with the remaining lemon slices and ground coriander, then pour the infused oil over it. Roast until the halibut is just cooked through and starting to flake, 30 to 35 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "1 (3-pound) fillet", "item": "halibut", "note": "skinless, halved lengthwise"},
+            {"item": "kosher salt", "note": "for seasoning"},
+            {"from": "roasted leeks"},
+            {"qty": "1/2", "item": "lemon", "note": "thinly sliced, seeds removed"},
+            {"from": "ground coriander", "qty": "the rest"},
+            {"from": "infused oil"}
+          ],
+          "makes": "halibut confit",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Cut the halibut into large pieces. Serve it with the leeks and lemon, topped with the chopped coriander seeds and the cilantro leaves.",
+          "ingredients": [
+            {"from": "halibut confit"},
+            {"item": "coriander seeds", "note": "very coarsely chopped, for serving"},
+            {"item": "cilantro", "note": "leaves, for serving"}
+          ],
+          "source": ["4.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Make ahead", "text": "The halibut can be roasted 1 hour ahead. Let it cool, then cover it.", "source": ["5.1", "5.2"]}
+      ]
+    }
+  ]
+}

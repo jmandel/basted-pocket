@@ -7,11 +7,6 @@
   ],
   "misfits": [
     {
-      "source": "4 limes zest finely grated and juiced, to get 3 tbsp of each",
-      "problem": "What to buy is 4 limes, but the steps use zest and juice as two foods with their own amounts. Nothing can say that both come from the same limes.",
-      "did": "Listed zest and juice where they are used, and put \"from the 4 limes\" in the notes in the first step, with the 4 marked to scale."
-    },
-    {
       "source": "Put the first four ingredients in a food processor with … half the lime zest … half the ground coriander and cumin",
       "problem": "Half of 3 tablespoons is 1 1/2 tablespoons, but the source later says the other half is 2 teaspoons, so one list line and two steps disagree.",
       "did": "Gave each step the amount its own sentence says, and explained it in the corrections."
@@ -20,11 +15,6 @@
       "source": "1 small cucumber … Cut off and set aside a quarter of the cucumber … put in a blender with all the other ingredients",
       "problem": "The quarter is a bought food set aside, not something a step made.",
       "did": "Put the whole cucumber in the first step that uses it, and made the \"reserved cucumber\" something that step leaves."
-    },
-    {
-      "source": "3 lemons, 2 juiced, to get 60ml, the other cut into wedges, to serve",
-      "problem": "The juice of 2 lemons is split between two steps, so the count of lemons to buy for juice fits neither row.",
-      "did": "Gave each step 2 tablespoons of juice, with \"from the 2 juiced lemons\" in the note, and the third lemon its own row."
     }
   ],
   "recipes": [
@@ -37,6 +27,7 @@
         {"item": "large, high-sided ovenproof sauté pan with a lid", "qty": "1", "grows": true},
         {"item": "baking sheet", "qty": "1", "grows": true}
       ],
+      "buy": [{"qty": "4", "item": "limes", "note": "zest finely grated, then juiced", "gives": ["lime zest", "lime juice"]}],
       "before": [
         {
           "title": "Extra salsa",
@@ -56,8 +47,8 @@
             {"qty": "1", "item": "red chile", "note": "cut in half lengthwise and seeded"},
             {"or": [{"qty": "1/2 teaspoon", "item": "chipotle flakes"}, {"qty": "1/2 teaspoon", "item": "smoked paprika"}]},
             {"qty": "1 clove", "item": "garlic", "note": "peeled and crushed"},
-            {"qty": "1 1/2 tablespoons", "item": "lime zest", "note": "finely grated, from the {4} limes"},
-            {"qty": "1 tablespoon", "item": "lime juice", "note": "from the {4} limes"},
+            {"qty": "1 1/2 tablespoons", "item": "lime zest", "note": "finely grated"},
+            {"qty": "1 tablespoon", "item": "lime juice"},
             {"qty": "1 1/2 teaspoons", "item": "ground coriander"},
             {"qty": "1 1/2 teaspoons", "item": "ground cumin"},
             {"qty": "1 teaspoon", "item": "salt"},
@@ -263,6 +254,7 @@
         {"item": "mandoline", "qty": "1", "note": "ideally"},
         {"item": "small roasting dish, 28 cm x 18 cm", "qty": "1", "grows": true}
       ],
+      "buy": [{"qty": "3", "item": "lemons", "note": "{2} juiced, {1} cut into wedges", "gives": ["lemon juice", "lemon"]}],
       "before": [
         {
           "title": "How much it makes",
@@ -301,7 +293,7 @@
           "instruction": "In a medium bowl, mix the fennel with the lemon juice and salt.",
           "ingredients": [
             {"qty": "1 small bulb", "item": "fennel", "note": "cut into 1 mm-thick slices, ideally with a mandoline; keep any fronds, to serve"},
-            {"qty": "2 tablespoons", "item": "lemon juice", "note": "from the {2} juiced lemons"},
+            {"qty": "2 tablespoons", "item": "lemon juice"},
             {"qty": "1/8 teaspoon", "item": "salt"}
           ],
           "makes": ["dressed fennel", "fennel fronds"],
@@ -328,7 +320,7 @@
           "minutes": {"wait": 5},
           "ingredients": [
             {"qty": "2 fillets", "item": "sea bass", "note": "sustainably sourced, skin on, pin-boned, skin lightly scored on an angle {=3} times"},
-            {"qty": "2 tablespoons", "item": "lemon juice", "note": "from the {2} juiced lemons"}
+            {"qty": "2 tablespoons", "item": "lemon juice"}
           ],
           "makes": "marinated sea bass",
           "source": ["page.53", "page.54", "page.58"]

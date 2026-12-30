@@ -1,7 +1,6 @@
 {
   "id": "c07626025ed28758",
   "sourceHash": "65495690d9a9",
-  "corrections": ["The ingredient list points to a note about the tofu that was not saved. The original page has it."],
   "misfits": [
     {
       "source": "2 scallions, chopped into 1/4-inch segments, greens reserved separately",
@@ -15,6 +14,13 @@
       "yield": "Serves 4",
       "totalMinutes": 15,
       "equipment": [{"item": "wok"}, {"item": "ladle or wide spatula", "note": "wood is better than sharp-edged metal"}],
+      "before": [
+        {
+          "title": "The rice",
+          "text": "This comes together in less time than it takes to cook a bowl of rice. When the author doesn’t want to bother turning on the rice cooker, he sometimes serves it with microwavable bowls of pre-cooked rice.",
+          "source": ["page.7", "page.10.3"]
+        }
+      ],
       "steps": [
         {
           "id": "make-slurry",
@@ -87,7 +93,8 @@
           "asides": [
             {"kind": "careful", "text": "The hardest part of this recipe, though none of it is difficult, is stirring without breaking up the tender tofu too much. Aim for a gentle folding motion with a wide spatula, not vigorous stirring or shaking. Wood is better than sharp-edged metal."},
             {"kind": "know", "text": "The amount of cornstarch is surprisingly large. The goal is not a lightly thickened sauce but almost a custard sauce. It keeps the eggs silky and tender, and spreads them evenly through the sauce instead of letting them float to the top."},
-            {"kind": "or", "text": "Dry vermouth or white wine works fine too. You can also leave out the alcohol completely."}
+            {"kind": "or", "text": "Dry vermouth or white wine works fine too. You can also leave out the alcohol completely."},
+            {"kind": "know", "text": "The author typically adds more salt, white pepper and MSG just before serving, but you can leave out any of them."}
           ],
           "makes": "tofu in thick sauce",
           "source": ["1.2", "4.1", "4.2", "4.3", "4.4", "4.5", "page.12.1", "page.13.1", "page.13.2", "page.13.3", "page.14.1", "page.14.2", "page.17.1"]
@@ -112,6 +119,7 @@
         }
       ],
       "notes": [
+        {"title": "Tofu", "text": "If you can’t find firm silken tofu, soft tofu works as well.", "source": ["live.3"]},
         {
           "title": "Serving",
           "text": "You can also eat the eggs and tofu straight out of bowls, without the rice, with a scattering of cilantro and scallions and a drizzle of chile oil, if you like.",

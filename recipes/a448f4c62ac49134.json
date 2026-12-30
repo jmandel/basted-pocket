@@ -1,0 +1,110 @@
+{
+  "id": "a448f4c62ac49134",
+  "sourceHash": "6ab32ebc4b1d",
+  "corrections": [
+    "The ingredient list calls for berries of any kind, but the step that adds them says blueberries. This version says berries throughout.",
+    "The page has been revised since it was saved. This is the saved recipe, with two tips about the fruit from the page as read on 2026-12-30."
+  ],
+  "misfits": [
+    {
+      "source": "Lightly grease a 9\" round cake pan",
+      "problem": "The page never says what to grease with, so there is no food to list.",
+      "did": "Said \"grease\" in the step, with no ingredient row."
+    },
+    {
+      "source": "live page: 1 cup or 300 grams of batter for half, 2 medium peaches, 90 minutes in all; saved page: 10 ounces, 1 cup of sliced peaches, 65 minutes",
+      "problem": "The guide says to use a changed live page when the content came from it, but not what to do when the saved recipe is complete and the live one was revised.",
+      "did": "Kept the saved recipe, used only the live tips that fit it, and said so in corrections."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Peachberry Buckle",
+      "yield": "one 9-inch cake",
+      "totalMinutes": 65,
+      "equipment": [
+        {"item": "9-inch round cake pan", "qty": "1", "grows": true},
+        {"item": "tablespoon cookie scoop", "note": "works well for dolloping the batter"},
+        {"item": "cooling rack"}
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "part": "Cake",
+          "title": "Heat the oven and grease the pan",
+          "instruction": "Heat the oven to 350°F. Lightly grease a 9-inch round cake pan.",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "make-batter",
+          "part": "Cake",
+          "title": "Make the batter",
+          "instruction": "In a medium mixing bowl, beat together the butter and sugar. Beat in the egg and vanilla. Stir in the baking powder, salt and nutmeg. Add the flour in three additions, stirring it in alternately with the milk, so that you begin and end with flour. Set the batter aside while you make the topping.",
+          "ingredients": [
+            {"qty": "4 tablespoons", "also": "57 g", "item": "butter", "note": "at room temperature, at least 65°F"},
+            {"qty": "3/4 cup", "also": "149 g", "item": "granulated sugar"},
+            {"qty": "1 large", "item": "egg", "note": "at room temperature"},
+            {"qty": "1 teaspoon", "item": "vanilla extract", "note": "pure"},
+            {"qty": "1 1/2 teaspoons", "item": "baking powder"},
+            {"qty": "1/2 teaspoon", "item": "table salt"},
+            {"qty": "1/4 teaspoon", "item": "ground nutmeg"},
+            {"qty": "2 cups", "also": "240 g", "item": "all-purpose flour", "note": "unbleached"},
+            {"qty": "1/2 cup", "also": "113 g", "item": "milk", "note": "at room temperature"}
+          ],
+          "makes": "batter",
+          "source": ["2.1", "3.1", "4.1", "5.1", "5.2"]
+        },
+        {
+          "id": "make-topping",
+          "part": "Topping",
+          "title": "Make the crumb topping",
+          "instruction": "Mix the butter, brown sugar, flour, cinnamon, almond extract and salt until crumbly. Don’t overmix, or you’ll get a smooth paste instead of crumbs.",
+          "ingredients": [
+            {"qty": "4 tablespoons", "also": "57 g", "item": "butter", "note": "cold"},
+            {"or": [
+              {"qty": "1/4 cup", "also": "53 g", "item": "light brown sugar", "note": "packed"},
+              {"qty": "1/4 cup", "also": "53 g", "item": "dark brown sugar", "note": "packed"}
+            ]},
+            {"qty": "1/2 cup", "also": "60 g", "item": "all-purpose flour", "note": "unbleached"},
+            {"qty": "1 teaspoon", "item": "ground cinnamon"},
+            {"qty": "1/2 teaspoon", "item": "almond extract"},
+            {"qty": "1 pinch", "item": "table salt"}
+          ],
+          "makes": "crumb topping",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "layer-buckle",
+          "part": "Putting it together",
+          "title": "Layer the buckle",
+          "instruction": "Spread half the batter, about {10 ounces}, in the greased pan. Layer the peach slices on top. Fold the berries into the remaining batter and dollop it over the peaches; a tablespoon cookie scoop works well here. Sprinkle the crumb topping over the batter.",
+          "ingredients": [
+            {"from": "batter"},
+            {"qty": "1 cup", "also": "213 g", "item": "peaches", "note": "sliced, peeled or not, your choice"},
+            {"qty": "1 cup", "also": "142 to 170 g", "item": "berries", "note": "any kind, chopped if large, such as strawberries"},
+            {"from": "crumb topping"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Roughly chopping large berries, such as strawberries or blackberries, spreads them evenly through the batter."},
+            {"kind": "know", "text": "King Arthur’s test kitchen doesn’t bother to peel the peaches, and enjoys the extra texture and color of the skin."}
+          ],
+          "makes": "unbaked buckle",
+          "source": ["7.1", "7.2", "8.1", "9.1", "intro.2", "live.3", "live.4"]
+        },
+        {
+          "id": "bake-buckle",
+          "part": "Putting it together",
+          "title": "Bake 50 minutes to 1 hour",
+          "instruction": "Bake the buckle until it is a deep golden brown and a cake tester or toothpick inserted into the center comes out clean, 50 minutes to 1 hour. Take it out of the oven and cool it on a rack. Serve warm or at room temperature.",
+          "minutes": {"wait": 50},
+          "ingredients": [{"from": "unbaked buckle"}],
+          "source": ["10.1", "11.1", "11.2"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "The buckle keeps for several days at room temperature, wrapped in plastic. Freeze it for longer storage.", "source": ["11.3"]},
+        {"title": "When to serve it", "text": "Enjoy it warm as a breakfast coffee cake, or à la mode for dessert.", "source": ["intro.4"]}
+      ]
+    }
+  ]
+}

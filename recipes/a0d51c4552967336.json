@@ -114,6 +114,7 @@
         {"item": "large roasting tray, about 32 cm x 26 cm", "qty": "1", "grows": true},
         {"item": "food processor"}
       ],
+      "buy": [{"qty": "1", "item": "lemon", "note": "zested, then juiced", "gives": ["lemon zest", "lemon juice"]}],
       "before": [
         {"title": "Dry pasta", "text": "There’s no mistake here: the dry pasta really does go into the sauce uncooked. Just be sure to stir it in well, so it cooks evenly.", "source": ["page.42.1"]}
       ],
@@ -200,8 +201,8 @@
           "ingredients": [
             {"qty": "35 g", "item": "capers", "note": "roughly chopped"},
             {"qty": "15 g", "item": "fresh parsley", "note": "finely chopped"},
-            {"qty": "1 1/2 teaspoons", "item": "lemon zest", "note": "finely grated, from 1 lemon"},
-            {"qty": "1 1/2 tablespoons", "item": "lemon juice", "note": "from the same lemon"},
+            {"qty": "1 1/2 teaspoons", "item": "lemon zest", "note": "finely grated"},
+            {"qty": "1 1/2 tablespoons", "item": "lemon juice"},
             {"qty": "3 tablespoons", "item": "olive oil"},
             {"item": "black pepper", "note": "a good grind"}
           ],
@@ -233,6 +234,7 @@
       "yield": "Serves 4 to 6",
       "totalMinutes": 655,
       "equipment": [{"item": "large, heavy-based cast-iron pot with a lid"}, {"item": "food processor"}],
+      "buy": [{"qty": "1 to 2", "item": "lemons", "note": "zested, then juiced", "gives": ["lemon zest", "lemon juice"]}],
       "before": [
         {"title": "Start the night before", "text": "Soaking the chickpeas is necessary to cook them to the right degree, so don’t be tempted to skip it.", "source": ["page.6.2", "page.7"]}
       ],
@@ -328,7 +330,7 @@
           "ingredients": [
             {"qty": "120 g", "item": "feta", "note": "roughly crumbled"},
             {"qty": "1 teaspoon", "item": "caraway seeds", "note": "toasted and roughly crushed"},
-            {"qty": "1 1/2 teaspoons", "item": "lemon zest", "note": "finely grated, from 1 to 2 lemons"},
+            {"qty": "1 1/2 teaspoons", "item": "lemon zest", "note": "finely grated"},
             {"qty": "1 to 2 tablespoons", "item": "fresh parsley", "note": "leaves, roughly chopped"},
             {"qty": "3 tablespoons", "item": "olive oil"}
           ],
@@ -343,7 +345,7 @@
           "minutes": {"wait": 10},
           "ingredients": [
             {"from": "braised chickpeas"},
-            {"qty": "2 tablespoons", "item": "lemon juice", "note": "from the same lemons"},
+            {"qty": "2 tablespoons", "item": "lemon juice"},
             {"qty": "2 teaspoons", "item": "salt"},
             {"from": "marinated feta"}
           ],

@@ -9,13 +9,8 @@
   "misfits": [
     {
       "source": "If you can’t find them, cannelloni tubes are a good alternative",
-      "problem": "A fallback without an amount, but \"or\" makes every option equal and needs an amount for each.",
-      "did": "Used \"or\" with the same 250 g for both, and said when in the note."
-    },
-    {
-      "source": "1 lemon; finely grated, to get 1 tsp zest, and juiced, to get 1 tbsp",
-      "problem": "What to buy is one lemon, but its zest and juice are two foods in two steps. Nothing can say that both come from the same lemon.",
-      "did": "Listed each where it is used, with where it comes from in the note."
+      "problem": "A fallback without an amount, but \"or\" makes every option equal.",
+      "did": "Used \"or\", and said in the note when to use them and that no amount is given."
     },
     {
       "source": "Alternatively, roll out the dough on a lightly floured surface",
@@ -28,6 +23,7 @@
       "name": "Lamb meatballs with fregola and feta",
       "yield": "Serves 4 to 6",
       "totalMinutes": 40,
+      "buy": [{"qty": "1", "item": "lemon", "note": "zest finely grated, then juiced", "gives": ["lemon zest", "lemon juice"]}],
       "equipment": [{"item": "large sauté pan with a lid", "qty": "1", "grows": true}],
       "steps": [
         {
@@ -44,7 +40,7 @@
             {"qty": "1 large", "item": "egg"},
             {"qty": "15 g", "item": "fresh parsley", "note": "finely chopped"},
             {"qty": "3 cloves", "item": "garlic", "note": "peeled and crushed"},
-            {"qty": "1 teaspoon", "item": "lemon zest", "note": "finely grated, from {1} lemon"},
+            {"qty": "1 teaspoon", "item": "lemon zest", "note": "finely grated"},
             {"qty": "3/4 teaspoon", "item": "cumin seeds", "note": "toasted and lightly crushed with a mortar and pestle"},
             {"qty": "3 tablespoons", "item": "water"},
             {"qty": "1 teaspoon", "item": "fine sea salt"},
@@ -120,7 +116,7 @@
           "minutes": {"wait": 2},
           "ingredients": [
             {"from": "cooked meatballs and fregola"},
-            {"qty": "1 tablespoon", "item": "lemon juice", "note": "from the zested lemon"},
+            {"qty": "1 tablespoon", "item": "lemon juice"},
             {"from": "marinated feta"},
             {"qty": "10 g", "item": "cilantro", "note": "roughly chopped"},
             {"qty": "3/4 teaspoon", "item": "cumin seeds", "note": "toasted and lightly crushed with a mortar and pestle"}
@@ -200,7 +196,7 @@
             {"from": "pumpkin sauce", "note": "two-thirds under the pasta, the rest on top"},
             {"or": [
               {"qty": "250 g", "item": "jumbo pasta shells", "note": "conchiglioni"},
-              {"qty": "250 g", "item": "cannelloni", "note": "tubes, if you can’t find the shells"}
+              {"item": "cannelloni", "note": "tubes, if you can’t find the shells; amount not given"}
             ]},
             {"from": "stuffing"}
           ],
@@ -243,6 +239,7 @@
       "name": "Passatelli with kale pesto and caramelized shallots",
       "yield": "Serves 4",
       "totalMinutes": 60,
+      "buy": [{"qty": "2", "item": "lemon", "note": "zest finely grated, then juiced", "gives": ["lemon zest", "lemon juice"]}],
       "equipment": [
         {"item": "potato ricer with holes of at least 5 mm", "note": "or roll the pasta by hand"},
         {"item": "food processor with a large bowl"}
@@ -276,7 +273,7 @@
             {"qty": "140 g", "item": "panko"},
             {"qty": "100 g", "item": "Parmesan", "note": "finely grated"},
             {"qty": "1 teaspoon", "item": "whole nutmeg", "note": "freshly grated"},
-            {"qty": "2 teaspoons", "item": "lemon zest", "note": "finely grated, from {2} lemons"},
+            {"qty": "2 teaspoons", "item": "lemon zest", "note": "finely grated"},
             {"qty": "1/4 teaspoon", "item": "fine sea salt"},
             {"item": "black pepper", "note": "a good grind"},
             {"qty": "3", "item": "eggs", "note": "beaten"}
@@ -320,7 +317,7 @@
           "ingredients": [
             {"from": "wilted kale"},
             {"qty": "60 ml", "item": "olive oil"},
-            {"qty": "1 1/2 tablespoons", "item": "lemon juice", "note": "from the {2} zested lemons"},
+            {"qty": "1 1/2 tablespoons", "item": "lemon juice"},
             {"qty": "1/4 teaspoon", "item": "fine sea salt"}
           ],
           "makes": "kale pesto",
