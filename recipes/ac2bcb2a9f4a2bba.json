@@ -28,7 +28,7 @@
           "id": "prepare-pan",
           "part": "Cake",
           "title": "Heat the oven and prepare the pan",
-          "instruction": "Heat the oven to 350°F. Butter and flour a bundt pan that holds 12 cups or more.",
+          "instruction": "Heat the oven to 350°F. Butter and flour a bundt pan that holds {=12 cups} or more.",
           "ingredients": [
             {"item": "unsalted butter", "note": "more, for the pan"},
             {"item": "all-purpose flour", "note": "more, for the pan"}
@@ -165,6 +165,10 @@
           "tried": [19, 21, 26]
         },
         {
+          "says": "The brown butter adds real depth, one reader says. Another says that taking the time to brown it properly adds a complexity to the glaze that complements the pumpkin cake very well.",
+          "tried": [27, 19]
+        },
+        {
           "says": "One reader microwaved the glaze for a few seconds just before glazing the cake, and it looked identical to the photo.",
           "tried": [28],
           "change": [{"step": "glaze-cake", "replace": ["Transfer the cake to a serving platter and pour the glaze", "Transfer the cake to a serving platter. Microwave the glaze for a few seconds, then act fast and pour it"]}]
@@ -227,7 +231,7 @@
           "change": [{"step": "beat-wet", "item": "light brown sugar", "set": {"item": "dark brown sugar"}}]
         },
         {
-          "says": "One reader made half the recipe with 200 g of brown sugar, a bit less than half of the 440 g, and thought it a really good cake.",
+          "says": "One reader made half the recipe with 200 g of brown sugar, a bit less than half of the 440 g, and thought it a really good cake. For the whole recipe that would be 400 g.",
           "tried": [16, 18],
           "change": [{"step": "beat-wet", "item": "light brown sugar", "set": {"qty": "400 g", "also": null}}]
         },
@@ -287,13 +291,13 @@
           "tried": [19, 30],
           "change": [
             {"step": "prepare-pan", "item": "all-purpose flour", "set": {"item": "granulated sugar", "note": "for the pan"}},
-            {"step": "prepare-pan", "replace": ["Butter and flour a bundt pan that holds 12 cups or more.", "Butter a bundt pan that holds 12 cups or more well, and sprinkle it with sugar."]}
+            {"step": "prepare-pan", "replace": ["Butter and flour a bundt pan that holds {=12 cups} or more.", "Take a bundt pan that holds {=12 cups} or more, butter it well and sprinkle it with sugar."]}
           ]
         },
         {
           "says": "One reader scratched the coating of their pan with the knife, and thinks they probably should have tried first to release the cake without it.",
           "tried": [11],
-          "change": [{"step": "cool-in-pan", "replace": ["Then loosen the edges with the tip of a knife and invert the cake onto the rack.", "Then invert the cake onto the rack. If it does not release, loosen the edges with the tip of a knife and try again."]}]
+          "change": [{"step": "cool-in-pan", "replace": ["Then loosen the edges with the tip of a knife and invert the cake onto the rack.", "Then invert the cake onto the rack. Loosen the edges with the tip of a knife only if the cake does not release without it."]}]
         },
         {"says": "King Arthur makes tools for releasing bundt cakes, one reader says. They had just been given some.", "said": [10]},
         {
