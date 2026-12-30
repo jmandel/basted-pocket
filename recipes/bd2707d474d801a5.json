@@ -1,0 +1,313 @@
+{
+  "id": "bd2707d474d801a5",
+  "sourceHash": "07904f069dde",
+  "recipes": [
+    {
+      "name": "Old-Fashioned Doughnut Bundt Cake",
+      "yield": "Serves 10 to 12",
+      "totalMinutes": 70,
+      "equipment": [
+        {"item": "10- or 12-cup Bundt pan", "qty": "1", "grows": true},
+        {"item": "electric mixer with the paddle attachment"},
+        {"item": "cooling rack", "qty": "1", "grows": true, "note": "set inside a baking sheet"},
+        {"item": "pastry brush"}
+      ],
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "part": "Cake",
+          "title": "Heat the oven and grease the pan",
+          "instruction": "Heat the oven to 350°F. Generously grease a 10- or 12-cup Bundt pan, taking care to get into all the grooves of the pan.",
+          "ingredients": [{"item": "nonstick cooking spray", "note": "for the pan"}],
+          "makes": "prepared pan",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "cream-butter",
+          "part": "Cake",
+          "title": "Cream the butter and sugar, then add the eggs",
+          "instruction": "In the bowl of an electric mixer fitted with the paddle attachment, cream the butter and sugar on medium speed until light and fluffy, 4 to 5 minutes. Add the eggs one at a time and mix until well incorporated, scraping the mixing bowl after each addition. Add the vanilla and mix to combine.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "1 cup", "also": "225 g", "item": "unsalted butter", "note": "at room temperature"},
+            {"qty": "1 1/2 cups", "also": "300 g", "item": "granulated sugar"},
+            {"qty": "4 large", "item": "eggs", "note": "at room temperature"},
+            {"qty": "1 1/2 teaspoons", "item": "vanilla extract"}
+          ],
+          "makes": "butter and egg mixture",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "whisk-dry",
+          "part": "Cake",
+          "title": "Whisk the dry ingredients",
+          "instruction": "In a medium bowl, whisk the flour, nutmeg, baking powder, baking soda and salt to combine.",
+          "ingredients": [
+            {"qty": "3 1/2 cups", "also": "445 g", "item": "all-purpose flour"},
+            {"qty": "1 teaspoon", "item": "freshly grated nutmeg"},
+            {"qty": "2 teaspoons", "item": "baking powder"},
+            {"qty": "1/2 teaspoon", "item": "baking soda"},
+            {"qty": "3/4 teaspoon", "item": "fine sea salt"}
+          ],
+          "makes": "flour mixture",
+          "source": ["3.1"]
+        },
+        {
+          "id": "mix-batter",
+          "part": "Cake",
+          "title": "Mix the batter",
+          "instruction": "Add half of the flour mixture to the butter and egg mixture and mix on low speed until incorporated. With the mixer running, add the buttermilk in a slow, steady stream and mix until combined. Add the remaining flour mixture and mix until fully incorporated. Scrape the bowl well to be sure the batter is well combined.",
+          "ingredients": [
+            {"from": "butter and egg mixture"},
+            {"from": "flour mixture"},
+            {"qty": "1 cup", "also": "240 ml", "item": "buttermilk"}
+          ],
+          "makes": "batter",
+          "source": ["3.2", "3.3", "3.4", "3.5"]
+        },
+        {
+          "id": "bake-cake",
+          "part": "Cake",
+          "title": "Bake the cake",
+          "instruction": "Pour the batter into the greased Bundt pan and spread it evenly. Tap the pan heavily on the counter a few times to help even out the batter and remove air pockets. Bake until a toothpick inserted into the cake comes out clean, 45 to 55 minutes.",
+          "minutes": {"wait": 45},
+          "ingredients": [{"from": "batter"}, {"from": "prepared pan"}],
+          "makes": "baked cake",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "turn-out",
+          "part": "Cake",
+          "title": "Cool for 15 to 20 minutes, then turn out the cake",
+          "instruction": "Let the cake cool in the pan for 15 to 20 minutes. Set a cooling rack inside a baking sheet, flip the pan onto the rack, and tap the pan heavily onto it. The cake should release easily. If it does not, gently run a small offset spatula around the edges of the pan to help release it, then tap the pan onto the rack again.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "baked cake"}],
+          "makes": "warm cake",
+          "source": ["5.1", "5.2", "5.3", "5.4"]
+        },
+        {
+          "id": "coat-cake",
+          "part": "Cinnamon sugar",
+          "title": "Coat the warm cake in butter and cinnamon sugar",
+          "instruction": "In a small bowl, mix the sugar and cinnamon to combine. Brush the cake all over with some of the melted butter while it is still warm, then spoon the cinnamon sugar over it. Brush any bare areas with more of the melted butter. Reuse any cinnamon sugar that falls onto the baking sheet below the rack, gently pressing it into the surface of the cake with your hands to help it stick. The idea is to get the cake fully coated all over.",
+          "ingredients": [
+            {"qty": "2/3 cup", "also": "135 g", "item": "granulated sugar"},
+            {"qty": "2 teaspoons", "item": "ground cinnamon"},
+            {"from": "warm cake"},
+            {"qty": "1/2 cup", "also": "115 g", "item": "unsalted butter", "note": "melted"}
+          ],
+          "makes": "coated cake",
+          "source": ["6.1", "6.2", "6.3", "6.4", "intro.2", "intro.3"]
+        },
+        {
+          "id": "cool-cake",
+          "part": "To serve",
+          "title": "Cool completely before serving",
+          "instruction": "Let the cake cool completely before serving.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "coated cake"}],
+          "source": ["6.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is a simple vanilla Bundt cake, with plenty of freshly grated nutmeg as a nod to the flavor of old-fashioned doughnuts. Because it is baked instead of fried, the generous coating of melted butter gives it some of a doughnut’s richness. It is neither a doughnut nor a cake: it is both.",
+          "source": ["intro.1", "intro.2", "intro.4"]
+        },
+        {
+          "title": "Storing",
+          "text": "The cake is delicious right after it is made, but it tastes even more like an old-fashioned doughnut after sitting overnight. Store it tightly wrapped in plastic wrap at room temperature for up to 4 days.",
+          "source": ["intro.5", "intro.6"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The cake stuck to the pan for several readers. For one it was so bad that the top part came out in chunks. Another thought they had greased the pan well, but a quarter of the top stuck. They scraped it out in chunks and put it back, and the butter and sugar were good camouflage. A third once used ordinary cooking spray by mistake, and their cake stuck.",
+          "tried": [11, 19, 26]
+        },
+        {
+          "says": "Several readers grease the pan with a baking spray that has flour in it, such as Baker’s Joy or Pam’s, and say it has never let them down or that the cake came out easily. One says it must be baking spray, not cooking spray.",
+          "tried": [4, 8, 26, 27],
+          "change": [
+            {"step": "prepare-pan", "item": "nonstick cooking spray", "set": {"item": "baking spray with flour"}},
+            {"step": "prepare-pan", "replace": ["Generously grease a 10- or 12-cup Bundt pan,", "Generously grease a 10- or 12-cup Bundt pan with the baking spray,"]}
+          ]
+        },
+        {
+          "says": "One reader prepared the pan with melted butter and then sugar, and the cake came out beautifully. Another long ago learned to grease the pan and then sugar it, not flour it. Their cakes always release easily, and a short spin on a warm burner solves any reluctance. It also gives a very slightly crunchy, caramelized note, which may not always be what you want.",
+          "tried": [12, 17],
+          "change": [
+            {"step": "prepare-pan", "item": "nonstick cooking spray", "remove": true},
+            {"step": "prepare-pan", "add": {"item": "unsalted butter", "note": "melted, for the pan; amount not given"}},
+            {"step": "prepare-pan", "add": {"item": "granulated sugar", "note": "for the pan; amount not given"}},
+            {"step": "prepare-pan", "replace": ["Generously grease a 10- or 12-cup Bundt pan, taking care to get into all the grooves of the pan.", "Generously grease a 10- or 12-cup Bundt pan with the melted butter, taking care to get into all the grooves of the pan, then coat it with the sugar."]}
+          ]
+        },
+        {
+          "says": "One reader paints melted butter into every nook of the pan with a silicone basting brush, and every Bundt cake slips out intact. They may use more butter for this than the recipe allots.",
+          "tried": [10],
+          "change": [
+            {"step": "prepare-pan", "item": "nonstick cooking spray", "remove": true},
+            {"step": "prepare-pan", "add": {"item": "unsalted butter", "note": "melted, for the pan; amount not given"}},
+            {"step": "prepare-pan", "replace": ["Generously grease a 10- or 12-cup Bundt pan, taking care to get into all the grooves of the pan.", "Generously paint a 10- or 12-cup Bundt pan with the melted butter, using a silicone brush and taking care to get into every nook of the pan."]}
+          ]
+        },
+        {
+          "says": "One reader brushed the pans with a mixture of melted butter, canola oil and flour instead of cooking spray, and the cakes released perfectly. Another suggests a homemade pan release of equal amounts, by volume, of flour, oil and shortening.",
+          "tried": [23],
+          "said": [31]
+        },
+        {
+          "says": "One reader blames the sticking on leaving the cake in the pan for 15 to 20 minutes, more than on how people grease it. The pan maker Nordic Ware recommends turning a cake out after 10 minutes. This reader has always done that, with a great many Bundt cakes, and has never had one stick. Another turned the cake out after a little less than 15 minutes, from a pan coated with butter and sugar, and it came out beautifully.",
+          "tried": [12, 20],
+          "change": [
+            {"step": "turn-out", "replace": ["Cool for 15 to 20 minutes, then", "Cool for 10 minutes, then"]},
+            {"step": "turn-out", "replace": ["cool in the pan for 15 to 20 minutes", "cool in the pan for 10 minutes"]},
+            {"step": "turn-out", "minutes": {"wait": 10}}
+          ]
+        },
+        {
+          "says": "Weigh the flour, several readers say. One says that too much flour makes a dry cake, and another calls a kitchen scale imperative, because they found the weight in grams to be a lot less flour than the cups. Two who weighed it say their cake was very moist, or definitely not too dry.",
+          "tried": [12, 25],
+          "said": [3]
+        },
+        {
+          "says": "One reader measured everything on a scale, and the cake was still a little too crumbly. They would not call it dry, but it did not hold together that well and tasted a little plain. Next time they might adjust the ratio of flour to liquid and add more spices to the batter.",
+          "tried": [5]
+        },
+        {
+          "says": "One reader found the cake dry and bland, even with extra butter and cinnamon, and would never make it again. Another found it really boring, with little flavor, even with more vanilla. Others disagree: one says the flavor is very reminiscent of old-fashioned doughnuts and the cake very moist.",
+          "tried": [7, 16],
+          "against": [25]
+        },
+        {
+          "says": "One reader thinks 3 1/2 cups of flour is a lot for not very much butter, with that many eggs, and is not surprised that some people find the cake dry.",
+          "said": [31]
+        },
+        {
+          "says": "Do not overbake the cake, one reader says. Test it with a toothpick a few minutes before the timer goes off. For another, 45 minutes was exactly right.",
+          "tried": [25],
+          "said": [3]
+        },
+        {
+          "says": "One reader added 3/4 cup of sour cream along with the buttermilk. They did not say how it turned out.",
+          "tried": [6],
+          "change": [
+            {"step": "mix-batter", "add": {"qty": "3/4 cup", "item": "sour cream"}},
+            {"step": "mix-batter", "replace": ["add the buttermilk in a slow, steady stream", "add the buttermilk in a slow, steady stream, along with the sour cream,"]}
+          ]
+        },
+        {
+          "says": "One reader could find only low-fat buttermilk, so they added half a stick more butter to the batter, and the cake was so delicious.",
+          "tried": [8],
+          "change": [
+            {"step": "cream-butter", "item": "unsalted butter", "set": {"qty": "2 1/2 sticks", "also": null}},
+            {"step": "mix-batter", "item": "buttermilk", "set": {"note": "low-fat"}}
+          ]
+        },
+        {
+          "says": "One reader had no buttermilk and used “yogurt w whole milk” instead. They call the cake scrumptious.",
+          "tried": [29]
+        },
+        {
+          "says": "One reader might replace the buttermilk with eggnog, for fun.",
+          "said": [6]
+        },
+        {
+          "says": "One reader ran out of nutmeg and used 2 teaspoons of apple pie spice instead. They ended up with a decadent “apple cider donut” cake that they will be sure to make again.",
+          "tried": [22],
+          "change": [
+            {"step": "whisk-dry", "item": "freshly grated nutmeg", "set": {"item": "apple pie spice", "qty": "2 teaspoons"}},
+            {"step": "whisk-dry", "replace": ["nutmeg", "apple pie spice"]}
+          ]
+        },
+        {
+          "says": "One reader used vanilla paste instead of the extract, in the same amount.",
+          "tried": [25],
+          "change": [{"step": "cream-butter", "item": "vanilla extract", "set": {"item": "vanilla bean paste"}}]
+        },
+        {
+          "says": "One reader used 1/4 cup less sugar in the batter, and less than half of the cinnamon sugar. The cake was delightful, and they would bake it again.",
+          "tried": [1],
+          "change": [
+            {"step": "cream-butter", "item": "granulated sugar", "set": {"qty": "1 1/4 cups", "also": null}},
+            {"step": "coat-cake", "replace": ["then spoon the cinnamon sugar over it.", "then spoon less than half of the cinnamon sugar over it."]},
+            {"step": "coat-cake", "replace": [" The idea is to get the cake fully coated all over.", ""]}
+          ]
+        },
+        {
+          "says": "One reader used just 2 tablespoons of melted butter and 1 tablespoon of cinnamon sugar for the topping, and found the balance of sugar perfect.",
+          "tried": [29],
+          "change": [
+            {"step": "coat-cake", "item": "unsalted butter", "set": {"qty": "2 tablespoons", "also": null}},
+            {"step": "coat-cake", "item": "granulated sugar", "remove": true},
+            {"step": "coat-cake", "item": "ground cinnamon", "remove": true},
+            {"step": "coat-cake", "add": {"qty": "1 tablespoon", "item": "cinnamon sugar"}},
+            {"step": "coat-cake", "replace": ["In a small bowl, mix the sugar and cinnamon to combine. Brush the cake all over with some of the melted butter while it is still warm, then spoon the cinnamon sugar over it. Brush any bare areas with more of the melted butter. Reuse any cinnamon sugar that falls onto the baking sheet below the rack, gently pressing it into the surface of the cake with your hands to help it stick. The idea is to get the cake fully coated all over.", "Brush the cake with the melted butter while it is still warm, then sprinkle it with the cinnamon sugar."]}
+          ]
+        },
+        {
+          "says": "The sides of the cake are difficult to coat with cinnamon sugar, one reader says. Another says not to be afraid to get your hands in the sugar and rub it along the sides.",
+          "tried": [19, 25]
+        },
+        {
+          "says": "Two readers buttered a small section of the cake at a time and added the cinnamon sugar to it, instead of buttering the whole cake first. One of them used a spoon, to control where the sugar went.",
+          "tried": [12, 19],
+          "change": [{"step": "coat-cake", "replace": ["Brush the cake all over with some of the melted butter while it is still warm, then spoon the cinnamon sugar over it.", "While the cake is still warm, brush a small section of it with melted butter and spoon cinnamon sugar over it right away. Go on, one section at a time, until the cake is covered."]}]
+        },
+        {
+          "says": "One reader made a glaze instead of the cinnamon sugar, with 2 cups of confectioners’ sugar, 1/4 cup of water and a splash of vanilla. It turned out great, but their favorite part was the crusty outside, so they would go back to the cinnamon sugar next time.",
+          "tried": [8],
+          "change": [
+            {"step": "coat-cake", "item": "granulated sugar", "remove": true},
+            {"step": "coat-cake", "item": "ground cinnamon", "remove": true},
+            {"step": "coat-cake", "item": "unsalted butter", "remove": true},
+            {"step": "coat-cake", "add": {"qty": "2 cups", "item": "confectioners’ sugar"}},
+            {"step": "coat-cake", "add": {"qty": "1/4 cup", "item": "water"}},
+            {"step": "coat-cake", "add": {"item": "vanilla extract", "note": "a splash"}},
+            {"step": "coat-cake", "replace": ["Coat the warm cake in butter and cinnamon sugar", "Glaze the cake"]},
+            {"step": "coat-cake", "replace": ["In a small bowl, mix the sugar and cinnamon to combine. Brush the cake all over with some of the melted butter while it is still warm, then spoon the cinnamon sugar over it. Brush any bare areas with more of the melted butter. Reuse any cinnamon sugar that falls onto the baking sheet below the rack, gently pressing it into the surface of the cake with your hands to help it stick. The idea is to get the cake fully coated all over.", "In a small bowl, mix the confectioners’ sugar, water and vanilla into a glaze, and pour it over the cake."]}
+          ]
+        },
+        {
+          "says": "The key, one reader says, is to resist eating the cake straight out of the oven, or even the same day once it has cooled. Wrap it up and eat it the next morning with coffee: it was a very different cake the next day. Another, who has made it a couple of times, says it needed a day or two to settle.",
+          "tried": [21, 24]
+        },
+        {
+          "says": "One reader says it freezes well. They freeze all their baking in portions.",
+          "tried": [21]
+        },
+        {
+          "says": "One reader made 2 dozen muffins from the full recipe, and they were a massive success. They put 1/4 teaspoon of cinnamon sugar in the bottom of each cup and another 1/4 teaspoon on top before baking. Out of the oven, they brushed the muffins with butter and added another 1/2 teaspoon. That way there is more of the sugar, and they are ready to eat sooner than the cake. They did not say how long the muffins baked.",
+          "tried": [24]
+        },
+        {
+          "says": "One reader baked the batter as 12 short muffins, with a generous sprinkle of cinnamon sugar on each before baking and no coating afterward. They were perfect after 15 minutes at 350°F, with a nice high rise, a browned top and a fabulous buttery crumb with a big hint of nutmeg.",
+          "tried": [2]
+        },
+        {
+          "says": "One reader made cupcakes and added some jam in the middle, for a holiday potluck at work. Everyone loved them, and they were very flavorful.",
+          "tried": [28]
+        },
+        {
+          "says": "One reader made half the recipe in a mini Bundt pan and got six little cakes. They baked for 22 minutes, rested for 15, and were nicely moist. Once brushed with the melted butter, they went gently into a zip-top bag with the cinnamon sugar, which gave them a very nice, even coating.",
+          "tried": [23]
+        },
+        {
+          "says": "One reader had only 3 eggs, so they made three-quarters of the recipe in an 8-by-8-inch pan.",
+          "tried": [30]
+        },
+        {
+          "says": "At 6,300 feet, one reader baked the cake at 375°F, on a rack in the lower third of the oven, with a quarter less leavening and a shorter baking time. They made one small Bundt cake and 12 muffins, and thought them just OK.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader says the cake is fluffy and goes great with a scoop of ice cream. Another says it makes a good breakfast cake, and is perfect for afternoon tea.",
+          "tried": [4, 13]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [14, 15, 18]
+}

@@ -1,0 +1,286 @@
+{
+  "id": "745ca3a75042db3a",
+  "sourceHash": "d95990e87a0b",
+  "corrections": [
+    "The page gives a total of 45 minutes, but the tofu also has to marinate for at least a few hours."
+  ],
+  "misfits": [
+    {
+      "source": "Refrigerate and let the tofu marinate for at least a few hours, or even overnight.",
+      "problem": "\"minutes\" has no way to say \"at least a few hours\", and \"overnight\" is the long end, not the minimum.",
+      "did": "Set \"overnight\", and put the minimum in the title and the words."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Superiority Burger’s Crispy Fried Tofu Sandwich",
+      "yield": "6 sandwiches",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "large nonstick or cast-iron skillet", "qty": "1"},
+        {"item": "Dutch oven or sturdy pot", "qty": "1"},
+        {"item": "baking sheet", "qty": "1"},
+        {"item": "wire rack", "qty": "1"},
+        {"item": "thermometer", "note": "for the frying oil"}
+      ],
+      "before": [
+        {
+          "title": "Plan ahead",
+          "text": "The seared tofu has to marinate in the refrigerator for at least a few hours, and can be left overnight.",
+          "source": ["3.4"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "press-tofu",
+          "part": "Marinated tofu",
+          "title": "Slice and press the tofu",
+          "instruction": "Line a baking sheet with paper towels or a clean kitchen towel. Cut the block of tofu crosswise into two rectangles, each about 2 1/2 inches wide and 4 inches long. Slice each rectangle into three 1/2-inch thick slabs and arrange them in a single layer on the baking sheet. Cover the tofu with more towels and gently press each piece to draw out some of the moisture. This helps give you a dense patty with plenty of bite.",
+          "ingredients": [{"qty": "1 (14-ounce) package", "item": "extra-firm tofu", "note": "drained"}],
+          "makes": "pressed tofu",
+          "source": ["1.1", "1.2", "1.3", "1.4", "intro.4", "intro.5"]
+        },
+        {
+          "id": "mix-brine",
+          "part": "Marinated tofu",
+          "title": "Mix the pickle juice brine",
+          "instruction": "In a large bowl, combine the pickle juice, hot sauce, mustard and gochugaru or chile flakes.",
+          "ingredients": [
+            {"qty": "1 1/2 cups", "item": "pickle juice"},
+            {"qty": "1 tablespoon", "item": "hot sauce"},
+            {"qty": "1 tablespoon", "item": "Dijon mustard"},
+            {"or": [{"qty": "1 teaspoon", "item": "gochugaru"}, {"qty": "1 teaspoon", "item": "chile flakes"}]}
+          ],
+          "makes": "pickle juice brine",
+          "source": ["2.1"]
+        },
+        {
+          "id": "sear-tofu",
+          "part": "Marinated tofu",
+          "title": "Sear the tofu",
+          "instruction": "Heat the oil in a large nonstick or cast-iron skillet over high heat until shimmering. Sear the tofu until it has a golden-brown crust, 4 to 5 minutes per side. Immediately drop the hot tofu into the pickle juice brine.",
+          "minutes": {"active": 4, "per": "side"},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "grapeseed oil", "note": "or another neutral oil"},
+            {"from": "pressed tofu"},
+            {"from": "pickle juice brine"}
+          ],
+          "makes": "seared tofu in brine",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "marinate-tofu",
+          "part": "Marinated tofu",
+          "title": "Marinate the tofu for at least a few hours, or overnight",
+          "instruction": "Refrigerate the tofu in the brine and let it marinate for at least a few hours, or even overnight.",
+          "minutes": {"wait": "overnight"},
+          "ingredients": [{"from": "seared tofu in brine"}],
+          "makes": "marinated tofu",
+          "source": ["3.4"]
+        },
+        {
+          "id": "mix-coatings",
+          "part": "Fried tofu",
+          "title": "Mix the mustard and flour coatings",
+          "instruction": "In a medium shallow bowl, stir the mustard with the water until it is the consistency of heavy cream, and set it aside. In a large shallow bowl, whisk together the flour, baking powder, smoked paprika, onion powder, garlic powder, cayenne, salt and pepper.",
+          "ingredients": [
+            {"qty": "1/2 cup", "item": "Dijon mustard"},
+            {"qty": "1/4 cup", "item": "water"},
+            {"qty": "2 cups", "item": "all-purpose flour"},
+            {"qty": "1/2 teaspoon", "item": "baking powder"},
+            {"qty": "1 teaspoon", "item": "smoked paprika"},
+            {"qty": "1/2 teaspoon", "item": "onion powder"},
+            {"qty": "1/2 teaspoon", "item": "garlic powder"},
+            {"qty": "1/2 teaspoon", "item": "cayenne"},
+            {"qty": "1 teaspoon", "item": "kosher salt"},
+            {"qty": "1 teaspoon", "item": "black pepper"}
+          ],
+          "makes": ["mustard mixture", "flour mixture"],
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "heat-oil",
+          "part": "Fried tofu",
+          "title": "Start heating the frying oil",
+          "instruction": "Pour 2 inches of oil into a Dutch oven or sturdy pot and heat it over medium heat. It needs to reach 350°F before the tofu goes in. Set a wire rack on top of a baking sheet.",
+          "ingredients": [{"item": "grapeseed oil", "note": "or another neutral oil, enough to fill the pot 2 inches deep"}],
+          "makes": "hot oil",
+          "source": ["5.1", "5.4"]
+        },
+        {
+          "id": "coat-tofu",
+          "part": "Fried tofu",
+          "title": "Coat the tofu twice",
+          "instruction": "While the oil heats, take the tofu out of the brine and pat it dry. Dip a piece in the mustard mixture, turning it until it is coated all over, then in the flour mixture. Dip it again in the mustard and then the flour, so that it is coated twice. Coat the rest of the tofu the same way.",
+          "ingredients": [{"from": "marinated tofu"}, {"from": "mustard mixture"}, {"from": "flour mixture"}],
+          "makes": "coated tofu",
+          "source": ["5.2", "5.3", "intro.6"]
+        },
+        {
+          "id": "fry-tofu",
+          "part": "Fried tofu",
+          "title": "Fry the tofu",
+          "instruction": "When the oil reaches 350°F, carefully place the coated tofu in it. Fry, flipping as needed, until golden brown, about 5 minutes. Transfer the tofu to the wire rack and sprinkle it with a little salt.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "coated tofu"},
+            {"from": "hot oil"},
+            {"item": "kosher salt", "note": "more, for sprinkling"}
+          ],
+          "makes": "fried tofu",
+          "source": ["5.4", "5.5"]
+        },
+        {
+          "id": "build-sandwiches",
+          "part": "To serve",
+          "title": "Toast the buns and build the sandwiches",
+          "instruction": "Toast the buns. Spread them generously with vegan mayonnaise and dot them with hot sauce, if you like. Top with the fried tofu, cabbage and dill pickles, and eat immediately.",
+          "ingredients": [
+            {"qty": "6", "item": "potato buns", "note": "or other soft rolls"},
+            {"item": "vegan mayonnaise", "note": "as needed"},
+            {"item": "hot sauce", "note": "as needed, if you like"},
+            {"from": "fried tofu"},
+            {"item": "green cabbage", "note": "thinly shredded, for serving"},
+            {"item": "dill pickles", "note": "for serving"}
+          ],
+          "source": ["6.1", "6.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is the “tofu-fried tofu” sandwich from Superiority Burger, chef Brooks Headley’s vegetarian restaurant in New York City, adapted from the “Superiority Burger Cookbook.” Tofu can be anything from silken and creamy to firm and chewy. Here it is a dense patty with plenty of flavor and bite, from a spicy pickle juice brine, in a crisp double coating. It is best enjoyed on a sunlit stoop in the East Village, but you can make it in any home kitchen.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.4", "intro.5", "intro.6", "intro.7"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Half the flour is enough, several readers say, and a lot is wasted otherwise. One, who has made this several times, uses half the flour with all of the spices.",
+          "tried": [13],
+          "said": [3, 5],
+          "change": [{"step": "mix-coatings", "item": "all-purpose flour", "set": {"qty": "1 cup"}}]
+        },
+        {
+          "says": "Other readers would halve the whole flour mixture, spices included, so that less goes to waste. One says you need half or even less.",
+          "said": [9, 15, 30],
+          "change": [
+            {"step": "mix-coatings", "item": "all-purpose flour", "set": {"qty": "1 cup"}},
+            {"step": "mix-coatings", "item": "baking powder", "set": {"qty": "1/4 teaspoon"}},
+            {"step": "mix-coatings", "item": "smoked paprika", "set": {"qty": "1/2 teaspoon"}},
+            {"step": "mix-coatings", "item": "onion powder", "set": {"qty": "1/4 teaspoon"}},
+            {"step": "mix-coatings", "item": "garlic powder", "set": {"qty": "1/4 teaspoon"}},
+            {"step": "mix-coatings", "item": "cayenne", "set": {"qty": "1/4 teaspoon"}},
+            {"step": "mix-coatings", "item": "kosher salt", "set": {"qty": "1/2 teaspoon"}},
+            {"step": "mix-coatings", "item": "black pepper", "set": {"qty": "1/2 teaspoon"}}
+          ]
+        },
+        {
+          "says": "The reader who halves the flour finds half of the mustard mixture is enough too.",
+          "tried": [13],
+          "change": [
+            {"step": "mix-coatings", "item": "Dijon mustard", "set": {"qty": "1/4 cup"}},
+            {"step": "mix-coatings", "item": "water", "set": {"qty": "2 tablespoons"}}
+          ]
+        },
+        {"says": "One reader saved the extra flour and pickle brine to use again the next week, and hoped they would keep in the fridge.", "tried": [1]},
+        {
+          "says": "Two readers made this in an air fryer. For one it turned out wonderfully. The other gives the method: cook the tofu on convection bake at 350°F until a nice light golden brown, then marinate and coat it. Put it on a silicone mat on the flat metal sheet, and spray it lightly with oil, covering all the dry flour. Air fry at 350°F for about 8 minutes, then flip it and cook at 400°F until golden.",
+          "tried": [5, 21],
+          "change": [
+            {"step": "sear-tofu", "item": "grapeseed oil", "remove": true},
+            {"step": "sear-tofu", "replace": ["Sear the tofu", "Brown the tofu in the air fryer"]},
+            {"step": "sear-tofu", "replace": ["Heat the oil in a large nonstick or cast-iron skillet over high heat until shimmering. Brown the tofu in the air fryer until it has a golden-brown crust, 4 to 5 minutes per side.", "Set the air fryer to convection bake at 350°F. Cook the tofu until it is a nice light golden brown."]},
+            {"step": "sear-tofu", "minutes": null},
+            {"step": "heat-oil", "removeStep": true},
+            {"step": "coat-tofu", "replace": ["While the oil heats, take the tofu", "Take the tofu"]},
+            {"step": "fry-tofu", "item": "hot oil", "remove": true},
+            {"step": "fry-tofu", "add": {"item": "cooking spray", "note": "for spraying the coated tofu"}},
+            {"step": "fry-tofu", "replace": ["Fry the tofu", "Air fry the tofu"]},
+            {"step": "fry-tofu", "replace": ["When the oil reaches 350°F, carefully place the coated tofu in it. Fry, flipping as needed, until golden brown, about 5 minutes. Transfer the tofu to the wire rack and sprinkle", "Put the coated tofu on a silicone mat on the flat metal sheet in the air fryer. Spray it lightly with oil, making sure that all the dry flour gets some, so that it looks good and turns crisp. Air fry at 350°F for about 8 minutes on the first side. Flip the tofu, raise the heat to 400°F and cook until the other side is golden. Take the tofu out and sprinkle"]},
+            {"step": "fry-tofu", "minutes": {"wait": 8}},
+            {"recipe": {"equipment": [
+              {"item": "air fryer", "qty": "1", "note": "with a flat metal sheet"},
+              {"item": "silicone mat", "qty": "1"},
+              {"item": "baking sheet", "qty": "1"}
+            ]}}
+          ]
+        },
+        {"says": "One reader makes a baked version all the time, because they want vegetarian food to be healthy. They brown the tofu in minimal oil, marinate and coat it, then brown it in the oven, which makes it more like oven-fried chicken. They give no temperature or time. Another, who served it with roasted vegetables, may bake it next time so that everything can go in the oven, with less mess.", "tried": [16], "said": [9]},
+        {
+          "says": "One reader fried in only about 1/4 inch of oil, and it was fine.",
+          "tried": [9],
+          "change": [
+            {"step": "heat-oil", "replace": ["Pour 2 inches of oil", "Pour about 1/4 inch of oil"]},
+            {"step": "heat-oil", "item": "grapeseed oil", "set": {"note": "or another neutral oil, enough to fill the pot about 1/4 inch deep"}}
+          ]
+        },
+        {
+          "says": "One reader fried in avocado oil and otherwise followed the recipe exactly, and thought it was so good.",
+          "tried": [4],
+          "change": [{"step": "heat-oil", "item": "grapeseed oil", "set": {"item": "avocado oil", "note": "enough to fill the pot 2 inches deep"}}]
+        },
+        {"says": "If you deep fry properly, says one reader who made it, the tofu should not end up full of oil.", "tried": [19]},
+        {
+          "says": "Two readers could not cut their tofu as described. One cut it into four even rectangles, and thinks it would have fallen apart in six.",
+          "tried": [9, 12]
+        },
+        {
+          "says": "One reader likes tofu a bit thinner, and cut 1/4-inch slices. They call the sandwich absolutely phenomenal.",
+          "tried": [10],
+          "change": [{"step": "press-tofu", "replace": ["Slice each rectangle into three 1/2-inch thick slabs", "Slice each rectangle into 1/4-inch thick slabs"]}]
+        },
+        {"says": "For something like vegan chicken nuggets, one reader says, cut the tofu into smaller chunks, or break up the slabs after cooking.", "said": [12]},
+        {
+          "says": "Freezing the tofu before pressing it gives it an excellent texture, says one reader who did it. Another says that it gives a meaty bite and lets the tofu soak up sauces without turning soft. A third has never got any flavor into fresh tofu by marinating it, and says that the only way is to freeze, thaw and press it, which does change the texture.",
+          "tried": [15],
+          "said": [22, 24],
+          "change": [{"step": "press-tofu", "replace": ["Line a baking sheet", "Freeze the tofu, then thaw it. Line a baking sheet"]}]
+        },
+        {
+          "says": "One reader thinks everything is tastier if you season the tofu with salt and pepper before searing it.",
+          "tried": [7],
+          "change": [
+            {"step": "sear-tofu", "add": {"item": "salt", "note": "for the tofu"}},
+            {"step": "sear-tofu", "add": {"item": "black pepper", "note": "for the tofu"}},
+            {"step": "sear-tofu", "replace": ["Heat the oil in", "Season the tofu with salt and pepper. Heat the oil in"]}
+          ]
+        },
+        {
+          "says": "One reader thinks the tofu is perfectly seasoned without the sprinkle of salt at the end.",
+          "tried": [10],
+          "change": [
+            {"step": "fry-tofu", "item": "kosher salt", "remove": true},
+            {"step": "fry-tofu", "replace": ["to the wire rack and sprinkle it with a little salt.", "to the wire rack."]}
+          ]
+        },
+        {"says": "Readers disagree about marinating for longer. One says the longer the better. One left the tofu for 24 hours, and it did not get soggy. Another found that after 24 hours the batter didn’t seem to stick as well as it does after just a few.", "tried": [23], "said": [30], "against": [10]},
+        {
+          "says": "One reader who has cooked this a few times likes best a mix of bread-and-butter pickle juice and the juice from Trader Joe’s sweet hot pickled jalapeños.",
+          "tried": [7],
+          "change": [{"step": "mix-brine", "item": "pickle juice", "set": {"note": "a mix of bread-and-butter pickle juice and juice from sweet hot pickled jalapeños"}}]
+        },
+        {"says": "One reader added homemade jalapeño pickle juice. Another thinks sweet and spicy jalapeño juice would be a welcome flavor.", "tried": [19], "said": [23]},
+        {"says": "One reader asked whether to use kosher or dill pickle brine, and another what to use if you don’t buy many pickles. No answers were saved.", "said": [6, 9]},
+        {"says": "One reader suspects that something savory, such as soy sauce or Sichuan fermented bean paste, would suit the tofu much better than pickle juice.", "said": [25]},
+        {"says": "For someone who hates mustard, one reader suggests mixing mayonnaise and wasabi instead. Another did not find the tofu too mustardy.", "tried": [9], "said": [28]},
+        {"says": "One reader might try part cornstarch in the coating next time.", "said": [9]},
+        {
+          "says": "One reader loves this with Kewpie mayonnaise.",
+          "tried": [7],
+          "change": [
+            {"step": "build-sandwiches", "item": "vegan mayonnaise", "set": {"item": "Kewpie mayonnaise"}},
+            {"step": "build-sandwiches", "replace": ["vegan mayonnaise", "Kewpie mayonnaise"]}
+          ]
+        },
+        {"says": "Readers disagree about whether it is worth the work. Two say that it is, and one of those, who had expected a labor-intensive disappointment, calls it the best sandwich they have had in a long time, though the kitchen was a mess. One found it so tasty, but so much work to coat and fry. One found it good but not amazing, and too messy and labor-intensive to make at home. Another found it simple and easy enough.", "tried": [1, 7, 20, 11, 19]},
+        {"says": "Plan ahead, one reader says, because this is not a last-minute meal.", "said": [30]},
+        {"says": "One group scoffed at the idea that this serves 6 and put two pieces of tofu on each bun, but it was so filling that they all took the second piece out.", "tried": [23]},
+        {"says": "One reader’s husband said it tasted like a fish sandwich, and another reader compares it to a vegan Chick-fil-A.", "tried": [9, 10]},
+        {"says": "Two readers say it is not a healthy dish, but one finds it a nice indulgence and the other says it is tasty.", "tried": [14, 23]},
+        {"says": "One reader often air fries tofu without any breading. They press it, then marinate it in a bag with soy sauce, some toasted sesame oil, a little neutral oil and perhaps some vinegar.", "tried": [29]},
+        {"says": "Readers served it with farro salad, and with roasted broccoli and red potatoes.", "tried": [1, 9]}
+      ]
+    }
+  ],
+  "readersSkipped": [2, 8, 17, 18, 26, 27]
+}

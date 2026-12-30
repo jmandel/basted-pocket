@@ -195,7 +195,7 @@
             {"step": "cook-meat", "replace": ["until it is no longer pink, about 3 minutes.", "until it is no longer pink, about 3 minutes. Drain off the fat."]},
             {"step": "simmer-sauce", "item": "heavy cream", "set": {"qty": "1/4 cup"}},
             {"step": "simmer-sauce", "item": "chicken stock", "set": {"qty": "1 1/2 cups"}},
-            {"step": "simmer-sauce", "add": {"qty": "1/2 cup", "item": "wine"}},
+            {"step": "simmer-sauce", "add": {"qty": "1/2 cup", "item": "wine", "unclear": true}},
             {"step": "simmer-sauce", "replace": ["Stir in the broth, cream and rosemary", "Stir in the broth, wine, cream and rosemary"]},
             {"step": "toss-pasta", "item": "unsalted butter", "remove": true},
             {"step": "toss-pasta", "replace": ["Add the cooked pasta, the butter and {1/2 cup} of the pasta water", "Add the cooked pasta and {1/2 cup} of the pasta water"]}
@@ -306,7 +306,7 @@
             {"step": "simmer-sauce", "item": "heavy cream", "set": {"item": "milk", "qty": "1/3 to 1/2 cup"}},
             {"step": "simmer-sauce", "item": "chicken stock", "remove": true},
             {"step": "simmer-sauce", "add": {"qty": "2 cups", "item": "water"}},
-            {"step": "simmer-sauce", "add": {"qty": "3 teaspoons", "item": "chicken bouillon", "note": "Better Than Bouillon"}},
+            {"step": "simmer-sauce", "add": {"qty": "3 teaspoons", "item": "Better Than Bouillon"}},
             {"step": "simmer-sauce", "replace": ["Stir in the broth, cream and rosemary", "Season again with salt and pepper, and keep seasoning as you go. Stir in the water, bouillon, milk and rosemary"]},
             {"step": "simmer-sauce", "replace": [" The cream helps to tenderize the meat, and gives the sauce body.", ""]}
           ]
@@ -383,7 +383,7 @@
           "says": "One reader will add a little mint at the end next time, in place of the parsley.",
           "said": [19],
           "change": [
-            {"step": "toss-pasta", "item": "fresh parsley", "set": {"item": "mint", "qty": null, "note": "a little"}},
+            {"step": "toss-pasta", "item": "fresh parsley", "set": {"item": "fresh mint", "qty": null, "note": "a little"}},
             {"step": "toss-pasta", "replace": ["cheese and parsley", "cheese and mint"]},
             {"step": "serve", "item": "fresh parsley", "remove": true},
             {"step": "serve", "replace": ["more cheese, parsley and black pepper", "more cheese and black pepper"]}

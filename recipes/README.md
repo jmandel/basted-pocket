@@ -64,6 +64,7 @@ bun run generate                     # build the site; recipe pages are in dist/
 - **A summary in `before` or `notes` has to agree with the steps.** Check it against them last, since it is where a wrong "other side" or "first" slips in.
 - **`notes`** holds what helps but is not a step: storage, make-ahead, what something is and where to buy it, another way to do it, and what to serve with it. An answer the author gave in the comments is a reader finding that names the author.
 - **`basis`** is the site and date, when the content came from the live page, which `source --live` has to keep: `"maangchi.com, read on 2026-12-30"`. If the saved recipe was broken, use the live page and say so in `corrections`. If the saved recipe is whole and the page has since been revised, keep the saved one, and say in a `before` or `notes` entry titled "The page has changed" what it now does differently.
+  When a site refuses to be read again but its page was saved without recipe data, `source <id> --saved` numbers the saved text the same way, and `basis` says `"theguardian.com, saved on 2025-05-23"`.
   Leave `basis` out when the recipe itself was saved and only some advice or comments come from the live page.
 - **`description`** is only for a page whose own description is missing or broken.
 

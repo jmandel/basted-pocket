@@ -1,0 +1,324 @@
+{
+  "id": "81e79f9336687534",
+  "sourceHash": "a8084eb5443c",
+  "recipes": [
+    {
+      "name": "Skillet Chicken and Pearl Couscous With Moroccan Spices",
+      "yield": "Serves 4",
+      "totalMinutes": 60,
+      "buy": [{"qty": "2", "item": "limes", "note": "zested and juiced", "gives": ["lime juice", "lime zest"]}],
+      "equipment": [{"item": "deep 12-inch skillet or Dutch oven, with a lid", "qty": "1"}],
+      "steps": [
+        {
+          "id": "marinate-chicken",
+          "title": "Marinate the chicken for 25 to 30 minutes",
+          "instruction": "In a large bowl, combine the chicken, lime juice, olive oil, garlic and cumin. Season well with salt and pepper, and stir until the chicken is well coated in the marinade. Set aside at room temperature for 25 to 30 minutes.",
+          "minutes": {"wait": 25},
+          "ingredients": [
+            {"qty": "2 1/2 pounds", "also": "about 6", "item": "chicken thighs", "note": "bone-in, skin-on"},
+            {"qty": "1/4 cup", "item": "lime juice", "note": "fresh"},
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "3 large cloves", "item": "garlic", "note": "roughly chopped"},
+            {"qty": "1 1/2 teaspoons", "item": "ground cumin"},
+            {"item": "kosher salt", "note": "to season well"},
+            {"item": "black pepper", "note": "to season well"}
+          ],
+          "asides": [{"kind": "or", "text": "If you’re short on time, skip the marinade. Simply add the ground cumin when you toast the other spices in the chicken fat."}],
+          "makes": "marinated chicken",
+          "source": ["1.1", "1.2", "intro.2", "intro.3"]
+        },
+        {
+          "id": "brown-chicken",
+          "title": "Brown the chicken",
+          "instruction": "In a deep, 12-inch skillet or a Dutch oven with a lid, heat the oil over medium-high heat until it shimmers. Lift the chicken out of the marinade, letting any excess liquid drip back into the bowl, and add it to the skillet, skin-side down. Work in batches if necessary, to avoid crowding the pan. Cook until the chicken is well browned on both sides, about 6 minutes per side. Set it aside on a plate.",
+          "minutes": {"active": 6, "per": "side"},
+          "ingredients": [
+            {"or": [{"qty": "2 tablespoons", "item": "grapeseed oil"}, {"qty": "2 tablespoons", "item": "canola oil"}]},
+            {"from": "marinated chicken"}
+          ],
+          "makes": ["browned chicken", "chicken fat in the pan"],
+          "source": ["2.1", "2.2", "2.3", "2.4"]
+        },
+        {
+          "id": "cook-leek",
+          "title": "Cook the leek and toast the spices",
+          "instruction": "Reduce the heat to medium and add the leek or onion to the pan. Cook, stirring occasionally, until soft and translucent, 3 to 4 minutes, scraping up any brown bits that have formed on the bottom of the pan. Stir in the turmeric, the cinnamon, and the harissa, tomato paste or chile-garlic sauce. Cook until lightly toasted and fragrant, 1 to 2 minutes. Season well with salt.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"from": "chicken fat in the pan"},
+            {"or": [
+              {"qty": "1 large", "also": "about 1 1/2 cups", "item": "leek", "note": "trimmed, rinsed of grit, then thinly sliced into rings"},
+              {"qty": "1 medium", "item": "yellow onion", "note": "chopped"}
+            ]},
+            {"or": [
+              {"qty": "1 tablespoon", "item": "harissa paste"},
+              {"qty": "1 tablespoon", "item": "tomato paste"},
+              {"qty": "1 tablespoon", "item": "chile-garlic sauce"}
+            ]},
+            {"qty": "1 teaspoon", "item": "ground turmeric"},
+            {"qty": "1/2 teaspoon", "item": "ground cinnamon"},
+            {"item": "kosher salt", "note": "to season well"}
+          ],
+          "makes": "spiced leek oil",
+          "source": ["3.1", "3.2", "3.3", "intro.4"]
+        },
+        {
+          "id": "simmer-couscous",
+          "title": "Simmer the couscous with the chicken",
+          "instruction": "Add the couscous or orzo to the pan and stir until it is well coated in the spiced leek oil. Add the stock and bring to a boil. Turn the heat to low and return the chicken to the pan, skin-side up, along with any accumulated juices. Cover and simmer until the couscous or orzo is al dente and the chicken is cooked through, 10 to 15 minutes. If you’re lucky, some of the couscous may stick slightly to the bottom of the pan and make well-seasoned, crispy bites.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "spiced leek oil"},
+            {"or": [{"qty": "1 1/4 cups", "item": "pearl couscous"}, {"qty": "1 1/4 cups", "item": "orzo"}]},
+            {"or": [{"qty": "1 1/2 cups", "item": "chicken stock"}, {"qty": "1 1/2 cups", "item": "vegetable stock"}]},
+            {"from": "browned chicken"}
+          ],
+          "makes": "chicken and couscous",
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5", "intro.4"]
+        },
+        {
+          "id": "finish",
+          "title": "Top with herbs and lime zest",
+          "instruction": "Take the pan off the heat and remove the lid. Scatter the lime zest over the top, along with the herbs, if you are using them, for a jolt of brightness. Serve from the pan.",
+          "ingredients": [
+            {"from": "chicken and couscous"},
+            {"qty": "1/2 cup", "item": "mixed tender herbs", "note": "roughly chopped, such as parsley, cilantro and mint", "optional": true},
+            {"qty": "1 teaspoon", "item": "lime zest", "note": "fresh"}
+          ],
+          "source": ["5.1", "5.2", "intro.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "About the dish",
+          "text": "This one-pan meal is inspired by the tagines of North Africa, but is made in a deep skillet or Dutch oven instead of the traditional clay pot.",
+          "source": ["intro.1"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers found it greasy. One, who followed the recipe to a T, calls it delicious but incredibly greasy. Another says there is way too much oil, and that it was a mistake not to drain some out after cooking the chicken. They call the recipe fine, but wouldn’t make it again.",
+          "tried": [3, 21]
+        },
+        {
+          "says": "One reader used a paper towel to sop up most of the oil in the pan after cooking the chicken and before adding the leek. The dish was delicious, and not greasy at all.",
+          "tried": [20],
+          "change": [{"step": "cook-leek", "replace": ["Reduce the heat to medium and add", "Use a paper towel to sop up most of the oil in the pan. Reduce the heat to medium and add"]}]
+        },
+        {
+          "says": "One reader crisped up the thighs under the broiler after browning them, to render some of the fat. They said the skin didn’t turn out crispy anyway, and would probably just use skinless thighs from now on.",
+          "tried": [10],
+          "change": [
+            {"step": "brown-chicken", "replace": ["Set it aside on a plate.", "Crisp up the chicken under the broiler to render some of the fat, then set it aside on a plate."]}
+          ]
+        },
+        {
+          "says": "To make sure the skin is crispy, one reader often bakes the marinated chicken in a 400°F oven for an hour before going on with the recipe.",
+          "tried": [11],
+          "change": [
+            {"step": "marinate-chicken", "addStep": {
+              "id": "bake-chicken",
+              "title": "Bake the chicken for 1 hour",
+              "instruction": "Bake the marinated chicken in a 400°F oven for an hour, then go on with the recipe.",
+              "minutes": {"wait": 60},
+              "ingredients": [{"from": "marinated chicken"}],
+              "makes": "baked chicken"
+            }},
+            {"step": "brown-chicken", "item": "marinated chicken", "remove": true},
+            {"step": "brown-chicken", "add": {"from": "baked chicken"}},
+            {"step": "brown-chicken", "replace": ["Lift the chicken out of the marinade, letting any excess liquid drip back into the bowl, and add it to the skillet, skin-side down.", "Add the baked chicken to the skillet, skin-side down."]}
+          ]
+        },
+        {
+          "says": "One reader says to marinate only the flesh side of the chicken, put only salt and pepper on the skin, and fry the skin until crisp.",
+          "said": [27],
+          "change": [
+            {"step": "marinate-chicken", "replace": ["In a large bowl, combine the chicken, lime juice, olive oil, garlic and cumin. Season well with salt and pepper, and stir until the chicken is well coated in the marinade.", "In a large bowl, combine the lime juice, olive oil, garlic and cumin. Coat only the flesh side of the chicken in this marinade, and put only salt and pepper on the skin."]},
+            {"step": "brown-chicken", "replace": ["Cook until the chicken is well browned on both sides, about 6 minutes per side.", "Cook until the skin is crisp and the chicken is well browned on both sides, about 6 minutes per side."]}
+          ]
+        },
+        {
+          "says": "Several readers say the chicken needs longer to cook through, over lower heat. One gave it 10 minutes a side on lower heat, and it was cooked well. Another plans to do about the same, to avoid burning the skin. One says to use medium heat for longer, or the chicken will be undercooked. One who followed the recipe to a T agrees that it may need longer, and perhaps a slightly lower heat, if you want to avoid blackening the skin too much.",
+          "tried": [6, 21, 24, 25],
+          "change": [
+            {"step": "brown-chicken", "replace": ["over medium-high heat", "over medium heat"]},
+            {"step": "brown-chicken", "replace": ["about 6 minutes per side", "about 10 minutes per side"]},
+            {"step": "brown-chicken", "minutes": {"active": 10, "per": "side"}},
+            {"step": "cook-leek", "replace": ["Reduce the heat to medium and add", "Keep the heat at medium and add"]}
+          ]
+        },
+        {
+          "says": "One reader added 1/2 cup more broth and cooked it for an extra 15 minutes. Everything else was exactly as written, and it was delicious.",
+          "tried": [28],
+          "change": [
+            {"step": "simmer-couscous", "item": "chicken stock", "remove": true},
+            {"step": "simmer-couscous", "add": {"or": [{"qty": "2 cups", "item": "chicken stock"}, {"qty": "2 cups", "item": "vegetable stock"}]}},
+            {"step": "simmer-couscous", "replace": ["10 to 15 minutes", "25 to 30 minutes"]},
+            {"step": "simmer-couscous", "minutes": {"wait": 25}}
+          ]
+        },
+        {
+          "says": "Boneless, skinless thighs turned out great for two readers. One doesn’t care to deal with skin and bones, and the other had nothing else.",
+          "tried": [9, 17],
+          "change": [
+            {"step": "marinate-chicken", "item": "chicken thighs", "set": {"note": "boneless and skinless", "also": null}},
+            {"step": "brown-chicken", "replace": ["add it to the skillet, skin-side down.", "add it to the skillet."]},
+            {"step": "simmer-couscous", "replace": ["return the chicken to the pan, skin-side up, along", "return the chicken to the pan, along"]}
+          ]
+        },
+        {"says": "Another reader’s boneless thighs came out very dry, though they tried to adjust the cooking time and found the dish delicious. Next time they will just add them back to the pan at the very end.", "tried": [7]},
+        {
+          "says": "One reader, who has made this every week for a couple of months, says to use whatever kind of chicken you want. They usually get tenders, which work great.",
+          "tried": [15],
+          "change": [
+            {"step": "marinate-chicken", "item": "chicken thighs", "set": {"item": "chicken tenders", "note": null, "also": null}},
+            {"step": "brown-chicken", "replace": ["add it to the skillet, skin-side down.", "add it to the skillet."]},
+            {"step": "simmer-couscous", "replace": ["return the chicken to the pan, skin-side up, along", "return the chicken to the pan, along"]}
+          ]
+        },
+        {
+          "says": "One reader used salmon in place of the chicken, and it was also delicious.",
+          "tried": [13]
+        },
+        {
+          "says": "Several readers found the chicken bland, or were disappointed in how little flavor it had, and one found the whole dish a little more bland than expected. For one, 30 minutes in the marinade had not helped, and the skin wasn’t very crispy. Two of them loved the couscous all the same.",
+          "tried": [6, 8, 10, 29]
+        },
+        {"says": "One reader will make the couscous again on its own, and may serve it with a lamb meatball or kofta.", "said": [8]},
+        {
+          "says": "One reader would double the cumin, turmeric and cinnamon next time, because the dish deserves a blast of flavor.",
+          "said": [12],
+          "change": [
+            {"step": "marinate-chicken", "item": "ground cumin", "set": {"qty": "3 teaspoons"}},
+            {"step": "cook-leek", "item": "ground turmeric", "set": {"qty": "2 teaspoons"}},
+            {"step": "cook-leek", "item": "ground cinnamon", "set": {"qty": "1 teaspoon"}}
+          ]
+        },
+        {
+          "says": "One reader uses a full teaspoon of cinnamon.",
+          "tried": [15],
+          "change": [{"step": "cook-leek", "item": "ground cinnamon", "set": {"qty": "1 teaspoon"}}]
+        },
+        {"says": "One reader accidentally dropped the cinnamon container into the pot, so that the cinnamon was quadrupled, or perhaps octupled. They loved the result, and will repeat the mistake if they make it again.", "tried": [16]},
+        {
+          "says": "To take down the spice level, one reader uses 1/2 tablespoon of harissa and 3/4 tablespoon of tomato paste.",
+          "tried": [15],
+          "change": [
+            {"step": "cook-leek", "item": "harissa paste", "remove": true},
+            {"step": "cook-leek", "add": {"qty": "1/2 tablespoon", "item": "harissa paste"}},
+            {"step": "cook-leek", "add": {"qty": "3/4 tablespoon", "item": "tomato paste"}},
+            {"step": "cook-leek", "replace": ["Stir in the turmeric, the cinnamon, and the harissa, tomato paste or chile-garlic sauce.", "Stir in the turmeric, cinnamon, harissa and tomato paste."]}
+          ]
+        },
+        {
+          "says": "One reader always doubles the garlic, in any recipe.",
+          "tried": [2],
+          "change": [{"step": "marinate-chicken", "item": "garlic", "set": {"qty": "6 large cloves"}}]
+        },
+        {
+          "says": "One reader says to add 2 to 3 cloves of garlic with the leek.",
+          "said": [27],
+          "change": [
+            {"step": "cook-leek", "add": {"qty": "2 to 3 cloves", "item": "garlic"}},
+            {"step": "cook-leek", "replace": ["add the leek or onion to the pan.", "add the leek or onion and the garlic to the pan."]}
+          ]
+        },
+        {
+          "says": "One reader says to add lime juice at the end, for more brightness.",
+          "said": [6],
+          "change": [
+            {"step": "finish", "add": {"item": "lime juice", "note": "more, amount not given"}},
+            {"step": "finish", "replace": ["Scatter the lime zest over the top", "Add the lime juice, and scatter the lime zest over the top"]}
+          ]
+        },
+        {
+          "says": "Dried fruit is the most common addition, usually raisins or golden raisins. Two readers call it a must, and one of those used both raisins and apricots, for more Moroccan flavor. One adds a large handful of raisins. One reader who went without wished they had added some.",
+          "tried": [5, 10, 11, 15, 18, 25],
+          "said": [6, 23]
+        },
+        {
+          "says": "Two readers add golden raisins at the end, one of them for the last few minutes.",
+          "tried": [18, 25],
+          "change": [
+            {"step": "simmer-couscous", "add": {"item": "golden raisins", "note": "amount not given"}},
+            {"step": "simmer-couscous", "replace": ["the chicken is cooked through, 10 to 15 minutes.", "the chicken is cooked through, 10 to 15 minutes. Add the golden raisins for the last few minutes."]}
+          ]
+        },
+        {
+          "says": "Chickpeas are a good addition, three readers say. One puts in a drained can, along with the raisins.",
+          "tried": [11, 15, 18],
+          "change": [
+            {"step": "simmer-couscous", "add": {"qty": "1 can", "item": "canned chickpeas", "note": "drained"}},
+            {"step": "simmer-couscous", "replace": ["Add the stock and bring to a boil.", "Add the chickpeas and the stock and bring to a boil."]}
+          ]
+        },
+        {"says": "One reader calls the couscous base phenomenal with any number of additions that give it more of a tagine feel, such as carrots, chickpeas, preserved lemons, olives, raisins or dried apricots. They also say not to miss the fresh herbs at the end.", "tried": [11]},
+        {
+          "says": "One reader sautéed some sweet potatoes a little in the chicken fat before adding the leeks, and it turned out great.",
+          "tried": [22],
+          "change": [
+            {"step": "cook-leek", "add": {"item": "sweet potatoes", "note": "amount not given"}},
+            {"step": "cook-leek", "replace": ["Reduce the heat to medium and add the leek or onion to the pan.", "Reduce the heat to medium. Add the sweet potatoes to the pan and sauté them a little, then add the leek or onion."]}
+          ]
+        },
+        {
+          "says": "One reader blanched some broccoli and added it toward the end, to get some vegetables in. Another added carrots, with golden raisins and sliced almonds.",
+          "tried": [2, 10]
+        },
+        {
+          "says": "One reader garnished it with some nuts, and says sunflower seeds, sliced almonds or pistachios would all work. Another added sliced almonds, and a third suggests almonds or pine nuts.",
+          "tried": [2, 10],
+          "said": [23],
+          "change": [
+            {"step": "finish", "add": {"or": [
+              {"item": "sunflower seeds", "note": "to garnish"},
+              {"item": "sliced almonds", "note": "to garnish"},
+              {"item": "pistachios", "note": "to garnish"}
+            ]}},
+            {"step": "finish", "replace": ["Serve from the pan.", "Garnish with the nuts or seeds. Serve from the pan."]}
+          ]
+        },
+        {
+          "says": "One reader made it with 1 cup of white rice and 2 cups of broth instead of the couscous, and it turned out great.",
+          "tried": [1],
+          "change": [
+            {"step": "simmer-couscous", "item": "pearl couscous", "remove": true},
+            {"step": "simmer-couscous", "add": {"qty": "1 cup", "item": "white rice"}},
+            {"step": "simmer-couscous", "item": "chicken stock", "remove": true},
+            {"step": "simmer-couscous", "add": {"or": [{"qty": "2 cups", "item": "chicken stock"}, {"qty": "2 cups", "item": "vegetable stock"}]}},
+            {"step": "simmer-couscous", "replace": ["Simmer the couscous with the chicken", "Simmer the rice with the chicken"]},
+            {"step": "simmer-couscous", "replace": ["Add the couscous or orzo to the pan", "Add the rice to the pan"]},
+            {"step": "simmer-couscous", "replace": ["until the couscous or orzo is al dente and the chicken is cooked through, 10 to 15 minutes. If you’re lucky, some of the couscous may stick slightly to the bottom of the pan and make well-seasoned, crispy bites.", "until the rice and the chicken are cooked through. The reader did not say how long this took."]},
+            {"step": "simmer-couscous", "minutes": null}
+          ]
+        },
+        {
+          "says": "The same reader topped it with some Greek yogurt, which was delicious.",
+          "tried": [1],
+          "change": [
+            {"step": "finish", "add": {"item": "Greek yogurt", "note": "some, for topping"}},
+            {"step": "finish", "replace": ["Serve from the pan.", "Top with the yogurt. Serve from the pan."]}
+          ]
+        },
+        {
+          "says": "One reader made half the recipe for one, with orzo, water instead of stock, onion instead of leek, and lemon instead of lime. All were serviceable swaps. They say the author had recommended them on Instagram.",
+          "tried": [16]
+        },
+        {"says": "One reader has made it with both lemon and lime, and thinks lime has the best flavor.", "tried": [26]},
+        {
+          "says": "One reader used olive oil in place of the canola oil, and it worked well.",
+          "tried": [8],
+          "change": [
+            {"step": "brown-chicken", "item": "canola oil", "remove": true},
+            {"step": "brown-chicken", "add": {"qty": "2 tablespoons", "item": "olive oil"}}
+          ]
+        },
+        {"says": "One reader agrees with others that there should be less chicken and more couscous.", "tried": [30]},
+        {"says": "One reader got the crispy brown bits from the bottom of the pan, and found the couscous delicious.", "tried": [29]},
+        {"says": "One reader says it makes great leftovers. Another turned theirs into a delicious chicken salad, with some curry powder, chopped cilantro and golden raisins.", "tried": [18, 29]},
+        {"says": "Several readers found it easy to make. One has made it maybe four times in a month for that reason.", "tried": [4, 22, 26, 30]}
+      ]
+    }
+  ],
+  "readersSkipped": [14, 19]
+}

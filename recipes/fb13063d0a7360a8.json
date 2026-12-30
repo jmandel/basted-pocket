@@ -83,8 +83,9 @@
       ],
       "readers": [
         {
-          "says": "Several readers wanted more flavor. One found the curry bland and thinks it needs more salt and spices, one found it a little bland before adding extra garam masala and turmeric, and one realized at the table that it could use more spice. Another found it very mild, and ate it with a lot of hot sauce.",
-          "tried": [2, 16, 29, 22]
+          "says": "Readers disagree about the flavor. One found the curry bland and thinks it needs more salt and spices, and one realized at the table that it could use more spice. Two others had used light coconut milk: one, who also added a zucchini, found it a little bland without extra garam masala and turmeric, and the other found it very mild, and ate it with a lot of hot sauce. But one who simmered it for nearly 30 minutes could not stop talking all night about how well the flavors worked together, and one who puréed it a bit and topped it with pepitas calls it flavorful.",
+          "tried": [2, 29, 16, 22],
+          "against": [19, 27]
         },
         {
           "says": "Several readers doubled the spices, one of them to counteract a flavor that was too coconutty for them. Another doubled them and still thought the curry lacked a lot of flavor.",
@@ -97,7 +98,7 @@
           ]
         },
         {
-          "says": "The lime is essential, one reader says. It took the curry from a little bland to super tasty. They had used sweet potato and yellow bell pepper in it.",
+          "says": "The lime is essential, one reader says. It took the curry from a little bland to super tasty. They had swapped in mashed sweet potato and yellow bell pepper.",
           "tried": [10]
         },
         {
@@ -110,7 +111,7 @@
           "tried": [4]
         },
         {
-          "says": "One reader poured very hot spiced oil, called tadka or chauk, into the finished dish, and the flavor went through it immediately. They heated a few tablespoons of oil, half of it ghee, then threw in cumin seeds, dried chile pods and some garam masala. They think black mustard seeds would be great too, but warn that those pop like popcorn.",
+          "says": "One reader poured very hot spiced oil, called tadka or chauk, into the finished dish. It bubbles up, they say, and the flavor goes through the dish immediately. They heated a few tablespoons of oil, half of it ghee, then threw in cumin seeds, dried chile pods and some garam masala. They think black mustard seeds would be great too, but warn that those pop like popcorn.",
           "tried": [29]
         },
         {
@@ -128,7 +129,8 @@
           "tried": [9, 17, 19],
           "change": [
             {"step": "simmer-curry", "replace": ["then keep simmering for 10 minutes, stirring occasionally, to let the flavors meld.", "then keep simmering until the curry is thick and rich, 30 minutes to 1 hour, stirring occasionally, to let the flavors meld."]},
-            {"step": "simmer-curry", "minutes": {"active": 30}}
+            {"step": "simmer-curry", "minutes": {"active": 30}},
+            {"recipe": {"totalMinutes": 60}}
           ]
         },
         {
@@ -255,7 +257,9 @@
           "tried": [23],
           "change": [
             {"step": "add-spices", "add": {"qty": "1 teaspoon", "item": "Kashmiri chile", "note": "powder"}},
-            {"step": "add-spices", "replace": ["Stir in the garam masala, cumin and turmeric,", "Stir in the garam masala, cumin, turmeric and chile powder,"]}
+            {"step": "add-spices", "replace": ["Stir in the garam masala, cumin and turmeric,", "Stir in the garam masala, cumin, turmeric and chile powder,"]},
+            {"step": "simmer-curry", "add": {"qty": "8 ounces", "item": "spinach", "unclear": true}},
+            {"step": "simmer-curry", "replace": ["If you want more vegetables, stir in some spinach, baby kale or sliced green beans during the last few minutes of cooking, and let them soften in the sauce.", "Stir in the spinach during the last few minutes of cooking, and let it soften in the sauce."]}
           ]
         },
         {
@@ -275,7 +279,7 @@
           ]
         },
         {
-          "says": "One reader used mashed sweet potato, yellow bell pepper and a pinch of red pepper flakes, which is what they had, and it was delicious.",
+          "says": "One reader swapped in mashed sweet potato and yellow bell pepper, plus a pinch of red pepper flakes, which is what they had, and it was delicious. They do not say what these replaced.",
           "tried": [10]
         },
         {

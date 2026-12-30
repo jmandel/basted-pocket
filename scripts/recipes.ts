@@ -2,7 +2,7 @@
 /**
  * Tools for the checked-in recipes in recipes/. See recipes/README.md for the format.
  *   bun run recipes todo              links with missing or odd recipe data, and links with no recipe file
- *   bun run recipes source <id>       what the scraper saved for a link (--live reads the page again)
+ *   bun run recipes source <id>       what the scraper saved for a link (--live reads the page again; --saved numbers the saved text when there is no recipe data)
  *   bun run recipes check [id...]     compare recipe files with their source
  *   bun run recipes findings <id>     each reader finding beside the comments it cites, in full, and the comments skipped (--by-comment: each comment above the findings that use it)
  *   bun run recipes foods [--all]     saved ingredient lines that name no food in config/foods.json; --all shows every match
@@ -41,7 +41,7 @@ async function livePage(url: string): Promise<{ recipes: Recipe[]; text: string[
   return { recipes: findRecipes({ json_ld_objects }), text: readableText(html) };
 }
 
-async function source(id: string, live: boolean) {
+async function source(id: string, live: boolean, keep = false) {
   const link = links.find(l => l.id === id);
   if (!link) throw new Error(`No link in links.md has the id ${id}`);
   const data = loadScraped(id);
@@ -51,6 +51,15 @@ async function source(id: string, live: boolean) {
     const page = await livePage(link.original_url);
     mkdirSync('recipes/sources', { recursive: true });
     const saved: LivePage = { url: link.original_url, readOn: new Date().toISOString().slice(0, 10), recipes: page.recipes, text: page.text.join('\n').slice(0, 60000) };
+    writeFileSync(`recipes/sources/${id}.json`, JSON.stringify(saved, null, 1) + '\n');
+  }
+  if (keep) {
+    // For a page that refuses to be read again and was saved without recipe data: number the text that was saved.
+    if (recipes.length || loadLive(id)) throw new Error('This link already has recipe data or a page that was read');
+    const text = readableText(data?.main_html_content ?? '').join('\n') || plainText(data?.main_text_content);
+    if (!text) throw new Error('Nothing was saved for this link');
+    mkdirSync('recipes/sources', { recursive: true });
+    const saved: LivePage = { url: link.original_url, readOn: String(data.scraping_timestamp ?? '').slice(0, 10), recipes: [], text };
     writeFileSync(`recipes/sources/${id}.json`, JSON.stringify(saved, null, 1) + '\n');
   }
   const entry = buildEntry(link, 0);
@@ -624,7 +633,7 @@ function savedWeights(): Map<string, number[]> {
 
 const [command, ...args] = process.argv.slice(2);
 if (command === 'source' && args[0]) {
-  await source(args[0], args.includes('--live'));
+  await source(args[0], args.includes('--live'), args.includes('--saved'));
 } else if (command === 'check') {
   const ids = args.length ? args : readdirSync('recipes').filter(f => /^[0-9a-f]{16}\.json$/.test(f)).map(f => f.replace('.json', ''));
   let failed = 0;

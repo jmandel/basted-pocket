@@ -1,0 +1,250 @@
+{
+  "id": "1cd1d8ca5abab9a1",
+  "sourceHash": "fc0782d1a6ef",
+  "corrections": ["The page lists 3 tablespoons of olive oil, but its steps use only 1 tablespoon. The other 2 are in the ingredients as given, with a note that the page never says when to use them."],
+  "recipes": [
+    {
+      "name": "Broccoli Rabe, Shakshuka Style",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 60,
+      "equipment": [{"item": "heavy 12- to 14-inch skillet that can go under the broiler", "qty": "1", "note": "cast iron is best"}],
+      "steps": [
+        {
+          "id": "cook-peppers",
+          "title": "Cook the onion and peppers",
+          "instruction": "Heat {1 tablespoon} of the oil in a heavy 12- to 14-inch skillet; cast iron is best. Add the onion, bell peppers and jalapeños, and sauté over medium heat for about 10 minutes, until the vegetables are tender and starting to color. Stir in the garlic and cook for a minute or two.",
+          "minutes": {"active": 11},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "extra-virgin olive oil"},
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil", "note": "more; the page lists it but does not say when to use it"},
+            {"qty": "1 cup", "item": "onion", "note": "in 1/2-inch dice"},
+            {"qty": "2 medium", "item": "green bell peppers", "note": "cored and seeded, in 1/2-inch dice"},
+            {"qty": "2 medium", "item": "jalapeño chiles", "note": "seeded and finely chopped"},
+            {"qty": "3 cloves", "item": "garlic", "note": "slivered"}
+          ],
+          "asides": [{"kind": "know", "text": "The page lists {3 tablespoons} of oil in all, but never says when to use the other {2 tablespoons}."}],
+          "makes": "cooked peppers and onion",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "cook-potatoes",
+          "title": "Add the potatoes and thyme",
+          "instruction": "Stir the potatoes into the peppers and onion. Reduce the heat a bit and sauté for another 5 minutes, stirring occasionally. Season with salt and pepper, and add the thyme.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "cooked peppers and onion"},
+            {"qty": "12 ounces", "item": "Yukon Gold potatoes", "note": "peeled, in 1/2-inch dice"},
+            {"item": "salt", "note": "to season"},
+            {"item": "black pepper", "note": "ground, to season"},
+            {"qty": "1 tablespoon", "item": "fresh thyme", "note": "leaves"}
+          ],
+          "makes": "potatoes and peppers",
+          "source": ["1.3", "1.4", "1.5"]
+        },
+        {
+          "id": "simmer-potatoes",
+          "title": "Simmer the potatoes in the broth",
+          "instruction": "Add the broth and cook over medium-low heat until much of it has evaporated and the potatoes are tender, about 15 minutes.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"from": "potatoes and peppers"},
+            {"or": [{"qty": "1 1/2 cups", "item": "chicken broth"}, {"qty": "1 1/2 cups", "item": "vegetable broth"}]}
+          ],
+          "makes": "tender potatoes and peppers",
+          "source": ["2.1"]
+        },
+        {
+          "id": "add-broccoli-rabe",
+          "title": "Add the broccoli rabe and make hollows for the eggs",
+          "instruction": "Add the broccoli rabe. Cook, stirring occasionally, until it has wilted, softened and reduced. Fold in the chile flakes, and season with more salt and pepper if needed. Turn off the heat. Smooth the top of the vegetables, then use the back of a soup spoon to make {4} or {6} evenly spaced shallow hollows, one for each egg.",
+          "ingredients": [
+            {"from": "tender potatoes and peppers"},
+            {"qty": "1 bunch", "item": "broccoli rabe", "note": "heavy stems removed, finely chopped"},
+            {"qty": "1/2 teaspoon", "item": "crushed red chile flakes", "note": "or to taste"},
+            {"item": "salt", "note": "more, if needed"},
+            {"item": "black pepper", "note": "ground, more, if needed"}
+          ],
+          "makes": "vegetables with hollows",
+          "source": ["2.2", "2.3", "2.4", "2.5", "2.6"]
+        },
+        {
+          "id": "broil-eggs",
+          "title": "Broil the eggs",
+          "instruction": "Adjust a rack fairly close to the broiler and light it. Just before serving, break an egg into each of the hollows. Place the skillet under the broiler until the whites are set and the yolks are still runny, 1 1/2 to 2 minutes. The yolks will wiggle if you touch them gently. Dust each egg with cheese and serve.",
+          "minutes": {"active": 1.5},
+          "ingredients": [
+            {"from": "vegetables with hollows"},
+            {"qty": "4 to 6 large", "item": "eggs"},
+            {"qty": "4 to 6 tablespoons", "item": "Parmigiano-Reggiano", "note": "grated"}
+          ],
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "About the dish",
+          "text": "Shakshuka is a North African dish of eggs baked on a vegetable stew. It is popular throughout the Middle East, and has become a brunch staple in New York. Traditionally the stew is based on tomatoes, reflecting the Mediterranean market, but there are no rules. This is an earthy green version, with broccoli rabe, potatoes and peppers.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.4"]
+        },
+        {"title": "Serving", "text": "Tomato sauce alongside would not be a mistake, nor would slices of garlic sausage tucked throughout.", "source": ["intro.5"]}
+      ],
+      "readers": [
+        {"says": "Several commenters ask what the other 2 tablespoons of olive oil are for. No answer was saved.", "said": [4, 11, 12]},
+        {
+          "says": "One reader found the broccoli rabe very bitter, and really astringent together with the green pepper. The eggs and potato got lost, and they couldn’t get behind the flavor, though the dish came together beautifully. They usually blanch broccoli rabe and carefully sauté it for a very long time, which mellows and sweetens it.",
+          "tried": [2]
+        },
+        {
+          "says": "Another way to cure the bitterness is to blanch the broccoli rabe before cooking it, one commenter says. Trim off the heavy stems, and before chopping, put it in a steamer or a pot of boiling water, covered, for a minute or two, until it turns bright green. A reader who blanched theirs found it perfect.",
+          "tried": [19],
+          "said": [17],
+          "change": [
+            {"step": "simmer-potatoes", "addStep": {
+              "id": "blanch-broccoli-rabe",
+              "during": "simmer-potatoes",
+              "title": "Blanch the broccoli rabe",
+              "instruction": "Have a steamer ready, or a pot of boiling water. Trim the heavy stems from the broccoli rabe, but do not chop it yet. Toss it in, cover, and give it a minute or two, until it turns bright green. Then finely chop it.",
+              "minutes": {"active": 1},
+              "ingredients": [
+                {"item": "water", "note": "for blanching"},
+                {"qty": "1 bunch", "item": "broccoli rabe", "note": "heavy stems removed"}
+              ],
+              "makes": "blanched broccoli rabe"
+            }},
+            {"step": "add-broccoli-rabe", "item": "broccoli rabe", "remove": true},
+            {"step": "add-broccoli-rabe", "add": {"from": "blanched broccoli rabe"}}
+          ]
+        },
+        {
+          "says": "One reader usually cleans broccoli rabe and peels some of the thick outer skin from the stems, then ‘blanches’ it in the microwave, on a plate with a little water and another plate on top. It is then ready to add to any dish.",
+          "tried": [22]
+        },
+        {
+          "says": "The reader who found it bitter would use a different green next time, zucchini in place of the green pepper, and serve it over a creamy potato purée or polenta.",
+          "said": [2]
+        },
+        {
+          "says": "Two readers used broccolini in place of the broccoli rabe. One calls it delicious. The other, who also added a handful of spinach, found it very satisfying.",
+          "tried": [8, 16],
+          "change": [
+            {"step": "add-broccoli-rabe", "item": "broccoli rabe", "set": {"item": "broccolini", "note": "finely chopped"}},
+            {"step": "add-broccoli-rabe", "replace": ["Add the broccoli rabe. Cook", "Add the broccolini. Cook"]},
+            {"step": "add-broccoli-rabe", "replace": ["Add the broccoli rabe and make hollows", "Add the broccolini and make hollows"]}
+          ]
+        },
+        {"says": "One reader will use a bit more thyme next time.", "said": [8]},
+        {
+          "says": "One reader made it super delicious with several changes: poblanos in place of the green bell peppers, finely chopped broccoli in place of the broccoli rabe, Aleppo pepper sautéed with the onion, and Aleppo pepper oil on the eggs as well as the Parmesan.",
+          "tried": [15],
+          "change": [
+            {"step": "cook-peppers", "item": "green bell peppers", "set": {"item": "poblano chiles", "note": "cored and seeded, in 1/2-inch dice"}},
+            {"step": "cook-peppers", "add": {"item": "Aleppo pepper", "note": "amount not given"}},
+            {"step": "cook-peppers", "replace": ["Add the onion, bell peppers and jalapeños,", "Add the onion, poblanos, jalapeños and Aleppo pepper,"]},
+            {"step": "add-broccoli-rabe", "item": "broccoli rabe", "set": {"item": "broccoli", "note": "finely chopped"}},
+            {"step": "add-broccoli-rabe", "replace": ["Add the broccoli rabe. Cook", "Add the broccoli. Cook"]},
+            {"step": "add-broccoli-rabe", "replace": ["Add the broccoli rabe and make hollows", "Add the broccoli and make hollows"]},
+            {"step": "broil-eggs", "add": {"item": "Aleppo pepper oil", "note": "for topping, amount not given"}},
+            {"step": "broil-eggs", "replace": ["Dust each egg with cheese and serve.", "Top each egg with Aleppo pepper oil, dust with cheese and serve."]}
+          ]
+        },
+        {
+          "says": "For one reader the peppers turned overcooked and mushy, because of all the time they spend in the pan and then in the broth. They think it would be better to cook the peppers and onion, take them out, and put them back with the broccoli rabe once the potatoes have simmered. They found the flavors very pleasing.",
+          "tried": [19],
+          "change": [
+            {"step": "cook-peppers", "replace": ["Stir in the garlic and cook for a minute or two.", "Stir in the garlic and cook for a minute or two. Take the vegetables out of the pan and set them aside."]},
+            {"step": "cook-potatoes", "item": "cooked peppers and onion", "remove": true},
+            {"step": "cook-potatoes", "replace": ["Stir the potatoes into the peppers and onion. Reduce the heat a bit and sauté for another 5 minutes", "Put the potatoes in the skillet. Reduce the heat a bit and sauté for 5 minutes"]},
+            {"step": "cook-potatoes", "makes": "sautéed potatoes"},
+            {"step": "simmer-potatoes", "item": "potatoes and peppers", "remove": true},
+            {"step": "simmer-potatoes", "add": {"from": "sautéed potatoes"}},
+            {"step": "simmer-potatoes", "makes": "tender potatoes"},
+            {"step": "add-broccoli-rabe", "item": "tender potatoes and peppers", "remove": true},
+            {"step": "add-broccoli-rabe", "add": {"from": "tender potatoes"}},
+            {"step": "add-broccoli-rabe", "add": {"from": "cooked peppers and onion"}},
+            {"step": "add-broccoli-rabe", "replace": ["Add the broccoli rabe. Cook", "Add the broccoli rabe, and return the peppers and onion to the pan. Cook"]}
+          ]
+        },
+        {
+          "says": "The same reader says to add lemon zest at the end.",
+          "said": [19],
+          "change": [
+            {"step": "broil-eggs", "add": {"item": "lemon zest", "note": "amount not given"}},
+            {"step": "broil-eggs", "replace": ["Dust each egg with cheese and serve.", "Dust each egg with cheese, sprinkle with lemon zest and serve."]}
+          ]
+        },
+        {
+          "says": "One reader dealt with the texture problems others describe by cutting the potatoes a little smaller, and the onion and peppers a little larger.",
+          "tried": [24],
+          "change": [
+            {"step": "cook-potatoes", "item": "Yukon Gold potatoes", "set": {"note": "peeled, in dice a little smaller than 1/2 inch"}},
+            {"step": "cook-peppers", "item": "onion", "set": {"note": "in dice a little larger than 1/2 inch"}},
+            {"step": "cook-peppers", "item": "green bell peppers", "set": {"note": "cored and seeded, in dice a little larger than 1/2 inch"}}
+          ]
+        },
+        {"says": "One reader calls it good, not amazing, and too time-consuming for a glorified breakfast hash. To halve the time, they think you could sauté the onions until starting to brown, then add the peppers, potatoes, herbs and spices and cook them all together. To save even more, you could microwave the diced potatoes in some water for a few minutes first.", "tried": [5]},
+        {
+          "says": "You can skip the broiler. One reader fried the eggs on the side, and thinks they cook more evenly that way. Another says to cook the vegetables as directed, then fry the eggs sunny-side up or over easy, which also makes the dish easier to serve.",
+          "tried": [5],
+          "said": [26],
+          "change": [
+            {"step": "add-broccoli-rabe", "replace": ["Add the broccoli rabe and make hollows for the eggs", "Add the broccoli rabe"]},
+            {"step": "add-broccoli-rabe", "replace": [" Smooth the top of the vegetables, then use the back of a soup spoon to make {4} or {6} evenly spaced shallow hollows, one for each egg.", ""]},
+            {"step": "add-broccoli-rabe", "makes": "cooked vegetables"},
+            {"step": "broil-eggs", "item": "vegetables with hollows", "remove": true},
+            {"step": "broil-eggs", "add": {"from": "cooked vegetables"}},
+            {"step": "broil-eggs", "replace": ["Broil the eggs", "Fry the eggs"]},
+            {"step": "broil-eggs", "replace": ["Adjust a rack fairly close to the broiler and light it. Just before serving, break an egg into each of the hollows. Place the skillet under the broiler until the whites are set and the yolks are still runny, 1 1/2 to 2 minutes. The yolks will wiggle if you touch them gently. Dust each egg with cheese and serve.", "Just before serving, fry the eggs in a separate pan, sunny-side up or over easy. Put them on the vegetables, dust each egg with cheese and serve."]},
+            {"step": "broil-eggs", "minutes": null},
+            {"recipe": {"equipment": [
+              {"item": "heavy 12- to 14-inch skillet", "qty": "1", "note": "cast iron is best"},
+              {"item": "frying pan for the eggs", "qty": "1"}
+            ]}}
+          ]
+        },
+        {
+          "says": "One reader finds it quite bland without extra heat. They would keep the jalapeño seeds in, and add red pepper flakes with the liquid.",
+          "tried": [10],
+          "change": [
+            {"step": "cook-peppers", "item": "jalapeño chiles", "set": {"note": "with their seeds, finely chopped"}},
+            {"step": "simmer-potatoes", "add": {"item": "red pepper flakes", "note": "extra, amount not given"}},
+            {"step": "simmer-potatoes", "replace": ["Add the broth and cook", "Add the broth and red pepper flakes, and cook"]}
+          ]
+        },
+        {
+          "says": "The same reader puts the cheese on before broiling, and finishes with Aleppo pepper.",
+          "tried": [10],
+          "change": [
+            {"step": "broil-eggs", "add": {"item": "Aleppo pepper", "note": "to finish"}},
+            {"step": "broil-eggs", "replace": ["break an egg into each of the hollows.", "break an egg into each of the hollows, and dust each egg with cheese."]},
+            {"step": "broil-eggs", "replace": ["Dust each egg with cheese and serve.", "Finish with Aleppo pepper and serve."]}
+          ]
+        },
+        {
+          "says": "One reader chopped the vegetables finer than the recipe says.",
+          "tried": [10]
+        },
+        {"says": "One reader made about half the recipe in an 8- to 10-inch cast-iron skillet, and found it not bad.", "tried": [3]},
+        {
+          "says": "The same reader says to use feta on top for the broiling.",
+          "said": [3],
+          "change": [
+            {"step": "broil-eggs", "item": "Parmigiano-Reggiano", "remove": true},
+            {"step": "broil-eggs", "add": {"item": "feta", "note": "amount not given"}},
+            {"step": "broil-eggs", "replace": ["break an egg into each of the hollows.", "break an egg into each of the hollows, and put feta on top."]},
+            {"step": "broil-eggs", "replace": ["Dust each egg with cheese and serve.", "Serve."]}
+          ]
+        },
+        {"says": "One reader calls it a fail. They did not use enough broccoli rabe, but even beyond that they found it just boring.", "tried": [14]},
+        {"says": "One reader used leftover duck stock, and duck fat for the vegetables, and calls it phenomenal.", "tried": [9]},
+        {"says": "One reader has made this 5 times, and says it is especially good with garlic sausage.", "tried": [23]},
+        {
+          "says": "One commenter gives a version for 2 to 3 people, baked and broiled. Brown 1 sliced onion for 3 to 4 minutes, cook it with a thinly sliced red bell pepper and a seeded, diced jalapeño until softened, and take them out. In another tablespoon of oil, layer thinly sliced peeled sweet potato and cook for 10 minutes until softer, adding 1 to 2 ounces of broth as needed to prevent burning. Put 1/2 bunch of chopped broccoli rabe on top, cover and cook until reduced. Top with the onion and peppers and 5 eggs. The eggs get 1 to 2 minutes under the broiler and 3 minutes in the oven at 450°F.",
+          "said": [1]
+        },
+        {"says": "One reader’s family loved it, and the reader found the texture very satisfying. They might make it like chilaquiles next time, with salsa verde.", "tried": [13]},
+        {"says": "One reader says you could easily vary the herbs and greens, and suggests hot sauce too.", "said": [5]}
+      ]
+    }
+  ],
+  "readersSkipped": [6, 7, 18, 20, 21, 25]
+}

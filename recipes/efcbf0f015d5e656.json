@@ -1,0 +1,258 @@
+{
+  "id": "efcbf0f015d5e656",
+  "sourceHash": "cf18a4f06a25",
+  "recipes": [
+    {
+      "name": "Sesame-Brown Butter Udon Noodles",
+      "yield": "Serves 4",
+      "totalMinutes": 15,
+      "equipment": [{"item": "large pot", "qty": "1"}],
+      "steps": [
+        {
+          "id": "cook-noodles",
+          "title": "Cook the noodles and wilt the spinach",
+          "instruction": "Bring a large pot of salted water to a boil. Add the noodles and cook according to the package directions until just tender. Reserve {1 cup} of the cooking water, then add the spinach and press it down to submerge it. It will keep cooking later. Drain the noodles and spinach, shaking to get rid of any excess water.",
+          "ingredients": [
+            {"item": "salt", "note": "for the cooking water"},
+            {"qty": "14 to 16 ounces", "item": "udon", "note": "preferably thick fresh, frozen or shelf-stable noodles"},
+            {"or": [
+              {"qty": "1 pound", "item": "baby spinach"},
+              {"qty": "1 pound", "item": "mature spinach", "note": "coarsely chopped or torn"}
+            ]}
+          ],
+          "makes": ["noodles and spinach", "noodle cooking water"],
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5"]
+        },
+        {
+          "id": "brown-butter",
+          "title": "Brown the butter",
+          "instruction": "Set the pot over medium heat and add the butter. Cook, stirring occasionally, until the foam subsides, the milk solids turn golden brown and the butter smells nutty and toasty, 3 to 4 minutes. Add the black pepper and stir until fragrant.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "5 tablespoons", "item": "unsalted butter"},
+            {"qty": "1 teaspoon", "item": "black pepper", "note": "coarsely ground"}
+          ],
+          "makes": "peppery brown butter",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "toss-noodles",
+          "title": "Toss the noodles in the sauce",
+          "instruction": "Add {1/4 cup} of the cooking water to the brown butter, along with the noodles and spinach, soy sauce and sugar. Toss until the sauce is thickened and silky. Add more cooking water, {=1 tablespoon} at a time, until the sauce clings to the noodles.",
+          "ingredients": [
+            {"from": "peppery brown butter"},
+            {"from": "noodle cooking water"},
+            {"from": "noodles and spinach"},
+            {"qty": "1 tablespoon", "item": "low-sodium soy sauce"},
+            {"qty": "1 pinch", "item": "granulated sugar"}
+          ],
+          "makes": "sauced noodles",
+          "source": ["2.4", "2.5"]
+        },
+        {
+          "id": "finish",
+          "title": "Finish and serve",
+          "instruction": "Remove the pot from the heat. Add the sesame seeds, and stir in the butter until it melts. Taste the noodles. If they are mild, add more soy sauce and black pepper, and if they are too salty, add sugar. Serve with more sesame seeds on top.",
+          "ingredients": [
+            {"from": "sauced noodles"},
+            {"qty": "2 tablespoons", "item": "toasted sesame seeds"},
+            {"qty": "1 tablespoon", "item": "unsalted butter"},
+            {"item": "low-sodium soy sauce", "note": "more, as needed"},
+            {"item": "black pepper", "note": "coarsely ground, more, for serving"},
+            {"item": "granulated sugar", "note": "more, if too salty"},
+            {"item": "toasted sesame seeds", "note": "more, for serving"}
+          ],
+          "source": ["3.1", "3.2", "3.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is a silky, slurpable weeknight meal that is very quick to pull off. It follows the tradition of wafu, or Japanese-style pasta.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Udon",
+          "text": "Udon noodles are singularly bouncy and thick, and come fresh, frozen or shelf-stable. If you cannot find those, use the thinner, dried style that resembles linguine.",
+          "source": ["intro.6"]
+        },
+        {
+          "title": "Make it your own",
+          "text": "A savory sauce, a chewy noodle and a green vegetable are a classic combination, with plenty of room to improvise. Instead of soy sauce, you can add umami with Parmesan, miso, seaweed or mushrooms. Instead of black pepper for heat, use ginger, or chile flakes, oil or paste.",
+          "source": ["intro.2", "intro.3", "intro.4"]
+        },
+        {
+          "title": "More protein",
+          "text": "Boil eggs or shelled edamame in the water before the udon, or add tinned mackerel or fresh yuba along with the sesame seeds.",
+          "source": ["intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers found the dish too buttery, one of them a “buttery mess.” One used only 5 tablespoons of butter, tried to dilute it with the whole 1/4 cup of cooking water and extra soy sauce, and their whole family still disliked it. Two others enjoyed the butter: one says it complements the spinach, and the other, who had added miso, garlic and Parmesan, says not to mind it.",
+          "tried": [3, 10, 28],
+          "against": [4, 23]
+        },
+        {
+          "says": "One reader who found it too buttery will use half the butter next time.",
+          "said": [10],
+          "change": [
+            {"step": "brown-butter", "item": "unsalted butter", "set": {"qty": "2 1/2 tablespoons"}},
+            {"step": "finish", "item": "unsalted butter", "set": {"qty": "1/2 tablespoon"}}
+          ]
+        },
+        {
+          "says": "One reader says to use half the butter and add some sesame oil.",
+          "said": [19],
+          "change": [
+            {"step": "brown-butter", "item": "unsalted butter", "set": {"qty": "2 1/2 tablespoons"}},
+            {"step": "finish", "item": "unsalted butter", "set": {"qty": "1/2 tablespoon"}},
+            {"step": "finish", "add": {"item": "sesame oil", "note": "amount not given"}},
+            {"step": "finish", "replace": ["stir in the butter until it melts.", "stir in the butter until it melts. Stir in some sesame oil."]}
+          ]
+        },
+        {
+          "says": "The trick, says one reader who has made this a few times, is to be brave and really brown the butter so that the solids separate out. Just melting it does not work.",
+          "tried": [8]
+        },
+        {
+          "says": "One reader says ghee is not at all like browned butter. It has no milk solids, so it will not brown, and the flavor is completely different. They would go for the nutty flavor of brown butter here, because the recipe relies on just a few ingredients.",
+          "said": [29]
+        },
+        {
+          "says": "One reader has used Miyoko’s, which they find just like dairy butter, in a similar recipe, and it worked well.",
+          "said": [26],
+          "change": [
+            {"step": "brown-butter", "item": "unsalted butter", "set": {"item": "vegan butter", "note": "such as Miyoko’s"}},
+            {"step": "finish", "item": "unsalted butter", "set": {"item": "vegan butter", "note": "such as Miyoko’s"}}
+          ]
+        },
+        {
+          "says": "Readers do not agree about fish sauce, which is not in the recipe. One added it at the end to round out the flavor and found the dish delicious, and one who had been skeptical now calls it magical. Another found that it made the flavor “rather angular.” Two who were not happy with the dish thought it might be what was missing. If you like fish sauce, another suggests, add it in increments.",
+          "tried": [18, 24],
+          "said": [10, 14, 28],
+          "against": [20],
+          "change": [
+            {"step": "finish", "add": {"item": "fish sauce", "note": "amount not given"}},
+            {"step": "finish", "replace": ["Taste the noodles.", "Add the fish sauce in increments, then taste the noodles."]}
+          ]
+        },
+        {
+          "says": "Several readers say not to add fish sauce. One says it is not part of Japanese cooking and does not belong here. Another, who made the recipe exactly as it is and found it sublime, thinks its “hit-your-head-with-a-board flavor” is not necessary.",
+          "said": [8, 22, 23]
+        },
+        {
+          "says": "For extra umami and saltiness, one reader recommends something like a Japanese bonito stock powder, which they say is perfect with this and can be found at supermarkets.",
+          "said": [8],
+          "change": [
+            {"step": "finish", "add": {"item": "dashi stock powder", "note": "Japanese bonito stock powder, amount not given"}},
+            {"step": "finish", "replace": ["Taste the noodles.", "Stir in some stock powder, then taste the noodles."]}
+          ]
+        },
+        {
+          "says": "One reader added 1 tablespoon of miso with the pepper, and it was wonderful. They are thinking of adding shrimp next time.",
+          "tried": [25],
+          "change": [
+            {"step": "brown-butter", "add": {"qty": "1 tablespoon", "item": "miso"}},
+            {"step": "brown-butter", "replace": ["Add the black pepper and stir until fragrant.", "Add the black pepper and miso, and stir until fragrant."]}
+          ]
+        },
+        {
+          "says": "One reader sautéed some mushrooms while the butter browned, and added half a tablespoon of miso and some sesame oil. It turned out perfect.",
+          "tried": [30],
+          "change": [
+            {"step": "brown-butter", "add": {"item": "fresh mushrooms", "note": "amount not given"}},
+            {"step": "brown-butter", "replace": ["Set the pot over medium heat and add the butter. Cook,", "Set the pot over medium heat and add the butter. Sauté the mushrooms in the butter as it browns. Cook,"]},
+            {"step": "toss-noodles", "add": {"qty": "1/2 tablespoon", "item": "miso"}},
+            {"step": "toss-noodles", "add": {"item": "sesame oil", "note": "amount not given"}},
+            {"step": "toss-noodles", "replace": ["the noodles and spinach, soy sauce and sugar.", "the noodles and spinach, soy sauce, sugar, miso and sesame oil."]}
+          ]
+        },
+        {
+          "says": "The same reader suggests undercooking the udon, because the noodles can get gloggy in the last step.",
+          "said": [30],
+          "change": [{"step": "cook-noodles", "replace": ["cook according to the package directions until just tender.", "cook according to the package directions, but stop while they are still a little undercooked. They can get gloggy at the end."]}]
+        },
+        {
+          "says": "The same reader would not submerge the spinach in the noodle water, but just add it at the end, when you put everything together.",
+          "said": [30],
+          "change": [
+            {"step": "cook-noodles", "item": "baby spinach", "remove": true},
+            {"step": "cook-noodles", "replace": ["Cook the noodles and wilt the spinach", "Cook the noodles"]},
+            {"step": "cook-noodles", "replace": ["cooking water, then add the spinach and press it down to submerge it. It will keep cooking later. Drain the noodles and spinach, shaking", "cooking water. Drain the noodles, shaking"]},
+            {"step": "cook-noodles", "makes": ["cooked noodles", "noodle cooking water"]},
+            {"step": "toss-noodles", "item": "noodles and spinach", "remove": true},
+            {"step": "toss-noodles", "add": {"from": "cooked noodles"}},
+            {"step": "toss-noodles", "add": {"or": [
+              {"qty": "1 pound", "item": "baby spinach"},
+              {"qty": "1 pound", "item": "mature spinach", "note": "coarsely chopped or torn"}
+            ]}},
+            {"step": "toss-noodles", "replace": ["along with the noodles and spinach, soy sauce", "along with the noodles, spinach, soy sauce"]}
+          ]
+        },
+        {
+          "says": "One reader added miso, a bunch of garlic and some Parmesan, for something like cacio e pepe with udon. They call it a big umami bomb in all the best ways, and the recipe a fun starting point for creativity.",
+          "tried": [4]
+        },
+        {"says": "Another reader finds that the dish, somehow, really tastes like cacio e pepe.", "tried": [7]},
+        {
+          "says": "The same reader says it barely feeds four, and to make one and a half times as much of everything.",
+          "tried": [7]
+        },
+        {"says": "One reader cut the recipe down to one serving, and it was perfect.", "tried": [23]},
+        {"says": "One reader found the dish mushy and bland, and another thought it definitely needed something.", "tried": [10, 15]},
+        {
+          "says": "One reader makes this at least once a month. They double the toasted sesame seeds, and put soy sauce and tamari on the table so that people can season their own.",
+          "tried": [14],
+          "change": [
+            {"step": "finish", "item": "toasted sesame seeds", "set": {"qty": "4 tablespoons"}},
+            {"step": "finish", "add": {"item": "soy sauce", "note": "for the table"}},
+            {"step": "finish", "add": {"item": "tamari", "note": "for the table"}},
+            {"step": "finish", "replace": ["Serve with more sesame seeds on top.", "Serve with more sesame seeds on top, and with soy sauce and tamari at the table."]}
+          ]
+        },
+        {
+          "says": "One reader had no spinach and used arugula instead, and the noodles were delicious.",
+          "tried": [6],
+          "change": [
+            {"step": "cook-noodles", "item": "baby spinach", "remove": true},
+            {"step": "cook-noodles", "add": {"qty": "1 pound", "item": "arugula"}},
+            {"step": "cook-noodles", "replace": ["Cook the noodles and wilt the spinach", "Cook the noodles and wilt the arugula"]},
+            {"step": "cook-noodles", "replace": ["add the spinach and press", "add the arugula and press"]},
+            {"step": "cook-noodles", "replace": ["Drain the noodles and spinach,", "Drain the noodles and arugula,"]},
+            {"step": "cook-noodles", "makes": ["noodles and arugula", "noodle cooking water"]},
+            {"step": "toss-noodles", "item": "noodles and spinach", "remove": true},
+            {"step": "toss-noodles", "add": {"from": "noodles and arugula"}},
+            {"step": "toss-noodles", "replace": ["the noodles and spinach, soy sauce", "the noodles and arugula, soy sauce"]}
+          ]
+        },
+        {"says": "One reader found it even better with broccoli.", "tried": [13]},
+        {"says": "One reader suggests using half the noodles and “half bok choy,” and serving it with an egg and baked tofu.", "said": [9]},
+        {
+          "says": "One reader served it with a jammy egg.",
+          "tried": [1],
+          "change": [
+            {"step": "finish", "add": {"item": "eggs", "note": "cooked until jammy, amount not given"}},
+            {"step": "finish", "replace": ["Serve with more sesame seeds on top.", "Serve with a jammy egg, and with more sesame seeds on top."]}
+          ]
+        },
+        {"says": "One reader served it with little pork meatballs instead of an egg.", "tried": [18]},
+        {
+          "says": "One reader added 2 tablespoons of powdered peanut butter (PB2). They would definitely recommend it, though they think it probably changes the taste.",
+          "tried": [5],
+          "change": [
+            {"step": "toss-noodles", "add": {"qty": "2 tablespoons", "item": "powdered peanut butter", "note": "such as PB2"}},
+            {"step": "toss-noodles", "replace": ["the noodles and spinach, soy sauce and sugar.", "the noodles and spinach, soy sauce, sugar and powdered peanut butter."]}
+          ]
+        },
+        {"says": "One reader added some oyster sauce at the end, and says it made the flavor “sort of oval.”", "tried": [16]},
+        {"says": "One reader’s formula for dreamy noodles is sesame oil, soy sauce, garlic, black or white pepper or red flakes, and vegetables.", "said": [22]},
+        {
+          "says": "One reader calls their own version one of the best things they have ever made. They browned the butter in a second pot with some sage, which they took out later and added to the udon water. Oyster mushrooms and onions cooked in the butter, then the spinach, black sesame seeds and some of the noodle water went in. After that had cooked for a while, they added the udon, some of the water and soy sauce.",
+          "tried": [21]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [2, 11, 12, 17, 27]
+}

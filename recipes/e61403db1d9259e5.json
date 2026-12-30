@@ -1,0 +1,313 @@
+{
+  "id": "e61403db1d9259e5",
+  "sourceHash": "3663c07e23e3",
+  "corrections": ["The introduction calls the salmon medium-rare, but the steps say to bake it until cooked through. Both are kept, with the signs the page gives."],
+  "recipes": [
+    {
+      "name": "Ginger-Dill Salmon",
+      "yield": "Serves 4",
+      "totalMinutes": 25,
+      "equipment": [
+        {"item": "sheet pan", "qty": "1", "grows": true, "note": "lined with parchment paper"},
+        {"item": "instant-read thermometer", "note": "one way to tell when the salmon is done"}
+      ],
+      "steps": [
+        {
+          "id": "prepare-salmon",
+          "part": "Salmon",
+          "title": "Heat the oven and season the salmon",
+          "instruction": "Heat the oven to 325°F. Line a sheet pan with parchment paper. Pat the salmon dry, then place it on the pan, skin side down if there is skin. Season with salt and pepper.",
+          "ingredients": [
+            {"qty": "1 (1 1/2-pound) fillet", "item": "salmon", "note": "skin-on or skinless"},
+            {"item": "kosher salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"}
+          ],
+          "makes": "seasoned salmon",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "mix-dill-ginger",
+          "part": "Salmon",
+          "title": "Mix the dill, ginger and oil",
+          "instruction": "In a medium bowl, stir together the dill, ginger and olive oil until combined. Season with salt and pepper.",
+          "ingredients": [
+            {"qty": "6 tablespoons", "item": "fresh dill", "note": "finely chopped"},
+            {"qty": "1 (2-inch) piece", "item": "fresh ginger", "note": "scrubbed and finely grated, no need to peel"},
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"item": "kosher salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"}
+          ],
+          "makes": "dill-ginger mixture",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "bake-salmon",
+          "part": "Salmon",
+          "title": "Top and bake the salmon",
+          "instruction": "Spread half of the dill-ginger mixture over the top of the salmon. Keep the rest in its bowl for the citrus salad. Bake the salmon until cooked through, 15 to 20 minutes. It is done when the fish flakes, or when an instant-read thermometer inserted into the thickest part reads 120°F.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "seasoned salmon"}, {"from": "dill-ginger mixture", "qty": "half"}],
+          "asides": [{"kind": "know", "text": "The page’s introduction describes the salmon as a buttery medium-rare, while its steps say to bake it until cooked through."}],
+          "makes": "baked salmon",
+          "source": ["2.3", "2.4", "2.5", "2.6", "intro.1"]
+        },
+        {
+          "id": "make-salad",
+          "part": "Citrus salad",
+          "during": "bake-salmon",
+          "title": "Make the citrus salad",
+          "instruction": "As the salmon cooks, cut off the top and bottom of the grapefruit and set it down on one of the cut sides. Follow the curve of the fruit to cut away the peel and pith. Squeeze the peels into the bowl with the rest of the dill-ginger mixture, to get out any juice. Cut the fruit in half from top to bottom, then slice it into 1/4-inch-thick half-moons and remove the seeds. If the pieces are especially large, halve them again. Add the fruit to the bowl, along with any juice on the cutting board. Do the same with the oranges: cut away the peel and pith, squeeze the peels into the bowl, halve and slice the fruit, remove the seeds, and add the fruit and its juice. Add the radishes, season generously with salt, and stir gently to combine.",
+          "ingredients": [
+            {"from": "dill-ginger mixture", "qty": "half"},
+            {"qty": "1", "item": "grapefruit"},
+            {"qty": "2", "item": "oranges"},
+            {"qty": "6 small", "item": "radishes", "note": "cut into thin wedges"},
+            {"item": "kosher salt", "note": "to season generously"}
+          ],
+          "makes": "citrus salad",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6", "3.7", "3.8"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Plate with the avocado and serve",
+          "instruction": "Break the salmon into large pieces and divide it across plates with the citrus salad. Peel and pit the avocado, quarter it lengthwise and add it to the plates. Season with salt. Spoon the juices from the bowl over the top. Finish with black pepper, another drizzle of olive oil and, if you like, flaky sea salt.",
+          "ingredients": [
+            {"from": "baked salmon"},
+            {"from": "citrus salad"},
+            {"qty": "1", "item": "avocado"},
+            {"item": "kosher salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"},
+            {"item": "extra-virgin olive oil", "note": "more, for drizzling"},
+            {"item": "flaky sea salt", "note": "for finishing", "optional": true}
+          ],
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The salmon is gently roasted until buttery. The fruity citrus and dill join spicy radishes and ginger in a refreshing, jostling mix of juicy, crunchy, creamy, spicy and sweet.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Make ahead",
+          "text": "Both the salad and the salmon can be made two days ahead. Everything is good at room temperature or cold.",
+          "source": ["intro.3"]
+        },
+        {
+          "title": "To embellish it",
+          "text": "Consider baby greens, thinly sliced cucumbers or fennel, roasted beets, soba noodles, tostadas, furikake or chile oil.",
+          "source": ["intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The recipe left one reader unable to find what to do with the second half of the dill-ginger mixture, and another had to read it several times to work it out. It stays in the bowl, the citrus peels are squeezed into it, and the fruit and juice go in too, so it becomes part of the citrus salad.",
+          "said": [17, 18]
+        },
+        {
+          "says": "One reader would definitely double the dill-ginger mixture next time, and another would increase it.",
+          "said": [22, 25],
+          "change": [
+            {"step": "mix-dill-ginger", "item": "fresh dill", "set": {"qty": "12 tablespoons"}},
+            {"step": "mix-dill-ginger", "item": "fresh ginger", "set": {"qty": "2 (2-inch) pieces"}},
+            {"step": "mix-dill-ginger", "item": "extra-virgin olive oil", "set": {"qty": "4 tablespoons"}}
+          ]
+        },
+        {"says": "One reader would add more radishes next time.", "said": [22]},
+        {
+          "says": "For one reader there was a bit too much dill, and it overpowered everything else, especially the citrus salad. They recommend less dill and more ginger. Another, who is not a dill person, thinks the citrus and ginger moderate it.",
+          "tried": [14],
+          "against": [12]
+        },
+        {"says": "One reader used more ginger than the recipe calls for, and found the dish insanely delicious.", "tried": [23]},
+        {
+          "says": "One reader used a lot of grated ginger in the dill mixture, and it was a bit too much heat. They added a tad of maple syrup, which toned down the heat and also helped the mixture stick to the fish better. Just a dab will do it, they say.",
+          "tried": [6],
+          "change": [
+            {"step": "mix-dill-ginger", "add": {"item": "maple syrup", "note": "just a dab"}},
+            {"step": "mix-dill-ginger", "replace": ["Season with salt and pepper.", "Stir in the maple syrup. Season with salt and pepper."]}
+          ]
+        },
+        {
+          "says": "Two readers did not take to the combination of flavors. One made it as written, and says it was pretty but did not work. The other neither hated nor loved salmon, dill, radish and citrus together.",
+          "tried": [8, 14]
+        },
+        {
+          "says": "One reader found it good but not worth the effort, unless perhaps you “cheated” and bought orange and grapefruit already sectioned. Another calls it quick, with very little cleanup.",
+          "tried": [2],
+          "against": [12]
+        },
+        {
+          "says": "For weeknight dinners, one reader leaves out the citrus salad. They bake the salmon with the dill and ginger mixture, then squeeze whatever citrus they have over it just before serving, usually lime and orange.",
+          "tried": [1],
+          "change": [
+            {"step": "bake-salmon", "item": "dill-ginger mixture", "set": {"qty": null}},
+            {"step": "bake-salmon", "replace": ["Spread half of the dill-ginger mixture over the top of the salmon. Keep the rest in its bowl for the citrus salad. ", "Spread the dill-ginger mixture over the top of the salmon. "]},
+            {"step": "make-salad", "removeStep": true},
+            {"step": "serve", "item": "citrus salad", "remove": true},
+            {"step": "serve", "add": {"item": "lime", "note": "or any citrus you have, amount not given"}},
+            {"step": "serve", "add": {"item": "orange", "note": "or any citrus you have, amount not given"}},
+            {"step": "serve", "replace": ["divide it across plates with the citrus salad.", "divide it across plates."]},
+            {"step": "serve", "replace": ["Spoon the juices from the bowl over the top. Finish with", "Just before serving, squeeze the citrus over the top. Finish with"]}
+          ]
+        },
+        {
+          "says": "One reader used 4 mandarin oranges and no grapefruit, which their family does not like, and found the dish very good and easy to adapt.",
+          "tried": [9],
+          "change": [
+            {"step": "make-salad", "item": "grapefruit", "remove": true},
+            {"step": "make-salad", "item": "oranges", "set": {"qty": "4", "item": "mandarin oranges"}},
+            {
+              "step": "make-salad",
+              "replace": [
+                "cut off the top and bottom of the grapefruit and set it down on one of the cut sides.",
+                "cut off the top and bottom of a mandarin orange and set it down on one of the cut sides."
+              ]
+            },
+            {"step": "make-salad", "replace": ["Do the same with the oranges:", "Do the same with the rest of the mandarins:"]}
+          ]
+        },
+        {
+          "says": "One reader, who takes a statin, used clementines in place of the grapefruit and oranges, and set the citrus salad on a bed of arugula. It was delicious.",
+          "tried": [11],
+          "change": [
+            {"step": "make-salad", "item": "grapefruit", "remove": true},
+            {"step": "make-salad", "item": "oranges", "set": {"item": "clementines", "qty": null, "note": "amount not given"}},
+            {
+              "step": "make-salad",
+              "replace": [
+                "cut off the top and bottom of the grapefruit and set it down on one of the cut sides.",
+                "cut off the top and bottom of a clementine and set it down on one of the cut sides."
+              ]
+            },
+            {"step": "make-salad", "replace": ["Do the same with the oranges:", "Do the same with the rest of the clementines:"]},
+            {"step": "serve", "add": {"item": "arugula", "note": "amount not given"}},
+            {"step": "serve", "replace": ["divide it across plates with the citrus salad.", "divide it across plates with the citrus salad, set on a bed of arugula."]}
+          ]
+        },
+        {
+          "says": "One reader used about 6 kumquats, thinly sliced, in place of the grapefruit, and found it a very nice substitution. They sautéed them for a few minutes, then added them to the oven about 10 minutes before serving. If you eat grapefruit, they say, the kumquats could be an addition.",
+          "tried": [7],
+          "change": [
+            {"step": "make-salad", "item": "grapefruit", "remove": true},
+            {"step": "bake-salmon", "add": {"qty": "about 6", "item": "kumquats", "note": "thinly sliced"}},
+            {"step": "bake-salmon", "replace": ["Bake the salmon until cooked through, 15 to 20 minutes.", "Sauté the kumquats for a few minutes. Bake the salmon until cooked through, 15 to 20 minutes, adding the kumquats to the oven about 10 minutes before serving."]},
+            {
+              "step": "make-salad",
+              "replace": [
+                "cut off the top and bottom of the grapefruit and set it down on one of the cut sides.",
+                "cut off the top and bottom of an orange and set it down on one of the cut sides."
+              ]
+            },
+            {"step": "make-salad", "replace": ["Do the same with the oranges:", "Do the same with the other orange:"]}
+          ]
+        },
+        {
+          "says": "In place of the grapefruit, readers who had not tried it suggest blood orange or other kinds of orange; mango, perhaps with another orange; or, if you can only get sour, bland grapefruit, an extra orange with a squeeze of lemon or lime.",
+          "said": [16, 21, 24, 26, 28]
+        },
+        {
+          "says": "One reader used blood oranges in place of the regular ones, and found the dish delicious.",
+          "tried": [25],
+          "change": [{"step": "make-salad", "item": "oranges", "set": {"item": "blood oranges"}}]
+        },
+        {
+          "says": "One reader used what fruit was in the house, mandarins, melon, kiwi and a splash of lime, and says anything works with the dressing. They could eat a quart of the salad alone.",
+          "tried": [12]
+        },
+        {
+          "says": "For anyone avoiding grapefruit because of a statin, one reader points to a Harvard Health article, “Grapefruit juice and statins,” that they think might ease the worry for some.",
+          "said": [20]
+        },
+        {
+          "says": "One reader suggests shaved fennel bulb in place of the radishes. It gives great crunch, they say, and its flavor and aroma are fantastic with citrus and salmon.",
+          "said": [10],
+          "change": [
+            {"step": "make-salad", "item": "radishes", "set": {"item": "fennel", "qty": null, "note": "shaved, amount not given"}},
+            {"step": "make-salad", "replace": ["Add the radishes", "Add the fennel"]}
+          ]
+        },
+        {
+          "says": "One reader had no radishes or grapefruit. They mixed 2 clementines and the juice of another into the dill-ginger mixture, tossed that and a little extra olive oil with Castelfranco radicchio cut into a thin slaw, and served it over brown rice. The substitutions were great.",
+          "tried": [27],
+          "change": [
+            {"step": "make-salad", "item": "grapefruit", "remove": true},
+            {"step": "make-salad", "item": "oranges", "set": {"qty": "3", "item": "clementines"}},
+            {"step": "make-salad", "item": "radishes", "set": {"item": "radicchio", "qty": null, "note": "Castelfranco, cut into a thin slaw, amount not given"}},
+            {"step": "make-salad", "add": {"item": "extra-virgin olive oil", "note": "a little extra"}},
+            {
+              "step": "make-salad",
+              "replace": [
+                "As the salmon cooks, cut off the top and bottom of the grapefruit and set it down on one of the cut sides. Follow the curve of the fruit to cut away the peel and pith. Squeeze the peels into the bowl with the rest of the dill-ginger mixture, to get out any juice. Cut the fruit in half from top to bottom, then slice it into 1/4-inch-thick half-moons and remove the seeds. If the pieces are especially large, halve them again. Add the fruit to the bowl, along with any juice on the cutting board. Do the same with the oranges: cut away the peel and pith, squeeze the peels into the bowl, halve and slice the fruit, remove the seeds, and add the fruit and its juice. Add the radishes, season generously with salt, and stir gently to combine.",
+                "As the salmon cooks, mix {2} of the clementines and the juice of the other into the rest of the dill-ginger mixture. Add the radicchio and olive oil, season generously with salt, and toss to combine."
+              ]
+            },
+            {"step": "serve", "add": {"item": "brown rice", "note": "cooked, for serving"}},
+            {"step": "serve", "replace": ["divide it across plates with the citrus salad.", "divide it across plates of brown rice with the citrus salad."]}
+          ]
+        },
+        {
+          "says": "One reader’s dill was no good, so they used cilantro instead, and it was delicious.",
+          "tried": [29],
+          "change": [
+            {"step": "mix-dill-ginger", "item": "fresh dill", "set": {"item": "cilantro"}},
+            {"step": "mix-dill-ginger", "replace": ["Mix the dill, ginger and oil", "Mix the cilantro, ginger and oil"]},
+            {"step": "mix-dill-ginger", "replace": ["stir together the dill, ginger", "stir together the cilantro, ginger"]},
+            {"step": "mix-dill-ginger", "makes": "cilantro-ginger mixture"},
+            {"step": "bake-salmon", "item": "dill-ginger mixture", "remove": true},
+            {"step": "bake-salmon", "add": {"from": "cilantro-ginger mixture", "qty": "half"}},
+            {"step": "bake-salmon", "replace": ["dill-ginger mixture", "cilantro-ginger mixture"]},
+            {"step": "make-salad", "item": "dill-ginger mixture", "remove": true},
+            {"step": "make-salad", "add": {"from": "cilantro-ginger mixture", "qty": "half"}},
+            {"step": "make-salad", "replace": ["dill-ginger mixture", "cilantro-ginger mixture"]}
+          ]
+        },
+        {
+          "says": "One reader added fresh peas in the pod for crunch, and a small splash of balsamic dressing and agave syrup to the sauce. They found it really good.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader added blanched asparagus and sliced cherry tomatoes to the salad, and says any lovely small vegetables you want to eat with salmon would do.",
+          "tried": [23],
+          "change": [
+            {"step": "make-salad", "add": {"item": "asparagus", "note": "blanched, amount not given"}},
+            {"step": "make-salad", "add": {"item": "cherry tomatoes", "note": "sliced, amount not given"}},
+            {"step": "make-salad", "replace": ["Add the radishes", "Add the radishes, asparagus and tomatoes"]}
+          ]
+        },
+        {
+          "says": "Readers served it on baby spinach, a mix of baby spinach and arugula, or arugula. One says the greens give it a more traditional salad feel.",
+          "tried": [11, 22, 25],
+          "change": [
+            {"step": "serve", "add": {"item": "baby spinach", "note": "or arugula, or a mix, amount not given"}},
+            {"step": "serve", "replace": ["divide it across plates with the citrus salad.", "divide it across plates of the greens with the citrus salad."]}
+          ]
+        },
+        {
+          "says": "The flaky sea salt at the end is worth having, two readers say. One calls it a great addition, and the other thinks flaky salt and black pepper over everything add a lot.",
+          "tried": [9, 22]
+        },
+        {
+          "says": "The key to perfectly cooked salmon, one reader says, is a roasting pan filled with boiling water on the oven floor, from Martha Rose Shulman’s Salmon With Sautéed Mushrooms, Shallots and Fresh Herbs. It works every time for them, though they do not say they made this recipe.",
+          "said": [19],
+          "change": [
+            {"step": "bake-salmon", "replace": ["Bake the salmon until", "Fill a roasting pan with boiling water and place it on the oven floor. Bake the salmon until"]},
+            {"recipe": {"equipment": [
+              {"item": "sheet pan", "qty": "1", "grows": true, "note": "lined with parchment paper"},
+              {"item": "roasting pan", "qty": "1", "note": "for boiling water"},
+              {"item": "instant-read thermometer", "note": "one way to tell when the salmon is done"}
+            ]}}
+          ]
+        },
+        {
+          "says": "It is great for company, one reader says. Another plans to make it their summer lunch for guests, because it is easy to increase. They will use a large center cut or a whole fillet of salmon, and let guests cut their own servings.",
+          "tried": [1],
+          "said": [23]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [4, 5, 13, 15]
+}
