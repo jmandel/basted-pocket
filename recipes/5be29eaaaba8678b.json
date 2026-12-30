@@ -148,7 +148,7 @@
           "tried": [13]
         },
         {
-          "says": "The rice took longer to crisp for several readers. One needed about 10 to 15 minutes over medium-high heat, and one a lot longer than 3 minutes a side, but says not to skip it. For another it took a while to brown, and for one who used wild rice it took longer than the recipe says.",
+          "says": "The rice took longer to crisp for several readers. One needed about 10 to 15 minutes over medium-high heat, and one a lot longer than 3 minutes a side, but says not to skip it, because it is necessary. For another it took a while to brown, and for one who used wild rice it took longer than the recipe says.",
           "tried": [7, 15, 16, 18],
           "change": [
             {"step": "crisp-rice", "replace": ["Cook until golden on the bottom, about 3 minutes.", "Cook until golden on the bottom."]},
@@ -158,9 +158,14 @@
         },
         {"says": "One reader made it with wild rice, which took longer to crisp than the recipe says.", "tried": [15], "change": [{"step": "crisp-rice", "item": "jasmine rice", "set": {"item": "wild rice"}}, {"step": "crisp-rice", "replace": ["Cook until golden on the bottom, about 3 minutes.", "Cook until golden on the bottom, which will take longer than 3 minutes."]}, {"step": "crisp-rice", "replace": ["pressing down now and then, another 3 minutes.", "pressing down now and then, which will also take longer than 3 minutes."]}, {"step": "crisp-rice", "minutes": null}]},
         {
-          "says": "One reader’s rice became an enormous pancake that they could not imagine flipping, and it started to fall apart. Some of it browned on both sides, and some stayed whitish on one. Two things helped a lot: the rice was very sticky after two days in the fridge, and they turned the burner up to full high.",
+          "says": "One reader’s rice became an enormous pancake that they could not imagine flipping, and it started to fall apart. Some of it browned on both sides, and some stayed whitish on one. Two things helped a lot: the rice was very sticky after two days in the fridge, and they turned the burner up to full high. They give no times.",
           "tried": [1],
-          "change": [{"step": "crisp-rice", "replace": ["over medium-high heat", "over high heat"]}]
+          "change": [
+            {"step": "crisp-rice", "replace": ["over medium-high heat until hot, about 3 minutes.", "over high heat until hot."]},
+            {"step": "crisp-rice", "replace": ["Cook until golden on the bottom, about 3 minutes.", "Cook until golden on the bottom."]},
+            {"step": "crisp-rice", "replace": ["pressing down now and then, another 3 minutes.", "pressing down now and then."]},
+            {"step": "crisp-rice", "minutes": null}
+          ]
         },
         {
           "says": "One reader had trouble frying the rice, and does not think the oil was hot enough. They would try it again, or even use a different carb.",
@@ -171,10 +176,10 @@
           "tried": [8]
         },
         {
-          "says": "One reader used carrots instead of brussels sprouts, and they were excellent. They cooked perfectly in 25 minutes.",
+          "says": "One reader used carrots instead of brussels sprouts, and they were excellent. They cooked perfectly in 25 minutes. They do not say how they cut them.",
           "tried": [7],
           "change": [
-            {"step": "roast-vegetables", "item": "brussels sprouts", "set": {"item": "carrots", "note": null}},
+            {"step": "roast-vegetables", "item": "brussels sprouts", "set": {"item": "carrots", "note": "the reader did not say how they were cut"}},
             {"step": "roast-vegetables", "replace": ["toss the brussels sprouts,", "toss the carrots,"]},
             {"step": "roast-vegetables", "replace": ["Roast until the brussels sprouts are tender, 25 to 30 minutes.", "Roast until the carrots are tender, about 25 minutes."]},
             {"step": "roast-vegetables", "replace": ["Roast the vegetables for 25 to 30 minutes", "Roast the vegetables for 25 minutes"]}

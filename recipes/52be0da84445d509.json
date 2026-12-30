@@ -128,7 +128,7 @@
           "said": [13],
           "change": [
             {"step": "add-coconut-milk", "item": "water", "remove": true},
-            {"step": "add-coconut-milk", "replace": ["add the fish sauce. Stir in the water and bring it to a near boil.", "add the fish sauce. Bring it to a near boil."]}
+            {"step": "add-coconut-milk", "replace": ["add the fish sauce. Stir in the water and bring it to a near boil.", "add the fish sauce. Bring the curry to a near boil."]}
           ]
         },
         {
@@ -157,12 +157,12 @@
           ]
         },
         {
-          "says": "Some readers found it bland or boring. For one of them, no amount of added curry, garam masala or lemongrass could rescue it. Others disagree: one calls it so flavorful, and one found great depth and complexity in the sauce.",
+          "says": "Some readers found it bland or boring. For one of them, no amount of added curry, garam masala or lemongrass could rescue it. That reader and one other will not make it again. Others disagree: one calls it so flavorful, and one found great depth and complexity in the sauce.",
           "tried": [11, 12, 14],
           "against": [2, 22]
         },
         {
-          "says": "One reader calls the original very good but very bland, and changed a good deal: double the garlic, pounded, plus fresh ginger, twice the turmeric and fish sauce, red curry paste in place of the cayenne, lime zest, coconut oil in place of the canola, and 1 cup of chicken stock in place of the water. It was delicious. Another did the same, and it turned out very well. The reader does not say when the ginger, curry paste and zest go in; ticking this puts the ginger in with the garlic, and the curry paste and zest in at the end.",
+          "says": "One reader calls the original very good but very bland, and changed a good deal: double the garlic, pounded, plus fresh ginger, twice the turmeric and fish sauce, red curry paste in place of the cayenne, lime zest, coconut oil in place of the canola, and 1 cup of chicken stock in place of the water. They served it with chopped cilantro and lime wedges. It was delicious. Another did the same, and it turned out very well. The reader does not say when the ginger, curry paste and zest go in; ticking this puts the ginger in with the garlic, and the curry paste and zest in at the end.",
           "tried": [18, 26],
           "change": [
             {"step": "season-chicken", "item": "ground turmeric", "set": {"qty": "1 teaspoon"}},
@@ -176,7 +176,11 @@
             {"step": "cook-onions", "add": {"qty": "1 (1 1/2-inch) piece", "item": "fresh ginger", "note": "grated"}},
             {"step": "cook-onions", "replace": ["Add the garlic and keep cooking", "Add the garlic and ginger and keep cooking"]},
             {"step": "add-curry-powder", "add": {"item": "lime zest", "note": "from 1 lime"}},
-            {"step": "add-curry-powder", "replace": ["Stir in the curry powder and cayenne", "Stir in the curry powder, curry paste and lime zest"]}
+            {"step": "add-curry-powder", "replace": ["Stir in the curry powder and cayenne", "Stir in the curry powder, curry paste and lime zest"]},
+            {"step": "serve", "item": "cilantro", "set": {"note": "chopped, for serving"}},
+            {"step": "serve", "item": "lime", "remove": true},
+            {"step": "serve", "add": {"qty": "1", "item": "lime", "note": "cut into wedges, for serving"}},
+            {"step": "serve", "replace": ["with the cilantro and the lime or lemon wedges in bowls", "with the chopped cilantro and the lime wedges in bowls"]}
           ]
         },
         {
@@ -249,11 +253,11 @@
           "tried": [4, 22]
         },
         {
-          "says": "One reader just stirred the cilantro and lime into the curry at the end.",
+          "says": "One reader just stirred the cilantro and lime into the curry at the end. They give no detail, such as how much, or whether the lime was only the juice.",
           "tried": [10],
           "change": [
             {"step": "serve", "item": "lime", "remove": true},
-            {"step": "serve", "add": {"qty": "1", "item": "lime"}},
+            {"step": "serve", "add": {"qty": "1", "item": "lime", "note": "the reader did not say in what form"}},
             {"step": "serve", "item": "cilantro", "set": {"note": "sprigs"}},
             {"step": "serve", "replace": ["Serve it over the rice or noodles, with the cilantro and the lime or lemon wedges in bowls.", "Stir in the cilantro and lime. Serve the curry over the rice or noodles."]}
           ]

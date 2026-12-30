@@ -209,6 +209,8 @@
               "step": "grate-tofu",
               "replace": ["Grate it on the large holes of a box grater. If small pieces break off, slice them very thinly.", "Crumble it with your hands into craggy pieces, which catch the sauce."]
             },
+            {"step": "grate-tofu", "replace": ["Grating makes super-firm tofu quicker to prepare, with no pressing required, and deceptively meaty.", ""]},
+            {"recipe": {"equipment": [{"item": "large nonstick skillet", "qty": "1", "grows": true}, {"item": "silicone spatula"}]}},
             {"step": "grate-tofu", "makes": "crumbled tofu"},
             {"step": "fry-tofu", "item": "grated tofu", "remove": true},
             {"step": "fry-tofu", "add": {"from": "crumbled tofu"}},

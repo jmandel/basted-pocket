@@ -170,7 +170,12 @@
           "says": "To make cleanup a breeze, one reader says to cover the pan with parchment paper, and then grease the paper with butter or olive oil. They say the results are the same.",
           "said": [16],
           "change": [
-            {"step": "heat-oven", "replace": ["Grease a rimmed sheet pan with half of the melted butter.", "Cover a rimmed sheet pan with parchment paper, then grease the paper with half of the melted butter."]}
+            {"step": "heat-oven", "item": "unsalted butter", "remove": true},
+            {"step": "heat-oven", "add": {"or": [
+              {"qty": "1 tablespoon", "item": "olive oil"},
+              {"qty": "1 tablespoon", "item": "unsalted butter", "note": "melted and cooled"}
+            ]}},
+            {"step": "heat-oven", "replace": ["Grease a rimmed sheet pan with half of the melted butter.", "Cover a rimmed sheet pan with parchment paper, then grease the paper with the olive oil or half of the melted butter."]}
           ]
         },
         {
@@ -210,9 +215,9 @@
           "says": "One reader used ramps in place of the scallions, because they were in season, and really enjoyed the dish.",
           "tried": [4],
           "change": [
-            {"step": "add-asparagus", "item": "scallions", "set": {"item": "ramps", "qty": null, "note": "amount not given"}},
+            {"step": "add-asparagus", "item": "scallions", "set": {"item": "ramps"}},
             {"step": "add-asparagus", "replace": ["the asparagus, half of the scallions, the thyme", "the asparagus, half of the ramps, the thyme"]},
-            {"step": "serve", "item": "scallions", "set": {"item": "ramps", "qty": null, "note": "amount not given"}},
+            {"step": "serve", "item": "scallions", "set": {"item": "ramps"}},
             {"step": "serve", "replace": ["Garnish with the rest of the scallions.", "Garnish with the rest of the ramps."]}
           ]
         },

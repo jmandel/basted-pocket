@@ -169,13 +169,15 @@
           ]
         },
         {
-          "says": "One reader used stew meat on the bone and cooked it an hour longer. The meat was fork-tender, and they pulled it off the bones and put it back in the pot. They left the stew in the refrigerator for two days and spooned the congealed fat off the top before adding the beans and parsley.",
+          "says": "One reader used stew meat on the bone and cooked it an hour longer. The meat was fork-tender, and they pulled it off the bones and put it back in the pot. They left the stew in the refrigerator for two days and spooned the congealed fat off the top before adding the beans and parsley. They do not say how they reheated it.",
           "tried": [27],
           "change": [
             {"step": "brown-lamb", "item": "lamb stew meat", "set": {"note": "bone-in"}},
             {"step": "simmer-lamb", "replace": ["until the lamb is very tender, about 2 hours. Discard the bay leaves.", "until the lamb is fork-tender, about 3 hours. Discard the bay leaves. Pull the meat off the bones and return it to the pot. Refrigerate for 2 days, then spoon off the congealed fat at the top."]},
             {"step": "simmer-lamb", "replace": ["Simmer the lamb for about 2 hours", "Simmer the lamb for about 3 hours, then chill it for 2 days"]},
-            {"step": "simmer-lamb", "minutes": {"wait": 3060}}
+            {"step": "simmer-lamb", "minutes": {"wait": 3060}},
+            {"step": "add-beans", "replace": ["Stir in the beans, and cook", "Reheat the stew. Stir in the beans, and cook"]},
+            {"step": "add-beans", "replace": ["Heat the beans in the stew and finish", "Reheat the stew, add the beans and finish"]}
           ]
         },
         {
@@ -264,7 +266,7 @@
           ]
         },
         {
-          "says": "One reader starts with dried beans. They soak them, add them an hour into the cooking, and give them another 1 hour 20 minutes in a 330°F oven. By the time the beans had the right consistency, the lamb was falling apart as it should. It was delicious both times.",
+          "says": "One reader starts with dried beans. They soak them, add them an hour into the cooking, and give them another 1 hour 20 minutes in a 330°F oven. They do not say whether the first hour was on the stove; ticking this keeps it there, as in the recipe. By the time the beans had the right consistency, the lamb was falling apart as it should. It was delicious both times.",
           "tried": [22],
           "change": [
             {"step": "simmer-lamb", "add": {"item": "dried white beans", "note": "soaked; amount not given"}},
@@ -272,7 +274,7 @@
               "step": "simmer-lamb",
               "replace": [
                 "until the lamb is very tender, about 2 hours.",
-                "for 1 hour. Stir in the soaked beans and move the pot to a 330°F oven. Cook until the beans have the right consistency and the lamb is falling apart, about 1 hour 20 minutes."
+                "for 1 hour. Before the hour is up, heat the oven to 330°F. Stir in the soaked beans and move the pot to the oven. Cook until the beans have the right consistency and the lamb is falling apart, about 1 hour 20 minutes."
               ]
             },
             {"step": "simmer-lamb", "replace": ["Simmer the lamb for about 2 hours", "Cook the lamb and beans for about 2 hours 20 minutes"]},
@@ -291,7 +293,7 @@
           "change": [{"step": "soften-vegetables", "item": "garlic", "set": {"qty": "8 cloves"}}]
         },
         {
-          "says": "One reader left out the wine and used three times the peppers, in a mix of colors. They find the recipe flexible, and usually make it with wine.",
+          "says": "One reader left out the wine and used three times the peppers, in a mix of colors. They find the recipe flexible, and had always used wine before.",
           "tried": [8],
           "change": [
             {"step": "soften-vegetables", "item": "red bell pepper", "set": {"qty": "3 large", "item": "bell peppers", "note": "a mix of colors, stemmed, seeded and chopped"}},

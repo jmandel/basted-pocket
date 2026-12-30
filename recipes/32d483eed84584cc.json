@@ -96,16 +96,18 @@
       ],
       "readers": [
         {
-          "says": "Several readers baked the meatballs instead of frying them, at different temperatures. At 425°F, one gave them 20 minutes on baking sheets lined with parchment, one about 22 minutes and then a few under the broiler, one 30 minutes on convection, and one about 30 minutes for bigger meatballs brushed with a little olive oil. At 400°F, one took only about 20 minutes, one a little over 20 with turkey, one 30 minutes with a flip halfway, and one 30 minutes with some olive oil drizzled over about halfway through, which came out very flavorful and tender. At 375°F, one gave them about 25 minutes, and they were less brown and less round than fried ones, but probably healthier. At 350°F, a tofu version took 30 minutes, turned halfway. One does not say how they baked theirs.",
-          "tried": [4, 5, 7, 9, 11, 12, 17, 19, 20, 28, 29]
+          "says": "Several readers baked the meatballs instead of frying them, at different temperatures. At 425°F, one gave them 20 minutes on baking sheets lined with parchment, one about 22 minutes and then a few under the broiler, and one about 30 minutes for bigger meatballs brushed with a little olive oil. At 400°F, one took only about 20 minutes, one a little over 20 with turkey, and one 30 minutes with some olive oil drizzled over about halfway through, which came out very flavorful and tender. At 375°F, one gave them about 25 minutes, and they were less brown and less round than fried ones, but probably healthier. At 350°F, a tofu version took 30 minutes, turned halfway. One does not say how they baked theirs. Two others give only instructions, without saying they had tried them: 425°F convection for 30 minutes, and 400°F for 30 minutes with a flip halfway.",
+          "tried": [5, 7, 9, 12, 17, 19, 20, 28, 29],
+          "said": [4, 11]
         },
         {
           "says": "Several others want to bake them. One who fried them says to bake them instead, and the rest plan to; one of these also wants to use less oil. Two of them point out that the balls are already on a baking sheet. One of those has made a similar baked meatball for years, and planned on 425°F for 20 to 25 minutes.",
           "said": [1, 2, 8, 16, 25]
         },
         {
-          "says": "Several readers baked them at 400°F, two for about 20 minutes and two for 30.",
-          "tried": [7, 11, 17, 20],
+          "says": "Three readers baked them at 400°F, two for about 20 minutes and one for 30. Another, who does not say they tried it, gives 30 minutes with a flip halfway.",
+          "tried": [7, 17, 20],
+          "said": [11],
           "change": [
             {"step": "fry-meatballs", "replace": ["Fry the meatballs", "Bake the meatballs"]},
             {"step": "fry-meatballs", "replace": ["Set a large, wide skillet over medium-high heat and add olive oil to a depth of 1/4 inch. When the oil is wavy, slip in the balls, using a spoon to help, without crowding them. Fry them gently until golden brown but not too dark, about 4 minutes per side. Adjust the heat as you go, because high heat will make them tough.", "Heat the oven to 400°F. Bake the meatballs on their baking sheet until golden brown but not too dark, 20 to 30 minutes."]},
@@ -119,8 +121,9 @@
           ]
         },
         {
-          "says": "Several readers baked them at 425°F, two for 20 to 22 minutes and two for about 30. Of the two at 30 minutes, one used convection and one had made bigger balls.",
-          "tried": [4, 9, 28, 29],
+          "says": "Three readers baked them at 425°F, two for 20 to 22 minutes, and one, who had made bigger balls, for about 30. Another, who does not say they tried it, gives 30 minutes on convection.",
+          "tried": [9, 28, 29],
+          "said": [4],
           "change": [
             {"step": "fry-meatballs", "replace": ["Fry the meatballs", "Bake the meatballs"]},
             {"step": "fry-meatballs", "replace": ["Set a large, wide skillet over medium-high heat and add olive oil to a depth of 1/4 inch. When the oil is wavy, slip in the balls, using a spoon to help, without crowding them. Fry them gently until golden brown but not too dark, about 4 minutes per side. Adjust the heat as you go, because high heat will make them tough.", "Heat the oven to 425°F. Bake the meatballs on their baking sheet until golden brown but not too dark, 20 to 30 minutes."]},
@@ -201,15 +204,18 @@
             }
           ]
         },
+        {"says": "One reader asks that nobody be told to plunge a handful of spinach into boiling water, because someone will do just that, hand and all.", "said": [13]},
         {"says": "The best thing for squeezing the water out of any cooked leafy green, one reader says, is a potato ricer.", "said": [18]},
         {"says": "One reader would chop the spinach much finer next time.", "said": [25], "change": [{"step": "blanch-spinach", "replace": ["roughly chop the spinach", "finely chop the spinach"]}]},
         {
-          "says": "One reader saved time by putting the pepper, cilantro, blanched spinach, herbs and bread in a food processor before adding them to the meat, egg and milk. It worked well.",
+          "says": "One reader saved time by putting the pepper, cilantro, blanched spinach, herbs and bread in a food processor before adding them to the meat, egg and milk. It worked well. They say only “pepper”, which is read here as the serrano chile.",
           "tried": [7],
           "change": [
             {
               "step": "mix-meatballs", "item": "fresh breadcrumbs", "set": {"item": "sandwich bread", "qty": "about 4 slices", "also": null, "note": "crustless"}
             },
+            {"step": "mix-meatballs", "item": "cilantro", "set": {"note": "leaves and tender stems"}},
+            {"step": "mix-meatballs", "item": "serrano chile", "set": {"note": "with seeds"}},
             {
               "step": "mix-meatballs",
               "replace": ["Put everything in a large bowl.", "Put the chile, cilantro, spinach and bread in a food processor and process them. Put them in a large bowl with everything else."]
@@ -304,5 +310,5 @@
       ]
     }
   ],
-  "readersSkipped": [13, 15, 21, 23, 27, 30]
+  "readersSkipped": [15, 21, 23, 27, 30]
 }

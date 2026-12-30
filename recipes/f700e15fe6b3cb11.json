@@ -12,9 +12,9 @@
       "yield": "Serves 12",
       "totalMinutes": 30,
       "equipment": [
-        {"item": "small pot", "note": "for the marinade"},
-        {"item": "pot that holds all the eggs"},
-        {"item": "ladle"},
+        {"item": "small pot", "qty": "1", "note": "for the marinade"},
+        {"item": "pot that holds all the eggs", "qty": "1"},
+        {"item": "ladle", "qty": "1"},
         {"item": "quart-size zip-top bag", "qty": "1", "grows": true}
       ],
       "before": [
@@ -119,6 +119,8 @@
           "minutes": {"wait": 1440},
           "ingredients": [{"from": "cracked eggs"}, {"from": "cooled marinade"}],
           "asides": [
+            {"kind": "know", "text": "The page says to add the marinade “along with the dry ingredients”, without saying which. The spices simmered in the marinade are the only dry ingredients left."},
+            {"kind": "know", "text": "The page gives two times for peeled eggs: here it says overnight, and where it suggests peeling them it says 12 hours."},
             {"kind": "know", "text": "The page does not say whether to refrigerate the eggs while they marinate. It keeps leftover eggs in the refrigerator, still in the marinade."}
           ],
           "makes": "tea eggs",

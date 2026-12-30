@@ -1,6 +1,7 @@
 {
   "id": "9e74a826d2053466",
   "sourceHash": "4671ea9e7e43",
+  "corrections": ["The page’s introduction promises whipped vanilla cream with the tarts, but the recipe puts no vanilla in the cream. The only vanilla is in the tart batter. The recipe is kept as it is."],
   "recipes": [
     {
       "name": "Quejadas de leite (milk tarts) with “preserved” berries",
@@ -63,8 +64,9 @@
             {"qty": "45 g", "item": "cream cheese"},
             {"qty": "3/4 teaspoon", "item": "superfine sugar"}
           ],
+          "asides": [{"kind": "know", "text": "The page’s introduction calls this whipped vanilla cream, but the recipe puts no vanilla in it."}],
           "makes": "whipped cream",
-          "source": ["6.1"]
+          "source": ["page.2", "6.1"]
         },
         {
           "id": "heat-oven",
