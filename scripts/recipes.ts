@@ -93,7 +93,8 @@ const digits = (s: string) => s
   .replace(/(\d+) and a half\b/gi, '$1 1/2')
   .replace(/\bhalf an hour\b/gi, '30 minutes')
   .replace(/\b(?:an? )?(half|third|quarter|eighth)(?:[- ]|(?: of)? an? )(?=(?:teaspoon|tablespoon|cup|pound)s?\b)/gi, (_, f) => ({ half: '1/2 ', third: '1/3 ', quarter: '1/4 ', eighth: '1/8 ' })[f.toLowerCase() as 'half'])
-  .replace(/\b(?:an?|another|1 more) (?=(?:hour|minute)\b)/gi, '1 ');
+  .replace(/\b(?:an?|another|1 more) (?=(?:hour|minute|tablespoon|teaspoon|cup)\b)/gi, '1 ')
+  .replace(/(\d) more (?=[a-z])/gi, '$1 ');
 const key = (s: string) => readNumber(s.trim().replace(/\s+/g, ' ')).toFixed(2);
 const numbers = (s: string) => new Set((digits(s).match(AMOUNT) ?? []).map(key));
 const TIMES: Record<string, string> = { min: 'minute', hr: 'hour', sec: 'second' };
@@ -117,15 +118,15 @@ function measured(s: string): Array<{ n: string; text: string }> {
 
 const strings = (o: unknown): string[] => (typeof o === 'string' ? [plainSentence(o)] : o && typeof o === 'object' ? Object.values(o).flatMap(strings) : []);
 
-/** Whether rows add up to the source lines, for foods whose amounts are all volumes, all weights or all counts. */
-function totalsAgree(lines: string[], rows: Bought[]): boolean {
+/** Whether rows add up to the source lines. Undefined when their units cannot be compared, which says nothing either way. */
+function totalsAgree(lines: string[], rows: Bought[]): boolean | undefined {
   const add = (all: Array<string | undefined>) => {
     let total = 0;
     let measure: string | undefined;
     for (const text of all) {
       for (const a of (text && readAll(text)) || [undefined]) {
         for (const p of a?.parts ?? [undefined]) {
-          const kind = !p ? undefined : p.unit?.ml ? 'volume' : p.unit?.g ? 'weight' : `${p.size ?? ''} ${p.unit?.one ?? ''}`;
+          const kind = !p ? undefined : p.unit?.ml ? 'volume' : p.unit?.g ? 'weight' : `${p.size ?? ''} ${p.unit?.one === 'clove' ? '' : p.unit?.one ?? ''}`; // "9 garlic cloves" and "6 cloves" both count cloves
           if (!p || !kind || (measure && measure !== kind)) return undefined;
           measure = kind;
           total += ((p.low + p.high) / 2) * (p.unit?.ml ?? p.unit?.g ?? 1);
@@ -137,7 +138,8 @@ function totalsAgree(lines: string[], rows: Bought[]): boolean {
   const want = add(lines.map(l => leadingAmount(l)));
   const got = add(rows.filter(r => r.qty).map(r => r.qty));
   // A tablespoon is not exactly 15 ml, so a split may be a little off.
-  return !want || !got || want.measure !== got.measure || Math.abs(got.total - want.total) / want.total < 0.08;
+  if (!want || !got || want.measure !== got.measure) return undefined;
+  return Math.abs(got.total - want.total) / want.total < 0.08;
 }
 
 /** The amount a source line starts with, as far as it can be read: "1 1/2 cups" of "1½ cups/200 grams flour". */
@@ -155,10 +157,12 @@ const FIELDS = {
   misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional'], choice: ['or', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note'],
 };
 
-interface Result { errors: string[]; unknownFoods: string[] }
+/** `look` holds questions for the rereader. They do not fail a file. */
+interface Result { errors: string[]; unknownFoods: string[]; look: string[] }
 
 function check(overlay: Overlay, id: string): Result {
   const errors: string[] = [];
+  const look: string[] = [];
   const unknown = new Set<string>();
   const fields = (o: object, kind: keyof typeof FIELDS, where: string) => {
     for (const k of Object.keys(o)) if (!FIELDS[kind].includes(k)) errors.push(`${where} has an unknown field "${k}"`);
@@ -183,7 +187,7 @@ function check(overlay: Overlay, id: string): Result {
   };
   if (overlay.id !== id) errors.push(`id is "${overlay.id}" but the file is ${id}.json`);
   if (!links.some(l => l.id === id)) errors.push('no link in links.md has this id');
-  if (!overlay.recipes) return { errors, unknownFoods: [] };
+  if (!overlay.recipes) return { errors, unknownFoods: [], look };
   const scraped = findRecipes(loadScraped(id));
   const live = loadLive(id);
   if (overlay.sourceHash !== hashRecipes(scraped)) errors.push(`sourceHash should be ${hashRecipes(scraped)}; the saved page changed or the hash is missing`);
@@ -287,7 +291,11 @@ function check(overlay: Overlay, id: string): Result {
       const inLines = numbers(lines.join(' '));
       for (const b of mine) for (const n of numbers([b.also ?? []].flat().join(' '))) if (!inLines.has(n) && mine.length <= lines.length) errors.push(`${[b.also].flat().join(', ')} of ${b.item} is not in: ${lines.map(l => `"${l}"`).join(', ')}`);
       const inChoice = rows.some(r => r.choice && mine.includes(r.b));
-      if (!inChoice && !totalsAgree(lines, mine)) errors.push(`the amounts of ${mine[0]!.item} do not add up to: ${lines.map(l => `"${l}"`).join(', ')}`);
+      const agree = totalsAgree(lines, mine);
+      const here = new Set(strings([mine, totals.filter(t => (findFood(t.item) ?? t.item) === food)]).flatMap(measured).map(m => m.n));
+      const gone = agree === undefined && lines.length > 1 ? lines.flatMap(l => measured(leadingAmount(l) ?? '')).filter(m => !here.has(m.n)) : [];
+      if (gone.length) errors.push(`${gone.map(m => m.text).join(' and ')} of ${mine[0]!.item} is missing or changed`);
+      if (!inChoice && agree === false) errors.push(`the amounts of ${mine[0]!.item} do not add up to: ${lines.map(l => `"${l}"`).join(', ')}`);
       const optional = (i: Bought | { optional?: boolean }) => !!i.optional;
       if (lines.length === 1 && /\boptional\b/i.test(lines[0]!) !== rows.filter(r => mine.includes(r.b)).some(r => optional(r.b) || r.choice?.optional)) errors.push(`"optional" does not match the source: "${lines[0]}"`);
     }
@@ -328,23 +336,42 @@ function check(overlay: Overlay, id: string): Result {
   const all = overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap((i): Array<Bought | Made> => (isMade(i) ? [i] : eachBought(i)));
   const totals = overlay.recipes.flatMap(shoppingList).flatMap(eachBought);
   const units = (o: unknown) => new Set(strings(o).flatMap(measured).map(m => m.n));
-  const written = units([overlay, totals]);
   // Fan and gas settings can be left out of our wording; the original keeps them. So can a second amount after a slash.
   const stepText = (t: string) => t.replace(/\d+ ?[°º]?C fan\b/gi, '').replace(/\bgas(?: mark)? \d/gi, '').replace(/([a-z])\/\d[\d\s/.½¼¾⅓⅔]*(?:grams?|g|ml|milliliters?|ounces?)\b/gi, '$1');
-  const splitFoods = new Set(all.flatMap(i => measured('qty' in i && i.qty ? i.qty : '')).map(m => m.n));
-  for (const { n, text } of scraped.flatMap(r => r.steps).flatMap(s => measured(stepText(s.instruction)))) {
-    if (!written.has(n) && !splitFoods.has(n)) errors.push(`"${text}" from the source's steps is missing`);
-  }
   const known = units([scraped, live?.recipes, live?.text, overlay.corrections, readableText(loadScraped(id)?.main_html_content ?? '')]);
   const foodOf = (i: (typeof all)[number]) => ('item' in i ? findFood(i.item) ?? i.item : i.from);
   for (const i of all) {
     if (all.filter(x => foodOf(x) === foodOf(i)).length > 1) continue;
     for (const { n, text } of [i.qty ?? [], i.also ?? []].flat().flatMap(measured)) if (!known.has(n)) errors.push(`${text} of ${'item' in i ? i.item : i.from} is not in the source`);
   }
-  for (const { n, text } of overlay.recipes.flatMap(r => r.steps).flatMap(s => measured(plainSentence(`${s.title}. ${s.instruction}`)))) {
-    if (!known.has(n)) errors.push(`"${text}" is not in the source`);
+  // Each step is compared with the very sentences it cites, so a number cannot move to another step.
+  const parts = overlay.recipes.flatMap(r => [...r.steps, ...(r.notes ?? [])]).filter(x => typeof x === 'object');
+  const anywhere = units([...original.values()]);
+  for (const x of parts) {
+    const where = 'text' in x ? 'a note' : `"${x.title}"`;
+    const cited = (x.source ?? []).map(n => original.get(n) ?? '');
+    const said = units(cited);
+    const words = 'text' in x ? x.text : `${x.title}. ${x.instruction}`;
+    for (const { n, text } of measured(plainSentence(words))) {
+      // A number from elsewhere on the page, such as an equipment list, has no sentence to cite.
+      if (!said.has(n) && (anywhere.has(n) || !known.has(n))) errors.push(`${where} says ${text}, which its source sentences do not`);
+    }
+    const counts = numbers(cited.join(' '));
+    for (const p of sentence(words)) for (const n of p.amount ? numbers(p.amount.text) : []) if (!counts.has(n)) look.push(`${where} has {${p.amount!.text}}, a number its source sentences do not have`);
+    for (const p of sentence(words)) {
+      const bare = p.text?.match(/\b(?:\d+|two|three|four|five|six|eight|ten|twelve) (?!(?:minutes?|hours?|seconds?|days?|weeks?|inch|cm|mm|to|or|more|percent|sides?|times|bowls?|and|long|inches|°F)\b)[a-z]+/i);
+      if (bare) look.push(`${where}: should "${bare[0]}" scale? If so, mark it {…}`);
+    }
   }
-  return { errors: [...new Set(errors)], unknownFoods: [...unknown] };
+  for (const [n, sentenceText] of original) {
+    if (n.startsWith('intro.') || !carried.has(n)) continue;
+    const by = units(parts.filter(x => x.source?.includes(n)).map(({ source, ...x }) => x));
+    for (const m of measured(stepText(sentenceText))) if (!by.has(m.n)) errors.push(`sentence ${n} says ${m.text}, but the step that cites it does not`);
+  }
+  for (const { b } of overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => ({ b }))))) {
+    if (!ownNames(b.item).some(n => everything.includes(n))) look.push(`is "${b.item}" what the source means? It never uses that name`);
+  }
+  return { errors: [...new Set(errors)], unknownFoods: [...unknown], look: [...new Set(look)] };
 }
 
 /** Weights per cup in lines that give both, such as "1 cup/126 grams all-purpose flour", by the food's plain name. */
@@ -373,12 +400,16 @@ if (command === 'source' && args[0]) {
   const ids = args.length ? args : readdirSync('recipes').filter(f => f.endsWith('.json')).map(f => f.replace('.json', ''));
   let failed = 0;
   const unknown = new Map<string, string[]>();
+  // Questions are only worth printing when someone is working on particular files.
+  const looks: string[] = [];
   for (const id of ids) {
     const overlay = loadOverlay(id);
-    const { errors, unknownFoods } = overlay ? check(overlay, id) : { errors: [`recipes/${id}.json does not exist`], unknownFoods: [] };
+    const { errors, unknownFoods, look } = overlay ? check(overlay, id) : { errors: [`recipes/${id}.json does not exist`], unknownFoods: [], look: [] };
+    if (args.length) looks.push(...look.map(l => `${id} ${l}`));
     for (const food of unknownFoods) unknown.set(food, [...(unknown.get(food) ?? []), id]);
     if (errors.length) { failed++; console.log(`${id} ${overlay?.title ?? overlay?.recipes?.[0]?.name ?? ''}\n  ${errors.join('\n  ')}`); }
   }
+  if (looks.length) console.log(`To look at while rereading (not failures):\n  ${looks.join('\n  ')}`);
   if (catalogErrors.length) console.log(`config/foods.json\n  ${catalogErrors.join('\n  ')}`);
   if (unknown.size) console.log(`Foods to add to config/foods.json:\n  ${[...unknown].map(([food, at]) => `${food} (${at.join(', ')})`).join('\n  ')}`);
   console.log(`${ids.length - failed} of ${ids.length} recipe files pass`);

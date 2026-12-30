@@ -51,7 +51,7 @@ bun run generate                     # build the site; recipe pages are in dist/
 - **`minutes`** holds only times the source states, using the low end of a range. `wait` means you can walk away.
 - **`part`** names a component with its own ingredients, such as a sauce, or the putting together at the end: "To serve". It is never a time of day. Every step after the first `part` needs one, or it falls under the heading above it.
 - **`makes`** names what a later step will use, and can be a list: `["cooked chicken", "chicken stock"]`. `from` uses those names.
-- **`source`** lists the source sentences a step carries, by the numbers `recipes source` prints under `sentences`: `"3.2"` is the second sentence of step 3. Every sentence belongs to a step or a note, and one that covers two jobs can belong to both. Sentences of the page's introduction are numbered `"intro.2"`; use them where they hold advice. The page shows these words when a reader switches to the original, so list them in reading order.
+- **`source`** lists the source sentences a step carries, by the numbers `recipes source` prints under `sentences`: `"3.2"` is the second sentence of step 3. Every sentence belongs to a step or a note, and one that covers two jobs can belong to both. Sentences of the page's introduction are numbered `"intro.2"`; use them where they hold advice. The page shows these words when a reader switches to the original, so list them in reading order. `check` compares every amount, time and temperature in the step with the sentences it cites. On a page read live, ingredient lines are numbered too: cite them in the step that uses them.
 - **`notes`** holds what helps but is not a step: storage, make-ahead, what something is and where to buy it, another way to do it, what to serve with it, and answers the author gave in the comments.
 - **`basis`** is the site and date, when the content came from the live page, which `source --live` has to keep: `"maangchi.com, read on 2026-12-30"`. If the live page has changed, use it and say so in `corrections`.
 - **`description`** is only for a page whose own description is missing or broken.
@@ -127,10 +127,10 @@ Record it whenever you had to bend something: an amount left in a sentence, a no
 
 - **`kind`** is for varieties that could often stand in for each other: kosher salt is a kind of salt, basmati a kind of rice.
 - **`of`** is for the same food in another state, with **`form`** ("dried", "canned", "frozen", "ground") or **`part`** ("zest", "juice", "yolk"): dried thyme is `of` thyme, `form` dried. These cannot stand in for each other, and weigh and cost differently.
-- The plain food says what its plain name means: thyme has `form` "fresh". When the plain name could mean several things, it has **`choose`** instead, listing them: chickpeas are dried or canned, coriander is a leaf or a seed. Searching still finds it, but a recipe has to use one of the choices.
+- **`choose`** lists what a plain name could mean, whenever a food comes in several forms: thyme is fresh or dried, chickpeas are dried or canned, coriander is a leaf or a seed. There are no defaults, however common one form is. Searching finds the plain name, but a recipe has to use one of the choices.
 - **`aka`** holds other names, never one that means two things. **`aisle`**, **`contains`** (allergens) and **`staple`** serve shopping.
 
-In a recipe, decide which form the source means from its words and how it is used: "coriander, leaves picked" is cilantro, and "1 tablespoon coriander" among the spices is ground. If nothing settles it, keep the plain name and record a misfit that quotes it. Never pick one quietly.
+In a recipe, work out which form the source means from that recipe: its words (sprigs, leaves, ground), the amount, when it goes in, and what it is listed with. "4 thyme sprigs" are fresh; "1/2 teaspoon thyme" among the ground spices is dried. "Coriander, leaves picked" is cilantro; "1 tablespoon coriander" among the spices is ground. If nothing settles it, keep the plain name and record a misfit that quotes it. Never pick one quietly.
 
 Two reference tables in the same file turn amounts into weights:
 
@@ -142,7 +142,7 @@ A weight the recipe itself gives always wins over the tables. Every food needs i
 
 ## What `check` can and cannot see
 
-It makes sure every source sentence belongs to a step, ties each source ingredient to its own food and amount, and compares every measured amount, temperature and time in both directions, so it catches most things lost, changed or made up. It lists foods the catalog lacks without failing the file. It cannot see an ingredient in the wrong step, a wrong heat level, a "do not" that became a "do", a sentence that is listed but whose warning did not make it into our words, or a step that is hard to follow. If it is wrong about a file, leave the file true to its source and report it. Never bend a recipe to pass.
+It makes sure every source sentence belongs to a step, ties each source ingredient to its own food and amount, and compares every measured amount, temperature and time in both directions, so it catches most things lost, changed or made up. It lists foods the catalog lacks without failing the file. It cannot see an ingredient in the wrong step, a wrong heat level, a "do not" that became a "do", a sentence that is listed but whose warning did not make it into our words, a dropped option, a missing `fixed`, a wrong `minutes`, or a step that is hard to follow. When given ids it also prints questions for whoever rereads the file, such as a count that may need to scale. If it is wrong about a file, leave the file true to its source and report it. Never bend a recipe to pass.
 
 ## Writing many
 

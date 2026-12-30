@@ -8,11 +8,11 @@ export interface Food {
   kind?: string;
   /** Key of the food this is a form or a part of, which could not: dried thyme, lemon zest. */
   of?: string;
-  /** dried, canned, frozen, ground, and so on. On the plain food it says what the plain name means: thyme is fresh. */
+  /** fresh, dried, canned, frozen, ground, and so on. */
   form?: string;
   /** zest, juice, yolk, and so on. */
   part?: string;
-  /** The plain name does not say what to buy, so a recipe has to use one of these: "chickpeas" are dried or canned. */
+  /** The plain name does not say what to buy, so each recipe has to use one of these: thyme is fresh or dried. There are no defaults. */
   choose?: string[];
   aisle: string;
   aka?: string[];
@@ -38,7 +38,8 @@ for (const [key, food] of Object.entries(FOODS)) {
   for (const other of [food.kind, food.of, ...(food.choose ?? [])]) if (other && !FOODS[other]) catalogErrors.push(`"${key}" refers to "${other}", which is not in the catalog`);
   if (food.kind && food.of) catalogErrors.push(`"${key}" is both a kind of ${food.kind} and a form or part of ${food.of}; keep one`);
   if (food.of && !food.form === !food.part) catalogErrors.push(`"${key}" is of "${food.of}", so it needs either a form or a part`);
-  if (food.of && food.form && !FOODS[food.of]?.form && !FOODS[food.of]?.choose) catalogErrors.push(`"${food.of}" comes in other forms, so it needs a form of its own, or choose`);
+  if (food.of && food.form && !FOODS[food.of]?.choose?.includes(key)) catalogErrors.push(`"${key}" is a form of "${food.of}", so "${food.of}" has to list it in choose`);
+  if (food.choose && food.choose.length < 2) catalogErrors.push(`"${key}" has only one form to choose from`);
   for (const name of new Set(names(food))) {
     if (byName.has(name)) catalogErrors.push(`"${name}" names both "${byName.get(name)}" and "${key}"`);
     byName.set(name, key);
