@@ -1,0 +1,323 @@
+{
+  "id": "05245aad6e874882",
+  "sourceHash": "b0de1151c445",
+  "corrections": [
+    "The recipe points to a tip about the Thai tea powder and a tip about toasting the coconut, and neither was saved. The original page has them."
+  ],
+  "misfits": [
+    {
+      "source": "5 large egg whites … 6 large egg yolks",
+      "problem": "The cook buys 6 eggs, but the source never says so, and \"buy\" is only for a number the source gives.",
+      "did": "Listed the whites and yolks as two rows, with no \"buy\"."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Thai Tea Tres Leches Cake",
+      "yield": "Serves 12",
+      "totalMinutes": 315,
+      "equipment": [
+        {"item": "9-by-13-inch cake pan", "qty": "1", "grows": true},
+        {"item": "stand mixer", "qty": "1", "note": "with the whisk attachment"},
+        {"item": "fine-mesh sieve or tea strainer", "qty": "1"},
+        {"item": "pastry bag", "note": "only if you want to pipe the whipped cream"}
+      ],
+      "buy": [{"qty": "3", "item": "limes", "note": "for zesting", "gives": ["lime zest"]}],
+      "before": [
+        {
+          "title": "Plan ahead",
+          "text": "The cake has to soak in the refrigerator for at least 3 hours, and the longer it soaks, the better it is. Sam Yoo, the chef and owner of Golden Diner, lets it rest for as long as two nights.",
+          "source": ["8.3", "intro.3", "intro.4", "intro.5"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "part": "Cake",
+          "title": "Heat the oven and prepare the pan",
+          "instruction": "Heat the oven to 375°F. Butter a 9-by-13-inch cake pan and dust it with flour.",
+          "ingredients": [
+            {"item": "butter", "note": "for greasing the pan"},
+            {"item": "all-purpose flour", "note": "more, for dusting the pan"}
+          ],
+          "makes": "prepared pan",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "whip-whites",
+          "part": "Cake",
+          "title": "Whip the egg whites",
+          "instruction": "Put the egg whites and cream of tartar in the bowl of a stand mixer fitted with the whisk attachment. Whip on medium-high until soft peaks form, about 1 minute. Gradually add the sugar, whipping as you go, until the whites are fluffy with firm peaks, about 5 minutes.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"qty": "5 large", "item": "egg whites"},
+            {"qty": "1/2 teaspoon", "item": "cream of tartar"},
+            {"qty": "1 1/2 cups plus 2 tablespoons", "also": "320 g", "item": "granulated sugar"}
+          ],
+          "makes": "whipped egg whites",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "mix-batter",
+          "part": "Cake",
+          "title": "Mix the batter",
+          "instruction": "In a small bowl, whisk together the flour and baking powder. In a medium bowl, whisk together the egg yolks, milk and vanilla until well combined. With the mixer running on medium speed, gradually add the egg yolk mixture to the whipped whites until well combined, stopping to scrape the bowl as necessary. Then gradually add the flour mixture until well combined, scraping the bowl as necessary.",
+          "ingredients": [
+            {"qty": "2 1/4 cups", "also": "286 g", "item": "all-purpose flour"},
+            {"qty": "1 tablespoon plus 1 teaspoon", "item": "baking powder"},
+            {"qty": "6 large", "item": "egg yolks"},
+            {"qty": "1/2 cup", "also": "110 ml", "item": "whole milk"},
+            {"qty": "1 1/2 teaspoons", "item": "vanilla extract"},
+            {"from": "whipped egg whites"}
+          ],
+          "makes": "batter",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "bake-cake",
+          "part": "Cake",
+          "title": "Bake the cake",
+          "instruction": "Scrape the batter into the prepared pan and spread it evenly. Bake for 18 minutes, then rotate the pan. Continue baking until the top is golden brown, another 8 to 10 minutes. A toothpick inserted into the center should come out clean.",
+          "minutes": {"wait": 26},
+          "ingredients": [{"from": "batter"}, {"from": "prepared pan"}],
+          "makes": "baked cake",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "cool-cake",
+          "part": "Cake",
+          "title": "Cool the cake for 30 minutes, then chill it",
+          "instruction": "Take the cake out of the oven and let it cool in the pan until it is slightly warmer than room temperature, about 30 minutes. Refrigerate it, still in the pan and uncovered, while you make the tres leches.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "baked cake"}],
+          "makes": "chilled cake",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "make-tres-leches",
+          "part": "Tres leches",
+          "title": "Steep the tea in the milk",
+          "instruction": "Once the cake is in the refrigerator, combine the whole milk, evaporated milk and condensed milk in a small saucepan. Warm them over medium heat, stirring occasionally, until just shy of simmering, steaming but not bubbling, 10 to 15 minutes. Whisk in the tea powder. Take the saucepan off the heat and let the tea steep for 10 minutes. It will turn orange. Strain the mixture through a fine-mesh sieve or tea strainer into a liquid measuring cup or medium bowl.",
+          "minutes": {"active": 10, "wait": 10},
+          "ingredients": [
+            {"qty": "3 cups", "also": "720 ml", "item": "whole milk"},
+            {"qty": "2 cups", "also": "480 ml", "item": "evaporated milk"},
+            {"qty": "1 3/4 cups", "also": "420 ml", "item": "sweetened condensed milk"},
+            {"qty": "heaping 1/2 cup", "also": "42 g", "item": "Thai tea powder"}
+          ],
+          "makes": "warm tres leches mixture",
+          "source": ["6.1", "6.2", "6.3", "6.4", "6.5", "6.6"]
+        },
+        {
+          "id": "poke-cake",
+          "part": "Tres leches",
+          "title": "Poke holes in the cake and cut it",
+          "instruction": "Take the cake out of the refrigerator. Using a fork, poke holes all across the surface, as close together as possible. The more holes, the better. With the cake still in the pan, cut it into {12} even pieces now, because it will be harder to cut once the tres leches mixture has soaked through.",
+          "ingredients": [{"from": "chilled cake"}],
+          "makes": "poked and cut cake",
+          "source": ["7.1", "7.2", "7.3", "7.4"]
+        },
+        {
+          "id": "soak-cake",
+          "part": "Tres leches",
+          "title": "Soak the cake overnight, or for at least 3 hours",
+          "instruction": "While the tres leches mixture is still warm, pour it carefully, slowly and evenly over the cake, pausing as necessary to let the cake absorb it. The cake should be fully soaked through the center, with no white crumb visible. Cover the cake with plastic wrap and refrigerate it overnight, or for at least 3 hours.",
+          "minutes": {"wait": 180, "atLeast": true},
+          "ingredients": [{"from": "poked and cut cake"}, {"from": "warm tres leches mixture"}],
+          "asides": [
+            {"kind": "know", "text": "When Mr. Yoo rests the cake for two nights, he flips it in between, so that the liquid pooled at the bottom has another chance to run through."}
+          ],
+          "makes": "soaked cake",
+          "source": ["8.1", "8.2", "8.3", "intro.3", "intro.4", "intro.5"]
+        },
+        {
+          "id": "whip-cream",
+          "part": "To serve",
+          "title": "Whip the cream just before serving",
+          "instruction": "Just before serving, combine the heavy cream, sour cream, sugar and vanilla in the bowl of a stand mixer. Whip on high speed until the cream doubles in volume and forms stiff peaks, about 1 minute.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "2 cups", "also": "480 ml", "item": "heavy cream"},
+            {"qty": "1/2 cup", "also": "117 g", "item": "sour cream"},
+            {"qty": "3 tablespoons", "item": "granulated sugar"},
+            {"qty": "1 teaspoon", "item": "vanilla extract"}
+          ],
+          "makes": "whipped cream",
+          "source": ["9.1", "9.2"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Top the slices and serve cold",
+          "instruction": "Keep the cake in the refrigerator until the last moment, so that it is as cold as possible. When you are ready to serve, take it out and transfer each slice to a separate plate. Spread the whipped cream on top of each slice with a spatula, or pipe it from a pastry bag. Scatter with the toasted coconut flakes until the whipped cream is covered completely. Finely grate lime zest directly over each slice. Serve cold: the cake should melt in your mouth, with a texture close to ice cream.",
+          "ingredients": [
+            {"from": "soaked cake"},
+            {"from": "whipped cream"},
+            {"qty": "2 cups", "also": "100 g", "item": "unsweetened coconut flakes", "note": "toasted until near gold"},
+            {"item": "lime zest", "note": "finely grated over the slices"}
+          ],
+          "source": ["10.1", "10.2", "10.4", "10.5", "10.6", "10.7", "intro.6", "intro.7"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is a take on tres leches, a Latin American cake soaked in whole, condensed and evaporated milk, and the marquee dessert at Golden Diner, in Manhattan’s Chinatown. Served very cold, it melts in the mouth, almost like ice cream. The faint bitterness of the tea checks the sweetness of the cake, so that it is just enough, and the lime zest lends a bright sting.",
+          "source": ["intro.1", "intro.6", "intro.7", "intro.8"]
+        },
+        {
+          "title": "Thai tea powder",
+          "text": "Thai tea powder is a blend of black tea and vanilla that gives the milk its tiger-orange color.",
+          "source": ["intro.2"]
+        },
+        {"title": "Storing", "text": "Leftovers can be refrigerated for up to 3 days.", "source": ["10.3"]}
+      ],
+      "readers": [
+        {
+          "says": "Readers disagree about how long the cake has to soak. After 6 hours, one had some white spots, most likely where the fork had missed, and would soak it overnight next time. After 8 hours, the milk had made it only halfway down for another, who will wait two full days next time. After one night, one wanted a stronger tea taste. After 24 hours, one says to wait at least that long, but for another only about half of the milk had been absorbed. Those who waited two or three days liked the result, and one says it needs at least three.",
+          "tried": [2, 3, 6, 7, 10, 14, 15, 23, 24]
+        },
+        {
+          "says": "Two readers soaked the cake for 2 days, and it was a hit at one’s dinner party and delicious for the other. A third, whose cake was soaked only halfway down after 8 hours, will wait two full days next time.",
+          "tried": [23, 24],
+          "said": [10],
+          "change": [
+            {"step": "soak-cake", "replace": ["Soak the cake overnight, or for at least 3 hours", "Soak the cake for 2 days"]},
+            {"step": "soak-cake", "replace": ["refrigerate it overnight, or for at least 3 hours.", "refrigerate it for 2 days."]},
+            {"step": "soak-cake", "minutes": {"wait": 2880}}
+          ]
+        },
+        {
+          "says": "Two readers soaked the cake for 3 days. One found it mind-bogglingly good, and lighter than expected. For the other, the tea flavor was too strong and a bit sour after two days, but mellowed on the third.",
+          "tried": [3, 7],
+          "change": [
+            {"step": "soak-cake", "replace": ["Soak the cake overnight, or for at least 3 hours", "Soak the cake for 3 days"]},
+            {"step": "soak-cake", "replace": ["refrigerate it overnight, or for at least 3 hours.", "refrigerate it for 3 days."]},
+            {"step": "soak-cake", "minutes": {"wait": 4320}}
+          ]
+        },
+        {
+          "says": "One reader made the cake two days ahead and flipped the slices over on the second day.",
+          "tried": [23],
+          "change": [
+            {"step": "soak-cake", "replace": ["Soak the cake overnight, or for at least 3 hours", "Soak the cake for 2 days"]},
+            {"step": "soak-cake", "replace": ["refrigerate it overnight, or for at least 3 hours.", "refrigerate it for 2 days, flipping the slices over on the second day."]},
+            {"step": "soak-cake", "minutes": {"wait": 2880}}
+          ]
+        },
+        {"says": "If you are impatient, one reader says, make the cake late at night so that it soaks while you sleep.", "said": [9]},
+        {
+          "says": "One reader baked the cake about 10 minutes longer, and it was still a little underdone in the middle. Next time they would wait until there is no jiggle at all, even if the cake gets a little brown.",
+          "tried": [1],
+          "change": [
+            {"step": "bake-cake", "replace": ["Continue baking until the top is golden brown, another 8 to 10 minutes.", "Continue baking until there is no jiggle in the middle, even if the cake gets a little brown, at least another 18 to 20 minutes."]},
+            {"step": "bake-cake", "minutes": {"wait": 36, "atLeast": true}}
+          ]
+        },
+        {
+          "says": "Readers disagree about the sponge. One found it too dense, and only about half of the milk mixture was absorbed after 24 hours, though they poked all kinds of holes. Another thought it could be lighter. A third calls it a perfectly airy chiffon, and a fourth says it came out beautifully.",
+          "tried": [7, 14],
+          "against": [3, 11]
+        },
+        {
+          "says": "One reader who thought the sponge could be lighter is considering cake flour in place of the all-purpose flour.",
+          "said": [7],
+          "change": [
+            {"step": "mix-batter", "item": "all-purpose flour", "set": {"item": "cake flour"}}
+          ]
+        },
+        {
+          "says": "One reader would cut the whole milk in the tres leches to 2 cups next time.",
+          "said": [6],
+          "change": [{"step": "make-tres-leches", "item": "whole milk", "set": {"qty": "2 cups", "also": null}}]
+        },
+        {
+          "says": "One reader could find evaporated milk only in 12-ounce cans, so used 1 1/2 cups of it and 3 1/2 cups of whole milk, and had no trouble. It may seem like a lot of liquid at first, they say, but this cake can take it.",
+          "tried": [11],
+          "change": [
+            {"step": "make-tres-leches", "item": "whole milk", "set": {"qty": "3 1/2 cups", "also": null}},
+            {"step": "make-tres-leches", "item": "evaporated milk", "set": {"qty": "1 1/2 cups", "also": null}}
+          ]
+        },
+        {"says": "One reader had too much evaporated milk left over, and wishes the recipe used a full can.", "tried": [26]},
+        {
+          "says": "One reader could not find Thai tea leaves, so used sweetened instant powder, and took out half a cup of condensed milk because the powder is sweet. It worked great. They kept adding packets until it tasted like tea, and think it came to about 3/4 cup.",
+          "tried": [1],
+          "change": [
+            {"step": "make-tres-leches", "item": "Thai tea powder", "set": {"qty": "about 3/4 cup", "also": null, "note": "sweetened instant powder, added until the milk tastes like tea"}},
+            {"step": "make-tres-leches", "item": "sweetened condensed milk", "set": {"qty": "1 1/4 cups", "also": null}}
+          ]
+        },
+        {"says": "Two readers used a Thai tea powder that contains sugar. One found the cake absolutely spectacular. The other used the ChaTraMue brand, which has a little sugar, and had also cut the added sugar by a third, so it didn’t much matter.", "tried": [2, 20]},
+        {
+          "says": "One reader says to use tea leaves, not tea powder. They have the same effect and are easier to strain.",
+          "said": [14],
+          "change": [
+            {"step": "make-tres-leches", "item": "Thai tea powder", "set": {"item": "Thai tea", "note": "leaves, not powder"}},
+            {"step": "make-tres-leches", "replace": ["Whisk in the tea powder.", "Whisk in the tea leaves."]}
+          ]
+        },
+        {
+          "says": "One reader used 12 tea bags in place of the powder: half in the milk mixture, and half in 12 ounces of boiling water, which they added to the mixture after steeping. They say the flavor is the right strength.",
+          "tried": [27],
+          "change": [
+            {"step": "make-tres-leches", "item": "Thai tea powder", "remove": true},
+            {"step": "make-tres-leches", "add": {"qty": "12", "item": "Thai tea", "note": "tea bags"}},
+            {"step": "make-tres-leches", "add": {"qty": "12 ounces", "item": "water", "note": "boiling"}},
+            {"step": "make-tres-leches", "replace": ["Whisk in the tea powder. Take the saucepan off the heat and let the tea steep for 10 minutes. It will turn orange.", "Add half of the tea bags. Take the saucepan off the heat and let the tea steep for 10 minutes. It will turn orange. Steep the other half of the tea bags in the boiling water."]},
+            {"step": "make-tres-leches", "replace": ["Strain the mixture through a fine-mesh sieve or tea strainer into a liquid measuring cup or medium bowl.", "Take out all of the tea bags and add the tea made with water to the milk mixture. Strain the mixture through a fine-mesh sieve or tea strainer into a liquid measuring cup or medium bowl."]}
+          ]
+        },
+        {"says": "One reader used liquid Thai tea from Whole Foods, and reduced the condensed milk to make up for the extra liquid. It worked like a charm.", "tried": [24]},
+        {"says": "One reader found the cake amazing with 1/2 cup of tea powder, but recommends 0.6 cup.", "tried": [9], "change": [{"step": "make-tres-leches", "item": "Thai tea powder", "set": {"qty": "0.6 cup", "also": null}}]},
+        {"says": "Two readers were disappointed. One, who soaked the cake for one night, wanted the Thai tea to come through more strongly, and thinks two nights may be important. The other, who made it exactly as written, found it tasteless and not particularly sweet. For one the toasted coconut was the most interesting thing about the cake, and for the other it was the coconut and the lime zest.", "tried": [12, 15]},
+        {"says": "One reader bought Thai tea powder at a local Asian grocery. It was orange, and stained a plate.", "tried": [12]},
+        {"says": "One reader points out that Wangderm Thai tea contains artificial color, and asks for one without it. No answer was saved.", "said": [21]},
+        {"says": "One reader who is very sensitive to caffeine read labels and recipes for Thai tea powder. It seems to be Assam tea and sugar with star anise, cardamom, cinnamon or clove, and sometimes vanilla or pandan. They plan to try it with a decaf Assam from Harney & Sons.", "said": [22]},
+        {
+          "says": "One reader misread the name as chai, liked the idea, and steeped 3 tea bags in the evaporated milk overnight in place of the Thai tea. They found it absolutely amazing.",
+          "tried": [5]
+        },
+        {"says": "Before buying the Thai tea powder, one reader plans to try steeping black tea in the heated milk, and will risk an unwelcome color. They find most tres leches cakes far too sweet, and like the idea of tea to cut that.", "said": [17]},
+        {"says": "Several readers say the lime zest and toasted coconut are essential. They add freshness and a slight crunch, and one says not to skip the lime because the cake is very sweet.", "tried": [1, 3, 23]},
+        {
+          "says": "One reader added the lime zest to the whipped cream, which gave it a nice flavor.",
+          "tried": [8],
+          "change": [
+            {"step": "serve", "item": "lime zest", "remove": true},
+            {"step": "serve", "replace": [" Finely grate lime zest directly over each slice.", ""]},
+            {"step": "whip-cream", "add": {"item": "lime zest", "note": "finely grated"}},
+            {"step": "whip-cream", "replace": ["sugar and vanilla in the bowl", "sugar, vanilla and lime zest in the bowl"]}
+          ]
+        },
+        {
+          "says": "One reader wants more lime in the cake or the milk mixture, and will try some zest in the cake next time.",
+          "said": [1],
+          "change": [
+            {"step": "mix-batter", "add": {"item": "lime zest", "note": "finely grated, amount not given"}},
+            {"step": "mix-batter", "replace": ["egg yolks, milk and vanilla until", "egg yolks, milk, vanilla and lime zest until"]}
+          ]
+        },
+        {"says": "One reader cuts the added sugar in baking recipes by a third, and did so here. The cake blew their husband’s socks off.", "tried": [20]},
+        {
+          "says": "The same reader also punched up the flour mixture with a pinch each of cinnamon, cardamom and mace, 1/2 teaspoon of vanilla bean and 1/2 teaspoon of salt.",
+          "tried": [20],
+          "change": [
+            {"step": "mix-batter", "add": {"qty": "1 pinch", "item": "ground cinnamon"}},
+            {"step": "mix-batter", "add": {"qty": "1 pinch", "item": "ground cardamom"}},
+            {"step": "mix-batter", "add": {"qty": "1 pinch", "item": "ground mace"}},
+            {"step": "mix-batter", "add": {"qty": "1/2 teaspoon", "item": "vanilla bean"}},
+            {"step": "mix-batter", "add": {"qty": "1/2 teaspoon", "item": "salt"}},
+            {"step": "mix-batter", "replace": ["whisk together the flour and baking powder.", "whisk together the flour, baking powder, cinnamon, cardamom, mace, vanilla bean and salt."]}
+          ]
+        },
+        {"says": "Several readers love the whipped cream. One is now obsessed with it, and another found it luscious, with a tang from the sour cream.", "tried": [3, 10]},
+        {"says": "The cake is a fair amount of work, two readers say, but worth it.", "tried": [2, 20]},
+        {"says": "One reader served it after the Momofuku bo ssam at a dinner party.", "tried": [23]},
+        {"says": "One reader asked about using a supermarket cake or a box mix. Another has made tres leches with a Pepperidge Farm pound cake, and says it’s amazing.", "said": [19, 28]},
+        {"says": "One reader who dislikes the texture of tres leches cake suggests other flavors: ground freeze-dried strawberries, coffee or chocolate.", "said": [25]}
+      ]
+    }
+  ],
+  "readersSkipped": [4, 13, 16, 18]
+}

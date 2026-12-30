@@ -1,13 +1,6 @@
 {
   "id": "4843260f235274e7",
   "sourceHash": "79719a9117bf",
-  "misfits": [
-    {
-      "source": "3 cups cooked white beans, rinsed and drained if canned",
-      "problem": "The catalog has white beans only as dried or canned. The recipe takes them cooked, from either, and measures them cooked.",
-      "did": "Used \"white beans\" with \"unclear\": true and the note \"cooked, rinsed and drained if canned\"."
-    }
-  ],
   "recipes": [
     {
       "name": "Spanish-Style Lamb Stew",
@@ -77,7 +70,7 @@
           "minutes": {"wait": 10},
           "ingredients": [
             {"from": "tender lamb stew"},
-            {"qty": "3 cups", "item": "white beans", "note": "cooked, rinsed and drained if canned", "unclear": true},
+            {"qty": "3 cups", "item": "cooked white beans", "note": "rinsed and drained if canned"},
             {"qty": "1/4 cup", "item": "fresh parsley", "note": "chopped"},
             {"item": "salt", "note": "if necessary"},
             {"item": "black pepper", "note": "if necessary"}
@@ -284,7 +277,7 @@
             },
             {"step": "simmer-lamb", "replace": ["Simmer the lamb for about 2 hours", "Cook the lamb and beans for about 2 hours 20 minutes"]},
             {"step": "simmer-lamb", "minutes": {"wait": 140}},
-            {"step": "add-beans", "item": "white beans", "remove": true},
+            {"step": "add-beans", "item": "cooked white beans", "remove": true},
             {"step": "add-beans", "replace": ["Stir in the beans, and cook for another 10 minutes to heat them through. ", ""]},
             {"step": "add-beans", "replace": ["Heat the beans in the stew and finish", "Finish the stew"]},
             {"step": "add-beans", "minutes": null}

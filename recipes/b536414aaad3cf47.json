@@ -1,0 +1,247 @@
+{
+  "id": "b536414aaad3cf47",
+  "sourceHash": "84e31c023adb",
+  "recipes": [
+    {
+      "name": "Grilled Asparagus With Miso and Olives",
+      "yield": "Serves 4",
+      "totalMinutes": 25,
+      "equipment": [
+        {"item": "grill pan", "qty": "1"},
+        {"item": "small saucepan", "qty": "1"}
+      ],
+      "steps": [
+        {
+          "id": "grill-asparagus",
+          "title": "Grill the asparagus in two batches",
+          "instruction": "Heat a grill pan over high heat. Season the asparagus with the oil and salt. Put half of the asparagus in the pan and grill it for 3 to 5 minutes on each side, or until tender and charred. Transfer it to a serving plate, then grill the second half and add it to the plate.",
+          "minutes": {"active": 3, "per": "side"},
+          "ingredients": [
+            {"qty": "1 1/2 pounds", "item": "asparagus", "note": "woody ends trimmed"},
+            {"qty": "1 tablespoon", "item": "olive oil"},
+            {"qty": "1/8 teaspoon", "item": "fine sea salt"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "Use a cast-iron skillet in place of the grill pan, or put the asparagus on an outdoor grill. You can also get a similar flavor under the broiler, or by roasting the asparagus at the highest temperature your oven can reach."}
+          ],
+          "makes": "grilled asparagus",
+          "source": ["1.1", "2.1", "2.2", "2.3", "intro.3", "intro.4"]
+        },
+        {
+          "id": "make-sauce",
+          "title": "Make the olive and miso sauce",
+          "instruction": "Put the olives, pine nuts and oil in a small saucepan. Cook over medium-high heat, stirring often, for 7 minutes, until the pine nuts have turned golden brown. Carefully whisk in the miso, lemon juice and olive brine.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"qty": "1/3 cup", "item": "green olives", "note": "pitted, preferably Castelvetrano, crushed with the palm of your hand, then finely chopped"},
+            {"qty": "1 1/2 tablespoons", "item": "pine nuts"},
+            {"qty": "1/3 cup", "item": "olive oil"},
+            {"qty": "1 tablespoon", "item": "white miso"},
+            {"qty": "2 teaspoons", "item": "lemon juice"},
+            {"qty": "1 tablespoon", "item": "olive brine", "note": "from the green olives"}
+          ],
+          "makes": "olive and miso sauce",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "dress-asparagus",
+          "title": "Dress the asparagus",
+          "instruction": "Pour the sauce over the asparagus. Sprinkle the dill on top, if you are using it.",
+          "ingredients": [
+            {"from": "grilled asparagus"},
+            {"from": "olive and miso sauce"},
+            {"qty": "1/2 teaspoon", "item": "fresh dill", "note": "finely chopped, or another soft herb you have on hand, such as chives", "optional": true}
+          ],
+          "source": ["4.1", "intro.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Grilling brings out the asparagus’s natural sweetness and gives it delightful charred notes. The dressing is salty, nutty and rich in umami, and a touch of dill makes the whole dish more fragrant.",
+          "source": ["intro.1", "intro.2", "intro.5"]
+        },
+        {"title": "Serving", "text": "Eat it alongside a roast chicken, or make it part of a spring salad spread.", "source": ["intro.6"]}
+      ],
+      "readers": [
+        {
+          "says": "For two readers the sauce broke when the miso, lemon juice and brine went into the hot oil. One says it seized up and would not mix in. They had used a lemon-flavored olive oil. For the other, the oil had been frying vigorously at medium-high, and it practically exploded even though they had turned off the heat. They wondered if they should have let it cool for a while first. Both asked for advice, and no answer was saved. A third, who used pumpkin seeds in place of the pine nuts, also did not love that the sauce did not emulsify.",
+          "tried": [5, 14, 6]
+        },
+        {
+          "says": "Several readers made the sauce before or during the grilling, not after it. One says that otherwise you would definitely have cold vegetables. Another made it first and kept it warm while quickly cooking the asparagus.",
+          "tried": [10, 11, 21],
+          "change": [
+            {"step": "make-sauce", "removeStep": true},
+            {
+              "step": "start",
+              "addStep": {
+                "id": "make-sauce-first",
+                "title": "Make the olive and miso sauce",
+                "instruction": "Put the olives, pine nuts and oil in a small saucepan. Cook over medium-high heat, stirring often, for 7 minutes, until the pine nuts have turned golden brown. Carefully whisk in the miso, lemon juice and olive brine. Keep the sauce warm while you grill the asparagus.",
+                "minutes": {"active": 7},
+                "ingredients": [
+                  {"qty": "1/3 cup", "item": "green olives", "note": "pitted, preferably Castelvetrano, crushed with the palm of your hand, then finely chopped"},
+                  {"qty": "1 1/2 tablespoons", "item": "pine nuts"},
+                  {"qty": "1/3 cup", "item": "olive oil"},
+                  {"qty": "1 tablespoon", "item": "white miso"},
+                  {"qty": "2 teaspoons", "item": "lemon juice"},
+                  {"qty": "1 tablespoon", "item": "olive brine", "note": "from the green olives"}
+                ],
+                "makes": "olive and miso sauce"
+              }
+            }
+          ]
+        },
+        {
+          "says": "One reader says there is no need for a small saucepan. Take the asparagus out when it is done, and make the sauce in the same large skillet.",
+          "tried": [3],
+          "change": [
+            {"step": "grill-asparagus", "replace": ["Heat a grill pan over high heat.", "Heat a large skillet over high heat."]},
+            {"step": "grill-asparagus", "replace": ["Use a cast-iron skillet in place of the grill pan, or put the asparagus on an outdoor grill. You can also get a similar flavor under the broiler, or by roasting the asparagus at the highest temperature your oven can reach.", ""]},
+            {"step": "make-sauce", "replace": ["Put the olives, pine nuts and oil in a small saucepan.", "Put the olives, pine nuts and oil in the skillet you cooked the asparagus in."]},
+            {"recipe": {"equipment": [{"item": "large skillet", "qty": "1"}]}}
+          ]
+        },
+        {"says": "The same reader may have had closer to 1 pound of asparagus than 1 1/2. It all fit in their large skillet, with no need for batches.", "tried": [3]},
+        {
+          "says": "One reader thought it might be better to brown the pine nuts before cooking them with the olives, but did it as written, and it worked.",
+          "tried": [2]
+        },
+        {
+          "says": "The sauce is strong, even with mild Castelvetrano olives, and a little goes a long way, says one reader, who advises using it sparingly. They think it works because grilled asparagus is not as subtle as steamed.",
+          "tried": [2]
+        },
+        {
+          "says": "One commenter says the sauce seriously overpowers the asparagus and is much too heavy for it. A reader who has made it repeatedly says the asparagus is not overpowered at all. Another’s husband, asked how he liked the sauce, said “what sauce”.",
+          "tried": [13, 21],
+          "said": [17]
+        },
+        {"says": "One reader had very thick asparagus, not thin stalks, and thinks that helped it hold up to the sauce.", "tried": [19]},
+        {
+          "says": "One reader found the dish tasty but very oily. They would make it with less oil, far more lemon and a finer texture in future. Their olives were poor, with a bland brine, and they had used pumpkin seeds and added garlic.",
+          "tried": [6]
+        },
+        {
+          "says": "One reader, who likes things a bit acidic, added a bit of extra olive brine and lemon to the sauce.",
+          "tried": [19],
+          "change": [
+            {"step": "make-sauce", "add": {"item": "olive brine", "note": "a bit extra"}},
+            {"step": "make-sauce", "add": {"item": "lemon juice", "note": "a bit extra"}}
+          ]
+        },
+        {
+          "says": "Two readers added garlic to the sauce, and one calls it a good idea.",
+          "tried": [6, 19],
+          "change": [
+            {"step": "make-sauce", "add": {"item": "garlic", "note": "chopped, amount not given"}},
+            {"step": "make-sauce", "replace": ["Put the olives, pine nuts and oil", "Put the olives, pine nuts, garlic and oil"]}
+          ]
+        },
+        {"says": "One reader might use butter in place of the oil next time, or add a dab of butter at the end.", "said": [1]},
+        {
+          "says": "Castelvetrano olives are much less salty than the typical martini olive, one reader says, and perhaps that is the trouble some people are having.",
+          "tried": [22]
+        },
+        {"says": "One reader calls the dish decadent and high in sodium, something for a special occasion or a weekend, to make a few times a year.", "tried": [10]},
+        {
+          "says": "One reader left out the olives and used crispy diced pancetta. It was delicious, and they would use the sauce on many things.",
+          "tried": [9],
+          "change": [
+            {"step": "make-sauce", "item": "green olives", "set": {"item": "pancetta", "note": "diced and cooked until crispy"}},
+            {"step": "make-sauce", "item": "olive brine", "set": {"note": "the reader does not say whether they still used it"}},
+            {"step": "make-sauce", "replace": ["Put the olives, pine nuts and oil", "Put the pancetta, pine nuts and oil"]}
+          ]
+        },
+        {
+          "says": "Walnuts worked fine in place of the pine nuts for one reader.",
+          "tried": [3],
+          "change": [
+            {"step": "make-sauce", "item": "pine nuts", "set": {"item": "walnuts"}},
+            {"step": "make-sauce", "replace": ["olives, pine nuts and oil", "olives, walnuts and oil"]},
+            {"step": "make-sauce", "replace": ["until the pine nuts have", "until the walnuts have"]}
+          ]
+        },
+        {
+          "says": "One reader used chopped cashews, which is what they had, and they were perfectly golden brown at 7 minutes.",
+          "tried": [14],
+          "change": [
+            {"step": "make-sauce", "item": "pine nuts", "set": {"item": "cashews", "note": "chopped"}},
+            {"step": "make-sauce", "replace": ["olives, pine nuts and oil", "olives, cashews and oil"]},
+            {"step": "make-sauce", "replace": ["until the pine nuts have", "until the cashews have"]}
+          ]
+        },
+        {
+          "says": "One reader who is allergic to tree nuts used pumpkin seeds in place of the pine nuts, and it was tasty.",
+          "tried": [6],
+          "change": [
+            {"step": "make-sauce", "item": "pine nuts", "set": {"item": "pumpkin seeds"}},
+            {"step": "make-sauce", "replace": ["olives, pine nuts and oil", "olives, pumpkin seeds and oil"]},
+            {"step": "make-sauce", "replace": ["until the pine nuts have", "until the pumpkin seeds have"]}
+          ]
+        },
+        {"says": "One reader went very heavy on the pine nuts, and loved it.", "tried": [4]},
+        {
+          "says": "Several readers made it without the dill and liked it. One reader who likes the dill in it says the dish does not need it if you have none. Two others used it, and one of them says it all worked well together.",
+          "tried": [1, 2, 4, 13, 15, 26, 27]
+        },
+        {"says": "One reader would make it again without the dill or the miso.", "tried": [3]},
+        {"says": "One commenter says dill does not complement asparagus at all.", "said": [17]},
+        {
+          "says": "One reader used parsley in place of the dill, and really enjoyed it.",
+          "tried": [23],
+          "change": [
+            {"step": "dress-asparagus", "item": "fresh dill", "set": {"item": "fresh parsley", "note": "finely chopped"}},
+            {"step": "dress-asparagus", "replace": ["Sprinkle the dill on top, if you are using it.", "Sprinkle the parsley on top, if you are using it."]}
+          ]
+        },
+        {"says": "One reader, who made it with the dill, will try chives next.", "said": [15]},
+        {"says": "One reader made it with miso butter, pine nuts and lemon, and left out the dill and the olives.", "tried": [16]},
+        {
+          "says": "One reader roasted the asparagus in the oven for a few minutes, then finished it under the broiler. The caramelized tips blended beautifully with the sauce. Another also roasted the asparagus.",
+          "tried": [15, 27],
+          "change": [
+            {
+              "step": "grill-asparagus",
+              "replace": [
+                "Heat a grill pan over high heat. Season the asparagus with the oil and salt. Put half of the asparagus in the pan and grill it for 3 to 5 minutes on each side, or until tender and charred. Transfer it to a serving plate, then grill the second half and add it to the plate.",
+                "Season the asparagus with the oil and salt. Roast it in the oven for a few minutes, then finish it under the broiler, until tender and charred. Transfer it to a serving plate."
+              ]
+            },
+            {"step": "grill-asparagus", "replace": ["Grill the asparagus in two batches", "Roast and broil the asparagus"]},
+            {"step": "grill-asparagus", "replace": ["Use a cast-iron skillet in place of the grill pan, or put the asparagus on an outdoor grill. You can also get a similar flavor under the broiler, or by roasting the asparagus at the highest temperature your oven can reach.", ""]},
+            {"step": "grill-asparagus", "minutes": null},
+            {"step": "grill-asparagus", "makes": "roasted asparagus"},
+            {"step": "dress-asparagus", "item": "grilled asparagus", "remove": true},
+            {"step": "dress-asparagus", "add": {"from": "roasted asparagus"}},
+            {"recipe": {"equipment": [{"item": "small saucepan", "qty": "1"}]}}
+          ]
+        },
+        {
+          "says": "One reader cut the asparagus into 1-inch pieces, cooked them in a hot cast-iron skillet, and served them over orzo with freshly grated Parmesan.",
+          "tried": [7]
+        },
+        {
+          "says": "It can be made into a meal with pasta. One reader chopped up the finished asparagus and put it all over pasta, and two served it over orzo.",
+          "tried": [7, 12, 23]
+        },
+        {
+          "says": "One reader used broccolini in place of asparagus, cooked in a convection oven, and the flowers got crispy. It was quite delicious all in all.",
+          "tried": [6]
+        },
+        {
+          "says": "One reader put the sauce on last night’s asparagus, like a wonderful tangy “vinaigrette”. They will make it again for asparagus and for other vegetables.",
+          "tried": [25]
+        },
+        {"says": "One reader found no harmony of flavor in it, and says it was not terrible, but not greater than the sum of its parts.", "tried": [8]},
+        {"says": "One reader says the recipe will work in any season, especially in winter, when you might be tempted by an imported bunch of asparagus.", "said": [28]},
+        {"says": "Two people ate the full 1 1/2 pounds, with a small grilled steak and a salad.", "tried": [26]},
+        {
+          "says": "Readers served it with grilled salmon, which the sauce also suited, with steak, with a simple lobster salad and baby potatoes, and as an appetizer.",
+          "tried": [1, 16, 20, 22, 26]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [18, 24]
+}

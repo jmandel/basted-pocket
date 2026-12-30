@@ -1,0 +1,360 @@
+{
+  "id": "7ea0e229a89c089e",
+  "sourceHash": "ec1884ec9489",
+  "recipes": [
+    {
+      "name": "Feast of the Seven Fishes Pie",
+      "yield": "Serves 8",
+      "totalMinutes": 110,
+      "equipment": [
+        {"item": "shallow 1 1/2-quart baking dish or casserole", "qty": "1", "grows": true},
+        {"item": "large skillet", "qty": "1"},
+        {"item": "rolling pin"},
+        {"item": "fish-shaped cutter", "note": "or use a paring knife"},
+        {"item": "rimmed baking sheet", "qty": "1", "grows": true}
+      ],
+      "before": [
+        {
+          "title": "Choosing the fish",
+          "text": "With seven kinds of seafood, including scallops and shrimp, the pie is festive enough for a blowout Christmas Eve meal. If you would rather keep things simpler, just two or three kinds of fish still make a stunning pie. Alaskan wild pollock, a mild, flaky fish that more and more seafood markets carry, is a lovely and sustainable choice, and so is Pacific cod.",
+          "source": ["intro.4", "intro.5", "intro.6"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "cook-leeks",
+          "part": "Filling",
+          "title": "Cook the leeks",
+          "instruction": "Butter a shallow 1 1/2-quart baking dish or casserole. In a large skillet, melt the measured butter over medium-high heat. Stir in the leeks and salt, and cook until soft, stirring frequently, 5 to 7 minutes. Stir in the garlic and anchovies and cook for 1 minute, until the anchovies dissolve. Add the wine or vermouth and bring it to a boil, then let it simmer until it evaporates almost completely. Take the pan off the heat and scrape the leeks into a heatproof bowl.",
+          "ingredients": [
+            {"item": "unsalted butter", "note": "more, for the dish"},
+            {"qty": "2 tablespoons", "item": "unsalted butter"},
+            {"qty": "2 large", "also": "4 cups", "item": "leeks", "note": "white and light green parts only, halved and thinly sliced"},
+            {"qty": "1 teaspoon", "item": "kosher salt"},
+            {"qty": "1 clove", "item": "garlic", "note": "minced"},
+            {"qty": "2", "item": "anchovies", "note": "minced"},
+            {"or": [{"qty": "1/2 cup", "item": "dry white wine"}, {"qty": "1/2 cup", "item": "dry vermouth"}]}
+          ],
+          "makes": ["cooked leeks", "buttered dish"],
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5"]
+        },
+        {
+          "id": "make-sauce",
+          "part": "Filling",
+          "title": "Make the sauce",
+          "instruction": "In the same skillet, melt the butter over medium heat. Whisk in the flour and cook until pale golden, 1 to 3 minutes. Slowly whisk in the chicken stock and clam juice, and bring to a simmer, whisking constantly. Simmer until very thick, 1 to 3 minutes, then take the pan off the heat. The sauce will thin out as it bakes.",
+          "ingredients": [
+            {"qty": "4 tablespoons", "item": "unsalted butter"},
+            {"qty": "1/4 cup", "item": "all-purpose flour"},
+            {"qty": "3/4 cup", "item": "chicken stock"},
+            {"qty": "1/2 cup", "item": "clam juice"}
+          ],
+          "makes": "thick sauce",
+          "source": ["2.1", "2.2", "2.3", "2.4"]
+        },
+        {
+          "id": "add-seafood",
+          "part": "Filling",
+          "title": "Stir in the seafood",
+          "instruction": "Pat the fish cubes, shrimp and scallops dry. Stir them into the sauce along with the cooked leeks, peas, tarragon, parsley, capers and salt. Spoon the filling into the buttered dish.",
+          "ingredients": [
+            {"qty": "1 pound", "item": "fish fillets", "note": "a mix of mild fish, such as cod and pollock, cut into 1 1/4-inch-thick cubes"},
+            {"qty": "1/2 pound", "item": "large shrimp", "note": "16 to 20 count, shelled"},
+            {"qty": "1/2 pound", "item": "sea scallops", "note": "large, side muscle removed"},
+            {"from": "thick sauce"},
+            {"from": "cooked leeks"},
+            {"qty": "1 cup", "item": "frozen peas"},
+            {"qty": "1 tablespoon", "item": "fresh tarragon", "note": "chopped"},
+            {"qty": "1 tablespoon", "item": "fresh parsley", "note": "chopped"},
+            {"qty": "2 tablespoons", "item": "capers", "note": "drained and chopped"},
+            {"qty": "1 teaspoon", "item": "kosher salt"},
+            {"from": "buttered dish"}
+          ],
+          "makes": "unbaked filling",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "chill-filling",
+          "part": "Filling",
+          "title": "Chill for at least 1 hour, or overnight",
+          "instruction": "Chill the filling in its dish, uncovered, for at least 1 hour and up to overnight.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [{"from": "unbaked filling"}],
+          "makes": "chilled filling",
+          "source": ["4.1"]
+        },
+        {
+          "id": "roll-pastry",
+          "part": "Pastry top",
+          "title": "Heat the oven and roll out the pastry",
+          "instruction": "Before baking, heat the oven to 425°F. In a small bowl, whisk together the egg and water, to brush on the pastry. Lightly flour a work surface, unroll the pastry and roll it out 1/8 inch thick. With a fish cutter or a paring knife, cut a fish out of the center of the dough.",
+          "ingredients": [
+            {"qty": "1 large", "item": "egg"},
+            {"qty": "1 teaspoon", "item": "water"},
+            {"item": "all-purpose flour", "note": "more, for rolling out the pastry"},
+            {"qty": "1 pound", "item": "puff pastry", "note": "thawed"}
+          ],
+          "asides": [{"kind": "or", "text": "Cut circles from the dough instead, and overlap them on top of the pie to look like fish scales."}],
+          "makes": ["rolled pastry", "egg wash"],
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6"]
+        },
+        {
+          "id": "top-pie",
+          "part": "Pastry top",
+          "title": "Top the pie",
+          "instruction": "Place the pastry on top of the pie and trim the edges, but do not seal them, because sealing gets in the way of the puffing. Brush the egg wash all over the pastry.",
+          "ingredients": [{"from": "rolled pastry"}, {"from": "chilled filling"}, {"from": "egg wash"}],
+          "makes": "unbaked pie",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "bake-pie",
+          "part": "Pastry top",
+          "title": "Bake the pie",
+          "instruction": "Place the pie on a rimmed baking sheet and bake until the crust is golden, 30 to 40 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "unbaked pie"}],
+          "makes": "baked pie",
+          "source": ["7.1"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Cool briefly and serve",
+          "instruction": "Let the pie cool for 5 to 10 minutes before serving. If you like, spoon the sour cream into a shallow dish, top it with the roe or caviar, and serve it on the side for guests to add to the pie. Or spoon the roe or caviar into the fish cutout on top of the pie, and serve the sour cream on the side.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"from": "baked pie"},
+            {"qty": "1 cup", "item": "sour cream", "note": "for serving", "optional": true},
+            {"qty": "1 ounce", "item": "fish roe", "note": "salmon or trout roe, or other caviar", "optional": true}
+          ],
+          "source": ["7.2", "7.3", "7.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "A velvety fish pie, with chunks of seafood in a delicate sauce, is classic cold-weather comfort food in the British Isles. This one is fancier than most, with a buttery puff pastry top that turns golden and crunchy as it bakes. It is festive in the spirit of the Feast of the Seven Fishes, the Italian American Christmas Eve celebration.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers cut down the salt. One used 1 teaspoon in all, and another says you can likely halve the added salt. A third followed the full 2 teaspoons, and found the sauce much too salty with the anchovies and capers. They fixed it by making a second batch of just the butter, flour, stock and clam juice, and the extra sauce was appreciated.",
+          "tried": [9, 10, 11, 14, 20],
+          "change": [
+            {"step": "cook-leeks", "item": "kosher salt", "set": {"qty": "1/2 teaspoon"}},
+            {"step": "add-seafood", "item": "kosher salt", "set": {"qty": "1/2 teaspoon"}}
+          ]
+        },
+        {
+          "says": "The puff pastry did not always puff. One reader who followed the recipe found that it did not rise and was soggy, presumably because the pie cooked too long. The next time, they cut the pastry into rectangles to fit the dish, baked it separately, cooked the seafood for much less time, and put the pastry on top just before serving. Everything came out perfectly. Another reader’s crust did not puff as much as they imagined, but it was delicious anyway.",
+          "tried": [1, 2]
+        },
+        {
+          "says": "One reader chilled the sauce on its own, and stirred in the fish only when they were getting ready to bake. Putting raw fish into warm sauce and then refrigerating it seemed daft to them. Another would do the same, so that the seafood does not cook at all until it goes in the oven.",
+          "tried": [20],
+          "said": [17],
+          "change": [
+            {"step": "add-seafood", "replace": ["Stir in the seafood", "Mix the sauce and vegetables"]},
+            {"step": "add-seafood", "replace": ["Pat the fish cubes, shrimp and scallops dry. Stir them into the sauce along with the cooked leeks, peas, tarragon, parsley, capers and salt. Spoon the filling into the buttered dish.", "Stir the cooked leeks, peas, tarragon, parsley, capers and salt into the sauce. Set the buttered dish aside."]},
+            {"step": "add-seafood", "item": "fish fillets", "remove": true},
+            {"step": "add-seafood", "item": "large shrimp", "remove": true},
+            {"step": "add-seafood", "item": "sea scallops", "remove": true},
+            {"step": "add-seafood", "item": "buttered dish", "remove": true},
+            {"step": "add-seafood", "makes": "sauce with vegetables"},
+            {"step": "chill-filling", "replace": ["Chill the filling in its dish, uncovered,", "Chill the sauce, uncovered,"]},
+            {"step": "chill-filling", "item": "unbaked filling", "remove": true},
+            {"step": "chill-filling", "add": {"from": "sauce with vegetables"}},
+            {"step": "chill-filling", "makes": "chilled sauce"},
+            {
+              "step": "roll-pastry",
+              "addStep": {
+                "id": "add-raw-seafood",
+                "part": "Filling",
+                "title": "Stir in the seafood",
+                "instruction": "Pat the fish cubes, shrimp and scallops dry. Stir them into the chilled sauce, then spoon the filling into the buttered dish.",
+                "ingredients": [
+                  {"qty": "1 pound", "item": "fish fillets", "note": "a mix of mild fish, such as cod and pollock, cut into 1 1/4-inch-thick cubes"},
+                  {"qty": "1/2 pound", "item": "large shrimp", "note": "16 to 20 count, shelled"},
+                  {"qty": "1/2 pound", "item": "sea scallops", "note": "large, side muscle removed"},
+                  {"from": "chilled sauce"},
+                  {"from": "buttered dish"}
+                ],
+                "makes": "chilled filling"
+              }
+            }
+          ]
+        },
+        {
+          "says": "To avoid overcooking the fish, one reader stirred the frozen peas into the leeks and sauce first, to cool them before the raw fish went in. The filling then had its hour in the fridge, and the cod, shrimp and scallops all cooked up nicely. They used pie dough instead of puff pastry, and baked the pie for 35 minutes, until the crust was golden and the sauce bubbling.",
+          "tried": [26],
+          "change": [
+            {
+              "step": "add-seafood",
+              "replace": [
+                "Pat the fish cubes, shrimp and scallops dry. Stir them into the sauce along with the cooked leeks, peas, tarragon, parsley, capers and salt.",
+                "Stir the cooked leeks and frozen peas into the sauce to cool it down. Pat the fish cubes, shrimp and scallops dry. Stir them into the sauce along with the tarragon, parsley, capers and salt."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader thinks 30 to 40 minutes is a long time to cook delicate seafood such as scallops and shrimp. They hope it all comes just to temperature 5 to 10 minutes before the pie leaves the oven, which should cook the fish about right. Two others answered questions about the shrimp by pointing out that it goes into the sauce and the dish raw, and is not cooked before the pie is baked.",
+          "said": [17, 19, 30]
+        },
+        {
+          "says": "Readers differ on the chilling. One chilled the pie for around two hours, and would go longer next year. Another says to refrigerate it for at least a few hours, so that the flavors come together. A third sees no point in chilling anything, and is done from start to finish in 30 to 40 minutes.",
+          "tried": [4, 21, 24]
+        },
+        {
+          "says": "Readers like this as a make-ahead dish. One finds it very convenient to make a day ahead and put in the oven. Another put it together in the morning, and put it in the oven 1 hour before serving.",
+          "tried": [7, 11, 27]
+        },
+        {
+          "says": "One reader used pie dough in place of the puff pastry. After 35 minutes at 425°F the crust was golden and the sauce was bubbling.",
+          "tried": [26],
+          "change": [
+            {"step": "roll-pastry", "item": "puff pastry", "set": {"item": "pie dough", "qty": null, "note": "amount not given"}},
+            {"step": "bake-pie", "replace": ["until the crust is golden, 30 to 40 minutes", "until the crust is golden and the sauce is bubbling, about 35 minutes"]},
+            {"step": "bake-pie", "minutes": {"wait": 35}}
+          ]
+        },
+        {"says": "One reader made Claire Saffitz’s rough puff pastry for the top.", "tried": [5]},
+        {
+          "says": "If you cannot find puff pastry or do not want to pay for it, one reader suggests a substitute developed by King Arthur, based on a recipe by Maida Heatter: https://www.kingarthurbaking.com/blog/2019/07/03/the-secret-to-super-flaky-pie-crust",
+          "said": [12]
+        },
+        {"says": "One reader in Britain says that fish pie there is typically topped with mashed potatoes, not pastry, and thinks that is the better way to go.", "said": [28]},
+        {"says": "To make it gluten free, one reader suggests cornstarch in the sauce and mashed potatoes on top.", "said": [22]},
+        {"says": "One reader suggests covering the whole pie with pastry cutouts instead of cutting out one lonely fish. They could be a pattern of swimming fish, or shells around the outer edge with fish in the middle.", "said": [22]},
+        {
+          "says": "One reader cut the shrimp and scallops into bite-size pieces, so that the pie would be easier to serve. The recipe does not say anything about cutting them.",
+          "tried": [9],
+          "change": [
+            {"step": "add-seafood", "item": "large shrimp", "set": {"note": "16 to 20 count, shelled, cut into bite-size pieces"}},
+            {"step": "add-seafood", "item": "sea scallops", "set": {"note": "large, side muscle removed, cut into bite-size pieces"}}
+          ]
+        },
+        {
+          "says": "Several readers changed the seafood. One used Argentine prawns, scallops, wild salmon and petrale sole with the anchovies, and osetra caviar on top. One used cod, shrimp and scallops, and one mostly salmon, with some shrimp and an assortment of other seafood. Another loves how easily they can swap fish in and out.",
+          "tried": [5, 26, 27, 4]
+        },
+        {"says": "Lobster, steamed at the market, makes a great addition or substitution, says one reader who makes this regularly.", "tried": [7]},
+        {
+          "says": "One reader used smoked trout as the seafood, and added carrots, celery and potatoes once the leeks had cooked down. They deglazed with the wine after making the roux. There were a lot of leftovers, which they were glad of, because it was one of the most delicious things they have ever made.",
+          "tried": [8]
+        },
+        {
+          "says": "For people with a shellfish allergy, one reader makes J. Sheekey’s fish pie from The Guardian instead of this one. They say to make sure that your fish stock has no shellfish in it, or to use a good vegetable or chicken stock: https://www.theguardian.com/lifeandstyle/2010/dec/14/j-sheekey-fish-pie-recipe",
+          "said": [25]
+        },
+        {
+          "says": "One reader used seafood stock in place of the chicken stock. Another made the pie with their own haddock stock.",
+          "tried": [10, 5],
+          "change": [{"step": "make-sauce", "item": "chicken stock", "set": {"item": "seafood stock"}}, {"step": "make-sauce", "replace": ["the chicken stock and clam juice", "the seafood stock and clam juice"]}]
+        },
+        {
+          "says": "One reader says to use unsalted shrimp stock instead of the chicken stock.",
+          "said": [13],
+          "change": [{"step": "make-sauce", "item": "chicken stock", "set": {"item": "shrimp stock", "note": "unsalted"}}, {"step": "make-sauce", "replace": ["the chicken stock and clam juice", "the shrimp stock and clam juice"]}]
+        },
+        {
+          "says": "Several readers added fennel. One used half a fresh bulb, sliced thin, one sautéed it with the leeks, and one added it with a dash of Pernod. Another may put some in with the leeks next time.",
+          "tried": [6, 10, 21],
+          "said": [29],
+          "change": [
+            {"step": "cook-leeks", "add": {"qty": "1/2 bulb", "item": "fennel", "note": "thinly sliced"}},
+            {"step": "cook-leeks", "replace": ["Stir in the leeks and salt,", "Stir in the leeks, fennel and salt,"]}
+          ]
+        },
+        {
+          "says": "One reader suggests steamed fennel slices, from 1 bulb, for great depth of flavor and added texture.",
+          "said": [18],
+          "change": [
+            {"step": "add-seafood", "add": {"qty": "1 bulb", "item": "fennel", "note": "sliced and steamed"}},
+            {"step": "add-seafood", "replace": ["the cooked leeks, peas,", "the cooked leeks, fennel, peas,"]}
+          ]
+        },
+        {
+          "says": "Lemon comes up often. One reader added some lemon juice, on the advice of other notes, and one added lemon zest. Another thinks a splash of lemon, or the rind, is the obvious missing ingredient in the sauce, and one suggests serving the pie with fresh lemon slices and black pepper.",
+          "tried": [14, 21],
+          "said": [22, 18],
+          "change": [
+            {"step": "add-seafood", "add": {"item": "lemon juice", "note": "amount not given"}},
+            {"step": "add-seafood", "replace": ["parsley, capers and salt.", "parsley, capers, lemon juice and salt."]}
+          ]
+        },
+        {
+          "says": "One reader added a splash of cream and a splash of brandy, along with fennel and lemon zest. They call the meal perfection.",
+          "tried": [21],
+          "change": [
+            {"step": "make-sauce", "add": {"item": "cream", "note": "a splash"}},
+            {"step": "make-sauce", "add": {"item": "brandy", "note": "a splash"}},
+            {"step": "make-sauce", "replace": ["then take the pan off the heat.", "then take the pan off the heat and stir in the cream and brandy."]}
+          ]
+        },
+        {
+          "says": "One reader suggests mixing heavy cream into the sauce just before the seafood goes in, instead of serving sour cream with the pie.",
+          "said": [18],
+          "change": [
+            {"step": "add-seafood", "add": {"qty": "1/8 cup", "item": "heavy cream"}},
+            {"step": "add-seafood", "replace": ["Pat the fish cubes, shrimp and scallops dry. Stir them", "Pat the fish cubes, shrimp and scallops dry. Mix the cream into the sauce. Stir the seafood"]},
+            {"step": "serve", "item": "sour cream", "remove": true},
+            {"step": "serve", "replace": ["If you like, spoon the sour cream into a shallow dish, top it with the roe or caviar, and serve it on the side for guests to add to the pie. Or spoon the roe or caviar into the fish cutout on top of the pie, and serve the sour cream on the side.", "If you like, spoon the roe or caviar into the fish cutout on top of the pie."]}
+          ]
+        },
+        {"says": "The same reader’s other ideas for the sauce are 1 teaspoon of cognac for richness, 2 pinches of crushed red pepper for a hint of heat, and 2 chicken bouillon cubes dissolved in the stock in place of the salt.", "said": [18]},
+        {
+          "says": "The store was out of leeks, so one reader used shallots, and was happy with the flavor.",
+          "tried": [4],
+          "change": [
+            {"step": "cook-leeks", "item": "leeks", "set": {"item": "shallots", "qty": null, "also": null, "note": "thinly sliced, amount not given"}},
+            {"step": "cook-leeks", "replace": ["Cook the leeks", "Cook the shallots"]},
+            {"step": "cook-leeks", "replace": ["Stir in the leeks", "Stir in the shallots"]},
+            {"step": "cook-leeks", "replace": ["scrape the leeks", "scrape the shallots"]},
+            {"step": "cook-leeks", "makes": ["cooked shallots", "buttered dish"]},
+            {"step": "add-seafood", "item": "cooked leeks", "remove": true},
+            {"step": "add-seafood", "add": {"from": "cooked shallots"}},
+            {"step": "add-seafood", "replace": ["the cooked leeks,", "the cooked shallots,"]}
+          ]
+        },
+        {
+          "says": "One reader has found that a sweet onion works just as well as the leeks in a pinch.",
+          "tried": [11],
+          "change": [
+            {"step": "cook-leeks", "item": "leeks", "set": {"item": "sweet onion", "qty": "1", "also": null, "note": "thinly sliced"}},
+            {"step": "cook-leeks", "replace": ["Cook the leeks", "Cook the onion"]},
+            {"step": "cook-leeks", "replace": ["Stir in the leeks", "Stir in the onion"]},
+            {"step": "cook-leeks", "replace": ["scrape the leeks", "scrape the onion"]},
+            {"step": "cook-leeks", "makes": ["cooked onion", "buttered dish"]},
+            {"step": "add-seafood", "item": "cooked leeks", "remove": true},
+            {"step": "add-seafood", "add": {"from": "cooked onion"}},
+            {"step": "add-seafood", "replace": ["the cooked leeks,", "the cooked onion,"]}
+          ]
+        },
+        {
+          "says": "One reader left out the capers. They also cut down the salt.",
+          "tried": [10],
+          "change": [
+            {"step": "add-seafood", "item": "capers", "remove": true},
+            {"step": "add-seafood", "replace": ["tarragon, parsley, capers and salt.", "tarragon, parsley and salt."]}
+          ]
+        },
+        {"says": "One reader would consider dill, which goes well with fish.", "said": [23]},
+        {"says": "One reader has doubled the recipe with good results, in a 13x9 pan.", "tried": [11]},
+        {"says": "One reader makes individual pies in cocottes.", "tried": [7]},
+        {"says": "For one reader it easily fed eight hungry adults, with some left over.", "tried": [5]},
+        {
+          "says": "One reader says that the recipe does not take next-level skill, but does imply that you know what you are doing. Two others found it not hard to make, or totally manageable.",
+          "tried": [11, 10, 15]
+        },
+        {
+          "says": "Readers served it with a simple arugula, tomato and cucumber salad, or with crusty bread and a watercress salad with pears, candied pecans, warmed herbed goat cheese and a tarragon vinaigrette.",
+          "tried": [9, 21]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [3, 16]
+}
