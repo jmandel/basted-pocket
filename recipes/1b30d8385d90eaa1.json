@@ -2,17 +2,10 @@
   "id": "1b30d8385d90eaa1",
   "sourceHash": "20270da2f271",
   "corrections": [
-    "The page was rewritten after it was saved. The recipe there now is about twice the size, for a 7 to 8 inch pan, and its author says that halving it gives the same result as this one, with a more tart taste. This is the recipe as it was saved, for a 5 inch pan. Tips that apply to both come from the page as read on 2026-12-30.",
+    "The page was rewritten after it was saved, and now has a larger recipe. This is the recipe as it was saved. A few tips that do not depend on the size come from the page as read on 2026-12-30.",
     "The page says to pour on half a cup of the tempering water first and the rest later, but the tempering is made with only 1/2 cup of water in all.",
     "The page lists 1/4 cup of water, and 1 to 2 tablespoons more or as needed, for thinning the batter. It does not say whether the tablespoon of water added with the Eno is part of that, so it has its own row here. The water for the steamer is not on the ingredient list.",
     "The page promises two ways to avoid orange or red spots. The second was not saved, and the page no longer has it."
-  ],
-  "misfits": [
-    {
-      "source": "To use a 5 or 6 inch pan, halve the recipe … cut down water by 3 tbsps (live page, for a recipe twice the size)",
-      "problem": "The saved recipe is complete, but the live page now has a different one. README says to use the live page when it has changed, while check compares everything with the saved recipe.",
-      "did": "Wrote the saved recipe, used live tips that apply to both, and said when an amount belongs to the larger recipe."
-    }
   ],
   "recipes": [
     {
@@ -49,7 +42,7 @@
             {"qty": "1/2 cup", "item": "water", "note": "to start off"},
             {"qty": "1/3 teaspoon", "item": "salt"},
             {"qty": "1 teaspoon", "item": "sugar"},
-            {"qty": "1 tablespoon", "item": "oil", "note": "peanut or coconut"},
+            {"qty": "1 tablespoon", "item": "oil"},
             {"qty": "1/2 tablespoon", "item": "ginger paste"},
             {"qty": "1", "item": "green chile", "note": "made into a paste, or deseeded and minced"},
             {"or": [
@@ -62,7 +55,7 @@
             {"kind": "know", "text": "The acid is needed to activate the leavening. Citric acid gives the best results, and together with Eno makes the airiest, fluffiest dhokla. Lemon or lime juice also works well, with a slight difference in the rise and airy texture."}
           ],
           "makes": "spiced water",
-          "source": ["1.1", "1.2", "1.3", "1.4", "page.16", "page.18", "page.54", "live.56"]
+          "source": ["1.1", "1.2", "1.3", "1.4", "page.16", "page.18", "page.54"]
         },
         {
           "id": "sift-flour",
@@ -70,15 +63,16 @@
           "title": "Sift the chickpea flour",
           "instruction": "Place a sieve over a large mixing bowl. Add the chickpea flour and turmeric and sift them well into the bowl. Add the semolina to the same bowl and mix well.",
           "ingredients": [
-            {"qty": "1 cup", "also": "125 g", "item": "chickpea flour", "note": "besan or gram flour, preferably fine"},
+            {"qty": "1 cup", "also": "125 g", "item": "chickpea flour", "note": "buy besan, also called gram flour; the author uses a fine one"},
             {"qty": "1/4 teaspoon", "item": "ground turmeric"},
             {"qty": "1 tablespoon", "also": "10 g", "item": "semolina", "note": "fine; also sold as suji or rava"}
           ],
           "asides": [
-            {"kind": "careful", "text": "Too much turmeric can leave red spots in your dhokla."}
+            {"kind": "careful", "text": "Too much turmeric can leave red spots in your dhokla."},
+            {"kind": "know", "text": "The page as it is now says to use gram flour, and not chickpea flour."}
           ],
           "makes": "flour mixture",
-          "source": ["2.1", "2.2", "2.3", "2.4", "page.46", "live.16"]
+          "source": ["2.1", "2.2", "2.3", "2.4", "page.46", "live.12", "live.16"]
         },
         {
           "id": "make-batter",
@@ -90,8 +84,11 @@
             {"from": "flour mixture"},
             {"qty": "1/4 cup plus 1 to 2 tablespoons", "item": "water", "note": "more or less, as needed"}
           ],
+          "asides": [
+            {"kind": "know", "text": "In the step-by-step photos, the page says you may need {4 to 5 tablespoons} of water here."}
+          ],
           "makes": "thinned batter",
-          "source": ["3.1", "3.2", "4.1", "4.2", "4.3", "page.45", "page.46"]
+          "source": ["3.1", "3.2", "4.1", "4.2", "4.3", "page.23", "page.45", "page.46"]
         },
         {
           "id": "beat-batter",
@@ -130,7 +127,7 @@
           "ingredients": [
             {"from": "beaten batter"},
             {"or": [
-              {"qty": "3/4 teaspoon", "item": "Eno fruit salt", "note": "plain, unflavored"},
+              {"qty": "3/4 teaspoon", "item": "Eno fruit salt", "note": "plain, unflavored, in the blue pack"},
               {"item": "baking soda", "note": "amount not given"}
             ]},
             {"qty": "1 tablespoon", "item": "water", "note": "to activate the Eno"},
@@ -138,10 +135,10 @@
           ],
           "asides": [
             {"kind": "careful", "text": "Too much leavening can make the dhokla bitter. Use only the recommended amount, along with an acidic ingredient."},
-            {"kind": "know", "text": "Eno gives the best results, without affecting the color or taste. The page does not say how much baking soda to use here. The larger recipe now on the page uses {=1 teaspoon} of baking soda in place of {=1 1/2 teaspoons} of Eno."}
+            {"kind": "know", "text": "Eno gives the best results, without affecting the color or taste. The page does not say how much baking soda to use here."}
           ],
           "makes": "filled pan",
-          "source": ["9.1", "9.2", "10.1", "10.2", "10.3", "11.1", "11.2", "page.15", "page.30", "page.31", "page.52", "live.60"]
+          "source": ["9.1", "9.2", "10.1", "10.2", "10.3", "11.1", "11.2", "page.15", "page.30", "page.31", "page.52"]
         },
         {
           "id": "steam-dhokla",
@@ -221,17 +218,15 @@
         }
       ],
       "notes": [
-        {"title": "Refrigerating", "text": "Put the cooled dhokla, without the coconut, in an airtight box and use it within 2 days. The page as it is now says within 4 days.", "source": ["page.42", "live.50"]},
-        {"title": "Reheating", "text": "Steam it again in a steamer or cooker until very hot, which makes it super soft and spongy. Or put the bowl uncovered in an Instant Pot and pressure cook for 0 minutes. The page as it is now says 2 minutes.", "source": ["page.42", "live.50"]},
+        {"title": "The page has changed", "text": "The author rewrote this recipe in August 2026, after it was saved. The new one is about twice the size, with {=2 cups} (220 g) of gram flour, for a 7- to 8-inch pan, and serves 4 to 5. She says that half of it, in a 5- or 6-inch pan, comes out like this one but more tart. It uses peanut or coconut oil. It mixes all the water, {=1 1/4 cups}, with the semolina and seasonings, sifts the flour into that, and rests the batter, covered, for 10 minutes. Its leavening is {=1 1/2 teaspoons} of Eno or {=1 teaspoon} of baking soda. If the Eno is very old, though not expired, she suggests {=1/4 to 1/2 teaspoon} more. Without semolina, it takes {=3 tablespoons} less water. In place of its water and citric acid, you can use {=1 cup} of yogurt, {=1/4 cup} of water and {=1 tablespoon} of lemon juice, with another {=1 to 2 tablespoons} of water if thick yogurt makes the batter too thick. It has you knock the filled pan on the counter twice to reduce air bubbles, steam it on medium to medium-high heat, not very high, for 18 minutes in an 8-inch pan, and cool the pan on a rack to prevent sweating. It says that leftovers keep for 4 days in the refrigerator, and reheats them in an Instant Pot for 2 minutes.", "source": ["live.2", "live.18", "live.21", "live.22", "live.24", "live.29", "live.33", "live.37", "live.38", "live.39", "live.50", "live.53", "live.56", "live.60", "live.65", "live.79"]},
+        {"title": "Refrigerating", "text": "Put the cooled dhokla, without the coconut, in an airtight box and use it within 2 days.", "source": ["page.42"]},
+        {"title": "Reheating", "text": "Steam it again in a steamer or cooker until very hot, which makes it super soft and spongy. Or put the bowl uncovered in an Instant Pot and pressure cook for 0 minutes.", "source": ["page.42"]},
         {"title": "Freezing", "text": "You can freeze it for a month in an airtight container or zip-top bag. Defrost it overnight or longer in the refrigerator, then steam until very hot.", "source": ["live.52"]},
         {"title": "If it dries out", "text": "Make a fresh tempering with a little water and pour it on just before serving.", "source": ["page.43"]},
-        {"title": "At room temperature", "text": "It keeps for 4 hours, covered, because the citric acid works as a preservative.", "source": ["live.49"]},
-        {"title": "Pans", "text": "The dhokla releases easily from a bare aluminum, steel or nonstick cake pan. The author lines an aluminum pan with parchment for easy cleanup, and to keep the batter from reacting with the pan. You can also use a springform or other pan with a removable bottom.", "source": ["live.19"]},
-        {"title": "Old Eno", "text": "If your bottle of Eno is very old, though not yet expired, consider adding a little more for the best leavening. For the larger recipe now on the page, about twice this size, the author suggests {=1/4 to 1/2 teaspoon} more.", "source": ["live.21", "live.53"]},
-        {"title": "Without gluten", "text": "The semolina gives texture and keeps the dhokla from collapsing. For a gluten-free dhokla, leave it out and use less water. In the larger recipe now on the page, about twice this size, the author uses {=3 tablespoons} less. Use gluten-free asafetida too.", "source": ["live.13", "live.17", "live.53"]},
+        {"title": "At room temperature", "text": "The page as it is now says that it keeps for 4 hours, covered, because the citric acid works as a preservative.", "source": ["live.49"]},
+        {"title": "Pans", "text": "The dhokla releases easily from a bare aluminum, steel or nonstick cake pan. The page now says to line an aluminum or nonstick pan with parchment. The author does it with aluminum for easy cleanup, and to keep the batter from reacting with the pan. You can also use a springform or other pan with a removable bottom.", "source": ["live.19", "live.65"]},
+        {"title": "Without gluten", "text": "The semolina gives texture and keeps the dhokla from collapsing. For a gluten-free dhokla, leave it out and use less water. Use gluten-free asafetida too.", "source": ["live.13", "live.17"]},
         {"title": "Chiles", "text": "You can use Indian or Thai chiles or serrano peppers. Leave the chiles out for kids.", "source": ["live.16", "live.58"]},
-        {"title": "Yogurt in place of citric acid", "text": "In the larger recipe now on the page, about twice this size, {=1 cup} of yogurt, {=1/4 cup} of water and {=1 tablespoon} of lemon juice can take the place of all the water in the batter and the citric acid. With thick yogurt, the batter may need another tablespoon or two of water.", "source": ["live.79", "live.53"]},
-        {"title": "On the page now", "text": "In the larger recipe now on the page, the author also rests the batter for 10 minutes before the Eno goes in, knocks the filled pan on the counter twice to reduce air bubbles, and cools the pan on a rack to prevent sweating.", "source": ["live.33", "live.37", "live.39"]},
         {"title": "Sweet and tangy chaat", "text": "Drizzle the dhokla with date tamarind chutney and green chutney, and top with sev, onions, tomatoes, pomegranate arils and cilantro.", "source": ["live.5"]},
         {"title": "Serving", "text": "Serve it for breakfast or as a snack, with chutney. If you don’t like cilantro, try mint chutney.", "source": ["intro.2", "live.4"]},
         {"title": "Dhokla and khaman", "text": "Traditionally these are two different snacks, both savory steamed cakes. Dhokla is made with a fermented batter of rice and lentils. Khaman is made with an instant batter of gram flour, and a leavening agent such as baking soda or Eno takes the place of fermenting.", "source": ["page.5", "page.6"]}
@@ -239,7 +234,7 @@
       "readers": [
         {"says": "One reader was confused by the water in the printed recipe, and followed the photo guide instead. Theirs turned out fabulous. The photo guide says you may need 4 to 5 tablespoons of water to thin the batter.", "tried": [3]},
         {
-          "says": "One reader left out the semolina to make the dhokla gluten free, and found it delicious. They used Eno and citric acid. They used the smaller number of green chiles, and will use them all next time for a little more heat.",
+          "says": "One reader left out the semolina to make the dhokla gluten free, and found it delicious. They used Eno and citric acid. They used the smaller number of green chiles, and will use them all next time for a little more heat. They wrote after the recipe on the page had changed.",
           "tried": ["live.85"],
           "change": [
             {"step": "sift-flour", "item": "semolina", "remove": true},
@@ -247,8 +242,8 @@
           ]
         },
         {
-          "says": "One reader used baking soda because they had no Eno. The results were better than expected, super soft and delicious. Another used baking soda and lemon juice because that was what they had, and it tasted very good.",
-          "tried": ["live.105", "live.88"],
+          "says": "One reader used baking soda because they had no Eno. The results were better than expected, super soft and delicious.",
+          "tried": ["live.105"],
           "change": [
             {"step": "add-eno", "item": "Eno fruit salt", "remove": true},
             {"step": "add-eno", "add": {"item": "baking soda", "note": "amount not given"}},
@@ -258,6 +253,7 @@
             {"step": "add-eno", "replace": ["The Eno will activate", "The baking soda will activate"]}
           ]
         },
+        {"says": "One reader, making it for the first time, used baking soda and lemon juice because that was what they had, and it tasted very good. They wrote after the recipe on the page had changed.", "tried": ["live.88"]},
         {"says": "Swasthi Shreekanth, the author, says Eno gives better, fluffier results than baking soda, which can sometimes leave orange specks in the khaman.", "said": ["live.106"]},
         {
           "says": "One reader steamed theirs for only 12 minutes, because their bowl was bigger than 5 inches. They used a masala dabba, and the dhokla was very spongy.",
@@ -266,7 +262,8 @@
             {"step": "steam-dhokla", "replace": ["for 18 to 20 minutes.", "for 12 minutes."]},
             {"step": "steam-dhokla", "replace": ["Steam 18 to 20 minutes", "Steam 12 minutes"]},
             {"step": "steam-dhokla", "minutes": {"wait": 17}},
-            {"step": "heat-steamer", "replace": ["grease a 5-inch pan or container", "grease a masala dabba"]}
+            {"step": "heat-steamer", "replace": ["grease a 5-inch pan or container", "grease a masala dabba"]},
+            {"step": "heat-steamer", "replace": ["If you do not have a pan, you can use the cups of a masala dabba.", ""]}
           ]
         },
         {
@@ -279,7 +276,7 @@
             {"step": "heat-steamer", "replace": ["grease a 5-inch pan or container", "grease a 6- or 7-inch pan or container"]}
           ]
         },
-        {"says": "One reader’s dhokla had a lot of cracks on top.", "tried": ["live.95"]},
+        {"says": "One reader made it exactly as written, but the dhokla had a lot of cracks on top.", "tried": ["live.95"]},
         {"says": "On cracks, the author says that too small a pan for the amount of batter will crack the top, and that you can divide the batter between two plates or trays. Very high heat can also do it, or too much leavening, especially baking soda. She was talking about the larger recipe now on the page, which needs a 7- or 8-inch pan.", "said": ["live.96"]},
         {
           "says": "One reader added fresh lemon juice to the tempering, as their sister-in-law always does, and it was the best they had ever made.",

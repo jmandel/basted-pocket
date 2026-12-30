@@ -1,0 +1,300 @@
+{
+  "id": "38b7a72f9a554139",
+  "sourceHash": "f75766945c63",
+  "corrections": [
+    "The recipe points to tips about the chicken and the barley that were not saved. The original page has them."
+  ],
+  "recipes": [
+    {
+      "name": "Chicken, Vegetable and Barley Soup",
+      "yield": "Serves 4",
+      "totalMinutes": 45,
+      "equipment": [{"item": "large saucepan", "qty": "1"}],
+      "before": [
+        {
+          "title": "Swapping vegetables",
+          "text": "You can swap in other root vegetables for the carrots, and other kinds of cabbage for the napa, but aim for ones that end up naturally sweet when cooked.",
+          "source": ["intro.4"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "boil-water",
+          "title": "Bring the water to a boil",
+          "instruction": "Bring the water to a boil in a large saucepan.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"qty": "8 cups", "item": "water"}],
+          "makes": "boiling water",
+          "source": ["1.1"]
+        },
+        {
+          "id": "cut-vegetables",
+          "during": "boil-water",
+          "title": "Cut the ginger, onion and carrots",
+          "instruction": "Cut the ginger into 1/2-inch slices and gently smash them. Cut the onion into 1/2-inch dice. Peel the carrots. Cut a 1/2-inch chunk from a carrot at an angle, then roll the carrot a quarter turn and cut another chunk. Repeat until all the carrots are cut.",
+          "ingredients": [
+            {"qty": "1 (3- to 6-inch) piece", "item": "fresh ginger", "note": "scrubbed or peeled"},
+            {"qty": "1 small", "item": "yellow onion"},
+            {"qty": "2", "item": "carrots"}
+          ],
+          "makes": ["smashed ginger", "cut onion and carrots"],
+          "source": ["1.2", "1.3", "1.4", "1.5"]
+        },
+        {
+          "id": "boil-chicken",
+          "title": "Boil the chicken",
+          "instruction": "Add the ginger to the boiling water, then the chicken. Cook over high heat for 5 minutes, skimming off and discarding any foam that rises to the surface.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "boiling water"},
+            {"from": "smashed ginger"},
+            {"qty": "4", "also": "1 1/2 pounds", "item": "chicken drumsticks"}
+          ],
+          "makes": "pot of chicken and ginger",
+          "source": ["2.1"]
+        },
+        {
+          "id": "cut-cabbage",
+          "during": "boil-chicken",
+          "title": "Cut the cabbage",
+          "instruction": "Cut the cabbage in thirds lengthwise, then crosswise into ribbons 1 inch thick.",
+          "ingredients": [{"qty": "1/2 small", "item": "napa cabbage"}],
+          "makes": "cabbage ribbons",
+          "source": ["2.2"]
+        },
+        {
+          "id": "simmer-carrots",
+          "title": "Simmer the onion and carrots",
+          "instruction": "Add the onion, carrots and salt to the saucepan. When the water returns to a boil, adjust the heat to keep a steady simmer. Cook until the carrots are bright orange and the onion is partly translucent, about 10 minutes. Skim off the foam occasionally and discard it.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"from": "pot of chicken and ginger"},
+            {"from": "cut onion and carrots"},
+            {"item": "salt", "note": "a few pinches"}
+          ],
+          "makes": "pot of chicken and vegetables",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "simmer-barley",
+          "title": "Simmer the cabbage and barley",
+          "instruction": "Stir in the cabbage and barley and adjust the heat to keep a steady simmer. Cook until the barley and vegetables are tender, 10 to 15 minutes more. Skim off the foam and discard it.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"from": "pot of chicken and vegetables"},
+            {"from": "cabbage ribbons"},
+            {"qty": "1/2 cup", "item": "pearled barley"}
+          ],
+          "makes": "simmering soup",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "shred-chicken",
+          "title": "Pull the chicken off the bone",
+          "instruction": "Transfer the drumsticks to a shallow dish, and keep the soup simmering. Use tongs or 2 forks to remove and discard the skin, then pull off the meat in large chunks. Return the meat to the soup.",
+          "ingredients": [{"from": "simmering soup"}],
+          "asides": [
+            {"kind": "know", "text": "If you are not serving all the soup right away, return the bones to it too, so that they keep enriching the broth. Discard them before serving."}
+          ],
+          "makes": "finished soup",
+          "source": ["5.1", "5.2", "5.3", "5.4"]
+        },
+        {
+          "id": "serve",
+          "title": "Season and serve",
+          "instruction": "Season the soup to taste with salt and pepper. It can take a lot of salt. Divide the soup among bowls, discarding the ginger. Squeeze lemon juice on top right before serving, and season with other condiments if you like.",
+          "ingredients": [
+            {"from": "finished soup"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "black pepper", "note": "freshly ground, to taste"},
+            {"item": "lemon", "note": "cut into wedges, for serving"},
+            {
+              "or": [{"item": "soy sauce"}, {"item": "sesame oil"}, {"item": "chile oil"}, {"item": "chile crisp"}, {"item": "scallion sauce"}],
+              "note": "or other condiments, for serving",
+              "optional": true
+            }
+          ],
+          "source": ["6.1", "6.2", "6.3", "6.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Storing",
+          "text": "The soup keeps in an airtight container for up to 4 days in the refrigerator, or up to 1 month in the freezer. The barley will swell and soften over time.",
+          "source": ["5.5", "5.6"]
+        },
+        {
+          "title": "About this soup",
+          "text": "Homestyle Chinese soups, particularly Cantonese ones, distill the essence of bony meat and vegetables into subtle broths. This one does the same without simmering a huge pot for hours. It uses proportionally less water and cooks in under an hour, so the broth is deeply flavorful, the meat still juicy, and the vegetables and barley tender with an ideal bite.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        },
+        {
+          "title": "Flavor",
+          "text": "The soup is warming with ginger, and ideal for recovering from a cold. If you prefer a punchier flavor, dress it up with bold condiments.",
+          "source": ["intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Readers disagree about how much flavor the broth has. One found the soup pretty bland, and another found the broth subtle and leaned on the condiments. Two more expect slightly flavored water, or not much taste without a lot of salt, from so few drumsticks or so short a cooking time. One doubts that 4 drumsticks can make a rich broth with 8 cups of water. Against that, one called the broth delicious, light and flavorful, and had added a couple of chicken feet. Another, who followed the recipe exactly with 5 drumsticks, called the soup amazing with soy sauce and lemon.",
+          "tried": [12, 24],
+          "said": [18, 26, 28],
+          "against": [11, 19]
+        },
+        {
+          "says": "Use chicken broth instead of water, one reader suggests, and homemade is best. Another made the soup with broth, after sautéing the vegetables, and found it yummy.",
+          "tried": [10],
+          "said": [3],
+          "change": [
+            {"step": "boil-water", "item": "water", "set": {"item": "chicken broth"}},
+            {"step": "boil-water", "replace": ["Bring the water to a boil", "Bring the broth to a boil"]},
+            {"step": "boil-water", "replace": ["Bring the water to a boil in", "Bring the broth to a boil in"]},
+            {"step": "boil-water", "makes": "boiling broth"},
+            {"step": "boil-chicken", "item": "boiling water", "remove": true},
+            {"step": "boil-chicken", "add": {"from": "boiling broth"}},
+            {"step": "boil-chicken", "replace": ["to the boiling water", "to the boiling broth"]},
+            {"step": "simmer-carrots", "replace": ["When the water returns", "When the broth returns"]}
+          ]
+        },
+        {
+          "says": "Next time, one reader may use 4 cups of water and 4 cups of chicken bone broth. They will also increase the ginger.",
+          "said": [12],
+          "change": [
+            {"step": "boil-water", "item": "water", "set": {"qty": "4 cups"}},
+            {"step": "boil-water", "add": {"qty": "4 cups", "item": "chicken bone broth"}},
+            {"step": "boil-water", "replace": ["Bring the water to a boil in", "Bring the water and broth to a boil in"]},
+            {"step": "cut-vegetables", "item": "fresh ginger", "set": {"note": "scrubbed or peeled; the reader will use more, amount not given"}}
+          ]
+        },
+        {
+          "says": "One reader added some chicken base for more flavor, and found the soup excellent. Another, who had not made it yet, would add chicken Better Than Bouillon.",
+          "tried": [6],
+          "said": [5],
+          "change": [
+            {"step": "boil-water", "add": {"item": "chicken base", "note": "amount not given"}},
+            {"step": "boil-water", "replace": ["Bring the water to a boil in", "Bring the water and chicken base to a boil in"]}
+          ]
+        },
+        {
+          "says": "Sauté the onion and carrots first to sweeten them, one reader suggests. It is classic French preparation for soup vegetables. Another sautéed theirs with leeks before following the recipe.",
+          "tried": [10],
+          "said": [3]
+        },
+        {
+          "says": "The barley was not completely cooked for one reader, who ate it anyway. Another doubts that barley can cook in 10 to 15 minutes. A third answered them that the recipe’s tip says to use pearled barley, which cooks faster because the outer husk has been removed.",
+          "tried": [10],
+          "said": [16, 17]
+        },
+        {
+          "says": "One reader suggests cooking the barley separately, to your taste, and adding it when you serve. Another remembers their grandmother cooking pasta on the side for her chicken soup, so that the leftovers did not turn mushy and starchy.",
+          "said": [3, 27],
+          "change": [
+            {"step": "simmer-barley", "item": "pearled barley", "remove": true},
+            {"step": "simmer-barley", "replace": ["Simmer the cabbage and barley", "Simmer the cabbage"]},
+            {"step": "simmer-barley", "replace": ["Stir in the cabbage and barley and adjust", "Stir in the cabbage and adjust"]},
+            {"step": "simmer-barley", "replace": ["until the barley and vegetables are tender", "until the vegetables are tender"]},
+            {
+              "step": "simmer-barley",
+              "addStep": {
+                "id": "cook-barley",
+                "title": "Cook the barley separately",
+                "instruction": "Cook the barley in a separate pot until it is done to your taste.",
+                "minutes": {"wait": "until ready"},
+                "ingredients": [{"qty": "1/2 cup", "item": "pearled barley"}],
+                "makes": "cooked barley"
+              }
+            },
+            {"step": "serve", "add": {"from": "cooked barley"}},
+            {"step": "serve", "replace": ["Divide the soup among bowls, discarding the ginger.", "Divide the soup among bowls, discarding the ginger, and add the cooked barley."]}
+          ]
+        },
+        {
+          "says": "One reader used farro in place of the barley, because that is what they had. It was an excellent soup.",
+          "tried": [6],
+          "change": [
+            {"step": "simmer-barley", "item": "pearled barley", "set": {"item": "farro"}},
+            {"step": "simmer-barley", "replace": ["Simmer the cabbage and barley", "Simmer the cabbage and farro"]},
+            {"step": "simmer-barley", "replace": ["Stir in the cabbage and barley", "Stir in the cabbage and farro"]},
+            {"step": "simmer-barley", "replace": ["until the barley and vegetables", "until the farro and vegetables"]}
+          ]
+        },
+        {
+          "says": "Several readers used chicken thighs instead of drumsticks, and liked the soup. One used 4. One used bone-in, skin-on thighs and was glad of the extra meat. Another reader thinks thighs would be a much better choice.",
+          "tried": [6, 11, 12],
+          "said": [20],
+          "change": [
+            {"step": "boil-chicken", "item": "chicken drumsticks", "set": {"item": "chicken thighs", "also": null, "note": "bone-in, skin-on"}},
+            {"step": "shred-chicken", "replace": ["Transfer the drumsticks", "Transfer the thighs"]}
+          ]
+        },
+        {
+          "says": "One reader liked the drumsticks. Their thin skin added just the right amount of fat, and their dense bones gave a creamy, gelatinous texture.",
+          "tried": [19]
+        },
+        {
+          "says": "Asked whether the drumsticks are whole legs, one reader answered that they are not: a whole leg is a drumstick and a thigh.",
+          "said": [23]
+        },
+        {
+          "says": "One reader added a couple of chicken feet, and the broth was light and flavorful. Another says that feet need pressure cooking, or long, slow cooking, before the collagen turns to gelatin, and that 30 minutes of regular cooking would not be enough. They say the same of backs.",
+          "tried": [11],
+          "said": [21]
+        },
+        {
+          "says": "You cannot make a chicken soup in half an hour, one reader argues, because it takes 6 hours to draw everything out of the bones. Another agrees, and would cook bones or a carcass down slowly and freeze the broth.",
+          "said": [26, 29]
+        },
+        {
+          "says": "There is no need to throw away the ginger, two readers say. One of them calls it still flavorful and healthful.",
+          "said": [21, 24],
+          "change": [{"step": "serve", "replace": ["Divide the soup among bowls, discarding the ginger.", "Divide the soup among bowls, ginger and all."]}]
+        },
+        {
+          "says": "One reader sees no need to discard the skin and the foam either, because they are rich in protein.",
+          "said": [21],
+          "change": [
+            {"step": "boil-chicken", "replace": [", skimming off and discarding any foam that rises to the surface", ""]},
+            {"step": "simmer-carrots", "replace": [" Skim off the foam occasionally and discard it.", ""]},
+            {"step": "simmer-barley", "replace": [" Skim off the foam and discard it.", ""]},
+            {"step": "shred-chicken", "replace": ["Use tongs or 2 forks to remove and discard the skin, then pull off the meat in large chunks. Return the meat to the soup.", "Use tongs or 2 forks to pull off the skin and the meat in large chunks. Return them to the soup."]}
+          ]
+        },
+        {
+          "says": "One reader says to keep the bones in the soup, because some people love to chew them after a long boil to get to the marrow.",
+          "said": [14],
+          "change": [
+            {"step": "shred-chicken", "replace": ["Return the meat to the soup.", "Return the meat and the bones to the soup."]},
+            {"step": "shred-chicken", "replace": ["If you are not serving all the soup right away, return the bones to it too, so that they keep enriching the broth. Discard them before serving.", ""]}
+          ]
+        },
+        {
+          "says": "Two readers used green cabbage instead of napa, and both found the soup very good.",
+          "tried": [6, 22],
+          "change": [{"step": "cut-cabbage", "item": "napa cabbage", "set": {"item": "green cabbage"}}]
+        },
+        {
+          "says": "One reader added an extra carrot. Another wanted still more carrot after adding to theirs.",
+          "tried": [22, 24],
+          "change": [{"step": "cut-vegetables", "item": "carrots", "set": {"qty": "3"}}]
+        },
+        {
+          "says": "Two readers suggest celery. One of them says it is not very Asian.",
+          "said": [5, 24]
+        },
+        {
+          "says": "One reader, who had made something like this with whatever was in the kitchen, says napa cabbage in soup is a treat. They added white beans, which were also an eye-opener.",
+          "tried": [25]
+        },
+        {
+          "says": "The condiments give the soup its character, several readers found. One relied on soy sauce and toasted sesame oil, one added a splash of soy sauce and a squeeze of lemon, and one a few dashes of Trader Joe’s chili crisp seasoning.",
+          "tried": [12, 19, 22]
+        },
+        {
+          "says": "Rolling the carrot between cuts is called roll-cutting, a classic Chinese method, one reader says. Another knows it from Japanese cooking as rangiri, and says it helps the pieces cook more evenly or soak up more flavor.",
+          "said": [2, 4]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 7, 8, 9, 13, 15]
+}

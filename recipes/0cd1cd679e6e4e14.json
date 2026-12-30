@@ -1,0 +1,334 @@
+{
+  "id": "0cd1cd679e6e4e14",
+  "sourceHash": "371aa24e5eb6",
+  "recipes": [
+    {
+      "name": "Miso Chicken",
+      "yield": "Serves 4",
+      "totalMinutes": 45,
+      "equipment": [{"item": "roasting pan", "qty": "1", "grows": true}, {"item": "instant-read thermometer"}],
+      "steps": [
+        {
+          "id": "mix-coating",
+          "title": "Heat the oven and mix the miso coating",
+          "instruction": "Heat the oven to 425°F. In a large bowl, combine the butter, miso, honey, rice vinegar and black pepper. Mix with a spatula or spoon until well combined.",
+          "ingredients": [
+            {"qty": "4 tablespoons", "item": "unsalted butter", "note": "softened"},
+            {"or": [{"qty": "1/2 cup", "item": "white miso"}, {"item": "red miso", "note": "for a more intense result, amount not given"}]},
+            {"qty": "2 tablespoons", "item": "honey"},
+            {"qty": "1 tablespoon", "item": "rice vinegar", "note": "do not use seasoned rice vinegar"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "makes": "miso coating",
+          "source": ["1.1", "1.2", "intro.5"]
+        },
+        {
+          "id": "coat-chicken",
+          "title": "Coat the chicken",
+          "instruction": "Add the chicken to the bowl and massage the miso coating all over it.",
+          "ingredients": [
+            {"from": "miso coating"},
+            {"qty": "8", "also": "2 1/2 to 3 pounds", "item": "chicken thighs", "note": "skin-on, bone-in"}
+          ],
+          "makes": "coated chicken",
+          "source": ["2.1"]
+        },
+        {
+          "id": "roast-chicken",
+          "title": "Roast the chicken",
+          "instruction": "Place the chicken in a single layer in a roasting pan and slide it into the oven. Roast until the skin is golden brown and crisp and the internal temperature of the meat is 160 to 165°F, 30 to 40 minutes. Turn the pieces over once or twice as they roast.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "coated chicken"}],
+          "source": ["2.2", "2.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "White or red miso",
+          "text": "White miso is milder than the aged version known as red miso. You could certainly use red for a more intense result.",
+          "source": ["intro.4", "intro.5"]
+        },
+        {
+          "title": "Other uses",
+          "text": "Mixing unsalted butter with salty, fungal Japanese miso paste is a surefire way to add immense flavor to a simple weeknight meal. Here it goes on chicken thighs, but you could easily use it on salmon or flounder, or on corn or potatoes.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The coating can get very dark. For one reader it blackened before the chicken was done, though it was not burnt. Another’s was charred black after 25 minutes, and they wonder if butter is the right ingredient. A third baked the thighs at 392°F and the skin still came out burnt. Another kept to 425°F, after reading the comments, and the chicken came out great.",
+          "tried": [2, 8, 3, 14]
+        },
+        {"says": "At 425°F, one reader’s thighs were silky tender and thoroughly baked in 25 to 30 minutes.", "tried": [19], "change": [
+          {"step": "roast-chicken", "replace": ["30 to 40 minutes", "25 to 30 minutes"]},
+          {"step": "roast-chicken", "minutes": {"wait": 25}}
+        ]},
+        {
+          "says": "One reader thinks the chicken needs a bit more time at a lower temperature, 375°F, to brown well. They had also used red miso, half the butter, and chunks of squash and onion.",
+          "said": [25]
+        },
+        {
+          "says": "One reader used a convection oven at 400°F, and it crisped the skin fine. They say you may have to experiment a bit with your own setup.",
+          "tried": [22],
+          "change": [{"step": "mix-coating", "replace": ["Heat the oven to 425°F.", "Heat a convection oven to 400°F."]}]
+        },
+        {
+          "says": "One reader used a broiler pan. They cooked the chicken for about 25 minutes on one side, flipped it, and broiled it for about 5 minutes more. It was a hit.",
+          "tried": [13],
+          "change": [
+            {"step": "roast-chicken", "replace": ["in a roasting pan", "in a broiler pan"]},
+            {
+              "step": "roast-chicken",
+              "replace": [
+                "Roast until the skin is golden brown and crisp and the internal temperature of the meat is 160 to 165°F, 30 to 40 minutes. Turn the pieces over once or twice as they roast.",
+                "Roast for about 25 minutes on one side. Flip the pieces, then broil until the skin is golden brown and crisp and the internal temperature of the meat is 160 to 165°F, about 5 minutes more."
+              ]
+            },
+            {"step": "roast-chicken", "minutes": {"wait": 25, "active": 5}}
+          ]
+        },
+        {
+          "says": "One reader used foil for easy, effortless cleanup, a tip from another reviewer. Two others also suggest lining the pan with foil, and one of those says a nonstick surface would do instead.",
+          "tried": [10],
+          "said": [19, 23],
+          "change": [{"step": "roast-chicken", "replace": ["in a roasting pan", "in a roasting pan lined with foil"]}]
+        },
+        {
+          "says": "One reader, whose favorite this is, says to line the pan with parchment.",
+          "said": [12],
+          "change": [{"step": "roast-chicken", "replace": ["in a roasting pan", "in a roasting pan lined with parchment"]}]
+        },
+        {
+          "says": "Three readers would use less butter. One found the amount excessive and used half. Another, who has made the chicken three times, suggests trying half. The third thinks there is too much for this recipe.",
+          "tried": [25, 22],
+          "said": [19],
+          "change": [{"step": "mix-coating", "item": "unsalted butter", "set": {"qty": "2 tablespoons"}}]
+        },
+        {
+          "says": "One reader used tahini instead of butter, with boneless thighs on an outdoor grill, and they were delicious. Another thinks that swapping in tahini or sesame oil is right on.",
+          "tried": [11],
+          "said": [22],
+          "change": [
+            {"step": "mix-coating", "item": "unsalted butter", "remove": true},
+            {"step": "mix-coating", "add": {"item": "tahini", "note": "amount not given"}},
+            {"step": "mix-coating", "replace": ["combine the butter, miso,", "combine the tahini, miso,"]}
+          ]
+        },
+        {
+          "says": "One reader says to skip the butter, and to add a tablespoon or two of tahini for richness if you are in the mood. They call it glorious, and not greasy.",
+          "said": [17],
+          "change": [
+            {"step": "mix-coating", "item": "unsalted butter", "remove": true},
+            {"step": "mix-coating", "add": {"qty": "1 to 2 tablespoons", "item": "tahini", "note": "for richness", "optional": true}},
+            {"step": "mix-coating", "replace": ["combine the butter, miso, honey, rice vinegar and black pepper.", "combine the miso, honey, rice vinegar, black pepper and, if you like, the tahini."]}
+          ]
+        },
+        {
+          "says": "One reader used red miso and worried while coating the chicken that they had overdone it. Once the miso had caramelized with the chicken fat, they thought it arguably the most toothsome chicken they had ever tasted. Another also used red, and found the dish yummy.",
+          "tried": [16, 25]
+        },
+        {
+          "says": "One reader used a mild white miso and felt something was missing, though the chicken was still delicious. They would like to try red, or another with a little more flavor.",
+          "tried": [15]
+        },
+        {"says": "One reader found the chicken a bit too salty, and wonders about more honey and less miso.", "tried": [2]},
+        {
+          "says": "One reader added a splash of soy sauce, along with red miso.",
+          "tried": [25],
+          "change": [
+            {"step": "mix-coating", "item": "white miso", "remove": true},
+            {"step": "mix-coating", "add": {"item": "red miso", "note": "amount not given"}},
+            {"step": "mix-coating", "add": {"item": "soy sauce", "note": "a splash"}},
+            {"step": "mix-coating", "replace": ["miso, honey, rice vinegar", "miso, soy sauce, honey, rice vinegar"]}
+          ]
+        },
+        {
+          "says": "One reader used brown sugar in place of the honey.",
+          "tried": [18],
+          "change": [
+            {"step": "mix-coating", "item": "honey", "set": {"item": "brown sugar", "qty": null, "note": "amount not given"}},
+            {"step": "mix-coating", "replace": ["miso, honey,", "miso, brown sugar,"]}
+          ]
+        },
+        {
+          "says": "One reader used a splash of sriracha instead of black pepper.",
+          "tried": [20],
+          "change": [
+            {"step": "mix-coating", "item": "black pepper", "set": {"item": "sriracha", "note": "a splash"}},
+            {"step": "mix-coating", "replace": ["rice vinegar and black pepper", "rice vinegar and sriracha"]}
+          ]
+        },
+        {"says": "Adding za’atar, pimentón or both to the coating gives more depth of flavor, one reader says.", "said": [22]},
+        {
+          "says": "One reader grated some fresh garlic and a shallot into the coating, tucked some of it under the skin, and marinated the chicken overnight. They roasted it at 425°F, and it came out great.",
+          "tried": [14],
+          "change": [
+            {"step": "mix-coating", "replace": ["Heat the oven and mix the miso coating", "Mix the miso coating"]},
+            {"step": "mix-coating", "replace": ["Heat the oven to 425°F. In a large bowl", "In a large bowl"]},
+            {"step": "mix-coating", "add": {"item": "garlic", "note": "fresh, grated, amount not given"}},
+            {"step": "mix-coating", "add": {"qty": "1", "item": "shallot", "note": "grated"}},
+            {"step": "mix-coating", "replace": ["rice vinegar and black pepper", "rice vinegar, black pepper, garlic and shallot"]},
+            {"step": "coat-chicken", "replace": ["Coat the chicken", "Coat the chicken and marinate it overnight"]},
+            {"step": "coat-chicken", "replace": ["all over it.", "all over it, tucking some under the skin. Marinate overnight."]},
+            {"step": "coat-chicken", "minutes": {"wait": "overnight"}},
+            {"step": "roast-chicken", "replace": ["Place the chicken", "Heat the oven to 425°F. Place the chicken"]}
+          ]
+        },
+        {
+          "says": "For the most flavor, one reader suggests slathering the coating under the skin as well as on top.",
+          "said": [19],
+          "change": [{"step": "coat-chicken", "replace": ["all over it.", "all over it, under the skin as well as on top."]}]
+        },
+        {
+          "says": "The recipe makes a lot of coating. One reader says there is plenty for 12 thighs. Another says it makes a ton, and suggests two packs of skinless thighs next time.",
+          "tried": [19, 13],
+          "change": [{"step": "coat-chicken", "item": "chicken thighs", "set": {"qty": "12", "also": null}}]
+        },
+        {
+          "says": "One reader skinned and cut up a whole chicken, and marinated it for 24 hours in half the amount of coating. The dark meat came to temperature in only 20 minutes and the light meat in 10, though they think their oven runs hot. They turned the pieces halfway through.",
+          "tried": [18],
+          "change": [
+            {"step": "mix-coating", "replace": ["Heat the oven and mix the miso coating", "Mix the miso coating"]},
+            {"step": "mix-coating", "replace": ["Heat the oven to 425°F. In a large bowl", "In a large bowl"]},
+            {"step": "mix-coating", "item": "unsalted butter", "set": {"qty": "2 tablespoons"}},
+            {"step": "mix-coating", "item": "white miso", "set": {"qty": "1/4 cup"}},
+            {"step": "mix-coating", "item": "honey", "set": {"qty": "1 tablespoon"}},
+            {"step": "mix-coating", "item": "rice vinegar", "set": {"qty": "1 1/2 teaspoons"}},
+            {"step": "coat-chicken", "item": "chicken thighs", "set": {"item": "whole chicken", "qty": "1", "also": null, "note": "skinned and cut up"}},
+            {"step": "coat-chicken", "replace": ["Coat the chicken", "Coat the chicken and marinate it for 24 hours"]},
+            {"step": "coat-chicken", "replace": ["all over it.", "all over it. Marinate for 24 hours."]},
+            {"step": "coat-chicken", "minutes": {"wait": 1440}},
+            {"step": "roast-chicken", "replace": ["Place the chicken", "Heat the oven to 425°F. Place the chicken"]},
+            {
+              "step": "roast-chicken",
+              "replace": [
+                "Roast until the skin is golden brown and crisp and the internal temperature of the meat is 160 to 165°F, 30 to 40 minutes. Turn the pieces over once or twice as they roast.",
+                "Roast until the internal temperature of the meat is 160 to 165°F, about 10 minutes for the light meat and 20 minutes for the dark meat. Turn the pieces halfway through."
+              ]
+            },
+            {"step": "roast-chicken", "minutes": {"wait": 10}}
+          ]
+        },
+        {
+          "says": "One reader left the skin on half of the chicken and took it off the rest. They find the skin pretty tasty, but the result was fine both ways.",
+          "tried": [30],
+          "change": [
+            {"step": "coat-chicken", "item": "chicken thighs", "set": {"note": "bone-in, skin removed"}},
+            {"step": "roast-chicken", "replace": ["until the skin is golden brown and crisp and the internal temperature", "until the internal temperature"]}
+          ]
+        },
+        {
+          "says": "For boneless, skinless thighs, one reader says to roast at 375°F for 30 minutes, turning them at least twice and spooning the melted sauce over them as they cook, then finish them under the broiler. They found the dish excellent.",
+          "said": [21],
+          "change": [
+            {"step": "mix-coating", "replace": ["425°F", "375°F"]},
+            {"step": "coat-chicken", "item": "chicken thighs", "set": {"note": "boneless, skinless", "also": null}},
+            {
+              "step": "roast-chicken",
+              "replace": [
+                "Roast until the skin is golden brown and crisp and the internal temperature of the meat is 160 to 165°F, 30 to 40 minutes. Turn the pieces over once or twice as they roast.",
+                "Roast until the internal temperature of the meat is 160 to 165°F, 30 minutes. Turn the pieces over at least twice, and spoon the melted sauce over them as they cook. Finish under the broiler."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader baked boneless, skinless chicken breasts at 375°F for 30 minutes, and says it could have been less. They were nicely caramelized and very tasty.",
+          "tried": [20],
+          "change": [
+            {"step": "mix-coating", "replace": ["425°F", "375°F"]},
+            {"step": "coat-chicken", "item": "chicken thighs", "set": {"item": "chicken breasts", "qty": null, "also": null, "note": "boneless, skinless, amount not given"}},
+            {
+              "step": "roast-chicken",
+              "replace": [
+                "until the skin is golden brown and crisp and the internal temperature of the meat is 160 to 165°F, 30 to 40 minutes.",
+                "until the internal temperature of the meat is 160 to 165°F, 30 minutes or less."
+              ]
+            }
+          ]
+        },
+        {"says": "Two readers cooked the chicken on a grill, and both found it delicious. One says the miso and honey made beautiful grill marks. The other used tahini instead of butter, and boneless thighs.", "tried": [6, 11]},
+        {"says": "One reader put the paste on salmon. The butter cut down on the miso flavor, but they did not mind the fillets basting in it.", "tried": [7]},
+        {"says": "One reader roasted the chicken on top of eggplant. It came out watery, and they think it would be better to cook the two separately and then combine them.", "tried": [1]},
+        {
+          "says": "One reader added chunks of peeled butternut squash and red onion.",
+          "tried": [25],
+          "change": [
+            {"step": "roast-chicken", "add": {"item": "butternut squash", "note": "peeled, in chunks, amount not given"}},
+            {"step": "roast-chicken", "add": {"item": "red onion", "note": "in chunks, amount not given"}},
+            {"step": "roast-chicken", "replace": ["Place the chicken in a single layer in a roasting pan", "Place the chicken in a single layer in a roasting pan with the squash and onion"]}
+          ]
+        },
+        {
+          "says": "One reader deglazed the pan with white wine and reduced it to make a sauce.",
+          "tried": [18],
+          "change": [
+            {"step": "roast-chicken", "makes": ["roasted chicken", "pan juices"]},
+            {
+              "step": "roast-chicken",
+              "addStep": {
+                "id": "make-pan-sauce",
+                "title": "Make a pan sauce",
+                "instruction": "Take the chicken out of the pan. Deglaze the pan with the white wine and reduce it for a sauce to serve with the chicken.",
+                "ingredients": [{"from": "roasted chicken"}, {"from": "pan juices"}, {"item": "white wine", "note": "amount not given"}]
+              }
+            }
+          ]
+        },
+        {
+          "says": "One reader garnished the chicken with cilantro and scallions.",
+          "tried": [18],
+          "change": [
+            {"step": "roast-chicken", "add": {"item": "cilantro", "note": "to garnish"}},
+            {"step": "roast-chicken", "add": {"item": "scallions", "note": "to garnish"}},
+            {"step": "roast-chicken", "replace": ["once or twice as they roast.", "once or twice as they roast. Garnish with cilantro and scallions."]}
+          ]
+        },
+        {
+          "says": "One reader, on their second time making it, says to garnish the chicken with thinly sliced scallions or black sesame seeds right after it comes out of the oven.",
+          "said": [27],
+          "change": [
+            {"step": "roast-chicken", "add": {"or": [{"item": "scallions", "note": "thinly sliced, to garnish"}, {"item": "black sesame seeds", "note": "to garnish"}]}},
+            {"step": "roast-chicken", "replace": ["once or twice as they roast.", "once or twice as they roast. Garnish with the scallions or sesame seeds right after the chicken comes out of the oven."]}
+          ]
+        },
+        {
+          "says": "One reader suggests a dip on the side, and a sprinkle of cilantro. The dip is sriracha, garlic, ginger, lime juice, chicken broth, sugar and salt, blended until completely smooth and bright red.",
+          "said": [28],
+          "change": [
+            {"step": "roast-chicken", "makes": "roasted chicken"},
+            {
+              "step": "roast-chicken",
+              "addStep": {
+                "id": "make-dip",
+                "title": "Blend the chili dip and serve",
+                "instruction": "Put everything except the chicken and cilantro in a blender, and blend until completely smooth and bright red. Sprinkle the chicken with the cilantro and serve the dip on the side.",
+                "ingredients": [
+                  {"qty": "1 tablespoon", "item": "lime juice"},
+                  {"qty": "2 tablespoons", "item": "chicken broth"},
+                  {"qty": "2 teaspoons", "item": "sugar"},
+                  {"qty": "4 tablespoons", "item": "sriracha"},
+                  {"qty": "4 cloves", "item": "garlic"},
+                  {"qty": "1 (1-inch) piece", "item": "fresh ginger", "note": "peeled"},
+                  {"qty": "1 pinch", "item": "salt"},
+                  {"from": "roasted chicken"},
+                  {"item": "cilantro", "note": "a sprinkle"}
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "says": "One reader who has made this several times rests the thighs for a few minutes, then pulls off the skin and meat in pieces as large as possible, so that there are no bones to deal with. For more oomph they suggest cilantro and a homemade chili sauce, but the saved comment ends before the sauce.",
+          "tried": [29],
+          "change": [{"step": "roast-chicken", "replace": ["once or twice as they roast.", "once or twice as they roast. Rest the thighs for a few minutes, then pull off the skin and meat in pieces as large as possible."]}]
+        },
+        {
+          "says": "One reader served it on a bed of steamed Swiss chard, a good vehicle for the sauce, with Moroccan-spiced spaghetti squash with chickpeas and dates. Another served it with green beans, and mushrooms sautéed with soy sauce and sherry.",
+          "tried": [20, 18]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [4, 5, 9, 24, 26]
+}

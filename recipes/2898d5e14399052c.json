@@ -13,7 +13,7 @@
     {
       "source": "Steam the bao … Repeat with the remaining batch",
       "problem": "Two overlapping batches: the second is shaped while the first rises, and then has to rise and steam in turn. A chain of steps can only show one of them.",
-      "did": "Gave the second batch its own step during the first rise, and said in a \"repeat\" to steam it afterwards."
+      "did": "Gave the second batch its own step during the first rise, which ends by letting it rise too, and said in a \"repeat\" to steam it afterwards."
     }
   ],
   "recipes": [
@@ -85,7 +85,7 @@
           "during": "rise-dough",
           "part": "Filling",
           "title": "Mix the filling",
-          "instruction": "In a medium bowl, combine the pork, soy sauces, Shaoxing wine, sugar, white pepper, sesame oil and salt. Mix with a spatula, always in one direction. This is said to align the fibers of the meat, work in air and make a fluffier filling.",
+          "instruction": "In a medium bowl, combine the pork, light and dark soy sauces or whatever soy sauce you have, Shaoxing wine, mirin, sherry or sake, and the sugar, white pepper, sesame oil and salt. Mix with a spatula, always in one direction. This is said to align the fibers of the meat, work in air and make a fluffier filling.",
           "ingredients": [
             {"qty": "3/4 pound", "also": "350 g", "item": "ground pork", "note": "fatty"},
             {"or": [
@@ -104,7 +104,7 @@
             {"qty": "1/2 teaspoon", "item": "table salt"}
           ],
           "asides": [
-            {"kind": "or", "text": "If you can’t get fatty ground pork, you can add {1 teaspoon} of pork lard or butter to the filling."}
+            {"kind": "or", "text": "Alternatively, Betty Liu suggests adding {1 teaspoon} of pork lard or butter to the filling."}
           ],
           "makes": "mixed pork",
           "source": ["4.1", "4.2", "live.16", "live.17"]
@@ -171,14 +171,11 @@
           "id": "shape-second-batch",
           "during": "rise-bao",
           "part": "Shaping and steaming",
-          "title": "Set up the steamer and start the second batch",
-          "instruction": "Set up your steamer. You can use several bamboo steaming trays, or a stock pot with steaming inserts. Then begin shaping the second batch of bao with the other half of the dough and the rest of the filling, starting from “Roll out a round of dough”.",
+          "title": "Set up the steamer and shape the second batch",
+          "instruction": "Set up your steamer. You can use several bamboo steaming trays, or a stock pot with steaming inserts. Then begin shaping the second batch of bao with the other half of the dough and the rest of the filling, starting from “Roll out a round of dough”. When the whole batch is shaped, cover it and let it rise in a warm place for 15 to 20 minutes too, while you steam the first batch.",
           "ingredients": [{"from": "dough halves", "qty": "the rest"}, {"from": "pork filling", "qty": "the rest"}],
-          "asides": [
-            {"kind": "know", "text": "The page does not say how long the second batch should rise. The first batch rises for 15 to 20 minutes."}
-          ],
           "makes": "second batch of bao",
-          "source": ["10.1", "11.1", "11.2", "11.3"]
+          "source": ["10.1", "11.1", "11.2", "11.3", "12.2"]
         },
         {
           "id": "steam-bao",
@@ -188,7 +185,7 @@
           "minutes": {"wait": 15, "per": "batch"},
           "ingredients": [{"from": "risen bao"}, {"from": "second batch of bao"}],
           "asides": [
-            {"kind": "repeat", "text": "Steam the second batch the same way, until all the bao are steamed and cooked through."}
+            {"kind": "repeat", "text": "When the second batch has risen, steam it the same way, until all the bao are steamed and cooked through."}
           ],
           "source": ["12.1", "12.2", "13.1"]
         }

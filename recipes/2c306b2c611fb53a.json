@@ -1,0 +1,240 @@
+{
+  "id": "2c306b2c611fb53a",
+  "sourceHash": "88aef3db2f0a",
+  "recipes": [
+    {
+      "name": "Burst Cherry Tomato Orzotto",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 50,
+      "equipment": [{"item": "large Dutch oven or heavy-bottomed pot, with a lid", "qty": "1", "grows": true}],
+      "before": [
+        {
+          "title": "Tomatoes",
+          "text": "The orzotto is only as good as the tomatoes you use, so use the best ones you can get your hands on. It is at its best with cherry tomatoes at the peak of their season.",
+          "source": ["intro.1", "intro.5"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soften-aromatics",
+          "title": "Soften the shallot and garlic",
+          "instruction": "Heat the olive oil in a large Dutch oven or heavy-bottomed pot over medium heat for about 30 seconds. Add the shallot and salt and cook, stirring often, until the shallot is translucent and fragrant, 2 to 3 minutes. Add the garlic and chile flakes and cook, stirring constantly, until fragrant, about 30 seconds more.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "1 large", "also": "about 1/3 cup", "item": "shallot", "note": "chopped"},
+            {"qty": "1 teaspoon", "item": "salt"},
+            {"qty": "1 tablespoon", "also": "3 to 4 large cloves", "item": "garlic", "note": "grated"},
+            {"qty": "1/4 to 1/2 teaspoon", "item": "chile flakes"}
+          ],
+          "makes": "softened shallot and garlic",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "burst-tomatoes",
+          "title": "Cook the tomatoes until they burst",
+          "instruction": "Add the tomatoes, basil sprig and water to the pot and cover it. Increase the heat to medium-high and cook, covered, until the tomatoes are very soft and burst easily when you press them with a wooden spoon or spatula, about 8 minutes.",
+          "minutes": {"wait": 8},
+          "ingredients": [
+            {"from": "softened shallot and garlic"},
+            {"qty": "1 1/2 pounds", "item": "cherry tomatoes"},
+            {"qty": "1 sprig", "item": "basil"},
+            {"qty": "1 1/4 cups", "item": "water"}
+          ],
+          "makes": "soft tomatoes",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "reduce-tomatoes",
+          "title": "Crush the tomatoes and cook them down",
+          "instruction": "Press the tomatoes against the side of the pot with the back of a wooden spoon or spatula until all of them are broken down. Adjust the heat as needed to keep a steady yet gentle boil. Cover and continue to cook, stirring occasionally, until the liquid has thickened, turned slightly deeper in color and reduced by about half, 6 to 10 minutes. It will go from very brothy to the texture of tomato soup. This concentrated mixture is what flavors the broth, and then the orzo.",
+          "minutes": {"wait": 6},
+          "ingredients": [{"from": "soft tomatoes"}],
+          "makes": "thickened tomatoes",
+          "source": ["3.1", "3.2", "4.1", "4.2", "intro.2", "intro.3"]
+        },
+        {
+          "id": "cook-orzo",
+          "title": "Cook the orzo in the tomatoes and broth",
+          "instruction": "Stir in the orzo, broth and salt and bring to a boil over high heat, 4 to 5 minutes. Lower the heat to keep a simmer and cook until the orzo is tender and saucy, 9 to 10 minutes more. Stir every minute or two, making sure to scrape the bottom of the pot so that nothing sticks. The stirring also releases the pasta’s starch, which makes the dish more like a saucy risotto.",
+          "minutes": {"active": 13},
+          "ingredients": [
+            {"from": "thickened tomatoes"},
+            {"qty": "1 pound", "item": "orzo"},
+            {"or": [
+              {"qty": "1 quart", "also": "4 cups", "item": "low-sodium vegetable broth"},
+              {"qty": "1 quart", "also": "4 cups", "item": "low-sodium chicken broth"}
+            ]},
+            {"qty": "1/4 teaspoon", "item": "salt"}
+          ],
+          "makes": "cooked orzo",
+          "source": ["5.1", "5.2", "intro.4"]
+        },
+        {
+          "id": "finish",
+          "title": "Stir in the cheese, butter and basil, and serve",
+          "instruction": "Take the pot off the heat and discard the basil sprig. Stir in the Parmesan, butter, lemon juice and chopped basil until silky and evenly combined. Taste, and season with salt as needed. Serve immediately, topped with more Parmesan if you like.",
+          "ingredients": [
+            {"from": "cooked orzo"},
+            {"qty": "2/3 cup", "item": "Parmesan", "note": "grated"},
+            {"qty": "1 tablespoon", "item": "unsalted butter"},
+            {"qty": "1 1/2 teaspoons", "item": "lemon juice", "note": "fresh"},
+            {"qty": "1 cup", "item": "basil", "note": "leaves, tightly packed, then roughly chopped"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "Parmesan", "note": "more, grated, for serving"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Topping each serving with a handful of arugula is a wonderful way to add more greens and a bit of fresh, peppery zing."}
+          ],
+          "source": ["6.1", "6.2", "6.3", "6.4", "intro.4", "intro.6"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The tomatoes make a difference, says one reader in Italy, who gets amazing little tomatoes of several varieties. Having read the comments from people who did not love the dish, they repeat that it will be as good as the tomatoes you use.",
+          "tried": [6]
+        },
+        {
+          "says": "One reader used ripe, sweet grape tomatoes, and found it delicious.",
+          "tried": [5],
+          "change": [{"step": "burst-tomatoes", "item": "cherry tomatoes", "set": {"item": "grape tomatoes"}}]
+        },
+        {"says": "One reader found it sweeter than they expected. They might try it with canned tomatoes in the winter.", "tried": [30]},
+        {
+          "says": "One reader found it much easier to break up the tomatoes with a potato masher than with a wooden spoon.",
+          "tried": [20],
+          "change": [
+            {
+              "step": "reduce-tomatoes",
+              "replace": ["Press the tomatoes against the side of the pot with the back of a wooden spoon or spatula until", "Crush the tomatoes in the pot with a potato masher until"]
+            }
+          ]
+        },
+        {
+          "says": "One reader used an immersion blender for the tomatoes.",
+          "tried": [5],
+          "change": [
+            {
+              "step": "reduce-tomatoes",
+              "replace": ["Press the tomatoes against the side of the pot with the back of a wooden spoon or spatula until", "Blend the tomatoes in the pot with an immersion blender until"]
+            }
+          ]
+        },
+        {
+          "says": "One reader usually finds one-pot pasta too starchy. They made this as written and found it delicious. They say to add everything, especially the fresh basil, the butter at the end, the lemon and the Parmesan.",
+          "tried": [2]
+        },
+        {"says": "The lemon at the end makes a real difference, one reader says. Another says it puts the finishing touch on the dish and highlights the flavor of the tomato.", "tried": [16, 23]},
+        {"says": "Good broth, homemade if you can, really adds to the rich, creamy texture, one reader says.", "tried": [16]},
+        {
+          "says": "One reader left out the butter, because the dish was creamy enough with the Parmesan.",
+          "tried": [12],
+          "change": [
+            {"step": "finish", "item": "unsalted butter", "remove": true},
+            {"step": "finish", "replace": ["Parmesan, butter, lemon juice", "Parmesan, lemon juice"]},
+            {"step": "finish", "replace": ["Stir in the cheese, butter and basil, and serve", "Stir in the cheese and basil, and serve"]}
+          ]
+        },
+        {
+          "says": "To use up Parmesan rinds, one reader says to simmer a 1-by-2-inch piece with the tomatoes while they reduce, in place of the grated cheese. It adds richness and depth.",
+          "said": [13],
+          "change": [
+            {"step": "reduce-tomatoes", "add": {"qty": "1", "item": "Parmesan rind", "note": "a 1-by-2-inch piece"}},
+            {"step": "reduce-tomatoes", "replace": ["Cover and continue to cook", "Add the Parmesan rind. Cover and continue to cook"]},
+            {"step": "finish", "item": "Parmesan", "remove": true},
+            {"step": "finish", "item": "Parmesan", "remove": true},
+            {"step": "finish", "replace": ["Stir in the Parmesan, butter, lemon juice", "Stir in the butter, lemon juice"]},
+            {"step": "finish", "replace": ["Serve immediately, topped with more Parmesan if you like.", "Serve immediately."]},
+            {"step": "finish", "replace": ["Stir in the cheese, butter and basil, and serve", "Stir in the butter and basil, and serve"]}
+          ]
+        },
+        {
+          "says": "One reader put all the basil in at the beginning by accident, and it still tasted amazing.",
+          "tried": [25],
+          "change": [
+            {"step": "finish", "item": "basil", "remove": true},
+            {"step": "burst-tomatoes", "add": {"qty": "1 cup", "item": "basil", "note": "leaves, tightly packed, then roughly chopped"}},
+            {"step": "burst-tomatoes", "replace": ["Add the tomatoes, basil sprig and water", "Add the tomatoes, basil sprig, chopped basil and water"]},
+            {"step": "finish", "replace": ["butter, lemon juice and chopped basil", "butter and lemon juice"]},
+            {"step": "finish", "replace": ["Stir in the cheese, butter and basil, and serve", "Stir in the cheese and butter, and serve"]}
+          ]
+        },
+        {
+          "says": "One reader used whole wheat orzo.",
+          "tried": [25],
+          "change": [{"step": "cook-orzo", "item": "orzo", "set": {"note": "whole wheat"}}]
+        },
+        {
+          "says": "One reader used lemon orzo, and it was delicious.",
+          "tried": [1],
+          "change": [{"step": "cook-orzo", "item": "orzo", "set": {"note": "lemon orzo"}}]
+        },
+        {"says": "One reader did not have enough orzo, so added farro. They were also short of fresh basil, and added fresh thyme and oregano. It was delicious.", "tried": [15]},
+        {
+          "says": "Two readers who like spice wanted more chile flakes: one added extra, and one would. If you are averse to spice, a third suggests using the lower amount, or leaving the flakes out and using black pepper at the end.",
+          "tried": [6],
+          "said": [26, 19]
+        },
+        {
+          "says": "One reader suggests smoked paprika in place of the chile flakes.",
+          "said": [18],
+          "change": [
+            {"step": "soften-aromatics", "item": "chile flakes", "set": {"item": "smoked paprika"}},
+            {"step": "soften-aromatics", "replace": ["garlic and chile flakes", "garlic and smoked paprika"]}
+          ]
+        },
+        {"says": "One reader liked the good kick from the chile, and can also see making a more summery version with lemon zest and no chile.", "tried": [22]},
+        {
+          "says": "One reader added a few diced anchovies for extra umami while sautéing the shallot and garlic.",
+          "tried": [4],
+          "change": [
+            {"step": "soften-aromatics", "add": {"item": "anchovies", "note": "a few, diced"}},
+            {"step": "soften-aromatics", "replace": ["Add the shallot and salt", "Add the shallot, anchovies and salt"]}
+          ]
+        },
+        {"says": "One reader added some white wine.", "tried": [27]},
+        {
+          "says": "One reader added about 4 ounces of spinach in the last few minutes of simmering, and topped the dish with Italian sausage. It was super tasty.",
+          "tried": [8],
+          "change": [
+            {"step": "cook-orzo", "add": {"qty": "about 4 ounces", "item": "fresh spinach"}},
+            {"step": "cook-orzo", "replace": ["so that nothing sticks.", "so that nothing sticks. Add the spinach in the last few minutes."]},
+            {"step": "finish", "add": {"item": "Italian sausage", "note": "for serving; amount not given"}},
+            {"step": "finish", "replace": ["topped with more Parmesan if you like.", "topped with the sausage, and more Parmesan if you like."]}
+          ]
+        },
+        {
+          "says": "One reader made a second batch with 2 tablespoons of chopped fresh red pepper added to the boiling tomatoes, and a handful of chopped spinach added when it was done. It was also delicious.",
+          "tried": [7],
+          "change": [
+            {"step": "burst-tomatoes", "add": {"qty": "2 tablespoons", "item": "red pepper", "note": "fresh, chopped"}},
+            {"step": "burst-tomatoes", "replace": ["Add the tomatoes, basil sprig and water", "Add the tomatoes, red pepper, basil sprig and water"]},
+            {"step": "finish", "add": {"qty": "1 handful", "item": "fresh spinach", "note": "chopped"}},
+            {"step": "finish", "replace": ["Taste, and season", "Stir in the spinach. Taste, and season"]}
+          ]
+        },
+        {"says": "One reader added kale toward the end, and sliced smoked sausage for protein. The smokiness was divine, they say, and they may try shrimp next.", "tried": [12]},
+        {"says": "Two readers topped it with arugula, as the recipe suggests, and thought it was delicious or outstanding. One used a handful of baby arugula.", "tried": [16, 20]},
+        {"says": "One reader added a few extra tomatoes and some jarred artichokes, with an excellent result.", "tried": [6]},
+        {
+          "says": "For protein, two readers suggest adding cannellini beans. One says to add a can, and the other to add them at the end.",
+          "said": [10, 17],
+          "change": [
+            {"step": "finish", "add": {"qty": "1 can", "item": "canned cannellini beans"}},
+            {"step": "finish", "replace": ["Taste, and season", "Stir in the cannellini beans. Taste, and season"]}
+          ]
+        },
+        {"says": "Readers served it with roasted chicken, topped with a piece of salmon cooked low and slow, or reheated the next day with grilled shrimp.", "tried": [4, 24, 27]},
+        {"says": "Children liked it, including a 1-year-old and a 3-year-old. One reader’s family, with a grandmother and kids, loved it too.", "tried": [4, 19]},
+        {"says": "It reminded one reader of SpaghettiOs for grown-ups, in a good way.", "tried": [28]},
+        {
+          "says": "One reader cut the recipe in half and it made plenty, and another made about a third of it for 2 people. A third, also cooking for two, used 4 ounces of orzo, which is 2/3 cup dry, with 1 cup of broth and 1/2 pound of tomatoes.",
+          "tried": [9, 11, 16]
+        },
+        {"says": "Two readers made the whole recipe for 2 people, and had leftovers.", "tried": [5, 12]},
+        {"says": "It reheats well, one reader says. Another thought the orzo was, if anything, even better after 24 hours, when the flavors had melded.", "tried": [21, 24]}
+      ]
+    }
+  ],
+  "readersSkipped": [3, 14, 29]
+}

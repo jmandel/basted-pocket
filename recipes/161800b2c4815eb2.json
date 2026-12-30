@@ -139,7 +139,7 @@
           "says": "One reader used beef, because their father refuses to eat lamb, and it was really delicious too.",
           "tried": [1],
           "change": [
-            {"step": "cook-lamb", "item": "ground lamb", "set": {"item": "ground beef", "qty": null, "note": "amount not given"}},
+            {"step": "cook-lamb", "item": "ground lamb", "set": {"item": "ground beef"}},
             {"step": "cook-lamb", "replace": ["Cook the lamb with", "Cook the beef with"]},
             {"step": "cook-lamb", "replace": ["garlic and lamb", "garlic and beef"]}
           ]
@@ -148,7 +148,7 @@
           "says": "One reader trying to eat less meat used Impossible Burger in place of the lamb. They found the flavors outstanding.",
           "tried": [4],
           "change": [
-            {"step": "cook-lamb", "item": "ground lamb", "set": {"item": "plant-based ground meat", "qty": null, "note": "Impossible Burger, amount not given"}},
+            {"step": "cook-lamb", "item": "ground lamb", "set": {"item": "plant-based ground meat", "note": "Impossible Burger"}},
             {"step": "cook-lamb", "replace": ["Cook the lamb with", "Cook the plant-based meat with"]},
             {"step": "cook-lamb", "replace": ["garlic and lamb", "garlic and plant-based meat"]}
           ]
@@ -196,7 +196,7 @@
           "tried": ["live.6"],
           "change": [
             {"step": "simmer-stew", "item": "fresh spinach", "remove": true},
-            {"step": "simmer-stew", "add": {"item": "kale", "note": "amount not given"}},
+            {"step": "simmer-stew", "add": {"qty": "2 cups", "item": "kale", "note": "chopped"}},
             {"step": "simmer-stew", "replace": ["the spinach and the water", "the kale and the water"]}
           ]
         },
@@ -208,7 +208,7 @@
           "says": "One reader used dry vermouth in place of the water, and found the flavors deep. They also nearly doubled the whole spices.",
           "tried": [5],
           "change": [
-            {"step": "simmer-stew", "item": "water", "set": {"item": "dry vermouth", "qty": null, "note": "amount not given"}},
+            {"step": "simmer-stew", "item": "water", "set": {"item": "dry vermouth"}},
             {"step": "simmer-stew", "replace": ["the spinach and the water", "the spinach and the vermouth"]}
           ]
         },

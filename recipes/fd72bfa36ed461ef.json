@@ -180,7 +180,7 @@
       ],
       "readers": [
         {
-          "says": "Baking times varied. One reader got a perfectly golden top and a creamy middle at 40 minutes, after a couple of sad flops, and thinks the timing is the secret. Two were happy at 45 minutes, and one found 50 minutes perfect.",
+          "says": "Baking times varied. One reader got a perfectly golden top and a creamy middle at 40 minutes, after a couple of sad flops, and thinks the timing is the secret. Two were happy at 45 minutes, one of them with xylitol in place of the sugar, and one found 50 minutes perfect.",
           "tried": ["live.41", "live.40", "live.66", "live.42"]
         },
         {
@@ -203,6 +203,7 @@
             {"step": "cool-cake", "replace": ["Cool at least 2 hours", "Cool 1 1/2 hours"]},
             {"step": "cool-cake", "replace": ["on the counter for at least 2 hours.", "on the counter for 1 1/2 hours."]},
             {"step": "cool-cake", "minutes": {"wait": 90}},
+            {"step": "bake-cake", "replace": [" The center firms up in the refrigerator.", ""]},
             {"step": "chill-cake", "removeStep": true},
             {"step": "serve", "item": "chilled cheesecake", "remove": true},
             {"step": "serve", "add": {"from": "cooled cheesecake"}},
@@ -243,7 +244,7 @@
           ]
         },
         {
-          "says": "One reader replaced the sugar one for one with powdered monk fruit sweetener, for friends with diabetes. No one could tell the difference, and the top still turned gorgeously golden, which had worried them.",
+          "says": "One reader replaced the sugar one for one with powdered monk fruit sweetener, for friends with diabetes. No one could tell the difference, there was no funky aftertaste, and the top still turned gorgeously golden, which had worried them.",
           "tried": [6],
           "change": [
             {"step": "beat-cream-cheese", "item": "superfine sugar", "remove": true},
@@ -275,9 +276,9 @@
         },
         {"says": "One reader serves it with a morello cherry compote, for extra zing.", "tried": ["live.59"]},
         {"says": "One reader served it from its burnt parchment in the middle of the table, and everyone was astonished at how good it was.", "tried": [8]},
-        {"says": "One reader pointed out that if eggs are lighter than water, 220 g of eggs should be more than 200 ml, and asked how many grams to use. There was no answer.", "said": ["live.49"]}
+        {"says": "One reader pointed out that if eggs are lighter than water, 220 g of eggs should be more than 200 ml, and asked how many grams to use. There was no answer.", "said": [["live.48", "live.49"]]}
       ]
     }
   ],
-  "readersSkipped": [1, 3, 4, 5, 7, 10, "live.44", "live.45", "live.46", "live.47", "live.48", "live.51", "live.53", "live.54", "live.55", "live.56", "live.57", "live.58", "live.61", "live.62", "live.63", "live.67", "live.68", "live.81"]
+  "readersSkipped": [1, 3, 4, 5, 7, 10, "live.44", "live.45", "live.46", "live.47", "live.51", "live.53", "live.54", "live.55", "live.56", "live.57", "live.58", "live.61", "live.62", "live.63", "live.67", "live.68", "live.81"]
 }

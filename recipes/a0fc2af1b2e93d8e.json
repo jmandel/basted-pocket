@@ -148,8 +148,8 @@
           ]
         },
         {
-          "says": "Two readers cut the sugar in the sauce a little, and were happy with the result. One of them had also doubled the sauce, and used soy sauce. Another had used fish sauce, and added a little tamarind paste.",
-          "tried": [3, "live.28"]
+          "says": "Two readers cut the sugar in the sauce a little, and were happy with the result. One of them had also doubled the sauce, and used soy sauce. The other had used fish sauce, and added a little tamarind paste.",
+          "tried": [3, ["live.28", "page.4.6"]]
         },
         {
           "says": "One reader, who makes this often, usually uses maple syrup in place of the sugar, in a smaller quantity, and adds a teaspoon of sesame oil to the sauce.",
@@ -162,15 +162,15 @@
           ]
         },
         {
-          "says": "One reader doubled the sauce, because they had made extra noodles.",
+          "says": "One of the readers who cut the sugar doubled the sauce, because they had made extra noodles.",
           "tried": [3]
         },
         {
-          "says": "One reader spent quite a bit of time making a vegan fish sauce for this, and found that the recipe definitely doesn’t need it. They will use soy sauce next time.",
+          "says": "The same reader who found the turmeric a bit overpowering spent quite a bit of time making a vegan fish sauce for this, and found that the recipe definitely doesn’t need it. They will use soy sauce next time.",
           "tried": [4]
         },
         {
-          "says": "One reader used fish sauce, because it was what they had, and added about half a teaspoon of tamarind paste. They also doubled the egg to make up for having less of other ingredients.",
+          "says": "The other reader who cut the sugar used fish sauce, because it was what they had, and added about half a teaspoon of tamarind paste. They also doubled the egg to make up for having less of other ingredients.",
           "tried": ["live.28"],
           "change": [
             {"step": "make-sauce", "item": "soy sauce", "remove": true},
@@ -187,12 +187,13 @@
           "tried": ["live.25"]
         },
         {
-          "says": "One reader had no tofu, and used spindly cauliflower and broccoli sprouts from the garden, with some matchstick carrots. They found it a great, fast and easy recipe that welcomes substitutions and omissions.",
+          "says": "The same reader who was glad to go without tamarind paste had no tofu, and used spindly cauliflower and broccoli sprouts from the garden, with some matchstick carrots. They found it a great, fast and easy recipe that welcomes substitutions and omissions.",
           "tried": ["live.25"]
         },
         {
           "says": "Asked about the vinegar, the author, Heidi, says that plain white vinegar from any grocery is what she means. She has also had good success with white rice vinegar.",
           "tried": ["live.9"],
+          "said": ["live.8"],
           "change": [{"step": "make-sauce", "item": "white vinegar", "set": {"item": "rice vinegar", "note": "white"}}]
         },
         {
@@ -212,10 +213,10 @@
           "tried": [1]
         },
         {
-          "says": "One reader quickly sautéed the vegetables with some crushed ginger, chile and a dash more soy sauce.",
+          "says": "The reader who added carrots for color quickly sautéed the vegetables with some crushed ginger, chile and a dash more soy sauce.",
           "tried": ["live.11"]
         },
-        {"says": "One reader added mushrooms, along with regular broccoli.", "tried": [3]},
+        {"says": "The same reader who doubled the sauce added mushrooms, along with regular broccoli.", "tried": [3]},
         {
           "says": "One reader used both the celery and the sprouts, to get more vegetables in. The whole family loved it, even a husband who hates tofu.",
           "tried": [5],
@@ -227,8 +228,8 @@
           ]
         },
         {
-          "says": "One reader used what they had: broccoli, cashews in place of the peanuts, brown rice noodles, and no green onions, bean sprouts or celery. It was still delicious.",
-          "tried": ["page.4.5"],
+          "says": "The same reader who used fish sauce and tamarind paste made this with what they had: broccoli, cashews in place of the peanuts, brown rice noodles, and no green onions, bean sprouts or celery. It was still delicious.",
+          "tried": [["page.4.5", "page.4.6", "live.28"]],
           "change": [
             {"step": "soak-noodles", "item": "rice noodles", "set": {"note": "brown rice noodles, dried"}},
             {"step": "cook-broccolini", "item": "broccolini", "set": {"qty": null, "item": "broccoli", "note": "amount not given"}},
@@ -246,8 +247,8 @@
           "tried": ["live.30"]
         },
         {
-          "says": "One reader’s family all wanted seconds, and there wasn’t enough. They plan to double it next time, because tofu and noodles come in 16-ounce packages.",
-          "tried": ["live.24"]
+          "says": "The same reader whose noodles were still firm says that everyone wanted seconds, and there wasn’t enough. They plan to double it next time, because tofu and noodles come in 16-ounce packages.",
+          "tried": [["live.23", "live.24"]]
         }
       ]
     }

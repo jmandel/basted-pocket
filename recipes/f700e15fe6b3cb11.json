@@ -118,8 +118,11 @@
           "instruction": "Put the eggs in a quart-size zip-top bag. Carefully pour in the marinade, along with its spices. Marinate cracked “marble” eggs for 24 hours, or peeled eggs overnight.",
           "minutes": {"wait": 1440},
           "ingredients": [{"from": "cracked eggs"}, {"from": "cooled marinade"}],
+          "asides": [
+            {"kind": "know", "text": "The page does not say whether to refrigerate the eggs while they marinate. It keeps leftover eggs in the refrigerator, still in the marinade."}
+          ],
           "makes": "tea eggs",
-          "source": ["7.1", "7.2"]
+          "source": ["7.1", "7.2", "9.1"]
         },
         {
           "id": "serve",
@@ -138,7 +141,7 @@
         {
           "says": "One reader found they had no plain black tea bags and used oolong. It was still really great.",
           "tried": [4],
-          "change": [{"step": "simmer-marinade", "item": "black tea", "set": {"item": "oolong tea", "also": null, "note": "tea bags"}}]
+          "change": [{"step": "simmer-marinade", "item": "black tea", "set": {"item": "oolong tea"}}]
         },
         {"says": "One reader found these even better than the ones from a local Chinese restaurant. They can’t wait to use them for Asian-inspired deviled eggs.", "tried": [1]}
       ]
