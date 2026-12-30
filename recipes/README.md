@@ -28,6 +28,8 @@ bun run generate                     # build the site; recipe pages are in dist/
     "name": "<dish>",
     "yield": "Serves <n>",
     "totalMinutes": 90,
+    "equipment": [{ "item": "<tool>", "qty": "1", "grows": true }],
+    "before": [{ "text": "<advice to read first>", "source": ["intro.2"] }],
     "steps": [
       { "id": "<verb-thing>", "part": "<component>", "title": "<verb first>", "instruction": "<what to do>",
         "minutes": { "active": 2, "wait": 30 },
@@ -48,7 +50,9 @@ bun run generate                     # build the site; recipe pages are in dist/
 
 - **Only one or two things wrong?** Leave out `recipes` and give just `title`, `description`, `totalMinutes` or `yield` beside `id`.
 - **`totalMinutes` and `yield`** are the source's. Leave them out if it gives none. Never add up the steps.
-- **`minutes`** holds only times the source states, using the low end of a range. `wait` means you can walk away.
+- **`minutes`** holds only times the source states, using the low end of a range. `wait` means you can walk away, and is `"until ready"` when the source gives a sign but no time, such as a rise "until doubled". Add `"atLeast": true` for a minimum, and `"per": "side"` (or "batch", "pancake") when the time is not for the whole step.
+- **`equipment`** lists what a cook needs to know about before starting: particular pans, a thermometer, a stand mixer, racks. Leave out bowls, knives and spoons. `{ "item": "9-inch springform pan", "qty": "1", "grows": true }` says that a double recipe takes two; leave `grows` out for things you need one of regardless.
+- **`before`** is advice for the whole recipe that is no use afterwards: how far ahead to start, which ingredient makes or breaks it, a tip that covers several steps. It has the same shape as `notes`, and is shown first. Keep it to what changes how someone would go about it.
 - **`part`** names a component with its own ingredients, such as a sauce, or the putting together at the end: "To serve". It is never a time of day. Every step after the first `part` needs one, or it falls under the heading above it.
 - **`makes`** names what a later step will use, and can be a list: `["cooked chicken", "chicken stock"]`. `from` uses those names.
 - **`source`** lists the source sentences a step carries, by the numbers `recipes source` prints under `sentences`: `"3.2"` is the second sentence of step 3. Every sentence belongs to a step or a note, and one that covers two jobs can belong to both. The page's introduction is numbered `"intro.2"`, and the paragraphs around the recipe, such as tips, questions and storage advice, `"page.12"`. Use both where they hold advice. The page shows these words when a reader switches to the original, so list them in reading order. `check` compares every amount, time and temperature in the step with the sentences it cites. On a page read live, ingredient lines are numbered too: cite them in the step that uses them.
@@ -62,7 +66,7 @@ bun run generate                     # build the site; recipe pages are in dist/
 - **`also`** is the same amount said another way by the source: `"112 g"`, `"about 6 pounds"`, `"4 small"` for "2 large tomatoes or 4 small", or a list of several. No amount ever goes in `note`.
 - **`fixed`: true** marks an amount that does not change with the servings, such as frying oil that fills the pot halfway.
 - **Amounts are read by the site**, which scales them and turns them into grams. `check` rejects one it cannot read. Never convert one yourself; if the site lacks a unit, report it.
-- **An amount or step the saved page lost** is said plainly: "amount not saved" in the `note`, and in `corrections` what is missing and that the original has it.
+- **`incomplete`** says what a cook would be missing when the saved page lost a main amount, or a step. It is shown before everything else. Lost amounts are also said plainly in place: "amount not saved" in the `note`, and in `corrections` what is missing and that the original has it.
 - **No amount?** Leave `qty` out and say what it is for in `note`: "to taste", "for serving". Salt and pepper are two rows.
 - **`item`** is what you would buy, by a name `config/foods.json` knows. Forms you would buy separately are separate foods: dried and canned chickpeas, fresh and dried dill. What you do to it goes in `note`, and how it is cut or packed uses these words, because they change what a cup weighs: chopped, sliced, diced, grated, shredded, crumbled, mashed, packed, sifted, melted, cooked, whole, leaves. "Minced" is read as chopped and "torn" as leaves.
 - **Split between steps?** Give each step its own amount, in the step's own unit. "Half" and "the remaining 3 tablespoons" are fine to work out.
@@ -117,6 +121,7 @@ Record it whenever you had to bend something: an amount left in a sentence, a no
 - **Disagreement is a finding.** Say both sides and cite both: `notes` agree, `against` do not. Never average them or pick the winner.
 - **Say how sure it is** in plain words: one reader, several, most. Say when they had not tried it.
 - **Keep it theirs.** Report what they did and found. Do not turn one kitchen's result into a rule or add your own advice.
+- **One finding, one change.** If two readers did different things, write two findings. A change has to do everything its finding says, and keep the signs and warnings of the sentence it replaces.
 - **Every note is accounted for,** cited by a finding or listed in `readersSkipped`, so leaving something out is a decision and not an oversight.
 - **`change`** is there when a finding could be applied to the recipe, so a reader can tick it. It names the step and says exactly what to do: `replace` words in the instruction or title, `set` fields on an ingredient (`"item": "sour cream", "set": { "item": "Greek yogurt" }`), `add` one, or `remove` one, as `true`. It can also give the step new `minutes`, put a new step after it with `addStep`, or drop it with `removeStep`, and `{ "recipe": { "yield": "...", "totalMinutes": 60 } }` changes the whole recipe's. To replace an either/or, remove it by the name of any option and add the new row. Only include it when the note is specific enough to follow; "less salt" is a finding without a change, "half the salt" can have one.
 

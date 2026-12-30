@@ -17,7 +17,7 @@ import './new/catalog.ts';
 import { catalogErrors, findFood, FOODS, foodsIn, lineage } from './new/foods.ts';
 import { findUnit, readAll, readAmount, readNumber } from './new/amount.ts';
 import { CUP, grams, unclearForms } from './new/weights.ts';
-import { plainSentence, sentence } from './new/lines.ts';
+import { plain, plainSentence, sentence } from './new/lines.ts';
 import { parseLinksMarkdown } from './parseLinks.ts';
 
 const links = (() => {
@@ -157,12 +157,13 @@ function leadingAmount(line: string): string | undefined {
 }
 
 const FIELDS = {
-  file: ['id', 'sourceHash', 'basis', 'title', 'description', 'totalMinutes', 'yield', 'corrections', 'misfits', 'readersSkipped', 'recipes'],
-  recipe: ['name', 'yield', 'totalMinutes', 'steps', 'notes', 'readers'],
+  file: ['id', 'sourceHash', 'basis', 'title', 'description', 'totalMinutes', 'yield', 'corrections', 'incomplete', 'misfits', 'readersSkipped', 'recipes'],
+  recipe: ['name', 'yield', 'totalMinutes', 'steps', 'equipment', 'before', 'notes', 'readers'],
+  tool: ['item', 'qty', 'grows', 'note'],
   finding: ['says', 'notes', 'against', 'change'], change: ['step', 'recipe', 'minutes', 'addStep', 'removeStep', 'replace', 'item', 'set', 'remove', 'add'],
   step: ['id', 'part', 'title', 'instruction', 'during', 'minutes', 'ingredients', 'makes', 'source'],
   advice: ['text', 'source'],
-  misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional', 'unclear'], choice: ['or', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note'],
+  misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait', 'atLeast', 'per'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional', 'unclear'], choice: ['or', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note'],
 };
 
 /** `look` holds questions for the rereader. They do not fail a file. */
@@ -207,6 +208,11 @@ function check(overlay: Overlay, id: string): Result {
     fields(r, 'recipe', at || 'the recipe');
     const ids = new Set<string>();
     const made = new Map<string, boolean>();
+    for (const t of r.equipment ?? []) {
+      fields(t, 'tool', `${at}equipment`);
+      if (!t.item) errors.push(`${at}a piece of equipment has no item`);
+      if (t.qty && !readAmount(t.qty)) errors.push(`${at}equipment: "${t.qty}" is not an amount the site can read`);
+    }
     r.steps.forEach((step, n) => {
       const where = `${at}step ${n + 1}`;
       fields(step, 'step', where);
@@ -330,7 +336,7 @@ function check(overlay: Overlay, id: string): Result {
   const original = sourceSentences(id, scraped);
   const carried = new Set<string>();
   for (const r of overlay.recipes) {
-    for (const x of [...r.steps, ...(r.notes ?? [])]) {
+    for (const x of [...r.steps, ...(r.notes ?? []), ...(r.before ?? [])]) {
       if (typeof x !== 'object') { errors.push(`a note has to be { "text", "source" }: "${x}"`); continue; }
       const where = 'text' in x ? 'a note' : `"${x.title}"`;
       if ('text' in x) fields(x, 'advice', where);
@@ -357,7 +363,7 @@ function check(overlay: Overlay, id: string): Result {
     for (const { n, text } of [i.qty ?? [], i.also ?? []].flat().flatMap(measured)) if (!known.has(n)) errors.push(`${text} of ${'item' in i ? i.item : i.from} is not in the source`);
   }
   // Each step is compared with the very sentences it cites, so a number cannot move to another step.
-  const parts = overlay.recipes.flatMap(r => [...r.steps, ...(r.notes ?? [])]).filter(x => typeof x === 'object');
+  const parts = overlay.recipes.flatMap(r => [...r.steps, ...(r.notes ?? []), ...(r.before ?? [])]).filter(x => typeof x === 'object');
   const anywhere = units([...original.values()]);
   for (const x of parts) {
     const where = 'text' in x ? 'a note' : `"${x.title}"`;
@@ -384,10 +390,18 @@ function check(overlay: Overlay, id: string): Result {
   for (const { b } of overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => ({ b }))))) {
     if (!ownNames(b.item).some(n => everything.includes(n))) look.push(`is "${b.item}" what the source means? It never uses that name`);
   }
+  // Paragraphs around the recipe that no step or note uses, leaving out those that only repeat the recipe itself.
+  const said = new Set(scraped.flatMap(r => [...r.lines!.map(l => l.item), ...r.steps.map(s => s.instruction)]).join(' ').toLowerCase().match(/[a-z]{4,}/g) ?? []);
+  for (const [n, paragraph] of original) {
+    if (!n.startsWith('page.') || carried.has(n)) continue;
+    const own = paragraph.toLowerCase().match(/[a-z]{4,}/g) ?? [];
+    if (own.length > 5 && own.filter(w => !said.has(w)).length / own.length > 0.35) look.push(`not used: ${n} "${paragraph.slice(0, 160)}"`);
+  }
+
   // Every reader note is cited or deliberately skipped, and every change can be made and leaves a recipe the site can read.
   const findings = overlay.recipes.flatMap(r => (r.readers ?? []).map(f => ({ r, f })));
-  if (findings.length || overlay.readersSkipped) {
-    const count = buildEntry(links.find(l => l.id === id)!, 0).notes.length;
+  const count = buildEntry(links.find(l => l.id === id)!, 0).notes.length;
+  if (count || findings.length || overlay.readersSkipped) {
     const cited = new Set([...findings.flatMap(({ f }) => [...f.notes, ...(f.against ?? [])]), ...(overlay.readersSkipped ?? [])]);
     for (const n of cited) if (n < 1 || n > count) errors.push(`there is no reader note ${n}`);
     const left = Array.from({ length: count }, (_, i) => i + 1).filter(n => !cited.has(n));
@@ -398,6 +412,7 @@ function check(overlay: Overlay, id: string): Result {
       for (const c of f.change ?? []) fields(c, 'change', where);
       const { recipe: changed, failed } = applyChanges(r, f.change ?? []);
       for (const c of failed) errors.push(`${where}: this change does not fit the recipe: ${JSON.stringify(c)}`);
+      if (f.change) look.push(`${where} makes this: ${[...changed.steps.filter(x => JSON.stringify(x) !== JSON.stringify(r.steps.find(y => y.id === x.id))).map(x => `"${plainSentence(`${x.title}. ${x.instruction}`)}" [${(x.ingredients ?? []).map(i => (isMade(i) ? i.from : plain(i))).join('; ')}]`), ...(f.change.some(c => c.recipe) ? [JSON.stringify(f.change.find(c => c.recipe)!.recipe)] : [])].join(' ')}`);
       for (const s of changed.steps.filter((x, k) => JSON.stringify(x) !== JSON.stringify(r.steps[k]))) {
         marked(s.instruction, where);
         for (const b of (s.ingredients ?? []).flatMap(i => (isMade(i) ? [] : eachBought(i)))) {

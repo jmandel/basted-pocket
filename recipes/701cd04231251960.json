@@ -3,24 +3,14 @@
   "sourceHash": "ab2619f89749",
   "misfits": [
     {
+      "source": "Put some oil and butter in cast iron skillet and placed in oven while it heated (reader note 27)",
+      "problem": "Two findings that belong together, heating the skillet first and using cast iron, change the same words. Whichever is ticked second no longer fits, and neither can say what to do when the other is on.",
+      "did": "Kept them apart. With both ticked, the cast-iron change is not made."
+    },
+    {
       "source": "3/4 cup grated Gruyère cheese (about 3 ounces)",
       "problem": "Two readers found that the two amounts disagree: 3 ounces is far more than 3/4 cup, and that much cheese stops the puff. \"also\" shows them as the same amount, and the site takes its grams from the ounces, the figure readers warn about.",
       "did": "Kept both, as the source has them. A reader finding warns about it, and its change drops the ounces."
-    },
-    {
-      "source": "3/4 cup grated Gruyère cheese (about 3 ounces)",
-      "problem": "The checker wants \"shredded\" or \"diced\" and does not know \"grated\", though the guide lists it and the row gives its own weight.",
-      "did": "Kept \"grated\", so the file does not pass until the food table has a density for it."
-    },
-    {
-      "source": "3 tablespoons unsalted butter … eggs (readers: put the pan in the oven, let the batter rest, then add the butter)",
-      "problem": "The readers’ most repeated advice changes the order of the work across three steps. A change can only replace words and rows inside a step. It cannot add, move or split one.",
-      "did": "Put the pan in the \"Heat the oven\" step and rewrote the first words of the baking step. It works because the batter is made in between."
-    },
-    {
-      "source": "Bake until puffed and dark golden, 30 minutes (readers: 20 to 25 minutes)",
-      "problem": "A change can alter the title and the instruction but not \"minutes\", so a reader who ticks the shorter time still has 30 minutes there.",
-      "did": "Changed the words only."
     },
     {
       "source": "Add a dash of tobasco and a tad of Dijon … A pinch of HDP rounds it out (reader note 2)",
@@ -77,7 +67,7 @@
       ],
       "readers": [
         {
-          "says": "The puff may not puff. It stayed flat for five readers, one of whom had followed the recipe precisely and another who had read the other comments first. Two of them say it was delicious all the same.",
+          "says": "The puff may not puff. It stayed flat for five readers, one of whom had followed the recipe precisely and another who had read the other comments first. Three of them say it was delicious all the same.",
           "notes": [8, 9, 10, 14, 23]
         },
         {
@@ -100,7 +90,7 @@
           "change": [{"step": "make-batter", "replace": ["Stir in the cheese.", "Stir in the cheese. Let the batter rest at room temperature while the oven heats."]}]
         },
         {
-          "says": "Mix everything but the cheese in a blender, to get more air into the batter for a higher puff. Three readers do, and a fourth does so for a similar pancake. One whisked by hand and it turned out fine.",
+          "says": "Mix everything but the cheese in a blender, to get more air into the batter for a higher puff. Two readers do, and a third, who does so for a similar pancake, recommends it here. Another agrees that it helps, but whisked by hand and it turned out fine.",
           "notes": [16, 27, 6, 5],
           "against": [12],
           "change": [{"step": "make-batter", "replace": ["Whisk everything except the cheese together in a bowl until smooth.", "Mix everything except the cheese in a blender until smooth and full of air."]}]
@@ -121,7 +111,7 @@
           ]
         },
         {
-          "says": "For a better puff, start with eggs at room temperature and milk warmed a little past it, 20 to 40 seconds in the microwave, one reader says. Another does the same for a similar pancake, and a third says to bring all the ingredients to room temperature.",
+          "says": "For a better puff, start with eggs at room temperature and milk warmed a little past it, 20 to 40 seconds in the microwave, says one reader who does the same for a similar pancake. Another says to bring all the ingredients to room temperature.",
           "notes": [6, 5, 24],
           "change": [
             {"step": "make-batter", "item": "eggs", "set": {"note": "at room temperature"}},
@@ -133,7 +123,8 @@
           "notes": [7, 11, 27],
           "change": [
             {"step": "bake", "replace": ["Bake the puff 30 minutes", "Bake the puff 20 to 25 minutes"]},
-            {"step": "bake", "replace": ["dark golden, 30 minutes", "dark golden, 20 to 25 minutes"]}
+            {"step": "bake", "replace": ["dark golden, 30 minutes", "dark golden, 20 to 25 minutes"]},
+            {"step": "bake", "minutes": {"wait": 20}}
           ]
         },
         {
@@ -142,7 +133,7 @@
           "change": [{"step": "bake", "replace": ["9-inch ovenproof skillet", "9-inch cast-iron skillet"]}]
         },
         {
-          "says": "For one reader it stuck terribly to the pan, even though the butter was hot when the batter went in.",
+          "says": "For one reader it stuck terribly to the pan, even though the butter was hot when the batter went in. They wonder whether heating the pan in the oven first would prevent it.",
           "notes": [4]
         },
         {

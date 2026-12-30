@@ -2,7 +2,8 @@
   "id": "0617a82b48f7ee81",
   "sourceHash": "4275ac7f299f",
   "corrections": [
-    "The page gives a total time of 2 hours 15 minutes, but the dough has to rest for at least 4 hours. The total is given as written, so it probably leaves the rest out."
+    "The page gives a total time of 2 hours 15 minutes, but the dough has to rest for at least 4 hours. The total is given as written, so it probably leaves the rest out.",
+    "The recipe points to a tip about using store-bought wrappers in place of the dough. The tip was not saved; the original page has it."
   ],
   "misfits": [
     {
@@ -33,27 +34,12 @@
     {
       "source": "see Tip to use store-bought wrappers",
       "problem": "The tip was not saved. Reader note 10 repeats part of it, but a reader finding is presented as something a cook found, not as the recipe’s own advice.",
-      "did": "Left the pointer out of the step, and put what the note says in a reader finding that credits the recipe’s tip."
-    },
-    {
-      "source": "Add 1/4 cup water to the pan (11.4); 1 1/4 cups cold water",
-      "problem": "The checker adds up every water row and compares the total with the one ingredient line, so water that only a step mentions makes the file fail.",
-      "did": "Kept both rows, since the guide asks for them, and left the error."
-    },
-    {
-      "source": "Dust the cut pieces in the bowl with more flour",
-      "problem": "The source never says to put the pieces in a bowl.",
-      "did": "Added the bowl to the cutting step. Its source sentences do not mention it."
+      "did": "Said in the corrections that the tip is missing, left the pointer out of the step, and put what the note says in a reader finding that credits the recipe’s tip."
     },
     {
       "source": "Making dumplings from scratch is a project, but they freeze well (frozen dumplings have no cooking time)",
       "problem": "The recipe never says how to cook them from frozen, or how to steam them, though it mentions both. There is no way to tell a cook that something is missing except in corrections.",
       "did": "Left it out."
-    },
-    {
-      "source": "don’t bother making skins … 4oz garlic chives instead of glass noodles (reader note 1)",
-      "problem": "Both would remove whole steps, and a change can only edit words and bought ingredients inside a step. It cannot remove a step or a \"from\" row.",
-      "did": "Reported them without a change."
     }
   ],
   "recipes": [
@@ -113,7 +99,7 @@
           "during": "rest-dough",
           "part": "Filling",
           "title": "Squeeze and chop the greens",
-          "instruction": "Rinse the blanched greens under cold running water to cool them, then drain. Take a few long strands at a time and squeeze them very dry with your hands. Coarsely chop the dried greens and put them in a food processor. Pulse a few times, until they are chopped into pea-size pieces.",
+          "instruction": "Rinse the blanched greens under cold running water to cool them, then drain. Take a few long strands at a time and squeeze them very dry with your hands. Coarsely chop the squeezed greens and put them in a food processor. Pulse a few times, until they are chopped into pea-size pieces.",
           "ingredients": [{"from": "blanched greens"}],
           "makes": "chopped greens",
           "source": ["4.1", "4.2", "4.3", "4.4"]
@@ -153,7 +139,7 @@
           "instruction": "Start this when the dough has rested for at least 4 hours. Lightly dust a clean surface with flour, pat the dough into a rough rectangle and cut it into {6} equal pieces. Roll one piece into a snake roughly 12 inches long and cut it into 1-inch lengths. Put these in a bowl, dust them with a generous amount of flour and toss to coat. Repeat with the rest of the dough. You should have {72} small pieces.",
           "ingredients": [{"from": "rested dough"}, {"item": "all-purpose flour", "note": "for the work surface and for dusting generously"}],
           "makes": "dough pieces",
-          "source": ["7.1", "7.2", "7.3", "7.4", "7.5"]
+          "source": ["7.1", "7.2", "7.3", "7.4", "7.5", "8.6"]
         },
         {
           "id": "roll-wrappers",
@@ -177,7 +163,7 @@
           "id": "boil-dumplings",
           "part": "Dumplings",
           "title": "Boil the dumplings",
-          "instruction": "Boil the dumplings, or fry them as in the next step. To boil, bring a large pot of water to a boil over high heat. Add the dumplings in batches and boil until the dough is slightly translucent around the edges, about 5 minutes, stirring occasionally so they do not stick to the bottom of the pot. Take them out with a spider and serve them immediately.",
+          "instruction": "You can boil the dumplings or fry them. To fry them, skip to “Or fry the dumplings.” To boil them, bring a large pot of water to a boil over high heat. Add the dumplings in batches and boil until the dough is slightly translucent around the edges, about 5 minutes, stirring occasionally so they do not stick to the bottom of the pot. Take them out with a spider and serve them immediately.",
           "minutes": {"active": 5},
           "ingredients": [{"from": "dumplings"}],
           "makes": "boiled dumplings",
@@ -201,7 +187,7 @@
           "id": "serve",
           "part": "To serve",
           "title": "Serve with vinegar and soy sauce",
-          "instruction": "Serve the dumplings immediately, with rice vinegar and light soy sauce for dipping. Don’t rush to dress them. First savor a few bites unadorned, to taste the filling, then make your own ideal blend of vinegar and soy. The recipe recommends {=3} parts rice vinegar to {=1} part soy sauce. Add chile oil if you like, but do try the dumplings with just the vinegar and soy sauce first.",
+          "instruction": "Serve the dumplings immediately, with rice vinegar and light soy sauce for dipping. Don’t rush to dress them. First savor a few bites unadorned, to taste the filling, then make your own ideal blend of vinegar and soy. A ratio of {=3} parts rice vinegar to {=1} part soy sauce is recommended. Add chile oil if you like, but do try the dumplings with just the vinegar and soy sauce first.",
           "ingredients": [
             {"from": "boiled dumplings", "note": "if you boiled them"},
             {"from": "fried dumplings", "note": "if you fried them"},
@@ -255,8 +241,15 @@
           ]
         },
         {
-          "says": "The same reader uses 4 ounces of garlic chives in place of the mung bean noodles.",
-          "notes": [1]
+          "says": "The same reader uses 4 ounces of garlic chives in place of the mung bean noodles, and thinks this improves the dumplings too.",
+          "notes": [1],
+          "change": [
+            {"step": "soak-noodles", "removeStep": true},
+            {"step": "fold-in-noodles", "item": "soaked noodles", "remove": true},
+            {"step": "fold-in-noodles", "add": {"qty": "4 ounces", "item": "garlic chives"}},
+            {"step": "fold-in-noodles", "replace": ["Fold in the noodles", "Fold in the garlic chives"]},
+            {"step": "fold-in-noodles", "replace": ["Drain the soaked noodles and cut them into 1/4- to 1/2-inch pieces. They help absorb any excess liquid in the filling. Add them to", "Add the garlic chives to"]}
+          ]
         },
         {
           "says": "Cut the noodles as small as you can, one reader says. That keeps stray bits from sticking out when you crimp the edges.",
@@ -281,7 +274,7 @@
           "change": [{"step": "boil-dumplings", "replace": ["and boil until", "and boil gently until"]}]
         },
         {
-          "says": "One reader who found the recipe too complicated recommends the vegan Thai vegetable gyoza from Trader Joe’s.",
+          "says": "One reader who thought these looked very complicated to make recommends the vegan Thai vegetable gyoza from Trader Joe’s.",
           "notes": [9]
         }
       ]

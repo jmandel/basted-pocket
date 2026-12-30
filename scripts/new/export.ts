@@ -37,6 +37,7 @@ const recipeJson = ({ lines, ...r }: Recipe, original?: Map<string, string>) => 
   // The source's own wording of each step, beside ours.
   steps: r.steps.map(({ source, ...s }) => ({ ...s, original: source?.map(n => original?.get(n)).filter(Boolean).join(' ') || undefined })),
   notes: r.notes?.map(n => n.text),
+  before: r.before?.map(n => n.text),
   ingredients: lines ? lines.map(l => ({ text: l.item })) : shoppingList(r).map(i => ({ ...withFoods(i), text: plain(i) })),
 });
 
@@ -47,6 +48,7 @@ function full(e: Entry) {
     video: e.video,
     recipes: e.recipes.map(r => recipeJson(r, e.original)),
     corrections: e.corrections.length ? e.corrections : undefined,
+    incomplete: e.incomplete,
     writtenFrom: e.basis,
     originalWording: e.structured && e.scraped.length ? e.scraped.map(r => recipeJson(r)) : undefined,
     text: e.text.length ? e.text : undefined,
@@ -58,6 +60,8 @@ function recipeMarkdown(r: Recipe, showName: boolean): string {
   const out: string[] = [];
   const facts = [r.totalMinutes && formatMinutes(r.totalMinutes), r.yield].filter(Boolean).join(', ');
   if (showName) out.push(`## ${r.name}`, '', ...(facts ? [facts, ''] : []));
+  if (r.before?.length) out.push(`${showName ? '###' : '##'} Before you start`, '', ...r.before.map(n => `${plainSentence(n.text)}\n`));
+  if (r.equipment?.length) out.push(`${showName ? '###' : '##'} Equipment`, '', ...r.equipment.map(t => `- ${[t.qty, t.item].filter(Boolean).join(' ')}${t.note ? `, ${t.note}` : ''}`), '');
   let part: string | undefined;
   out.push(`${showName ? '###' : '##'} Ingredients`, '');
   const needed = r.lines ? r.lines.map(l => ({ part: undefined, text: l.item })) : shoppingList(r).map(i => ({ part: i.part, text: plain(i) }));
@@ -76,6 +80,7 @@ function recipeMarkdown(r: Recipe, showName: boolean): string {
     for (const i of s.ingredients ?? []) out.push(`   - ${isMade(i) ? `${[i.qty, i.from].filter(Boolean).join(' ')}, from step ${r.steps.findIndex(x => madeBy(x).includes(i.from)) + 1}${i.note ? `, ${i.note}` : ''}` : plain(i)}`);
   });
   if (r.notes?.length) out.push('', ...r.notes.map(n => plainSentence(n.text)));
+  if (r.readers?.length) out.push('', `${showName ? '###' : '##'} What readers found`, '', ...r.readers.map(f => `- ${f.says}`));
   return out.join('\n') + '\n';
 }
 
@@ -89,8 +94,10 @@ function markdown(e: Entry): string {
   return [
     `# ${e.title}\n`,
     e.description && `${e.description}\n`,
+    e.incomplete && `**This recipe is incomplete.** ${e.incomplete}\n`,
     facts + '\n',
     ...e.recipes.map(r => recipeMarkdown(r, e.recipes.length > 1)),
+    e.corrections.length ? `## About this version\n\n${e.corrections.join('\n\n')}\n` : '',
     e.text.length ? `## Text saved from the page\n\n${e.text.join('\n\n')}\n` : '',
     !e.saved && `The page could not be saved. Only the link is available.\n`,
   ].filter(Boolean).join('\n');
@@ -120,7 +127,7 @@ Everything is a static file, read with a plain GET. There is no API key and no s
 - \`content\` is \`recipe\` (${count(e => e.recipes.length > 0)} links), \`text\` (${count(e => !e.recipes.length && e.text.length > 0)} links: article text without separate ingredients), or \`link\` (${count(e => !e.recipes.length && !e.text.length)} links: only the original address is known).
 - A link can hold several recipes, so \`recipes\` is a list. Time and yield are then on each recipe, not on the link.
 - \`ingredients\` is the shopping list. \`ingredients[].text\` is the full line and is always present.
-- \`stepIngredients: true\` (${count(e => e.structured)} links so far) means the recipe was rewritten so that each step lists its own \`ingredients\`, with an amount or \`from\` an earlier step. \`during\` names a step it can be done alongside, and \`minutes\` separates hands-on time from waiting, but only for times the source states, so it does not add up to a total. A row with \`or\` is a choice: every option is complete, and an option that is a list is used together.
+- \`stepIngredients: true\` (${count(e => e.structured)} links so far) means the recipe was rewritten so that each step lists its own \`ingredients\`, with an amount or \`from\` an earlier step. \`during\` names a step it can be done alongside, and \`minutes\` separates hands-on time from waiting, but only for times the source states, so it does not add up to a total: \`atLeast\` marks a minimum, \`per\` a time for one side or batch, and a wait of \"until ready\" has no stated time. \`equipment\` lists tools, and \`before\` is advice to read first. \`incomplete\` says what a damaged copy is missing; do not cook from it alone. A row with \`or\` is a choice: every option is complete, and an option that is a list is used together.
 - Those recipes also give each ingredient a \`food\` key, defined in [foods.json](${SITE}foods.json) with its aisle, allergens (\`contains\`), broader \`kind\` and whether it is a pantry \`staple\`. A food without \`contains\` has no allergen recorded, which does not mean it has none. Two lines with the same \`food\` are the same thing to buy. foods.json also lists the recipes that use each food.
 - \`tags\` were chosen by hand. \`tried-and-true\` marks recipes cooked and liked. \`veg\` is vegetarian and \`gf\` is gluten free, but check the ingredients before relying on either for an allergy.
 - \`totalMinutes\` includes waiting, such as marinating and chilling. If it is missing, the time is unknown.

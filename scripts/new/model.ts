@@ -33,6 +33,27 @@ export const isChoice = (i: StepIngredient): i is Choice => 'or' in i;
 /** The rows of a choice, or the row itself. */
 export const eachBought = (i: Bought | Choice): Bought[] => (isChoice(i) ? i.or.flat() : [i]);
 
+/** Times the source states, using the low end of a range. */
+export interface Minutes {
+  /** Hands-on. */
+  active?: number;
+  /** Time you can walk away. "until ready" when the source gives a sign but no time. */
+  wait?: number | 'until ready';
+  /** The source says at least this long. */
+  atLeast?: boolean;
+  /** What the time is for when it is not the whole step: "side", "batch", "pancake". */
+  per?: string;
+}
+/** A tool worth knowing about before starting. */
+export interface Tool {
+  item: string;
+  /** How many. */
+  qty?: string;
+  /** More are needed when the recipe is made larger: two cakes take two pans. */
+  grows?: boolean;
+  note?: string;
+}
+
 export interface Step {
   id?: string;
   part?: string;
@@ -40,8 +61,7 @@ export interface Step {
   instruction: string;
   /** Id of an earlier, unattended step this one happens alongside. */
   during?: string;
-  /** Times the source states, using the low end of a range: hands-on and waiting. */
-  minutes?: { active?: number; wait?: number };
+  minutes?: Minutes;
   ingredients?: StepIngredient[];
   makes?: string | string[];
   /** The source sentences this step carries, as numbered by `recipes source`: "3.2" is the second sentence of step 3. */
@@ -61,6 +81,10 @@ export interface Recipe {
   /** Scraped recipes only. In a recipe file each step has its own, and shoppingList() adds them up. */
   lines?: Line[];
   steps: Step[];
+  equipment?: Tool[];
+  /** Advice for the whole recipe, to read before starting. */
+  before?: Advice[];
+  /** What helps afterwards: storage, make-ahead, other ways to do it. */
   notes?: Advice[];
   /** Drawn from the comments; see "Reader notes" in recipes/README.md. */
   readers?: Finding[];

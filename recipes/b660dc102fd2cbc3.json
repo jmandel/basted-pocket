@@ -4,11 +4,6 @@
   "corrections": ["The saved recipe data says it serves 2. The page itself says 1 to 2 servings, which is used here."],
   "misfits": [
     {
-      "source": "Notes: Palm sugar can be found in Thai markets … Leftover oil can be saved … Why It Works: Giving the sliced aromatics and herbs time to marry with the dressing …",
-      "problem": "The page’s \"Notes\", \"Why It Works\" and introduction hold much of its advice, but only the directions have sentence numbers. A step that carries this advice cannot name it, and a note must name a sentence.",
-      "did": "Put advice about a job in that job’s step. Left \"source\" off the notes, which check reports as an error."
-    },
-    {
       "source": "If you can't find palm sugar, you can substitute with 1 teaspoon (4g) white sugar",
       "problem": "This is a fallback, but \"or\" makes every option equal. Only one option needs softening, and the step cannot follow the choice.",
       "did": "Used \"or\" with a note on the white sugar, and named palm sugar in the sentence about softening."
@@ -44,7 +39,7 @@
           "id": "make-dressing",
           "part": "Dressing and fresh aromatics",
           "title": "Make the dressing",
-          "instruction": "Palm sugar is a solid mass at room temperature, so soften it first or it will not mix in. Microwave it at full power in a microwave-safe bowl for about 15 seconds. Or warm it with the fish sauce in a small saucepan over low heat until dissolved. Or pound it in a mortar, gradually adding the lime juice and fish sauce until it dissolves. In a small mixing bowl, stir together the lime juice, fish sauce and sugar until the sugar is fully dissolved, about 15 seconds.",
+          "instruction": "Palm sugar is a solid mass at room temperature, so soften it first or it will not mix in. You can microwave it at full power in a microwave-safe bowl for about 15 seconds, warm it with the fish sauce in a small saucepan over low heat until it dissolves, or pound it with a mortar and pestle, gradually adding the lime juice and fish sauce until it dissolves. In a small mixing bowl, stir together the lime juice, fish sauce and sugar until the sugar is fully dissolved, about 15 seconds.",
           "ingredients": [
             {"qty": "3 tablespoons", "also": "45 ml", "item": "lime juice", "note": "fresh, from 2 limes"},
             {"qty": "2 tablespoons", "also": "30 ml", "item": "fish sauce"},
@@ -54,7 +49,7 @@
             ]}
           ],
           "makes": "dressing",
-          "source": ["1.1"]
+          "source": ["1.1", "page.28"]
         },
         {
           "id": "add-aromatics",
@@ -71,7 +66,7 @@
             {"qty": "1", "also": "about 5 g", "item": "scallion", "note": "green part only, sliced into 1/8-inch-thick rings"}
           ],
           "makes": "dressed aromatics",
-          "source": ["2.1", "2.2", "2.3"]
+          "source": ["2.1", "2.2", "2.3", "page.9", "page.29", "page.30"]
         },
         {
           "id": "crack-eggs",
@@ -86,14 +81,14 @@
           "id": "fry-eggs",
           "part": "Fried eggs",
           "title": "Fry the eggs",
-          "instruction": "In a wok or an 8-inch carbon steel or cast iron skillet, heat the oil over high heat until it just begins to smoke. In a 10-inch skillet, use {=6 tablespoons} ({=90 ml}) of oil, because there has to be enough to shallow-fry the eggs properly. Hold the bowl close above the oil and carefully slip the eggs in with one swift, smooth motion, so that the oil does not splatter. The whites should puff and bubble around the edges right away. Cook undisturbed for 20 seconds, then begin swirling the pan to keep the eggs from sticking. Keep swirling constantly, so the whites cook evenly, until the inner part of the whites close to the yolks is fully set and the edges are wispy, golden brown and crisp, about 1 minute. With a large spoon or wok spatula, baste the yolks 2 to 4 times with hot oil, until they just turn opaque and look like the yolks of American-style over-easy eggs. With a slotted spatula or wok spatula, carefully lift the eggs out, draining off as much oil as you can, and transfer them to the lined plate.",
+          "instruction": "Shallow-frying in very hot oil makes the whites crisp and lacy at the edges and keeps the yolks soft and runny, so there has to be enough oil for the pan. The amount here is right for a wok or an 8-inch carbon steel or cast iron skillet. In a 10-inch skillet, use {=6 tablespoons} ({=90 ml}) instead. Heat the oil over high heat until it just begins to smoke. Hold the bowl close above the oil and carefully slip the eggs in with one swift, smooth motion, so that the oil does not splatter. The whites should puff and bubble around the edges right away. Cook undisturbed for 20 seconds, then begin swirling the pan to keep the eggs from sticking. Keep swirling constantly, so the whites cook evenly, until the inner part of the whites close to the yolks is fully set and the edges are wispy, golden brown and crisp, about 1 minute. With a large spoon or wok spatula, baste the yolks 2 to 4 times with hot oil, until they just turn opaque and look like the yolks of American-style over-easy eggs. With a slotted spatula or wok spatula, carefully lift the eggs out, draining off as much oil as you can, and transfer them to the lined plate.",
           "minutes": {"active": 1},
           "ingredients": [
             {"from": "cracked eggs"},
             {"qty": "5 tablespoons", "also": "75 ml", "fixed": true, "item": "vegetable oil"}
           ],
           "makes": "fried eggs",
-          "source": ["3.3", "3.4", "3.5", "3.6", "3.7", "3.8"]
+          "source": ["3.3", "3.4", "3.5", "3.6", "3.7", "3.8", "page.7", "page.31"]
         },
         {
           "id": "serve",
@@ -106,14 +101,14 @@
             {"item": "cilantro", "note": "leaves, for garnish"},
             {"item": "jasmine rice", "note": "cooked, for serving"}
           ],
-          "source": ["4.1", "4.2", "4.3"]
+          "source": ["4.1", "4.2", "4.3", "page.8", "page.32"]
         }
       ],
       "notes": [
-        {"text": "Look for palm sugar in Thai markets, in some nationwide supermarkets such as HMart, or online."},
-        {"text": "You can save the leftover oil for frying more eggs. Let it cool, strain it through a fine-mesh strainer and refrigerate it in an airtight container."},
-        {"text": "Raw lemongrass is not often found in yam khai dao, but it is common in many Thai salads. It adds a tender crispness and a floral aroma."},
-        {"text": "You will also often find a rather different version, with eggs fried until well done, cut into pieces and mixed with ingredients such as tomatoes, white onion and Chinese celery."}
+        {"text": "Look for palm sugar in Thai markets, in some nationwide supermarkets such as HMart, or online.", "source": ["page.28"]},
+        {"text": "You can save the leftover oil for frying more eggs. Let it cool, strain it through a fine-mesh strainer and refrigerate it in an airtight container.", "source": ["page.31"]},
+        {"text": "Raw lemongrass is not often found in yam khai dao, but it is common in many Thai salads. It adds a tender crispness and a floral aroma.", "source": ["page.11"]},
+        {"text": "You will also often find a rather different version, with eggs fried until well done, cut into pieces and mixed with ingredients such as tomatoes, white onion and Chinese celery.", "source": ["page.12"]}
       ],
       "readers": [
         {

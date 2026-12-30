@@ -84,7 +84,8 @@
           "against": [22],
           "change": [
             {"step": "heat-oven", "replace": ["475°F", "400°F"]},
-            {"step": "roast-salmon", "replace": ["about 12 minutes", "about 10 minutes"]}
+            {"step": "roast-salmon", "replace": ["about 12 minutes", "about 10 minutes"]},
+            {"step": "roast-salmon", "minutes": {"wait": 12}}
           ]
         },
         {
@@ -97,7 +98,7 @@
           "change": [{"step": "make-lime-oil", "item": "black lime powder", "set": {"qty": "2 tablespoons"}}]
         },
         {
-          "says": "To break up whole dried limes without a spice grinder, one reader puts them on a cutting board, bashes them with a heavy pan, then blends the pieces with the rest of the spice mix in a blender.",
+          "says": "A blender can do the work of the spice grinder. One reader puts the whole dried limes on a cutting board, bashes them with a heavy pan, then blends the pieces with the rest of the spice mix.",
           "notes": [28],
           "change": [
             {
@@ -110,8 +111,8 @@
           ]
         },
         {
-          "says": "Where to find black limes: one reader bought them ground at Oaktown Spice in Albany, California, and one went to a Middle Eastern market. Another says Iranian and Indian grocers have the powder, and another that Amazon delivers dried ones within a day or two. Two point to Burlap & Barrel, which sells it ground online; one of those is a cousin of the founder.",
-          "notes": [1, 24, 25, 23, 20, 26]
+          "says": "Where to find black limes: one reader bought them ground at Oaktown Spice in Albany, California, and one went to a Middle Eastern market. Another says Iranian and Indian grocers have the powder, and another that Amazon delivers dried ones within a day or two. Two point to Burlap & Barrel, which sells it ground online; one of those is a cousin of the founder. One reader who cooked with it calls it totally worth getting, because it adds so much flavor.",
+          "notes": [1, 24, 25, 23, 20, 26, 7]
         },
         {
           "says": "About 3 large dried black limes weigh 1/2 ounce (15 g), according to one of Ottolenghi’s cookbooks that a reader looked in.",
@@ -128,7 +129,8 @@
           "change": [
             {"step": "roast-salmon", "item": "salmon fillet", "set": {"note": "cut into individual pieces, skin on or off"}},
             {"step": "roast-salmon", "replace": ["Place the salmon in a large roasting pan, skin side down if it has skin, and cover it with", "Place the pieces of salmon in a large roasting pan, skin side down if they have skin, and cover them with"]},
-            {"step": "roast-salmon", "replace": ["about 12 minutes", "which takes less than the 12 minutes a whole fillet needs"]}
+            {"step": "roast-salmon", "replace": ["about 12 minutes", "which takes less than the 12 minutes a whole fillet needs"]},
+            {"step": "roast-salmon", "minutes": {}}
           ]
         },
         {

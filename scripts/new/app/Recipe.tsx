@@ -31,6 +31,7 @@ export interface RecipeData {
   /** The source's sentences by number. */
   original: Record<string, string>;
   corrections: string[];
+  incomplete?: string;
   basis?: string;
   /** The source's own ingredient lines, for recipes we rewrote. */
   sourceLines: Array<{ name: string; lines: string[] }>;
@@ -94,6 +95,7 @@ export function RecipePage({ data: d }: { data: RecipeData }) {
             )}
           </div>
         </div>
+        {d.incomplete && <p className="warning"><b>This recipe is incomplete.</b> {d.incomplete} <a href={d.url}>Open the original at {d.source}.</a></p>}
         {recipes.map((r, n) => <RecipeSection key={n} n={n} data={d} base={d.recipes[n]!} {...r} only={only} useCooking={useCooking} />)}
         <Origin data={d} />
         {!d.recipes.length && d.text.length > 0 && <section className="saved"><h2>Text saved from the page</h2>{d.text.map((t, k) => <p key={k}>{t}</p>)}</section>}
@@ -214,6 +216,12 @@ function RecipeSection({ n, data: d, base, recipe: r, failed, chosen, only, useC
     <section className="recipe" id={`r${n}`}>
       {!only && <><h2>{r.name}</h2><p className="meta">{r.totalMinutes ? <b>{formatMinutes(r.totalMinutes)}</b> : null}{r.yield && <b>{scaleYield(r.yield, factor)}</b>}</p></>}
       {base.readers && base.readers.length > 0 && <Findings n={n} readers={base.readers} chosen={chosen} failed={failed} useCooking={useCooking} />}
+      {r.before && r.before.length > 0 && <div className="before"><h3>Before you start</h3>{r.before.map((t, k) => <p key={k}>{wordsOf(t.text, t.source, d.original, how, wording === 'theirs')}</p>)}</div>}
+      {r.equipment && r.equipment.length > 0 && (
+        <div className="before"><h3>Equipment</h3><ul>{r.equipment.map((t, k) => (
+          <li key={k}>{t.qty && `${scaleAmount(t.qty, t.grows ? Math.max(1, factor) : 1)} `}{t.item}{t.note && <span className="note">, {t.note}</span>}</li>
+        ))}</ul></div>
+      )}
       <div className="cook">
         <div className="need">
           <div className="head"><h3>Ingredients</h3><Choice label="Scale the amounts" options={[[0.5, '½×'], [1, '1×'], [2, '2×'], [3, '3×']]} value={factor} onChange={f => setScale(n, f)} /></div>

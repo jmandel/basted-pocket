@@ -2,20 +2,15 @@
   "id": "38c21685bf2b5c02",
   "sourceHash": "854c63adec53",
   "corrections": [
-    "Galettes: the page asks for 100 ml of batter for each of six galettes, which would be 600 ml, but its ingredients come to roughly 430 ml. Both are given as written.",
+    "Galettes: the page asks for 100 ml of batter for each of six galettes, 600 ml in all, but never says how much batter its 250 ml of milk, 1 egg, 60 g of butter and 100 g of buckwheat flour make. Both are given as written.",
     "Galettes: the page lists 1 1/2 tablespoons of mustard. After 2 teaspoons go into the mushrooms, that leaves 2 1/2 teaspoons, a little short of the half teaspoon it asks for on each of six galettes.",
     "Blintzes: the page lists 1 teaspoon of picked thyme leaves but no step uses them. They are listed with the last step so they are not lost."
   ],
   "misfits": [
     {
-      "source": "Both the batter and cooked galettes keep well if made the day before … assemble only just before eating",
-      "problem": "This advice is in the introductions printed above each recipe. Only the description of the whole page has sentence numbers, and a note has to cite one, so it could not be a note.",
-      "did": "Put it in the steps it belongs to, without a source number."
-    },
-    {
-      "source": "Galettes are savoury crepes made from buckwheat flour (which also means they’re gluten-free) … Dorayaki (also known as mikasa) … Blintzes, which are of Ashkenazi-Jewish origin …",
-      "problem": "What each dish is stands in the same unnumbered introductions, and a page with several recipes has only one description, taken from the first.",
-      "did": "Left out the parts about the dorayaki and blintzes."
+      "source": "Galettes are savoury crepes … Both the batter and cooked galettes keep well … If making the batter early … if cooking the galettes ahead …",
+      "problem": "The paragraphs around a recipe are numbered whole, not by sentence. One paragraph here holds what the dish is, advice about the batter and advice about the cooked galettes, so two steps and a note all cite the whole of it, and each shows all of it in the original wording.",
+      "did": "Cited the paragraph in all three."
     },
     {
       "source": "Repeat with the remaining batter … Meanwhile, put the mushrooms … in a large baking tray",
@@ -46,11 +41,6 @@
       "source": "The batter makes eight crepes, so either double up on the filling quantities or save the remaining crepes for another day",
       "problem": "Half of what a step makes goes unused, and nothing can say that leftovers are expected.",
       "did": "Said so in the crepe step, and used {4} crepes in the later one."
-    },
-    {
-      "source": "a minute or two; three-quarters of a teaspoon; the remaining tablespoon or so; an extra tablespoon",
-      "problem": "The checker does not read these as 1 to 2 minutes, 3/4 teaspoon and 1 tablespoon, so four right amounts fail.",
-      "did": "Wrote them in digits, as the style asks, and left the errors."
     },
     {
       "source": "First make the batter … Meanwhile, [make] the tahini chocolate sauce … Set up your dorayaki station",
@@ -86,11 +76,11 @@
             {"qty": "250 ml", "item": "milk"},
             {"qty": "1", "item": "egg"},
             {"qty": "60 g", "item": "unsalted butter", "note": "melted"},
-            {"qty": "100 g", "item": "buckwheat flour"},
+            {"qty": "100 g", "item": "buckwheat flour", "note": "the author likes Doves Farm"},
             {"qty": "3/4 teaspoon", "item": "salt"}
           ],
           "makes": "galette batter",
-          "source": ["1.2", "1.3", "1.4"]
+          "source": ["1.2", "1.3", "1.4", "page.5"]
         },
         {
           "id": "cook-galettes",
@@ -99,7 +89,7 @@
           "instruction": "Put a 20 cm nonstick crepe pan or frying pan over medium-high heat. Once it is hot, brush it lightly with olive oil. Don’t be tempted to add too much, or it will create holes in the galette and the filling will seep out. Ladle {=100 ml} of batter into the hot pan and swirl it so it covers the base. Cook until the edges have set and the underside is lightly golden, 1 to 2 minutes. Flip the galette, cook it for 10 seconds more on the other side, then transfer it to a tray. Repeat with the rest of the batter to make {6} galettes in total. They should be soft and pliable, not overly browned or crisp, so they are easier to shape later. You can cook them the day before: wrap them tightly, with a sheet of parchment paper between them to keep each one separate.",
           "ingredients": [{"qty": "1 teaspoon", "item": "olive oil"}, {"from": "galette batter"}],
           "makes": "galettes",
-          "source": ["2.1", "2.2", "3.1", "3.2", "4.1"]
+          "source": ["2.1", "2.2", "3.1", "3.2", "4.1", "page.5"]
         },
         {
           "id": "roast-mushrooms",
@@ -120,7 +110,7 @@
           "id": "make-filling",
           "part": "Mushrooms",
           "title": "Make the mushroom filling",
-          "instruction": "Put the olive oil in a large sauté pan over medium-high heat. Once it is hot, stir in the garlic and thyme and cook until lightly golden and fragrant, about 2 minutes. Add the roast mushrooms with any juices from the bowl, the mustard, Aleppo pepper, soy sauce and cream, and stir to combine. Leave to cook until all the cream has been absorbed, about 10 minutes. Take the pan off the heat, stir in the scallions and set aside.",
+          "instruction": "Put the olive oil in a large sauté pan over medium-high heat. Once it is hot, stir in the garlic and thyme and cook until lightly golden and fragrant, about 2 minutes. Add the roast mushrooms with any juices from the bowl, the mustard, Aleppo pepper or chile flakes, soy sauce and cream, and stir to combine. Leave to cook until all the cream has been absorbed, about 10 minutes. Take the pan off the heat, stir in the scallions and set aside.",
           "minutes": {"active": 2, "wait": 10},
           "ingredients": [
             {"qty": "1 tablespoon", "item": "olive oil"},
@@ -164,12 +154,12 @@
           "id": "serve-galettes",
           "part": "To assemble",
           "title": "Serve hot",
-          "instruction": "Sprinkle the rest of the Aleppo pepper over the galettes, divide them between {6} plates and serve hot.",
+          "instruction": "Sprinkle the rest of the Aleppo pepper or chile flakes over the galettes, divide them between {6} plates and serve hot.",
           "ingredients": [{"from": "baked galettes"}, {"or": [{"qty": "1 teaspoon", "item": "Aleppo pepper"}, {"qty": "1/2 teaspoon", "item": "chile flakes"}]}],
           "source": ["12.1"]
         }
       ],
-      "notes": [{"text": "Galettes are savory crepes made from buckwheat flour. They are a soft yet robust vehicle for all sorts of fillings.", "source": ["intro.1"]}]
+      "notes": [{"text": "Galettes are savory crepes made from buckwheat flour, which also means they are gluten-free. They are a soft yet robust vehicle for all sorts of fillings. Here the mushrooms and runny egg yolk make them a hearty option for breakfast or brunch.", "source": ["page.5"]}]
     },
     {
       "name": "Dorayaki with coffee cream and tahini chocolate sauce",
@@ -180,7 +170,7 @@
           "id": "make-dorayaki-batter",
           "part": "Dorayaki",
           "title": "Make the batter and rest it 10 minutes",
-          "instruction": "Put the flour, baking powder and sugar in a medium bowl and whisk to combine. Add the eggs, honey, mirin and vanilla and whisk until smooth, thick and glossy. Cover the bowl with a plate and set it aside for 10 minutes.",
+          "instruction": "Put the flour, baking powder and sugar in a medium bowl and whisk to combine. Add the eggs, honey, mirin or water, and vanilla and whisk until smooth, thick and glossy. Cover the bowl with a plate and set it aside for 10 minutes.",
           "minutes": {"wait": 10},
           "ingredients": [
             {"qty": "120 g", "item": "all-purpose flour"},
@@ -237,7 +227,7 @@
           "minutes": {"wait": 10},
           "ingredients": [{"from": "warm dorayaki"}],
           "makes": "cooled dorayaki",
-          "source": ["19.2"]
+          "source": ["19.2", "page.18"]
         },
         {
           "id": "whip-coffee-cream",
@@ -260,9 +250,10 @@
           "title": "Sandwich the dorayaki and serve",
           "instruction": "Assemble these only just before eating. Spoon {=30 g} of coffee cream onto a dorayaki, leaving a 5 mm border all around the edge, then lay a second one on top to sandwich them together. Repeat with the rest of the dorayaki and cream, so you have {5} sandwiches. Arrange them on a platter and serve with the bowl of tahini chocolate sauce alongside, for dipping.",
           "ingredients": [{"from": "cooled dorayaki"}, {"from": "coffee cream"}, {"from": "tahini chocolate sauce"}],
-          "source": ["21.1", "22.1"]
+          "source": ["21.1", "22.1", "page.18"]
         }
-      ]
+      ],
+      "notes": [{"text": "Dorayaki, also known as mikasa, is a sweet Japanese pancake usually filled with red bean paste, or a mix of red bean paste and cream. Here it is filled with coffee cream, and a dipping sauce is added.", "source": ["page.18"]}]
     },
     {
       "name": "Skillet blintzes with lemon, mascarpone and thyme",
@@ -306,7 +297,7 @@
           "id": "make-syrup",
           "part": "Lemon thyme syrup",
           "title": "Make the lemon thyme syrup",
-          "instruction": "Put the sugar in a small saucepan over medium-high heat and cook, swirling the pan gently, until it melts and turns to an amber caramel. Take the pan off the heat and add the lemon juice, water, salt and thyme sprigs. Be careful: it will splutter! Whisk until smooth and melted. Add the vanilla, then pour the syrup over the lemon segments and stir to combine.",
+          "instruction": "Put the sugar in a small saucepan over medium-high heat and cook, swirling the pan gently, until it melts and turns to an amber caramel. Take the pan off the heat and add the lemon juice. Be careful: it will splutter! Add the water, salt and thyme sprigs and whisk until smooth and melted. Add the vanilla, then pour the syrup over the lemon segments and stir to combine.",
           "ingredients": [
             {"qty": "75 g", "item": "superfine sugar"},
             {"qty": "1 tablespoon", "item": "lemon juice", "note": "squeezed from the same lemons"},
@@ -371,7 +362,8 @@
           ],
           "source": ["34.1"]
         }
-      ]
+      ],
+      "notes": [{"text": "Blintzes are filled and rolled pancakes of Ashkenazi-Jewish origin. Here the cheesecake mix that would normally fill them is the base, which melts into a pool of warm, lemony, creamy sauce once broiled.", "source": ["page.28"]}]
     }
   ]
 }

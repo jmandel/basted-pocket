@@ -24,16 +24,6 @@
       "source": "½ cup (118 ml) … 1 cup (150 g) chopped onion … 1 cup (89 g) chopped leek … 2 ½ quarts (2.5 l) water",
       "problem": "The page gives metric amounts, but the saved copy breaks off after the ninth ingredient and the recipe data leaves them out. check accepts \"also\" only when the recipe data has it.",
       "did": "Left the metric amounts out."
-    },
-    {
-      "source": "Tips and make-ahead; What is bouillabaisse made of?",
-      "problem": "This advice is on the page but outside the recipe, so it has no sentence numbers, and a note must name a sentence.",
-      "did": "Left \"source\" off those notes, which check reports as an error."
-    },
-    {
-      "source": "Taste the soup and add more salt and freshly ground pepper if needed",
-      "problem": "The salt and pepper may not be needed at all, and the list has no pepper.",
-      "did": "Listed both rows, \"if needed\"."
     }
   ],
   "recipes": [
@@ -70,7 +60,7 @@
           "id": "simmer-broth",
           "part": "Broth",
           "title": "Simmer the broth 30 minutes",
-          "instruction": "Add the tomatoes, water, herbs, orange peel, saffron, salt, fish bones and shrimp shells to the pot. Bring to a simmer, then reduce the heat so that the broth bubbles slowly without boiling. Cook for 30 minutes.",
+          "instruction": "Add the tomatoes, water, herbs, orange peel, saffron, salt, fish heads, bones and trimmings, and shrimp shells to the pot. Bring to a simmer, then reduce the heat so that the broth bubbles slowly without boiling. Cook for 30 minutes.",
           "minutes": {"wait": 30},
           "ingredients": [
             {"from": "softened onion and leek"},
@@ -80,7 +70,7 @@
             {"qty": "1 strip", "item": "orange peel", "note": "fresh, 2 inches wide", "optional": true},
             {"qty": "1/2 teaspoon", "item": "saffron", "note": "crumbled"},
             {"qty": "1 tablespoon", "item": "sea salt"},
-            {"qty": "3 to 4 pounds", "item": "fish heads", "note": "with bones, trimmings and the shrimp shells"},
+            {"qty": "3 to 4 pounds", "item": "fish heads", "note": "with bones and trimmings; the shrimp shells count toward the weight"},
             {"from": "shrimp shells"}
           ],
           "makes": "unstrained broth",
@@ -160,15 +150,15 @@
           "title": "Serve",
           "instruction": "Serve the soup with the toasted bread and the rouille, which you can smear on the bread.",
           "ingredients": [{"from": "bouillabaisse"}, {"from": "toasted bread"}, {"from": "rouille"}],
-          "source": ["7.1"]
+          "source": ["7.1", "page.22"]
         }
       ],
       "notes": [
-        {"text": "For the flaky white fish, use any one of these or a combination: cod, red snapper, sea bass, haddock, porgy, mullet or grouper."},
-        {"text": "Fish counters sell seafood shells and trimmings for the broth for a few dollars a pound."},
-        {"text": "You can make the broth up to a day ahead. Keep it in the refrigerator, bring it to a simmer, then carry on from “Cook the seafood”."},
-        {"text": "For a heartier soup, ladle it over cooked broken vermicelli, orzo or another small pasta shape."},
-        {"text": "It is a meal on its own with plenty of crusty baguette slices to soak up the broth. A crunchy fennel salad also goes well with it."}
+        {"text": "There is no strict formula for bouillabaisse. It can hold many kinds of seafood and shellfish. For the flaky white fish, use any one of these or a combination: cod, red snapper, sea bass, haddock, porgy, mullet or grouper.", "source": ["page.14", "page.15"]},
+        {"text": "Fish counters sell seafood shells and trimmings for the broth for a few dollars a pound.", "source": ["page.17"]},
+        {"text": "You can make the broth up to a day ahead. Keep it in the refrigerator, bring it to a simmer, then carry on from “Cook the seafood”.", "source": ["page.24"]},
+        {"text": "For a heartier soup, ladle it over cooked broken vermicelli, orzo or another small pasta shape.", "source": ["page.23"]},
+        {"text": "It is a meal on its own with plenty of crusty baguette slices to soak up the broth. A crunchy fennel salad also goes well with it.", "source": ["page.21"]}
       ],
       "readers": [
         {

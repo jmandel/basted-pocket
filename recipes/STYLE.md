@@ -23,7 +23,7 @@ A calm friend who has made this before, standing beside you. Plain words, whole 
 - When the source gives a sign and a time for the same thing, the sign comes first, because stoves differ: "until golden, about 5 minutes". When it sets the time and the sign only describes the result, keep the time first.
 - Say every action, even an obvious one, such as putting the batter in the pan.
 - Name the thing, not "it", when two things are in play.
-- Say the main action first, then its warnings, all before the reader would act on the next thing. A warning never waits for a later step.
+- Say the main action first, then its warnings, all before the reader would act on the next thing. A warning never waits for a later step. An amount or a setup that depends on the pan comes before the heat goes on, and a reason follows the action it explains, not between two actions.
 - American spelling and food names. `aka` in the food list holds the others.
 
 ## The same words every time

@@ -21,6 +21,8 @@ export interface Overlay {
   yield?: string;
   /** What was wrong in the scraped data or the source, in plain words. */
   corrections?: string[];
+  /** What a cook would be missing, when the saved page lost part of the recipe. Shown first on the page. */
+  incomplete?: string;
   /** What this format could not say cleanly, collected by `recipes misfits` to improve it. Not published. */
   misfits?: Misfit[];
   /** Numbers of the reader notes that hold nothing a cook would want to know. */
@@ -50,6 +52,7 @@ export interface Entry {
   /** The source's sentences by number, for steps that point at them. */
   original: Map<string, string>;
   corrections: string[];
+  incomplete?: string;
   basis?: string;
   notes: Note[];
   video?: string;
@@ -220,7 +223,7 @@ export function sourceSentences(id: string, scraped: Recipe[]): Map<string, stri
   const first = sentences([{ name: '', steps: [{ instruction: intro }] }]);
   // Tips, questions and storage advice around a recipe card: "page.12" is the twelfth paragraph saved from the page.
   const saved = loadScraped(id);
-  const page = scraped.length && saved?.main_html_content ? readableText(saved.main_html_content).filter(t => t.length > 40).slice(0, 150) : [];
+  const page = scraped.length && saved?.main_html_content ? readableText(saved.main_html_content).filter(t => t.length > 20).slice(0, 250) : [];
   return new Map([...steps, ...[...first].map(([n, s]) => [n.replace(/^1\./, 'intro.'), s] as const), ...page.map((t, k) => [`page.${k + 1}`, t] as const)]);
 }
 
@@ -300,6 +303,7 @@ export function buildEntry(link: ParsedLink, linksLine: number): Entry {
     structured: !!overlay?.recipes,
     original: overlay?.recipes ? sourceSentences(link.id, scraped) : new Map(),
     corrections: overlay?.corrections ?? [],
+    incomplete: overlay?.incomplete,
     basis: overlay?.basis,
     notes: readNotes(data),
     video,

@@ -16,16 +16,6 @@
       "source": "add another tablespoon or two of just-boiled water (if the sauce is very thick)",
       "problem": "The amount may not be needed. \"optional\" would clash with the 1/2 cup that is needed, because the checker reads one source line for both.",
       "did": "Gave it its own row with the condition in the note. The shopping list adds it to the 1/2 cup."
-    },
-    {
-      "source": "each trimmed and cut into 4 pieces through the stem",
-      "problem": "The guide says a number in an ingredient note can be marked {=4}, but the page shows notes without reading the marks.",
-      "did": "Wrote \"cut into quarters\"."
-    },
-    {
-      "source": "1/4 cup … sesame paste, or tahini; canola or vegetable oil (reader notes 8 and 20 swap them)",
-      "problem": "\"set\" changes one option of a choice, so \"use peanut butter in place of tahini\" would leave \"sesame paste or peanut butter\".",
-      "did": "Removed the whole choice by naming one of its options, then added the new row."
     }
   ],
   "recipes": [
@@ -68,7 +58,7 @@
           "minutes": {"active": 1.5},
           "ingredients": [
             {"item": "salt", "note": "for the water"},
-            {"qty": "4", "also": "about 12 ounces", "item": "baby bok choy", "note": "trimmed and cut into quarters through the stem"}
+            {"qty": "4", "also": "about 12 ounces", "item": "baby bok choy", "note": "each trimmed and cut into {=4} pieces through the stem"}
           ],
           "makes": ["cooked bok choy", "pot of hot water"],
           "source": ["3.1", "3.2", "3.3", "4.1"]
@@ -128,7 +118,7 @@
       ],
       "readers": [
         {
-          "says": "Many readers find this very salty, one of them with lower-sodium soy sauce and miso. Two used 3 teaspoons (1 tablespoon) each of soy sauce and miso in place of 4. One of those still found it plenty salty and might use less next time. Another reader works out the sodium as fine for most people and does not find the recipe overly salty.",
+          "says": "Many readers find this very salty, one of them with lower-sodium soy sauce and miso. Two used 3 teaspoons (1 tablespoon) each of soy sauce and miso in place of 4. One of those still found it plenty salty and might use less next time. Another means to cut back on both and keep the soy sauce handy for serving. One reader works out the sodium as fine for most people and does not find the recipe overly salty.",
           "notes": [10, 12, 16, 17, 23, 25, 26],
           "against": [21],
           "change": [
@@ -150,12 +140,16 @@
           "change": [{"step": "make-sauce", "item": "soy sauce", "set": {"item": "low-sodium soy sauce"}}]
         },
         {
-          "says": "To balance the salt, one reader added 2 teaspoons of honey and 2 teaspoons of rice vinegar, and says any sweet and sour liquid would do.",
+          "says": "To manage the salt, one reader who had cut the soy sauce and miso to 3 teaspoons each also added 2 teaspoons of honey and 2 teaspoons of rice vinegar, and says any sweet and sour liquid would do.",
           "notes": [16],
           "change": [
             {"step": "make-sauce", "add": {"qty": "2 teaspoons", "item": "honey"}},
             {"step": "make-sauce", "add": {"qty": "2 teaspoons", "item": "rice vinegar"}}
           ]
+        },
+        {
+          "says": "Extra tofu helped with the saltiness, one reader found.",
+          "notes": [26]
         },
         {
           "says": "Others also wanted something sweet or sour in the sauce. One added some mirin, and one a bit of brown sugar and some grated ginger. Another suggests a splash of mirin or rice vinegar. A reader whose husband hated the dish made exactly as written thinks mirin and vinegar would have helped.",

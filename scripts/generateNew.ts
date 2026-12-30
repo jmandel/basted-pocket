@@ -80,12 +80,12 @@ function recipeData(e: Entry, uses: Map<string, number>): RecipeData {
     ...(r.readers ?? []).flatMap(f => f.change ?? []).flatMap(c => [...(c.add ? [c.add] : []), ...(c.set?.item ? [{ item: String(c.set.item) }] : [])]),
   ]);
   const foods = new Set(rows.flatMap(i => ('from' in i ? [] : eachBought(i))).flatMap(b => { const key = findFood(b.item) ?? ''; return [...lineage(key), ...(FOODS[key]?.choose ?? [])]; }));
-  const cited = new Set(structured.flatMap(r => [...r.steps, ...(r.notes ?? [])]).flatMap(x => x.source ?? []));
+  const cited = new Set(structured.flatMap(r => [...r.steps, ...(r.notes ?? []), ...(r.before ?? [])]).flatMap(x => x.source ?? []));
   return {
     id: e.id, title: e.title, url: e.url, source: e.source, author: e.author, description: e.description || undefined, tags: e.tags, image: widthsOf.get(e.id),
     minutes: e.totalMinutes, yield: e.yield, video: e.video, recipes: e.recipes, structured: e.structured,
     original: Object.fromEntries([...e.original].filter(([n]) => cited.has(n))),
-    corrections: e.corrections, basis: e.basis,
+    corrections: e.corrections, incomplete: e.incomplete, basis: e.basis,
     sourceLines: e.structured ? e.scraped.map(r => ({ name: r.name, lines: (r.lines ?? []).map(l => l.item) })) : [],
     notes: e.notes.length,
     // The rarer foods say more about a recipe than onions do.

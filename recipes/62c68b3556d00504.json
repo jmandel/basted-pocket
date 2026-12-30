@@ -2,19 +2,14 @@
   "id": "62c68b3556d00504",
   "sourceHash": "8b15fa3b9df6",
   "corrections": [
-    "The saved copy of this recipe is incomplete, and the original page now turns away automated reading. Check the original before you cook.",
+    "The saved copy of this recipe is incomplete, so you cannot cook from this page alone. Open the original first.",
     "It gives no amounts for the hot pepper flakes, sesame oil, black pepper, vegetable oil or garlic, which only its directions mention.",
     "Its directions stop once the seafood is cooked. They never say when to add the eggs, the green part of the green onion or the other half of the hot pepper mixture."
   ],
   "misfits": [
     {
-      "source": "Combine the hot pepper flakes, sesame oil, and black pepper; Heat the vegetable oil; Add the onion, garlic",
-      "problem": "Five ingredients have no amount because the saved copy lost them, which is not the same as \"to taste\". Nothing on a row can say that an amount is missing.",
-      "did": "Left \"qty\" off, wrote \"amount not saved\" in the notes of the rows, and explained it in \"corrections\"."
-    },
-    {
       "source": "2 eggs (in the list, in no step)",
-      "problem": "Every ingredient needs a step, and the step that uses the eggs was not saved. The guide says to write no file when a source cannot be read, but not what to do with one that is only partly there.",
+      "problem": "Every ingredient needs a step, and the step that uses the eggs was not saved. The guide says how to word a lost amount or step, but not how much can be lost before the recipe should not be published. Here the amount of the main seasoning and the whole ending are gone.",
       "did": "Added a last step that says what is left over and that the directions for it are missing. It names intro.2, the only sentence about serving."
     },
     {
@@ -28,19 +23,9 @@
       "did": "Used \"or\", with \"fresh mushrooms\" for the second, because they are measured chopped and go straight into the pan."
     },
     {
-      "source": "2 tablespoons fish sauce (or salt to your taste)",
-      "problem": "One option has an amount and the other does not.",
-      "did": "Used \"or\", with a note on the salt."
-    },
-    {
       "source": "Reader notes about beef, dried anchovies, green chile pepper, earthenware and frying the pepper",
       "problem": "Many comments are about an older version of this recipe. Their changes name ingredients and steps that this version does not have, and a finding has no way to say which version it is about.",
       "did": "Said so in the finding where it matters, and gave a change only where it fits this version."
-    },
-    {
-      "source": "Reader notes 15, 20, 23, 28, 37, 44, 46, 52, 54 (Maangchi’s answers)",
-      "problem": "The guide sends the author’s answers in the comments to \"notes\", but a note has to name a source sentence, and comments have reader-note numbers instead.",
-      "did": "Put them under \"readers\" and said that Maangchi is the one who says it."
     },
     {
       "source": "Reader note 16: I ended up adjusting the recipe for a serving of one … three teaspoons",
@@ -109,7 +94,7 @@
             {"qty": "4 to 6", "item": "mussels", "note": "fresh, cleaned and rinsed"},
             {"or": [{"qty": "2 tubes", "item": "soft tofu"}, {"qty": "22 ounces", "item": "silken tofu"}]}
           ],
-          "makes": "seafood and tofu stew",
+          "makes": "unseasoned stew",
           "source": ["3.1", "3.2", "3.3"]
         },
         {
@@ -117,7 +102,7 @@
           "title": "Season the stew",
           "instruction": "Add the fish sauce, or salt to your taste, and half of the hot pepper mixture. Stir a few times.",
           "ingredients": [
-            {"from": "seafood and tofu stew"},
+            {"from": "unseasoned stew"},
             {"or": [{"qty": "2 tablespoons", "item": "fish sauce"}, {"item": "salt", "note": "to your taste"}]},
             {"from": "hot pepper mixture", "qty": "half"}
           ],
@@ -167,7 +152,7 @@
           "notes": [4]
         },
         {
-          "says": "One reader’s stew turned out so badly that they posted a warning. They had used dried anchovies and did not know what went wrong. Another reader suggested that anchovies and kelp past their best make it bland, and that the pepper flakes have to be Korean.",
+          "says": "One reader’s stew turned out so badly that they posted a warning. They had used dried anchovies sold for dashi, doubted that was the reason, and did not know what went wrong. Another reader suggested that anchovies and kelp past their best make it bland, and that the pepper flakes have to be Korean.",
           "notes": [25, 26]
         },
         {
@@ -206,7 +191,7 @@
           "against": [5]
         },
         {
-          "says": "One reader who makes this often likes it best seasoned with equal parts fish sauce, soup soy sauce and oyster sauce, which makes it a little sweet, and a sprinkle of salt. They used 1 teaspoon of each sauce for one serving.",
+          "says": "One reader who has made this several times seasoned a single serving with 1 teaspoon each of fish sauce, soup soy sauce and oyster sauce, which made it a little sweet, and a sprinkle of salt. It was the best they had ever had. For this recipe, which serves 2, that is 2 teaspoons of each sauce.",
           "notes": [16],
           "change": [
             {"step": "season-stew", "item": "fish sauce", "remove": true},
@@ -218,15 +203,19 @@
           ]
         },
         {
-          "says": "One reader added about 2 teaspoons of dashida for the flavor they knew. They thought of trying brined shrimp instead, but had not done so. Another used salted mini shrimp from a jar in place of the regular shrimp, in a stew that came out delicious.",
-          "notes": [3, 12],
+          "says": "One reader added about 2 teaspoons of dashida for the flavor they knew. They thought of trying brined shrimp instead, but had not done so.",
+          "notes": [3],
           "change": [
             {"step": "season-stew", "add": {"qty": "about 2 teaspoons", "item": "dashida"}},
             {"step": "season-stew", "replace": ["Stir a few times.", "Add the dashida and stir a few times."]}
           ]
         },
         {
-          "says": "One reader left out the seafood and egg, and it was excellent. They used mushrooms in place of the beef in an earlier version of this recipe.",
+          "says": "One reader used salted mini shrimp from a jar in place of the regular shrimp, in a stew that came out delicious.",
+          "notes": [12]
+        },
+        {
+          "says": "One reader left out the seafood and egg, and it was excellent. They used mushrooms in place of the beef that an earlier version of this recipe called for.",
           "notes": [5],
           "change": [
             {"step": "add-seafood", "item": "shrimp", "remove": true},
@@ -235,7 +224,7 @@
             {"step": "add-seafood", "replace": ["Add the shrimp, oysters and mussels to the boiling stew. Cut", "Cut"]},
             {"step": "add-seafood", "replace": ["squeeze the tofu into the stew", "squeeze the tofu into the boiling stew"]},
             {"step": "add-seafood", "replace": ["Add the seafood and tofu", "Add the tofu"]},
-            {"step": "cook-seafood", "replace": ["until the seafood is fully cooked and the broth is infused with its savory flavor, 5 to 6 minutes", "for 5 to 6 minutes"]},
+            {"step": "cook-seafood", "replace": ["until the seafood is fully cooked and the broth is infused with its savory flavor, 5 to 6 minutes", "for 5 to 6 minutes, until the broth is infused with a savory flavor"]},
             {"step": "cook-seafood", "replace": ["Cook the seafood through", "Cook the stew"]},
             {"step": "finish-stew", "item": "eggs", "remove": true},
             {"step": "finish-stew", "replace": ["The eggs, the green part of the green onion", "The green part of the green onion"]}
@@ -246,7 +235,7 @@
           "notes": [4, 12, 14, 15]
         },
         {
-          "says": "One reader put squid in it, added watercress near the end for extra green, and used a jalapeño in place of the green chile in an earlier version. It tasted just like the stew at Korean restaurants. They planned to serve it with noodles next time.",
+          "says": "One reader put squid in it, added watercress near the end for extra green, and used a jalapeño in place of the green chile that an earlier version called for. It tasted just like the stew at Korean restaurants. They planned to serve it with noodles next time.",
           "notes": [12]
         },
         {
