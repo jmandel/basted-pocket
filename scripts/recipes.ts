@@ -4,7 +4,7 @@
  *   bun run recipes todo              links with missing or odd recipe data, and links with no recipe file
  *   bun run recipes source <id>       what the scraper saved for a link (--live reads the page again)
  *   bun run recipes check [id...]     compare recipe files with their source
- *   bun run recipes findings <id>     each reader finding beside the comments it cites, in full, and the comments skipped
+ *   bun run recipes findings <id>     each reader finding beside the comments it cites, in full, and the comments skipped (--by-comment: each comment above the findings that use it)
  *   bun run recipes foods [--all]     saved ingredient lines that name no food in config/foods.json; --all shows every match
  *   bun run recipes weights           which recipe amounts can be turned into grams, and how the food table compares
  *   bun run recipes progress          every link: finished, held with a reason, or still to do
@@ -621,12 +621,24 @@ if (command === 'source' && args[0]) {
   console.log(`${ids.length - failed} of ${ids.length} recipe files pass`);
   process.exit(failed || catalogErrors.length ? 1 : 0);
 } else if (command === 'findings') {
-  for (const id of args) {
+  for (const id of args.filter(a => !a.startsWith('--'))) {
     const overlay = loadOverlay(id);
     const comments = buildEntry(links.find(l => l.id === id)!, 0).notes;
     const original = sourceSentences(id, findRecipes(loadScraped(id)));
     // On a page read live, the whole paragraph is shown for the line cited, since the rest of the comment often qualifies it.
     const comment = (n: number | string) => (typeof n === 'number' ? `${n} ${comments[n - 1]?.author ?? ''}: ${comments[n - 1]?.text}` : `${n}: ${[...original].filter(([k]) => (/^\d/.test(n) ? k.split('.')[0] === n.split('.')[0] : k === n)).map(([, t]) => t).join(' ')}`);
+    if (args.includes('--by-comment')) {
+      // The other way round, to see what in a comment made it into no finding.
+      const using = new Map<string, string[]>();
+      for (const f of (overlay?.recipes ?? []).flatMap(r => r.readers ?? [])) {
+        for (const c of (['tried', 'said', 'against'] as const).flatMap(l => f[l] ?? [])) {
+          const k = [c].flat().map(comment).join(' … ');
+          using.set(k, [...(using.get(k) ?? []), f.says]);
+        }
+      }
+      for (const [k, says] of [...using].sort((a, b) => a[0].localeCompare(b[0], undefined, { numeric: true }))) console.log(`\n${k}\n${says.map(x => `   -> ${x}`).join('\n')}`);
+      continue;
+    }
     for (const f of (overlay?.recipes ?? []).flatMap(r => r.readers ?? [])) {
       console.log(`\n## ${f.says}`);
       if (f.change) console.log(`   change: ${JSON.stringify(f.change)}`);

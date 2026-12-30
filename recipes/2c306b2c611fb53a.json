@@ -10,7 +10,7 @@
       "before": [
         {
           "title": "Tomatoes",
-          "text": "The orzotto is only as good as the tomatoes you use, so use the best ones you can get your hands on. This is a light, summery dish for peak-season cherry tomatoes.",
+          "text": "The orzotto is only as good as the tomatoes you use, so use the best ones you can get your hands on. This is a light, summery one-pot dish for peak-season cherry tomatoes.",
           "source": ["intro.1", "intro.5"]
         }
       ],
@@ -56,7 +56,7 @@
         {
           "id": "cook-orzo",
           "title": "Cook the orzo in the tomatoes and broth",
-          "instruction": "Stir in the orzo, broth and salt and bring to a boil over high heat, 4 to 5 minutes. Lower the heat to keep a simmer and cook until the orzo is tender and saucy, 9 to 10 minutes more. Stir every minute or two, making sure to scrape the bottom of the pot so that nothing sticks. The stirring also releases the pasta’s starch, which makes the dish more like a saucy risotto.",
+          "instruction": "Stir in the orzo, broth and salt and bring to a boil over high heat, 4 to 5 minutes. Lower the heat to keep a simmer and cook until the orzo is tender and saucy, 9 to 10 minutes more. Stir every minute or two, making sure to scrape the bottom of the pot so that nothing sticks. The stirring also releases the pasta’s starch.",
           "minutes": {"active": 13},
           "ingredients": [
             {"from": "thickened tomatoes"},
@@ -73,7 +73,7 @@
         {
           "id": "finish",
           "title": "Stir in the cheese, butter and basil, and serve",
-          "instruction": "Take the pot off the heat and discard the basil sprig. Stir in the Parmesan, butter, lemon juice and chopped basil until silky and evenly combined. Taste, and season with salt as needed. Serve immediately, topped with more Parmesan if you like.",
+          "instruction": "Take the pot off the heat and discard the basil sprig. Stir in the Parmesan, butter, lemon juice and chopped basil until silky and evenly combined. The butter makes the dish silky, and that much more like a saucy risotto. Taste, and season with salt as needed. Serve immediately, topped with more Parmesan if you like.",
           "ingredients": [
             {"from": "cooked orzo"},
             {"qty": "2/3 cup", "item": "Parmesan", "note": "grated"},
@@ -107,7 +107,8 @@
             {
               "step": "reduce-tomatoes",
               "replace": ["Press the tomatoes against the side of the pot with the back of a wooden spoon or spatula until", "Crush the tomatoes in the pot with a potato masher until"]
-            }
+            },
+            {"recipe": {"equipment": [{"item": "large Dutch oven or heavy-bottomed pot, with a lid", "qty": "1", "grows": true}, {"item": "potato masher"}]}}
           ]
         },
         {
@@ -117,7 +118,9 @@
             {
               "step": "reduce-tomatoes",
               "replace": ["Press the tomatoes against the side of the pot with the back of a wooden spoon or spatula until", "Blend the tomatoes in the pot with an immersion blender until"]
-            }
+            },
+            {"step": "reduce-tomatoes", "replace": ["Crush the tomatoes and cook them down", "Blend the tomatoes and cook them down"]},
+            {"recipe": {"equipment": [{"item": "large Dutch oven or heavy-bottomed pot, with a lid", "qty": "1", "grows": true}, {"item": "immersion blender"}]}}
           ]
         },
         {
@@ -132,6 +135,7 @@
           "change": [
             {"step": "finish", "item": "unsalted butter", "remove": true},
             {"step": "finish", "replace": ["Parmesan, butter, lemon juice", "Parmesan, lemon juice"]},
+            {"step": "finish", "replace": [" The butter makes the dish silky, and that much more like a saucy risotto.", ""]},
             {"step": "finish", "replace": ["Stir in the cheese, butter and basil, and serve", "Stir in the cheese and basil, and serve"]}
           ]
         },
@@ -149,7 +153,7 @@
           ]
         },
         {
-          "says": "One reader put all the basil in at the beginning by accident, and it still tasted amazing.",
+          "says": "One reader put all the basil in at the beginning by accident, and it still tasted amazing. They had also used whole wheat orzo.",
           "tried": [25],
           "change": [
             {"step": "finish", "item": "basil", "remove": true},
@@ -160,7 +164,7 @@
           ]
         },
         {
-          "says": "One reader used whole wheat orzo.",
+          "says": "One reader used whole wheat orzo and cherry tomatoes straight from the garden, and it tasted amazing.",
           "tried": [25],
           "change": [{"step": "cook-orzo", "item": "orzo", "set": {"note": "whole wheat"}}]
         },

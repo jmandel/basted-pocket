@@ -56,7 +56,7 @@
             {"qty": "1 teaspoon", "item": "ground cumin"},
             {"qty": "1 large pinch", "item": "salt"},
             {"qty": "1/4 cup", "item": "tahini"},
-            {"qty": "3 to 6 tablespoons", "item": "ice water", "note": "as needed"},
+            {"qty": "about 3 to 6 tablespoons", "item": "ice water", "note": "as needed"},
             {"item": "lemon juice", "note": "more, as needed"},
             {"item": "salt", "note": "more, as needed"}
           ],
@@ -81,11 +81,11 @@
         {
           "id": "cool-salad",
           "title": "Cool for at least 1 hour",
-          "instruction": "Let the salad cool to room temperature for at least 1 hour before serving, or refrigerate it for up to 24 hours. The potatoes will absorb the dressing as they sit.",
+          "instruction": "Let the salad cool to room temperature for at least 1 hour before serving, or refrigerate it for up to 24 hours. The potatoes will absorb the dressing as they sit. If you refrigerated the salad, let it come to room temperature before serving, so that everything is at its brightest and most supple.",
           "minutes": {"wait": 60, "atLeast": true},
           "ingredients": [{"from": "dressed potatoes"}],
           "makes": "cooled potato salad",
-          "source": ["6.1", "6.2"]
+          "source": ["6.1", "6.2", "intro.3"]
         },
         {
           "id": "finish-salad",
@@ -216,7 +216,8 @@
             {"step": "dress-potatoes", "add": {"item": "fresh dill", "note": "freshly chopped, amount not given"}},
             {"step": "dress-potatoes", "replace": ["add more salt and lemon juice if needed.", "add more salt and lemon juice if needed. Drain the raw scallion slices and toss them in with the dill."]},
             {"step": "cool-salad", "replace": ["Cool for at least 1 hour", "Refrigerate for 24 hours"]},
-            {"step": "cool-salad", "replace": ["Let the salad cool to room temperature for at least 1 hour before serving, or refrigerate it for up to 24 hours.", "Refrigerate the salad for 24 hours, then let it come to room temperature."]},
+            {"step": "cool-salad", "replace": ["Let the salad cool to room temperature for at least 1 hour before serving, or refrigerate it for up to 24 hours.", "Refrigerate the salad for 24 hours."]},
+            {"step": "cool-salad", "replace": ["If you refrigerated the salad, let it", "Let the salad"]},
             {"step": "cool-salad", "minutes": {"wait": 1440}},
             {"step": "finish-salad", "item": "raw scallion slices", "remove": true},
             {"step": "finish-salad", "item": "soft herbs", "remove": true},
@@ -251,7 +252,7 @@
           "tried": [12, 5]
         },
         {
-          "says": "One reader has made something similar with roasted cauliflower and roasted lemon slices, inspired by a side dish at Ox Restaurant in Portland, Oregon. They will do it with cauliflower again, because it is so good and less work for them than potatoes.",
+          "says": "One reader has made something similar with roasted cauliflower and roasted lemon slices, inspired by a side dish at Ox Restaurant in Portland, Oregon. They will do it with cauliflower again, because it is so good and less work for them than potatoes. They recommend trying other vegetables too.",
           "tried": [24]
         },
         {
@@ -264,9 +265,10 @@
           "tried": [15],
           "said": [11]
         },
+        {"says": "If tahini is not readily available, one reader points out, any potato salad with an oil and lemon or vinegar dressing is vegan.", "said": [1]},
         {"says": "One reader says it does not go bad when it sits outside, unlike a potato salad with mayonnaise and egg.", "said": [11]}
       ]
     }
   ],
-  "readersSkipped": [1, 9, 10, 17, 18, 19, 20, 23, 26, 27]
+  "readersSkipped": [9, 10, 17, 18, 19, 20, 23, 26, 27]
 }

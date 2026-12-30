@@ -1,0 +1,350 @@
+{
+  "id": "ac2bcb2a9f4a2bba",
+  "sourceHash": "f14da617beac",
+  "recipes": [
+    {
+      "name": "Pumpkin Bundt Cake With Maple Brown-Butter Glaze",
+      "yield": "Serves 10 to 12",
+      "totalMinutes": 120,
+      "equipment": [
+        {"item": "bundt pan, 12-cup or larger", "qty": "1", "grows": true},
+        {"item": "stand mixer with the paddle attachment"},
+        {"item": "wire rack"}
+      ],
+      "before": [
+        {
+          "title": "Make ahead",
+          "text": "Feel free to make the cake a day before you plan to serve it. It keeps well at room temperature, and you might think it is even better on the second day. Keep it covered, and resist the urge to shave off a slice every time you walk by.",
+          "source": ["intro.3", "intro.4"]
+        },
+        {
+          "title": "Organic sugar",
+          "text": "If you can find it, use organic confectioners’ sugar for the glaze. It is made from raw sugar and uses tapioca, not cornstarch, to keep it from caking, which gives the glaze a richer taste and a smoother texture than conventional confectioners’ sugar does. The tip comes from Stella Parks.",
+          "source": ["intro.5", "intro.6", "intro.7"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "part": "Cake",
+          "title": "Heat the oven and prepare the pan",
+          "instruction": "Heat the oven to 350°F. Butter and flour a bundt pan that holds 12 cups or more.",
+          "ingredients": [
+            {"item": "unsalted butter", "note": "more, for the pan"},
+            {"item": "all-purpose flour", "note": "more, for the pan"}
+          ],
+          "makes": "prepared pan",
+          "source": ["1.1"]
+        },
+        {
+          "id": "mix-dry",
+          "part": "Cake",
+          "title": "Whisk the dry ingredients",
+          "instruction": "In a medium bowl, whisk everything together until well combined.",
+          "ingredients": [
+            {"qty": "3 cups", "also": "384 g", "item": "all-purpose flour"},
+            {"qty": "2 teaspoons", "item": "baking powder"},
+            {"qty": "1 teaspoon", "item": "baking soda"},
+            {"qty": "1 1/4 teaspoons", "item": "kosher salt"},
+            {"qty": "2 teaspoons", "item": "ground cinnamon"},
+            {"qty": "1 1/2 teaspoons", "item": "ground cardamom"},
+            {"qty": "1/4 teaspoon", "item": "ground allspice"},
+            {"qty": "1/4 teaspoon", "item": "black pepper", "note": "ground"}
+          ],
+          "makes": "dry ingredients",
+          "source": ["2.1"]
+        },
+        {
+          "id": "beat-wet",
+          "part": "Cake",
+          "title": "Beat the butter, sugar and wet ingredients",
+          "instruction": "Put the brown sugar, butter and olive oil in the bowl of a stand mixer fitted with the paddle attachment. Beat on medium-high until light and fluffy, about 3 minutes. Add the eggs one at a time, mixing for about 20 seconds after each. Add the pumpkin purée and sour cream, and mix until well combined, scraping the bottom and sides of the bowl as necessary.",
+          "ingredients": [
+            {"qty": "2 cups", "also": "440 g", "item": "light brown sugar", "note": "packed"},
+            {"qty": "1/2 cup", "also": "114 g", "item": "unsalted butter", "note": "soft but cool"},
+            {"qty": "1/2 cup", "item": "extra-virgin olive oil"},
+            {"qty": "2 large", "item": "eggs", "note": "at room temperature"},
+            {"qty": "1 (15-ounce) can", "also": "425 g", "item": "pumpkin purée"},
+            {"qty": "1/2 cup", "item": "sour cream"}
+          ],
+          "makes": "pumpkin mixture",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "fold-batter",
+          "part": "Cake",
+          "title": "Fold in the dry ingredients",
+          "instruction": "Take the bowl off the mixer. With a rubber spatula, fold in the dry ingredients until well combined. Make sure to scrape the bottom and sides of the bowl, so that the batter is evenly mixed.",
+          "ingredients": [{"from": "pumpkin mixture"}, {"from": "dry ingredients"}],
+          "makes": "batter",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "bake-cake",
+          "part": "Cake",
+          "title": "Bake the cake",
+          "instruction": "Pour the batter into the prepared pan and smooth the top. Tap the pan firmly on the countertop a few times to release any large air bubbles. Bake until the cake is golden and puffed, and a tester inserted into the center comes out clean, 55 to 65 minutes.",
+          "minutes": {"wait": 55},
+          "ingredients": [{"from": "batter"}, {"from": "prepared pan"}],
+          "makes": "baked cake",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "cool-in-pan",
+          "part": "Cake",
+          "title": "Cool for 20 minutes, then turn out",
+          "instruction": "Set the cake, still in its pan, on a rack to cool for 20 minutes. Then loosen the edges with the tip of a knife and invert the cake onto the rack.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"from": "baked cake"}],
+          "makes": "warm cake",
+          "source": ["6.1"]
+        },
+        {
+          "id": "cool-completely",
+          "part": "Cake",
+          "title": "Let the cake cool completely",
+          "instruction": "Leave the cake on the rack until it is completely cool before you glaze it.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "warm cake"}],
+          "makes": "cooled cake",
+          "source": ["6.1"]
+        },
+        {
+          "id": "brown-butter",
+          "part": "Maple brown-butter glaze",
+          "title": "Brown the butter",
+          "instruction": "Once the cake is cool, melt the butter in a saucepan over medium heat. Cook it, occasionally scraping the bottom and sides of the pan with a rubber spatula, until it turns a deep golden brown and smells nutty. Transfer the butter and all the brown bits from the pan to a heat-safe bowl, and let it cool slightly.",
+          "ingredients": [{"qty": "2 tablespoons", "item": "unsalted butter"}],
+          "asides": [{"kind": "careful", "text": "Do not walk away from the pan. The butter can go from brown and nutty to acrid and burnt in mere moments."}],
+          "makes": "brown butter",
+          "source": ["7.1", "7.2", "7.3", "7.4", "8.1"]
+        },
+        {
+          "id": "mix-glaze",
+          "part": "Maple brown-butter glaze",
+          "title": "Whisk the glaze",
+          "instruction": "Whisk the confectioners’ sugar, maple syrup and salt into the brown butter until smooth. The glaze should be thick but pourable. If it is too thin, add a bit more confectioners’ sugar. If it is too thick, add a few drops of water.",
+          "ingredients": [
+            {"from": "brown butter"},
+            {"qty": "1 cup", "also": "102 g", "item": "confectioners’ sugar", "note": "preferably organic, sifted"},
+            {"qty": "1/4 cup", "item": "maple syrup"},
+            {"qty": "1 pinch", "item": "salt"},
+            {"item": "confectioners’ sugar", "note": "a bit more, if the glaze is too thin"},
+            {"item": "water", "note": "a few drops, if the glaze is too thick"}
+          ],
+          "makes": "glaze",
+          "source": ["8.2", "8.3", "8.4", "8.5"]
+        },
+        {
+          "id": "glaze-cake",
+          "part": "To serve",
+          "title": "Glaze the cake",
+          "instruction": "Transfer the cake to a serving platter and pour the glaze evenly over the top. Sprinkle with the pepitas, if you like. Let the glaze set for a few minutes before slicing.",
+          "ingredients": [
+            {"from": "cooled cake"},
+            {"from": "glaze"},
+            {"qty": "1 to 2 tablespoons", "item": "pepitas", "note": "lightly toasted", "optional": true}
+          ],
+          "source": ["9.1", "9.2", "9.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Bundt cakes are classic showstoppers, big and lofty. This one is dense and moist, full of warm fall spices and pumpkin purée, inside a layer of rich, nutty brown-butter maple glaze.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The glaze hardens quickly, several readers found. For one it made a nice, delicate accent. Another says to make it runnier than you would think, because it hardens pretty much immediately. A third says you need to act fast, or it is impossible to get the beautiful drip.",
+          "tried": [9, 16, 18, 28]
+        },
+        {
+          "says": "Readers disagree about thinning the glaze with water. One needed a few drops to make it spread more easily, and another thinned it a bit, as the recipe suggests. For a third, just a little water made it way too thin, and it all ran right off. That reader had used organic sugar, which has no cornstarch, and thinks that was the difference: water may help more with conventional sugar.",
+          "tried": [19, 21, 26]
+        },
+        {
+          "says": "One reader microwaved the glaze for a few seconds just before glazing the cake, and it looked identical to the photo.",
+          "tried": [28],
+          "change": [{"step": "glaze-cake", "replace": ["Transfer the cake to a serving platter and pour the glaze", "Transfer the cake to a serving platter. Microwave the glaze for a few seconds, then act fast and pour it"]}]
+        },
+        {
+          "says": "One reader has made the cake six times, because it tastes so good, but has never had the icing come out as thick and rich looking as it is in the photo.",
+          "tried": [17]
+        },
+        {
+          "says": "One reader thinned the glaze with a teaspoon of vanilla extract instead of water.",
+          "tried": [4],
+          "change": [
+            {"step": "mix-glaze", "item": "water", "set": {"item": "vanilla extract", "qty": "1 teaspoon", "note": "to thin the glaze"}},
+            {"step": "mix-glaze", "replace": ["If it is too thick, add a few drops of water.", "If it is too thick, thin it with the vanilla extract."]}
+          ]
+        },
+        {
+          "says": "Several readers double the glaze. One likes to because it is so good, one did not regret it at all, and one did it to cover the whole top of a cake baked in a 9-by-13-inch pan.",
+          "tried": [5, 8, 24],
+          "change": [
+            {"step": "brown-butter", "item": "unsalted butter", "set": {"qty": "4 tablespoons"}},
+            {"step": "mix-glaze", "item": "confectioners’ sugar", "set": {"qty": "2 cups", "also": "204 g"}},
+            {"step": "mix-glaze", "item": "maple syrup", "set": {"qty": "1/2 cup"}},
+            {"step": "mix-glaze", "item": "salt", "set": {"qty": "2 pinches"}}
+          ]
+        },
+        {
+          "says": "One reader used half the confectioners’ sugar in the glaze, and it was perfect.",
+          "tried": [22],
+          "change": [{"step": "mix-glaze", "item": "confectioners’ sugar", "set": {"qty": "1/2 cup", "also": "51 g"}}]
+        },
+        {
+          "says": "One reader’s guests wanted a bit of glaze in every bite, which a bundt cake does not give. The second time, the reader baked the cake in a 9-by-13-inch pan and doubled the glaze to cover the whole top, and it was an even bigger hit. It took less time in the oven, but they could not recall how much less.",
+          "tried": [24]
+        },
+        {
+          "says": "One reader made half the recipe in a small bundt pan, and baked it for 35 minutes.",
+          "tried": [16, 18]
+        },
+        {"says": "One reader baked it in mini bundt pans, to give away as gifts.", "tried": [7]},
+        {
+          "says": "Several readers used Greek yogurt in place of the sour cream, two of them 2 percent, and all liked the cake. One of them calls it absolutely perfect.",
+          "tried": [16, 22, 26],
+          "change": [
+            {"step": "beat-wet", "item": "sour cream", "set": {"item": "Greek yogurt"}},
+            {"step": "beat-wet", "replace": ["Add the pumpkin purée and sour cream", "Add the pumpkin purée and yogurt"]}
+          ]
+        },
+        {
+          "says": "One reader had no sour cream and used the same quantity of mayonnaise. They could not tell the difference, and the texture was great.",
+          "tried": [7],
+          "change": [
+            {"step": "beat-wet", "item": "sour cream", "set": {"item": "mayonnaise"}},
+            {"step": "beat-wet", "replace": ["Add the pumpkin purée and sour cream", "Add the pumpkin purée and mayonnaise"]}
+          ]
+        },
+        {
+          "says": "Two readers used dark brown sugar. One made the cake both ways, and found it much more flavorful with dark sugar, just fabulous, and ordinary but still good with light.",
+          "tried": [6, 22],
+          "change": [{"step": "beat-wet", "item": "light brown sugar", "set": {"item": "dark brown sugar"}}]
+        },
+        {
+          "says": "One reader made half the recipe with 200 g of brown sugar, a bit less than half of the 440 g, and thought it a really good cake.",
+          "tried": [16, 18],
+          "change": [{"step": "beat-wet", "item": "light brown sugar", "set": {"qty": "400 g", "also": null}}]
+        },
+        {
+          "says": "One reader measured the brown sugar both ways, and 2 packed cups came to 346 g, not 440 g.",
+          "tried": [20]
+        },
+        {
+          "says": "One reader used canola oil, because they do not like olive oil in cakes. It was delicious and got rave reviews.",
+          "tried": [1],
+          "change": [
+            {"step": "beat-wet", "item": "extra-virgin olive oil", "set": {"item": "canola oil"}},
+            {"step": "beat-wet", "replace": ["butter and olive oil", "butter and canola oil"]}
+          ]
+        },
+        {
+          "says": "One reader was running low on olive oil and used half olive oil and half vegetable oil, with excellent results.",
+          "tried": [28],
+          "change": [
+            {"step": "beat-wet", "item": "extra-virgin olive oil", "set": {"qty": "1/4 cup"}},
+            {"step": "beat-wet", "add": {"qty": "1/4 cup", "item": "vegetable oil"}},
+            {"step": "beat-wet", "replace": ["butter and olive oil", "butter, olive oil and vegetable oil"]}
+          ]
+        },
+        {"says": "The olive oil recedes and the cardamom takes over, in a very pleasant way, one reader says.", "tried": [16]},
+        {
+          "says": "One reader replaced the all-purpose flour with Bob’s Red Mill 1 to 1 baking flour, in the blue bag, for someone who cannot eat gluten. It was delicious, and no one could tell. They warn not to confuse it with Bob’s Red Mill gluten-free all-purpose flour, which is not the same.",
+          "tried": [23],
+          "change": [
+            {"step": "prepare-pan", "item": "all-purpose flour", "set": {"item": "gluten-free 1:1 blend"}},
+            {"step": "mix-dry", "item": "all-purpose flour", "set": {"item": "gluten-free 1:1 blend", "note": "Bob’s Red Mill 1 to 1 baking flour, in the blue bag"}}
+          ]
+        },
+        {
+          "says": "Two readers would use more spice next time. One might bump it up a bit. The other did not care for the cake very much, though their guests loved it, and thinks more spice might help.",
+          "said": [19, 29]
+        },
+        {
+          "says": "One reader used cloves and ground ginger in place of the allspice. They thought the cardamom and black pepper gave the cake a great depth of flavor and warmth.",
+          "tried": [22],
+          "change": [
+            {"step": "mix-dry", "item": "ground allspice", "remove": true},
+            {"step": "mix-dry", "add": {"item": "ground cloves", "note": "amount not given"}},
+            {"step": "mix-dry", "add": {"item": "ground ginger", "note": "amount not given"}}
+          ]
+        },
+        {
+          "says": "One reader almost left out the cardamom, because they were not sure how it would be received, but used it and thought the cake was one of the absolute best in over 30 years of baking.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader would use the right proportion of regular salt in place of the kosher salt in the cake, so that it mixes in better.",
+          "said": [8]
+        },
+        {
+          "says": "One reader dusted the buttered pan with granulated sugar instead of flour. After 20 minutes of cooling, the cake came right out, if anything too easily.",
+          "tried": [19, 30],
+          "change": [
+            {"step": "prepare-pan", "item": "all-purpose flour", "set": {"item": "granulated sugar", "note": "for the pan"}},
+            {"step": "prepare-pan", "replace": ["Butter and flour a bundt pan that holds 12 cups or more.", "Butter a bundt pan that holds 12 cups or more well, and sprinkle it with sugar."]}
+          ]
+        },
+        {
+          "says": "One reader scratched the coating of their pan with the knife, and thinks they probably should have tried first to release the cake without it.",
+          "tried": [11],
+          "change": [{"step": "cool-in-pan", "replace": ["Then loosen the edges with the tip of a knife and invert the cake onto the rack.", "Then invert the cake onto the rack. If it does not release, loosen the edges with the tip of a knife and try again."]}]
+        },
+        {"says": "King Arthur makes tools for releasing bundt cakes, one reader says. They had just been given some.", "said": [10]},
+        {
+          "says": "You do not need a stand mixer, one reader says. A hand-held one will do, or a wooden spoon followed by a sturdy whisk. By hand, it is just more work to get everything creamed and fluffy.",
+          "said": [25]
+        },
+        {
+          "says": "One reader found, about halfway through baking, that their oven was at 165 degrees. They reset it, guessed at the remaining time and took the cake out when a toothpick came out clean. It was delicious.",
+          "tried": [12]
+        },
+        {
+          "says": "Two readers topped the cake with toasted, chopped pecans.",
+          "tried": [9, 28],
+          "change": [
+            {"step": "glaze-cake", "item": "pepitas", "set": {"item": "pecans", "qty": null, "note": "toasted and chopped, amount not given"}},
+            {"step": "glaze-cake", "replace": ["Sprinkle with the pepitas", "Sprinkle with the pecans"]}
+          ]
+        },
+        {
+          "says": "One reader decorated the top with a ring of caramelized pecans.",
+          "tried": [6],
+          "change": [
+            {"step": "glaze-cake", "item": "pepitas", "set": {"item": "pecans", "qty": null, "note": "caramelized, amount not given"}},
+            {"step": "glaze-cake", "replace": ["Sprinkle with the pepitas, if you like.", "Decorate the top with a ring of caramelized pecans, if you like."]}
+          ]
+        },
+        {
+          "says": "One reader put small chocolate truffles on top instead of the pepitas, which makes for a lovely presentation.",
+          "tried": [14]
+        },
+        {
+          "says": "One reader sautéed the pepitas with a tiny bit of oil and tossed them in sugar, which made them crunchy and delicious.",
+          "tried": [16, 18],
+          "change": [
+            {"step": "glaze-cake", "item": "pepitas", "set": {"note": null}},
+            {"step": "glaze-cake", "add": {"item": "oil", "note": "a tiny bit, for the pepitas", "optional": true}},
+            {"step": "glaze-cake", "add": {"item": "sugar", "note": "for the pepitas, amount not given", "optional": true}},
+            {"step": "glaze-cake", "replace": ["Transfer the cake to a serving platter", "If you are using the pepitas, sauté them in a tiny bit of oil and toss them in sugar. Transfer the cake to a serving platter"]}
+          ]
+        },
+        {"says": "Do not skip the pepitas, two readers say. One of them calls them a must.", "tried": [24, 27]},
+        {
+          "says": "The cake stayed delicious for days, one reader found, but the pepitas grew soft after a day or so.",
+          "tried": [2]
+        },
+        {
+          "says": "One reader thinks the cake tastes best 2 days after it is made, when the spices have had a chance to soften.",
+          "tried": [3]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [13, 15]
+}

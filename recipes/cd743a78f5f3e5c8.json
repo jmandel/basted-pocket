@@ -81,7 +81,7 @@
       ],
       "readers": [
         {
-          "says": "Fine-ground cornmeal works best, say two readers who have tried both. Stone-ground left a few crunchy bits for one, and stayed a bit undercooked and crunchy for the other, which was not bad but not ideal. A third found that Bob’s Red Mill polenta made the texture a bit tough, and will use a finer one next time.",
+          "says": "Fine-ground cornmeal works best, say two readers. One tried it both ways, and the stone-ground stayed a bit undercooked and crunchy, which was not bad but not ideal. The other says stone-ground will leave a few crunchy bits. A third found that Bob’s Red Mill polenta made the texture a bit tough, and will use a finer one next time.",
           "tried": [21, 22, 1],
           "change": [{"step": "mix-batter", "item": "polenta", "set": {"item": "cornmeal", "note": "fine-ground"}}, {"step": "mix-batter", "replace": ["whisk together the polenta,", "whisk together the cornmeal,"]}]
         },
@@ -100,7 +100,7 @@
           "change": [{"step": "prepare-pan", "item": "blueberries", "set": {"item": "frozen blueberries", "note": "thawed and slightly drained"}}]
         },
         {
-          "says": "One reader used fresh blackberries, with the zest of a small lemon in place of the orange zest. At first they thought it might be too gritty, but after a night in a tight container in the fridge it tasted wonderful, and it did again the day after.",
+          "says": "One reader used fresh blackberries, with the zest of a small lemon in place of the orange zest. At first they did not love it, and thought maybe the cornmeal, Bob’s Red Mill polenta, was too gritty, or something else was not quite right. After a night in a tight container in the fridge it tasted wonderful, and it did again the day after.",
           "tried": [32],
           "change": [
             {"step": "prepare-pan", "item": "blueberries", "set": {"item": "blackberries", "note": "fresh"}},
@@ -108,6 +108,9 @@
             {"step": "prepare-pan", "replace": ["evenly with the blueberries", "evenly with the blackberries"]},
             {"step": "whisk-eggs", "item": "orange zest", "set": {"item": "lemon zest", "note": "from {1} small lemon, finely grated"}},
             {"step": "whisk-eggs", "replace": ["sugar and orange zest", "sugar and lemon zest"]},
+            {"step": "prepare-pan", "makes": "blackberry-lined pan"},
+            {"step": "mix-batter", "item": "blueberry-lined pan", "remove": true},
+            {"step": "mix-batter", "add": {"from": "blackberry-lined pan"}},
             {"step": "mix-batter", "replace": ["over the blueberries", "over the blackberries"]}
           ]
         },
@@ -151,7 +154,7 @@
           "tried": [12],
           "change": [
             {"step": "prepare-pan", "add": {"qty": "1/4 teaspoon", "item": "five-spice powder"}},
-            {"step": "prepare-pan", "replace": ["Sprinkle the sugar over", "Mix the sugar with the five-spice powder and sprinkle it over"]}
+            {"step": "prepare-pan", "replace": ["Sprinkle the sugar over", "Mix the sugar with the five-spice powder. Sprinkle it over"]}
           ]
         },
         {
@@ -170,7 +173,7 @@
           "says": "One reader had asked what could replace the orange juice. Another plans to use buttermilk, because their favorite upside-down cake recipes always seem to call for it.",
           "said": [10],
           "change": [
-            {"step": "whisk-eggs", "item": "orange juice", "set": {"item": "buttermilk", "qty": null, "note": "amount not given"}},
+            {"step": "whisk-eggs", "item": "orange juice", "set": {"item": "buttermilk"}},
             {"step": "whisk-eggs", "replace": ["Add the orange juice and", "Add the buttermilk and"]}
           ]
         },
@@ -186,7 +189,7 @@
           "said": [6],
           "change": [
             {"step": "whisk-eggs", "item": "olive oil", "remove": true},
-            {"step": "whisk-eggs", "add": {"item": "unsalted butter", "note": "melted, amount not given"}},
+            {"step": "whisk-eggs", "add": {"qty": "2/3 cup", "item": "unsalted butter", "note": "melted"}},
             {"step": "whisk-eggs", "replace": ["the olive or sunflower oil", "the melted butter"]}
           ]
         },
@@ -208,8 +211,8 @@
           "tried": [4, 33]
         },
         {
-          "says": "Two readers baked the cake in a cast-iron skillet. One used no parchment, and it came out perfect. Their glass pan was too small, and they did not want the fruit to be runny. The other used a large one, which let the blueberries spread out very evenly, and says it presents well. That cake was a gluten-free, vegan version.",
-          "tried": [33, 31],
+          "says": "Several readers baked the cake in a cast-iron skillet. One used no parchment, and it came out perfect. Their glass pan was too small, and they did not want the fruit to be runny. The other used a large one, which let the blueberries spread out very evenly, and says it presents well. That cake was a gluten-free, vegan version. A third baked half the recipe in a small round one, because it was all they had, and it turned out very well.",
+          "tried": [33, 31, 19],
           "change": [
             {"recipe": {"equipment": [{"item": "cast-iron skillet", "qty": "1", "grows": true}, {"item": "cooling rack"}]}},
             {"step": "prepare-pan", "replace": ["Grease a 9-inch square cake pan, line the base and sides with parchment paper, and grease the parchment.", "Grease a cast-iron skillet."]},
@@ -228,24 +231,24 @@
           "tried": [31]
         },
         {
-          "says": "One reader ran out of flour and used almond flour. The cake took about 10 minutes longer to bake. It was slightly grainy, and surprisingly like a blueberry tres leches cake. The top was ugly, so they covered it with lemon whipped cream, and the guests were happy.",
+          "says": "One reader ran out of flour and used almond flour. The cake took about 10 minutes longer to bake. Turning it out after 5 minutes was scary, but it worked. It was slightly grainy, and surprisingly like a blueberry tres leches cake. The top was ugly, so they covered it with lemon whipped cream, and the guests were happy.",
           "tried": [2],
           "change": [
-            {"step": "mix-batter", "item": "all-purpose flour", "set": {"item": "almond flour", "qty": null, "note": "amount not given"}},
+            {"step": "mix-batter", "item": "all-purpose flour", "set": {"item": "almond flour"}},
             {"step": "mix-batter", "replace": ["polenta, flour, baking powder", "polenta, almond flour, baking powder"]},
             {"step": "bake-cake", "replace": ["about 45 to 55 minutes", "about 55 to 65 minutes"]},
             {"step": "bake-cake", "minutes": {"wait": 55}}
           ]
         },
         {
-          "says": "One reader calls this a perfect quick recipe for an impromptu dessert. They used applesauce instead of oil, brown sugar Truvia, and added minced ginger. They also write that they “substituted all-purpose flour for chickpea flour”, which we read as using chickpea flour.",
+          "says": "One reader calls this a perfect quick recipe for an impromptu dessert. They used applesauce instead of oil, and brown sugar Truvia, for a healthier and slightly more savory twist, and added minced ginger. They also write that they “substituted all-purpose flour for chickpea flour”, which we read as using chickpea flour.",
           "tried": [29]
         },
         {
-          "says": "This is a forgiving recipe, by several readers’ accounts. One used whole wheat and corn flour, butter with grapeseed oil, and frozen blueberries, halved everything, baked it in a small cast-iron pan and forgot the paper, and it still turned out very well. Another used 1/3 cup too much oil and 1 cup less of blueberries, and could not remember how much sugar went in, and it was outstanding.",
+          "says": "One reader calls this a forgiving recipe that is hard to get wrong. They used whole wheat and corn flour, butter with grapeseed oil, and frozen blueberries, halved everything, baked it in a small cast-iron pan forgot the paper and probably overcooked it, and it still turned out very well. Another used 1/3 cup too much oil and 1 cup less of blueberries, and could not remember how much sugar went in, and it was outstanding.",
           "tried": [19, 7]
         },
-        {"says": "The cake is best the next day, one reader says.", "tried": [22]}
+        {"says": "The cake is best the next day, one reader says. Another did not love their blackberry version at first, but thought it wonderful the next day.", "tried": [22, 32]}
       ]
     }
   ],

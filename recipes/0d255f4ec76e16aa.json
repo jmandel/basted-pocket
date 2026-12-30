@@ -8,7 +8,7 @@
     {
       "source": "Okonomiyaki sauce (note 4) … You can buy okonomiyaki sauce at Japanese/Asian grocery stores, but I made the sauce myself … or use Bulldog chūnō sauce instead",
       "problem": "A sauce that is either bought or made. \"or\" cannot hold a \"from\" row, so the choice cannot be one row.",
-      "did": "Made the sauce an optional step, and listed the bought sauces as a separate choice when serving, also optional."
+      "did": "Made the sauce an optional step, and listed the bought sauces as a separate choice when serving. The instruction there says that one or the other is needed."
     },
     {
       "source": "1 tsp soy sauce; 1 tsp honey (note 4)",
@@ -34,8 +34,8 @@
       "before": [
         {
           "title": "Griddle or two pans",
-          "text": "The okonomiyaki cooks on one side of the griddle, and the noodles and then the egg on the other. If you do not have a griddle, use two frying pans, one for each side.",
-          "source": ["intro.3", "page.29", "page.31", "page.35"]
+          "text": "The okonomiyaki cooks on one side of the griddle while the noodles fry on the other. Once the okonomiyaki is sitting on the noodles, the egg goes on the side it has just left. If you do not have a griddle, use two frying pans, one for each side.",
+          "source": ["intro.3", "14.2", "15.1", "page.29", "page.31", "page.35"]
         },
         {
           "title": "Nonstick pans",
@@ -98,7 +98,7 @@
           "id": "pile-toppings",
           "part": "Okonomiyaki",
           "title": "Pile on the toppings in order",
-          "instruction": "Turn the heat up to 392°F (200°C). Spread the bonito flakes over the batter, then the tororo kombu, if you are using it. Put the cabbage on top, staying within the circle of batter, and then the bean sprouts. The pile will be very high, about 3 1/8 inches (8 cm) tall. Sprinkle a pinch of salt over it. Press the vegetables down slightly to flatten the top of the pile. Add the tenkasu and scallions, then spread the pork slices over them. Try to cover the toppings with the pork, so that they do not scatter when you turn the pile over. Sprinkle a pinch of salt and pepper over the pork.",
+          "instruction": "Turn the heat up to 392°F (200°C). Spread the bonito flakes over the batter, then the tororo kombu or shio-konbu, if you are using either. Put the cabbage on top, staying within the circle of batter, and then the bean sprouts. The pile will be very high, about 3 1/8 inches (8 cm) tall. Sprinkle a pinch of salt over it. Press the vegetables down slightly to flatten the top of the pile. Add the tenkasu and scallions, then spread the pork slices over them. Try to cover the toppings with the pork, so that they do not scatter when you turn the pile over. Sprinkle a pinch of salt and pepper over the pork.",
           "ingredients": [
             {"from": "circle of batter"},
             {"qty": "1 tablespoon", "item": "bonito flakes"},
@@ -198,14 +198,14 @@
           "id": "sauce-and-serve",
           "part": "To serve",
           "title": "Add the sauce and serve",
-          "instruction": "Spread a generous amount of sauce over the egg, then sprinkle with aonori. Cut the okonomiyaki in half with a spatula. Eat it off the pan to keep it hot, which is the traditional way, or transfer it to plates.",
+          "instruction": "Spread a generous amount of sauce over the egg, either the homemade okonomiyaki sauce or a bought one, then sprinkle with aonori. Cut the okonomiyaki in half with a spatula. Eat it off the pan to keep it hot, which is the traditional way, or transfer it to plates.",
           "ingredients": [
             {"from": "finished okonomiyaki"},
             {"from": "homemade okonomiyaki sauce", "optional": true},
             {"or": [
               {"item": "okonomiyaki sauce", "note": "bought, if you did not make it"},
               {"item": "chūnō sauce", "note": "Bulldog, if you did not make the sauce"}
-            ], "optional": true},
+            ]},
             {"item": "aonori", "note": "dried seaweed flakes"}
           ],
           "asides": [
@@ -220,7 +220,7 @@
         {"title": "Hiroshima style", "text": "Osaka-style okonomiyaki has similar basic ingredients. The Hiroshima version is built in layers in a certain order, with a much thinner batter, and contains noodles.", "source": ["page.2", "page.3"]},
         {"title": "Tenkasu", "text": "Tenkasu are the bits of batter left in the oil when you fry tempura. You can collect and freeze them, make some by dropping tempura batter into hot oil with chopsticks or a fork, or buy a pack at a Japanese grocery store or online. Leftovers can be frozen. Here they stand in for ika-ten, deep-fried battered dried squid, which is typical of Hiroshima okonomiyaki but which the author cannot get in Sydney.", "source": ["page.6", "page.7", "page.8", "page.79", "page.80"]},
         {"title": "Tororo kombu", "text": "Look for it at Japanese grocery stores or online. It is not easy to find, so it is optional. Shio kombu is more readily available.", "source": ["page.76", "page.77"]},
-        {"title": "What to serve with it", "text": "The author suggests salt chicken rolls, because there is not a lot of meat here, with simple kimchi or another pickled dish, a watercress salad with wasabi dressing or another fresh salad, and miso soup. There are enough carbohydrates that you don’t need rice.", "source": ["page.95", "page.96", "page.98", "page.99", "page.100", "page.101"]}
+        {"title": "What to serve with it", "text": "The author suggests salt chicken rolls, because there is not a lot of meat here. You can make them ahead. Serve them with simple kimchi or another pickled dish, a watercress salad with wasabi dressing or another fresh salad, and miso soup. There are enough carbohydrates that you don’t need rice.", "source": ["page.95", "page.96", "page.98", "page.99", "page.100", "page.101"]}
       ],
       "readers": [
         {

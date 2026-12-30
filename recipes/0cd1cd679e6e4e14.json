@@ -56,7 +56,7 @@
       ],
       "readers": [
         {
-          "says": "The coating can get very dark. For one reader it blackened before the chicken was done, though it was not burnt. Another’s was charred black after 25 minutes, and they wonder if butter is the right ingredient. A third baked the thighs at 392°F and the skin still came out burnt. Another kept to 425°F, after reading the comments, and the chicken came out great.",
+          "says": "The coating can get very dark. For one reader it blackened before the chicken was done, though it was not burnt. Another’s was charred black after 25 minutes, and they wonder if butter is the right ingredient. A third baked the thighs at 392°F and the skin came out burnt. Another kept the recipe’s 425°F, and the chicken came out great. They had marinated it overnight with garlic and shallot in the coating.",
           "tried": [2, 8, 3, 14]
         },
         {"says": "At 425°F, one reader’s thighs were silky tender and thoroughly baked in 25 to 30 minutes.", "tried": [19], "change": [
@@ -112,8 +112,7 @@
           "tried": [11],
           "said": [22],
           "change": [
-            {"step": "mix-coating", "item": "unsalted butter", "remove": true},
-            {"step": "mix-coating", "add": {"item": "tahini", "note": "amount not given"}},
+            {"step": "mix-coating", "item": "unsalted butter", "set": {"item": "tahini", "note": null}},
             {"step": "mix-coating", "replace": ["combine the butter, miso,", "combine the tahini, miso,"]}
           ]
         },
@@ -140,7 +139,7 @@
           "tried": [25],
           "change": [
             {"step": "mix-coating", "item": "white miso", "remove": true},
-            {"step": "mix-coating", "add": {"item": "red miso", "note": "amount not given"}},
+            {"step": "mix-coating", "add": {"qty": "1/2 cup", "item": "red miso"}},
             {"step": "mix-coating", "add": {"item": "soy sauce", "note": "a splash"}},
             {"step": "mix-coating", "replace": ["miso, honey, rice vinegar", "miso, soy sauce, honey, rice vinegar"]}
           ]
@@ -149,7 +148,7 @@
           "says": "One reader used brown sugar in place of the honey.",
           "tried": [18],
           "change": [
-            {"step": "mix-coating", "item": "honey", "set": {"item": "brown sugar", "qty": null, "note": "amount not given"}},
+            {"step": "mix-coating", "item": "honey", "set": {"item": "brown sugar"}},
             {"step": "mix-coating", "replace": ["miso, honey,", "miso, brown sugar,"]}
           ]
         },

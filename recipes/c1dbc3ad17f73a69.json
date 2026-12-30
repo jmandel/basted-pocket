@@ -1,0 +1,273 @@
+{
+  "id": "c1dbc3ad17f73a69",
+  "sourceHash": "ea4b2ac0d89b",
+  "recipes": [
+    {
+      "name": "Chicken and Red Lentil Soup With Lemony Yogurt",
+      "yield": "Serves 4",
+      "totalMinutes": 60,
+      "equipment": [{"item": "large pot", "qty": "1"}, {"item": "tongs"}],
+      "steps": [
+        {
+          "id": "char-onions",
+          "part": "Soup",
+          "title": "Char the onions and soften the garlic",
+          "instruction": "Heat the oil in a large pot over medium-high heat. Add the onions and cook, stirring often, until they are deeply charred around the edges and tender, 10 to 12 minutes. Add the garlic and cook, stirring often, until softened, 2 to 3 minutes.",
+          "minutes": {"active": 12},
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "2 large", "item": "onions", "note": "thinly sliced"},
+            {"qty": "6 cloves", "item": "garlic", "note": "thinly sliced"}
+          ],
+          "makes": "charred onions and garlic",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "add-chicken",
+          "part": "Soup",
+          "title": "Add the chicken, lentils and turmeric",
+          "instruction": "Add the chicken, lentils and turmeric to the onions. Season generously with salt and lots of pepper. Toss everything a few times so that the turmeric can coat the other ingredients.",
+          "ingredients": [
+            {"from": "charred onions and garlic"},
+            {"qty": "1 pound", "item": "chicken thighs", "note": "boneless and skinless"},
+            {"qty": "1 1/2 cups", "item": "red lentils", "note": "rinsed"},
+            {"qty": "1 teaspoon", "item": "ground turmeric"},
+            {"item": "salt", "note": "to season generously"},
+            {"item": "black pepper", "note": "freshly ground, lots"}
+          ],
+          "makes": "seasoned chicken and lentils",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "simmer-soup",
+          "part": "Soup",
+          "title": "Simmer the soup for 20 to 25 minutes",
+          "instruction": "Pour in the water, turn the heat to high and bring to a boil. Lower the heat to medium-low and cook, stirring occasionally, until the lentils have split and collapsed into the broth in a golden mush and the chicken is cooked through, 20 to 25 minutes.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"from": "seasoned chicken and lentils"}, {"qty": "8 cups", "item": "water"}],
+          "makes": "simmered soup",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "shred-chicken",
+          "part": "Soup",
+          "title": "Shred the chicken and season the soup",
+          "instruction": "Take the chicken out of the pot with tongs and let it cool slightly. Shred it and return it to the pot. Sprinkle in the herbs, then taste the soup and season it with salt and pepper as necessary.",
+          "ingredients": [
+            {"from": "simmered soup"},
+            {"qty": "1 cup", "item": "fresh herbs", "note": "a mix of parsley, dill and mint, finely chopped"},
+            {"item": "salt", "note": "as needed"},
+            {"item": "black pepper", "note": "freshly ground, as needed"}
+          ],
+          "makes": "finished soup",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "mix-yogurt",
+          "part": "Lemony yogurt",
+          "title": "Mix the lemony yogurt",
+          "instruction": "In a small bowl, combine the yogurt and lemon juice, and season with salt. If you are using Greek yogurt, thin it with water until it is runny.",
+          "ingredients": [
+            {"or": [{"qty": "1 cup", "item": "plain yogurt", "note": "full-fat"}, {"qty": "1 cup", "item": "Greek yogurt", "note": "plain, full-fat"}]},
+            {"qty": "2 tablespoons", "item": "lemon juice", "note": "fresh"},
+            {"item": "salt", "note": "to season"},
+            {"item": "water", "note": "to thin Greek yogurt"}
+          ],
+          "makes": "lemony yogurt",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve the soup with the yogurt",
+          "instruction": "Ladle the soup into bowls, then spoon the lemony yogurt over it.",
+          "ingredients": [{"from": "finished soup"}, {"from": "lemony yogurt"}],
+          "source": ["6.1"]
+        }
+      ],
+      "buy": [{"qty": "1 large", "item": "lemon", "note": "juiced", "gives": ["lemon juice"]}],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is a hearty soup for when you are feeling a bit worn down. Charred onions and garlic flavor the broth simply and deeply, and turmeric stains it gold. As the lentils cook down they melt into the broth, making it thick and rich. Plenty of black pepper brings a gentle heat to clear your head, and the fresh herbs added last give it a bright finish.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.4"]
+        },
+        {
+          "title": "Extras",
+          "text": "The soup is soothing and satisfying on its own, but feel free to add a few extras. You could wilt in hearty greens such as kale or spinach, or add a soft-boiled egg, or chile oil for some heat.",
+          "source": ["intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Most of the readers who changed something used chicken stock or broth in place of the water, often homemade, and say it was rich and flavorful. One found the soup too bland without a good stock, and one who used broth did not really need extra salt. Two others suggest it for more flavor, one of them for all or part of the water.",
+          "tried": [1, 3, 6, 7, 8, 9, 12, 13, 26],
+          "said": [19, 24],
+          "change": [
+            {"step": "simmer-soup", "item": "water", "set": {"item": "chicken stock"}},
+            {"step": "simmer-soup", "replace": ["Pour in the water", "Pour in the stock"]}
+          ]
+        },
+        {
+          "says": "One reader added a tablespoon of chicken bouillon to the water.",
+          "tried": [18],
+          "change": [
+            {"step": "simmer-soup", "add": {"qty": "1 tablespoon", "item": "chicken bouillon"}},
+            {"step": "simmer-soup", "replace": ["Pour in the water", "Pour in the water, add the bouillon"]}
+          ]
+        },
+        {
+          "says": "One reader found 8 cups of liquid too watery, and thinks 6 would be enough. They used 2 cups of chicken broth, and water for the rest.",
+          "tried": [22],
+          "change": [{"step": "simmer-soup", "item": "water", "set": {"qty": "6 cups"}}]
+        },
+        {
+          "says": "Readers differ on whether the soup is bland. Three found it so, or a little so. One of them had left out the turmeric and the dill, and wonders if that was why. Another would like a little more “pop”. Others call it excellent as written, and one says it does not need many more spices, just generous salt and pepper and lots of herbs.",
+          "tried": [5, 9, 11, 12, 13, 15, 20]
+        },
+        {
+          "says": "The key is to be really generous with the salt, pepper and turmeric, and to char the onions, says one reader who also makes a dal with many more spices.",
+          "tried": [12]
+        },
+        {
+          "says": "One reader settled on 1/2 tablespoon of salt.",
+          "tried": [5],
+          "change": [{"step": "add-chicken", "item": "salt", "set": {"qty": "1/2 tablespoon", "note": null}}]
+        },
+        {
+          "says": "One reader would let the chicken simmer for closer to 45 minutes. After 25 minutes it shreds, but with some work, and the meat is tougher. After 45 it barely holds together, and the shredding is quick, so the extra time costs little in the end.",
+          "tried": [16],
+          "change": [
+            {"step": "simmer-soup", "replace": ["Simmer the soup for 20 to 25 minutes", "Simmer the soup for about 45 minutes"]},
+            {"step": "simmer-soup", "replace": ["and the chicken is cooked through, 20 to 25 minutes.", "and the chicken can barely hold together, about 45 minutes."]},
+            {"step": "simmer-soup", "minutes": {"wait": 45}}
+          ]
+        },
+        {
+          "says": "One reader made it in an Instant Pot, for 10 minutes with a 15-minute natural release. They used 1 1/2 pounds of chicken and only 5 cups of broth and water in all. It was nice and thick, and they may add another cup of water next time.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader sautéed the onion and garlic in a skillet, then cooked everything in a slow cooker for 4 hours on high. It was a tad thinner than they wanted, so they added a cup of rinsed long-grain rice. An hour later it was luxuriously thick.",
+          "tried": [14]
+        },
+        {"says": "One reader cooked the thighs separately in an Instant Pot and added the shredded chicken at the end, and would definitely do that again.", "tried": [7]},
+        {
+          "says": "One reader browned the thighs first and took them out. They then added 2 inches of chopped ginger, 6 garlic cloves, cilantro stems and green chile, and deglazed the pot with a splash of gin before adding the turmeric and lentils. The flavors work well together, they say.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader swapped the thighs for boneless chicken breast, along with many other changes, and found the recipe versatile and forgiving. Their words could also be read the other way around.",
+          "tried": [3],
+          "change": [{"step": "add-chicken", "item": "chicken thighs", "set": {"item": "chicken breast", "note": "boneless"}}]
+        },
+        {
+          "says": "One reader says it could easily skip the chicken and be a vegetarian soup. They had made it exactly as written.",
+          "said": [5],
+          "change": [
+            {"step": "add-chicken", "item": "chicken thighs", "remove": true},
+            {"step": "add-chicken", "replace": ["Add the chicken, lentils and turmeric to the onions.", "Add the lentils and turmeric to the onions."]},
+            {"step": "add-chicken", "replace": ["Add the chicken, lentils and turmeric", "Add the lentils and turmeric"]},
+            {"step": "add-chicken", "makes": "seasoned lentils"},
+            {"step": "simmer-soup", "replace": [" and the chicken is cooked through,", ","]},
+            {"step": "simmer-soup", "item": "seasoned chicken and lentils", "remove": true},
+            {"step": "simmer-soup", "add": {"from": "seasoned lentils"}},
+            {"step": "shred-chicken", "replace": ["Shred the chicken and season the soup", "Season the soup"]},
+            {"step": "shred-chicken", "replace": ["Take the chicken out of the pot with tongs and let it cool slightly. Shred it and return it to the pot. Sprinkle", "Sprinkle"]}
+          ]
+        },
+        {
+          "says": "One reader added the turmeric to the sautéed onions and garlic, with a heaping teaspoon of cumin, some thinly sliced ginger and a generous pinch of red pepper flakes, and let it all cook for about 2 minutes before adding the chicken and lentils.",
+          "tried": [6],
+          "change": [
+            {"step": "add-chicken", "add": {"qty": "1 heaping teaspoon", "item": "ground cumin"}},
+            {"step": "add-chicken", "add": {"item": "fresh ginger", "note": "some, thinly sliced"}},
+            {"step": "add-chicken", "add": {"qty": "1 generous pinch", "item": "red pepper flakes"}},
+            {
+              "step": "add-chicken",
+              "replace": [
+                "Add the chicken, lentils and turmeric to the onions. Season",
+                "Add the turmeric, cumin, ginger and red pepper flakes to the onions and let them cook together for about 2 minutes. Add the chicken and lentils. Season"
+              ]
+            },
+            {"step": "add-chicken", "minutes": {"active": 2}}
+          ]
+        },
+        {
+          "says": "Readers added other spices too: red pepper and cumin; cumin, coriander, cinnamon and red pepper flakes, because the broth was a little bland; curry powder and cumin; 1/2 teaspoon of curry powder; and 1 tablespoon of berbere with a bay leaf.",
+          "tried": [4, 8, 15, 22, 26]
+        },
+        {
+          "says": "One reader used curry powder instead of turmeric, and found the soup simple, with lots of flavor.",
+          "tried": [18],
+          "change": [
+            {"step": "add-chicken", "item": "ground turmeric", "set": {"item": "curry powder"}},
+            {"step": "add-chicken", "replace": ["Add the chicken, lentils and turmeric to the onions.", "Add the chicken, lentils and curry powder to the onions."]},
+            {"step": "add-chicken", "replace": ["Add the chicken, lentils and turmeric", "Add the chicken, lentils and curry powder"]},
+            {"step": "add-chicken", "replace": ["so that the turmeric can coat", "so that the curry powder can coat"]}
+          ]
+        },
+        {
+          "says": "Several readers added ginger. One used 1 tablespoon, grated, one used 2 inches, chopped, and one used a few coins of it. Another would add a few tablespoons, sliced, with the garlic next time.",
+          "tried": [3, 4, 7, 8, 9],
+          "said": [20],
+          "change": [
+            {"step": "char-onions", "add": {"qty": "a few tablespoons", "item": "fresh ginger", "note": "sliced"}},
+            {"step": "char-onions", "replace": ["Add the garlic and cook", "Add the garlic and ginger and cook"]}
+          ]
+        },
+        {
+          "says": "One reader added a pinch of MSG to help boost the flavor.",
+          "tried": [19],
+          "change": [{"step": "shred-chicken", "add": {"qty": "1 pinch", "item": "MSG"}}, {"step": "shred-chicken", "replace": ["Sprinkle in the herbs,", "Sprinkle in the herbs and MSG,"]}]
+        },
+        {
+          "says": "Several readers added spinach. Three put it in at the end, one of them with the herbs. One used 12 ounces of fresh spinach, and one a large bag.",
+          "tried": [3, 4, 18, 23],
+          "change": [
+            {"step": "shred-chicken", "add": {"qty": "12 ounces", "item": "fresh spinach"}},
+            {"step": "shred-chicken", "replace": ["Sprinkle in the herbs,", "Add the spinach and sprinkle in the herbs,"]}
+          ]
+        },
+        {"says": "Other greens readers added are kale, bok choy and collards.", "tried": [3, 8, 21]},
+        {
+          "says": "Several readers added carrots, in one case 2 of them, chopped. One also added diced potato, and one added fennel.",
+          "tried": [3, 4, 7, 8, 21],
+          "change": [
+            {"step": "add-chicken", "add": {"qty": "2", "item": "carrots", "note": "chopped"}},
+            {"step": "add-chicken", "replace": ["Add the chicken, lentils and turmeric to the onions.", "Add the chicken, lentils, carrots and turmeric to the onions."]}
+          ]
+        },
+        {"says": "One reader used regular lentils, which took longer to cook.", "tried": [7]},
+        {
+          "says": "One reader had no yogurt, and added extra lemon juice and zest instead.",
+          "tried": [7]
+        },
+        {
+          "says": "One reader will add lemon zest to the yogurt next time.",
+          "said": [25],
+          "change": [
+            {"step": "mix-yogurt", "add": {"item": "lemon zest", "note": "amount not given"}},
+            {"step": "mix-yogurt", "replace": ["combine the yogurt and lemon juice,", "combine the yogurt, lemon juice and lemon zest,"]}
+          ]
+        },
+        {
+          "says": "One reader suggests stirring chopped preserved lemon into the yogurt. They use this on vegetables roasted in harissa, and think it would be delicious here.",
+          "said": [17],
+          "change": [
+            {"step": "mix-yogurt", "add": {"item": "preserved lemon", "note": "chopped, amount not given"}},
+            {"step": "mix-yogurt", "replace": ["and season with salt.", "and season with salt. Stir in the preserved lemon."]}
+          ]
+        },
+        {"says": "Two readers wanted more lemon. One used additional juice in the yogurt, and one added two whole lemons to give the soup a bit more life.", "tried": [23, 26]},
+        {"says": "Tarragon works very well among the herbs too, one reader says.", "tried": [13]},
+        {"says": "One reader forgot to put the herbs in the soup, and sprinkled them on top of each bowl after the yogurt.", "tried": [11]},
+        {"says": "One reader added chile oil at the end, and calls it a nice touch. Another suspects a soft-boiled egg would really hit the spot.", "tried": [23], "said": [10]},
+        {"says": "It makes more than 4 servings, two readers say. One got closer to 6, and the other about 7, though they wonder if they used too much water or did not simmer it hot enough.", "tried": [10, 20]},
+        {"says": "Turmeric stains. One reader will cover the counter with paper towels next time they measure it.", "tried": [25]},
+        {"says": "One reader served it with a green salad and crusty bread, for a perfect winter meal.", "tried": [26]}
+      ]
+    }
+  ],
+  "readersSkipped": [2, 27, 28, 29]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "6bfac3872ed7950d",
+  "sourceHash": "449bee8e3f15",
+  "recipes": [
+    {
+      "name": "Crispy Salmon With Mixed Seeds",
+      "yield": "Serves 4",
+      "totalMinutes": 30,
+      "equipment": [{"item": "large (12-inch) nonstick skillet", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "make-herb-yogurt",
+          "part": "Yogurt and herbs",
+          "title": "Make the herb yogurt",
+          "instruction": "Finely chop {2 tablespoons} of the herbs, and set aside the rest in a small bowl or measuring cup. Finely grate {1 1/2 teaspoons} of zest from the lemon or lime. In a medium bowl, stir together the chopped herbs, zest and yogurt. Season with salt.",
+          "ingredients": [
+            {"qty": "1 1/2 cups", "item": "soft herbs", "note": "loosely packed leaves and tender stems, such as mint, dill, cilantro or parsley, or a combination"},
+            {"or": [{"qty": "1", "item": "lemon"}, {"qty": "1", "item": "lime"}]},
+            {"qty": "1 cup", "item": "Greek yogurt", "note": "full-fat"},
+            {"item": "kosher salt", "note": "to taste"}
+          ],
+          "makes": ["herb yogurt", "remaining herbs", "zested lemon or lime"],
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "mix-seeds",
+          "part": "Salmon",
+          "title": "Stir the seeds into some of the yogurt",
+          "instruction": "Transfer {3 tablespoons} of the herb yogurt to a small bowl. Add the seeds and black pepper, and stir to combine.",
+          "ingredients": [
+            {"from": "herb yogurt", "qty": "3 tablespoons"},
+            {"or": [
+              {"qty": "1 tablespoon", "item": "sesame seeds"},
+              {"qty": "1 tablespoon", "item": "millet"},
+              {"qty": "1 tablespoon", "item": "sunflower seeds"}
+            ]},
+            {"or": [
+              {"qty": "1 1/2 teaspoons", "item": "fennel seeds"},
+              {"qty": "1 1/2 teaspoons", "item": "cumin seeds"},
+              {"qty": "1 1/2 teaspoons", "item": "coriander seeds"}
+            ]},
+            {"qty": "1/2 teaspoon", "item": "black pepper"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Mixing assertive and mild seeds gives a balance of textures and flavors."},
+            {"kind": "or", "text": "Swap in a ready-made seed mix, like everything bagel spice or dukkah."}
+          ],
+          "makes": "seeded yogurt",
+          "source": ["1.5", "1.6", "1.7", "intro.3"]
+        },
+        {
+          "id": "coat-salmon",
+          "part": "Salmon",
+          "title": "Coat the salmon",
+          "instruction": "Pat the salmon dry. Season both sides lightly with salt. Spread the seeded yogurt evenly over the flesh side. It will be a thin layer, and you will still be able to see the flesh through the yogurt in spots.",
+          "ingredients": [
+            {"qty": "4 (6-ounce)", "item": "salmon fillets", "note": "skin on"},
+            {"item": "kosher salt", "note": "for seasoning lightly"},
+            {"from": "seeded yogurt"}
+          ],
+          "makes": "coated salmon",
+          "source": ["2.1", "2.2", "2.3", "2.4"]
+        },
+        {
+          "id": "cook-salmon",
+          "part": "Salmon",
+          "title": "Cook the salmon skin side down",
+          "instruction": "Coat the bottom of a large (12-inch) nonstick skillet with the oil. Add the fish skin side down, and only then place the skillet over medium heat. Cook until the skin releases easily from the pan and the flesh is opaque 3/4 of the way up the sides, 10 to 12 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "neutral oil", "note": "such as canola or grapeseed"},
+            {"from": "coated salmon"}
+          ],
+          "makes": "nearly cooked salmon",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "finish-sauce",
+          "part": "Yogurt and herbs",
+          "during": "cook-salmon",
+          "title": "Thin the sauce and dress the herbs",
+          "instruction": "Thin the remaining herb yogurt with water until it is saucy and spoonable. Lightly dress the remaining herbs with a squeeze of the lemon or lime, then cut what is left of the fruit into wedges for serving.",
+          "ingredients": [
+            {"from": "herb yogurt", "qty": "the rest"},
+            {"qty": "about 1 to 2 tablespoons", "item": "water"},
+            {"from": "remaining herbs"},
+            {"from": "zested lemon or lime"}
+          ],
+          "makes": ["yogurt sauce", "herb salad", "lemon or lime wedges"],
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "flip-and-serve",
+          "part": "To serve",
+          "title": "Flip the salmon, then serve",
+          "instruction": "When the salmon is nearly cooked through, flip it, and swirl the pan so the oil goes under the fish. Cook until the seeds are fragrant and the fish releases easily from the pan, 1 to 2 minutes. If it is burning, reduce or turn off the heat. Gently transfer the fish to plates skin side up, so that the skin doesn’t get soggy. Eat it with the yogurt sauce, herb salad and wedges.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "nearly cooked salmon"},
+            {"from": "yogurt sauce"},
+            {"from": "herb salad"},
+            {"from": "lemon or lime wedges"}
+          ],
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "intro.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The salmon is silky, with a crunchy coating of fragrant seeds and a shatteringly crisp skin. That is thanks to the yogurt, which holds the seeds on the salmon and caramelizes into a crust as it cooks. More yogurt, a squeeze of citrus and a tuft of herbs add freshness.",
+          "source": ["intro.1", "intro.2", "intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Readers disagree about the skin. One found it crispy, one found it wonderful, and one likes that starting in a cold pan lets it crisp without shrinking. Three others did not get there: one says the recipe absolutely did not produce crispy skin, one got minimally crispy skin, and one says it was not particularly crisp.",
+          "tried": [15, 19, 17, 7, 8, 13]
+        },
+        {
+          "says": "You have to decide which side should stay crisp, one reader says, because the side you put on the plate goes a little soggy.",
+          "tried": [17]
+        },
+        {
+          "says": "The fish took longer than the recipe says for two readers, one of them way longer and the other a little longer.",
+          "tried": [10, 15]
+        },
+        {
+          "says": "One reader who likes salmon medium rare found it very difficult to get right from a cold pan. At the recipe’s timing the fish was still cold and raw in the center, and trying to reach medium rare gave them medium-well fish.",
+          "tried": [13]
+        },
+        {
+          "says": "One reader’s sockeye fillets were only 3/4 inch thick, so they cut the cooking time by 2 minutes.",
+          "tried": [6],
+          "change": [
+            {"step": "cook-salmon", "replace": ["10 to 12 minutes", "8 to 10 minutes"]},
+            {"step": "cook-salmon", "minutes": {"wait": 8}}
+          ]
+        },
+        {"says": "Flipping the fish disturbed the seed topping for two readers.", "tried": [18, 19]},
+        {
+          "says": "Next time, one reader would not flip the fish, but would finish it in a 400°F oven to keep the topping intact.",
+          "said": [18],
+          "change": [
+            {"step": "cook-salmon", "replace": ["Coat the bottom", "Heat the oven to 400°F. Coat the bottom"]},
+            {"step": "flip-and-serve", "replace": ["Flip the salmon, then serve", "Finish the salmon in the oven, then serve"]},
+            {
+              "step": "flip-and-serve",
+              "replace": [
+                "flip it, and swirl the pan so the oil goes under the fish. Cook until the seeds are fragrant and the fish releases easily from the pan, 1 to 2 minutes. If it is burning, reduce or turn off the heat. Gently transfer the fish to plates skin side up, so that the skin doesn’t get soggy.",
+                "do not flip it. Move the skillet to the 400°F oven and cook until the seeds are fragrant and the fish is done. Gently transfer the fish to plates."
+              ]
+            },
+            {"step": "flip-and-serve", "minutes": null}
+          ]
+        },
+        {
+          "says": "One reader started in a cold skillet and finished in a hot oven. It was easy, but the crust did not brown nicely in the oven, and they wonder if a quick broil would help. Another says to cook the fish in the oven, because the seeds get pulled off in the skillet.",
+          "tried": [4],
+          "said": [9]
+        },
+        {"says": "One reader had to use two skillets.", "tried": [4]},
+        {
+          "says": "An air fryer is the best way to cook salmon every time, one reader finds, with the skin side up for the crispiest skin. They call the yogurt and seed mixture a dream.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader has had luck getting crispy fish by putting salmon in a cold pan and cooking it on high, covered, for 7 minutes. They had not yet tried that with this coating.",
+          "said": [2]
+        },
+        {
+          "says": "For a crisp crust, one reader who had not made this recipe cooks salmon outdoors. They get a cast-iron skillet very hot over high heat on the grill, add well-oiled fish, and reduce the heat or move the pan to a cooler part of the grill. Once the crust forms they flip the fish and let it finish at a lower temperature. The sizzle, spatter and smell stay outside.",
+          "said": [16]
+        },
+        {
+          "says": "The recipe smoked up one reader’s kitchen substantially. Another says that starting from a cold pan means less spatter.",
+          "tried": [19, 17]
+        },
+        {
+          "says": "Readers disagree about how many seeds there should be. Two wanted more. For another, the seeds were all they could taste, and overpowered the salmon. A fourth used a seed mix and fennel seeds, and says that they are powerful flavors but salmon can stand up to them.",
+          "tried": [10, 11, 8, 12]
+        },
+        {"says": "Everyone at one reader’s table ended up scraping off the spice mixture.", "tried": [7]},
+        {"says": "The seed coating would have been worth eating on its own, one reader says. Another says it is delicious and almost makes a sauce by itself.", "tried": [19, 13]},
+        {
+          "says": "One reader found the sauce kind of bland, and adding some lemon juice and cumin greatly improved it.",
+          "tried": [10],
+          "change": [
+            {"step": "finish-sauce", "add": {"item": "lemon juice", "note": "some, amount not given"}},
+            {"step": "finish-sauce", "add": {"item": "cumin", "unclear": true, "note": "amount not given"}},
+            {"step": "finish-sauce", "replace": ["until it is saucy and spoonable.", "until it is saucy and spoonable. Stir in the lemon juice and cumin."]}
+          ]
+        },
+        {
+          "says": "One reader had far more of the yogurt and herb mixture than they needed for the coating and the sauce. Another says the recipe needs more yogurt dressing.",
+          "tried": [19, 11]
+        },
+        {"says": "It was hard to gauge how much salt to use, one reader says.", "tried": [19]},
+        {
+          "says": "One reader coated the salmon with toasted sunflower seeds, chopped in the blender with ground cumin. Next they want to try a blend of sesame, sunflower and poppy seeds for a stronger flavor, and also coriander.",
+          "tried": [6]
+        },
+        {
+          "says": "Other seeds readers used are cardamom with fennel, sesame with both fennel and cumin, and a mix of flax, chia, sunflower and black sesame along with fennel.",
+          "tried": [4, 17, 12]
+        },
+        {
+          "says": "For the herbs, readers used dill and parsley, cilantro, parsley with basil and dill, and mint with basil and parsley.",
+          "tried": [4, 17, 6, 12]
+        },
+        {
+          "says": "One reader made only the salmon, for two people. They coated a 3/4-pound fillet with about 3 tablespoons of 5% Fage yogurt mixed with some sesame seeds, fennel seeds and lemon zest. The fish was flavorful and the skin crispy.",
+          "tried": [15]
+        },
+        {
+          "says": "One reader makes a variation with only sesame seeds. They marinate portions of salmon in Kikkoman soy sauce and sesame oil, coat them in the seeds, and usually grill them, though a frying pan works too. They think Kikkoman has the best flavor for this, and say not to bother with the plain black soy sauce you would use for Chinese food.",
+          "tried": [5, 20]
+        },
+        {
+          "says": "One reader ate it with a basic cabbage slaw dressed with the leftover yogurt and herbs, and another made roasted carrots with turmeric and chile. A third mixed the sauce with some vinegar and oil, which made a great salad dressing.",
+          "tried": [12, 18, 10]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [3, 14]
+}
