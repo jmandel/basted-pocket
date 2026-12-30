@@ -1,0 +1,324 @@
+{
+  "id": "78999d63a6fa6929",
+  "sourceHash": "d1b8d36c8c50",
+  "misfits": [
+    {
+      "source": "let stand in a warm place for 20 minutes or cover the pan with greased plastic wrap and refrigerate overnight … (If the buns have been refrigerated overnight, let them sit at room temperature until they’re room temperature and puffed.)",
+      "problem": "Two ways to proof, 20 minutes or overnight, but a step has one \"minutes\". Heating the oven runs during the short one, and has to wait for the end of the long one.",
+      "did": "Wrote the 20 minutes as the step and the overnight rest as an \"or\" aside. The aside does not say when to heat the oven, because the source does not."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Sesame Scallion Buns",
+      "yield": "12 buns",
+      "totalMinutes": 150,
+      "equipment": [
+        {"item": "stand mixer", "qty": "1", "note": "with a paddle and a dough hook"},
+        {"item": "small saucepan", "qty": "1"},
+        {"item": "rolling pin"},
+        {"item": "rimmed baking sheet", "qty": "1", "grows": true, "note": "lined with parchment paper"},
+        {"item": "serrated knife"}
+      ],
+      "before": [
+        {
+          "title": "When to bake",
+          "text": "Be sure to bake the buns right before serving, so that you can pull apart the hot, soft layers and inhale the fragrant steam before taking a bite.",
+          "source": ["intro.4"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "proof-yeast",
+          "part": "Dough",
+          "title": "Warm the milk and wake the yeast",
+          "instruction": "Heat the milk until it is lukewarm to the touch, over low heat in a saucepan or for 30 seconds in the microwave. Stir in the sugar until it dissolves, then stir in the yeast. Let it stand until foamy, about 5 minutes.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"qty": "1/2 cup", "also": "130 g", "item": "whole milk"},
+            {"qty": "3 tablespoons", "item": "sugar"},
+            {"qty": "1 (1/4-ounce) packet", "also": ["7 g", "2 1/4 teaspoons"], "item": "active dry yeast"}
+          ],
+          "makes": "foamy milk",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "mix-flour",
+          "part": "Dough",
+          "during": "proof-yeast",
+          "title": "Mix the flour and butter into crumbs",
+          "instruction": "Mix the flour and salt in the bowl of a stand mixer. Add the butter and beat on low with the paddle until crumbs form.",
+          "ingredients": [
+            {"qty": "2 1/3 cups", "also": "303 g", "item": "all-purpose flour"},
+            {"qty": "1 teaspoon", "item": "fine salt"},
+            {"qty": "3 tablespoons", "item": "unsalted butter", "note": "cold, cut into cubes"}
+          ],
+          "makes": "flour and butter crumbs",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "knead-dough",
+          "part": "Dough",
+          "title": "Knead the dough",
+          "instruction": "Make a well in the center of the crumbs, and add the foamy milk and the egg. Beat with the paddle on low until a shaggy dough forms. Switch to the dough hook and knead on low speed until the dough is smooth and elastic, 10 to 15 minutes, scraping the bowl and hook occasionally. The dough will be a bit sticky.",
+          "minutes": {"active": 10},
+          "ingredients": [{"from": "flour and butter crumbs"}, {"from": "foamy milk"}, {"qty": "1 large", "item": "egg"}],
+          "makes": "kneaded dough",
+          "source": ["2.3", "2.4", "2.5", "2.6"]
+        },
+        {
+          "id": "rise",
+          "part": "Dough",
+          "title": "Let the dough rise for about 1 1/2 hours",
+          "instruction": "Butter a large bowl and scrape the dough into it. Cover it with a clean kitchen towel and let it rise in a warm place until doubled, about 1 1/2 hours.",
+          "minutes": {"wait": 90},
+          "ingredients": [{"from": "kneaded dough"}, {"item": "unsalted butter", "note": "more, for the bowl"}],
+          "makes": "risen dough",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "sizzle-scallions",
+          "part": "Scallions",
+          "during": "rise",
+          "title": "Sizzle the scallions in hot oil",
+          "instruction": "Heat the oil in a small saucepan over medium-high heat until it is shimmering and almost smoking, about 5 minutes. Take the pan off the heat. Carefully add the scallions and salt, because they will splatter, and stir well. The hot oil captures the aroma of scallion pancakes, and brings out the scallions’ savory side while keeping their bright green color. Let them stand while the dough rises.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"or": [{"qty": "1/4 cup", "also": "60 g", "item": "grapeseed oil"}, {"qty": "1/4 cup", "also": "60 g", "item": "canola oil"}]},
+            {"qty": "2 bunches", "item": "scallions", "note": "trimmed, thick ones halved lengthwise, very thinly sliced"},
+            {"qty": "1 teaspoon", "item": "fine salt"}
+          ],
+          "makes": "scallions in oil",
+          "source": ["4.1", "4.2", "4.3", "4.4", "intro.2"]
+        },
+        {
+          "id": "roll-dough",
+          "part": "Buns",
+          "title": "Roll out the dough and add the scallions",
+          "instruction": "Gently press down on the dough in the bowl to deflate it. Turn it out onto a lightly floured surface. Using a lightly floured rolling pin, roll it into a rectangle 20 inches wide and 12 inches long, with the wide side facing you. It will be a scant 1/4 inch thick. Use a spoon to scoop the scallions onto the dough, and save any excess oil for brushing the baked buns. Spread the scallions right to the bottom and side edges, and leave a 1-inch rim at the top.",
+          "ingredients": [
+            {"from": "risen dough"},
+            {"item": "all-purpose flour", "note": "more, for rolling"},
+            {"from": "scallions in oil"}
+          ],
+          "makes": ["dough covered with scallions", "reserved scallion oil"],
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6"]
+        },
+        {
+          "id": "shape-buns",
+          "part": "Buns",
+          "title": "Roll up and cut the buns",
+          "instruction": "Line a rimmed baking sheet with parchment paper. Starting from the edge closest to you, roll the dough up in a loose spiral. Pinch the long seam to seal it. Using a serrated knife and a sawing motion, cut the roll into {12} even pieces. Put them cut side up on the lined baking sheet, spaced evenly apart. Using your fingertips, gently pull the layers of dough apart a bit. If the end of a spiral is coming unraveled, tuck it underneath. Sprinkle the buns generously with the sesame seeds.",
+          "ingredients": [{"from": "dough covered with scallions"}, {"item": "white sesame seeds", "note": "for sprinkling"}],
+          "makes": "shaped buns",
+          "source": ["5.7", "6.1", "6.2", "6.3", "6.4", "7.1", "7.2"]
+        },
+        {
+          "id": "proof-buns",
+          "part": "Buns",
+          "title": "Let the buns stand for 20 minutes",
+          "instruction": "Cover the buns loosely with the clean kitchen towel and let them stand in a warm place for 20 minutes.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"from": "shaped buns"}],
+          "asides": [
+            {
+              "kind": "or",
+              "text": "Cover the pan with greased plastic wrap and refrigerate the buns overnight. Before baking, let them sit out until they are at room temperature and puffed."
+            }
+          ],
+          "makes": "proofed buns",
+          "source": ["7.3", "8.2"]
+        },
+        {
+          "id": "heat-oven",
+          "part": "Buns",
+          "during": "proof-buns",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 375°F.",
+          "source": ["8.1"]
+        },
+        {
+          "id": "bake-buns",
+          "part": "Buns",
+          "title": "Bake the buns",
+          "instruction": "Bake until golden brown, about 20 minutes. Brush the buns with the reserved scallion oil immediately after they come out of the oven. Serve hot or warm.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"from": "proofed buns"}, {"from": "reserved scallion oil"}],
+          "source": ["9.1", "9.2", "9.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What they are",
+          "text": "These are crackly fried Chinese scallion pancakes in the form of baked buns, crisp on the sesame-speckled outside and tender within. The scallions are spiraled into a simple yeast dough, subtly sweet and a little buttery, to mimic the layers of the pancakes.",
+          "source": ["intro.1", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "There may not be enough oil to brush the buns. One reader did not have much left, and would add a bit more to the pan next time. Another needed more oil than the recipe calls for, and still had none left.",
+          "tried": [1, 30]
+        },
+        {
+          "says": "One reader needs to drain the scallions better next time, so that there is oil to brush on top.",
+          "tried": [6]
+        },
+        {"says": "One reader did not save any oil to brush on top, and the buns were still delicious.", "tried": [12]},
+        {
+          "says": "The buns took one reader over an hour longer than planned, because they messed up the rising time. They say the timing in the recipe is spot on.",
+          "tried": [29]
+        },
+        {
+          "says": "One reader let the shaped buns proof for longer, about 45 minutes, and they were light, fluffy and very tender.",
+          "tried": [2],
+          "change": [
+            {"step": "proof-buns", "replace": ["Let the buns stand for 20 minutes", "Let the buns stand for about 45 minutes"]},
+            {"step": "proof-buns", "replace": ["in a warm place for 20 minutes", "in a warm place for about 45 minutes"]},
+            {"step": "proof-buns", "minutes": {"wait": 45}}
+          ]
+        },
+        {
+          "says": "Several readers found the dough easy to work with, one of them a nervous baker who had been hesitant about yeast. Another found it very soft and sticky, but the buns were wonderful.",
+          "tried": [7, 26, 29, 30, 2]
+        },
+        {
+          "says": "One reader found the buns way too difficult. Another says they are much easier to make than scallion pancakes, and another calls them very straightforward and simple.",
+          "tried": [4, 5, 1]
+        },
+        {
+          "says": "The author, Genevieve Ko, says you can make the dough by hand. It will be quite sticky at the beginning, and still a bit sticky by the end.",
+          "said": [24],
+          "change": [
+            {
+              "step": "mix-flour",
+              "replace": [
+                "Mix the flour and salt in the bowl of a stand mixer. Add the butter and beat on low with the paddle until crumbs form.",
+                "Mix the flour and salt in a bowl. Add the butter and pinch it into the flour until crumbs form."
+              ]
+            },
+            {
+              "step": "knead-dough",
+              "replace": [
+                "Beat with the paddle on low until a shaggy dough forms. Switch to the dough hook and knead on low speed until the dough is smooth and elastic, 10 to 15 minutes, scraping the bowl and hook occasionally. The dough will be a bit sticky.",
+                "Beat with a wooden spoon until a shaggy dough forms. Keep beating with the spoon, or knead with your hand, until the dough is smooth and elastic, 15 to 25 minutes. The dough will be quite sticky in the beginning, and still a bit sticky by the end."
+              ]
+            },
+            {"step": "knead-dough", "minutes": {"active": 15}}
+          ]
+        },
+        {
+          "says": "For mixing by hand, a reader who makes all types of dough that way says to follow the same instructions, with a big bowl, a bowl scraper and a bench knife.",
+          "said": [19]
+        },
+        {
+          "says": "One reader who had not made these thinks the dough is very stiff, at about 60 percent hydration, and would increase the milk to 150 to 160 grams.",
+          "said": [3],
+          "change": [{"step": "proof-yeast", "item": "whole milk", "set": {"qty": "150 to 160 g", "also": null}}]
+        },
+        {
+          "says": "A full-time baker says that just under 60 percent hydration, as written, is typical of sweet roll doughs, and is manageable and easy to shape once it has relaxed. They highly recommend weighing the ingredients, because a little too much flour changes the dough.",
+          "said": [20]
+        },
+        {
+          "says": "Readers do not agree about instant yeast. One tried it twice and it totally did not work, and they are not sure why. Another says to use 25 percent less instant yeast than active dry, or the same amount and expect a quicker rise, and that it can go right in with the flour. A third, who had not made these, works it out as about 4 grams.",
+          "tried": [14],
+          "said": [9, 3]
+        },
+        {
+          "says": "One reader used crescent roll dough from a can, and the buns turned out excellent. With a newborn at home, it made them fast and easy, yet still special.",
+          "tried": [25]
+        },
+        {
+          "says": "The author says you can try puff pastry, but that store-bought pizza dough, or another bread dough such as crescent rolls, would probably work better. She had not tried it. One reader warns that pizza dough can be tough, especially from a grocery store, and that crescent rolls have a strange aftertaste.",
+          "said": [17, 31]
+        },
+        {
+          "says": "One reader rolled the dough between 2 sheets of parchment paper, and needed no extra flour.",
+          "tried": [26],
+          "change": [
+            {"step": "roll-dough", "item": "all-purpose flour", "remove": true},
+            {
+              "step": "roll-dough",
+              "replace": [
+                "Turn it out onto a lightly floured surface. Using a lightly floured rolling pin, roll it into a rectangle",
+                "Turn it out onto a sheet of parchment paper and lay a second sheet on top. Using a rolling pin, roll it between the sheets into a rectangle"
+              ]
+            },
+            {"step": "roll-dough", "replace": ["Use a spoon to scoop", "Take off the top sheet. Use a spoon to scoop"]}
+          ]
+        },
+        {
+          "says": "One reader freezes the buns once they are cut. They thawed, proofed and baked the first batch, and it was absolutely delicious.",
+          "tried": [26]
+        },
+        {
+          "says": "One reader baked the buns pressed together in a pan, like cinnamon rolls, and liked how soft they were with fewer exposed edges. The buns did not rise much in the oven, and were small.",
+          "tried": [30],
+          "change": [
+            {"step": "shape-buns", "replace": ["Line a rimmed baking sheet with parchment paper. Starting", "Starting"]},
+            {"step": "shape-buns", "replace": ["on the lined baking sheet, spaced evenly apart.", "in a pan, pressed together like cinnamon rolls."]}
+          ]
+        },
+        {
+          "says": "One reader thought two bunches of scallions would be too much, but it was barely enough. Another used 2 small bunches, about 10 scallions.",
+          "tried": [6, 30]
+        },
+        {
+          "says": "One reader was short of a bunch of scallions and used some fresh dill to make up for it. The buns were light, fluffy and delicious.",
+          "tried": [7],
+          "change": [
+            {"step": "sizzle-scallions", "item": "scallions", "set": {"qty": "1 bunch"}},
+            {"step": "sizzle-scallions", "add": {"item": "fresh dill", "note": "amount not given"}},
+            {"step": "sizzle-scallions", "replace": ["Carefully add the scallions and salt,", "Carefully add the scallions, dill and salt,"]}
+          ]
+        },
+        {
+          "says": "One reader added gochugaru to the scallions.",
+          "tried": [30],
+          "change": [
+            {"step": "sizzle-scallions", "add": {"item": "gochugaru", "note": "amount not given"}},
+            {"step": "sizzle-scallions", "replace": ["Carefully add the scallions and salt,", "Carefully add the scallions, gochugaru and salt,"]}
+          ]
+        },
+        {
+          "says": "One reader put sesame seeds inside the buns.",
+          "tried": [30],
+          "change": [
+            {"step": "roll-dough", "add": {"item": "sesame seeds", "note": "amount not given"}},
+            {"step": "roll-dough", "replace": ["leave a 1-inch rim at the top.", "leave a 1-inch rim at the top. Sprinkle the sesame seeds over the scallions."]}
+          ]
+        },
+        {
+          "says": "Two readers might add some sesame oil to the scallions and their oil next time.",
+          "said": [2, 6],
+          "change": [
+            {"step": "sizzle-scallions", "add": {"item": "sesame oil", "note": "amount not given"}},
+            {"step": "sizzle-scallions", "replace": ["Carefully add the scallions and salt,", "Carefully add the scallions, sesame oil and salt,"]}
+          ]
+        },
+        {"says": "One reader used safflower oil, because they had it and it also has a high smoke point.", "tried": [1], "change": [
+          {"step": "sizzle-scallions", "item": "grapeseed oil", "remove": true},
+          {"step": "sizzle-scallions", "add": {"qty": "1/4 cup", "item": "safflower oil"}}
+        ]},
+        {
+          "says": "One reader used 2% milk, and it did not seem to make the dough any less soft.",
+          "tried": [2],
+          "change": [{"step": "proof-yeast", "item": "whole milk", "set": {"item": "milk", "note": "2%"}}]
+        },
+        {
+          "says": "One reader used nondairy milk, and the buns baked up beautifully soft. Another, with a dairy allergy, would need to use soy milk.",
+          "tried": [30],
+          "said": [13],
+          "change": [{"step": "proof-yeast", "item": "whole milk", "set": {"item": "nondairy milk"}}]
+        },
+        {"says": "One reader thinks the buns would be extra good topped with chili oil, or dipped in it.", "said": [29]},
+        {
+          "says": "One reader served the buns with dumpling lasagna. They made an extra batch of the dough for Nutella rolls the next morning.",
+          "tried": [22]
+        },
+        {"says": "One reader says the buns would work well at brunch, lunch or a party buffet.", "said": [5]}
+      ]
+    }
+  ],
+  "readersSkipped": [8, 10, 11, 15, 16, 18, 21, 23, 27, 28]
+}

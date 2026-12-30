@@ -1,0 +1,119 @@
+{
+  "id": "2f4a6e49e588626f",
+  "sourceHash": "36d03d6b9add",
+  "corrections": [
+    "The introduction speaks of crisp cauliflower, but the recipe uses broccoli and lists no cauliflower.",
+    "The ingredient list gives 2 tablespoons of olive oil, divided, plus more as needed. The steps use 1 tablespoon for the tofu and 1 to 2 tablespoons for the salad, and the steps are followed here."
+  ],
+  "recipes": [
+    {
+      "name": "Laksa Noodle Salad",
+      "yield": "Serves 4",
+      "totalMinutes": 30,
+      "equipment": [
+        {"item": "big pot", "qty": "1"},
+        {"item": "spider or slotted spoon"},
+        {"item": "colander"},
+        {"item": "medium skillet", "qty": "1"},
+        {"item": "large bowl", "qty": "1", "note": "big enough to hold the entire salad"}
+      ],
+      "before": [
+        {
+          "title": "Curry paste",
+          "text": "Curry pastes vary greatly in saltiness and spice from brand to brand, so taste yours and add more or less as needed.",
+          "source": ["intro.4"]
+        },
+        {
+          "title": "Other vegetables",
+          "text": "The vegetables are flexible, so you can make this all year round. Swap the broccoli for green beans, snow peas, sugar snap peas, bok choy or whatever else is available.",
+          "source": ["intro.5"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "boil-broccoli",
+          "title": "Boil the broccoli",
+          "instruction": "Bring a big pot of salted water to a boil. Add the broccoli and cook until it is bright green and crisp-tender, 2 to 3 minutes. Lift it out with a spider or slotted spoon and drain it in a colander, keeping the pot of water boiling for the noodles. Refresh the broccoli under cold water and drain it again.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"item": "sea salt", "note": "for the cooking water"},
+            {"qty": "1 large", "also": "1 pound", "item": "broccoli", "note": "cut into small florets, thick stems peeled and sliced into discs"}
+          ],
+          "makes": ["cooked broccoli", "boiling salted water"],
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "cook-noodles",
+          "title": "Cook the noodles",
+          "instruction": "Add the rice noodles to the same pot of boiling water and stir gently, which helps to keep them from sticking. Cook according to the package instructions until tender but still firm. Drain them, refresh them under cold water, and drain again.",
+          "ingredients": [
+            {"from": "boiling salted water"},
+            {"or": [
+              {"qty": "10 ounces", "item": "rice noodles", "note": "pho style"},
+              {"qty": "10 ounces", "item": "rice vermicelli"}
+            ]}
+          ],
+          "makes": "cooked noodles",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "fry-tofu",
+          "during": "cook-noodles",
+          "title": "Fry the tofu",
+          "instruction": "Heat a medium skillet over medium-high heat until hot. This takes 1 to 2 minutes for nonstick, and 2 to 3 minutes for cast-iron or stainless steel. Season the tofu with salt and pepper. When the skillet is hot, drizzle in the olive oil, add the tofu and cook until golden, 3 to 4 minutes. Flip the tofu and cook until the other side is golden, another 3 to 4 minutes, adding more oil if you like. Transfer to a cutting board. When the tofu is cool enough to handle, slice it into bite-size strips or triangles.",
+          "ingredients": [
+            {"qty": "1 (14- to 16-ounce) block", "item": "extra-firm tofu", "note": "drained, patted dry and sliced {=1/2 inch} thick"},
+            {"item": "sea salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"},
+            {"qty": "1 tablespoon", "item": "extra-virgin olive oil", "note": "plus more as needed"}
+          ],
+          "makes": "fried tofu",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6"]
+        },
+        {
+          "id": "make-dressing",
+          "title": "Make the dressing",
+          "instruction": "In a large bowl that is big enough to hold the entire salad, whisk together the red curry paste and coconut milk until combined. Taste, and season with salt and pepper if needed.",
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "red curry paste", "note": "or more to taste"},
+            {"qty": "1/2 cup", "item": "coconut milk", "note": "stirred well"},
+            {"item": "sea salt", "note": "if needed"},
+            {"item": "black pepper", "note": "if needed"}
+          ],
+          "makes": "dressing",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "toss-salad",
+          "title": "Toss the salad and serve",
+          "instruction": "Add the noodles, broccoli, tofu, bean sprouts and cilantro to the dressing. Drizzle with the olive oil and toss well until everything is well coated. Taste, and season with salt and pepper. Top with the crispy fried shallots or onions, and serve with a lime wedge on the side.",
+          "ingredients": [
+            {"from": "dressing"},
+            {"from": "cooked noodles"},
+            {"from": "cooked broccoli"},
+            {"from": "fried tofu"},
+            {"qty": "2 cups", "also": "5 ounces", "item": "bean sprouts"},
+            {"qty": "1 handful", "item": "cilantro", "note": "stems and leaves, chopped"},
+            {"qty": "1 to 2 tablespoons", "item": "extra-virgin olive oil"},
+            {"item": "sea salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"},
+            {"or": [
+              {"qty": "1 handful", "item": "crispy fried shallots", "note": "store-bought, for serving"},
+              {"qty": "1 handful", "item": "fried onions", "note": "crispy, store-bought, for serving"}
+            ]},
+            {"qty": "1", "item": "lime", "note": "quartered, for serving"}
+          ],
+          "source": ["5.1", "5.2", "6.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This turns laksa, the comforting noodle soup from Malaysia, Singapore and Indonesia, into a filling, spicy and fragrant salad. The noodles are smooth, the tofu pillowy and the bean sprouts crunchy. The dressing needs only two ingredients to be big and bold: red curry paste, packed with concentrated aromatics, and sweet, nutty coconut milk. The page’s introduction also speaks of crisp cauliflower, but the recipe uses broccoli.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        },
+        {"title": "A heartier salad", "text": "For an even heartier salad, consider serving it with a halved boiled egg.", "source": ["intro.6"]}
+      ]
+    }
+  ]
+}

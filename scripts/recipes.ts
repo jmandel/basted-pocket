@@ -101,6 +101,7 @@ const digits = (s: string) => s
   .replace(/\bthree[- ]quarters of an? /gi, '3/4 ')
   .replace(/\b(?:the|an) (?:remaining|extra|additional|other) (?=(?:teaspoon|tablespoon|cup)\b)/gi, '1 ')
   .replace(/⁄/g, '/')
+  .replace(/([\d½¼¾⅓⅔]) (?:heaping|heaped|rounded|level|scant|packed) (?=tea|table|tsp|tbsp|cup)/gi, '$1 ')
   .replace(/\b(\d{2,}) ?[x×] ?(?=\d+ ?cm)/gi, '$1 cm x ')
   .replace(/(\d)[oº] ?([CF])\b/g, '$1°$2')
   .replace(/\bhalf an inch\b/gi, '1/2 inch')

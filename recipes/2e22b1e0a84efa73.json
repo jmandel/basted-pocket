@@ -4,13 +4,6 @@
   "corrections": [
     "The ingredient list has vegetable oil only for the batter and the scallion oil. The oil for frying the tofu and the tablespoon for cooking the filling appear only in the steps, and are listed here where they are used."
   ],
-  "misfits": [
-    {
-      "source": "½ cup wood ear mushrooms (minced)",
-      "problem": "The catalog has wood ear mushrooms only as dried. This source does not say dried or fresh, and there is no plain name to mark \"unclear\".",
-      "did": "Used \"wood ear mushrooms\", which the catalog reads as dried."
-    }
-  ],
   "recipes": [
     {
       "name": "Vegetarian Banh Cuon",
@@ -48,7 +41,7 @@
           "minutes": {"active": 1, "per": "batch"},
           "ingredients": [{"from": "pressed tofu"}, {"qty": "4 to 6 cups", "fixed": true, "item": "vegetable oil", "note": "for frying"}],
           "makes": "fried tofu",
-          "source": ["1.6", "2.1", "2.2", "2.3", "2.4"]
+          "source": ["1.6", "2.1", "2.2", "2.3", "2.4", "page.22"]
         },
         {
           "id": "cook-filling",
@@ -59,7 +52,7 @@
           "ingredients": [
             {"qty": "1 tablespoon", "item": "vegetable oil"},
             {"qty": "1", "item": "yellow onion", "note": "minced"},
-            {"qty": "1/2 cup", "item": "wood ear mushrooms", "note": "minced"},
+            {"qty": "1/2 cup", "item": "wood ear mushrooms", "note": "minced", "unclear": true},
             {"qty": "1/4 teaspoon", "item": "salt", "note": "plus more if needed"},
             {"from": "fried tofu"},
             {"qty": "2 tablespoons", "item": "soy sauce"},
@@ -93,11 +86,12 @@
           "during": "mix-batter",
           "part": "Scallion oil and dipping sauce",
           "title": "Make the scallion oil",
+          "optional": true,
           "instruction": "Put the scallions in a small bowl. Heat the oil over medium-high heat until it starts to sizzle, 1 to 2 minutes, then pour the hot oil over the scallions. Set aside.",
           "minutes": {"active": 1},
-          "ingredients": [{"qty": "1/2 cup", "item": "vegetable oil"}, {"qty": "2 stalks", "item": "scallions", "note": "minced"}],
+          "ingredients": [{"qty": "1/2 cup", "item": "vegetable oil", "optional": true}, {"qty": "2 stalks", "item": "scallions", "note": "minced", "optional": true}],
           "makes": "scallion oil",
-          "source": ["9.1", "9.2", "9.3", "9.4"]
+          "source": ["9.1", "9.2", "9.3", "9.4", "live.35"]
         },
         {
           "id": "make-dipping-sauce",
@@ -158,10 +152,10 @@
           "id": "serve",
           "part": "To serve",
           "title": "Put the plates together",
-          "instruction": "Add some banh cuon to a plate. If they have gone cold, warm them in the microwave for 30 seconds first. Spoon some scallion oil over the top. Top with the mint, fried shallots, cucumber and lettuce, then sprinkle with the dipping sauce.",
+          "instruction": "It takes a while to make all the different components, so if the banh cuon have gone cold, warm them in the microwave for 30 seconds. Add some to a plate. Spoon some scallion oil over the top. Top with the mint, fried shallots, cucumber and lettuce, then sprinkle with the dipping sauce.",
           "ingredients": [
             {"from": "banh cuon"},
-            {"from": "scallion oil"},
+            {"from": "scallion oil", "optional": true},
             {"qty": "1/4 cup", "item": "fresh mint", "note": "leaves", "optional": true},
             {"qty": "2 tablespoons", "item": "fried shallots", "optional": true},
             {"qty": "1", "item": "cucumber", "note": "thinly sliced", "optional": true},
@@ -188,7 +182,11 @@
           "text": "These are the stringy-looking things in traditional banh cuon. They taste earthy and have a chewy texture. You can get them at Asian grocery stores or on Amazon. Shiitake mushrooms are a good substitute.",
           "source": ["page.15"]
         },
-        {"title": "Onion", "text": "The yellow onion adds sweetness to the filling. White onion or shallots are good substitutes.", "source": ["page.14"]},
+        {
+          "title": "What flavors the filling",
+          "text": "The yellow onion and the sugar add sweetness, the soy sauce adds umami, and the sesame oil adds smokiness and more flavor. White onion or shallots are good substitutes for the yellow onion.",
+          "source": ["page.14", "page.16", "page.17", "page.18"]
+        },
         {"title": "Oil", "text": "You can use any kind of neutral oil for this recipe.", "source": ["page.11"]},
         {"title": "Soy sauce and gluten", "text": "The author’s favorite soy sauce is Kikkoman. To make the filling and the dipping sauce gluten-free, use tamari instead.", "source": ["page.16", "page.32.6"]},
         {"title": "Servings", "text": "The page’s nutrition facts count 5 banh cuon as a serving.", "source": ["live.13"]}

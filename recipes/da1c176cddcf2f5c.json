@@ -1,0 +1,205 @@
+{
+  "id": "da1c176cddcf2f5c",
+  "sourceHash": "a779140eb5a2",
+  "recipes": [
+    {
+      "name": "Roasted Fish and Leeks Vinaigrette",
+      "yield": "Serves 4",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "colander"},
+        {"item": "sheet pan", "qty": "1", "grows": true}
+      ],
+      "steps": [
+        {
+          "id": "wash-leeks",
+          "part": "Leeks and fish",
+          "title": "Heat the oven and wash the leeks",
+          "instruction": "Heat the oven to 400°F. Put the sliced leeks in a large bowl of cold water and swish them around to release any dirt. Lift the leeks out of the water and into a colander to drain, then pat them dry with a clean kitchen towel or paper towel.",
+          "ingredients": [
+            {"qty": "2 medium", "also": "4 to 5 cups", "item": "leeks", "note": "white and light green parts only, thinly sliced"}
+          ],
+          "makes": "clean leeks",
+          "source": ["1.1", "2.1", "2.2"]
+        },
+        {
+          "id": "roast-leeks",
+          "part": "Leeks and fish",
+          "title": "Roast the leeks and capers",
+          "instruction": "Put the leeks on a sheet pan with the capers, oil and salt, and toss well. Roast for 15 minutes, tossing halfway through, until the leeks are tender and beginning to crisp at the edges.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"from": "clean leeks"},
+            {"qty": "2 tablespoons", "item": "capers", "note": "drained"},
+            {"qty": "3 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1/4 teaspoon", "item": "kosher salt"}
+          ],
+          "makes": "roasted leeks",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "season-fish",
+          "during": "roast-leeks",
+          "part": "Leeks and fish",
+          "title": "Dry and season the fish",
+          "instruction": "Pat the fish fillets dry, drizzle them with oil, and season with the salt and pepper.",
+          "ingredients": [
+            {"qty": "4 (6-ounce) fillets", "item": "flaky white fish", "note": "skinless, such as cod or halibut"},
+            {"item": "extra-virgin olive oil", "note": "more, for drizzling"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt"},
+            {"qty": "1/4 teaspoon", "item": "black pepper", "note": "freshly ground"}
+          ],
+          "asides": [{"kind": "or", "text": "Even salmon would work well here in place of a flaky white fish."}],
+          "makes": "seasoned fish",
+          "source": ["4.1", "intro.4"]
+        },
+        {
+          "id": "roast-fish",
+          "part": "Leeks and fish",
+          "title": "Roast the fish with the leeks",
+          "instruction": "Move some of the leeks aside to make room for the fish, then place the fillets on the pan, setting them evenly apart. Roast until the fish is cooked through and flakes easily with a fork, 10 to 12 minutes, or longer for very thick fillets.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"from": "roasted leeks"}, {"from": "seasoned fish"}],
+          "makes": "roasted fish and leeks",
+          "source": ["4.2", "4.3"]
+        },
+        {
+          "id": "make-vinaigrette",
+          "during": "roast-fish",
+          "part": "Vinaigrette",
+          "title": "Make the vinaigrette",
+          "instruction": "In a small bowl, whisk everything together.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1 tablespoon", "item": "shallot", "note": "minced"},
+            {"qty": "1 tablespoon", "item": "red wine vinegar"},
+            {"qty": "1 tablespoon", "item": "fresh parsley", "note": "minced"},
+            {"qty": "1 teaspoon", "item": "whole-grain mustard"},
+            {"qty": "1/4 teaspoon", "item": "kosher salt"},
+            {"item": "black pepper", "note": "a few grinds"}
+          ],
+          "makes": "vinaigrette",
+          "source": ["5.1"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Dress and serve",
+          "instruction": "Transfer the fish and leeks to a serving plate, then spoon the vinaigrette over the top of both. Serve hot or warm.",
+          "ingredients": [{"from": "roasted fish and leeks"}, {"from": "vinaigrette"}],
+          "source": ["6.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "About the dish",
+          "text": "It takes inspiration from leeks vinaigrette, a French bistro dish of leeks boiled until tender and dressed with a mustard vinaigrette. Roasting the leeks with capers instead gives them plenty of crunch and a caramelized flavor. The punchy vinaigrette brings the dish together, balancing the richness of the roasted leeks and fish with just the right amount of acidity and freshness.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.5", "intro.6"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Two readers doubled the vinaigrette, and one of them says that made the dish. Another reader halved the recipe but not the sauce, and would double the sauce for the full amount of fish.",
+          "tried": [1, 6, 16],
+          "change": [
+            {"step": "make-vinaigrette", "item": "extra-virgin olive oil", "set": {"qty": "6 tablespoons"}},
+            {"step": "make-vinaigrette", "item": "shallot", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-vinaigrette", "item": "red wine vinegar", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-vinaigrette", "item": "fresh parsley", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-vinaigrette", "item": "whole-grain mustard", "set": {"qty": "2 teaspoons"}},
+            {"step": "make-vinaigrette", "item": "kosher salt", "set": {"qty": "1/2 teaspoon"}}
+          ]
+        },
+        {
+          "says": "The leeks never got crisp for two readers, one of whom wondered if it was their oven. Another cooked them for longer, and some were crispy and some not.",
+          "tried": [4, 17, 19]
+        },
+        {
+          "says": "To help the leeks crisp, one reader plans to prepare them earlier next time, so that they have time to dry before roasting.",
+          "said": [5],
+          "change": [{"step": "wash-leeks", "replace": ["paper towel.", "paper towel. Do this ahead, so that the leeks have time to dry before roasting."]}]
+        },
+        {"says": "One reader’s brother found the leeks more crispy than not, and would cut them thicker. The reader disagrees.", "said": [19]},
+        {
+          "says": "Two leeks may not go far enough. A bag of two that looked medium gave one reader only a scant 3 cups sliced, which was fine for 1 pound of cod, but would have been disappointing with twice the fish. Another says that most grocery store leeks these days have almost no white section.",
+          "tried": [16],
+          "said": [3]
+        },
+        {
+          "says": "Two readers used 3 leeks, and both found the dish delicious.",
+          "tried": [14, 18],
+          "change": [{"step": "wash-leeks", "item": "leeks", "set": {"qty": "3 medium", "also": null}}]
+        },
+        {
+          "says": "One reader followed the directions exactly and found the dish way too salty. They advise cutting all of the salt by at least half, then adjusting before serving.",
+          "tried": [15],
+          "change": [
+            {"step": "roast-leeks", "item": "kosher salt", "set": {"qty": "1/8 teaspoon"}},
+            {"step": "season-fish", "item": "kosher salt", "set": {"qty": "1/4 teaspoon"}},
+            {"step": "make-vinaigrette", "item": "kosher salt", "set": {"qty": "1/8 teaspoon"}},
+            {"step": "serve", "add": {"item": "kosher salt", "note": "to taste"}},
+            {"step": "serve", "replace": ["over the top of both.", "over the top of both. Taste, and add salt if needed."]}
+          ]
+        },
+        {
+          "says": "Two readers found it tasteless and not worth the effort. One said the vinaigrette did not redeem the halibut, and the other, who used cod, called it just a standard vinaigrette. Another called the flavors subtle but the vinaigrette tasty. To another, this is bistro food with strong salty, sour and herbal flavors.",
+          "tried": [8, 15, 20],
+          "against": [13]
+        },
+        {"says": "One reader found the sauce overly tart, and a little sugar did not help. They had used regular Dijon mustard because they had no whole-grain.", "tried": [4]},
+        {
+          "says": "One reader drizzled honey over the dish as soon as it came out of the oven, and thinks that helped balance the flavor.",
+          "tried": [2],
+          "change": [
+            {"step": "roast-fish", "add": {"item": "honey", "note": "a drizzle"}},
+            {"step": "roast-fish", "replace": ["or longer for very thick fillets.", "or longer for very thick fillets. Drizzle honey on top as soon as the pan comes out of the oven."]}
+          ]
+        },
+        {"says": "One reader added more vinegar and mustard to the dressing, and found the dish delicious.", "tried": [7]},
+        {
+          "says": "One reader gave the dressing a bit more zip with harissa and preserved lemon.",
+          "tried": [12],
+          "change": [
+            {"step": "make-vinaigrette", "add": {"item": "harissa", "note": "amount not given"}},
+            {"step": "make-vinaigrette", "add": {"item": "preserved lemon", "note": "amount not given"}}
+          ]
+        },
+        {
+          "says": "One reader who loves capers used about 1/4 cup, which gave the fish a nice flavor.",
+          "tried": [18],
+          "change": [{"step": "roast-leeks", "item": "capers", "set": {"qty": "about 1/4 cup"}}]
+        },
+        {"says": "One reader says to use a little less of the capers and the shallots. Another, who made a third of the recipe, loves capers but could not taste them at all.", "tried": [4], "said": [1]},
+        {
+          "says": "One reader used diced green olives in place of the capers, because their wife does not care for capers. The dish was delicious.",
+          "tried": [14],
+          "change": [
+            {"step": "roast-leeks", "item": "capers", "set": {"item": "green olives", "note": "diced"}},
+            {"step": "roast-leeks", "replace": ["Roast the leeks and capers", "Roast the leeks and olives"]},
+            {"step": "roast-leeks", "replace": ["with the capers, oil and salt", "with the olives, oil and salt"]}
+          ]
+        },
+        {
+          "says": "Readers made this with cod, halibut, haddock, trout, orange roughy and salmon. Haddock, trout and orange roughy were each called delicious. One wanted halibut but chose cod, with zero regrets. One who used halibut thought the fish was only OK.",
+          "tried": [6, 10, 11, 14, 17, 19]
+        },
+        {
+          "says": "One reader roasted a cut-up green pepper and some asparagus spears with the leeks.",
+          "tried": [11],
+          "change": [
+            {"step": "roast-leeks", "add": {"qty": "1", "item": "green bell pepper", "note": "cut up"}},
+            {"step": "roast-leeks", "add": {"item": "asparagus", "note": "amount not given"}},
+            {"step": "roast-leeks", "replace": ["Put the leeks on a sheet pan with the capers,", "Put the leeks on a sheet pan with the green pepper, asparagus, capers,"]}
+          ]
+        },
+        {"says": "One reader pan-roasted everything, and it still came out great.", "tried": [8]},
+        {"says": "With the leeks bought already chopped, or prepared ahead of time, the rest of the dish comes together quickly, one reader says. They find it easy, but elegant enough for a weeknight dinner party.", "tried": [6]},
+        {
+          "says": "It definitely needs a side dish, one reader says. Others served it with white rice; roasted potatoes and a green salad; French bread and stewed kale; braised greens and new potatoes; new potatoes and a blue cheese coleslaw; or a lemony potato salad. The one who made the potato salad would choose something to soak up the leeks and sauce next time: rice, parsley and butter egg noodles, or mashed potatoes.",
+          "tried": [2, 6, 8, 11, 12, 13, 16]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [9]
+}
