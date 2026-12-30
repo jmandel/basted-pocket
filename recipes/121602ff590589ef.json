@@ -1,0 +1,342 @@
+{
+  "id": "121602ff590589ef",
+  "sourceHash": "bc2dcc548dfd",
+  "corrections": ["The ingredient list points to a tip about the fresh bread crumbs that was not saved. The original page has it."],
+  "recipes": [
+    {
+      "name": "Lamb Meatball and Semolina Dumpling Soup With Collard Greens",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 50,
+      "equipment": [
+        {"item": "large nonstick pan", "qty": "1"},
+        {"item": "food processor"},
+        {"item": "deep, medium saucepan with a lid", "qty": "1"}
+      ],
+      "steps": [
+        {
+          "id": "shape-meatballs",
+          "part": "Meatballs",
+          "title": "Mix and shape the meatballs",
+          "instruction": "Put everything except the oil in a medium bowl and knead the mixture thoroughly with your hands. Lightly oil your hands, roll the mixture into {18} small balls, and place them on a plate.",
+          "ingredients": [
+            {"qty": "10 ounces", "item": "ground lamb"},
+            {"qty": "1/3 cup", "also": "30 g", "item": "fresh breadcrumbs"},
+            {"qty": "1/4 cup", "item": "onion", "note": "coarsely grated"},
+            {"qty": "scant 1/4 cup", "item": "fresh parsley", "note": "finely chopped"},
+            {"qty": "1 1/2 teaspoons", "item": "ground allspice"},
+            {"qty": "1 teaspoon", "item": "ground cumin"},
+            {"qty": "3/4 teaspoon", "item": "fine sea salt"},
+            {"item": "olive oil", "note": "for greasing your hands"}
+          ],
+          "makes": "raw meatballs",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "brown-meatballs",
+          "part": "Meatballs",
+          "title": "Brown the meatballs",
+          "instruction": "Heat the oil in a large nonstick pan over medium-high heat. Once it is very hot, add the meatballs and cook, turning them as necessary, for 3 to 4 minutes, until nicely browned but not cooked through. Transfer the meatballs and any juices to a large, shallow bowl and set aside.",
+          "minutes": {"active": 3},
+          "ingredients": [{"qty": "1 tablespoon", "item": "olive oil"}, {"from": "raw meatballs"}],
+          "makes": "browned meatballs",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "blitz-paste",
+          "part": "Broth",
+          "title": "Blitz the onion, garlic and jalapeños",
+          "instruction": "Put everything in a food processor and blitz into a rough paste.",
+          "ingredients": [
+            {"qty": "1 small", "item": "onion", "note": "peeled and roughly chopped"},
+            {"qty": "5 cloves", "item": "garlic", "note": "peeled and roughly chopped"},
+            {"qty": "2", "item": "jalapeños", "note": "halved, seeded and roughly chopped"}
+          ],
+          "makes": "onion paste",
+          "source": ["3.1"]
+        },
+        {
+          "id": "brown-paste",
+          "part": "Broth",
+          "title": "Brown the onion paste",
+          "instruction": "Put the oil in a deep, medium saucepan that has a lid, and place it over medium-high heat. Once the oil is hot, add the onion paste and cook for 6 minutes, stirring occasionally, until softened and browned.",
+          "minutes": {"active": 6},
+          "ingredients": [{"qty": "1/4 cup", "item": "olive oil"}, {"from": "onion paste"}],
+          "makes": "browned onion paste",
+          "source": ["3.2", "3.3"]
+        },
+        {
+          "id": "cook-spices",
+          "part": "Broth",
+          "title": "Cook the tomato paste and spices",
+          "instruction": "Add everything to the browned onion paste and cook for 1 1/2 to 2 minutes, stirring often, until deeply red.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "browned onion paste"},
+            {"qty": "6 tablespoons", "also": "90 g", "item": "tomato paste"},
+            {"qty": "1/2 cup", "item": "cilantro", "note": "finely chopped"},
+            {"qty": "1 1/2 teaspoons", "item": "ground cumin"},
+            {"qty": "1 1/2 teaspoons", "item": "ground coriander"},
+            {"qty": "1/2 teaspoon", "item": "ground turmeric"}
+          ],
+          "makes": "spiced tomato base",
+          "source": ["3.4"]
+        },
+        {
+          "id": "add-greens",
+          "part": "Broth",
+          "title": "Wilt the greens and add the stock",
+          "instruction": "Add the collard greens or kale to the saucepan in big handfuls, stirring with each addition, until slightly wilted. Stir in the semolina and sugar, then the stock, water, salt and a good grind of pepper. Bring to a boil over high heat.",
+          "ingredients": [
+            {"from": "spiced tomato base"},
+            {"or": [
+              {"qty": "1 small (10-ounce) bunch", "item": "collard greens", "note": "stems removed, leaves finely shredded"},
+              {"qty": "10 ounces", "item": "Tuscan kale", "note": "stems removed, leaves finely shredded, if you can’t find collard greens"}
+            ]},
+            {"qty": "1 tablespoon", "item": "semolina", "note": "fine"},
+            {"qty": "3/4 teaspoon", "item": "granulated sugar"},
+            {"qty": "1 quart", "item": "chicken stock", "note": "store-bought or homemade"},
+            {"qty": "1 cup", "item": "water"},
+            {"qty": "1 1/2 teaspoons", "item": "fine sea salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "boiling broth",
+          "source": ["3.5", "3.6", "intro.6"]
+        },
+        {
+          "id": "simmer-broth",
+          "part": "Broth",
+          "title": "Simmer the broth for 15 minutes",
+          "instruction": "Turn the heat down to medium and leave the broth to simmer for 15 minutes. Make the dumplings while it simmers.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "boiling broth"}],
+          "makes": "simmering broth",
+          "source": ["3.7", "4.1"]
+        },
+        {
+          "id": "mix-dumplings",
+          "part": "Semolina dumplings",
+          "during": "simmer-broth",
+          "title": "Mix the dumplings and rest for 5 minutes",
+          "instruction": "In a large bowl, whisk the buttermilk, butter, egg, baking powder, salt and a good grind of pepper just until combined. Add the breadcrumbs and semolina and mix until just combined. Don’t overwork the mixture. Set it aside for 5 minutes to firm up slightly.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "buttermilk"},
+            {"qty": "3 tablespoons", "item": "unsalted butter", "note": "melted"},
+            {"qty": "1 large", "item": "egg"},
+            {"qty": "1/2 teaspoon", "item": "baking powder"},
+            {"qty": "1/2 teaspoon", "item": "fine sea salt"},
+            {"item": "black pepper", "note": "a good grind"},
+            {"qty": "1/2 cup", "also": "50 g", "item": "fresh breadcrumbs"},
+            {"qty": "1/2 cup", "item": "semolina", "note": "fine"}
+          ],
+          "makes": "dumpling mixture",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "shape-dumplings",
+          "part": "Semolina dumplings",
+          "during": "simmer-broth",
+          "title": "Shape the dumplings",
+          "instruction": "Use your hands to shape the mixture into {18} small balls. Make sure they are nice and compact as you shape them.",
+          "ingredients": [{"from": "dumpling mixture"}],
+          "makes": "raw dumplings",
+          "source": ["4.3", "4.4"]
+        },
+        {
+          "id": "cook-soup",
+          "part": "To finish",
+          "title": "Cook the meatballs and dumplings in the broth",
+          "instruction": "Turn the heat under the broth down to medium-low and stir in the meatballs. Gently lower in the dumplings one by one, without stirring. Cover the pot and leave to cook for 10 minutes, until the dumplings have puffed up and are cooked through. Take off the lid and gently stir in the lemon juice.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "simmering broth"},
+            {"from": "browned meatballs"},
+            {"from": "raw dumplings"},
+            {"qty": "1/4 cup", "item": "fresh lemon juice"}
+          ],
+          "makes": "soup",
+          "source": ["5.1", "5.2", "5.3", "5.4"]
+        },
+        {
+          "id": "serve",
+          "part": "To finish",
+          "title": "Serve the soup",
+          "instruction": "Divide the soup among {4} bowls. Drizzle with the buttermilk, sprinkle with cilantro and serve warm.",
+          "ingredients": [
+            {"from": "soup"},
+            {"qty": "1/4 cup", "item": "buttermilk", "note": "for serving"},
+            {"item": "cilantro", "note": "more, finely chopped, for garnish"}
+          ],
+          "source": ["6.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "About this soup",
+          "text": "This hearty soup is a meal in a bowl, very much inspired by Iraqi kubba hamuth. “Hamuth” means sour in Arabic, for the sour tomato and lemon broth. Traditionally the soup contains semolina dumplings stuffed with lamb, called “kubba.” Here the meatballs and the dumplings are separate, which adds a wonderful contrast of textures.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.4", "intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Expect it to take longer than 50 minutes, several readers say. One took a full 2 hours, another says to set aside about 2 hours, one doesn’t see how it could be done in 50 minutes even by an organized cook, and one always finds this author’s recipes take more time than expected. One did manage it alone in more or less the time given, but was working nonstop.",
+          "tried": [5, 6, 7, 14, 15]
+        },
+        {
+          "says": "It is a recipe for a day when you have time, such as a winter weekend or a holiday, several readers say, and most of them think it is worth the effort. One suggests two people, with one on dumplings and one on meatballs, and another also finds a second pair of hands a help.",
+          "tried": [8, 11, 13, 14, 15, 22]
+        },
+        {
+          "says": "Several readers mention how many pots and dishes this dirties. For one, who found the soup only so-so, it was not worth the trouble.",
+          "tried": [5, 14, 15, 30]
+        },
+        {
+          "says": "One reader makes this in under an hour, and shares how. Prepare all the vegetables first, in two bowls, one for the meatballs and one for the soup, leaving only the collards to prepare while you cook. The recipe moves faster than you think, and many ingredients overlap. Then brown the meatballs in the soup pot and skip the dumplings.",
+          "tried": [12]
+        },
+        {
+          "says": "Spend a little time up front measuring the spices and slicing the greens, one reader says, so that you aren’t frantically consulting the recipe.",
+          "tried": [28]
+        },
+        {
+          "says": "One reader browns the meatballs in the soup pot, then lets the soup base deglaze it.",
+          "tried": [12],
+          "change": [
+            {"step": "brown-meatballs", "replace": ["Heat the oil in a large nonstick pan over medium-high heat.", "Heat the oil in a deep, medium saucepan that has a lid, over medium-high heat."]},
+            {"step": "brown-paste", "replace": ["Put the oil in a deep, medium saucepan that has a lid, and place it over medium-high heat.", "Put the oil in the saucepan you browned the meatballs in, and place it over medium-high heat."]},
+            {"step": "brown-paste", "replace": ["until softened and browned.", "until softened and browned, letting it deglaze the pan."]}
+          ]
+        },
+        {
+          "says": "Make the meatballs ahead, two readers say. One makes them a day or two before, and the other would do it the day before.",
+          "tried": [13],
+          "said": [6]
+        },
+        {"says": "One reader spread this over two days, preparing the meat mixture and the jalapeño mixture the evening before.", "tried": [25]},
+        {
+          "says": "One reader suggests making the dumpling mixture before anything else, and leaving it covered in the refrigerator until the broth is ready for the dumplings. They are delicate, and the reader thinks time to set up helps them stick together.",
+          "tried": [20]
+        },
+        {
+          "says": "Two readers’ dumplings fell apart. One had used a cookie scoop, which made only about 9, and multigrain bread. They don’t know if the dumplings were too big, not compact enough, or if it was the bread. The soup was still incredibly delicious.",
+          "tried": [23, 24]
+        },
+        {"says": "One reader’s dumplings turned out really dense and did not grow at all. They had used panko, and otherwise followed the recipe exactly.", "tried": [4]},
+        {
+          "says": "One reader skips the dumplings and serves the soup with crusty bread.",
+          "tried": [12],
+          "change": [
+            {"step": "mix-dumplings", "removeStep": true},
+            {"step": "shape-dumplings", "removeStep": true},
+            {"step": "simmer-broth", "replace": [" Make the dumplings while it simmers.", ""]},
+            {"step": "cook-soup", "item": "raw dumplings", "remove": true},
+            {"step": "cook-soup", "replace": ["Cook the meatballs and dumplings in the broth", "Cook the meatballs in the broth"]},
+            {"step": "cook-soup", "replace": [" Gently lower in the dumplings one by one, without stirring.", ""]},
+            {"step": "cook-soup", "replace": ["for 10 minutes, until the dumplings have puffed up and are cooked through.", "for 10 minutes."]},
+            {"step": "serve", "add": {"item": "crusty bread", "note": "for serving"}},
+            {"step": "serve", "replace": ["sprinkle with cilantro and serve warm.", "sprinkle with cilantro and serve warm, with crusty bread."]}
+          ]
+        },
+        {
+          "says": "One reader used cooked mayocoba beans, which are like cannellini, in place of the dumplings. It took 30 minutes off the time, and was delicious.",
+          "tried": [19]
+        },
+        {
+          "says": "One reader left out the dumplings, thickened the sauce, and served it over couscous with a bit of tzatziki on top. They also swapped flour and semolina, and it was fine. Next time they might add diced tomatoes and make a bit more sauce.",
+          "tried": [1]
+        },
+        {"says": "Keep the lid on while the meatballs cook in the broth, one reader says. Theirs came out pretty rare at first.", "tried": [1]},
+        {
+          "says": "One reader halved the breadcrumbs and added an egg to the meatballs so that they wouldn’t fall apart.",
+          "tried": [2],
+          "change": [
+            {"step": "shape-meatballs", "item": "fresh breadcrumbs", "set": {"qty": "1/6 cup", "also": "15 g"}},
+            {"step": "shape-meatballs", "add": {"qty": "1", "item": "egg"}}
+          ]
+        },
+        {
+          "says": "One reader cooked the meatballs in an air fryer until browned.",
+          "tried": [3],
+          "change": [
+            {"step": "brown-meatballs", "replace": ["Heat the oil in a large nonstick pan over medium-high heat. Once it is very hot, add the meatballs and cook, turning them as necessary, for 3 to 4 minutes, until nicely browned but not cooked through.", "Cook the meatballs in an air fryer until browned."]},
+            {"step": "brown-meatballs", "item": "olive oil", "remove": true},
+            {"step": "brown-meatballs", "minutes": {"wait": "until ready"}}
+          ]
+        },
+        {
+          "says": "One reader used only 1/2 teaspoon of allspice. The family loved the soup.",
+          "tried": [3],
+          "change": [{"step": "shape-meatballs", "item": "ground allspice", "set": {"qty": "1/2 teaspoon"}}]
+        },
+        {
+          "says": "One reader used 12 ounces of Impossible beef in place of the lamb, and it worked out really well. Another, who has had it in albondigas, was pretty sure it would work here.",
+          "tried": [22],
+          "said": [29],
+          "change": [{"step": "shape-meatballs", "item": "ground lamb", "set": {"item": "vegan ground beef", "qty": "12 ounces", "note": "Impossible"}}]
+        },
+        {
+          "says": "One reader plans to turn this into a one-pot stew next time, with ground lamb in the broth and no meatballs, but would still make the light semolina dumplings.",
+          "said": [30]
+        },
+        {
+          "says": "For greens, readers also used kale, Swiss chard, and just parsley, which was what one had in the fridge. One of the two who used chard thinks collards would have stood up better to the textures and flavors. Another reader says to use frozen chopped kale.",
+          "tried": [2, 3, 5, 26],
+          "said": [30]
+        },
+        {"says": "One reader didn’t weigh the collards and used a whole bunch, and says extra greens never hurt.", "tried": [10]},
+        {
+          "says": "Jalapeños vary greatly in heat, one reader says, so taste a bit of the pepper and its seeds before deciding how to use it.",
+          "said": [9]
+        },
+        {
+          "says": "One reader suggests leaving the seeds in the jalapeños, because the heat goes well with all the lemon at the end.",
+          "tried": [20],
+          "change": [{"step": "blitz-paste", "item": "jalapeños", "set": {"note": "halved, seeds left in, and roughly chopped"}}]
+        },
+        {
+          "says": "One reader used 2 Thai chiles instead of the jalapeños.",
+          "tried": [10],
+          "change": [
+            {"step": "blitz-paste", "item": "jalapeños", "set": {"item": "Thai chiles"}},
+            {"step": "blitz-paste", "replace": ["Blitz the onion, garlic and jalapeños", "Blitz the onion, garlic and chiles"]}
+          ]
+        },
+        {
+          "says": "One reader used only half of the lemon juice.",
+          "tried": [10],
+          "change": [{"step": "cook-soup", "item": "fresh lemon juice", "set": {"qty": "2 tablespoons"}}]
+        },
+        {
+          "says": "One reader replaced the lemon with 1 teaspoon of citric acid, which they say the authentic recipe calls for.",
+          "tried": [2],
+          "change": [
+            {"step": "cook-soup", "item": "fresh lemon juice", "set": {"item": "citric acid", "qty": "1 teaspoon"}},
+            {"step": "cook-soup", "replace": ["gently stir in the lemon juice", "gently stir in the citric acid"]}
+          ]
+        },
+        {"says": "One reader added leeks and carrots.", "tried": [2]},
+        {
+          "says": "One reader suggests adding a splash of fish sauce to the broth along with the tomato paste.",
+          "tried": [20],
+          "change": [{"step": "cook-spices", "add": {"item": "fish sauce", "note": "a splash"}}]
+        },
+        {"says": "One reader, who can’t eat garlic, used shallots instead.", "tried": [5]},
+        {"says": "There is no need to pick the cilantro leaves off the stems, one reader says. The stems have flavor, so chop them with the leaves.", "said": [21]},
+        {"says": "One reader made a stand-in for buttermilk from Greek yogurt thinned with half-and-half.", "tried": [14]},
+        {
+          "says": "One reader says any bread is fine for the crumbs, and to forget about crustless white bread.",
+          "tried": [30]
+        },
+        {
+          "says": "Cream of Wheat is not semolina, one reader says, because semolina is made from durum, a particularly hard wheat. They think a fine grind is what this recipe wants, like the kind for making pasta. They say it is often in grocery stores, from companies such as Bob’s Red Mill, or online, and they buy theirs from Janie’s Mill. In Asian markets, another says, it is called sooji or rava.",
+          "said": [16, 17]
+        },
+        {
+          "says": "One reader’s leftovers needed added water, but the dumplings held up great. They were a little less delicate on the second day, and had absorbed more flavor.",
+          "tried": [14]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [18, 27]
+}

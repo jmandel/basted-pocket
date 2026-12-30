@@ -187,8 +187,8 @@ export interface Change {
   step?: string;
   /** New values for the whole recipe, when a change alters how long it takes or how much it makes. */
   recipe?: { yield?: string; totalMinutes?: number };
-  /** New times for the step. */
-  minutes?: Step['minutes'];
+  /** New times for the step, or null when the new way gives none. */
+  minutes?: Step['minutes'] | null;
   /** A new step to put after this one. */
   addStep?: Step;
   removeStep?: boolean;
@@ -216,6 +216,7 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
     const named = (i: StepIngredient) => (isMade(i) ? i.from === c.item : eachBought(i).some(b => b.item === c.item));
     const at = step?.ingredients?.findIndex(named) ?? -1;
     if (!step) failed.push(c);
+    else if (c.minutes === null) delete step.minutes;
     else if (c.minutes) step.minutes = c.minutes;
     else if (c.makes) step.makes = c.makes;
     else if (c.addStep) copy.steps.splice(copy.steps.indexOf(step) + 1, 0, c.addStep);

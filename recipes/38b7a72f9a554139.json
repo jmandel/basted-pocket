@@ -4,6 +4,13 @@
   "corrections": [
     "The recipe points to tips about the chicken and the barley that were not saved. The original page has them."
   ],
+  "misfits": [
+    {
+      "source": "Add the onion, carrots and a few pinches of salt to the saucepan.",
+      "problem": "The site cannot read \"a few pinches\" as an amount.",
+      "did": "Wrote \"a few pinches\" in the note."
+    }
+  ],
   "recipes": [
     {
       "name": "Chicken, Vegetable and Barley Soup",
@@ -148,7 +155,6 @@
           "change": [
             {"step": "boil-water", "item": "water", "set": {"item": "chicken broth"}},
             {"step": "boil-water", "replace": ["Bring the water to a boil", "Bring the broth to a boil"]},
-            {"step": "boil-water", "replace": ["Bring the water to a boil in", "Bring the broth to a boil in"]},
             {"step": "boil-water", "makes": "boiling broth"},
             {"step": "boil-chicken", "item": "boiling water", "remove": true},
             {"step": "boil-chicken", "add": {"from": "boiling broth"}},
@@ -273,7 +279,7 @@
           "change": [{"step": "cut-cabbage", "item": "napa cabbage", "set": {"item": "green cabbage"}}]
         },
         {
-          "says": "One reader added an extra carrot. Another wanted still more carrot after adding to theirs.",
+          "says": "One reader added an extra carrot. Another seems to have doubled the carrots, and it was still not enough.",
           "tried": [22, 24],
           "change": [{"step": "cut-vegetables", "item": "carrots", "set": {"qty": "3"}}]
         },

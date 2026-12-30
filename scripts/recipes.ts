@@ -144,7 +144,7 @@ function measured(s: string): Array<{ n: string; text: string }> {
   const line = digits(s);
   return [...line.matchAll(AMOUNT)].flatMap(m => {
     const after = line.slice(m.index! + m[0].length);
-    const unit = after.match(UNIT) ?? after.replace(/^[\s-]*(?:to|or|by|[x×](?=[^a-z]*(?:inch|in\b|["”″]))|-|–)[\s-]*[\d/.½¼¾⅓⅔]+(?:\s\d\/\d)?/, '').match(UNIT);
+    const unit = after.match(UNIT) ?? after.replace(/^[\s-]*(?:to|or|by|[x×](?=[^a-z]*(?:inch|in\b|["”″]))|-|–)[\s-]*[\d/.½¼¾⅓⅔]+(?:\s?(?:\d\/\d|[½¼¾⅓⅔⅛⅜⅝⅞]))?/, '').match(UNIT);
     return unit ? [{ n: `${key(m[0])} ${unitName(unit[1]!)}`, text: `${m[0]} ${unit[1]}` }] : [];
   });
 }
