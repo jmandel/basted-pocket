@@ -1,0 +1,417 @@
+{
+  "id": "aec6a80b3511819c",
+  "sourceHash": "8121371ed519",
+  "corrections": [
+    "The page gives the butter for the crust as 6 tablespoons and as 100 grams, which are not the same. By the page’s own figure of 113 grams for a stick, 6 tablespoons is about 85 grams. We kept both.",
+    "The introduction says to make the crust and the curd a day or two ahead, but the recipe says the curd can be cooked up to 1 day ahead. We kept both."
+  ],
+  "recipes": [
+    {
+      "name": "Cranberry Curd Tart",
+      "yield": "Serves 8 to 10",
+      "totalMinutes": 120,
+      "equipment": [
+        {"item": "10-inch tart pan", "qty": "1", "grows": true},
+        {"item": "food processor", "qty": "1"},
+        {"item": "food mill or medium-mesh sieve", "qty": "1"},
+        {"item": "cooling rack", "qty": "1"}
+      ],
+      "buy": [
+        {"qty": "1", "item": "orange", "note": "peeled, orange part only, then juiced", "gives": ["orange peel", "orange juice"]},
+        {"qty": "4", "item": "eggs", "note": "{2} whole, {2} separated for their yolks", "gives": ["eggs", "egg yolks"]}
+      ],
+      "before": [
+        {
+          "title": "Make it in stages",
+          "text": "To spend less time in the kitchen at once, make the crust and the curd a day or two in advance. Further on, the recipe says the curd can be cooked up to 1 day ahead. The unbaked crust can stay in the freezer for several days.",
+          "source": ["intro.2", "4.2", "7.6"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "roast-nuts",
+          "part": "Hazelnut crust",
+          "title": "Roast and skin the hazelnuts",
+          "instruction": "Heat the oven to 325°F. Spread the hazelnuts on a baking sheet and roast until their skins darken and crack, 10 to 15 minutes. Put the roasted nuts in a clean towel and rub off the skins. Discard the skins and let the nuts cool.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"qty": "1 1/4 cups", "also": "180 g", "item": "hazelnuts", "note": "raw"}],
+          "makes": "skinned hazelnuts",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "grind-nuts",
+          "part": "Hazelnut crust",
+          "title": "Grind the nuts with the rice flour",
+          "instruction": "In a food processor, grind the nuts with half of the rice flour until the mixture looks like coarse cornmeal. Add the salt and the rest of the rice flour, and pulse briefly.",
+          "ingredients": [
+            {"from": "skinned hazelnuts"},
+            {"qty": "1 cup", "also": "125 g", "item": "rice flour"},
+            {"qty": "1/4 teaspoon", "item": "salt"}
+          ],
+          "makes": "nut mixture",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "mix-dough",
+          "part": "Hazelnut crust",
+          "title": "Make the dough",
+          "instruction": "In a mixing bowl, cream the sugar and butter with a wooden spoon until pale and thick, a minute or two. Add the nut mixture and combine until the dough comes together. If it seems crumbly, add {1 to 2 tablespoons} of softened butter or a little cold water.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "1/2 cup", "also": "112 g", "item": "sugar"},
+            {"qty": "6 tablespoons", "also": "100 g", "item": "butter", "note": "softened"},
+            {"from": "nut mixture"},
+            {"or": [
+              {"qty": "1 to 2 tablespoons", "item": "butter", "note": "softened, more, only if needed"},
+              {"item": "water", "note": "cold, a little, only if needed"}
+            ]}
+          ],
+          "asides": [{"kind": "know", "text": "The page gives the butter as {=6 tablespoons} and as 100 grams, which are not the same."}],
+          "makes": "tart dough",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "press-dough",
+          "part": "Hazelnut crust",
+          "title": "Press the dough into the pan and freeze for 30 minutes",
+          "instruction": "Press the dough evenly into a 10-inch tart pan, using half of it for the sides and half for the bottom. Prick the bottom with a fork. Freeze for 30 minutes, or for several days if you like.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "tart dough"}],
+          "makes": "frozen tart shell",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "bake-shell",
+          "part": "Hazelnut crust",
+          "title": "Bake the shell",
+          "instruction": "Heat the oven to 350°F. Bake the chilled tart shell until it is lightly brown, about 15 minutes, then let it cool. Make the cranberry curd while the crust bakes and cools.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "frozen tart shell"}],
+          "makes": "baked tart shell",
+          "source": ["5.1", "5.2", "5.3", "6.1"]
+        },
+        {
+          "id": "cook-cranberries",
+          "part": "Cranberry curd",
+          "during": "bake-shell",
+          "title": "Simmer the cranberries",
+          "instruction": "Put the cranberries, sugar, orange juice and orange peel in a saucepan over medium heat. Simmer until the cranberries have popped and softened, about 10 minutes.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"qty": "12 ounces", "also": "340 g", "item": "cranberries"},
+            {"qty": "1 cup", "also": "225 g", "item": "sugar"},
+            {"qty": "about 1/2 cup", "item": "orange juice"},
+            {"item": "orange peel", "note": "from 1 orange, orange part only"}
+          ],
+          "makes": "cooked cranberries",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "strain-cranberries",
+          "part": "Cranberry curd",
+          "during": "bake-shell",
+          "title": "Strain the cranberries and add the butter",
+          "instruction": "Transfer the cooked cranberries to a food mill or medium-mesh sieve, and press the liquid and solids through into a bowl. Whisk the butter into the warm cranberry liquid.",
+          "ingredients": [
+            {"from": "cooked cranberries"},
+            {"qty": "4 ounces", "also": ["113 g", "1 stick"], "item": "butter", "note": "softened"}
+          ],
+          "asides": [{"kind": "or", "text": "For the most vibrant color, purée the cooked cranberries with an immersion blender, or in a food processor or blender, then press them through a fine-mesh sieve."}],
+          "makes": "cranberry liquid",
+          "source": ["6.3", "6.4", "6.5", "6.6"]
+        },
+        {
+          "id": "thicken-curd",
+          "part": "Cranberry curd",
+          "during": "bake-shell",
+          "title": "Add the eggs and thicken the curd",
+          "instruction": "Put the eggs and egg yolks in a bowl and beat them lightly. Slowly whisk {=1 cup} of the warm cranberry liquid into the eggs, to temper them. Then combine the eggs with the rest of the liquid and whisk together. Wipe out the saucepan if necessary, return the liquid to it, and cook over low heat until nearly bubbling and thickened, about 10 minutes.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"qty": "2", "item": "eggs"},
+            {"qty": "2", "item": "egg yolks"},
+            {"from": "cranberry liquid"}
+          ],
+          "makes": "warm cranberry curd",
+          "source": ["7.1", "7.2", "7.3"]
+        },
+        {
+          "id": "cool-curd",
+          "part": "Cranberry curd",
+          "title": "Cool the curd",
+          "instruction": "Let the curd cool to room temperature.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "warm cranberry curd"}],
+          "asides": [{"kind": "know", "text": "You can cook the curd up to 1 day ahead. Once it has cooled to room temperature, cover it with plastic wrap, pressing the wrap against the curd, and refrigerate it."}],
+          "makes": "cooled cranberry curd",
+          "source": ["7.4", "7.5", "7.6"]
+        },
+        {
+          "id": "bake-tart",
+          "part": "Tart",
+          "title": "Fill and bake the tart",
+          "instruction": "Pour the cooled cranberry curd into the cooled tart shell, and smooth the top with a spatula. Bake at 350°F for 10 minutes to set the curd. Cool the tart on a rack.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "cooled cranberry curd"},
+            {"from": "baked tart shell"}
+          ],
+          "source": ["8.1", "8.2", "8.3"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "The finished tart keeps well. Store it at room temperature for up to 2 days.", "source": ["8.4", "intro.3"]},
+        {
+          "title": "About the tart",
+          "text": "If you are a fan of lemon curd or the classic French tarte au citron, the author says you will love this cranberry version. The crust has no wheat, and is adapted from a cookie recipe on the website of David Lebovitz, a pastry chef and writer.",
+          "source": ["intro.1", "intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "David Tanis, the author, says to figure on 1/2 cup of orange juice, and not to let the cranberry mixture cook down if you want the most from it. Strained, it should come to just under 1 1/2 cups, but even less should be enough for a 9- or 10-inch tart. A reader who summed up the comments repeats the advice.",
+          "said": [4, 20]
+        },
+        {
+          "says": "Several readers got too little filling. One had barely 1 cup of cranberry mixture after straining it, and says that oranges vary a lot in size and juice. One struggled with the volume after straining too. Another, who has made the tart twice, had to double the filling both times to fill the crust, with a tiny amount left over.",
+          "tried": [13, 26, 30]
+        },
+        {
+          "says": "One reader doubles the filling to get enough to fill the crust, and has a tiny amount left over.",
+          "tried": [13],
+          "change": [
+            {"step": "cook-cranberries", "item": "cranberries", "set": {"qty": "24 ounces", "also": "680 g"}},
+            {"step": "cook-cranberries", "item": "sugar", "set": {"qty": "2 cups", "also": "450 g"}},
+            {"step": "cook-cranberries", "item": "orange juice", "set": {"qty": "about 1 cup"}},
+            {"step": "cook-cranberries", "item": "orange peel", "set": {"note": "from 2 oranges, orange part only"}},
+            {"step": "strain-cranberries", "item": "butter", "set": {"qty": "8 ounces", "also": ["226 g", "2 sticks"]}},
+            {"step": "thicken-curd", "item": "eggs", "set": {"qty": "4"}},
+            {"step": "thicken-curd", "item": "egg yolks", "set": {"qty": "4"}},
+            {"recipe": {"buy": [
+              {"qty": "2", "item": "oranges", "note": "peeled, orange part only, then juiced", "gives": ["orange peel", "orange juice"]},
+              {"qty": "8", "item": "eggs", "note": "{4} whole, {4} separated for their yolks", "gives": ["eggs", "egg yolks"]}
+            ]}}
+          ]
+        },
+        {
+          "says": "One reader suggests 2 to 3 ounces of extra liquid, either orange juice without pulp or unsweetened cranberry juice.",
+          "said": [24],
+          "change": [
+            {"step": "cook-cranberries", "add": {"or": [
+              {"qty": "2 to 3 ounces", "item": "orange juice", "note": "without pulp, extra"},
+              {"qty": "2 to 3 ounces", "item": "cranberry juice", "note": "unsweetened"}
+            ]}},
+            {"step": "cook-cranberries", "replace": ["orange juice and orange peel in a saucepan", "orange juice, orange peel and the extra juice in a saucepan"]}
+          ]
+        },
+        {
+          "says": "To cut the tartness and add volume, one reader made a stovetop vanilla custard and layered the cranberry curd on top. It filled the pan perfectly, and they call the flavors together yummy.",
+          "tried": [26]
+        },
+        {
+          "says": "Pushing the cranberries through a sieve was hard for some. One found that they would not go through at all, one had the mixture cool down in the meantime and will use a sieve with larger holes, and one called it a fuss without a food mill, but made a second batch the moment they tasted the first.",
+          "tried": [2, 11, 28]
+        },
+        {
+          "says": "Puréeing the cranberries first gives a beautiful color, two readers found. One puréed them in the pot with an immersion blender, then pushed them through the sieve with a spatula. It took only a minute or two, and the purée was buttery smooth and “NEON red.” Another reader’s summary of the comments also suggests it.",
+          "tried": [15, 16],
+          "said": [4],
+          "change": [
+            {"step": "strain-cranberries", "replace": ["Transfer the cooked cranberries to a food mill or medium-mesh sieve, and press the liquid and solids through into a bowl.", "Purée the cooked cranberries in the pot with an immersion blender, then push them through a sieve into a bowl with a spatula."]},
+            {"step": "strain-cranberries", "replace": ["For the most vibrant color, purée the cooked cranberries with an immersion blender, or in a food processor or blender, then press them through a fine-mesh sieve.", ""]},
+            {"recipe": {"equipment": [
+              {"item": "10-inch tart pan", "qty": "1", "grows": true},
+              {"item": "food processor", "qty": "1"},
+              {"item": "immersion blender", "qty": "1"},
+              {"item": "sieve", "qty": "1"},
+              {"item": "cooling rack", "qty": "1"}
+            ]}}
+          ]
+        },
+        {
+          "says": "Two readers puréed the cranberries and did not sieve them. With an immersion blender it was perhaps not perfectly smooth, but tasted fine. A former bakery owner, making a chocolate cranberry curd tart, used a food processor, and says the bits of skin could not be noticed when eating and added to the tart’s charm. Another reader plans to do the same with an immersion blender next time.",
+          "tried": [25, 27],
+          "said": [2],
+          "change": [
+            {"step": "strain-cranberries", "replace": ["Strain the cranberries and add the butter", "Purée the cranberries and add the butter"]},
+            {"step": "strain-cranberries", "replace": ["Transfer the cooked cranberries to a food mill or medium-mesh sieve, and press the liquid and solids through into a bowl.", "Purée the cooked cranberries with an immersion blender or in a food processor, and put them in a bowl. Do not sieve them."]},
+            {"step": "strain-cranberries", "replace": ["For the most vibrant color, purée the cooked cranberries with an immersion blender, or in a food processor or blender, then press them through a fine-mesh sieve.", ""]},
+            {"recipe": {"equipment": [
+              {"item": "10-inch tart pan", "qty": "1", "grows": true},
+              {"item": "food processor", "qty": "1"},
+              {"item": "immersion blender", "qty": "1", "note": "or use the food processor"},
+              {"item": "cooling rack", "qty": "1"}
+            ]}}
+          ]
+        },
+        {
+          "says": "Two readers do not sieve the cranberries. One, who has made the curd several times, says the skins have a lot of pectin, which helps it set, and likes the taste.",
+          "tried": [3, 21],
+          "change": [
+            {"step": "strain-cranberries", "replace": ["Strain the cranberries and add the butter", "Add the butter"]},
+            {"step": "strain-cranberries", "replace": ["Transfer the cooked cranberries to a food mill or medium-mesh sieve, and press the liquid and solids through into a bowl. Whisk the butter into the warm cranberry liquid.", "Transfer the cooked cranberries to a bowl without sieving them. Whisk the butter into the warm cranberries."]},
+            {"step": "strain-cranberries", "replace": ["For the most vibrant color, purée the cooked cranberries with an immersion blender, or in a food processor or blender, then press them through a fine-mesh sieve.", ""]},
+            {"recipe": {"equipment": [
+              {"item": "10-inch tart pan", "qty": "1", "grows": true},
+              {"item": "food processor", "qty": "1"},
+              {"item": "cooling rack", "qty": "1"}
+            ]}}
+          ]
+        },
+        {
+          "says": "One reader saved the purée left on top of the sieve, seeds and all, as a gritty jam for toast. Another used the cranberry and orange pulp to flavor muffins, and it was perfect.",
+          "tried": [14, 29]
+        },
+        {"says": "The cranberry sauce splattered all over for one reader. They will use a small pot next time.", "tried": [2]},
+        {
+          "says": "For the best color, David Tanis, the author, says not to overcook the curd, which makes it grainy, and to let it cool before you pour it into the shell, because it thickens as it cools. A reader’s summary of the comments says the same.",
+          "said": [4, 20]
+        },
+        {
+          "says": "One reader has made the curd with the butter added early and late. The time they forgot the butter until the end, it kept its lovely red. When they followed the recipe, the butter turned the purée a less attractive pinkish orange. They think adding it last, and perhaps using a little less, might be better. A reader’s summary of the comments also says to add the butter last.",
+          "tried": [23],
+          "said": [4],
+          "change": [
+            {"step": "strain-cranberries", "item": "butter", "remove": true},
+            {"step": "strain-cranberries", "replace": ["Strain the cranberries and add the butter", "Strain the cranberries"]},
+            {"step": "strain-cranberries", "replace": [" Whisk the butter into the warm cranberry liquid.", ""]},
+            {"step": "thicken-curd", "add": {"qty": "4 ounces", "also": ["113 g", "1 stick"], "item": "butter", "note": "softened"}},
+            {"step": "thicken-curd", "replace": ["until nearly bubbling and thickened, about 10 minutes.", "until nearly bubbling and thickened, about 10 minutes. Whisk in the butter last."]}
+          ]
+        },
+        {"says": "The curd will look pasty until the tart is baked, one reader says. Baking gives it its lovely, bright color.", "tried": [26]},
+        {
+          "says": "One reader left the butter out of the curd and did not miss it.",
+          "tried": [7],
+          "change": [
+            {"step": "strain-cranberries", "item": "butter", "remove": true},
+            {"step": "strain-cranberries", "replace": ["Strain the cranberries and add the butter", "Strain the cranberries"]},
+            {"step": "strain-cranberries", "replace": [" Whisk the butter into the warm cranberry liquid.", ""]}
+          ]
+        },
+        {
+          "says": "Two readers used 3 whole eggs in place of the 2 eggs and 2 yolks, and it worked beautifully for one and has always been delicious for the other. A reader’s summary of the comments says it is OK too.",
+          "tried": [21, 28],
+          "said": [4],
+          "change": [
+            {"step": "thicken-curd", "item": "eggs", "set": {"qty": "3"}},
+            {"step": "thicken-curd", "item": "egg yolks", "remove": true},
+            {"step": "thicken-curd", "replace": ["Put the eggs and egg yolks in a bowl", "Put the eggs in a bowl"]},
+            {"recipe": {"buy": [
+              {"qty": "1", "item": "orange", "note": "peeled, orange part only, then juiced", "gives": ["orange peel", "orange juice"]}
+            ]}}
+          ]
+        },
+        {"says": "The curd may need 1 teaspoon of cornstarch or arrowroot, according to a reader who summed up the comments.", "said": [4]},
+        {
+          "says": "One reader, who has made this several times, likes to add the juice and peel of a grapefruit to the curd, for a delicious bite of tart bitterness. It means more liquid, so the curd has to cook longer on the stove.",
+          "tried": [8],
+          "change": [
+            {"step": "cook-cranberries", "add": {"qty": "1", "item": "grapefruit", "note": "peel and juice"}},
+            {"step": "cook-cranberries", "replace": ["orange juice and orange peel in a saucepan", "orange juice, orange peel, grapefruit juice and grapefruit peel in a saucepan"]},
+            {"step": "thicken-curd", "replace": ["until nearly bubbling and thickened, about 10 minutes.", "until nearly bubbling and thickened, longer than 10 minutes. The grapefruit adds liquid, so make sure the curd is not too runny."]},
+            {"step": "thicken-curd", "minutes": null}
+          ]
+        },
+        {
+          "says": "One reader used fresh tangerine juice in the filling.",
+          "tried": [10],
+          "change": [
+            {"step": "cook-cranberries", "item": "orange juice", "set": {"item": "tangerine juice"}},
+            {"step": "cook-cranberries", "replace": ["orange juice and orange peel", "tangerine juice and orange peel"]},
+            {"recipe": {"buy": [
+              {"qty": "4", "item": "eggs", "note": "{2} whole, {2} separated for their yolks", "gives": ["eggs", "egg yolks"]}
+            ]}}
+          ]
+        },
+        {
+          "says": "Two readers recommend boiling the hazelnuts with baking soda to get the skins off, instead of roasting them. One calls it much easier. For the other, the oven method did not work. That reader boils the nuts for about 3 minutes, until the skin comes off a test nut easily, then rinses them under cold water and uses a paper towel to help remove the skins. The water will be black, they say.",
+          "tried": [17, 26],
+          "change": [
+            {"step": "roast-nuts", "add": {"qty": "2 cups", "item": "water"}},
+            {"step": "roast-nuts", "add": {"qty": "3 tablespoons", "item": "baking soda"}},
+            {"step": "roast-nuts", "replace": ["Roast and skin the hazelnuts", "Boil and skin the hazelnuts"]},
+            {"step": "roast-nuts", "replace": ["Heat the oven to 325°F. Spread the hazelnuts on a baking sheet and roast until their skins darken and crack, 10 to 15 minutes. Put the roasted nuts in a clean towel and rub off the skins. Discard the skins and let the nuts cool.", "Bring the water to a boil and add the baking soda. Add the hazelnuts and boil until the skin comes off easily when you test one, about 3 minutes. Pour everything into a colander and run it under cold water. The water will be black. Remove the skins, using a paper towel to help."]},
+            {"step": "roast-nuts", "minutes": {"active": 3}}
+          ]
+        },
+        {
+          "says": "One reader used 2 cups of almond flour in place of the hazelnuts and rice flour, and the tart was a huge hit, especially with guests who have celiac. Two others say it works, and one of them says you can add a little arrowroot or cornstarch.",
+          "tried": [29],
+          "said": [4, 18],
+          "change": [
+            {"step": "roast-nuts", "removeStep": true},
+            {"step": "grind-nuts", "item": "skinned hazelnuts", "remove": true},
+            {"step": "grind-nuts", "item": "rice flour", "remove": true},
+            {"step": "grind-nuts", "add": {"qty": "2 cups", "item": "almond flour"}},
+            {"step": "grind-nuts", "replace": ["Grind the nuts with the rice flour", "Mix the almond flour and salt"]},
+            {"step": "grind-nuts", "replace": ["In a food processor, grind the nuts with half of the rice flour until the mixture looks like coarse cornmeal. Add the salt and the rest of the rice flour, and pulse briefly.", "In a food processor, briefly pulse the almond flour and salt."]},
+            {"step": "grind-nuts", "makes": "almond flour mixture"},
+            {"step": "mix-dough", "item": "nut mixture", "remove": true},
+            {"step": "mix-dough", "add": {"from": "almond flour mixture"}},
+            {"step": "mix-dough", "replace": ["Add the nut mixture", "Add the almond flour mixture"]}
+          ]
+        },
+        {"says": "One reader suggests a mix of half almond flour and half Cup4Cup for the crust.", "said": [18]},
+        {
+          "says": "One reader used almond flour in place of the rice flour, and it worked well. They found the nutty, crunchy hazelnut an unexpectedly good match for the cranberry and orange.",
+          "tried": [7],
+          "change": [
+            {"step": "grind-nuts", "item": "rice flour", "set": {"item": "almond flour", "also": null}},
+            {"step": "grind-nuts", "replace": ["Grind the nuts with the rice flour", "Grind the nuts with the almond flour"]},
+            {"step": "grind-nuts", "replace": ["half of the rice flour", "half of the almond flour"]},
+            {"step": "grind-nuts", "replace": ["the rest of the rice flour", "the rest of the almond flour"]}
+          ]
+        },
+        {"says": "One reader used almonds and almond flour, and found the tart tasty and delicious.", "tried": [6]},
+        {
+          "says": "The same reader recommends using less of the crust mixture, for a thinner bottom and sides.",
+          "said": [6]
+        },
+        {
+          "says": "The dough was dry for two readers. One recommends the extra butter that the recipe calls optional. The other had used 1 1/4 cups of almond flour in place of the hazelnuts, and added some water.",
+          "tried": [2, 15],
+          "change": [
+            {"step": "mix-dough", "item": "water", "remove": true},
+            {"step": "mix-dough", "item": "butter", "set": {"qty": "7 to 8 tablespoons", "also": null}},
+            {"step": "mix-dough", "replace": [" If it seems crumbly, add {1 to 2 tablespoons} of softened butter or a little cold water.", ""]},
+            {"step": "mix-dough", "replace": ["The page gives the butter as {=6 tablespoons} and as 100 grams, which are not the same.", ""]}
+          ]
+        },
+        {
+          "says": "One reader notes 8 tablespoons of butter for the crust instead of 6.",
+          "said": [9],
+          "change": [
+            {"step": "mix-dough", "item": "butter", "set": {"qty": "8 tablespoons", "also": null}},
+            {"step": "mix-dough", "replace": ["The page gives the butter as {=6 tablespoons} and as 100 grams, which are not the same.", ""]}
+          ]
+        },
+        {"says": "One reader calls this the most amazing crust they have ever eaten, and is trying to turn it into shortbread cookies. Another says the dough is great for Christmas cut-out cookies.", "tried": [10, 14]},
+        {"says": "One reader thought the curd was delicious, but that the hazelnut crust did not quite suit it. They might try a different crust next time. Everyone else who had it raved about it.", "tried": [12]},
+        {
+          "says": "Readers have put the curd in other crusts and liked it: a homemade butter crust, a simple butter crust, and the crust of Melissa Clark’s lemon poppy seed ricotta tart, made with ground almonds and without the poppy seeds. For one of them, the curd is the star, and the gluten-free crust a complication they did not need.",
+          "tried": [5, 19, 28]
+        },
+        {"says": "A former bakery owner used to make a version with a chocolate crust and a chocolate ganache topping.", "tried": [25]},
+        {
+          "says": "Several readers made the curd without the tart. One served it on its own to five people as dessert, one had it with gingerbread, one gave it away as hostess gifts, and one keeps it in a jar to eat by the spoonful.",
+          "tried": [1, 3, 15, 28]
+        },
+        {
+          "says": "One reader found that the crust turned slightly soggy when the tart was made the day before and kept at room temperature, as the recipe suggests. They say to make and freeze the crust and make the curd ahead, but not to put the tart together and bake it until the day you serve it.",
+          "tried": [24]
+        },
+        {
+          "says": "David Tanis, the author, says to make the curd a day ahead if you can, and that it will keep for a week or more in the fridge. A reader’s summary of the comments also says a day or even a week before.",
+          "said": [4, 20]
+        },
+        {
+          "says": "One reader prepared the crust 7 days ahead and the curd 5 days ahead. They brought the curd to room temperature, and gave the crust 10 minutes out of the fridge before baking it. It was a perfect tart, though it needed a few hours to cool and fully hold its shape.",
+          "tried": [14]
+        },
+        {"says": "Leftovers tasted great for over a week in the fridge, one reader found. Another froze a leftover piece, and it was amazing straight out of the freezer.", "tried": [10, 14]}
+      ]
+    }
+  ],
+  "readersSkipped": [22]
+}

@@ -1,0 +1,363 @@
+{
+  "id": "ca384ea5a8eb8eeb",
+  "sourceHash": "90e4058477a6",
+  "recipes": [
+    {
+      "name": "Moroccan-Spiced Chicken Meatballs",
+      "yield": "Serves 4",
+      "totalMinutes": 30,
+      "equipment": [{"item": "large skillet", "qty": "1"}],
+      "buy": [
+        {"qty": "about 4 cloves", "item": "garlic", "gives": ["garlic"]},
+        {"qty": "1", "item": "lemon", "note": "juiced", "gives": ["lemon juice"]}
+      ],
+      "before": [
+        {
+          "title": "The chicken",
+          "text": "Do not use ground chicken made with ultralean breasts. Look for a label that shows a mix of white and dark meat. Or, if you are feeling ambitious, grind your own boneless, skinless chicken thighs in the food processor.",
+          "source": ["intro.3", "intro.4"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "make-sauce",
+          "part": "Yogurt sauce",
+          "title": "Make the yogurt sauce",
+          "instruction": "In a small bowl, combine the yogurt, garlic, lemon juice and salt, with black pepper to taste. Mix well, and chill until ready to use.",
+          "ingredients": [
+            {"qty": "1 cup", "item": "plain whole-milk yogurt"},
+            {"qty": "1 teaspoon", "item": "garlic", "note": "minced or grated"},
+            {"qty": "2 teaspoons", "item": "lemon juice"},
+            {"qty": "1/4 teaspoon", "item": "kosher salt"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "makes": "yogurt sauce",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "make-meatballs",
+          "part": "Meatballs",
+          "title": "Mix and shape the meatballs",
+          "instruction": "In a large bowl, combine everything. Mix gently but thoroughly, until incorporated. Using an ice cream scoop or two spoons, form meatballs about 1 1/2 inches in diameter, then place them on a plate or sheet pan until ready to use.",
+          "ingredients": [
+            {"qty": "1/3 cup", "item": "plain whole-milk yogurt"},
+            {"qty": "1 tablespoon", "item": "garlic", "note": "minced or grated"},
+            {"qty": "1 pound", "item": "ground chicken", "note": "not 100 percent breast meat"},
+            {"qty": "1/2 cup", "item": "panko"},
+            {"qty": "1 large", "item": "egg", "note": "lightly beaten"},
+            {"qty": "3 tablespoons", "item": "fresh parsley", "note": "minced"},
+            {"qty": "1 tablespoon", "item": "olive oil"},
+            {"or": [{"qty": "1 teaspoon", "item": "light brown sugar"}, {"qty": "1 teaspoon", "item": "granulated sugar"}]},
+            {"qty": "1 teaspoon", "item": "sweet paprika"},
+            {"qty": "1/2 teaspoon", "item": "ground cumin"},
+            {"qty": "1/2 teaspoon", "item": "ground ginger"},
+            {"qty": "1/4 teaspoon", "item": "ground cinnamon"},
+            {"qty": "1 1/2 teaspoons", "item": "kosher salt"},
+            {"item": "black pepper", "note": "a few generous grinds"}
+          ],
+          "makes": "raw meatballs",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "cook-meatballs",
+          "part": "Meatballs",
+          "title": "Fry the meatballs in batches",
+          "instruction": "In a large skillet, heat 1/8 inch of olive oil over medium-high heat. When the oil is hot, add a batch of meatballs and fry them, flipping occasionally, until browned all over and cooked through, 4 to 5 minutes. If they begin browning too quickly or the oil begins smoking, lower the heat. Transfer the cooked meatballs to a plate lined with paper towels, and fry the rest in the same way.",
+          "minutes": {"active": 4, "per": "batch"},
+          "ingredients": [
+            {"item": "olive oil", "note": "more, for frying"},
+            {"from": "raw meatballs"}
+          ],
+          "makes": "cooked meatballs",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Arrange on the yogurt sauce and serve",
+          "instruction": "Spread the yogurt sauce in an even layer on a flat platter. Arrange the meatballs on top, and sprinkle with the parsley and the pine nuts, if using. Serve hot.",
+          "ingredients": [
+            {"from": "yogurt sauce"},
+            {"from": "cooked meatballs"},
+            {"item": "fresh parsley", "note": "more, chopped, for serving"},
+            {"qty": "3 tablespoons", "item": "pine nuts", "note": "toasted", "optional": true}
+          ],
+          "source": ["4.1", "4.2", "4.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "About the dish",
+          "text": "Chicken meatballs may not be a traditionally Moroccan dish, but they work beautifully with paprika, cumin, cinnamon, ginger and garlic, which are commonly found in the country’s cooking. The whole-milk yogurt does double duty: it makes the meatballs moist and tender, and it makes a speedy sauce to serve with them.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Serving",
+          "text": "Serve the meatballs with couscous and a green vegetable for a flavorful weeknight dinner that is well worth the effort.",
+          "source": ["intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Many readers baked the meatballs instead of frying them. Most used 400°F, for 20 to 25 minutes. One, who had also increased the spices, baked them at 375°F for 20 minutes, and they turned out perfectly. One used 400°F convection and plenty of olive oil on the sheet pan, for 10 minutes on one side and 10 to 12 on the other. One in Colorado used 415°F for 20 minutes, slightly higher to adjust for the altitude, and one bakes large meatballs at 450°F.",
+          "tried": [3, 8, 12, 13, 15, 16, 18, 20, 24, 25, 28, 29]
+        },
+        {
+          "says": "Several readers baked the meatballs at 400°F for 20 minutes, and three of them say they came out perfectly or turned out great. One adds that it kept the kitchen mess down, and one flipped them once.",
+          "tried": [3, 12, 16, 18, 29],
+          "change": [
+            {"step": "cook-meatballs", "replace": ["Fry the meatballs in batches", "Bake the meatballs for 20 minutes"]},
+            {"step": "cook-meatballs", "replace": ["In a large skillet, heat 1/8 inch of olive oil over medium-high heat. When the oil is hot, add a batch of meatballs and fry them, flipping occasionally, until browned all over and cooked through, 4 to 5 minutes. If they begin browning too quickly or the oil begins smoking, lower the heat. Transfer the cooked meatballs to a plate lined with paper towels, and fry the rest in the same way.", "Heat the oven to 400°F. Spread out the meatballs on a sheet pan and bake them until cooked through, about 20 minutes."]},
+            {"step": "cook-meatballs", "item": "olive oil", "remove": true},
+            {"step": "cook-meatballs", "minutes": {"wait": 20}},
+            {"recipe": {"equipment": [{"item": "sheet pan", "qty": "1", "grows": true}]}}
+          ]
+        },
+        {
+          "says": "To brown them after baking, one reader finished the meatballs under the broiler, and another cooked them on high heat in a pan for a few minutes to get them a bit crispy.",
+          "tried": [3, 12]
+        },
+        {
+          "says": "One reader makes 8 large meatballs and bakes them at 450°F for 10 minutes on each side, rotating the sheet pan halfway through. They are tender and perfect, and a staple in the house.",
+          "tried": [13],
+          "change": [
+            {"step": "make-meatballs", "replace": ["Using an ice cream scoop or two spoons, form meatballs about 1 1/2 inches in diameter, then place them on a plate or sheet pan until ready to use.", "Form the mixture into {8} large meatballs, then place them on a sheet pan."]},
+            {"step": "cook-meatballs", "replace": ["Fry the meatballs in batches", "Bake the meatballs"]},
+            {"step": "cook-meatballs", "replace": ["In a large skillet, heat 1/8 inch of olive oil over medium-high heat. When the oil is hot, add a batch of meatballs and fry them, flipping occasionally, until browned all over and cooked through, 4 to 5 minutes. If they begin browning too quickly or the oil begins smoking, lower the heat. Transfer the cooked meatballs to a plate lined with paper towels, and fry the rest in the same way.", "Heat the oven to 450°F. Bake the meatballs for 10 minutes, then flip them, rotate the sheet pan and bake for another 10 minutes."]},
+            {"step": "cook-meatballs", "item": "olive oil", "remove": true},
+            {"step": "cook-meatballs", "minutes": {"wait": 20}},
+            {"recipe": {"equipment": [{"item": "sheet pan", "qty": "1", "grows": true}]}}
+          ]
+        },
+        {
+          "says": "One reader broiled meatballs made with dark meat for 7 minutes, flipped them, and broiled them for another 8. They add them to chicken soup for more flavor.",
+          "tried": [27],
+          "change": [
+            {"step": "cook-meatballs", "replace": ["Fry the meatballs in batches", "Broil the meatballs"]},
+            {"step": "cook-meatballs", "replace": ["In a large skillet, heat 1/8 inch of olive oil over medium-high heat. When the oil is hot, add a batch of meatballs and fry them, flipping occasionally, until browned all over and cooked through, 4 to 5 minutes. If they begin browning too quickly or the oil begins smoking, lower the heat. Transfer the cooked meatballs to a plate lined with paper towels, and fry the rest in the same way.", "Heat the broiler. Broil the meatballs on a sheet pan for 7 minutes, then flip them and broil for another 8 minutes."]},
+            {"step": "cook-meatballs", "item": "olive oil", "remove": true},
+            {"step": "cook-meatballs", "minutes": {"active": 15}},
+            {"recipe": {"equipment": [{"item": "sheet pan", "qty": "1", "grows": true}]}}
+          ]
+        },
+        {
+          "says": "The meatballs took longer to cook than expected in the pan, several readers say. One finished them in the oven to make sure they were cooked all the way through. For another they took a long time and got a little too dark, so next time that reader might bake them after browning, or shape them into little patties.",
+          "tried": [1, 17, 26]
+        },
+        {
+          "says": "For one reader, who made them in a pan as the recipe says, the meatballs were too soft, a bit like baby food. They had used Greek yogurt, and think that may have been a mistake. They think the right move is probably to bake them and use less yogurt. They also found them only a bit flavorful, but had not made the sauce.",
+          "tried": [6]
+        },
+        {
+          "says": "Several readers made the meatballs with ground turkey, or with a mix of turkey and chicken, and they turned out great. One used the less lean kind of turkey.",
+          "tried": [2, 5, 18, 23, 28, 29]
+        },
+        {
+          "says": "To get the benefit of some fat with a little more protein, one reader mixed 1/2 pound of 93 percent lean ground turkey with 1/2 pound of 99 percent lean ground chicken. The meatballs were so moist and flavorful.",
+          "tried": [2],
+          "change": [
+            {"step": "make-meatballs", "item": "ground chicken", "set": {"qty": "1/2 pound", "note": "99 percent lean"}},
+            {"step": "make-meatballs", "add": {"qty": "1/2 pound", "item": "ground turkey", "note": "93 percent lean"}}
+          ]
+        },
+        {
+          "says": "One reader used ground chicken breast, because it was what they had, and did not find the meatballs dry at all.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader made the recipe exactly as written, and it was totally bland. They will not make it again.",
+          "tried": [14]
+        },
+        {
+          "says": "Several readers used more of the spices. One used 2 1/2 times as much, and one always doubles the spices, and says you definitely want the cinnamon to come through in this one.",
+          "tried": [8, 23, 28],
+          "change": [
+            {"step": "make-meatballs", "item": "sweet paprika", "set": {"qty": "2 teaspoons"}},
+            {"step": "make-meatballs", "item": "ground cumin", "set": {"qty": "1 teaspoon"}},
+            {"step": "make-meatballs", "item": "ground ginger", "set": {"qty": "1 teaspoon"}},
+            {"step": "make-meatballs", "item": "ground cinnamon", "set": {"qty": "1/2 teaspoon"}}
+          ]
+        },
+        {
+          "says": "For some heat, one reader added a bit of Kashmiri chile to the meatballs, and another added red-pepper flakes. A third also recommends chile flakes if you want a little spice, and one plans to add cayenne, scallions or both next time.",
+          "tried": [3, 28],
+          "said": [13, 20]
+        },
+        {
+          "says": "One reader writes that they “subbed sweet paprika for chili powder”, which we read as chile powder in place of the paprika.",
+          "tried": [12]
+        },
+        {
+          "says": "One reader sometimes uses fresh minced ginger instead of ground, which gives a more ginger-forward flavor.",
+          "tried": [13],
+          "change": [{"step": "make-meatballs", "item": "ground ginger", "set": {"item": "fresh ginger", "qty": null, "note": "minced; amount not given"}}]
+        },
+        {
+          "says": "One reader grated a large shallot into the meatballs, and added some fresh mint and dill to both the meat and the yogurt sauce. They also used turkey and more of the spices, and found it delicious.",
+          "tried": [28],
+          "change": [
+            {"step": "make-meatballs", "add": {"qty": "1 large", "item": "shallot", "note": "grated"}},
+            {"step": "make-meatballs", "add": {"item": "fresh mint", "note": "amount not given"}},
+            {"step": "make-meatballs", "add": {"item": "fresh dill", "note": "amount not given"}},
+            {"step": "make-sauce", "add": {"item": "fresh mint", "note": "amount not given"}},
+            {"step": "make-sauce", "add": {"item": "fresh dill", "note": "amount not given"}},
+            {"step": "make-sauce", "replace": ["lemon juice and salt, with", "lemon juice, salt, mint and dill, with"]}
+          ]
+        },
+        {
+          "says": "One reader used 1 teaspoon of salt, and it seemed like enough. Another used less oil and less salt, and it was good.",
+          "tried": [9, 30],
+          "change": [{"step": "make-meatballs", "item": "kosher salt", "set": {"qty": "1 teaspoon"}}]
+        },
+        {
+          "says": "The raw garlic in the yogurt sauce is really strong, two readers say, and both would leave it out. One says a raw piece is way too strong when you catch it in your mouth. Another reader disagrees, and says the garlic sauce always gets rave reviews.",
+          "tried": [12, 17],
+          "against": [13],
+          "change": [
+            {"step": "make-sauce", "item": "garlic", "remove": true},
+            {"step": "make-sauce", "replace": ["the yogurt, garlic, lemon juice and salt", "the yogurt, lemon juice and salt"]},
+            {"recipe": {"buy": [{"qty": "1", "item": "lemon", "note": "juiced", "gives": ["lemon juice"]}]}}
+          ]
+        },
+        {
+          "says": "One reader used garlic confit in the sauce, and it was very mellow.",
+          "tried": [7],
+          "change": [{"step": "make-sauce", "item": "garlic", "set": {"note": "cooked as confit"}}]
+        },
+        {
+          "says": "One reader let the garlic sit in the lemon juice before adding it to the yogurt.",
+          "tried": [3],
+          "change": [{"step": "make-sauce", "replace": ["In a small bowl, combine the yogurt, garlic, lemon juice and salt, with black pepper to taste.", "In a small bowl, let the garlic sit in the lemon juice first. Then add the yogurt and salt, with black pepper to taste."]}]
+        },
+        {
+          "says": "The sauce is even better with some dill and sumac added, says one reader.",
+          "tried": [13],
+          "change": [
+            {"step": "make-sauce", "add": {"item": "fresh dill", "note": "amount not given"}},
+            {"step": "make-sauce", "add": {"item": "sumac", "note": "amount not given"}},
+            {"step": "make-sauce", "replace": ["lemon juice and salt, with", "lemon juice, salt, dill and sumac, with"]}
+          ]
+        },
+        {
+          "says": "One reader added oil and vinegar to the yogurt sauce, to make it more of a dressing, and served the meatballs on a salad.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader who cannot have dairy left the yogurt out of the meatballs and skipped the sauce, and the meatballs came out great. They spread hummus on the plate instead of the sauce, and it was delicious.",
+          "tried": [11],
+          "change": [
+            {"step": "make-sauce", "removeStep": true},
+            {"recipe": {"buy": []}},
+            {"step": "make-meatballs", "item": "plain whole-milk yogurt", "remove": true},
+            {"step": "serve", "item": "yogurt sauce", "remove": true},
+            {"step": "serve", "add": {"item": "hummus", "note": "amount not given"}},
+            {"step": "serve", "replace": ["Arrange on the yogurt sauce and serve", "Arrange on the hummus and serve"]},
+            {"step": "serve", "replace": ["Spread the yogurt sauce", "Spread the hummus"]}
+          ]
+        },
+        {
+          "says": "Two readers used tahini in place of the yogurt, and liked it. One of them bought a jar of tahini sauce and put 1/4 cup in the meatballs instead of 1/3 cup, and says tahini is a great flavor in meatballs. Two others suggest a tahini sauce, one of them with lemon juice.",
+          "tried": [22, 29],
+          "said": [19, 21],
+          "change": [
+            {"step": "make-meatballs", "item": "plain whole-milk yogurt", "set": {"item": "tahini sauce", "qty": "1/4 cup"}},
+            {"step": "make-sauce", "removeStep": true},
+            {"recipe": {"buy": []}},
+            {"step": "serve", "item": "yogurt sauce", "remove": true},
+            {"step": "serve", "add": {"qty": "1 cup", "item": "tahini sauce"}},
+            {"step": "serve", "replace": ["Arrange on the yogurt sauce and serve", "Arrange on the tahini sauce and serve"]},
+            {"step": "serve", "replace": ["Spread the yogurt sauce", "Spread the tahini sauce"]}
+          ]
+        },
+        {
+          "says": "For a sauce without dairy, one reader suggests coconut yogurt. They have made a very similar sauce with it, a tzatziki, with great success, but had not tried it here.",
+          "said": [16]
+        },
+        {
+          "says": "To save time, one reader skipped the yogurt sauce and put 1/3 cup of prepared tzatziki in the meatballs. They also used gluten-free panko, and baked them at 400°F for 25 minutes. Delicious, they say.",
+          "tried": [25],
+          "change": [
+            {"step": "make-sauce", "removeStep": true},
+            {"recipe": {"buy": []}},
+            {"step": "make-meatballs", "item": "plain whole-milk yogurt", "set": {"item": "tzatziki"}},
+            {"step": "serve", "item": "yogurt sauce", "remove": true},
+            {"step": "serve", "replace": ["Arrange on the yogurt sauce and serve", "Arrange and serve"]},
+            {"step": "serve", "replace": ["Spread the yogurt sauce in an even layer on a flat platter. Arrange the meatballs on top, and sprinkle", "Arrange the meatballs on a flat platter, and sprinkle"]}
+          ]
+        },
+        {
+          "says": "One reader used labneh for the yogurt and cauliflower rice in place of the panko, and calls both wonderful substitutes. The meatballs were so good that they had them two nights in a row.",
+          "tried": [24],
+          "change": [
+            {"step": "make-sauce", "item": "plain whole-milk yogurt", "set": {"item": "labneh"}},
+            {"step": "make-sauce", "replace": ["combine the yogurt", "combine the labneh"]},
+            {"step": "make-meatballs", "item": "plain whole-milk yogurt", "set": {"item": "labneh"}},
+            {"step": "make-meatballs", "item": "panko", "set": {"item": "cauliflower rice"}}
+          ]
+        },
+        {
+          "says": "One reader had no panko and used regular seasoned breadcrumbs, and the meatballs still came out delicious.",
+          "tried": [1],
+          "change": [{"step": "make-meatballs", "item": "panko", "set": {"item": "seasoned breadcrumbs"}}]
+        },
+        {
+          "says": "One reader used 1 tablespoon of dried parsley in place of the fresh, because it can be hard to use up the rest of a bunch.",
+          "tried": [2],
+          "change": [{"step": "make-meatballs", "item": "fresh parsley", "set": {"item": "dried parsley", "qty": "1 tablespoon", "note": null}}]
+        },
+        {
+          "says": "Two readers used cilantro in place of the parsley, and enjoyed the dish. Another used green garlic stalks, because they were in the fridge.",
+          "tried": [3, 15, 22],
+          "change": [
+            {"step": "make-meatballs", "item": "fresh parsley", "set": {"item": "cilantro"}},
+            {"step": "serve", "item": "fresh parsley", "set": {"item": "cilantro"}},
+            {"step": "serve", "replace": ["sprinkle with the parsley", "sprinkle with the cilantro"]}
+          ]
+        },
+        {
+          "says": "One reader used chopped pistachios in place of the pine nuts.",
+          "tried": [15],
+          "change": [
+            {"step": "serve", "item": "pine nuts", "set": {"item": "pistachios", "note": "chopped"}},
+            {"step": "serve", "replace": ["the pine nuts", "the pistachios"]}
+          ]
+        },
+        {
+          "says": "One reader sprinkled feta on top, and says it makes everything taste better.",
+          "tried": [30],
+          "change": [
+            {"step": "serve", "add": {"item": "feta", "note": "amount not given"}},
+            {"step": "serve", "replace": ["sprinkle with the parsley and the pine nuts, if using", "sprinkle with the feta, the parsley and the pine nuts, if using"]}
+          ]
+        },
+        {
+          "says": "One reader suggests serving the meatballs with lots of fresh mint.",
+          "said": [17],
+          "change": [{"step": "serve", "add": {"item": "fresh mint", "note": "lots, for serving"}}]
+        },
+        {
+          "says": "Vegetables can cook in the oven alongside baked meatballs. One reader tossed some zucchini onto the same baking sheet for an easy side, and another cooked onions and peppers at the same time.",
+          "tried": [15, 16]
+        },
+        {
+          "says": "One reader put the halved meatballs in whole wheat tortillas with the yogurt sauce, peppers and onions, cilantro and pistachios. Another stuffed them into a pita with the sauce, thinly sliced Persian cucumber and sweet little tomatoes, halved.",
+          "tried": [15, 28]
+        },
+        {
+          "says": "Readers served them with spiced rice and chickpea salad, with a chickpea “potato” salad, with olive bread and taktouka, and with a salad made from leftover tabbouleh and tzatziki, and a glass of pinot blanc. Another plans to serve them with hummus as part of a larger mezze platter.",
+          "tried": [12, 20, 23, 29],
+          "said": [21]
+        },
+        {
+          "says": "One reader doubled the recipe for 5 people, and had some left over.",
+          "tried": [23]
+        },
+        {
+          "says": "One reader says it makes a beautiful presentation on the platter, and their husband calls it good enough for company.",
+          "tried": [4]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [10]
+}

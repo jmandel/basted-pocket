@@ -1,0 +1,274 @@
+{
+  "id": "d1ffb0964f68896d",
+  "sourceHash": "a975de6853df",
+  "corrections": ["The introduction and the ingredient list point to a tip about the fava beans that was not saved. The original page has it."],
+  "misfits": [
+    {
+      "source": "3 to 4 large eggs … If poaching whole eggs, use 4 eggs … Add 3 eggs, then run a spoon through each egg",
+      "problem": "The amount depends on which of two ways the step is done, and a row cannot say that.",
+      "did": "Kept \"3 to 4 large\" on the row, and put each count beside its method in the instruction and the aside."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Baghali Ghatogh (Fava Bean Stew)",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 40,
+      "equipment": [{"item": "medium pot with a lid", "qty": "1", "grows": true}],
+      "before": [
+        {
+          "title": "Which beans",
+          "text": "Shelling and peeling fresh favas is a rite of passage, but it takes a lot of time, given the amount needed here. If you have the time, go for it. Frozen fava beans are a worthy substitute. If you can’t get those, use canned butter beans or frozen lima beans. The recipe points to a tip about this, which was not saved; the original page has it.",
+          "source": ["intro.3", "intro.4"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "cook-garlic",
+          "title": "Cook the garlic and turmeric",
+          "instruction": "Add the oil and garlic to a medium pot, then set it over medium-low heat. Cook the garlic, stirring often, until fragrant and cooked, 5 to 7 minutes. Take care not to burn it. Add the turmeric, stir, and cook until fragrant, about 30 seconds.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "olive oil"},
+            {"qty": "5 to 10 large cloves", "item": "garlic", "note": "finely grated, how many depends on your preference"},
+            {"qty": "1 teaspoon", "item": "ground turmeric"}
+          ],
+          "makes": "garlic oil",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "add-beans",
+          "title": "Add the beans and dill",
+          "instruction": "Add the beans, dill, salt and pepper to the pot. Stir gently so that the beans don’t break. Cook for about 3 minutes, just so the flavors meld and no longer taste raw.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "garlic oil"},
+            {"or": [
+              {"qty": "14 ounces", "item": "frozen fava beans", "note": "double-peeled, thawed"},
+              {"qty": "2 (15-ounce) cans", "item": "canned butter beans", "note": "rinsed"},
+              {"qty": "2 (15-ounce) cans", "item": "canned lima beans", "note": "rinsed"},
+              {"qty": "2 (15-ounce) cans", "item": "canned cannellini beans", "note": "rinsed"},
+              {"item": "fresh fava beans", "note": "shelled and peeled, amount not given"},
+              {"item": "frozen lima beans", "note": "amount not given"}
+            ]},
+            {"or": [
+              {"qty": "2 large bunches", "also": "about 8.5 ounces", "item": "fresh dill", "note": "stems trimmed, finely chopped"},
+              {"qty": "1/4 cup", "item": "dried dill"}
+            ]},
+            {"qty": "1 1/2 teaspoons", "item": "kosher salt", "note": "such as Diamond Crystal"},
+            {"qty": "1/4 teaspoon", "item": "black pepper"}
+          ],
+          "makes": "beans with dill",
+          "source": ["1.4", "1.5"]
+        },
+        {
+          "id": "simmer-stew",
+          "title": "Simmer the stew",
+          "instruction": "Increase the heat to medium-high and add enough water to cover the beans, about {2 cups}. Bring to a gentle boil. Partially cover the pot, with the lid barely ajar, and reduce the heat to medium-low. Simmer gently, stirring occasionally, until the beans are tender but still hold their shape (no mushy beans, please) and the flavors have come to life, about 12 minutes.",
+          "minutes": {"wait": 12},
+          "ingredients": [
+            {"from": "beans with dill"},
+            {"qty": "about 2 cups", "item": "water", "note": "enough to cover the beans"}
+          ],
+          "asides": [{"kind": "know", "text": "Cannellini beans absorb more liquid, so they may need more water."}],
+          "makes": "simmered stew",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "adjust-stew",
+          "title": "Adjust the seasoning and the liquid",
+          "instruction": "Taste the beans and the liquid for salt and pepper, and adjust as needed. The stew should be juicy enough to serve over rice. If it seems too liquidy, remove the lid and cook it a little longer to reduce it, keeping in mind that the eggs will also thicken it. If it is too thick, add a little more water.",
+          "ingredients": [
+            {"from": "simmered stew"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"},
+            {"item": "water", "note": "a little more, if the stew is too thick"}
+          ],
+          "makes": "seasoned stew",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "cook-eggs",
+          "title": "Cook the eggs in the stew and serve",
+          "instruction": "Increase the heat to medium. To poach the eggs whole, use {4}. Make an individual well in the stew for each egg before you add it, and add them one at a time. Cook, uncovered, until the whites are set and the yolks are done the way you like them, 3 to 5 minutes. Taste, add more water if the stew is too thick, adjust the seasoning, and serve.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "seasoned stew"},
+            {"qty": "3 to 4 large", "item": "eggs", "note": "how many depends on whether you poach them or stir them in"},
+            {"item": "water", "note": "more, if the stew is too thick"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "Stir the eggs in. Add {3} eggs, one at a time, then run a spoon through each one to break it apart. Cook, slightly covered, until the eggs set, about 3 to 5 minutes."}
+          ],
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5", "intro.6"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "A popular and beloved stew from northern Iran, made with the first produce of spring. Earthy, bright-green fava beans, fragrant dill and an assertive amount of garlic are combined with eggs for a comforting meal. There are just enough eggs to give the stew some heft; they shouldn’t overwhelm its vibrant flavors.",
+          "source": ["intro.1", "intro.2", "intro.5"]
+        },
+        {
+          "title": "Serving",
+          "text": "Baghali ghatogh is typically served over rice, with a side of smoked fish and pickled garlic, or with bread.",
+          "source": ["intro.7"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The dill was far too much for one reader, who used two bunches. It overwhelmed the other flavors and made the stew bitter, so they dredged out clumps of dill and added a can of cannellini beans. They will start with half the dill next time. Another also used less, after reading the comments. A third, not usually a huge dill fan, enjoyed its bitterness.",
+          "tried": [14, 16],
+          "against": [8],
+          "change": [
+            {"step": "add-beans", "item": "fresh dill", "remove": true},
+            {"step": "add-beans", "add": {"qty": "1 large bunch", "item": "fresh dill", "note": "stems trimmed, finely chopped"}}
+          ]
+        },
+        {
+          "says": "Two readers had no dill and used parsley, one of them flat-leaf. Both thought the stew was amazing.",
+          "tried": [6, 12],
+          "change": [
+            {"step": "add-beans", "item": "fresh dill", "remove": true},
+            {"step": "add-beans", "add": {"item": "flat-leaf parsley", "qty": "2 large bunches", "note": "stems trimmed, finely chopped"}},
+            {"step": "add-beans", "replace": ["Add the beans and dill", "Add the beans and parsley"]},
+            {"step": "add-beans", "replace": ["Add the beans, dill, salt", "Add the beans, parsley, salt"]}
+          ]
+        },
+        {
+          "says": "Two readers used parsley and cilantro along with the dill, one because they had not bought enough dill. That one found the stew quite good. The other says it tasted vegetal, but they loved it.",
+          "tried": [15, 25],
+          "change": [
+            {"step": "add-beans", "add": {"item": "parsley", "unclear": true, "note": "amount not given"}},
+            {"step": "add-beans", "add": {"item": "cilantro", "note": "amount not given"}},
+            {"step": "add-beans", "replace": ["Add the beans, dill, salt", "Add the beans, dill, parsley, cilantro, salt"]}
+          ]
+        },
+        {
+          "says": "Instead of only dill, one reader says, another traditional Iranian mix of greens is 2 parts chopped parsley to 1 part cilantro and 1/2 part dill, cooked until drab green, about 15 to 20 minutes.",
+          "said": [28]
+        },
+        {
+          "says": "One reader used dried dill, because the stores were out of fresh, and found the flavors bright. Another used a medium bunch of fresh dill and a generous teaspoon of dried.",
+          "tried": [11, 27]
+        },
+        {
+          "says": "The turmeric tasted sort of bitter to one reader, who would likely use less than a teaspoon next time. Another warns that it quickly makes things bitter. A third loved it, and a fourth used more.",
+          "tried": [7],
+          "said": [19],
+          "against": [9, 18]
+        },
+        {
+          "says": "The stew came out too salty for two readers. One had used only 1 teaspoon of salt. The other found it a tad salty with canned cannellini beans, which may be why, and will start with less salt and add more as needed. A third also used less than the recipe says, as they always do.",
+          "tried": [9, 23, 29],
+          "change": [
+            {"step": "add-beans", "item": "kosher salt", "set": {"qty": null, "note": "less than the recipe says to start, then more as needed"}}
+          ]
+        },
+        {
+          "says": "One reader at least doubled the black pepper, used more turmeric, and added a splash of lemon for brightness and some paprika for a slightly more complex flavor.",
+          "tried": [18],
+          "change": [
+            {"step": "cook-garlic", "item": "ground turmeric", "set": {"note": "or more"}},
+            {"step": "add-beans", "item": "black pepper", "set": {"qty": "1/2 teaspoon", "note": "or more"}},
+            {"step": "add-beans", "add": {"item": "paprika", "note": "some"}},
+            {"step": "add-beans", "replace": ["Add the beans, dill, salt and pepper", "Add the beans, dill, salt, pepper and paprika"]},
+            {"step": "cook-eggs", "add": {"item": "lemon juice", "note": "a splash"}},
+            {"step": "cook-eggs", "replace": ["adjust the seasoning, and serve", "adjust the seasoning, add the lemon juice, and serve"]}
+          ]
+        },
+        {
+          "says": "Several readers added lemon: a squeeze or a splash, lemon juice and really good olive oil on top, rind and juice, or the zest of a lemon while the stew simmered, for depth and brightness. Another added fresh lime just before serving.",
+          "tried": [4, 5, 8, 14, 18, 27],
+          "change": [
+            {"step": "cook-eggs", "add": {"item": "lemon juice", "note": "a squeeze"}},
+            {"step": "cook-eggs", "replace": ["adjust the seasoning, and serve", "adjust the seasoning, and serve with a squeeze of lemon"]}
+          ]
+        },
+        {
+          "says": "One reader sautéed a shallot with the garlic, and another also added shallots. A third will next time.",
+          "tried": [14, 27],
+          "said": [26],
+          "change": [
+            {"step": "cook-garlic", "add": {"qty": "1", "item": "shallot"}},
+            {"step": "cook-garlic", "replace": ["Add the oil and garlic to a medium pot", "Add the oil, garlic and shallot to a medium pot"]},
+            {"step": "cook-garlic", "replace": ["Cook the garlic, stirring often", "Cook the garlic and shallot, stirring often"]}
+          ]
+        },
+        {
+          "says": "Readers added more vegetables. One put onion in with the garlic, mushrooms after the turmeric, and spinach right before the eggs. One added a few cups of chopped baby spinach. Another added beet greens, spinach, basil and parsley.",
+          "tried": [4, 12, 27]
+        },
+        {
+          "says": "Two readers added a teaspoon of bouillon, one of them chicken and the other vegetable Better Than Bouillon.",
+          "tried": [14, 15],
+          "change": [
+            {"step": "simmer-stew", "add": {"or": [{"qty": "1 teaspoon", "item": "chicken bouillon"}, {"qty": "1 teaspoon", "item": "Better Than Bouillon", "note": "vegetable"}]}},
+            {"step": "simmer-stew", "replace": ["Bring to a gentle boil.", "Stir in the bouillon. Bring to a gentle boil."]}
+          ]
+        },
+        {
+          "says": "One reader mixed a little Better Than Bouillon “No Chicken Base” with the water in place of the salt, and added Aleppo pepper too.",
+          "tried": [27],
+          "change": [
+            {"step": "add-beans", "item": "kosher salt", "remove": true},
+            {"step": "add-beans", "add": {"item": "Aleppo pepper", "note": "amount not given"}},
+            {"step": "add-beans", "replace": ["Add the beans, dill, salt and pepper", "Add the beans, dill, pepper and Aleppo pepper"]},
+            {"step": "simmer-stew", "add": {"item": "Better Than Bouillon", "note": "a little, “No Chicken Base”"}},
+            {"step": "simmer-stew", "replace": ["Increase the heat to medium-high and add enough water", "Mix the bouillon with the water. Increase the heat to medium-high and add enough of the water"]}
+          ]
+        },
+        {
+          "says": "Two readers used fresh favas, and it is worth the time they take, one of them says. A third peeled 10 ounces of them, with the box-cutter trick, and still found that it took an inordinate amount of time. They added a can of cannellini beans.",
+          "tried": [5, 6, 14]
+        },
+        {
+          "says": "To get fresh favas out of their pods and skins, one reader scores the whole pod with a razor blade, deep enough to nick the beans inside. The beans come out of the pod very easily, and after parboiling they squirt out of their skins at the nick. Otherwise you nick each one with a thumbnail, which gets sore after a pound. Another did this with a box cutter, and calls it brilliant.",
+          "tried": [14, 17]
+        },
+        {
+          "says": "If you grow your own favas and pick them young, one reader says, there is no need to take the skins off. Just pop them out of the pod.",
+          "said": [21]
+        },
+        {"says": "Fava beans are called broad beans in other countries, one reader notes.", "said": [3]},
+        {"says": "One reader bought frozen favas at a Lebanese market.", "tried": [26]},
+        {
+          "says": "Readers made it with white beans, cannellini or butter beans, or one can of lima beans and one of cannellini, and most liked the result. The one who mixed limas and cannellini added an extra 1/4 cup of water.",
+          "tried": [8, 16, 23, 25, 27, 29]
+        },
+        {
+          "says": "One reader made it in a slow cooker with dried white beans, and the beans came out rich and creamy. They did not say how long it took.",
+          "tried": [11]
+        },
+        {
+          "says": "Dried favas are another matter. One reader says they would not work here, and compares it to using split peas in a dish that calls for fresh ones. Another says it would be tasty but not the same dish, and that dried ones would do for ful medames, with no need to peel them.",
+          "said": [22, 30]
+        },
+        {
+          "says": "If you do use dried favas, one reader pours boiling water over them in a covered container, lets them cool, and peels them by squeezing. They are then ready to cook. Another says that Middle Eastern groceries sell dried favas already peeled.",
+          "tried": [24],
+          "said": [28]
+        },
+        {
+          "says": "Readers who ran a spoon through the eggs liked it that way. One found that they thickened the stew to a luscious texture, and one chose it hoping the stew would keep a little better for reheating. Another especially loved the runny eggs mixed into the soup.",
+          "tried": [14, 15, 23, 26]
+        },
+        {
+          "says": "One reader would cook off a little less of the liquid next time.",
+          "said": [5]
+        },
+        {
+          "says": "One reader calls it really rich and still a bit fresh and green, from hardly any ingredients. Another finds it fresh and light, but hearty and warming at the same time, and says that the garlic in olive oil and the fresh dill bring the flavor.",
+          "tried": [2, 5]
+        },
+        {
+          "says": "Readers served it over rice or brown rice, with freekeh, and with rice and a little smoked fish. One will add a dollop of yogurt and really crusty bread next time, and another thinks a little Parmesan would be great.",
+          "tried": [4, 5, 8, 13, 23]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 10, 20]
+}

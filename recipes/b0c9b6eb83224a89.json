@@ -1,0 +1,124 @@
+{
+  "id": "b0c9b6eb83224a89",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "bonappetit.com, read on 2026-12-30",
+  "title": "Kande Pohe (Flattened Rice with Onions and Peanuts)",
+  "description": "A savory, spicy Maharashtrian breakfast or snack of flattened rice cooked with onions, peanuts and spices, from an article about poha.",
+  "corrections": ["The page is an article with the recipe written out in its paragraphs. The ingredient list was gathered from them."],
+  "recipes": [
+    {
+      "name": "Kande Pohe",
+      "totalMinutes": 21,
+      "equipment": [
+        {"item": "colander"},
+        {"item": "heavy-bottomed skillet with a lid"},
+        {"item": "slotted spoon"}
+      ],
+      "before": [
+        {
+          "title": "Buy thick poha",
+          "text": "Poha comes in thick and thin varieties, and this dish needs the thick one. Its grains turn fluffy and absorbent when they are soaked. Don’t be tempted to use thin poha, which turns into a soggy mush.",
+          "source": ["3.2", "3.3", "11.3"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soak-poha",
+          "title": "Rinse the poha and let it soften 5 minutes",
+          "instruction": "Pour the poha into a colander and run it under water, making sure all of it gets wet. Let the water drain away completely, then set the poha aside to hydrate for 5 minutes. Every grain should be soft, fluffy and distinct. This is the only tricky part of the recipe.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"qty": "1 1/2 cups", "item": "poha", "note": "thick"}],
+          "asides": [
+            {"kind": "know", "text": "If the grains are not soft and fluffy after 5 minutes, splash them generously with water and set them aside for another 10 minutes. This may happen if the poha is too old."}
+          ],
+          "makes": "soaked poha",
+          "source": ["11.1", "11.2", "12.1", "12.2", "12.3"]
+        },
+        {
+          "id": "pop-seeds",
+          "title": "Heat the oil and pop the seeds",
+          "instruction": "Heat the oil in a heavy-bottomed skillet. Drop in one mustard seed. If it starts popping and dancing as soon as it hits the oil, the oil is ready. If not, wait and test again with another mustard seed. Then add the mustard seeds and cumin seeds.",
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "neutral oil"},
+            {"or": [{"qty": "1/4 teaspoon", "item": "black mustard seeds"}, {"qty": "1/4 teaspoon", "item": "yellow mustard seeds"}]},
+            {"qty": "1/4 teaspoon", "item": "cumin seeds"}
+          ],
+          "makes": "spiced oil",
+          "source": ["13.1", "13.2", "13.3", "13.4", "13.5"]
+        },
+        {
+          "id": "fry-peanuts",
+          "title": "Fry the peanuts",
+          "instruction": "As soon as the seeds stop popping and dancing, add the turmeric and peanuts. Stir until the peanuts are dark brown, 2 to 3 minutes. Fish them out with a slotted spoon and put them in the colander with the soaked poha.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"from": "spiced oil"},
+            {"qty": "1/4 teaspoon", "item": "ground turmeric"},
+            {"qty": "1/4 cup", "item": "peanuts", "note": "raw"}
+          ],
+          "makes": ["fried peanuts", "turmeric oil"],
+          "source": ["13.6", "14.1"]
+        },
+        {
+          "id": "brown-onion",
+          "title": "Brown the onion",
+          "instruction": "Add the curry leaves, chile and onion to the pan. Sauté until the onion is light brown.",
+          "ingredients": [
+            {"from": "turmeric oil"},
+            {"qty": "5 to 6", "item": "curry leaves"},
+            {"qty": "1", "item": "Thai chile", "note": "red, sliced"},
+            {"or": [{"qty": "1/2 cup", "item": "red onion", "note": "finely chopped"}, {"qty": "1/2 cup", "item": "yellow onion", "note": "finely chopped"}]}
+          ],
+          "makes": "browned onion",
+          "source": ["14.2", "14.3"]
+        },
+        {
+          "id": "steam-poha",
+          "title": "Add the poha, cover and cook about 5 minutes",
+          "instruction": "Add the soaked poha and peanuts to the pan with the salt, sugar and lime juice, and stir well. Cover with a lid and cook until all of the grains look evenly yellow, about 5 minutes. Turn off the heat.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"from": "browned onion"},
+            {"from": "soaked poha"},
+            {"from": "fried peanuts"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"qty": "2 pinches", "item": "sugar"},
+            {"qty": "1 teaspoon", "item": "lime juice"}
+          ],
+          "makes": "cooked poha",
+          "source": ["15.1", "15.2", "15.3"]
+        },
+        {
+          "id": "serve",
+          "title": "Garnish and serve hot",
+          "instruction": "Serve the poha hot, with the cilantro and coconut on top. And don’t forget ginger masala chai to go with it.",
+          "ingredients": [
+            {"from": "cooked poha"},
+            {"qty": "1/4 cup", "item": "cilantro", "note": "freshly chopped"},
+            {"qty": "1/4 cup", "item": "fresh coconut", "note": "grated; or frozen grated coconut, thawed"},
+            {"item": "masala chai", "note": "ginger, for serving"}
+          ],
+          "source": ["7.5", "15.3", "15.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Make ahead",
+          "text": "Poha is a respectable light lunch too. Make it in the morning, then microwave it with a splash of water at lunchtime. It will be as good as fresh.",
+          "source": ["16.2", "16.3", "16.4"]
+        },
+        {"title": "Additions", "text": "You can always bulk it up with potatoes and peas, though the author prefers it as it is.", "source": ["16.5"]},
+        {
+          "title": "What poha is",
+          "text": "Poha is rice that has been parboiled, flattened and dried. It is white and flat, looks a little like cornflakes, and has no taste of its own. Kande pohe takes its name from kande, which means “onions” in Marathi, and poha. It is a quick dish of pantry ingredients, a favorite for guests who drop in without notice.",
+          "source": ["3.1", "3.2", "7.3", "7.4", "9.1"]
+        },
+        {
+          "title": "Other poha dishes",
+          "text": "Thin poha is dry-roasted or deep-fried for chivda, a dry snack. In Assam and Odisha, thick poha is served with yogurt or milk and sweetened with jaggery, sugar or banana. In West Bengal, chirer polao is a savory version loaded with vegetables. Indori poha, from the city of Indore, is sweet and spicy, and topped with diced onions, tomatoes, roasted peanuts, lime juice and cilantro, then sev spiced with pepper and clove, pomegranate seeds, and boondi, which are deep-fried chickpea flour balls the size of corn kernels.",
+          "source": ["4.1", "5.1", "5.2", "6.1", "6.2", "6.3"]
+        }
+      ]
+    }
+  ]
+}

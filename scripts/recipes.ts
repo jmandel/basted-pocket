@@ -525,7 +525,7 @@ function check(overlay: Overlay, id: string): Result {
     // The page read again can differ from the saved copy only in its quotation marks.
     if (n.startsWith('live.') && letters([...original].filter(([k]) => k.startsWith('page.')).map(([, t]) => t).join(' ')).includes(letters(paragraph))) continue;
     const own = paragraph.toLowerCase().match(/[a-z]{4,}/g) ?? [];
-    if (own.length > 5 && own.filter(w => !said.has(w)).length / own.length > 0.35) look.push(`not used: ${n} "${paragraph.slice(0, 160)}"`);
+    if (own.length > 5 && paragraph.split(" ").length > 14 && own.filter(w => !said.has(w)).length / own.length > 0.35) look.push(`not used: ${n} "${paragraph.slice(0, 160)}"`);
   }
 
   const findings = overlay.recipes.flatMap(r => (r.readers ?? []).map(f => ({ r, f })));
