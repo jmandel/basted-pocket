@@ -1,0 +1,205 @@
+{
+  "id": "2898d5e14399052c",
+  "sourceHash": "748f75234bea",
+  "corrections": [
+    "The page points to a \"tips\" section that was not in the saved copy. The tips on pork, substitutes, where to shop and pleating come from the page as read on 2026-12-30."
+  ],
+  "misfits": [
+    {
+      "source": "In a pinch, 1 tablespoon of mirin, sherry, or sake can be substituted for the Shaoxing wine. Similarly, in place of the light and dark soy sauce, you can substitute 2 tablespoons of whatever soy sauce you have on hand",
+      "problem": "These are fallbacks, but \"or\" makes every option equal.",
+      "did": "Used \"or\" with \"in a pinch\" or \"if needed\" in the note."
+    },
+    {
+      "source": "Steam the bao … Repeat with the remaining batch",
+      "problem": "Two overlapping batches: the second is shaped while the first rises, and then has to rise and steam in turn. A chain of steps can only show one of them.",
+      "did": "Gave the second batch its own step during the first rise, and said in a \"repeat\" to steam it afterwards."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Steamed Pork Buns (Xian Rou Bao)",
+      "yield": "12 buns",
+      "totalMinutes": 150,
+      "equipment": [
+        {"item": "bamboo steaming trays, or a stock pot with steaming inserts"},
+        {"item": "stand mixer", "note": "or knead by hand"},
+        {"item": "blender or food processor"},
+        {"item": "sieve"},
+        {"item": "wooden dowel or small tapered rolling pin"},
+        {"item": "parchment paper or steamer liners"},
+        {"item": "tablespoon scoop or measuring spoon"}
+      ],
+      "before": [
+        {
+          "title": "The pork",
+          "text": "Fatty ground pork gives these buns the best flavor and texture. Betty Liu recommends 6 parts lean to 4 parts fat, and finds that the ground pork at the Chinese grocery store is usually just about right. She also suggests asking your butcher to mince some pork belly and combining it with ground pork.",
+          "source": ["live.16"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "knead-dough",
+          "part": "Dough",
+          "title": "Knead the dough",
+          "instruction": "In a medium bowl or the bowl of a stand mixer, combine the flour, milk, sugar, oil, yeast, salt and baking powder. Knead to a soft, elastic dough, about 8 to 10 minutes in a stand mixer, or a bit longer by hand.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"qty": "3 cups", "also": "360 g", "item": "all-purpose flour", "note": "unbleached"},
+            {"qty": "1 cup", "also": "227 g", "item": "milk", "note": "warm"},
+            {"qty": "6 tablespoons", "also": "74 g", "item": "granulated sugar"},
+            {"qty": "1 tablespoon", "item": "vegetable oil"},
+            {"qty": "1 heaping teaspoon", "item": "instant yeast"},
+            {"qty": "1/2 teaspoon", "item": "table salt"},
+            {"qty": "1/2 teaspoon", "item": "baking powder"}
+          ],
+          "makes": "kneaded dough",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "rise-dough",
+          "part": "Dough",
+          "title": "Let the dough rise 1 to 1 1/2 hours",
+          "instruction": "Lightly grease a bowl with vegetable oil and put the dough in it. Cover and let it rise until nearly doubled in bulk, 1 to 1 1/2 hours.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "kneaded dough"}, {"item": "vegetable oil", "note": "for coating the bowl"}],
+          "makes": "risen dough",
+          "source": ["2.1"]
+        },
+        {
+          "id": "make-ginger-water",
+          "during": "rise-dough",
+          "part": "Filling",
+          "title": "Make the ginger-scallion water",
+          "instruction": "In a blender or food processor, blend the water, scallion and ginger until smooth. Strain through a sieve, keeping the flavored water. Compost or discard the solids.",
+          "ingredients": [
+            {"qty": "1 cup", "also": "227 g", "item": "water"},
+            {"qty": "1", "item": "scallion", "note": "washed and trimmed"},
+            {"qty": "1 (1/4- to 1/2-inch) piece", "item": "fresh ginger", "note": "peeled"}
+          ],
+          "makes": "ginger-scallion water",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "mix-filling",
+          "during": "rise-dough",
+          "part": "Filling",
+          "title": "Mix the filling",
+          "instruction": "In a medium bowl, combine the pork, soy sauces, Shaoxing wine, sugar, white pepper, sesame oil and salt. Mix with a spatula, always in one direction. This is said to align the fibers of the meat, work in air and make a fluffier filling.",
+          "ingredients": [
+            {"qty": "3/4 pound", "also": "350 g", "item": "ground pork", "note": "fatty"},
+            {"or": [
+              [{"qty": "1 tablespoon", "item": "light soy sauce"}, {"qty": "1 tablespoon", "item": "dark soy sauce"}],
+              {"qty": "2 tablespoons", "item": "soy sauce", "note": "whatever kind you have on hand, if needed"}
+            ]},
+            {"or": [
+              {"qty": "1 tablespoon", "item": "Shaoxing wine"},
+              {"qty": "1 tablespoon", "item": "mirin", "note": "in a pinch"},
+              {"qty": "1 tablespoon", "item": "sherry", "note": "in a pinch"},
+              {"qty": "1 tablespoon", "item": "sake", "note": "in a pinch"}
+            ]},
+            {"qty": "1 tablespoon", "item": "granulated sugar"},
+            {"qty": "1/4 teaspoon", "item": "white pepper", "note": "ground"},
+            {"qty": "1 teaspoon", "item": "toasted sesame oil"},
+            {"qty": "1/2 teaspoon", "item": "table salt"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "If you can’t get fatty ground pork, you can add {1 teaspoon} of pork lard or butter to the filling."}
+          ],
+          "makes": "mixed pork",
+          "source": ["4.1", "4.2", "live.16", "live.17"]
+        },
+        {
+          "id": "add-ginger-water",
+          "during": "rise-dough",
+          "part": "Filling",
+          "title": "Stir in the ginger-scallion water",
+          "instruction": "Stirring in the same direction, add the ginger-scallion water {=1 tablespoon} at a time. Make sure each tablespoon is worked into the filling before you add another. Stop when the filling is sticky, airy and almost like a paste. It should not be gritty, as the ground pork was to begin with. Set aside.",
+          "ingredients": [{"from": "mixed pork"}, {"from": "ginger-scallion water", "qty": "1/3 to 2/3 cup", "also": "76 to 151 g"}],
+          "asides": [
+            {"kind": "know", "text": "The ginger-scallion water makes sure the bao are both juicy and full of flavor."}
+          ],
+          "makes": "pork filling",
+          "source": ["5.1", "5.2", "5.3", "5.4", "intro.3"]
+        },
+        {
+          "id": "divide-dough",
+          "part": "Shaping and steaming",
+          "title": "Divide the dough in half",
+          "instruction": "Cut 3-inch squares of parchment, or use steamer liners. Gently deflate the dough and divide it in half, about {350 g} each. It helps to prepare the bao in two batches, so keep one half covered while you work with the other.",
+          "ingredients": [{"from": "risen dough"}],
+          "makes": "dough halves",
+          "source": ["6.1", "6.2", "7.1"]
+        },
+        {
+          "id": "roll-dough",
+          "part": "Shaping and steaming",
+          "title": "Roll out a round of dough",
+          "instruction": "Roll one half of the dough into a log and divide it into {6} portions, about {=58 g} each. Place one piece cut side down on a lightly floured surface and flatten it into a disk with your palm. Roll the disk into a 4- to 5-inch round, making sure the edges are thinner than the middle, which makes it easier to pleat. To get thin edges, hold the dough in your non-dominant hand and rotate it gradually while your dominant hand rolls out the edges with the pin.",
+          "ingredients": [{"from": "dough halves", "qty": "half"}, {"item": "all-purpose flour", "note": "for the surface"}],
+          "asides": [
+            {"kind": "know", "text": "A wooden dowel or a small tapered rolling pin is the best tool here."}
+          ],
+          "makes": "dough rounds",
+          "source": ["7.2", "7.3", "7.4", "7.5", "7.6"]
+        },
+        {
+          "id": "fill-and-pleat",
+          "part": "Shaping and steaming",
+          "title": "Fill and pleat the bao",
+          "instruction": "Using a tablespoon scoop or measuring spoon, place {=1 heaping tablespoon} of filling, about {=41 g}, in the center of the round. Pleat it into a bao, leaving a small steam hole open at the top. Place the bao on a square of parchment and set it in the steamer basket or on a baking sheet to rise. Leave a few inches of space between the buns.",
+          "ingredients": [{"from": "dough rounds"}, {"from": "pork filling", "qty": "half"}],
+          "asides": [
+            {"kind": "know", "text": "If you are new to shaping bao, this is how Betty Liu pleats them. With your right thumb inside and right index finger outside, firmly pinch an edge. With the tip of your left index finger, push a fold of dough onto the nail bed of your right index finger, which guides you to a consistent width. Slide your right index finger out, then firmly pinch the pleat between your left index finger and right thumb. Put your right index finger back where it was and go on pushing and pinching until the whole bao is pleated, using the palm of your left hand to rotate it as you go. When you get back to your first pleat, there will be a neat hole in the center. Make a second round of small pleats, then pinch the bao sealed, with a tiny steam hole open at the top."},
+            {"kind": "know", "text": "If the filling is spilling out as you pleat, push it down with your left thumb and gently pull the dough upward with your right fingers, so that the dough comes over the filling."},
+            {"kind": "repeat", "text": "Roll out, fill and pleat the other pieces from this half of the dough the same way, starting from “Place one piece cut side down” in “Roll out a round of dough”. That completes the first batch of {6}."}
+          ],
+          "makes": "first batch of bao",
+          "source": ["8.1", "8.2", "8.3", "8.4", "8.5", "9.1", "live.19"]
+        },
+        {
+          "id": "rise-bao",
+          "part": "Shaping and steaming",
+          "title": "Let the bao rise 15 to 20 minutes",
+          "instruction": "Cover the bao and let them rise in a warm place for another 15 to 20 minutes.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "first batch of bao"}],
+          "makes": "risen bao",
+          "source": ["10.1"]
+        },
+        {
+          "id": "shape-second-batch",
+          "during": "rise-bao",
+          "part": "Shaping and steaming",
+          "title": "Set up the steamer and start the second batch",
+          "instruction": "Set up your steamer. You can use several bamboo steaming trays, or a stock pot with steaming inserts. Then begin shaping the second batch of bao with the other half of the dough and the rest of the filling, starting from “Roll out a round of dough”.",
+          "ingredients": [{"from": "dough halves", "qty": "the rest"}, {"from": "pork filling", "qty": "the rest"}],
+          "asides": [
+            {"kind": "know", "text": "The page does not say how long the second batch should rise. The first batch rises for 15 to 20 minutes."}
+          ],
+          "makes": "second batch of bao",
+          "source": ["10.1", "11.1", "11.2", "11.3"]
+        },
+        {
+          "id": "steam-bao",
+          "part": "Shaping and steaming",
+          "title": "Steam the bao 15 minutes",
+          "instruction": "Steam the bao over medium steam for 15 minutes, until they are firm and bounce back when poked. Serve immediately.",
+          "minutes": {"wait": 15, "per": "batch"},
+          "ingredients": [{"from": "risen bao"}, {"from": "second batch of bao"}],
+          "asides": [
+            {"kind": "repeat", "text": "Steam the second batch the same way, until all the bao are steamed and cooked through."}
+          ],
+          "source": ["12.1", "12.2", "13.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "Let any leftovers cool fully, then store them, covered, in the refrigerator for several days, or in the freezer for longer.", "source": ["13.2"]},
+        {"title": "Reheating", "text": "Steam the bao again, for 2 to 3 minutes from the refrigerator or 6 to 8 minutes from the freezer.", "source": ["13.3", "13.4"]},
+        {"title": "Where to shop", "text": "Look for toasted sesame oil and Shaoxing wine at Chinese markets, specialty food stores, co-ops and online.", "source": ["live.18"]},
+        {"title": "When to serve them", "text": "These bao are commonly found in Shanghai’s breakfast markets. They can also be a savory snack or go with any meal.", "source": ["intro.1", "intro.2"]},
+        {"title": "Other buns", "text": "You can use the same base dough to make other buns, from sweet to savory. King Arthur’s site has the recipes.", "source": ["live.20"]}
+      ]
+    }
+  ]
+}

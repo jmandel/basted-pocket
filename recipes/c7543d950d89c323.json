@@ -1,0 +1,59 @@
+{
+  "id": "c7543d950d89c323",
+  "sourceHash": "d22d60b6dba1",
+  "recipes": [
+    {
+      "name": "Burnt Broccoli Pesto",
+      "yield": "Makes 1 3/4 cups",
+      "totalMinutes": 30,
+      "equipment": [
+        {"item": "cast-iron skillet"},
+        {"item": "grill press or another heavy skillet", "note": "to weigh down the broccoli"},
+        {"item": "lid or sheet pan to cover the skillet"},
+        {"item": "mortar and pestle, blender or food processor"}
+      ],
+      "steps": [
+        {
+          "id": "char-broccoli",
+          "title": "Char the broccoli",
+          "instruction": "Drizzle the oil into a cast-iron skillet over medium heat. When it is shimmering, add the broccoli florets and weigh them down with a grill press or another heavy skillet. Char the broccoli, without moving it, until burnt and charred in spots, 4 to 6 minutes.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "8 ounces", "also": "about 1 medium head", "item": "broccoli", "note": "florets"}
+          ],
+          "makes": "charred broccoli",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "steam-broccoli",
+          "title": "Steam the broccoli",
+          "instruction": "Toss the broccoli with a wooden spoon, then pour in the water. Cover the pan with a lid or sheet pan and steam until most of the water has evaporated and the broccoli is bright green and fork-tender, 7 to 10 minutes.",
+          "minutes": {"wait": 7},
+          "ingredients": [{"from": "charred broccoli"}, {"qty": "1/2 cup", "item": "water"}],
+          "makes": "steamed charred broccoli",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "blend-pesto",
+          "title": "Blend the pesto",
+          "instruction": "Using a mortar and pestle, blender or food processor, process the nuts, garlic, pepper and salt until smooth. Add the Parmesan, basil and oil and blend until smooth. Add the broccoli and process until roughly blended, leaving some chunkier bits for texture.",
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "nuts", "note": "raw; small, such as pine nuts, or chopped, such as walnuts"},
+            {"qty": "3 medium cloves", "item": "garlic", "note": "peeled"},
+            {"qty": "1/2 teaspoon", "item": "black pepper", "note": "freshly ground"},
+            {"qty": "1 pinch", "item": "kosher salt"},
+            {"qty": "1 cup", "also": "100 g", "item": "Parmesan", "note": "finely grated"},
+            {"qty": "1 handful", "item": "basil", "note": "leaves, or another tender herb, like parsley or dill"},
+            {"qty": "1/3 cup", "item": "extra-virgin olive oil"},
+            {"from": "steamed charred broccoli"}
+          ],
+          "source": ["3.1", "3.2", "3.3"]
+        }
+      ],
+      "notes": [
+        {"title": "What to do with it", "text": "Beyond pasta, spread this pesto on sandwiches, pair it with hard-boiled or scrambled eggs, use it as a base for pizzas or flatbreads, or dollop it over rice.", "source": ["intro.1"]}
+      ]
+    }
+  ]
+}

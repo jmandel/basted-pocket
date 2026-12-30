@@ -1,0 +1,235 @@
+{
+  "id": "6c797c3302451976",
+  "sourceHash": "2deaedab6df3",
+  "description": "Savory Korean pancakes of ground mung beans and rice, with kimchi, pork, vegetables and egg, served with a soy dipping sauce.",
+  "incomplete": "The saved copy has no amounts for the mung beans, sweet rice, kimchi, pork, soy sauce or vinegar. It says only that the soaked beans and rice come to about 2¾ cups.",
+  "corrections": [
+    "The saved copy lost the ingredient lines for the mung beans, sweet rice, kimchi, pork, soy sauce and vinegar, which are named only in its directions. The original page has them.",
+    "The saved copy does not say how to prepare the kimchi and pork before they go into the batter.",
+    "The page’s introduction is cut off in the saved copy."
+  ],
+  "misfits": [
+    {
+      "source": "Reader note 31: Mix 2 tablespoons soy sauce and 1 tablespoon vinegar.",
+      "problem": "The author gives an amount that the recipe lost, but in a comment. The recipe cannot cite a comment, so the amount stays out of the list until someone ticks the finding.",
+      "did": "Gave it as a finding with a change."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Mung Bean Pancakes (Bindaetteok)",
+      "yield": "6 pancakes",
+      "totalMinutes": 44,
+      "equipment": [
+        {"item": "food processor"},
+        {"item": "skillet"}
+      ],
+      "before": [
+        {"title": "Start the night before", "text": "The mung beans and sweet rice need to soak overnight, for 8 hours.", "source": ["1.2"]}
+      ],
+      "steps": [
+        {
+          "id": "soak-beans",
+          "part": "Pancakes",
+          "title": "Soak the mung beans and rice overnight",
+          "instruction": "Combine the mung beans and sweet rice in a large bowl, then rinse and drain them in cold water a couple of times. Cover with water and soak overnight (8 hours). Drain. You should have about {2 3/4 cups} of beans and rice.",
+          "minutes": {"wait": 480},
+          "ingredients": [
+            {"item": "mung beans", "note": "skinned; amount not saved"},
+            {"item": "sweet rice", "note": "amount not saved"},
+            {"item": "water", "note": "for rinsing and soaking"}
+          ],
+          "makes": "soaked beans and rice",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "make-dipping-sauce",
+          "part": "Dipping sauce",
+          "title": "Make the dipping sauce",
+          "instruction": "Combine the soy sauce and vinegar in a small bowl. Set aside.",
+          "ingredients": [
+            {"item": "soy sauce", "note": "amount not saved"},
+            {"item": "vinegar", "note": "amount not saved"}
+          ],
+          "makes": "dipping sauce",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "grind-beans",
+          "part": "Pancakes",
+          "title": "Grind the beans and rice",
+          "instruction": "Put the soaked beans and rice and the water in a food processor and grind until creamy, 1 to 2 minutes. Transfer to a large bowl.",
+          "minutes": {"active": 1},
+          "ingredients": [{"from": "soaked beans and rice"}, {"qty": "3/4 cup", "item": "water"}],
+          "makes": "ground beans and rice",
+          "source": ["2.3", "2.4"]
+        },
+        {
+          "id": "mix-batter",
+          "part": "Pancakes",
+          "title": "Mix the batter",
+          "instruction": "Add the kimchi, green onions, garlic, fernbrake (gosari), mung bean sprouts, pork, egg, salt, pepper and sesame oil to the ground beans and rice. Mix well.",
+          "ingredients": [
+            {"from": "ground beans and rice"},
+            {"item": "kimchi", "note": "amount not saved"},
+            {"qty": "4", "item": "green onions", "note": "chopped"},
+            {"qty": "2 cloves", "item": "garlic", "note": "minced"},
+            {"qty": "4 ounces", "also": "about 1 cup", "item": "fernbrake", "note": "gosari, fresh, or soaked and drained"},
+            {"qty": "6 ounces", "also": "about 2 1/2 cups", "item": "mung bean sprouts", "note": "washed and drained"},
+            {"item": "pork", "unclear": true, "note": "amount not saved"},
+            {"qty": "1 large", "item": "egg"},
+            {"qty": "2 teaspoons", "item": "kosher salt"},
+            {"qty": "1/4 teaspoon", "item": "black pepper", "note": "ground"},
+            {"qty": "2 teaspoons", "item": "toasted sesame oil"}
+          ],
+          "makes": "batter",
+          "source": ["2.5", "2.6"]
+        },
+        {
+          "id": "fry-pancakes",
+          "part": "Pancakes",
+          "title": "Fry the pancakes",
+          "instruction": "Heat a skillet over medium-high heat. Add the oil and swirl it around to coat the bottom of the pan. Add {=about 1 cup} of batter and spread it with the back of a spoon to make a nice 6-inch round pancake. Cook until the bottom turns light golden brown and crunchy, 2 to 3 minutes. Turn it over and cook until the second side turns light golden brown, another 2 minutes. Turn it over once more and cook the first side for another 2 minutes. Add more oil to the pan if needed. Transfer the pancake to a large plate, and garnish it with silgochu if you are using it.",
+          "minutes": {"active": 6, "per": "pancake"},
+          "ingredients": [
+            {"from": "batter"},
+            {"qty": "1 to 2 tablespoons", "fixed": true, "item": "vegetable oil", "note": "to start, plus more if needed"},
+            {"item": "silgochu", "note": "shredded dried hot pepper, for garnish", "optional": true}
+          ],
+          "asides": [{"kind": "repeat", "text": "Do the same with the rest of the batter, to make {6} pancakes."}],
+          "makes": "pancakes",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "4.1", "4.2", "4.3", "4.4", "4.5", "4.6"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve immediately",
+          "instruction": "Serve the pancakes immediately, with the dipping sauce on the side.",
+          "ingredients": [{"from": "pancakes"}, {"from": "dipping sauce"}],
+          "source": ["5.1"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "For the dipping sauce, Maangchi told a reader who asked to mix 2 tablespoons of soy sauce with 1 tablespoon of vinegar, and to sprinkle in sesame seeds if you want.",
+          "said": [31, 30],
+          "change": [
+            {"step": "make-dipping-sauce", "item": "soy sauce", "set": {"qty": "2 tablespoons", "note": null}},
+            {"step": "make-dipping-sauce", "item": "vinegar", "set": {"qty": "1 tablespoon", "note": null}},
+            {"step": "make-dipping-sauce", "add": {"item": "sesame seeds", "note": "to sprinkle in, if you want", "optional": true}},
+            {"step": "make-dipping-sauce", "replace": ["in a small bowl. Set aside.", "in a small bowl. Sprinkle with sesame seeds if you want. Set aside."]}
+          ]
+        },
+        {
+          "says": "One reader, asking whether mung bean flour and glutinous rice flour could stand in for the beans and rice, gave the ratio as 1/4 cup of rice flour to 1 cup of mung bean flour, and asked if it stays the same. Nobody answered.",
+          "said": [13]
+        },
+        {
+          "says": "One reader could not find skinned mung beans nearby and ordered them online, from Amazon.",
+          "tried": [15]
+        },
+        {
+          "says": "One reader had no sweet rice and used Italian arborio rice, the kind for risotto. After soaking all night, it ground to a paste with the mung beans with no problems, and the pancakes came out perfectly.",
+          "tried": [18],
+          "change": [
+            {"step": "soak-beans", "item": "sweet rice", "set": {"item": "arborio rice"}},
+            {"step": "soak-beans", "replace": ["Combine the mung beans and sweet rice", "Combine the mung beans and arborio rice"]}
+          ]
+        },
+        {
+          "says": "One reader had no kimchi, sweet rice or fernbrake, and put in lots of water dropwort. It tasted nice, but the pancake broke apart in the pan, and they had to coat it with a thin layer of flour to hold it together. Maangchi says to follow the recipe closely: the sweet rice makes the batter stick together, and kimchi gives a flavor you can’t skip.",
+          "tried": [40],
+          "said": [41]
+        },
+        {
+          "says": "One reader without fernbrake used mushrooms, and the taste was great. Maangchi suggests mushrooms too, for a good texture, and told a reader who asked that sliced shiitake sound good. Another planned on mushrooms after no Korean grocery store had fernbrake.",
+          "tried": [43],
+          "said": [48, 17, 16, 25],
+          "change": [
+            {"step": "mix-batter", "item": "fernbrake", "set": {"qty": null, "also": null, "item": "fresh mushrooms", "note": "amount not given"}},
+            {"step": "mix-batter", "replace": ["fernbrake (gosari)", "mushrooms"]}
+          ]
+        },
+        {
+          "says": "One reader left out the fernbrake because its smell in the pressure cooker was too strong for them, and the pancakes were absolutely delicious. Maangchi agrees about the smell, but never skips it, because it adds a unique texture. It is an acquired taste, she says.",
+          "tried": [49],
+          "said": [50],
+          "change": [
+            {"step": "mix-batter", "item": "fernbrake", "remove": true},
+            {"step": "mix-batter", "replace": ["garlic, fernbrake (gosari), mung bean sprouts", "garlic, mung bean sprouts"]}
+          ]
+        },
+        {
+          "says": "Fernbrake can be hard to find. One reader could not find it anywhere, and another got the Asian grocery near home to agree to a request to order it. A reader in Singapore took it for a seaweed, but it comes from the mountains, Maangchi says.",
+          "tried": [10],
+          "said": [36, 47, 48]
+        },
+        {
+          "says": "To make dried fernbrake tender quickly, Maangchi boils it with lots of water in a pressure cooker for 30 minutes. A reader who did that found it soft and tender.",
+          "tried": [29],
+          "said": [28]
+        },
+        {
+          "says": "You can use kimchi that has become too sour to eat, Maangchi told a reader who asked. If it is too sour, rinse it in cold water first. Another reader, whose kimchi was only a day old, asked how to give it a deeper flavor, but nobody answered.",
+          "said": [33, 32, 11]
+        },
+        {
+          "says": "Two readers left out the meat, and the pancakes were delicious. Another, who does not eat meat, was thinking of mushrooms for flavor and firm tofu for protein.",
+          "tried": [5, 9],
+          "said": [14],
+          "change": [
+            {"step": "mix-batter", "item": "pork", "remove": true},
+            {"step": "mix-batter", "replace": ["mung bean sprouts, pork, egg", "mung bean sprouts, egg"]}
+          ]
+        },
+        {
+          "says": "One reader finds pork tough and rubbery where they live, and asked about minced chicken. Maangchi says it sounds good.",
+          "said": [17, 16],
+          "change": [
+            {"step": "mix-batter", "item": "pork", "set": {"item": "ground chicken", "unclear": null, "note": "amount not given"}},
+            {"step": "mix-batter", "replace": ["mung bean sprouts, pork, egg", "mung bean sprouts, chicken, egg"]}
+          ]
+        },
+        {
+          "says": "Asked about an egg allergy, one reader who almost always skips eggs says you can leave the egg out here, because the mung bean and rice batter holds together without it. They also suggest Just Egg, a vegan liquid egg. They do not say they have made this recipe without it.",
+          "said": [8, 7],
+          "change": [
+            {"step": "mix-batter", "item": "egg", "remove": true},
+            {"step": "mix-batter", "replace": ["pork, egg, salt", "pork, salt"]}
+          ]
+        },
+        {
+          "says": "Before food processors, this was done with a mortar and pestle, one reader answered another.",
+          "said": [35, 34]
+        },
+        {
+          "says": "Some of one reader’s pancakes were a little raw in the middle. Next time they plan to make smaller ones and cook them one at a time.",
+          "tried": [10]
+        },
+        {
+          "says": "One reader could have fried them longer, to make them crispier and more golden, but the taste was great.",
+          "tried": [26]
+        },
+        {
+          "says": "There is a little learning curve, one reader says, but once you get the stove temperature right you can make them quickly.",
+          "tried": [18]
+        },
+        {
+          "says": "Frying one at a time takes a while, especially for a double recipe. One reader who doubled it suggests three skillets at once. Maangchi uses two burners at the same time. Another looked for a long time for a reliable nonstick pan, flat and big enough for several pancakes, but found an electric teriyaki grill much easier.",
+          "tried": [22, 24],
+          "said": [23]
+        },
+        {"says": "One reader got seven big pancakes, without any meat.", "tried": [9]},
+        {
+          "says": "One reader put the leftovers in the freezer, and another plans to make extra to freeze. One asked about freezing the mixed batter for a week, but nobody answered.",
+          "tried": [49],
+          "said": [20, 4]
+        }
+      ],
+      "notes": [
+        {"title": "Big batches", "text": "Maangchi makes these pancakes in big batches. The saved copy cuts off before it says what she does with them.", "source": ["intro.3"]}
+      ]
+    }
+  ],
+  "readersSkipped": [1, 2, 3, 6, 12, 19, 21, 27, 37, 38, 39, 42, 44, 45, 46, 51, 52]
+}

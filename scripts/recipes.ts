@@ -98,6 +98,7 @@ const digits = (s: string) => s
   .replace(/\bthree[- ]quarters of an? /gi, '3/4 ')
   .replace(/\b(?:the|an) (?:remaining|extra|additional|other) (?=(?:teaspoon|tablespoon|cup)\b)/gi, '1 ')
   .replace(/⁄/g, '/')
+  .replace(/[’'′]{2}/g, '”')
   .replace(/\b(?:an|1|one) hour and a half\b/gi, '1 1/2 hours')
   .replace(/\b(one|two|three|four|five|six|\d+)[ -]and[ -](a[ -]|one[ -])?(half|quarter|third|three[ -]quarters?|two[ -]thirds?)s?(?=[ -])/gi, (m, n, _, f) => `${n} ${({ half: '1/2', quarter: '1/4', third: '1/3', 'three quarter': '3/4', 'two third': '2/3' } as Record<string, string>)[f.toLowerCase().replace('-', ' ').replace(/s$/, '')] ?? m}`)
   .replace(/(\d) ?°(?= ?(?:to|or|-|–) ?\d+ ?° ?([CF]))/g, '$1°$2')
@@ -110,6 +111,8 @@ const digits = (s: string) => s
   .replace(/\b(?:an? )?(half|third|quarter|eighth)(?:[- ]|(?: of)? an? )(?=(?:teaspoon|tablespoon|cup|pound)s?\b)/gi, (_, f) => ({ half: '1/2 ', third: '1/3 ', quarter: '1/4 ', eighth: '1/8 ' })[f.toLowerCase() as 'half'])
   .replace(/\b(?:an?|another|1 more) (?=(?:hour|minute|tablespoon|teaspoon|cup)\b)/gi, '1 ')
   .replace(/(\d) more (?=[a-z])/gi, '$1 ');
+/** Whether a line has a food's name as a word of its own: "pea" is in "peas" but not in "peanut". Names come without their final s. */
+const says = (line: string, name: string) => new RegExp(`(?<![a-z])${name.replace(/[^a-z0-9 ]/g, '.')}(?:e?s)?(?![a-z])`).test(line);
 const letters = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 const key = (s: string) => readNumber(s.trim().replace(/\s+/g, ' ')).toFixed(2);
 const numbers = (s: string) => new Set((digits(s).match(AMOUNT) ?? []).map(key));
@@ -129,7 +132,7 @@ function measured(s: string): Array<{ n: string; text: string }> {
   const line = digits(s);
   return [...line.matchAll(AMOUNT)].flatMap(m => {
     const after = line.slice(m.index! + m[0].length);
-    const unit = after.match(UNIT) ?? after.replace(/^[\s-]*(?:to|or|-|–)\s*[\d/.½¼¾⅓⅔]+(?:\s\d\/\d)?/, '').match(UNIT);
+    const unit = after.match(UNIT) ?? after.replace(/^[\s-]*(?:to|or|by|x|×|-|–)[\s-]*[\d/.½¼¾⅓⅔]+(?:\s\d\/\d)?/, '').match(UNIT);
     return unit ? [{ n: `${key(m[0])} ${unitName(unit[1]!)}`, text: `${m[0]} ${unit[1]}` }] : [];
   });
 }
@@ -169,7 +172,7 @@ function leadingAmount(line: string): string | undefined {
 
 const FIELDS = {
   file: ['id', 'sourceHash', 'basis', 'title', 'description', 'totalMinutes', 'yield', 'corrections', 'incomplete', 'misfits', 'readersSkipped', 'recipes'],
-  recipe: ['name', 'yield', 'totalMinutes', 'steps', 'buy', 'equipment', 'before', 'notes', 'readers'], whole: ['qty', 'item', 'note', 'gives'],
+  recipe: ['name', 'yield', 'totalMinutes', 'steps', 'buy', 'equipment', 'before', 'notes', 'readers'], whole: ['qty', 'item', 'note', 'gives', 'part'],
   tool: ['item', 'qty', 'grows', 'note'],
   finding: ['says', 'tried', 'said', 'against', 'change'], change: ['step', 'recipe', 'minutes', 'addStep', 'removeStep', 'makes', 'replace', 'item', 'set', 'remove', 'add'],
   step: ['id', 'part', 'title', 'optional', 'instruction', 'during', 'minutes', 'ingredients', 'asides', 'makes', 'source'],
@@ -308,7 +311,7 @@ function check(overlay: Overlay, id: string): Result {
     : scraped.length < overlay.recipes.length && new Set(matched).size === scraped.length ? scraped.map((r, n) => ({ source: [r], written: [matched[n]!] }))
     : [{ source: scraped, written: overlay.recipes }];
   for (const { source, written } of pairs) {
-    const rows = written.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => ({ b, choice: isChoice(i) ? { also: i.also, note: i.note, optional: i.optional } : undefined }))));
+    const rows = written.flatMap(r => r.steps.flatMap(s => (s.ingredients ?? []).map(i => ({ i, part: s.part })))).flatMap(({ i, part }) => (isMade(i) ? [] : eachBought(i).map(b => ({ b, part, choice: isChoice(i) ? { also: i.also, note: i.note, optional: i.optional } : undefined }))));
     const totals = written.flatMap(shoppingList).flatMap(eachBought);
     const linesOf = new Map<string, string[]>();
     // Each source line has to turn up as its own food with its own amounts. A second amount in
@@ -324,7 +327,10 @@ function check(overlay: Overlay, id: string): Result {
       if (/^(?:special )?equipment\b/i.test(item)) continue;
       const line = item.toLowerCase().replace(/[’‘]/g, "'");
       // A row's own names count before those of the broader foods above it, so dried sage does not claim the fresh sage.
-      const fits = (b: Bought) => Math.max(0, ...names(b.item).filter(n => line.includes(n)).map(n => n.length + (ownNames(b.item).includes(n) ? 100 : 0)));
+      // What comes before the first comma is the food; "egg, beaten with water" is not water.
+      const head = line.split(',')[0]!;
+      const named = rows.some(r => names(r.b.item).some(n => says(head, n))) ? head : line;
+      const fits = (b: Bought) => Math.max(0, ...names(b.item).filter(n => says(named, n)).map(n => n.length + (ownNames(b.item).includes(n) ? 100 : 0)));
       // A line for something split into several rows is compared with what the file says to buy.
       const first = leadingAmount(item);
       const whole = first && readAmount(first)?.parts.some(p => p.unit?.ml || p.unit?.g) ? undefined : buys.find(w => foodsIn(item).some(k => [w.item, ...w.gives].some(g => findFood(g) === k)));
@@ -352,7 +358,7 @@ function check(overlay: Overlay, id: string): Result {
       const split = rows.filter(r => findFood(r.b.item) === food).map(r => r.b);
       if (lost.length && !(split.length > 1 && leadingAmount(item) && totalsAgree([item], split))) errors.push(`${lost.join(' and ')} is missing or changed: "${item}"`);
     }
-    for (const [whole, from] of boughtFrom) if (totalsAgree(from, [whole]) === false) errors.push(`"buy" says ${whole.qty} ${whole.item}, but the source says ${from.map(l => `"${l}"`).join(' and ')}`);
+    for (const [whole, from] of boughtFrom) if (totalsAgree(from, [whole]) === false) ((overlay.corrections ?? []).some(c => c.toLowerCase().includes(whole.item)) ? look : errors).push(`"buy" says ${whole.qty} ${whole.item}, but the source says ${from.map(l => `"${l}"`).join(' and ')}`);
     for (const [food, lines] of linesOf) {
       const mine = rows.filter(r => (findFood(r.b.item) ?? r.b.item) === food).map(r => r.b);
       // A second amount may be left out, but when it is given it has to be this food's.
@@ -361,7 +367,8 @@ function check(overlay: Overlay, id: string): Result {
       const inChoice = rows.some(r => r.choice && mine.includes(r.b));
       // Water or oil that only a step mentions is a row too, but not part of the listed amount.
       const inSteps = new Set(source.flatMap(r => r.steps).flatMap(s => measured(s.instruction)).map(m => m.n));
-      const listed = [mine, ...mine.filter(b => b.qty && measured(b.qty).some(m => inSteps.has(m.n))).map(x => mine.filter(b => b !== x))];
+      const covered = new Set(rows.filter(r => [...boughtFrom.keys()].some(w => w.gives.includes(r.b.item) && (!w.part || w.part === r.part))).map(r => r.b));
+      const listed = [mine, mine.filter(b => !covered.has(b)), ...mine.filter(b => b.qty && measured(b.qty).some(m => inSteps.has(m.n))).map(x => mine.filter(b => b !== x))];
       // "70g butter, plus 15g extra" is 85 g in all.
       const extra = lines.flatMap(l => [l, ...[...l.matchAll(/\bplus (?:an extra )?(?=[\d½¼¾⅓⅔⅛])/gi)].map(m => l.slice(m.index! + m[0].length))]);
       const agree = totalsAgree(lines, mine) === false ? (listed.some(l => totalsAgree(lines, l) === true || totalsAgree(extra, l) === true) ? true : false) : totalsAgree(lines, mine);

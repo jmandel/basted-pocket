@@ -106,8 +106,8 @@ export interface Recipe {
   readers?: Finding[];
 }
 
-/** One thing to buy, and the rows of the steps, by name, that all come from it. */
-export interface Whole { qty: string; item: string; note?: string; gives: string[] }
+/** One thing to buy, and the rows of the steps, by name, that all come from it. With `part`, only the rows of that part. */
+export interface Whole { qty: string; item: string; note?: string; gives: string[]; part?: string }
 
 /** One entry in the list at the top of a recipe: the same food from several steps is added together. */
 export type Needed = (Bought | Choice) & { part?: string };
@@ -154,8 +154,8 @@ export function shoppingList(recipe: Recipe): Needed[] {
     }
   }
   // The steps keep the juice and the wedges; the list has the limes, where the first of them was.
-  for (const { gives, ...whole } of recipe.buy ?? []) {
-    const from = list.filter(n => !isChoice(n) && gives.includes(n.item));
+  for (const { gives, part, ...whole } of recipe.buy ?? []) {
+    const from = list.filter(n => !isChoice(n) && gives.includes(n.item) && (!part || n.part === part));
     if (!from.length) continue;
     list[list.indexOf(from[0]!)] = { ...whole, part: from[0]!.part };
     for (const n of from.slice(1)) list.splice(list.indexOf(n), 1);

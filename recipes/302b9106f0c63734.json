@@ -1,0 +1,158 @@
+{
+  "id": "302b9106f0c63734",
+  "sourceHash": "6f69473ec9cb",
+  "misfits": [
+    {
+      "source": "For each 1 pound (2 cups) of grated squash, toss with 1 teaspoon of salt",
+      "problem": "An amount that depends on another amount, measured after grating. \"qty\" cannot hold a rule, and check rejects one in \"note\".",
+      "did": "Gave the rule in the step and left the salt without an amount."
+    },
+    {
+      "source": "2 1/2 cups warm liquid: zucchini juices plus milk",
+      "problem": "The milk is however much tops the juices up to a total. A row cannot give a total that is shared with something made earlier.",
+      "did": "Listed the milk without an amount and gave the 2 1/2 cups in the step and on the row that uses the warm liquid."
+    },
+    {
+      "source": "About half an hour before serving",
+      "problem": "The step has a time to start, not a time it takes. \"minutes\" has no place for it.",
+      "did": "Put it in the title and set \"wait\" to \"until ready\"."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Julia Child’s Tian de Courgettes au Riz (Zucchini Tian)",
+      "yield": "Serves 6",
+      "totalMinutes": 95,
+      "equipment": [
+        {"item": "6- to 8-cup baking and serving dish, about 1 1/2 inches deep", "qty": "1", "grows": true, "note": "flameproof if possible"},
+        {"item": "large (11-inch) frying pan"},
+        {"item": "grater"},
+        {"item": "colander"}
+      ],
+      "steps": [
+        {
+          "id": "trim-zucchini",
+          "part": "Courgettes rapées (grated and salted zucchini)",
+          "title": "Scrub and trim the zucchini",
+          "instruction": "Shave the stem and the tip off each zucchini. Scrub them thoroughly but not harshly with a brush under cold running water to remove any clinging sand or dirt. If they are large, halve or quarter them. If the seeds are large and at all tough, and the flesh around them is coarse rather than moist and crisp, cut out the cores and discard them. This is more often the case with yellow squash and striped green cocozelles than with zucchini.",
+          "ingredients": [{"qty": "2 to 2 1/2 pounds", "item": "zucchini", "note": "or other summer squash"}],
+          "makes": "trimmed zucchini",
+          "source": ["1.1", "2.1", "2.2"]
+        },
+        {
+          "id": "grate-and-salt",
+          "part": "Courgettes rapées (grated and salted zucchini)",
+          "title": "Grate and salt the zucchini",
+          "instruction": "Rub the zucchini against the coarse side of a grater. Place the grated flesh in a colander set over a bowl. For each {=1 pound} ({=2 cups}) of grated zucchini, toss with {=1 teaspoon} of salt, mixing thoroughly. Let it drain for 3 or 4 minutes, or until you are ready to go on.",
+          "minutes": {"wait": 3},
+          "ingredients": [{"from": "trimmed zucchini"}, {"item": "salt", "note": "for the zucchini"}],
+          "makes": "salted zucchini",
+          "source": ["3.1", "4.1", "4.2"]
+        },
+        {
+          "id": "blanch-rice",
+          "during": "grate-and-salt",
+          "part": "Tian",
+          "title": "Boil the rice for exactly 5 minutes",
+          "instruction": "Drop the rice into boiling salted water. Bring it rapidly back to a boil and boil for exactly 5 minutes. Drain and set aside.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"qty": "1/2 cup", "item": "white rice", "note": "plain, raw and untreated"},
+            {"item": "water", "note": "for boiling the rice"},
+            {"item": "salt", "note": "for the water"}
+          ],
+          "makes": "blanched rice",
+          "source": ["6.1"]
+        },
+        {
+          "id": "squeeze-zucchini",
+          "part": "Courgettes rapées (grated and salted zucchini)",
+          "title": "Squeeze the zucchini dry, keeping the juices",
+          "instruction": "Do this just before cooking. Squeeze a handful dry and taste it. If by any chance it is too salty, rinse the zucchini in a large bowl of cold water and taste again, then rinse and drain once more if necessary. Then squeeze the zucchini gently by handfuls, letting the juices run back into the bowl. Dry it on paper towels. The zucchini will not be fluffy. It will still be dampish, but the excess liquid is out. Keep the juices for the sauce.",
+          "ingredients": [{"from": "salted zucchini"}],
+          "makes": ["dried zucchini", "zucchini juices"],
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "6.1"]
+        },
+        {
+          "id": "cook-onions",
+          "part": "Tian",
+          "title": "Cook the onions",
+          "instruction": "In a large (11-inch) frying pan, cook the onions slowly in the oil until tender and translucent, 8 to 10 minutes. Raise the heat slightly and stir for several minutes, until very lightly browned.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"qty": "1 cup", "item": "onions", "note": "minced"},
+            {"qty": "3 to 4 tablespoons", "item": "olive oil"}
+          ],
+          "makes": "cooked onions",
+          "source": ["7.1", "7.2"]
+        },
+        {
+          "id": "cook-zucchini",
+          "part": "Tian",
+          "title": "Cook the zucchini and stir in the flour",
+          "instruction": "Stir the dried zucchini and the garlic into the onions. Toss and turn until the zucchini is almost tender, 5 to 6 minutes. Sprinkle in the flour and stir over medium heat for 2 minutes. Take the pan off the heat.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"from": "cooked onions"},
+            {"from": "dried zucchini"},
+            {"qty": "2 large cloves", "item": "garlic", "note": "mashed or finely minced"},
+            {"qty": "2 tablespoons", "item": "flour"}
+          ],
+          "makes": "zucchini and onions",
+          "source": ["8.1", "8.2", "9.1"]
+        },
+        {
+          "id": "warm-liquid",
+          "part": "Tian",
+          "title": "Warm the zucchini juices and milk",
+          "instruction": "Add enough milk to the zucchini juices to make {2 1/2 cups}. Heat gently in a pan until warm. Watch it closely, and don’t let it get so hot that the milk curdles.",
+          "ingredients": [{"from": "zucchini juices"}, {"item": "milk", "note": "enough to top up the juices"}],
+          "makes": "warm liquid",
+          "source": ["10.1"]
+        },
+        {
+          "id": "make-sauce",
+          "part": "Tian",
+          "title": "Stir in the liquid, rice and cheese",
+          "instruction": "Off the heat, gradually stir the warm liquid into the zucchini and onions, making sure the flour is well blended and smooth. Return the pan to medium-high heat and bring to a simmer, stirring. Take it off the heat again. Stir in the blanched rice and all but {2 tablespoons} of the cheese. Taste very carefully for seasoning, and add salt and pepper if it needs them.",
+          "ingredients": [
+            {"from": "zucchini and onions"},
+            {"from": "warm liquid", "qty": "2 1/2 cups"},
+            {"from": "blanched rice"},
+            {"qty": "2/3 cup", "item": "Parmesan", "note": "grated"},
+            {"qty": "1 pinch", "item": "salt", "note": "to taste"},
+            {"qty": "1 pinch", "item": "black pepper", "note": "to taste"}
+          ],
+          "makes": ["tian mixture", "remaining Parmesan"],
+          "source": ["10.1", "10.2", "11.1", "11.2", "11.3"]
+        },
+        {
+          "id": "fill-dish",
+          "part": "Tian",
+          "title": "Fill the baking dish",
+          "instruction": "Heavily butter a 6- to 8-cup flameproof baking and serving dish, about 1 1/2 inches deep. Turn the tian mixture into it. Strew the remaining Parmesan on top and dribble the olive oil over the cheese.",
+          "ingredients": [
+            {"item": "butter", "note": "for the dish"},
+            {"from": "tian mixture"},
+            {"from": "remaining Parmesan", "qty": "2 tablespoons"},
+            {"qty": "2 tablespoons", "item": "olive oil"}
+          ],
+          "makes": "unbaked tian",
+          "source": ["11.4"]
+        },
+        {
+          "id": "bake-tian",
+          "part": "Tian",
+          "title": "Bake, starting about half an hour before serving",
+          "instruction": "Heat the oven to 425°F, with a rack in the upper third. About half an hour before serving, bring the tian to a simmer on top of the stove. If your baking dish isn’t flameproof, skip this. Then set the dish in the upper third of the oven and bake until the tian is bubbling and the top has browned nicely. The rice should absorb all the liquid.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "unbaked tian"}],
+          "source": ["12.1", "12.2"]
+        }
+      ],
+      "notes": [
+        {"title": "Leftover juice", "text": "The pale-green, slightly salty juice drained and squeezed out of the zucchini has a certain faint flavor. It can be used in vegetable soups, canned soups or vegetable sauces.", "source": ["5.6"]}
+      ]
+    }
+  ]
+}

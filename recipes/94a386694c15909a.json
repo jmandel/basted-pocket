@@ -1,0 +1,157 @@
+{
+  "id": "94a386694c15909a",
+  "sourceHash": "836848f80046",
+  "description": "Savory donuts with a curried ground pork filling, from Mandy Lee of Lady and Pups.",
+  "incomplete": "The saved copy has no amounts for the ghee that the pork is cooked in, or for anything in the sauce: yogurt, Dijon mustard, sugar, salt and chili flakes.",
+  "corrections": [
+    "The saved copy lost the ingredient list for the sauce. The yogurt, Dijon mustard, sugar, salt and chili flakes are named only in its directions, without amounts. The amount of ghee was lost too. The original page may have them.",
+    "The page says \"Serves 13-14\". The list also has 13 to 14 sage leaves, one for each donut, so this may be the number of donuts."
+  ],
+  "misfits": [
+    {
+      "source": "Serves 13-14",
+      "problem": "The number is probably a count of donuts, but \"yield\" is the source's and has no place for doubt.",
+      "did": "Kept \"Serves\" and explained it in corrections."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Chewy Curried Pork Donuts",
+      "yield": "Serves 13 to 14",
+      "totalMinutes": 140,
+      "equipment": [
+        {"item": "stand mixer with paddle attachment"},
+        {"item": "small nonstick skillet"},
+        {"item": "large Dutch oven"},
+        {"item": "ice cream scoop"},
+        {"item": "cooling rack"}
+      ],
+      "steps": [
+        {
+          "id": "mix-dough",
+          "part": "Dough",
+          "title": "Mix the dough",
+          "instruction": "In the bowl of a stand mixer with the paddle attachment, mix the bread flour, tapioca starch, sugar, yeast, salt and water. The mixture will look very wet, like a batter. Knead on medium-high speed for 5 minutes, until smooth. Add the baking powder and mix just until incorporated.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "1 cup", "item": "bread flour"},
+            {"qty": "1 cup", "item": "tapioca starch"},
+            {"qty": "2 tablespoons", "item": "light brown sugar"},
+            {"qty": "1 teaspoon", "item": "instant yeast"},
+            {"qty": "1/2 teaspoon", "item": "sea salt"},
+            {"qty": "1 cup", "item": "water", "note": "plus more as needed"},
+            {"qty": "1 1/2 teaspoons", "item": "baking powder"}
+          ],
+          "makes": "mixed dough",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "rise-dough",
+          "part": "Dough",
+          "title": "Let the dough rise about 1 hour",
+          "instruction": "Cover the dough and let it rise at room temperature until doubled in size, about 1 hour.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "mixed dough"}],
+          "makes": "risen dough",
+          "source": ["1.5"]
+        },
+        {
+          "id": "flour-sage",
+          "during": "rise-dough",
+          "part": "Filling and coating",
+          "title": "Flour the sage and set out flour for dusting",
+          "instruction": "Wash and dry the sage leaves, toss them with a bit of all-purpose flour and set aside. Put the rest of the flour in another small bowl and set it aside for dusting the filling.",
+          "ingredients": [
+            {"qty": "13 to 14", "item": "fresh sage", "note": "leaves"},
+            {"item": "all-purpose flour", "note": "a bit, for the sage"},
+            {"qty": "3 tablespoons", "item": "all-purpose flour", "note": "for dusting the filling"}
+          ],
+          "makes": ["floured sage leaves", "dusting flour"],
+          "source": ["1.6", "1.7"]
+        },
+        {
+          "id": "mash-potato",
+          "during": "rise-dough",
+          "part": "Filling and coating",
+          "title": "Boil and mash the potato",
+          "instruction": "Boil the potato until soft. Add the salt and pepper, mash until chunky, and set aside.",
+          "ingredients": [
+            {"qty": "1 medium", "item": "potato", "note": "cut into 1-inch cubes"},
+            {"qty": "1/4 teaspoon", "item": "sea salt"},
+            {"qty": "1/4 teaspoon", "item": "black pepper", "note": "freshly ground"}
+          ],
+          "makes": "mashed potato",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "cook-pork",
+          "during": "rise-dough",
+          "part": "Filling and coating",
+          "title": "Cook the pork filling and chill it",
+          "instruction": "Mix the pork, shallot, garlic, ginger, garam masala, turmeric, salt and cumin until combined. Melt the ghee in a small nonstick skillet over medium-high heat. Cook the pork mixture, breaking it up with a wooden spoon, until browned on the edges, about 4 minutes. Add the cooked pork to the mashed potato and mash again with a wooden spoon. Chill uncovered in the fridge until needed.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "7 ounces", "item": "ground pork"},
+            {"qty": "1 small", "item": "shallot", "note": "finely minced"},
+            {"qty": "4 cloves", "item": "garlic", "note": "finely minced"},
+            {"qty": "2 tablespoons", "item": "fresh ginger", "note": "finely minced"},
+            {"qty": "1 tablespoon", "item": "garam masala"},
+            {"qty": "1 1/2 teaspoons", "item": "ground turmeric"},
+            {"qty": "1 teaspoon", "item": "sea salt"},
+            {"qty": "1/4 teaspoon", "item": "ground cumin"},
+            {"item": "ghee", "note": "amount not saved"},
+            {"from": "mashed potato"}
+          ],
+          "makes": "pork filling",
+          "source": ["2.3", "2.4", "2.5", "2.6"]
+        },
+        {
+          "id": "make-sauce",
+          "during": "rise-dough",
+          "part": "Sauce",
+          "title": "Make the sauce",
+          "instruction": "Mix the yogurt, mustard, sugar, salt and chili flakes in a small bowl and set aside.",
+          "ingredients": [
+            {"item": "yogurt", "note": "amount not saved"},
+            {"item": "Dijon mustard", "note": "amount not saved"},
+            {"item": "sugar", "note": "amount not saved"},
+            {"item": "salt", "note": "amount not saved"},
+            {"item": "chile flakes", "note": "amount not saved"}
+          ],
+          "makes": "yogurt sauce",
+          "source": ["3.1"]
+        },
+        {
+          "id": "heat-oil",
+          "part": "Donuts",
+          "title": "Heat the oil",
+          "instruction": "When you are ready to fry, pour canola oil into a large Dutch oven until it is at least 1 1/2 inches deep. Heat it to 350°F over medium-high heat.",
+          "ingredients": [{"item": "canola oil", "note": "for frying"}],
+          "makes": "hot oil",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "shape-donut",
+          "part": "Donuts",
+          "title": "Cover a ball of filling in dough",
+          "instruction": "Gently stir the dough so that it deflates a little but is not completely flattened. With your hands, roll {=1 tablespoon} of pork filling into a ball and toss it in the flour until lightly dusted. Drop it into the dough and push it under with an ice cream scoop until covered. Scoop the dough-covered ball out of the bowl and press a sage leaf into the center until it sticks.",
+          "ingredients": [{"from": "risen dough"}, {"from": "pork filling"}, {"from": "dusting flour"}, {"from": "floured sage leaves"}],
+          "makes": "filled donuts",
+          "source": ["5.1", "5.2", "5.3", "5.4"]
+        },
+        {
+          "id": "fry-donuts",
+          "part": "Donuts",
+          "title": "Fry the donuts",
+          "instruction": "Gently place the donut in the hot oil. Fry, turning it often, until puffed and evenly golden brown on all sides, about 2 to 3 minutes. Drain on a cooling rack lined with paper towels. Serve warm with the sauce.",
+          "minutes": {"active": 2, "per": "donut"},
+          "ingredients": [{"from": "filled donuts"}, {"from": "hot oil"}, {"from": "yogurt sauce"}],
+          "asides": [
+            {"kind": "repeat", "text": "Go back to “Cover a ball of filling in dough” and do the same with the rest of the pork and dough."}
+          ],
+          "source": ["5.4", "5.5", "5.6", "5.7", "5.8"]
+        }
+      ]
+    }
+  ]
+}

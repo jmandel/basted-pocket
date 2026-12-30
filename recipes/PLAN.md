@@ -10,7 +10,7 @@ Finished means it passes `check`, and an agent that did not write it has compare
 |---|---|---|---|
 | 0 | the first 22, brought up to the final format | 3 of 22: no wrong amount, temperature or time and no lost warning. Reader findings miscounted or overstated who said what in all three, so the rule was tightened, `recipes findings` was added, and every finding written so far is being compared again. | About 40,000 tokens a recipe to write and 30,000 to compare |
 | 1 | the 16 tried-and-true, and 3 read live | 3 of 19: no wrong amount, temperature or time and no lost warning. Advice was counted as experience in two recipes, and an added food lacked an amount in two, so `check` now asks about both, and every finished file was gone over for them. | |
-| 2 | 26 pages from the Guardian, Serious Eats and Epicurious, about 45 recipes | | 57 saved pages had been cut off at 50,000 characters. Those that could be read again now give `live.N` paragraphs. |
+| 2 | 26 pages from the Guardian, Serious Eats and Epicurious, about 45 recipes | 3 of 26: clean, with four small faults, all fixed. | 57 saved pages had been cut off at 50,000 characters. Those that could be read again now give `live.N` paragraphs. |
 
 ## Decisions, for later review
 

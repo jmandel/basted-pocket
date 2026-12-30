@@ -1,0 +1,192 @@
+{
+  "id": "2f7d3602b7198e74",
+  "sourceHash": "aa7a7667b28d",
+  "corrections": ["The cold milk has an asterisk in the ingredient list, but the note it points to was not saved. The original page may have it."],
+  "recipes": [
+    {
+      "name": "Marbled Matcha Milk Bread",
+      "yield": "Makes one large loaf",
+      "totalMinutes": 180,
+      "equipment": [
+        {"item": "stand mixer with a dough hook"},
+        {"item": "rolling pin"},
+        {"item": "8 1/2-inch by 4 1/2-inch or 9-inch by 5-inch loaf pan, or 9-inch by 4-inch Pullman pan", "qty": "1", "grows": true},
+        {"item": "digital thermometer"},
+        {"item": "wire rack"}
+      ],
+      "steps": [
+        {
+          "id": "cook-tangzhong",
+          "part": "Tangzhong",
+          "title": "Cook the tangzhong",
+          "instruction": "In a small saucepan, whisk together the milk and flour. Cook over medium heat, whisking constantly, until a thick paste forms and the whisk leaves lines on the bottom of the pan, about 4 to 6 minutes. Transfer the paste to the bowl of a stand mixer.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "1 cup", "also": "227 g", "item": "milk", "note": "whole preferred"},
+            {"qty": "1/2 cup", "also": "60 g", "item": "all-purpose flour", "note": "unbleached"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Tangzhong is an Asian technique of working a cooked mixture of flour and liquid into a yeasted dough to add lightness and moisture. It is part of what makes this bread soft and springy."}
+          ],
+          "makes": "tangzhong",
+          "source": ["1.1", "1.2", "1.3", "intro.2"]
+        },
+        {
+          "id": "mix-dough",
+          "part": "Dough",
+          "title": "Mix a shaggy dough",
+          "instruction": "Add the milk, yeast, sugar and egg to the tangzhong. Whisk with a hand whisk or the mixer’s whisk attachment until fully combined. Weigh the flour, or measure it by gently spooning it into a cup and sweeping off any excess. Add the flour and salt to the mixing bowl. Knead with the dough hook on low speed until a shaggy, cohesive dough forms, about 1 minute.",
+          "ingredients": [
+            {"from": "tangzhong"},
+            {"qty": "1/2 cup", "also": "113 g", "item": "milk", "note": "cold, whole preferred"},
+            {"qty": "2 1/2 teaspoons", "item": "instant yeast"},
+            {"qty": "2 tablespoons", "also": "25 g", "item": "granulated sugar"},
+            {"qty": "1 large", "item": "egg"},
+            {"qty": "3 1/2 cups", "also": "420 g", "item": "all-purpose flour", "note": "unbleached"},
+            {"qty": "2 teaspoons", "item": "table salt"}
+          ],
+          "makes": "shaggy dough",
+          "source": ["2.1", "3.1", "3.2"]
+        },
+        {
+          "id": "knead-in-butter",
+          "part": "Dough",
+          "title": "Knead in the butter",
+          "instruction": "With the mixer still on low speed, add the butter to the dough about {=1 tablespoon} at a time. Wait until each piece is fully incorporated before adding the next, about 3 to 4 minutes in all. Increase the speed to medium-high and keep mixing until the dough is smooth, elastic and tacky, but not sticky, and pulls away from the sides of the bowl, 4 to 5 minutes.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"from": "shaggy dough"},
+            {"qty": "4 tablespoons", "also": "57 g", "item": "unsalted butter", "note": "softened"}
+          ],
+          "makes": "smooth dough",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "divide-dough",
+          "part": "Dough",
+          "title": "Divide the dough and shape the plain half",
+          "instruction": "On a lightly floured surface, divide the dough in half, about {474 g} each. Knead one half briefly and form it into a tight ball. Place it in a greased bowl and cover it.",
+          "ingredients": [
+            {"from": "smooth dough"},
+            {"item": "all-purpose flour", "note": "for the work surface"}
+          ],
+          "makes": ["plain dough", "other half of the dough"],
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "knead-in-matcha",
+          "part": "Dough",
+          "title": "Knead the matcha into the other half",
+          "instruction": "Put the other half of the dough back in the bowl of the stand mixer and add the matcha and water. Knead, starting on low speed and working up to medium, until fully incorporated, about 1 to 2 minutes. Don’t worry about any small clumps of matcha that remain. They won’t appear in the finished loaf. Transfer the matcha dough to the lightly floured work surface, knead it briefly and round it into a tight ball. Place it in a greased bowl and cover it.",
+          "ingredients": [
+            {"from": "other half of the dough"},
+            {"qty": "2 tablespoons", "also": "12 g", "item": "matcha powder"},
+            {"qty": "1 tablespoon", "also": "14 g", "item": "water"}
+          ],
+          "makes": "matcha dough",
+          "source": ["6.1", "6.2", "6.3", "6.4"]
+        },
+        {
+          "id": "first-rise",
+          "part": "Dough",
+          "title": "Let the dough rise 45 minutes to 1 hour",
+          "instruction": "Let both doughs rise at a warm room temperature until doubled in volume, about 45 minutes to 1 hour.",
+          "minutes": {"wait": 45},
+          "ingredients": [{"from": "plain dough"}, {"from": "matcha dough"}],
+          "makes": ["risen plain dough", "risen matcha dough"],
+          "source": ["7.1"]
+        },
+        {
+          "id": "round-and-rest",
+          "part": "Shaping the loaf",
+          "title": "Divide into balls and rest 15 minutes",
+          "instruction": "Turn the matcha dough out onto a lightly floured work surface and divide it into {3} equal portions, about {=166 g} each. Round each piece into a tight ball, cover and set aside. Divide the plain dough into {3} equal portions, about {=157 g} each, and round and cover them in the same way. Let the balls rest, covered, for 15 minutes. This makes the dough more pliable and easier to work with.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"from": "risen matcha dough"},
+            {"from": "risen plain dough"},
+            {"item": "all-purpose flour", "note": "for the work surface"}
+          ],
+          "makes": ["matcha dough balls", "plain dough balls"],
+          "source": ["8.1", "8.2", "8.3", "8.4"]
+        },
+        {
+          "id": "roll-cylinders",
+          "part": "Shaping the loaf",
+          "title": "Stack the doughs and roll into {3} cylinders",
+          "instruction": "With a lightly floured rolling pin, roll out one ball of plain dough into a 6-inch oval. Roll out a ball of matcha dough into a 6-inch oval as well. Stack the matcha dough on top of the plain dough, then press lightly with the rolling pin so that they hold together. Starting at a short end, roll up the dough into a tight cylinder. Cover it and set it aside.",
+          "ingredients": [
+            {"from": "plain dough balls"},
+            {"from": "matcha dough balls"},
+            {"item": "all-purpose flour", "note": "for the rolling pin"}
+          ],
+          "asides": [
+            {"kind": "repeat", "text": "Roll, stack and roll up the remaining balls of dough in the same way. You should end up with {3} cylinders, each made of both kinds of dough."}
+          ],
+          "makes": "dough cylinders",
+          "source": ["9.1", "9.2", "9.3", "9.4", "9.5", "9.6"]
+        },
+        {
+          "id": "shape-logs",
+          "part": "Shaping the loaf",
+          "title": "Roll into logs and fill the pan",
+          "instruction": "Butter an 8 1/2-inch by 4 1/2-inch or 9-inch by 5-inch loaf pan, or a 9-inch by 4-inch Pullman pan. Place one cylinder on your work surface with the short end facing you. Flatten it with a rolling pin into a 12-inch by 4-inch rectangle. The plain dough will cover the matcha dough entirely, but you will see a flattened green and white spiral at both ends. Starting at the shorter end, roll up the dough into a tight log. Place the log in the pan, seam side down.",
+          "ingredients": [
+            {"item": "unsalted butter", "note": "for greasing the pan"},
+            {"from": "dough cylinders"}
+          ],
+          "asides": [
+            {"kind": "repeat", "text": "Flatten and roll up the other cylinders in the same way, and place them in the pan next to the first."}
+          ],
+          "makes": "shaped loaf",
+          "source": ["10.1", "10.2", "10.3", "10.4", "10.5"]
+        },
+        {
+          "id": "second-rise",
+          "part": "Baking",
+          "title": "Let the loaf rise 30 to 40 minutes",
+          "instruction": "Cover the pan and set it in a warm place. Let the dough rise until it looks puffy, springs back slowly when gently pressed, and peaks over the top of a loaf pan or nearly reaches the top of a Pullman pan, about 30 to 40 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "shaped loaf"}],
+          "makes": "risen loaf",
+          "source": ["11.1", "11.2"]
+        },
+        {
+          "id": "heat-oven",
+          "part": "Baking",
+          "during": "second-rise",
+          "title": "Heat the oven",
+          "instruction": "Towards the end of the rising time, heat the oven to 350°F.",
+          "source": ["11.3"]
+        },
+        {
+          "id": "bake-loaf",
+          "part": "Baking",
+          "title": "Brush with egg wash and bake",
+          "instruction": "Beat the egg with the water to make an egg wash and brush it over the top of the dough. Bake until the crust is golden brown and the inside of the loaf registers at least 190°F on a digital thermometer, 40 to 45 minutes.",
+          "minutes": {"wait": 40},
+          "ingredients": [
+            {"qty": "1 large", "item": "egg"},
+            {"qty": "1 tablespoon", "item": "water"},
+            {"from": "risen loaf"}
+          ],
+          "makes": "baked loaf",
+          "source": ["12.1"]
+        },
+        {
+          "id": "cool-loaf",
+          "part": "Baking",
+          "title": "Cool for at least 30 minutes",
+          "instruction": "Take the loaf out of the oven and turn it out onto a wire rack. Let it cool for at least 30 minutes before slicing.",
+          "minutes": {"wait": 30, "atLeast": true},
+          "ingredients": [{"from": "baked loaf"}],
+          "source": ["13.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "Store any leftover bread, well wrapped, at room temperature for up to 5 days. Freeze it for longer storage.", "source": ["14.1"]},
+        {"title": "Ways to use it", "text": "Despite the loaf’s vibrant color, the flavor of the matcha is subtle. That makes the bread good for all sorts of uses, from French toast to bread pudding.", "source": ["intro.3"]}
+      ]
+    }
+  ]
+}

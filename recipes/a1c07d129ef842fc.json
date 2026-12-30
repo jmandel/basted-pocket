@@ -1,0 +1,113 @@
+{
+  "id": "a1c07d129ef842fc",
+  "sourceHash": "31fd83986b2e",
+  "corrections": ["The page’s total time leaves out the couple of hours that the tempeh marinates."],
+  "misfits": [
+    {
+      "source": "1 small basket of cherry tomatoes (2 cups)",
+      "problem": "The site cannot read \"basket\" as an amount.",
+      "did": "Led with the 2 cups, and put the basket in the note, where it does not scale."
+    },
+    {
+      "source": "4 or 8 extra-thin slices of hearty whole grain bread",
+      "problem": "The same food in two amounts, depending on how you serve it. \"also\" is only for one amount said two ways, and \"or\" is meant for different foods.",
+      "did": "Used \"or\" with the serving style in each note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "TLT Sandwich (Tempeh, Lettuce and Tomato)",
+      "yield": "Serves 4",
+      "totalMinutes": 70,
+      "equipment": [
+        {"item": "8x8 baking dish", "note": "or similar, just big enough for the tempeh in a single layer"},
+        {"item": "large ovenproof baking dish"},
+        {"item": "large pan"}
+      ],
+      "before": [
+        {
+          "title": "Plan ahead",
+          "text": "You need time to marinate the tempeh, at least a couple of hours, and to roast the tomatoes. It is well worth the effort, and if you make extra you will have sandwiches for the week.",
+          "source": ["page.3", "1.3"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "marinate-tempeh",
+          "part": "Tempeh",
+          "title": "Marinate the tempeh for a couple of hours",
+          "instruction": "Whisk together the olive oil, shoyu or soy sauce, balsamic vinegar, brown sugar or maple syrup, and adobo sauce. Choose an 8x8 baking dish, or something similar that is just big enough to hold the tempeh in a single layer, so that the marinade will fully surround it. Pour a third of the marinade into the dish and lay the tempeh in it. Pour the rest of the marinade over the top. Cover and refrigerate for a couple of hours, overnight, or until you are ready to use it.",
+          "minutes": {"wait": 120},
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"or": [{"qty": "1/4 cup", "item": "shoyu"}, {"qty": "1/4 cup", "item": "soy sauce"}]},
+            {"qty": "2 tablespoons", "item": "balsamic vinegar"},
+            {"or": [{"qty": "2 tablespoons", "item": "brown sugar"}, {"qty": "2 tablespoons", "item": "maple syrup"}]},
+            {"qty": "3 tablespoons", "item": "adobo sauce", "note": "from a can of chipotle peppers"},
+            {"qty": "8 ounces", "item": "tempeh", "note": "cut into 1/3-inch-thick strips"}
+          ],
+          "makes": "marinated tempeh",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "roast-tomatoes",
+          "during": "marinate-tempeh",
+          "part": "Roasted tomatoes",
+          "title": "Roast the tomatoes for 45 minutes or so",
+          "instruction": "Heat the oven to 375°F. Cut each tomato in half and arrange the halves in a large ovenproof baking dish. Mix the olive oil, brown sugar or maple syrup, and salt, and pour this over the tomatoes. Toss them gently, making sure they all get coated, and finish with every tomato cut side up. Bake for 45 minutes or so, until the tomatoes are shrunken and sweet.",
+          "minutes": {"wait": 45},
+          "ingredients": [
+            {"qty": "2 cups", "item": "cherry tomatoes", "note": "1 small basket"},
+            {"qty": "1/4 cup", "item": "extra-virgin olive oil"},
+            {"or": [{"qty": "1 tablespoon", "item": "brown sugar"}, {"qty": "1 tablespoon", "item": "maple syrup"}]},
+            {"qty": "scant 1/2 teaspoon", "item": "salt"}
+          ],
+          "makes": "roasted tomatoes",
+          "source": ["2.1", "2.2", "2.3", "2.4", "2.5", "2.6"]
+        },
+        {
+          "id": "cook-tempeh",
+          "part": "Tempeh",
+          "title": "Cook the tempeh",
+          "instruction": "When the tempeh has finished marinating, heat a large pan over medium-high heat. Cook the tempeh slices for a few minutes on each side. If your pan is not big enough for all of them, do this in batches. Set the tempeh aside until you are ready to assemble the sandwiches.",
+          "ingredients": [{"from": "marinated tempeh"}],
+          "makes": "cooked tempeh",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "assemble",
+          "part": "Sandwiches",
+          "title": "Mash the avocado and assemble the sandwiches",
+          "instruction": "Just before assembling, mash the avocado with the salt. For each sandwich, take one slice of toast and slather it with a generous layer of mashed avocado. Put a small helping of the lettuce on the avocado, then a few tomatoes, a few slices of tempeh, and more tomatoes. Enjoy it open-faced, or top it with another slice of toast slathered with avocado.",
+          "ingredients": [
+            {"qty": "1 to 2 large", "item": "avocados"},
+            {"qty": "1 pinch", "item": "salt"},
+            {"or": [
+              {"qty": "4 slices", "item": "whole-grain bread", "note": "for open-faced sandwiches"},
+              {"qty": "8 slices", "item": "whole-grain bread", "note": "for closed sandwiches"}
+            ], "note": "hearty bread, cut extra thin and well toasted"},
+            {"qty": "1 small head", "item": "romaine lettuce", "note": "cored, then cut into 1/4-inch ribbons"},
+            {"from": "roasted tomatoes"},
+            {"from": "cooked tempeh"}
+          ],
+          "source": ["4.1", "4.2", "4.3", "page.27"]
+        }
+      ],
+      "notes": [
+        {"title": "The secret", "text": "The author says that every component needs to be over-the-top flavorful.", "source": ["page.1"]},
+        {"title": "Tempeh", "text": "Tempeh is easy to find in most Whole Foods Markets and natural food stores. The author buys the Lightlife organic flax tempeh or the grain version.", "source": ["page.3", "page.15"]},
+        {"title": "Bread", "text": "The author likes this on a big, ultra-thin slice of whole wheat walnut bread, toasted until crisp.", "source": ["page.4"]},
+        {"title": "Variations", "text": "The author thinks a bit of crumbled goat cheese might be good on these too, and that miniature versions might be great bite-sized party food.", "source": ["page.4", "page.15"]}
+      ],
+      "readers": [
+        {
+          "says": "One reader always simmers tempeh for about 10 minutes before using it, because it helps to remove some of the bitterness that some brands have. They found these delicious.",
+          "tried": [1],
+          "change": [
+            {"step": "marinate-tempeh", "replace": ["Whisk together the olive oil", "First, simmer the tempeh for about 10 minutes. Whisk together the olive oil"]}
+          ]
+        }
+      ]
+    }
+  ]
+}

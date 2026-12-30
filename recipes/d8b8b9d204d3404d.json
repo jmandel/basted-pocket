@@ -225,12 +225,54 @@
         },
         {"says": "One reader says you need only 1 to 2 cups of oil if you fry in a big wok.", "said": [13]},
         {
-          "says": "In an air fryer: a Taiwanese reader coated both sides of the chicken with oil spray and cooked it at 400°F for 13 minutes in all. They put the flavor at 85 percent or more of the street food they used to buy a few times a week. Another gives it 8 minutes at 400°F and sprays it when it is done, before the seasoning. A third also says it worked out great.",
-          "tried": [17, 5, 3]
+          "says": "A Taiwanese reader used an air fryer instead of hot oil. They coated both sides of the chicken with oil spray and cooked it at 400°F for 13 minutes in all, and put the flavor at 85 percent or more of the street food they used to buy a few times a week. They do not say what they did with the basil. Another reader crisped it in an air fryer, sprayed thinly with olive oil, in 2 minutes.",
+          "tried": [17, 8],
+          "change": [
+            {"step": "heat-oil", "removeStep": true},
+            {"step": "fry-chicken", "replace": ["Fry the chicken in batches", "Air-fry the chicken in batches"]},
+            {"step": "fry-chicken", "replace": ["Line a plate with paper towels. Add one batch of the coated chicken to the hot oil and fry until golden brown and crisp, 5 to 7 minutes. With a slotted spoon or spider, transfer the chicken to the lined plate", "Coat both sides of one batch of the coated chicken with oil spray. Cook it in an air fryer at 400°F until golden brown and crisp, 13 minutes in all. Transfer the chicken to a plate"]},
+            {"step": "fry-chicken", "replace": ["Fry the rest of the chicken in batches", "Air-fry the rest of the chicken in batches"]},
+            {"step": "fry-chicken", "item": "hot oil", "remove": true},
+            {"step": "fry-chicken", "add": {"item": "cooking spray", "note": "to coat the chicken; amount not given"}},
+            {"step": "fry-chicken", "minutes": {"wait": 13, "per": "batch"}},
+            {"step": "fry-basil", "replace": ["Fry the basil and serve", "Air-fry the basil and serve"]},
+            {"step": "fry-basil", "replace": ["Fry the basil leaves in the hot oil until translucent and crisp, 1 to 2 minutes,", "Spray the basil leaves thinly with olive oil. Cook them in the air fryer until translucent and crisp, 2 minutes,"]},
+            {"step": "fry-basil", "item": "hot oil", "remove": true},
+            {"step": "fry-basil", "add": {"item": "olive oil", "note": "to spray the basil; amount not given"}},
+            {"step": "fry-basil", "minutes": {"wait": 2}}
+          ]
+        },
+        {"says": "Another reader made the dish in an air fryer, and says it worked out great.", "tried": [3]},
+        {
+          "says": "One reader says to air-fry the chicken for 8 minutes at 400°F, and to spray it when it is done, before you sprinkle on the seasoning.",
+          "said": [5]
         },
         {
-          "says": "One reader baked some of the chicken at 425°F for about 20 minutes, turning it halfway. They oiled the baking sheet and brushed the chicken lightly with oil. It turned out beautifully.",
-          "tried": [18]
+          "says": "One reader baked some of the chicken at 425°F for roughly 20 minutes, turning it halfway, and it turned out beautifully. They sprayed the baking sheet with oil, brushed the chicken lightly with more, and had made the recipe with half the salt. They do not say what they did with the basil. Another reader brushed the leaves with olive oil and baked them at 275°F until crispy.",
+          "tried": [18, 3],
+          "change": [
+            {"step": "marinate-chicken", "item": "kosher salt", "set": {"qty": "1 teaspoon"}},
+            {"step": "make-peppercorn-salt", "item": "kosher salt", "set": {"qty": "1 teaspoon"}},
+            {"step": "heat-oil", "replace": ["Heat the oil", "Heat the oven"]},
+            {"step": "heat-oil", "replace": ["fit a medium pot with a cooking thermometer. Add the oil and heat it over medium heat to 350°F.", "heat the oven to 425°F."]},
+            {"step": "heat-oil", "item": "vegetable oil", "remove": true},
+            {"step": "heat-oil", "makes": []},
+            {"step": "fry-chicken", "replace": ["Fry the chicken in batches", "Bake the chicken"]},
+            {"step": "fry-chicken", "replace": ["Line a plate with paper towels. Add one batch of the coated chicken to the hot oil and fry until golden brown and crisp, 5 to 7 minutes. With a slotted spoon or spider, transfer the chicken to the lined plate", "Spray a baking sheet with oil. Put the coated chicken on it and brush the chicken lightly with oil. Bake until golden brown and crisp, roughly 20 minutes, turning the pieces halfway through. Transfer the chicken to a plate"]},
+            {"step": "fry-chicken", "replace": ["Fry the rest of the chicken in batches, seasoning each one with peppercorn salt.", ""]},
+            {"step": "fry-chicken", "item": "hot oil", "remove": true},
+            {"step": "fry-chicken", "add": {"item": "vegetable oil", "note": "to spray the baking sheet and brush the chicken; amount not given"}},
+            {"step": "fry-chicken", "item": "peppercorn salt", "set": {"note": "some"}},
+            {"step": "fry-chicken", "minutes": {"wait": 20}},
+            {"step": "fry-chicken", "makes": "baked chicken"},
+            {"step": "fry-basil", "item": "fried chicken", "set": {"from": "baked chicken"}},
+            {"step": "fry-basil", "replace": ["over the fried chicken", "over the baked chicken"]},
+            {"step": "fry-basil", "replace": ["Fry the basil and serve", "Bake the basil and serve"]},
+            {"step": "fry-basil", "replace": ["Fry the basil leaves in the hot oil until translucent and crisp, 1 to 2 minutes,", "Lower the oven to 275°F. Brush the basil leaves with olive oil and bake them until translucent and crisp,"]},
+            {"step": "fry-basil", "item": "hot oil", "remove": true},
+            {"step": "fry-basil", "add": {"item": "olive oil", "note": "to brush the basil; amount not given"}},
+            {"step": "fry-basil", "minutes": {"wait": "until ready"}}
+          ]
         },
         {
           "says": "One reader cooked the chicken on a rack in the oven at 520°F, on convection roast, and loved it. They covered it thoroughly with the tapioca flour, then gave it a fine mist of water and a thin spray of avocado oil. It came out very crispy, though they do not know if the misting made a difference. They do not say how long it took.",
@@ -248,7 +290,7 @@
           "says": "Two readers crisped the basil without deep-frying. One brushed the leaves with olive oil and baked them at 275°F until crispy. The other sprayed them thinly with olive oil and gave them 2 minutes in an air fryer.",
           "tried": [3, 8]
         },
-        {"says": "One reader fries the basil first, then blends it with the Sichuan peppercorns and salt.", "tried": [5]},
+        {"says": "One reader says to fry the basil first, then blend it with the Sichuan peppercorns and salt.", "said": [5]},
         {
           "says": "In Taiwan this is made with Thai or Taiwanese basil, one reader says, and regular American basil is not the same.",
           "said": [15],
@@ -259,11 +301,11 @@
           "said": [12]
         },
         {
-          "says": "One reader skipped grinding the peppercorns and used freshly cracked pepper.",
+          "says": "One reader skipped grinding the peppercorns and used freshly cracked pepper. They do not say how much.",
           "tried": [23],
           "change": [
             {"step": "make-peppercorn-salt", "item": "black peppercorns", "remove": true},
-            {"step": "make-peppercorn-salt", "add": {"qty": "1 tablespoon", "item": "black pepper", "note": "freshly cracked"}},
+            {"step": "make-peppercorn-salt", "add": {"item": "black pepper", "note": "freshly cracked; amount not given"}},
             {"step": "make-peppercorn-salt", "replace": ["Coarsely grind the peppercorns in a spice grinder or with a mortar and pestle. Mix them with the salt", "Mix the pepper with the salt"]}
           ]
         },

@@ -81,6 +81,9 @@ export function plainText(value: unknown): string {
 }
 
 export function parseMinutes(value: unknown): number | undefined {
+  // Epicurious writes "20 min" and "1 hour".
+  const plain = typeof value === 'string' && value.match(/^(\d+) (min|hour)/);
+  if (plain) return Number(plain[1]) * (plain[2] === 'hour' ? 60 : 1);
   const m = typeof value === 'string' && value.match(/^P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:([\d.]+)S)?)?$/);
   if (!m) return undefined;
   const total = Number(m[1] ?? 0) * 1440 + Number(m[2] ?? 0) * 60 + Number(m[3] ?? 0) + Number(m[4] ?? 0) / 60;

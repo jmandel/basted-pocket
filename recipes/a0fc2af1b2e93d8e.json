@@ -1,0 +1,251 @@
+{
+  "id": "a0fc2af1b2e93d8e",
+  "sourceHash": "99036df27b19",
+  "recipes": [
+    {
+      "name": "Sunshine Pad Thai (Vegetarian)",
+      "yield": "Serves 4",
+      "totalMinutes": 25,
+      "equipment": [
+        {"item": "wok or large skillet, with a lid"},
+        {"item": "large platter"}
+      ],
+      "before": [
+        {
+          "title": "Prep first",
+          "text": "As with any stir-fry, have all of your ingredients prepped and the noodles soaked before you turn on the burner. Once you start cooking, things go fast.",
+          "source": ["page.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soak-noodles",
+          "title": "Soak the noodles 5 to 10 minutes",
+          "instruction": "Fill a large bowl with boiling water and stir in the turmeric and the noodles. Swish them around a bit with a fork. Soak until the noodles are pliable and bendy, 5 to 10 minutes. Drain and set aside.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"item": "water", "note": "boiling, enough to fill a large bowl"},
+            {"qty": "1 1/2 tablespoons", "item": "ground turmeric"},
+            {"qty": "6 ounces", "item": "rice noodles", "note": "dried; the author likes wide ones, 1/4 inch"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Hot water is the traditional way to soften rice noodles. With this much turmeric in it, the noodles drink up the color until they glow a hot yellow."}
+          ],
+          "makes": "turmeric noodles",
+          "source": ["1.1", "1.2", "1.3", "page.1", "page.21"]
+        },
+        {
+          "id": "make-sauce",
+          "during": "soak-noodles",
+          "title": "Make the sauce",
+          "instruction": "While the noodles soak, whisk together the vinegar, sugar, and vegetarian “fish” sauce or soy sauce in a small bowl.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "white vinegar"},
+            {"or": [
+              {"qty": "3 tablespoons", "item": "brown sugar"},
+              {"qty": "3 tablespoons", "item": "palm sugar"},
+              {"qty": "3 tablespoons", "item": "coconut sugar"},
+              {"qty": "3 tablespoons", "item": "granulated sugar"}
+            ]},
+            {"or": [
+              {"qty": "2 tablespoons", "item": "vegetarian fish sauce"},
+              {"qty": "2 tablespoons", "item": "soy sauce"}
+            ]}
+          ],
+          "makes": "sauce",
+          "source": ["2.1", "page.21"]
+        },
+        {
+          "id": "cook-broccolini",
+          "title": "Cook the broccolini",
+          "instruction": "Just before you are ready to eat, heat the oil in a wok or large skillet over high heat. Stir in the broccolini, cover, and cook until it is bright green but still al dente, a few minutes. Take it out of the pan and set it aside.",
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "sunflower oil"},
+            {"qty": "1 bunch", "item": "broccolini", "note": "trimmed"}
+          ],
+          "makes": "cooked greens",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "brown-tofu",
+          "title": "Brown the tofu",
+          "instruction": "Add the tofu to the same pan and cook until it begins to brown, a couple of minutes.",
+          "minutes": {"active": 2},
+          "ingredients": [{"qty": "6 ounces", "item": "extra-firm tofu", "note": "crumbled"}],
+          "makes": "browned tofu",
+          "source": ["3.4"]
+        },
+        {
+          "id": "add-noodles",
+          "title": "Add the noodles and sauce",
+          "instruction": "Add the noodles and the sauce to the tofu. Stir constantly until the noodles absorb the sauce, a minute or so.",
+          "minutes": {"active": 1},
+          "ingredients": [{"from": "browned tofu"}, {"from": "turmeric noodles"}, {"from": "sauce"}],
+          "makes": "sauced noodles",
+          "source": ["3.5"]
+        },
+        {
+          "id": "scramble-egg",
+          "title": "Cook the egg in the same pan",
+          "instruction": "Push the noodles to the side of the pan. Add the egg, whisk it and break it up with the spatula, and let it set a bit, 10 to 20 seconds. Break it up and toss it with the noodles.",
+          "minutes": {"active": 1},
+          "ingredients": [{"from": "sauced noodles"}, {"qty": "1", "item": "egg", "note": "leave it out to make this vegan"}],
+          "makes": "noodles with egg",
+          "source": ["4.1", "4.2", "page.21"]
+        },
+        {
+          "id": "finish-and-serve",
+          "title": "Finish and serve",
+          "instruction": "Add the bean sprouts or celery, the peanuts and the green onions to the noodles. Transfer to a large platter and serve topped with the broccolini and the lime wedges.",
+          "ingredients": [
+            {"from": "noodles with egg"},
+            {"or": [{"qty": "3/4 cup", "item": "bean sprouts"}, {"qty": "3/4 cup", "item": "celery", "note": "diced"}]},
+            {"qty": "1/3 cup", "item": "peanuts", "note": "roasted"},
+            {"qty": "3", "item": "green onions", "note": "thinly sliced"},
+            {"from": "cooked greens"},
+            {"qty": "2", "item": "limes", "note": "cut into wedges"}
+          ],
+          "source": ["4.3", "4.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Vegan or gluten-free",
+          "text": "For a vegan version, simply leave out the egg. It is still really delicious. For a gluten-free one, look for tamari or a soy sauce labeled gluten-free.",
+          "source": ["page.21"]
+        },
+        {
+          "title": "Celery for sprouts",
+          "text": "Bean sprouts can be hard to find, or sad looking. The author actually loves diced celery in their place, for its crunch and flavor.",
+          "source": ["page.3"]
+        },
+        {
+          "title": "Where it comes from",
+          "text": "This riff started from the pad Thai in Kris Yenbamroong’s Night + Market Cookbook. He says it is fine to use white vinegar and sugar in place of ingredients that are harder to find, such as palm sugar.",
+          "source": ["page.1", "page.37"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers used regular broccoli in place of broccolini. One of them would use even more of it next time.",
+          "tried": [1, 3, 4, 5, "page.4.5"],
+          "change": [
+            {"step": "cook-broccolini", "item": "broccolini", "set": {"qty": null, "item": "broccoli", "note": "amount not given"}},
+            {"step": "cook-broccolini", "replace": ["Cook the broccolini", "Cook the broccoli"]},
+            {"step": "cook-broccolini", "replace": ["Stir in the broccolini", "Stir in the broccoli"]},
+            {"step": "finish-and-serve", "replace": ["topped with the broccolini", "topped with the broccoli"]}
+          ]
+        },
+        {
+          "says": "One reader found the turmeric flavor a bit overpowering, though the color was lovely. They would use a bit less than the recipe calls for.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader’s noodles were still somewhat firm after 7 or 8 minutes, and by then the water had cooled too much to do much more. Two minutes in the microwave finished them. They thought they might cover the bowl next time.",
+          "tried": ["live.23"],
+          "change": [
+            {"step": "soak-noodles", "replace": ["Drain and set aside.", "If they are still somewhat firm after 7 or 8 minutes, microwave them for 2 minutes. Drain and set aside."]}
+          ]
+        },
+        {
+          "says": "Two readers cut the sugar in the sauce a little, and were happy with the result. One of them had also doubled the sauce, and used soy sauce. Another had used fish sauce, and added a little tamarind paste.",
+          "tried": [3, "live.28"]
+        },
+        {
+          "says": "One reader, who makes this often, usually uses maple syrup in place of the sugar, in a smaller quantity, and adds a teaspoon of sesame oil to the sauce.",
+          "tried": [2],
+          "change": [
+            {"step": "make-sauce", "item": "brown sugar", "remove": true},
+            {"step": "make-sauce", "add": {"item": "maple syrup", "note": "a smaller amount than the sugar"}},
+            {"step": "make-sauce", "add": {"qty": "1 teaspoon", "item": "sesame oil"}},
+            {"step": "make-sauce", "replace": ["whisk together the vinegar, sugar, and vegetarian “fish” sauce or soy sauce", "whisk together the vinegar, maple syrup, sesame oil, and vegetarian “fish” sauce or soy sauce"]}
+          ]
+        },
+        {
+          "says": "One reader doubled the sauce, because they had made extra noodles.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader spent quite a bit of time making a vegan fish sauce for this, and found that the recipe definitely doesn’t need it. They will use soy sauce next time.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader used fish sauce, because it was what they had, and added about half a teaspoon of tamarind paste. They also doubled the egg to make up for having less of other ingredients.",
+          "tried": ["live.28"],
+          "change": [
+            {"step": "make-sauce", "item": "soy sauce", "remove": true},
+            {"step": "make-sauce", "add": {"qty": "2 tablespoons", "item": "fish sauce"}},
+            {"step": "make-sauce", "add": {"qty": "about 1/2 teaspoon", "item": "tamarind paste"}},
+            {"step": "make-sauce", "replace": ["sugar, and vegetarian “fish” sauce or soy sauce", "sugar, fish sauce and tamarind paste"]},
+            {"step": "scramble-egg", "item": "egg", "set": {"qty": "2", "item": "eggs", "note": null}},
+            {"step": "scramble-egg", "replace": ["Cook the egg in", "Cook the eggs in"]},
+            {"step": "scramble-egg", "replace": ["Add the egg, whisk it and break it up with the spatula, and let it set a bit, 10 to 20 seconds. Break it up and toss it with the noodles.", "Add the eggs, whisk them and break them up with the spatula, and let them set a bit, 10 to 20 seconds. Break them up and toss them with the noodles."]}
+          ]
+        },
+        {
+          "says": "One reader was glad not to have to make a special trip for a jar of tamarind paste. The taste was close enough for them without it.",
+          "tried": ["live.25"]
+        },
+        {
+          "says": "Asked about the vinegar, the author, Heidi, says that plain white vinegar from any grocery is what she means. She has also had good success with white rice vinegar.",
+          "tried": ["live.9"],
+          "change": [{"step": "make-sauce", "item": "white vinegar", "set": {"item": "rice vinegar", "note": "white"}}]
+        },
+        {
+          "says": "One reader used ghee in place of the sunflower oil. They called it extremely non-traditional, and delicious.",
+          "tried": ["live.26"],
+          "change": [
+            {"step": "cook-broccolini", "item": "sunflower oil", "set": {"item": "ghee"}},
+            {"step": "cook-broccolini", "replace": ["heat the oil", "heat the ghee"]}
+          ]
+        },
+        {
+          "says": "Several readers added carrots. One of them wanted the color, another added peppers too, for extra crunch, and a third cut the carrots into matchsticks.",
+          "tried": [4, "live.11", "live.25"]
+        },
+        {
+          "says": "One reader used snow peas, regular broccoli and some fresh ginger, celery in place of the sprouts, and basil from the garden to finish. They went without the lime, and really missed it.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader quickly sautéed the vegetables with some crushed ginger, chile and a dash more soy sauce.",
+          "tried": ["live.11"]
+        },
+        {"says": "One reader added mushrooms, along with regular broccoli.", "tried": [3]},
+        {
+          "says": "One reader used both the celery and the sprouts, to get more vegetables in. The whole family loved it, even a husband who hates tofu.",
+          "tried": [5],
+          "change": [
+            {"step": "finish-and-serve", "item": "bean sprouts", "remove": true},
+            {"step": "finish-and-serve", "add": {"item": "bean sprouts", "note": "amount not given"}},
+            {"step": "finish-and-serve", "add": {"item": "celery", "note": "diced, amount not given"}},
+            {"step": "finish-and-serve", "replace": ["the bean sprouts or celery, the peanuts", "the bean sprouts, the celery, the peanuts"]}
+          ]
+        },
+        {
+          "says": "One reader used what they had: broccoli, cashews in place of the peanuts, brown rice noodles, and no green onions, bean sprouts or celery. It was still delicious.",
+          "tried": ["page.4.5"],
+          "change": [
+            {"step": "soak-noodles", "item": "rice noodles", "set": {"note": "brown rice noodles, dried"}},
+            {"step": "cook-broccolini", "item": "broccolini", "set": {"qty": null, "item": "broccoli", "note": "amount not given"}},
+            {"step": "cook-broccolini", "replace": ["Cook the broccolini", "Cook the broccoli"]},
+            {"step": "cook-broccolini", "replace": ["Stir in the broccolini", "Stir in the broccoli"]},
+            {"step": "finish-and-serve", "item": "bean sprouts", "remove": true},
+            {"step": "finish-and-serve", "item": "green onions", "remove": true},
+            {"step": "finish-and-serve", "item": "peanuts", "set": {"item": "cashews", "note": null}},
+            {"step": "finish-and-serve", "replace": ["Add the bean sprouts or celery, the peanuts and the green onions to the noodles.", "Add the cashews to the noodles."]},
+            {"step": "finish-and-serve", "replace": ["topped with the broccolini", "topped with the broccoli"]}
+          ]
+        },
+        {
+          "says": "One reader roasted the peanuts with some shredded coconut, and squeezed the lime juice over the warm peanuts at the very end, which gave it even more zing.",
+          "tried": ["live.30"]
+        },
+        {
+          "says": "One reader’s family all wanted seconds, and there wasn’t enough. They plan to double it next time, because tofu and noodles come in 16-ounce packages.",
+          "tried": ["live.24"]
+        }
+      ]
+    }
+  ]
+}

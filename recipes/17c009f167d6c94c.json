@@ -1,0 +1,224 @@
+{
+  "id": "17c009f167d6c94c",
+  "sourceHash": "cf0a5a724723",
+  "misfits": [
+    {
+      "source": "1/8 + teaspoon fine grain salt",
+      "problem": "\"1/8 or a little more\" cannot be written as an amount.",
+      "did": "Used \"1/8 teaspoon\" with \"or a little more\" in the note."
+    },
+    {
+      "source": "you can do half rye, half all-purpose flour",
+      "problem": "\"or\" can offer one flour or the other in full, and a half-and-half option would need amounts that the source does not give.",
+      "did": "Said it in the note on flour at the top."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Chocolate Fudge & Tahini Cake",
+      "yield": "Serves 12",
+      "totalMinutes": 65,
+      "equipment": [
+        {"item": "9-inch (8-cup) bundt pan", "qty": "1", "grows": true, "note": "or another pan, as below"},
+        {"item": "sifter or fine-mesh strainer"},
+        {"item": "cooling rack"},
+        {"item": "rimmed baking sheet", "note": "to catch drips of icing"},
+        {"item": "cake tester or toothpick"}
+      ],
+      "before": [
+        {
+          "title": "Choosing a pan",
+          "text": "Don’t be deterred if you don’t have a bundt pan. The author thinks you can get away with a single 13x9 pan or two 8-inch rounds, with a different baking time. Bake until a cake tester or toothpick comes out clean.",
+          "source": ["page.9", "page.18"]
+        },
+        {
+          "title": "Rye or all-purpose",
+          "text": "The author used all rye flour. Whole-grain swaps this big can often make a tough, dry cake, but this one was very tender, and something really nice happens where the rye, coffee and cocoa meet. If you are apprehensive, use all-purpose flour, or half of each.",
+          "source": ["page.8"]
+        },
+        {
+          "title": "Make ahead",
+          "text": "You can make the cake or the icing a day ahead, though the author generally likes to frost cakes on the day they are served. Until then, keep the completely cooled cake covered, and whip the icing again before using it if needed.",
+          "source": ["page.7"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "part": "Cake",
+          "title": "Heat the oven and prepare the pan",
+          "instruction": "Heat the oven to 350°F (180°C) with a rack in the center. Butter and flour a 9-inch (8-cup) bundt pan, or an equivalent.",
+          "ingredients": [{"item": "butter", "note": "for the pan"}, {"item": "flour", "note": "for the pan"}],
+          "makes": "prepared pan",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "sift-dry",
+          "part": "Cake",
+          "title": "Sift the dry ingredients",
+          "instruction": "Sift together the rye or all-purpose flour, sugar, cocoa powder, baking powder, baking soda and salt into a large bowl.",
+          "ingredients": [
+            {"or": [{"qty": "2 1/4 cups", "also": "270 g", "item": "rye flour"}, {"qty": "2 1/4 cups", "also": "270 g", "item": "all-purpose flour"}]},
+            {"qty": "1 1/2 cups", "also": "300 g", "item": "granulated sugar"},
+            {"qty": "3/4 cup plus 1 tablespoon", "also": "65 g", "item": "cocoa powder"},
+            {"qty": "1 1/2 teaspoons", "also": "8 g", "item": "baking powder"},
+            {"qty": "1 1/2 teaspoons", "also": "7 g", "item": "baking soda"},
+            {"qty": "1/2 teaspoon", "item": "salt", "note": "fine-grain"}
+          ],
+          "makes": "dry ingredients",
+          "source": ["2.1"]
+        },
+        {
+          "id": "mix-batter",
+          "part": "Cake",
+          "title": "Mix the batter",
+          "instruction": "In a medium bowl, whisk together the eggs, milk and vanilla. Mix in the melted butter. Pour this wet mixture over the dry ingredients and stir until uniform. Add the coffee and stir until the batter is smooth.",
+          "ingredients": [
+            {"qty": "2", "item": "eggs"},
+            {"qty": "scant 1 cup", "item": "milk"},
+            {"qty": "1 teaspoon", "item": "vanilla extract"},
+            {"qty": "1/3 cup", "also": "80 g", "item": "unsalted butter", "note": "melted and cooled"},
+            {"from": "dry ingredients"},
+            {"qty": "2/3 cup", "also": "160 ml", "item": "hot coffee"}
+          ],
+          "makes": "batter",
+          "source": ["2.2", "2.3", "2.4", "2.5"]
+        },
+        {
+          "id": "bake",
+          "part": "Cake",
+          "title": "Bake 45 to 50 minutes",
+          "instruction": "Pour the batter into the prepared pan. Bake until a cake tester comes out clean, 45 to 50 minutes.",
+          "minutes": {"wait": 45},
+          "ingredients": [{"from": "batter"}, {"from": "prepared pan"}],
+          "asides": [
+            {"kind": "careful", "text": "If your oven runs hot, keep an eye on the cake. It is better to underbake it a shade than to overbake it, because whole-grain flour makes it more likely to end up dry."}
+          ],
+          "makes": "hot cake",
+          "source": ["2.6", "page.18"]
+        },
+        {
+          "id": "cool",
+          "part": "Cake",
+          "title": "Rest 10 minutes, then cool completely",
+          "instruction": "Leave the cake to rest for 10 minutes, then turn it out onto a rack to cool completely.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "hot cake"}],
+          "makes": "cooled cake",
+          "source": ["2.7"]
+        },
+        {
+          "id": "make-icing",
+          "part": "Salted tahini icing",
+          "title": "Make the icing",
+          "instruction": "Whisk together the confectioners’ sugar, salt, vanilla and tahini. Add {2 tablespoons} of the buttermilk, milk or oat milk and stir until smooth and thick. If needed, add another {1 tablespoon} or so to get a consistency you like. It should be somewhere between so thick that it won’t spread down the cake and so thin that it runs right off.",
+          "ingredients": [
+            {"qty": "2 cups", "also": "225 g", "item": "confectioners’ sugar"},
+            {"qty": "1/8 teaspoon", "item": "salt", "note": "fine-grain, or a little more"},
+            {"qty": "1 1/2 teaspoons", "item": "vanilla extract"},
+            {"qty": "3 tablespoons", "item": "tahini"},
+            {"or": [
+              {"qty": "3 tablespoons", "item": "buttermilk"},
+              {"qty": "3 tablespoons", "item": "milk"},
+              {"qty": "3 tablespoons", "item": "oat milk"}
+            ]}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The tahini rounds out the sweetness of the sugar. Its sesame fragrance comes to life as you whisk, balanced by a generous pinch of salt."}
+          ],
+          "makes": "tahini icing",
+          "source": ["3.1", "3.2", "3.3", "3.4", "page.1"]
+        },
+        {
+          "id": "ice-cake",
+          "part": "To finish",
+          "title": "Ice the cake and let it set 10 minutes",
+          "instruction": "To avoid any mess, set the cake on its cooling rack over a rimmed baking sheet. When the cake has cooled completely, slowly pour the icing over it. Let the icing set for 10 minutes or so.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"from": "cooled cake"}, {"from": "tahini icing"}],
+          "source": ["4.1", "4.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "The original cake",
+          "text": "This is adapted from Benjamina Ebuehi’s book The New Way to Cake. She bakes it in three 6-inch pans and finishes it with a tahini buttercream. Buttercream wasn’t going to work on a ridged bundt cake, so the author made an icing to pour over it.",
+          "source": ["intro.1", "page.9", "page.39"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader found the instruction to stir “until uniform” odd. Their rye may have been extra thirsty, but the batter would have been like cookie dough by the time all of the dry ingredients were mixed in. They added the coffee early, and needed a little more than the recipe lists to get a thick batter. The cake’s texture and flavor were fantastic. The author, Heidi, suspects that rye flours vary more than all-purpose flour does.",
+          "tried": [3],
+          "said": ["live.25"],
+          "change": [
+            {"step": "mix-batter", "replace": ["Pour this wet mixture over the dry ingredients and stir until uniform. Add the coffee and stir until the batter is smooth.", "Pour this wet mixture over the dry ingredients and start to stir. Add the coffee early, before all of the dry ingredients are mixed in, and a little more if needed to get a thick batter. Stir until the batter is smooth."]},
+            {"step": "mix-batter", "item": "hot coffee", "set": {"note": "a little more if needed"}}
+          ]
+        },
+        {
+          "says": "One reader baked half the recipe in a 9x5-inch loaf pan in a countertop oven at 350°F, and it took about 32 minutes. It didn’t look like much in the pan, but it rose to the height of a normal cake layer.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader made a quarter of the icing for a half-size cake, and it was plenty to drizzle.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader made it with all rye flour, buttermilk in place of the milk, and mini chocolate chips in the batter. They poured half of the batter into the bundt pan, swirled in tahini, and poured on the rest. They called it delicious.",
+          "tried": [1],
+          "change": [
+            {"step": "sift-dry", "item": "rye flour", "remove": true},
+            {"step": "sift-dry", "add": {"qty": "2 1/4 cups", "also": "270 g", "item": "rye flour"}},
+            {"step": "sift-dry", "replace": ["the rye or all-purpose flour", "the rye flour"]},
+            {"step": "mix-batter", "item": "milk", "set": {"item": "buttermilk"}},
+            {"step": "mix-batter", "replace": ["whisk together the eggs, milk and vanilla", "whisk together the eggs, buttermilk and vanilla"]},
+            {"step": "mix-batter", "add": {"item": "mini chocolate chips", "note": "amount not given"}},
+            {"step": "mix-batter", "replace": ["stir until the batter is smooth.", "stir until the batter is smooth. Stir in the chocolate chips."]},
+            {"step": "bake", "add": {"item": "tahini", "note": "amount not given"}},
+            {"step": "bake", "replace": ["Pour the batter into the prepared pan.", "Pour half of the batter into the prepared pan. Swirl in some tahini, then pour on the rest of the batter."]}
+          ]
+        },
+        {
+          "says": "One reader baked for family who can’t eat dairy. They used cold-pressed sunflower oil in place of the butter and unsweetened soy milk in place of the milk, and prepared the pan with sunflower oil and buckwheat flour. They went by weight. The cake was delicious.",
+          "tried": ["live.10"],
+          "change": [
+            {"step": "prepare-pan", "item": "butter", "set": {"item": "sunflower oil"}},
+            {"step": "prepare-pan", "item": "flour", "set": {"item": "buckwheat flour"}},
+            {"step": "prepare-pan", "replace": ["Butter and flour a 9-inch (8-cup) bundt pan, or an equivalent.", "Brush a 9-inch (8-cup) bundt pan, or an equivalent, with sunflower oil and dust it with buckwheat flour."]},
+            {"step": "mix-batter", "item": "milk", "set": {"item": "soy milk", "note": "unsweetened"}},
+            {"step": "mix-batter", "replace": ["whisk together the eggs, milk and vanilla. Mix in the melted butter.", "whisk together the eggs, soy milk and vanilla. Mix in the sunflower oil."]},
+            {"step": "mix-batter", "item": "unsalted butter", "set": {"qty": "80 g", "also": null, "item": "sunflower oil", "note": "cold-pressed"}}
+          ]
+        },
+        {
+          "says": "One reader kept all of the sugar, though they were tempted to cut it. The cake by itself was not overly sweet. The icing was delicious but very sweet.",
+          "tried": ["live.10"]
+        },
+        {
+          "says": "One reader’s cake was a bit like a malty bran muffin in flavor and texture, perhaps because their rye flour was coarsely ground. They had also made it without dairy. Next time they would scatter chocolate chunks on the batter just before it goes into the oven, for more chocolate flavor and richness, or use ganache in place of the icing. The author, Heidi, loved the idea of the chunks, especially with a coarser rye flour.",
+          "tried": ["live.10"],
+          "said": ["live.11"]
+        },
+        {
+          "says": "One reader used only white flour. The cake was delicious and very easy.",
+          "tried": ["live.20"],
+          "change": [
+            {"step": "sift-dry", "item": "rye flour", "remove": true},
+            {"step": "sift-dry", "add": {"qty": "2 1/4 cups", "also": "270 g", "item": "all-purpose flour"}},
+            {"step": "sift-dry", "replace": ["the rye or all-purpose flour", "the all-purpose flour"]}
+          ]
+        },
+        {
+          "says": "Asked whether the rye flour was dark, the author, Heidi, thought so, but was not sure after so long.",
+          "said": ["live.13"]
+        },
+        {
+          "says": "Asked about using buckwheat flour in place of the rye, the author, Heidi, said to give it a go and imagined it could be nice.",
+          "said": ["live.15"]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [2]
+}

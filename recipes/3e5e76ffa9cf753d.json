@@ -1,0 +1,136 @@
+{
+  "id": "3e5e76ffa9cf753d",
+  "sourceHash": "52330eeb29bf",
+  "misfits": [
+    {
+      "source": "½ tsp. Diamond Crystal or ¼ tsp. Morton kosher salt",
+      "problem": "Two brands of one food, in different amounts. \"or\" is meant for different foods, and \"also\" for the same food in the same amount.",
+      "did": "Used \"or\" with the brand in each note."
+    },
+    {
+      "source": "Zest and juice of 1 lime",
+      "problem": "The amount is \"all of it\" for both rows, and the zest and juice rows cannot say so.",
+      "did": "Put the 1 lime in \"buy\", and \"all of it\" in the notes on rows that have no amount."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Thai Roast Chicken Thighs With Coconut Rice",
+      "yield": "Serves 4",
+      "buy": [
+        {"qty": "1", "item": "lime", "note": "zested, then juiced, for the marinade", "gives": ["lime zest", "lime juice"]},
+        {"qty": "1 (13.5-ounce) can", "item": "coconut milk", "note": "unsweetened", "gives": ["coconut milk"]}
+      ],
+      "equipment": [
+        {"item": "medium cast-iron skillet", "qty": "1", "grows": true},
+        {"item": "medium saucepan with a lid"}
+      ],
+      "steps": [
+        {
+          "id": "make-marinade",
+          "part": "Chicken and cabbage",
+          "title": "Make the marinade",
+          "instruction": "In a large bowl, whisk together the lime zest and juice, grated ginger, garlic, coconut palm sugar or light brown sugar, fish sauce, coconut milk, olive oil and pepper. Set aside {1/4 cup} of this marinade for serving.",
+          "ingredients": [
+            {"item": "lime zest", "note": "all of it"},
+            {"item": "lime juice", "note": "all of it"},
+            {"qty": "1 (1-inch) piece", "item": "fresh ginger", "note": "peeled and finely grated"},
+            {"qty": "2 cloves", "item": "garlic", "note": "finely chopped"},
+            {"or": [
+              {"qty": "1/3 cup", "item": "coconut palm sugar"},
+              {"qty": "1/3 cup", "item": "light brown sugar", "note": "packed"}
+            ]},
+            {"qty": "1/4 cup", "item": "fish sauce"},
+            {"qty": "1/2 cup", "item": "coconut milk", "note": "unsweetened"},
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "2 teaspoons", "item": "black pepper", "note": "freshly ground"}
+          ],
+          "makes": ["marinade", "reserved marinade"],
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "marinate-chicken",
+          "part": "Chicken and cabbage",
+          "title": "Marinate the chicken at least 1 hour",
+          "instruction": "Put the chicken in the marinade left in the bowl and toss to coat. Cover and chill for at least 1 hour and up to 12 hours.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [
+            {"from": "marinade"},
+            {"qty": "2 pounds", "also": "4 to 6", "item": "chicken thighs", "note": "skin-on, bone-in"}
+          ],
+          "makes": "marinated chicken",
+          "source": ["1.3", "1.4"]
+        },
+        {
+          "id": "assemble-skillet",
+          "part": "Chicken and cabbage",
+          "title": "Heat the oven and set the chicken on the cabbage",
+          "instruction": "Heat the oven to 400°F. Generously brush the cabbage wedges on both sides with olive oil and season with salt and pepper. Arrange them in a medium cast-iron skillet with a cut side down. Take the chicken out of the marinade and set it on top of the cabbage, skin side up. Season the chicken with salt and pepper.",
+          "ingredients": [
+            {"qty": "1/2 medium head", "item": "green cabbage", "note": "stem trimmed, sliced into 1-inch-thick wedges"},
+            {"item": "extra-virgin olive oil", "note": "for brushing"},
+            {"item": "kosher salt", "note": "to season"},
+            {"item": "black pepper", "note": "freshly ground, to season"},
+            {"from": "marinated chicken"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The cabbage lining the skillet catches every drop of the rich chicken juices as it becomes melt-in-your-mouth tender."}
+          ],
+          "makes": "skillet of chicken and cabbage",
+          "source": ["2.1", "2.2", "2.3", "2.4", "page.1"]
+        },
+        {
+          "id": "roast",
+          "part": "Chicken and cabbage",
+          "title": "Roast 35 minutes, then 5 to 7 minutes hotter",
+          "instruction": "Roast for 35 minutes. Raise the oven temperature to 450°F and keep roasting until the chicken thighs are browned and crispy, 5 to 7 minutes more, rotating the pan halfway through this time.",
+          "minutes": {"wait": 40},
+          "ingredients": [{"from": "skillet of chicken and cabbage"}],
+          "makes": "roast chicken and cabbage",
+          "source": ["2.5", "2.6"]
+        },
+        {
+          "id": "cook-rice",
+          "during": "roast",
+          "part": "Coconut rice",
+          "title": "Cook the coconut rice",
+          "instruction": "While the chicken roasts, put the rice, ginger slices, the rest of the coconut milk, the salt and the water in a medium saucepan and bring to a boil over medium-high heat. Reduce the heat, cover, and simmer until the liquid is absorbed, 15 to 20 minutes. Take the pan off the heat. Fish out the ginger slices and discard them. Cover the pan again and let the rice sit until you are ready to serve.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"qty": "1 cup", "item": "jasmine rice", "note": "white, rinsed until the water runs clear"},
+            {"qty": "3 slices", "item": "fresh ginger", "note": "peeled"},
+            {"qty": "1 cup", "item": "coconut milk", "note": "unsweetened, the rest of the can"},
+            {"or": [
+              {"qty": "1/2 teaspoon", "item": "kosher salt", "note": "Diamond Crystal"},
+              {"qty": "1/4 teaspoon", "item": "kosher salt", "note": "Morton"}
+            ]},
+            {"qty": "1 cup", "item": "water"}
+          ],
+          "makes": "coconut rice",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6", "3.7"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve",
+          "instruction": "Arrange the chicken on a platter. Drizzle it with the reserved marinade and top with the cilantro. Serve with the cabbage, the coconut rice, and lime wedges for squeezing over.",
+          "ingredients": [
+            {"from": "roast chicken and cabbage"},
+            {"from": "reserved marinade"},
+            {"item": "cilantro", "note": "leaves with tender stems"},
+            {"from": "coconut rice"},
+            {"item": "lime", "note": "cut into wedges"}
+          ],
+          "source": ["4.1", "4.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Where it comes from",
+          "text": "Diana Yen, who wrote this recipe, was inspired by the rotisserie chicken at Uncle Boon’s, a New York restaurant that has since closed. The chickens turned on spits, with heads of cabbage to catch all the juices. Using thighs is a more approachable way to get those flavors at home.",
+          "source": ["page.1"]
+        }
+      ]
+    }
+  ]
+}

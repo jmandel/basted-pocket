@@ -1,0 +1,427 @@
+{
+  "id": "a2d875fbb3aca080",
+  "sourceHash": "e66c23330698",
+  "description": "A Korean rice bowl of sautéed and seasoned vegetables (namul), hot pepper paste (gochujang) and seasoned raw beef (yukhoe), topped with an egg yolk.",
+  "incomplete": "The saved copy has no amounts for the rice, soybean sprouts, spinach, carrot, red bell pepper, zucchini, cucumber, beef or green onion, and its directions start with the spinach already blanched.",
+  "corrections": [
+    "The saved copy lost most of the ingredient list. The rice, soybean sprouts, spinach, carrot, red bell pepper, zucchini, cucumber, beef and green onion are named only in its directions, without main amounts. The original page has them.",
+    "The saved copy never says how to blanch the spinach.",
+    "The saved copy runs together two ways to serve this, in ordinary bowls and in earthenware bowls heated on the stove, with no headings. Here the second is given as another way to do the same step."
+  ],
+  "misfits": [
+    {
+      "source": "1 ounce dried bellflower roots (doraji), soaked in cold water for 18 to 24 hours.",
+      "problem": "The only words about the soak are in an ingredient line, and the lines of a saved recipe have no number to cite, so a step or \"before\" entry made from one has no source.",
+      "did": "Wrote the soak as a step and a \"before\" entry, and cited the first sentence that uses the roots (6.3), which does not mention soaking."
+    },
+    {
+      "source": "Serve: two complete methods, one in bowls and one in earthenware bowls on the burner",
+      "problem": "Two whole methods for the end of the recipe share most of their steps. An \"or\" aside cannot carry its own ingredients, so the sesame oil for the bottoms of the earthenware bowls and the 1 tablespoon of gochujang a serving have no rows.",
+      "did": "Put the earthenware method in an \"or\" aside, with its amounts in the words."
+    },
+    {
+      "source": "Each portion will be a little more than 1 cup of rice.",
+      "problem": "The only sign of how much rice to cook is a rough amount for each portion, which \"qty\" cannot hold.",
+      "did": "Said \"amount not saved\" on the rice and kept the amount for each portion in the step."
+    },
+    {
+      "source": "Reader note 45: i just skip two ingredients, fernbrake (gosari) and dried bellflower roots (doraji)",
+      "problem": "A change can remove the soaking step, but not the \"before\" entry that tells you to start soaking a day ahead.",
+      "did": "Left the \"before\" entry in place."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Bibimbap (Mixed Rice with Vegetables)",
+      "yield": "Serves 4",
+      "totalMinutes": 76,
+      "equipment": [
+        {"item": "large platter", "note": "to hold the vegetables as they are ready"},
+        {"item": "pressure cooker", "note": "if you start with dried fernbrake"},
+        {"item": "earthenware bowls, 4 to 6 cups each", "qty": "4", "grows": true, "note": "only to serve it sizzling hot"}
+      ],
+      "buy": [{"qty": "4", "item": "eggs", "note": "for their yolks", "gives": ["egg yolks"]}],
+      "before": [
+        {"title": "Start a day ahead", "text": "Dried bellflower roots need to soak in cold water for 18 to 24 hours.", "source": ["6.3"]}
+      ],
+      "steps": [
+        {
+          "id": "soak-bellflower",
+          "title": "Soak the bellflower roots 18 to 24 hours",
+          "instruction": "Soak the dried bellflower roots (doraji) in cold water for 18 to 24 hours.",
+          "minutes": {"wait": 1080},
+          "ingredients": [{"qty": "1 ounce", "item": "dried bellflower roots", "note": "doraji, to soak in cold water for 18 to 24 hours"}],
+          "makes": "soaked bellflower roots",
+          "source": ["6.3"]
+        },
+        {
+          "id": "boil-fernbrake",
+          "title": "If your fernbrake is dried, pressure-cook it",
+          "instruction": "You can use presoaked or fresh fernbrake (gosari) straight away. Dried fernbrake has to be made ready to eat, which is fast if you have a pressure cooker. Wash it and boil it with the water in the pressure cooker for 30 minutes. Drain it, rinse it in cold water a couple of times, and drain again. It should make {4 ounces}.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"or": [
+              {"item": "fernbrake", "note": "gosari, presoaked or fresh; amount not saved"},
+              [{"qty": "1/2 ounce", "item": "fernbrake", "note": "gosari, dried"}, {"qty": "5 cups", "item": "water"}]
+            ]}
+          ],
+          "makes": "ready fernbrake",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5", "1.6"]
+        },
+        {
+          "id": "boil-sprouts",
+          "title": "Boil the soybean sprouts 20 minutes",
+          "instruction": "Put the soybean sprouts in a pot and add the water and salt. Cover and cook over medium-high heat for 20 minutes. Take the sprouts out with tongs and put them in a bowl, leaving about {1/2 cup} of sprouts in the pot with the cooking water. This is the soup to serve with the bibimbap later.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"item": "soybean sprouts", "note": "amount not saved"},
+            {"qty": "4 cups", "item": "water"},
+            {"qty": "2 or 3 teaspoons", "item": "kosher salt"}
+          ],
+          "makes": ["boiled sprouts", "soybean sprout soup"],
+          "source": ["2.1", "2.2", "2.3", "2.4"]
+        },
+        {
+          "id": "season-sprouts",
+          "title": "Season the sprouts",
+          "instruction": "In a bowl, mix the sprouts by hand with the salt, garlic and sesame oil. Put them on a large platter.",
+          "ingredients": [
+            {"from": "boiled sprouts"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt"},
+            {"qty": "1 teaspoon", "item": "garlic", "note": "minced"},
+            {"qty": "2 teaspoons", "item": "toasted sesame oil"}
+          ],
+          "makes": "seasoned sprouts",
+          "source": ["2.5", "2.6"]
+        },
+        {
+          "id": "season-spinach",
+          "title": "Season the spinach",
+          "instruction": "Cut up the blanched spinach a few times and put it in a bowl. Mix it by hand with the garlic, sesame oil, salt and sesame seeds. Cover it and put it next to the soybean sprouts on the platter.",
+          "ingredients": [
+            {"item": "spinach", "unclear": true, "note": "blanched; amount not saved"},
+            {"qty": "1 teaspoon", "item": "garlic", "note": "minced"},
+            {"qty": "1 teaspoon", "item": "toasted sesame oil"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt"},
+            {"qty": "1 teaspoon", "item": "toasted sesame seeds"}
+          ],
+          "makes": "seasoned spinach",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "cut-vegetables",
+          "title": "Cut and salt the vegetables",
+          "instruction": "Cut the carrot into matchsticks, put them in a bowl and mix with a pinch of the salt. Let them stand for 5 to 10 minutes, until they sweat. Cut the red bell pepper in half, take out the seeds, slice it into strips and put them in a bowl. Cut the zucchini into matchsticks and mix them with {1/2 teaspoon} of the salt. Cut the cucumber in half lengthwise, slice it thinly crosswise, and mix it with {1/4 teaspoon} of the salt.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"item": "carrot", "note": "amount not saved"},
+            {"qty": "1 pinch", "item": "kosher salt", "note": "for the carrot"},
+            {"item": "red bell pepper", "note": "amount not saved"},
+            {"item": "zucchini", "note": "amount not saved"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt", "note": "for the zucchini"},
+            {"item": "cucumber", "note": "amount not saved"},
+            {"qty": "1/4 teaspoon", "item": "kosher salt", "note": "for the cucumber"}
+          ],
+          "makes": ["salted carrot", "pepper strips", "salted zucchini", "salted cucumber"],
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7"]
+        },
+        {
+          "id": "season-beef",
+          "title": "Season the beef",
+          "instruction": "Cut the beef into matchsticks and put them in a bowl. Mix in the garlic, soy sauce, honey or sugar, sesame oil and sesame seeds with a spoon. Cover and keep in the fridge until you are ready to use it.",
+          "ingredients": [
+            {"item": "beef", "unclear": true, "note": "amount not saved"},
+            {"qty": "1 tablespoon", "item": "garlic", "note": "minced"},
+            {"qty": "1 tablespoon", "item": "soy sauce"},
+            {"or": [{"qty": "1 tablespoon", "item": "honey"}, {"qty": "1 tablespoon", "item": "sugar"}]},
+            {"qty": "2 teaspoons", "item": "toasted sesame oil"},
+            {"qty": "1 teaspoon", "item": "toasted sesame seeds"}
+          ],
+          "makes": "seasoned raw beef",
+          "source": ["5.1", "5.2", "5.3"]
+        },
+        {
+          "id": "cut-fernbrake",
+          "title": "Cut the fernbrake",
+          "instruction": "Cut the fernbrake (gosari) a few times into bite-size pieces. Set aside.",
+          "ingredients": [{"from": "ready fernbrake"}],
+          "makes": "cut fernbrake",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "rub-bellflower",
+          "title": "Rub the bellflower roots with salt",
+          "instruction": "Put the soaked bellflower roots in a large bowl and add the salt. Rub them for a minute, to wilt them slightly and release some of the bitterness. Rinse them in cold water a couple of times and drain. If some of the roots are too thick, split them lengthwise. Set aside.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "soaked bellflower roots"},
+            {"qty": "1 or 2 tablespoons", "item": "kosher salt"}
+          ],
+          "makes": "wilted bellflower roots",
+          "source": ["6.3", "6.4", "6.5", "6.6", "6.7", "6.8"]
+        },
+        {
+          "id": "saute-carrot",
+          "title": "Sauté the carrot",
+          "instruction": "Heat a pan over medium-high heat. Squeeze the excess water out of the carrot. Add a few drops of vegetable oil to the pan and sauté the carrot for 1 minute. Put it on the platter next to the soybean sprouts and spinach. Clean the pan with a wet paper towel, or wash it.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "salted carrot"},
+            {"item": "vegetable oil", "note": "a few drops"}
+          ],
+          "makes": "sautéed carrot",
+          "source": ["7.1", "7.2", "7.3", "7.4", "7.5"]
+        },
+        {
+          "id": "saute-cucumber",
+          "title": "Sauté the cucumber",
+          "instruction": "Heat a few drops of vegetable oil in the pan, and squeeze the excess water out of the cucumber. Sauté the cucumber with the garlic and a few drops of sesame oil for 30 seconds. Put it on the platter. Clean the pan.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "salted cucumber"},
+            {"item": "vegetable oil", "note": "a few drops"},
+            {"qty": "1/2 teaspoon", "item": "garlic", "note": "minced"},
+            {"item": "toasted sesame oil", "note": "a few drops"}
+          ],
+          "makes": "sautéed cucumber",
+          "source": ["8.1", "8.2", "8.3", "8.4"]
+        },
+        {
+          "id": "saute-pepper",
+          "title": "Sauté the red bell pepper",
+          "instruction": "Heat the pan with a few drops of vegetable oil. Add the red bell pepper and sprinkle a pinch of salt over the top. Sauté for 30 seconds. Put it on the platter. Clean the pan.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "pepper strips"},
+            {"item": "vegetable oil", "note": "a few drops"},
+            {"qty": "1 pinch", "item": "kosher salt"}
+          ],
+          "makes": "sautéed pepper",
+          "source": ["9.1", "9.2", "9.3", "9.4", "9.5"]
+        },
+        {
+          "id": "saute-zucchini",
+          "title": "Sauté the zucchini",
+          "instruction": "Heat the pan, and squeeze the excess water out of the zucchini. Add a few drops of vegetable oil and sauté the zucchini with the garlic, green onion and a drop of sesame oil for 1 minute, until slightly softened. Put it on the platter. Clean the pan.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "salted zucchini"},
+            {"item": "vegetable oil", "note": "a few drops"},
+            {"qty": "1 teaspoon", "item": "garlic", "note": "minced"},
+            {"qty": "1 tablespoon", "item": "green onion", "note": "chopped"},
+            {"item": "toasted sesame oil", "note": "a drop"}
+          ],
+          "makes": "sautéed zucchini",
+          "source": ["10.1", "10.2", "10.3", "10.4"]
+        },
+        {
+          "id": "saute-bellflower",
+          "title": "Sauté the bellflower roots",
+          "instruction": "Heat the pan with a few drops of vegetable oil. Add the bellflower roots and sauté for 2 to 3 minutes. Lower the heat to medium so that they do not brown. Add the garlic and a drop of sesame oil, and stir for another minute, until a little softened. Put them on the platter. Clean the pan.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "wilted bellflower roots"},
+            {"item": "vegetable oil", "note": "a few drops"},
+            {"qty": "1 teaspoon", "item": "garlic", "note": "minced"},
+            {"item": "toasted sesame oil", "note": "a drop"}
+          ],
+          "makes": "sautéed bellflower roots",
+          "source": ["11.1", "11.2", "11.3", "11.4", "11.5", "11.6", "11.7"]
+        },
+        {
+          "id": "saute-fernbrake",
+          "title": "Sauté the fernbrake",
+          "instruction": "Heat the pan and add a few drops of vegetable oil. Stir the fernbrake for 2 minutes, until a little softened. Add the garlic, soy sauce and sugar, and keep stirring for another minute. Put it on the platter.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "cut fernbrake"},
+            {"item": "vegetable oil", "note": "a few drops"},
+            {"qty": "1/2 teaspoon", "item": "garlic", "note": "minced"},
+            {"qty": "2 teaspoons", "item": "soy sauce"},
+            {"qty": "2 teaspoons", "item": "sugar"}
+          ],
+          "makes": "sautéed fernbrake",
+          "source": ["12.1", "12.2", "12.3", "12.4", "12.5"]
+        },
+        {
+          "id": "fill-bowls",
+          "part": "To serve",
+          "title": "Reheat the soup and fill the bowls",
+          "instruction": "Reheat the soybean sprout soup. Divide the cooked rice into {4} portions, each a little more than {=1 cup}, and put them in {4} bowls. Arrange the vegetables and beef on the rice. Top each with an egg yolk and gochujang.",
+          "ingredients": [
+            {"from": "soybean sprout soup"},
+            {"item": "rice", "note": "cooked; amount not saved"},
+            {"from": "seasoned sprouts"},
+            {"from": "seasoned spinach"},
+            {"from": "sautéed carrot"},
+            {"from": "sautéed cucumber"},
+            {"from": "sautéed pepper"},
+            {"from": "sautéed zucchini"},
+            {"from": "sautéed bellflower roots"},
+            {"from": "sautéed fernbrake"},
+            {"from": "seasoned raw beef"},
+            {"qty": "4", "item": "egg yolks"},
+            {"item": "gochujang", "note": "Korean hot pepper paste, to top the bowls"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "If you prefer your eggs and beef cooked, make sunny-side-up eggs and slightly pan-fry the beef before you put them on the rice."},
+            {"kind": "or", "text": "To serve it in earthenware bowls, use {4} that are big enough to hold {=4 to 6 cups} each. Put a few drops of toasted sesame oil in the bottom of each bowl, then divide the rice among them. Arrange the vegetables and beef on the rice, and top each serving with an egg yolk and {=1 tablespoon} of gochujang. Set each bowl on a burner and heat over medium-high heat until you hear a ticking, crackling sound coming from the rice."}
+          ],
+          "makes": ["filled bowls", "hot soup"],
+          "source": ["13.1", "13.2", "13.3", "13.4", "13.5", "13.6", "14.1", "14.2", "14.3", "14.4", "14.5", "14.6", "14.7", "14.8", "14.9"]
+        },
+        {
+          "id": "garnish-serve",
+          "part": "To serve",
+          "title": "Garnish and serve right away",
+          "instruction": "Sprinkle the bibimbap with the sesame seeds and drizzle with sesame oil to taste. Ladle the soup into small bowls and sprinkle some green onion over the top. Serve right away, with more gochujang on the side.",
+          "ingredients": [
+            {"from": "filled bowls"},
+            {"item": "toasted sesame seeds", "note": "to sprinkle on top"},
+            {"item": "toasted sesame oil", "note": "to taste"},
+            {"from": "hot soup"},
+            {"item": "green onion", "note": "chopped, for the soup"},
+            {"item": "gochujang", "note": "Korean hot pepper paste, to serve on the side"}
+          ],
+          "makes": "bibimbap",
+          "source": ["13.7", "13.8", "13.9", "14.10", "14.11", "14.12"]
+        },
+        {
+          "id": "mix-eat",
+          "part": "To serve",
+          "title": "Mix it all together and eat",
+          "instruction": "Gently but firmly mix everything together in the bowl with your spoon. Try not to crush the more delicate ingredients. Eat with your spoon.",
+          "ingredients": [{"from": "bibimbap"}],
+          "source": ["15.1", "15.2", "15.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "This is easy to adapt to whatever you have on hand, one reader says. They often make it to use up vegetables, and sometimes side dishes such as seasoned soybean sprouts or radish. Maangchi agrees, but she never skips the soybean sprouts, which add a great crunchy texture. Two more readers made it without all of the ingredients, and it was still really tasty.",
+          "tried": [2, 21, 34],
+          "said": [3]
+        },
+        {
+          "says": "One reader asked whether the sprouts should really boil for 20 minutes and not be blanched for 30 seconds to 2 minutes, thinking they were mung bean sprouts. They are soybean sprouts, another answers, which are quite a bit more resilient.",
+          "said": [8, 9]
+        },
+        {
+          "says": "One reader could not find fernbrake or bellflower root anywhere nearby and skipped both. It was still very delicious. Maangchi says to include them if you ever find them, because you will really love them too.",
+          "tried": [45],
+          "said": [46],
+          "change": [
+            {"step": "soak-bellflower", "removeStep": true},
+            {"step": "boil-fernbrake", "removeStep": true},
+            {"step": "cut-fernbrake", "removeStep": true},
+            {"step": "rub-bellflower", "removeStep": true},
+            {"step": "saute-bellflower", "removeStep": true},
+            {"step": "saute-fernbrake", "removeStep": true},
+            {"step": "fill-bowls", "item": "sautéed bellflower roots", "remove": true},
+            {"step": "fill-bowls", "item": "sautéed fernbrake", "remove": true}
+          ]
+        },
+        {
+          "says": "One reader’s Asian supermarket had no fernbrake or bellflower root. They used mushrooms in place of both, and it was a hit.",
+          "tried": [23]
+        },
+        {
+          "says": "One reader uses oyster mushrooms in place of the bellflower roots, and wood ear mushrooms in place of the fernbrake, to keep the balance of colors. They leave out the zucchini and red bell pepper, and sometimes use fresh lettuce in place of the spinach.",
+          "tried": [26]
+        },
+        {
+          "says": "One reader avoids fernbrake because their mother said it is difficult to handle, and that cooking it the wrong way could result in poisoning. The kind in their country stays green when cooked. Another, who watched it being prepared in the Korean countryside, says the young curly shoots were dried in the sun for a day or so until they turned brown, then usually just soaked in water before they were used.",
+          "said": [26, 27]
+        },
+        {
+          "says": "One reader who cannot eat raw egg because of salmonella uses egg jidan (gyeran jidan), which keeps the beautiful color. Two others had it with a fried egg.",
+          "tried": [26, 43, 47]
+        },
+        {
+          "says": "Raw beef will cook a little when you mix it with the hot rice underneath, Maangchi says.",
+          "said": [39]
+        },
+        {
+          "says": "One reader’s sister especially loved the honey-marinated beef.",
+          "tried": [21]
+        },
+        {
+          "says": "One reader used chicken or sautéed sausage in place of the beef.",
+          "tried": [26]
+        },
+        {
+          "says": "One reader has made this five times. One time they used jasmine rice, mushrooms and chicken bulgogi (dak bulgogi), without the fernbrake, bellflower root or beef.",
+          "tried": [50]
+        },
+        {
+          "says": "One reader left out the beef, made barley rice and added more vegetables.",
+          "tried": [14]
+        },
+        {
+          "says": "Several readers made it without meat. One used tofu in place of the beef for some of the family. One used Maangchi’s dubu-gangjeong, a tofu dish, and it was really delicious. One made it with eggplant (gaji namul), enoki mushrooms, tofu and bok choy. One used a vegan bulgogi and poured a vegan egg yolk on top.",
+          "tried": [18, 11, 32, 22]
+        },
+        {
+          "says": "One reader who likes milder food kept the gochujang to 2 tablespoons, and loved it. They had to visit three Chinese markets to find the paste.",
+          "tried": [6],
+          "change": [
+            {"step": "fill-bowls", "item": "gochujang", "set": {"qty": "2 tablespoons"}},
+            {"step": "fill-bowls", "replace": ["an egg yolk and {=1 tablespoon} of gochujang", "an egg yolk and a share of the gochujang"]},
+            {"step": "garnish-serve", "item": "gochujang", "remove": true},
+            {"step": "garnish-serve", "replace": ["Serve right away, with more gochujang on the side.", "Serve right away."]}
+          ]
+        },
+        {
+          "says": "For cooks in Indonesia, one reader who found Korean ingredients hard to find and expensive makes a paste to use in place of the gochujang. Mix 1 red chile, 3 shallots, 2 cloves of garlic, 1 candlenut and about 1 cm of ginger. Sauté the mixture with 1 tablespoon of vegetable oil, a bay leaf, a pinch each of salt and white pepper, 50 ml of water and 1 tablespoon of sweet soy sauce, until the water has reduced and the paste is thick again.",
+          "tried": [28],
+          "change": [
+            {
+              "step": "saute-fernbrake",
+              "addStep": {
+                "id": "make-chile-paste",
+                "title": "Make the chile paste",
+                "instruction": "Mix the chile, shallots, garlic, candlenut and ginger. Sauté the mixture with the vegetable oil, bay leaf, salt, white pepper, water and sweet soy sauce until the water has reduced and the paste is thick again.",
+                "ingredients": [
+                  {"qty": "1", "item": "red chile"},
+                  {"qty": "3", "item": "shallots"},
+                  {"qty": "2 cloves", "item": "garlic"},
+                  {"qty": "1", "item": "candlenut"},
+                  {"qty": "about 1 cm", "item": "fresh ginger"},
+                  {"qty": "1 tablespoon", "item": "vegetable oil"},
+                  {"qty": "1", "item": "bay leaf", "unclear": true},
+                  {"qty": "1 pinch", "item": "salt"},
+                  {"qty": "1 pinch", "item": "white pepper", "note": "powder"},
+                  {"qty": "50 ml", "item": "water"},
+                  {"qty": "1 tablespoon", "item": "sweet soy sauce"}
+                ],
+                "makes": "chile paste"
+              }
+            },
+            {"step": "fill-bowls", "item": "gochujang", "remove": true},
+            {"step": "fill-bowls", "add": {"from": "chile paste"}},
+            {"step": "fill-bowls", "replace": ["Top each with an egg yolk and gochujang.", "Top each with an egg yolk and chile paste."]},
+            {"step": "fill-bowls", "replace": ["an egg yolk and {=1 tablespoon} of gochujang", "an egg yolk and some of the chile paste"]},
+            {"step": "garnish-serve", "item": "gochujang", "remove": true},
+            {"step": "garnish-serve", "replace": ["with more gochujang on the side", "with the rest of the chile paste on the side"]}
+          ]
+        },
+        {
+          "says": "One reader made the earthenware-bowl version (dolsot bibimbap) for the first time. It took a bit of time but was well worth the effort.",
+          "tried": [49]
+        },
+        {
+          "says": "One reader turned it into lunches for the week ahead. All they need to add is a fried egg and a scoop of what they call gochugaru.",
+          "tried": [43]
+        },
+        {
+          "says": "One reader asked whether the vegetables should be served hot, or cold and warmed a little by the rice. Nobody answered.",
+          "said": [19]
+        },
+        {
+          "says": "Several readers had kimchi with it, and one of them dumplings too. One likes it with soybean paste soup (doenjangguk), seaweed (gim), kimchi and pickles, and says it is really good to wrap spoonfuls of bibimbap in the seaweed. One served it to friends with braised potatoes (algamja-jorim) and two other bought side dishes.",
+          "tried": [30, 32, 45, 2, 41]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 4, 5, 7, 10, 12, 13, 15, 16, 17, 20, 24, 25, 29, 31, 33, 35, 36, 37, 38, 40, 42, 44, 48]
+}

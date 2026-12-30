@@ -1,0 +1,115 @@
+{
+  "id": "3529a0a7e35a03ef",
+  "sourceHash": "2b68da3dc750",
+  "corrections": [
+    "The steps add black pepper, which the ingredient list leaves out, so it has no amount.",
+    "The page gives 50 minutes in all. That does not cover the couple of hours or more that the koftes need in the fridge."
+  ],
+  "misfits": [
+    {
+      "source": "3 small-medium onions",
+      "problem": "\"3 small to medium\" is not an amount the site can read, so the size cannot help with the weight.",
+      "did": "Put the size in the note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Red Lentil Kofte",
+      "yield": "Makes 25 to 30 pieces",
+      "totalMinutes": 50,
+      "equipment": [{"item": "saucepan with a tight-fitting lid"}],
+      "before": [
+        {"title": "Plan ahead", "text": "The koftes need at least a couple of hours in the fridge before you serve them. They are served cold, so you can make them in advance.", "source": ["6.1", "intro.3"]}
+      ],
+      "steps": [
+        {
+          "id": "cook-lentils",
+          "title": "Cook the lentils",
+          "instruction": "Put the lentils in a saucepan, add the cold water and bring to a boil. Turn the heat to low and simmer until the lentils have absorbed all the water and are thoroughly cooked. If necessary, add a little more water. Turn off the heat, and go straight on to the bulgur.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"qty": "1 1/2 cups", "item": "red lentils"}, {"qty": "3 cups", "item": "water", "note": "cold, plus a little more if needed"}],
+          "makes": "cooked lentils",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "steam-bulgur",
+          "title": "Steam the bulgur in the lentils 15 to 20 minutes",
+          "instruction": "Immediately stir the bulgur into the lentils. Close the lid tightly and let everything steam for 15 to 20 minutes.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "cooked lentils"}, {"qty": "1 cup", "item": "bulgur", "note": "fine"}],
+          "makes": "lentil-bulgur mix",
+          "source": ["2.1"]
+        },
+        {
+          "id": "cook-onions",
+          "during": "steam-bulgur",
+          "title": "Cook the onions and tomato paste",
+          "instruction": "Sauté the onions in the oil with the sugar over medium heat until pink and soft, about 5 minutes. Add the tomato paste and sauté for another 2 minutes. Let cool to room temperature.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"qty": "3", "item": "onions", "note": "small to medium, very finely chopped"},
+            {"qty": "2 tablespoons", "item": "olive oil", "note": "for sautéing"},
+            {"qty": "1 pinch", "item": "brown sugar"},
+            {"qty": "2 tablespoons", "item": "tomato paste"}
+          ],
+          "makes": "cooled onions",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "knead-mixture",
+          "title": "Season and knead the mixture",
+          "instruction": "Stir the onions into the lentil-bulgur mix. Add the salt, black pepper, cumin, sumac, chile flakes, cayenne, lemon juice and olive oil. Mix and knead everything until it is doughy enough to form the koftes. Taste it at this stage, and add more spices if you like.",
+          "ingredients": [
+            {"from": "cooled onions"},
+            {"from": "lentil-bulgur mix"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "amount not given"},
+            {"qty": "1 teaspoon", "item": "ground cumin"},
+            {"qty": "1 teaspoon", "item": "sumac"},
+            {"qty": "1/2 teaspoon", "item": "chile flakes"},
+            {"qty": "1 pinch", "item": "cayenne"},
+            {"qty": "1/2", "item": "lemon", "note": "juiced"},
+            {"qty": "5 tablespoons", "item": "olive oil"}
+          ],
+          "makes": "kofte mixture",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "shape-koftes",
+          "title": "Add the herbs and shape the koftes",
+          "instruction": "Add the scallions and parsley and mix well with your hands. Form the mixture between your hands into small to medium koftes.",
+          "ingredients": [
+            {"from": "kofte mixture"},
+            {"qty": "6 to 7 stalks", "item": "scallions", "note": "finely chopped"},
+            {"qty": "1 bunch", "item": "fresh parsley", "note": "leaves, finely chopped"}
+          ],
+          "makes": "shaped koftes",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "chill-koftes",
+          "title": "Chill at least a couple of hours",
+          "instruction": "Let the koftes cool in the fridge for at least a couple of hours before serving.",
+          "minutes": {"wait": 120, "atLeast": true},
+          "ingredients": [{"from": "shaped koftes"}],
+          "makes": "chilled koftes",
+          "source": ["6.1"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve with lettuce leaves",
+          "instruction": "Drizzle the koftes with more lemon juice or pomegranate sauce. Serve with lettuce leaves to wrap them in.",
+          "ingredients": [
+            {"from": "chilled koftes"},
+            {"or": [{"item": "lemon juice", "note": "for drizzling"}, {"item": "pomegranate sauce", "note": "for drizzling"}]},
+            {"item": "lettuce", "note": "leaves, for serving"}
+          ],
+          "source": ["6.2", "intro.4"]
+        }
+      ],
+      "notes": [
+        {"title": "When to serve them", "text": "Turks enjoy red lentil kofte at tea parties, next to pastries and cakes, or as a side dish with the main course at lunch or dinner. It is filling.", "source": ["intro.1", "intro.2"]}
+      ]
+    }
+  ]
+}
