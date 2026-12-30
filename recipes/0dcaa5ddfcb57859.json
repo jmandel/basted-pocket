@@ -104,8 +104,8 @@
       "readers": [
         {
           "says": "Several readers prefer a baking dish to a sheet pan, or will use one next time. On a sheet pan the sauce spreads out and is hard to scoop up, and for one it burned a bit where it was thin. One used a glass baking dish. Another used a casserole and did not broil at the end, because their pans say not to.",
-          "tried": [20, 24],
-          "said": [6, 12, 17],
+          "tried": [12, 17, 20, 24],
+          "said": [6],
           "change": [
             {"step": "roast-fish", "replace": ["on a large sheet pan", "in a baking dish"]},
             {"step": "roast-fish", "replace": ["the pan", "the dish"]},
@@ -114,19 +114,19 @@
           ]
         },
         {
-          "says": "Several readers cut the tomatoes, or would next time. Whole ones exploded all over the inside of one reader’s oven, and for another some were more cooked than others. One who sliced them calls the dish just excellent. But a reader who left them whole, and gave them a head start in the oven, had no splatter.",
-          "tried": [1],
-          "said": [12, 14, 18],
+          "says": "Several readers cut the tomatoes, or would next time. Whole ones exploded all over the inside of one reader’s oven, and for another, who says smaller tomatoes would do too, some were more cooked than others. One who sliced them calls the dish just excellent. But a reader who left them whole, and gave them a head start in the oven, had no splatter.",
+          "tried": [1, 12, 14],
+          "said": [18],
           "against": [20],
           "change": [{"step": "roast-fish", "replace": ["Place the tomatoes on", "Cut the tomatoes in half and place them on"]}]
         },
         {
-          "says": "One reader gave the tomatoes a head start of 10 to 12 minutes in the oven before adding the fish, and found the dish amazing. Another passes on a head start of 5 to 12 minutes as advice from others.",
+          "says": "One reader gave the tomatoes a head start of 10 to 12 minutes in the oven before adding the fish, and found the dish amazing. They also used halibut, and did not broil at the end. Another passes on a head start of 5 to 12 minutes as advice from others.",
           "tried": [20],
           "said": [18],
           "change": [{"step": "roast-fish", "replace": ["season with salt and toss to coat.", "season with salt and toss to coat. Roast them on their own for 10 to 12 minutes, then take them out."]}, {"step": "roast-fish", "minutes": {"wait": 18}}]
         },
-        {"says": "Cherry tomatoes are perfect for this, one reader says, but fewer would be better.", "said": [8]},
+        {"says": "Cherry tomatoes are perfect for this, one reader says, but fewer would be better.", "tried": [8]},
         {
           "says": "One reader says to watch closely under the broiler. It took only about 4 minutes for the tomatoes to brown and blister beautifully.",
           "tried": [26],
@@ -139,15 +139,19 @@
           "says": "One reader used parchment paper, so did not broil. They raised the oven to 500°F and moved the pan to the bottom shelf for the last few minutes. Their thick cod fillet took a little longer.",
           "tried": [23],
           "change": [
+            {"step": "heat-oven", "replace": ["another to the position closest to the broiler", "another to the bottom position"]},
             {"step": "roast-fish", "replace": ["Place the tomatoes on a large sheet pan.", "Line a large sheet pan with parchment paper and place the tomatoes on it."]},
             {"step": "roast-fish", "replace": ["Take the pan out of the oven and heat the broiler to high.", "Raise the oven temperature to 500°F."]},
             {"step": "broil-fish", "replace": ["Finish the fish under the broiler", "Finish the fish at 500°F"]},
             {"step": "broil-fish", "replace": ["Move the pan to the rack under the broiler. Broil, rotating the pan once, until", "Move the pan to the bottom shelf. Roast until"]},
             {"step": "broil-fish", "replace": ["just beginning to brown in spots, 5 to 6 minutes, depending", "just beginning to brown in spots, a few minutes, depending"]},
-            {"step": "broil-fish", "minutes": null}
+            {"step": "broil-fish", "minutes": null},
+            {"step": "broil-fish", "makes": "roasted fish and tomatoes"},
+            {"step": "serve", "item": "broiled fish and tomatoes", "remove": true},
+            {"step": "serve", "add": {"from": "roasted fish and tomatoes"}}
           ]
         },
-        {"says": "Use fillets of about the same size. One reader cooked snapper beside a smaller piece of orange roughy, which cooked much faster and ended up slightly overdone.", "tried": [8]},
+        {"says": "One reader calls it a bad idea to mix two kinds of fish. They cut the snapper into three fillets of about the same size as their half-pound fillet of orange roughy, but the orange roughy cooked much faster and ended up slightly overdone.", "tried": [8]},
         {
           "says": "One reader loves the sauce, but found that it got too watery in the oven with the tomatoes. The next time, they sautéed tilapia in a pan and thickened the sauce separately with a teaspoon of cornstarch, mixed to a slurry. They call it amazing.",
           "tried": [7]
@@ -164,11 +168,12 @@
         },
         {
           "says": "One reader found the dish a little on the sweet side, and would use only 1 or 2 teaspoons of honey next time. Another passes on the same from others: too sweet, less honey.",
-          "said": [18, 27],
+          "tried": [27],
+          "said": [18],
           "change": [{"step": "make-marinade", "item": "honey", "set": {"qty": "1 to 2 teaspoons"}}]
         },
         {
-          "says": "One reader doubled the marinade, as they say others did, and found the dish just excellent.",
+          "says": "One reader doubled the marinade, as they say others did, and found the dish just excellent. They also sliced the tomatoes, and the last time used chicken in place of the fish.",
           "tried": [1],
           "change": [
             {"step": "make-marinade", "item": "coconut milk", "set": {"qty": "1 1/2 cups"}},
@@ -187,11 +192,11 @@
           ]
         },
         {
-          "says": "One reader put all of the coconut milk in the sauce, and mixed the sauce with jasmine rice in the bowl, with the fish and tomatoes over the top. It was almost like a stew, and so good.",
+          "says": "One reader put all of their coconut milk in the sauce, and mixed the sauce with jasmine rice in the bowl, with the fish and tomatoes over the top. It was almost like a stew, and so good.",
           "tried": [4],
-          "change": [{"step": "make-marinade", "item": "coconut milk", "set": {"qty": "1 can"}}]
+          "change": [{"step": "make-marinade", "item": "coconut milk", "set": {"qty": null, "note": "unsweetened, all that you have, amount not given"}}]
         },
-        {"says": "One reader used the whole can of coconut milk with the ginger, garlic, turmeric and the rest, then took out a cup of the mixture and cooked basmati rice in it, with an equal amount of water, in a rice cooker. They call the rice fabulous.", "tried": [22]},
+        {"says": "One reader used the whole can of coconut milk with the ginger, garlic, turmeric and the rest, then took out a cup of the mixture and cooked basmati rice in it, with an equal amount of water, in a rice cooker. They call the rice fabulous. Another passes on the same idea from others.", "tried": [22], "said": [18]},
         {"says": "One reader made yellow rice for the side with the leftover coconut milk.", "tried": [2]},
         {
           "says": "One reader used coconut cream because it was all they had, and found the dish absolutely delicious.",
@@ -223,7 +228,7 @@
         },
         {
           "says": "Readers used snapper, striped bass, tilapia, cod, halibut and arctic char, and liked them all. One calls the snapper reminiscent of Thai flavors, another says their halibut was perfectly cooked, and a third, who is hesitant about fish, found the dish delicious with arctic char.",
-          "tried": [2, 5, 7, 8, 13, 20, 23, 24, 25, 26, 27]
+          "tried": [2, 5, 13, 20, 23, 24, 25, 26, 27]
         },
         {"says": "One reader used thinly sliced chicken breast, and it worked just as well as the fish.", "tried": [1]},
         {
@@ -251,8 +256,8 @@
         {"says": "Two readers thought it was delicious as written, and one of them found the proportions of the ingredients spot on.", "tried": [3, 17]},
         {"says": "Several readers call it easy, and one whose children liked it used tilapia for the picky eater.", "tried": [2, 11, 27]},
         {
-          "says": "Readers served it with basmati, jasmine, yellow or brown rice, with roasted broccoli, or with spinach. One recommends crusty bread, one wished they had some, and one suggests roasted cauliflower on the side.",
-          "tried": [1, 2, 4, 7, 22, 23, 24, 26],
+          "says": "Readers served it with basmati, jasmine, yellow or brown rice, with roasted broccoli, or with spinach. One recommends crusty bread, one wished they had some, and one passes on roasted cauliflower or broccolini as ideas from others.",
+          "tried": [1, 2, 4, 7, 12, 22, 23, 24, 26],
           "said": [3, 16, 18]
         }
       ]

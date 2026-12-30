@@ -1,0 +1,275 @@
+{
+  "id": "e81c1e09a145b871",
+  "sourceHash": "da44f5c22f22",
+  "misfits": [
+    {
+      "source": "2 large leeks (about 10 ounces each)",
+      "problem": "A weight for each one, beside a size and a count, is not an amount the site can read.",
+      "did": "Wrote \"2 (about 10-ounce)\" and moved \"large\" to the note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Celery-Leek Soup With Potato and Parsley",
+      "yield": "6 to 8 servings (about 9 1/2 cups)",
+      "totalMinutes": 45,
+      "equipment": [{"item": "large pot", "qty": "1"}, {"item": "blender", "qty": "1"}],
+      "steps": [
+        {
+          "id": "soften-leeks",
+          "title": "Soften the leeks and garlic",
+          "instruction": "In a large pot, heat the oil over medium heat. Add the leeks and garlic and season with salt and pepper. Cook, stirring occasionally, until meltingly tender, about 7 minutes.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "extra-virgin olive oil"},
+            {"qty": "2 (about 10-ounce)", "also": "about 3 cups", "item": "leeks", "note": "large, halved lengthwise, thinly sliced crosswise and cleaned"},
+            {"qty": "3 cloves", "item": "garlic", "note": "sliced"},
+            {"item": "kosher salt", "note": "to season"},
+            {"item": "black pepper", "note": "freshly ground, to season"}
+          ],
+          "makes": "softened leeks",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "soften-vegetables",
+          "title": "Soften the celery and potato",
+          "instruction": "Add the celery, potato, bay leaves and thyme to the leeks, keeping the celery leaves for the garnish. Season with salt and pepper. Cook, stirring occasionally, until the vegetables are softened, about 5 minutes. Add the wine to deglaze the pot, then cook, stirring occasionally, until the liquid is almost dry, about 3 minutes.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"from": "softened leeks"},
+            {"qty": "1 pound", "also": "about 1 large bunch", "item": "celery", "note": "leaves reserved, stalks trimmed, peeled and thinly sliced"},
+            {"qty": "1 large", "also": "about 12 ounces", "item": "russet potato", "note": "peeled and roughly chopped"},
+            {"qty": "3", "item": "fresh bay leaves"},
+            {"qty": "1 1/2 teaspoons", "item": "fresh thyme", "note": "leaves"},
+            {"item": "kosher salt", "note": "to season"},
+            {"item": "black pepper", "note": "freshly ground, to season"},
+            {"qty": "1/4 cup", "item": "white wine", "note": "dry"}
+          ],
+          "makes": ["softened vegetables", "celery leaves"],
+          "source": ["2.1", "2.2", "line.5"]
+        },
+        {
+          "id": "simmer-soup",
+          "title": "Simmer the soup for 20 minutes",
+          "instruction": "Add the stock and bring to a boil over high heat. Reduce the heat to medium and simmer until all the vegetables are fully tender and soft, about 20 minutes. Discard the bay leaves, then stir in the parsley.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"from": "softened vegetables"},
+            {"or": [{"qty": "7 cups", "item": "chicken stock"}, {"qty": "7 cups", "item": "vegetable stock"}]},
+            {"qty": "1 cup", "item": "fresh parsley", "note": "leaves, chopped"}
+          ],
+          "makes": "chunky soup",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "blend-soup",
+          "title": "Purée the soup",
+          "instruction": "Working in {2 to 3} batches, transfer the soup to a blender and purée until smooth. It is almost always worth letting it blend for another minute or two past what seems necessary, to emulsify it as much as possible. Season generously with salt and pepper.",
+          "ingredients": [
+            {"from": "chunky soup"},
+            {"item": "kosher salt", "note": "to season generously"},
+            {"item": "black pepper", "note": "freshly ground, to season generously"}
+          ],
+          "makes": "puréed soup",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "serve",
+          "title": "Garnish and serve",
+          "instruction": "Transfer the soup to bowls. Drizzle with olive oil, garnish with the reserved celery leaves and parsley, and sprinkle with pepper. Serve with a dollop of crème fraîche or a drizzle of heavy cream.",
+          "ingredients": [
+            {"from": "puréed soup"},
+            {"item": "extra-virgin olive oil", "note": "more, for drizzling"},
+            {"from": "celery leaves"},
+            {"item": "fresh parsley", "note": "more, chopped leaves, for garnish"},
+            {"item": "black pepper", "note": "freshly ground, for sprinkling"},
+            {"or": [{"item": "crème fraîche", "note": "for serving"}, {"item": "heavy cream", "note": "for serving"}]}
+          ],
+          "asides": [{"kind": "know", "text": "It’s worth trying the soup without dairy first, then admiring what a splash of crème fraîche or cream does. The effect is transformative: it subdues the louder celery notes."}],
+          "source": ["5.1", "5.2", "5.3", "intro.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is in essence a potato-leek soup, with most of the potatoes replaced by brighter celery and without the vast quantities of cream, so it is lighter in flavor and texture. Celery is at the front. Woodsy herbs such as thyme and bay leaves, and fresh, raw parsley, give the soup its intensely green, almost grassy taste.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Take care when you blend hot soup, say readers it has happened to. One had the rubber stopper in the lid pop open, and took a droplet on the eyelid and splashes across the counter and cabinets. Another says that hot soup will blow the lid off, and that holding the lid down will not contain it. They let the soup cool first, and even once it is only warm, fill the blender about halfway.",
+          "tried": [7, 29],
+          "change": [{"step": "blend-soup", "replace": ["Working in {2 to 3} batches, transfer the soup to a blender and purée until smooth.", "Let the soup cool until warm. Working in batches, transfer it to a blender, filling it only about halfway to leave room for the soup to surge up, and purée until smooth."]}]
+        },
+        {
+          "says": "One reader who has had hot soup explode says there is no need to wait for it to cool. They take the removable knob out of the blender lid and put a clean dish towel over the opening. That lets the steam escape, and the towel prevents burns and splatters. You still have to leave air space in the blender.",
+          "tried": [24],
+          "change": [{"step": "blend-soup", "replace": ["transfer the soup to a blender and purée until smooth.", "transfer the soup to a blender, leaving air space at the top. Take the knob out of the lid and put a clean dish towel over the opening, so that steam can escape. Purée until smooth."]}]
+        },
+        {
+          "says": "Slice the celery thinly, says one reader, who cut it into chunks of about 3/4 inch and used an immersion blender. The soup tasted good, but had too many celery fibers, which was not so pleasant. They think a regular blender might have avoided it, but find the immersion blender so much easier to clean.",
+          "tried": [30]
+        },
+        {
+          "says": "Two other readers used an immersion blender, and one says that it blended well.",
+          "tried": [2, 15],
+          "change": [
+            {"step": "blend-soup", "replace": ["Working in {2 to 3} batches, transfer the soup to a blender and purée until smooth.", "Purée the soup with an immersion blender until smooth."]},
+            {"recipe": {"equipment": [{"item": "large pot", "qty": "1"}, {"item": "immersion blender", "qty": "1"}]}}
+          ]
+        },
+        {
+          "says": "Two readers did not peel the celery, one of them did not peel the potatoes either, and a third peeled only half the celery. All of them found the soup delicious. Another recommends peeling it, to make the celery more tender and flavorful in dishes like this, and uses a serrated swivel peeler.",
+          "tried": [4, 6, 16],
+          "said": [9],
+          "change": [{"step": "soften-vegetables", "item": "celery", "set": {"note": "leaves reserved, stalks trimmed and thinly sliced"}}]
+        },
+        {
+          "says": "Seven cups of stock was too much liquid for one reader, who recommends adding 5 cups, then more until it is the consistency you want. Another used a little less than the recipe says.",
+          "tried": [2, 11],
+          "change": [
+            {"step": "simmer-soup", "item": "chicken stock", "remove": true},
+            {"step": "simmer-soup", "add": {"or": [{"qty": "5 cups", "item": "chicken stock"}, {"qty": "5 cups", "item": "vegetable stock"}], "note": "plus more, if you want it thinner"}},
+            {"step": "blend-soup", "replace": ["Season generously", "Add more stock until it is the consistency you want. Season generously"]}
+          ]
+        },
+        {
+          "says": "One reader used two big russet potatoes and was happy with the thickness. They recommend fairly small chunks, so that the potatoes cook in the time given. Another used 2 Yukon Golds rather than one russet, and the soup was smooth.",
+          "tried": [15, 16],
+          "change": [{"step": "soften-vegetables", "item": "russet potato", "set": {"qty": "2 large", "also": null, "note": "peeled and cut into fairly small chunks"}}, {"step": "soften-vegetables", "replace": ["Add the celery, potato,", "Add the celery, potatoes,"]}]
+        },
+        {
+          "says": "One reader used celery root, peeled and chopped, in place of the potato. The purée was creamy enough that they used no cream.",
+          "tried": [21],
+          "change": [
+            {"step": "soften-vegetables", "item": "russet potato", "set": {"item": "celery root", "qty": null, "also": null, "note": "peeled and chopped, amount not given"}},
+            {"step": "soften-vegetables", "replace": ["Soften the celery and potato", "Soften the celery and celery root"]},
+            {"step": "soften-vegetables", "replace": ["Add the celery, potato,", "Add the celery, celery root,"]}
+          ]
+        },
+        {
+          "says": "One reader used equal parts potato, celery root and celery, and the soup was very smooth. Celery root is a little gnarly to deal with, they say, but they recommend trying it.",
+          "tried": [28]
+        },
+        {
+          "says": "One reader, who is allergic to potatoes, used cauliflower instead, and it worked quite well.",
+          "tried": [25],
+          "change": [
+            {"step": "soften-vegetables", "item": "russet potato", "set": {"item": "cauliflower", "qty": null, "also": null, "note": "amount not given"}},
+            {"step": "soften-vegetables", "replace": ["Soften the celery and potato", "Soften the celery and cauliflower"]},
+            {"step": "soften-vegetables", "replace": ["Add the celery, potato,", "Add the celery, cauliflower,"]}
+          ]
+        },
+        {
+          "says": "Two readers added white beans for protein, one of them a can of small ones. The other says that they did not change the flavor dramatically.",
+          "tried": [2, 13],
+          "change": [
+            {"step": "simmer-soup", "add": {"qty": "1 can", "item": "canned white beans", "note": "small"}},
+            {"step": "simmer-soup", "replace": ["then stir in the parsley.", "then stir in the beans and parsley."]}
+          ]
+        },
+        {
+          "says": "One reader used onion in place of the leeks and cooked a chopped fennel bulb with it. They also stirred in 1 cup of heavy cream after blending.",
+          "tried": [12],
+          "change": [
+            {"step": "soften-leeks", "item": "leeks", "set": {"item": "onion", "qty": null, "also": null, "note": "amount not given"}},
+            {"step": "soften-leeks", "add": {"qty": "1", "item": "fennel bulb", "note": "chopped"}},
+            {"step": "soften-leeks", "replace": ["Soften the leeks and garlic", "Soften the onion, fennel and garlic"]},
+            {"step": "soften-leeks", "replace": ["Add the leeks and garlic", "Add the onion, fennel and garlic"]},
+            {"step": "soften-leeks", "makes": "softened onion and fennel"},
+            {"step": "soften-vegetables", "item": "softened leeks", "remove": true},
+            {"step": "soften-vegetables", "add": {"from": "softened onion and fennel"}},
+            {"step": "soften-vegetables", "replace": ["thyme to the leeks", "thyme to the onion and fennel"]},
+            {"step": "blend-soup", "add": {"qty": "1 cup", "item": "heavy cream"}},
+            {"step": "blend-soup", "replace": ["Season generously", "Stir in the cream. Season generously"]}
+          ]
+        },
+        {
+          "says": "The soup was not a hit in one house. It had too many competing flavors and seemed slightly bitter, and the reader blames a heavy hand with the pepper, and in large part the celery. They had only dried parsley and dried thyme, and added about a pound of carrots, so they say much of it was probably their fault. They will go back to a more traditional potato-leek soup.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader finds that the soup is all celery from the first spoonful, and loves it for that. Another, who is not a fan of celery, still found it delicious, and will make it again. They made no changes, but left off the crème fraîche.",
+          "tried": [19, 23]
+        },
+        {
+          "says": "One reader added a ripe pear for creamy lusciousness.",
+          "tried": [19]
+        },
+        {
+          "says": "One reader suggests brightening the soup with lemon juice. Another, who thought it not bad with a teaspoon each of cumin and paprika, might add lemon juice or zest at the end next time.",
+          "said": [20, 22],
+          "change": [
+            {"step": "blend-soup", "add": {"item": "lemon juice", "note": "to taste"}},
+            {"step": "blend-soup", "replace": ["Season generously with salt and pepper.", "Season generously with salt and pepper. Stir in the lemon juice."]}
+          ]
+        },
+        {
+          "says": "One reader added a teaspoon each of cumin and paprika with the celery and potato, and called the soup not bad.",
+          "tried": [22],
+          "change": [
+            {"step": "soften-vegetables", "add": {"qty": "1 teaspoon", "item": "cumin", "unclear": true}},
+            {"step": "soften-vegetables", "add": {"qty": "1 teaspoon", "item": "paprika"}},
+            {"step": "soften-vegetables", "replace": ["Add the celery, potato, bay leaves and thyme", "Add the celery, potato, bay leaves, thyme, cumin and paprika"]}
+          ]
+        },
+        {
+          "says": "One reader made it with corned beef broth, which adds a buttery flavor, and a few tablespoons of rice vinegar to offset a slight bitterness, and about 1/4 teaspoon of cayenne. They had no celery, so they used two 8-ounce cans of diced water chestnuts, and blended the soup lightly to keep the crunch. All 8 guests loved it.",
+          "tried": [14]
+        },
+        {
+          "says": "One reader used dried thyme, a handful of dried parsley, vermouth in place of the wine, and 1/8 teaspoon of ground turmeric, and the soup was delicious. They will try to have fresh parsley next time.",
+          "tried": [7],
+          "change": [
+            {"step": "soften-vegetables", "item": "fresh thyme", "set": {"item": "dried thyme", "qty": "1/2 teaspoon", "note": null}},
+            {"step": "soften-vegetables", "item": "white wine", "set": {"item": "dry vermouth", "note": null}},
+            {"step": "soften-vegetables", "add": {"qty": "1/8 teaspoon", "item": "ground turmeric"}},
+            {"step": "soften-vegetables", "replace": ["Add the celery, potato, bay leaves and thyme", "Add the celery, potato, bay leaves, thyme and turmeric"]},
+            {"step": "soften-vegetables", "replace": ["Add the wine to deglaze", "Add the vermouth to deglaze"]},
+            {"step": "simmer-soup", "item": "fresh parsley", "set": {"item": "dried parsley", "qty": "1 handful", "note": null}}
+          ]
+        },
+        {
+          "says": "Two readers used less parsley, and liked the soup. One was a little short of it, and one used about half.",
+          "tried": [2, 10]
+        },
+        {
+          "says": "It is a most forgiving recipe, one reader says. Their leeks, celery hearts and parsley were well past their prime, they had dried thyme and no wine, and they used an artificially chicken-flavored soup and seasoning mix in place of stock. Blended in a 40-year-old Oster, it was smooth and delicious.",
+          "tried": [16]
+        },
+        {
+          "says": "One reader cut the olive oil back to about a tablespoon, and was perfectly satisfied. They say it tastes like vichyssoise plus a little something more.",
+          "tried": [27],
+          "change": [{"step": "soften-leeks", "item": "extra-virgin olive oil", "set": {"qty": "about 1 tablespoon"}}]
+        },
+        {
+          "says": "One reader calls the soup lovely puréed or not. Before blending it is a rustic, brownish olive green, and afterwards a lovely shade of green. They ate the first batch unblended, with leftover cooked chicken and bacon in the bowls.",
+          "tried": [17]
+        },
+        {
+          "says": "In place of the crème fraîche, one reader used sour cream, which worked well. For a dairy-free soup, one used coconut cream, and one topped it with a vegan cashew and coconut yogurt.",
+          "tried": [2, 10, 15],
+          "change": [
+            {"step": "serve", "item": "crème fraîche", "remove": true},
+            {"step": "serve", "add": {"item": "sour cream", "note": "for serving"}},
+            {"step": "serve", "replace": ["a dollop of crème fraîche or a drizzle of heavy cream", "a dollop of sour cream"]}
+          ]
+        },
+        {
+          "says": "One reader, who used celery root in place of the potato, found the soup even better when made ahead and reheated.",
+          "tried": [21]
+        },
+        {
+          "says": "Two readers halved the recipe. For one, half fed two people.",
+          "tried": [5, 26]
+        },
+        {
+          "says": "One reader served it as a light supper, with a freshly baked loaf of homemade bread.",
+          "tried": [15]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [3, 8, 18]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "00bc51b6d147b9e2",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "joyva.com, read on 2026-12-30",
+  "description": "A moist, tender sour cream coffee cake swirled with sweetened tahini and topped with a halvah crumble.",
+  "corrections": [
+    "The saved copy had no ingredients or steps. Both were read again from the original page.",
+    "The page lists “1 teaspoon baking soda” for the cake twice in a row, and does not say whether the second line is a mistake or stands for something else. It is listed once here."
+  ],
+  "recipes": [
+    {
+      "name": "Coffee Cake with Tahini Swirl and Halvah Crumble",
+      "yield": "Makes 16 servings",
+      "equipment": [
+        {"item": "9-by-9-inch baking pan", "qty": "1", "grows": true},
+        {"item": "baking sheet"},
+        {"item": "parchment paper", "note": "wax paper also works for the baking sheet"},
+        {"item": "microwave and a microwave-safe bowl"},
+        {"item": "stand mixer or electric mixer"},
+        {"item": "small angled spatula", "note": "or the back of a spoon"},
+        {"item": "wire rack"}
+      ],
+      "steps": [
+        {
+          "id": "prepare-pans",
+          "title": "Heat the oven and line the pans",
+          "instruction": "Heat the oven to 350°F. Line a 9-by-9-inch pan with parchment paper, leaving an overhang on all sides. Line a baking sheet with wax or parchment paper.",
+          "makes": ["lined cake pan", "lined baking sheet"],
+          "source": ["40.1", "40.2"]
+        },
+        {
+          "id": "make-crumble",
+          "part": "Halvah crumble",
+          "title": "Make the halvah crumble",
+          "instruction": "Melt the butter in a microwave-safe bowl in 10-second bursts, stirring each time. Add both sugars, the flour and the salt, and stir gently with a fork to create small lumps. Gently mix in the halvah. Spread the crumble on the lined baking sheet and set aside.",
+          "ingredients": [
+            {"qty": "4 tablespoons", "item": "unsalted butter"},
+            {"qty": "1/4 cup", "item": "granulated sugar"},
+            {"qty": "1/4 cup", "item": "light brown sugar"},
+            {"qty": "3/4 cup", "item": "all-purpose flour"},
+            {"qty": "1/4 teaspoon", "item": "kosher salt"},
+            {"qty": "1 cup", "item": "halvah", "note": "chopped; any variety. The page uses Joyva"},
+            {"from": "lined baking sheet"}
+          ],
+          "makes": "halvah crumble",
+          "source": ["17.1", "18.1", "19.1", "20.1", "21.1", "22.1", "41.1", "41.2", "41.3", "41.4"]
+        },
+        {
+          "id": "make-tahini-swirl",
+          "part": "Tahini swirl",
+          "title": "Make the tahini swirl",
+          "instruction": "Wipe out the bowl you used for the crumble. Melt the butter in it in 10-second bursts, stirring each time. Add the tahini, confectioners’ sugar, vanilla and salt, and stir until smooth. Set aside.",
+          "ingredients": [
+            {"qty": "4 tablespoons", "item": "unsalted butter"},
+            {"qty": "1 cup", "item": "tahini", "note": "the page uses Joyva"},
+            {"qty": "1/2 cup", "item": "confectioners’ sugar"},
+            {"qty": "1 teaspoon", "item": "vanilla extract"},
+            {"qty": "1/4 teaspoon", "item": "kosher salt"}
+          ],
+          "makes": "tahini filling",
+          "source": ["24.1", "25.1", "26.1", "27.1", "28.1", "42.1", "42.2", "42.3"]
+        },
+        {
+          "id": "make-batter",
+          "part": "Coffee cake",
+          "title": "Make the cake batter",
+          "instruction": "Beat the butter and sugar with a stand or electric mixer until light and fluffy. Scrape down the sides and add the eggs, sour cream and vanilla. Beat until smooth. Scrape down the sides again and add the flour, baking powder and baking soda. Beat once more, until smooth and well incorporated.",
+          "ingredients": [
+            {"qty": "1 stick", "also": "8 tablespoons", "item": "unsalted butter", "note": "at room temperature"},
+            {"qty": "1 cup", "item": "granulated sugar"},
+            {"qty": "2 large", "item": "eggs", "note": "at room temperature"},
+            {"qty": "1 cup", "also": "8 ounces", "item": "sour cream"},
+            {"qty": "1 teaspoon", "item": "vanilla extract"},
+            {"qty": "2 cups", "item": "all-purpose flour"},
+            {"qty": "1 1/2 teaspoons", "item": "baking powder"},
+            {"qty": "1 teaspoon", "item": "baking soda"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page lists {1 teaspoon} of baking soda twice in a row, and does not say whether the second line is a mistake or stands for something else."}
+          ],
+          "makes": "cake batter",
+          "source": ["30.1", "31.1", "32.1", "33.1", "34.1", "35.1", "36.1", "37.1", "38.1", "43.1", "43.2", "43.3", "43.4", "43.5"]
+        },
+        {
+          "id": "assemble-cake",
+          "part": "Coffee cake",
+          "title": "Layer and swirl the cake",
+          "instruction": "Pour half of the batter into the lined cake pan and smooth it evenly with a small angled spatula or the back of a spoon. Dollop half of the tahini filling over it. Repeat with the remaining batter and tahini filling. Gently swirl the batter with a thin knife, then top with the halvah crumble.",
+          "ingredients": [{"from": "lined cake pan"}, {"from": "cake batter"}, {"from": "tahini filling"}, {"from": "halvah crumble"}],
+          "makes": "assembled cake",
+          "source": ["44.1", "44.2", "44.3", "44.4", "44.5"]
+        },
+        {
+          "id": "bake-cake",
+          "part": "Coffee cake",
+          "title": "Bake about 40 minutes",
+          "instruction": "Bake until a tester comes out clean, about 40 minutes. If the cake begins to brown before it is baked through, tent it loosely with a piece of foil.",
+          "minutes": {"wait": 40},
+          "ingredients": [{"from": "assembled cake"}],
+          "makes": "baked cake",
+          "source": ["44.6"]
+        },
+        {
+          "id": "cool-cake",
+          "part": "Coffee cake",
+          "title": "Cool 10 minutes in the pan, then completely",
+          "instruction": "Cool the cake in the pan on a wire rack for 10 minutes. Use the parchment paper to lift it out gently, then let it cool completely on the rack. Cut into squares and serve.",
+          "minutes": {"wait": 10, "atLeast": true},
+          "ingredients": [{"from": "baked cake"}],
+          "source": ["45.1", "45.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is not your grandma’s coffee cake. The base is moist and tender, with sweetened tahini swirled through it and a halvah crumble on top that is out of this world.",
+          "source": ["12.1", "12.2"]
+        }
+      ]
+    }
+  ]
+}

@@ -17,7 +17,7 @@
           "id": "roast-cauliflower",
           "part": "Roasted cauliflower",
           "title": "Roast the cauliflower and onions",
-          "instruction": "Heat the oven to 400°F. Arrange the cauliflower, any cauliflower leaves and the onions on a large baking sheet. Drizzle them with the olive oil and sprinkle with the cumin, coriander, salt and pepper. Mix everything together with your hands, then arrange it in an even layer. Roast until the cauliflower is browned and cooked through but still has some bite, about 25 minutes. The heat coaxes out its deep, nutty flavors.",
+          "instruction": "Heat the oven to 400°F. Arrange the cauliflower, any cauliflower leaves and the onions on a large baking sheet. Drizzle them with the olive oil and sprinkle with the cumin, coriander, salt and pepper. Mix everything together with your hands, then arrange it in an even layer. Put it in the oven and roast until the cauliflower is browned and cooked through but still has some bite, about 25 minutes. The heat coaxes out its deep, nutty flavors.",
           "minutes": {"wait": 25},
           "ingredients": [
             {"qty": "1 large head", "also": "about 2 pounds", "item": "cauliflower", "note": "stem discarded, florets cut into 2-inch pieces, leaves reserved, if available"},
@@ -105,7 +105,7 @@
           "tried": [3, 10, 16],
           "change": [
             {"step": "blend-soup", "add": {"or": [{"qty": "1 to 2 cups", "item": "vegetable stock"}, {"qty": "1 to 2 cups", "item": "chicken stock"}]}},
-            {"step": "blend-soup", "replace": ["Blitz with an immersion blender until smooth.", "Blitz with an immersion blender until smooth, then stir in more stock until it is as thin as you like."]}
+            {"step": "blend-soup", "replace": ["Blitz with an immersion blender until smooth.", "Blitz with an immersion blender until smooth, then stir in more stock until the soup is a reasonable consistency."]}
           ]
         },
         {
@@ -125,7 +125,7 @@
           ]
         },
         {
-          "says": "One reader used 1 1/2 pounds of cauliflower instead of 2, so that the soup was less thick. It tasted great, they say.",
+          "says": "One reader used 1 1/2 pounds of cauliflower instead of 2, so that the soup was less thick. They also skipped the onion and used a lot more olive oil. It tasted great, they say.",
           "tried": [9],
           "change": [{"step": "roast-cauliflower", "item": "cauliflower", "set": {"qty": "1 1/2 pounds", "also": null}}]
         },
@@ -134,9 +134,9 @@
           "tried": [10, 12]
         },
         {
-          "says": "Several readers used more cumin and coriander. One doubled both, and the soup turned out great, though they also added miso and chipotles. One used 1 teaspoon more of each, and one used 2 teaspoons of each. Two others also recommend more, one of them doubling both, and the other increasing the turmeric too. One who doubled all the seasonings still found the soup bland.",
-          "tried": [5, 10, 11, 17, 20],
-          "said": [16, 30],
+          "says": "Several readers used more cumin and coriander. One doubled both, and the soup turned out great, though they also added miso and chipotles. One used 1 teaspoon more of each, and one used 2 teaspoons of each. One would double both next time, and one recommends more of both, and of the turmeric too. One who doubled all the seasonings still found the soup bland.",
+          "tried": [5, 10, 11, 16, 17, 20],
+          "said": [30],
           "change": [
             {"step": "roast-cauliflower", "item": "ground cumin", "set": {"qty": "1 tablespoon"}},
             {"step": "roast-cauliflower", "item": "ground coriander", "set": {"qty": "1 tablespoon"}}
@@ -180,7 +180,7 @@
           "tried": [21, 23],
           "said": [17],
           "change": [
-            {"step": "blend-soup", "add": {"item": "cayenne", "note": "a pinch, or up to 1/2 teaspoon"}},
+            {"step": "blend-soup", "add": {"qty": "1/2 teaspoon", "item": "cayenne"}},
             {"step": "blend-soup", "replace": ["Taste and adjust the seasoning.", "Add the cayenne. Taste and adjust the seasoning."]}
           ]
         },
@@ -219,10 +219,10 @@
           "said": [25]
         },
         {
-          "says": "Several readers used less onion, and liked the soup. One used 1 onion, and another 1 large one. One skipped the onion altogether.",
+          "says": "Several readers used less onion. One used 1 onion, and another 1 large one. One skipped the onion altogether.",
           "tried": [5, 7, 9, 21],
           "change": [
-            {"step": "roast-cauliflower", "item": "white onions", "set": {"qty": "1 medium"}},
+            {"step": "roast-cauliflower", "item": "white onions", "set": {"qty": "1 medium", "item": "white onion"}},
             {"step": "roast-cauliflower", "replace": ["Roast the cauliflower and onions", "Roast the cauliflower and onion"]},
             {"step": "roast-cauliflower", "replace": ["leaves and the onions on", "leaves and the onion on"]},
             {"step": "roast-cauliflower", "makes": "roasted cauliflower and onion"},

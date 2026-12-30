@@ -1,0 +1,117 @@
+{
+  "id": "09813d539fbe4546",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "patagoniaprovisions.com, saved on 2025-05-23",
+  "description": "Organic pasta shells baked in a skillet with leeks and Canadian bacon in a white cheddar and Monterey Jack sauce, under a topping of breadcrumbs, Parmesan and basil.",
+  "corrections": [
+    "The page heats “butter and oil” in the skillet, but its ingredient list has no oil. The oil is listed here with its amount not given.",
+    "The ingredient list says “½ cup finely Parmesan cheese”, with a word missing after “finely”. It is read here as finely grated."
+  ],
+  "recipes": [
+    {
+      "name": "Easy Skillet Mac and Cheese",
+      "yield": "Serves 4",
+      "equipment": [{"item": "10-inch skillet, which goes into the oven", "qty": "1", "grows": true}],
+      "before": [
+        {"title": "Make ahead", "text": "You can cook everything up to the step “Stir in the seasonings and the pasta”, then chill it, covered, for up to 3 days. Bring it to room temperature while you heat the oven to 375°F and make the topping, then bake until bubbling and golden brown, 25 to 35 minutes.", "source": ["6.1", "6.2", "6.3"]},
+        {"title": "Vegetarian version", "text": "Swap the Canadian bacon for mushrooms. A tender but meaty type, such as chanterelles, shiitakes or trumpets, tastes great with this whole-grain pasta dish.", "source": ["5.1", "5.2"]}
+      ],
+      "steps": [
+        {
+          "id": "cook-pasta",
+          "title": "Cook the pasta",
+          "instruction": "Cook the pasta in salted boiling water until barely tender, about 10 minutes. It will cook longer in the oven. Drain it.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "8 ounces", "item": "pasta shells", "note": "the page uses Patagonia Provisions organic pasta shells"},
+            {"item": "water", "note": "for boiling the pasta"},
+            {"item": "salt", "note": "for the pasta water"}
+          ],
+          "makes": "cooked pasta",
+          "source": ["4.1", "8.1", "8.2", "27.2", "27.3"]
+        },
+        {
+          "id": "heat-oven",
+          "during": "cook-pasta",
+          "title": "Heat the oven",
+          "instruction": "Put a rack in the upper third of the oven and heat it to 375°F.",
+          "source": ["28.2"]
+        },
+        {
+          "id": "cook-leek",
+          "title": "Cook the leek and bacon",
+          "instruction": "Heat the butter and oil in a 10-inch skillet over medium-high heat. Add the leek, the Canadian bacon or mushrooms, and {1 teaspoon} of the thyme. Cook until the leek is just starting to wilt, about 2 minutes. Stir in the garlic and cook for another minute.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "butter"},
+            {"item": "oil", "note": "amount not given"},
+            {"qty": "1 large", "item": "leek", "note": "sliced and rinsed"},
+            {"or": [
+              {"qty": "6 ounces", "item": "Canadian bacon", "note": "cut into 1-inch pieces"},
+              {"item": "fresh mushrooms", "note": "amount not given; a tender but meaty type such as chanterelles, shiitakes or trumpets"}
+            ]},
+            {"qty": "1 teaspoon", "item": "fresh thyme", "note": "chopped"},
+            {"qty": "2 cloves", "item": "garlic", "note": "minced"}
+          ],
+          "asides": [{"kind": "know", "text": "The page heats oil with the butter here, but does not list any oil or say how much."}],
+          "makes": "leek mixture",
+          "source": ["5.1", "5.2", "9.1", "9.2", "10.1", "11.1", "12.1", "13.1", "29.2", "29.3", "29.4", "29.5"]
+        },
+        {
+          "id": "make-cheese-sauce",
+          "title": "Make the cheese sauce",
+          "instruction": "Add the milk and cream and stir, picking up any browned bits from the bottom of the pan. Sprinkle in the cheeses one large handful at a time, stirring until each handful is mostly melted before you add the next.",
+          "ingredients": [
+            {"from": "leek mixture"},
+            {"qty": "1/2 cup", "item": "whole milk"},
+            {"qty": "1 cup", "item": "heavy cream"},
+            {"qty": "7 ounces", "item": "cheddar", "note": "sharp white, grated"},
+            {"qty": "3 ounces", "item": "Monterey Jack", "note": "grated"}
+          ],
+          "makes": "cheese sauce",
+          "source": ["14.1", "15.1", "16.1", "17.1", "17.2", "30.2", "31.2"]
+        },
+        {
+          "id": "add-pasta",
+          "title": "Stir in the seasonings and the pasta",
+          "instruction": "Stir in the rest of the thyme, the lemon zest, salt and nutmeg. Then stir in the cooked pasta.",
+          "ingredients": [
+            {"from": "cheese sauce"},
+            {"qty": "1 teaspoon", "item": "fresh thyme", "note": "chopped"},
+            {"qty": "2 teaspoons", "item": "lemon zest"},
+            {"qty": "1/4 teaspoon", "item": "salt"},
+            {"qty": "1/4 teaspoon", "item": "ground nutmeg"},
+            {"from": "cooked pasta"}
+          ],
+          "makes": "pasta in cheese sauce",
+          "source": ["13.1", "18.1", "19.1", "20.1", "32.2", "32.3"]
+        },
+        {
+          "id": "add-topping",
+          "title": "Add the topping",
+          "instruction": "Mix the breadcrumbs or panko, melted butter, Parmesan and basil together, and scatter the mixture over the pasta.",
+          "ingredients": [
+            {"or": [
+              {"qty": "3/4 cup", "item": "fresh breadcrumbs", "note": "shaggy"},
+              {"qty": "3/4 cup", "item": "panko"}
+            ]},
+            {"qty": "1 tablespoon", "item": "butter", "note": "melted"},
+            {"qty": "1/2 cup", "item": "Parmesan", "note": "finely grated"},
+            {"qty": "2 tablespoons", "item": "basil", "note": "leaves, thinly sliced"},
+            {"from": "pasta in cheese sauce"}
+          ],
+          "makes": "topped pasta",
+          "source": ["22.1", "23.1", "24.1", "25.1", "33.2"]
+        },
+        {
+          "id": "bake-pasta",
+          "title": "Bake for 25 to 35 minutes",
+          "instruction": "Put the skillet in the oven and bake until the pasta is bubbling and golden brown, 25 to 35 minutes.",
+          "minutes": {"wait": 25},
+          "ingredients": [{"from": "topped pasta"}],
+          "source": ["34.2"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "8c931bf4ec7629b7",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "joyva.com, read on 2026-12-30",
+  "description": "Striped ice pops with layers of creamy tahini no-churn ice cream and crunchy chocolate.",
+  "corrections": ["The saved copy had no ingredients or steps. Both were read again from the original page."],
+  "recipes": [
+    {
+      "name": "Chocolate Tahini Popsicles",
+      "yield": "Makes 8 popsicles",
+      "equipment": [
+        {"item": "popsicle molds", "qty": "8", "grows": true},
+        {"item": "popsicle sticks", "qty": "8", "grows": true},
+        {"item": "saucepan"},
+        {"item": "2-cup measuring cup"},
+        {"item": "double boiler"}
+      ],
+      "before": [
+        {
+          "title": "Plan ahead",
+          "text": "The tahini mixture chills overnight before you fill the molds, and the filled popsicles freeze overnight again.",
+          "source": ["26.2", "29.3"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "make-tahini-mixture",
+          "title": "Make the tahini mixture",
+          "instruction": "Whisk the tahini, milk, cream, condensed milk, brown sugar and salt in a saucepan over low heat until smooth and emulsified.",
+          "ingredients": [
+            {"qty": "1/2 cup", "item": "tahini", "note": "the page uses Joyva"},
+            {"qty": "1 cup", "item": "whole milk"},
+            {"qty": "1/2 cup", "item": "heavy cream"},
+            {"qty": "2 tablespoons", "item": "sweetened condensed milk"},
+            {"qty": "1 tablespoon", "item": "dark brown sugar"},
+            {"qty": "1 pinch", "item": "kosher salt"}
+          ],
+          "makes": "warm tahini mixture",
+          "source": ["17.1", "18.1", "19.1", "20.1", "21.1", "22.1", "26.1"]
+        },
+        {
+          "id": "chill-mixture",
+          "title": "Chill overnight",
+          "instruction": "Transfer the mixture to a 2-cup measuring cup and chill overnight.",
+          "minutes": {"wait": "overnight"},
+          "ingredients": [{"from": "warm tahini mixture"}],
+          "makes": "chilled tahini mixture",
+          "source": ["26.2"]
+        },
+        {
+          "id": "freeze-first-layer",
+          "title": "Freeze the first layer 30 minutes",
+          "instruction": "Pour a little of the tahini mixture into the bottoms of {8} popsicle molds. Freeze for 30 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "chilled tahini mixture", "qty": "some"}],
+          "makes": "molds with a first layer",
+          "source": ["27.1"]
+        },
+        {
+          "id": "melt-chocolate",
+          "during": "freeze-first-layer",
+          "title": "Melt the chocolate",
+          "instruction": "Melt the chocolate chips and coconut oil in the top half of a double boiler set over barely simmering water.",
+          "ingredients": [
+            {"qty": "1 cup", "item": "chocolate chips", "unclear": true},
+            {"qty": "2 tablespoons", "item": "coconut oil"}
+          ],
+          "makes": "melted chocolate",
+          "source": ["23.1", "24.1", "28.1"]
+        },
+        {
+          "id": "layer-popsicles",
+          "title": "Layer the chocolate and tahini",
+          "instruction": "Drizzle a little of the melted chocolate over the tahini layer and freeze for 10 minutes.",
+          "minutes": {"wait": 10, "per": "chocolate layer"},
+          "ingredients": [{"from": "molds with a first layer"}, {"from": "melted chocolate"}, {"from": "chilled tahini mixture", "qty": "the rest"}],
+          "asides": [
+            {
+              "kind": "repeat",
+              "text": "Pour in a little more of the tahini mixture and freeze for 30 minutes, then drizzle on a little chocolate and freeze for 10 minutes. Repeat until the molds are filled."
+            },
+            {"kind": "careful", "text": "Let each layer set before you add the next. This is the key to the stripes."}
+          ],
+          "makes": "filled molds",
+          "source": ["12.3", "27.1", "29.1", "29.2"]
+        },
+        {
+          "id": "freeze-popsicles",
+          "title": "Insert the sticks and freeze overnight",
+          "instruction": "Insert the popsicle sticks. The chocolate layers break as the sticks go through, which scatters shards of frozen chocolate throughout the pops. Freeze overnight.",
+          "minutes": {"wait": "overnight"},
+          "ingredients": [{"from": "filled molds"}],
+          "source": ["12.4", "29.2", "29.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "These are striped pops for summer, with layers of crunchy chocolate and creamy tahini no-churn ice cream, and no scooping needed.",
+          "source": ["12.1", "12.2"]
+        }
+      ]
+    }
+  ]
+}

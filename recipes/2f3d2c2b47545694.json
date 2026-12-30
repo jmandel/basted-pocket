@@ -1,0 +1,197 @@
+{
+  "id": "2f3d2c2b47545694",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "chefoodrevolution.com, read on 2026-12-30",
+  "corrections": [
+    "The total time of 25 minutes leaves out the soaking, about 2 hours, and the cooling. The page gives 1 hour for cooling in one place and 1 to 2 hours in another.",
+    "The page lists chili powder and pepper for the patties but never says when to add them.",
+    "The page offers tomato paste in place of a fresh tomato sauce, but its steps only describe the sauce.",
+    "The page says to cool the sauce for “1o mins”, read here as 10 minutes.",
+    "The salad’s arugula and garlic are in its ingredient list but not in its directions, which call the hot pepper “green peppers” and the nuts walnuts."
+  ],
+  "misfits": [
+    {
+      "source": "½ tsp of chili powder … salt and pepper",
+      "problem": "Ingredients the steps never use have no step of their own to go in.",
+      "did": "Put them in the step that seasons the lentils, with a note and an aside saying the page does not say when to add them."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Turkish Red Lentil Patties with Gavurdagi Salad",
+      "yield": "Serves 4",
+      "totalMinutes": 25,
+      "equipment": [{"item": "pressure cooker"}, {"item": "saucepan"}],
+      "before": [
+        {
+          "title": "Soaking and cooling",
+          "text": "The lentils soak for about 2 hours, and once cooked they take 1 to 2 hours to cool completely. The patties are eaten cold. The page’s total of 25 minutes counts only 10 minutes to prepare and 15 minutes to cook. A sauce from fresh tomatoes takes at least 20 minutes, which you can fit in while the lentils cool.",
+          "source": ["4.1", "5.1", "6.1", "7.1", "18.1", "44.3", "45.3", "46.2", "50.2", "91.1"]
+        },
+        {
+          "title": "Gluten-free",
+          "text": "You can replace the fine bulgur with the same quantity of quinoa or millet. The final texture would be very similar, with more protein and no gluten. Double check that the red lentils, and the quinoa or millet, do not contain traces of gluten.",
+          "source": ["48.1", "49.1", "49.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soak-lentils",
+          "part": "Red lentil patties",
+          "title": "Wash the lentils and soak them about 2 hours",
+          "instruction": "Wash the lentils until the water drains clear. Let them soak in water for about 2 hours, then drain and rinse them.",
+          "minutes": {"wait": 120},
+          "ingredients": [{"qty": "1 cup", "item": "red lentils", "note": "dried"}, {"item": "water", "note": "for soaking"}],
+          "makes": "soaked lentils",
+          "source": ["21.1", "44.2", "44.3"]
+        },
+        {
+          "id": "cook-lentils",
+          "part": "Red lentil patties",
+          "title": "Pressure-cook the lentils",
+          "instruction": "Put the lentils in a pressure cooker with the stock or water and cook. After about 10 minutes, check whether they have absorbed all the liquid. If so, add another {1/2 cup}. When the lentils are cooked, turn off the heat.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "soaked lentils"},
+            {"or": [{"qty": "2 cups", "item": "vegetable stock"}, {"qty": "2 cups", "item": "water"}]},
+            {"or": [{"qty": "1/2 cup", "item": "vegetable stock", "note": "more, if needed"}, {"qty": "1/2 cup", "item": "water", "note": "more, if needed"}], "optional": true}
+          ],
+          "makes": "cooked lentils",
+          "source": ["22.1", "44.3", "44.4", "45.2"]
+        },
+        {
+          "id": "add-bulgur",
+          "part": "Red lentil patties",
+          "title": "Stir in the bulgur and cool 1 to 2 hours",
+          "instruction": "Add the bulgur, salt and cumin to the lentils and stir evenly. Leave the mixture to cool completely, which takes about 1 to 2 hours.",
+          "minutes": {"wait": 60},
+          "ingredients": [
+            {"from": "cooked lentils"},
+            {
+              "or": [
+                {"qty": "1/3 cup", "item": "bulgur", "note": "fine, better if whole-wheat"},
+                {"qty": "1/3 cup", "item": "quinoa"},
+                {"qty": "1/3 cup", "item": "millet"}
+              ]
+            },
+            {"item": "salt", "note": "to taste"},
+            {"qty": "1/2 teaspoon", "item": "ground cumin"},
+            {"qty": "1/2 teaspoon", "item": "chili powder", "note": "the page does not say when to add it"},
+            {"item": "black pepper", "note": "to taste; the page does not say when to add it"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page lists chili powder and pepper for the patties, but never says when to add them."},
+            {"kind": "know", "text": "The page offers quinoa or millet in place of the bulgur, but does not say whether to cook it first."}
+          ],
+          "makes": "lentil mixture",
+          "source": ["23.1", "29.1", "30.1", "31.1", "45.2", "45.3", "49.1"]
+        },
+        {
+          "id": "make-sauce",
+          "during": "add-bulgur",
+          "part": "Red lentil patties",
+          "title": "Make the onion and tomato sauce, then cool 10 minutes",
+          "instruction": "Pour the oil into a saucepan and cook the onion over low heat until golden brown, about 5 minutes. When it begins to soften, add the diced tomatoes. Do not peel or seed them, so that you get all of the lycopene in them. Cook to a dense sauce, which takes at least 20 minutes with fresh tomatoes. Let the sauce cool for 10 minutes.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1", "item": "onion", "note": "finely chopped"},
+            {"or": [{"qty": "2 tablespoons", "item": "tomato paste"}, {"qty": "3 large", "item": "fresh tomatoes", "note": "ripe, diced, for a dense sauce"}]}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page offers tomato paste in place of the fresh tomatoes, but describes only the fresh sauce."},
+            {"kind": "or", "text": "If you do a lot of physical activity and are not worried about extra calories, a generous amount of olive oil makes the patties even tastier."}
+          ],
+          "makes": "tomato sauce",
+          "source": ["24.1", "25.1", "28.1", "46.2", "47.1", "50.2", "50.3"]
+        },
+        {
+          "id": "add-sauce",
+          "part": "Red lentil patties",
+          "title": "Mix the sauce into the lentils",
+          "instruction": "Add the tomato sauce to the lentil and bulgur mixture. It should be compact, but not so firm that you could cut it with a knife. If you think it is too liquid, let {2 tablespoons} more fine bulgur puff up for 10 minutes with a little hot water, then add it.",
+          "ingredients": [
+            {"from": "lentil mixture"},
+            {"from": "tomato sauce"},
+            {"qty": "2 tablespoons", "item": "bulgur", "note": "fine, more, only if the mixture is too liquid", "optional": true},
+            {"item": "water", "note": "hot, a little, to puff the extra bulgur", "optional": true}
+          ],
+          "makes": "patty mixture",
+          "source": ["50.3", "50.4"]
+        },
+        {
+          "id": "shape-patties",
+          "part": "Red lentil patties",
+          "title": "Knead in the herbs and shape the patties",
+          "instruction": "Finely chop the parsley and scallions and scatter them over the mixture. The scallions go in raw. Knead everything together well, then form it into patties with your hands or two spoons.",
+          "ingredients": [
+            {"from": "patty mixture"},
+            {"qty": "5 tablespoons", "item": "fresh parsley", "note": "finely chopped"},
+            {"qty": "2 to 3", "item": "scallions", "note": "finely chopped"}
+          ],
+          "makes": "lentil patties",
+          "source": ["26.1", "27.1", "46.2", "51.2"]
+        },
+        {
+          "id": "make-salad",
+          "part": "Gavurdagi salad",
+          "title": "Make the salad",
+          "instruction": "Cut the tomatoes, onion, cucumber, and parsley or mint into small cubes, and slice the hot pepper. Put them in a bowl with the garlic, and the arugula if you are using it. Season with a generous amount of lemon juice, the walnuts, the olive oil and the pomegranate molasses. The salad should be juicy enough to dip the patties in.",
+          "ingredients": [
+            {"qty": "2", "item": "fresh tomatoes", "note": "ripe, cut into small cubes"},
+            {"qty": "1", "item": "fresh chile", "note": "hot, sliced"},
+            {"qty": "1 small", "item": "onion", "note": "diced"},
+            {"qty": "1 small", "item": "garlic", "note": "crushed"},
+            {"qty": "1", "item": "cucumber", "note": "diced"},
+            {"qty": "2", "item": "walnuts", "note": "roughly chopped"},
+            {
+              "or": [
+                {"qty": "7 to 8 sprigs", "item": "arugula"},
+                {"qty": "7 to 8 sprigs", "item": "fresh parsley"},
+                {"qty": "7 to 8 sprigs", "item": "fresh mint"}
+              ]
+            },
+            {"qty": "1/2", "item": "lemon", "note": "juiced"},
+            {"qty": "1 tablespoon", "item": "pomegranate molasses", "note": "but if you ever try it, it will stop being optional", "optional": true},
+            {"qty": "1 to 2 tablespoons", "item": "extra-virgin olive oil"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page lists “1 small garlic” without saying whether that is a clove, and its directions for the salad leave out the garlic and the arugula."}
+          ],
+          "makes": "Gavurdagi salad",
+          "source": ["33.1", "34.1", "35.1", "36.1", "37.1", "38.1", "39.1", "40.1", "41.1", "42.1", "56.1", "58.1"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve the patties cold with the salad",
+          "instruction": "Serve the patties cold, with the salad in individual bowls for dipping, so that nobody has to argue over it.",
+          "ingredients": [{"from": "lentil patties"}, {"from": "Gavurdagi salad"}],
+          "source": ["18.1", "53.1", "58.1", "58.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "A refreshing cold meal for a hot summer day. The salad is juicy, with a flavor that has character. In color and size it is reminiscent of pico de gallo.",
+          "source": ["13.1", "18.1", "53.1", "58.1"]
+        },
+        {"title": "Leftovers", "text": "Keep leftover patties in the fridge and eat them for lunch the next day.", "source": ["18.2"]},
+        {
+          "title": "Why this salad",
+          "text": "Gavurdagi salad is very popular in Turkey, where it usually goes with kebabs. The author serves it here because it is delicious, easy and ideal for summer, and because it is rich in vitamin C and carotene, which she says help you absorb much of the iron in the lentils.",
+          "source": ["54.1", "55.1"]
+        },
+        {
+          "title": "Pomegranate molasses",
+          "text": "This can be difficult to find. In Turkey it is used in the same way as balsamic vinegar: over salads, grilled vegetables, bulgur dishes, and grilled meatless meatballs or burgers. One day a famous Italian chef, a friend of the author, confessed to her that in some cases he finds it even better than balsamic vinegar from Modena.",
+          "source": ["57.1", "57.2", "57.3"]
+        },
+        {
+          "title": "Red lentils",
+          "text": "The author recommends red lentils to anyone cutting down on meat, for their protein and iron and because they keep you full for a long time.",
+          "source": ["14.1", "14.2"]
+        }
+      ]
+    }
+  ]
+}

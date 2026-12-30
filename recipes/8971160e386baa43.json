@@ -35,7 +35,7 @@
             {"item": "kosher salt", "note": "to season"},
             {"item": "black pepper", "note": "to season"}
           ],
-          "makes": "softened leeks and celery",
+          "makes": "softened vegetables",
           "source": ["1.1", "1.2"]
         },
         {
@@ -43,7 +43,7 @@
           "title": "Cook off the vermouth or wine, then add the stock",
           "instruction": "Stir in the vermouth or wine and the garlic, and cook until the liquid evaporates, about 3 minutes. Add the chicken stock and bring to a boil over high heat.",
           "ingredients": [
-            {"from": "softened leeks and celery"},
+            {"from": "softened vegetables"},
             {"or": [{"qty": "1/4 cup", "item": "dry vermouth"}, {"qty": "1/4 cup", "item": "white wine"}]},
             {"qty": "3 cloves", "item": "garlic", "note": "minced"},
             {"qty": "5 cups", "item": "chicken stock"}
@@ -114,7 +114,7 @@
       ],
       "readers": [
         {
-          "says": "The soup wants acid as well as zest, say many readers, who added lemon juice once it was cooked. Several used the juice of a whole lemon, one used half a lemon, one used half a lemon in half the recipe, and one the juice of two. One of them calls the soup not lemony, and says that lime would do as well.",
+          "says": "Many readers added lemon juice, most of them once the soup was cooked, and several say that it needs the acid. Some used the juice of a whole lemon, one used half a lemon, one used half a lemon in half the recipe, and one the juice of two. One of them calls the soup not lemony, and says that lime would do as well.",
           "tried": [1, 4, 13, 15, 16, 17, 21, 25, 27, 28, 30],
           "change": [
             {"step": "blend-soup", "add": {"item": "lemon juice", "note": "all the juice of the lemon"}},
@@ -187,8 +187,8 @@
         },
         {
           "says": "A smooth soup took a regular blender for one reader, whose immersion blender could not get it smooth enough. Two others used an immersion blender, and one says that it worked well.",
-          "tried": [26],
-          "against": [24, 28]
+          "tried": [26, 28],
+          "against": [24]
         },
         {
           "says": "One reader, who made half the recipe, found it very gluggy, and already olive-oily without more at the end. They left out the pasta, and think that the lemon zest might have given it a jolt.",
@@ -244,8 +244,7 @@
           "says": "Two readers had only frozen spinach. For one it worked out fine, and the other doubled the parsley to keep the soup fresh.",
           "tried": [18, 24],
           "change": [
-            {"step": "cook-peas", "item": "baby spinach", "set": {"item": "frozen spinach", "also": null, "note": null}},
-            {"step": "cook-peas", "replace": ["stir in the spinach until wilted", "stir in the spinach until thawed and hot"]}
+            {"step": "cook-peas", "item": "baby spinach", "set": {"item": "frozen spinach", "also": null, "note": null}}
           ]
         },
         {
@@ -258,8 +257,8 @@
           "tried": [20, 21, 29]
         },
         {
-          "says": "For the celery, one reader used fennel, and one who had none used some onion.",
-          "tried": [20, 29],
+          "says": "One reader used fennel for the celery, and found the soup light and very springy.",
+          "tried": [20],
           "change": [
             {"step": "soften-leeks", "item": "celery", "set": {"item": "fennel", "qty": null, "also": null, "note": "trimmed and thinly sliced, amount not given"}},
             {"step": "soften-leeks", "replace": ["Soften the leeks and celery", "Soften the leeks and fennel"]},
@@ -267,8 +266,17 @@
           ]
         },
         {
-          "says": "Two readers used spring onions, one of them 4 fat ones. Another had thrown out the green parts of the leeks, and added some scallions to make up for them, which worked perfectly.",
-          "tried": [2, 21, 26]
+          "says": "One reader had no celery, and used some onion instead.",
+          "tried": [29],
+          "change": [
+            {"step": "soften-leeks", "item": "celery", "set": {"item": "onion", "qty": null, "also": null, "note": "some, amount not given"}},
+            {"step": "soften-leeks", "replace": ["Soften the leeks and celery", "Soften the leeks and onion"]},
+            {"step": "soften-leeks", "replace": ["Add the leeks and celery", "Add the leeks and onion"]}
+          ]
+        },
+        {
+          "says": "Two readers used spring onions, one of them 4 fat ones, and a third used them in place of the chives. Another had thrown out the green parts of the leeks, and added some scallions to make up for them, which worked perfectly.",
+          "tried": [2, 18, 21, 26]
         },
         {
           "says": "The leeks are the stars, says one reader, who cooked them in garlic-infused olive oil.",

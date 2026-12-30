@@ -76,7 +76,7 @@
           "instruction": "Over medium heat, add the peas and spinach to the sauce and stir until the spinach is wilted.",
           "ingredients": [
             {"from": "meat sauce"},
-            {"qty": "1 cup", "also": "about 5 ounces", "item": "frozen peas", "note": "thawed"},
+            {"or": [{"qty": "1 cup", "also": "about 5 ounces", "item": "frozen peas", "note": "thawed"}, {"item": "fresh peas", "note": "amount not given"}]},
             {"qty": "5 ounces", "item": "baby spinach"}
           ],
           "asides": [{"kind": "or", "text": "If fresh peas are available, cook them in the sauce for a few minutes before you stir in the spinach."}],
@@ -124,20 +124,19 @@
       ],
       "readers": [
         {
-          "says": "The sauce was too liquid for several readers. One simmered it for 45 minutes and it never emulsified and stayed super brothy, one simmered it for close to an hour, and one still found it fairly liquid after 30 minutes. One of them calls it soupy and fatty as written. Others had no trouble: one had plenty of liquid but the sauce coated the pasta perfectly, and another probably used more than a cup each of onion and carrot, and thinks that may have helped it cook down.",
+          "says": "The sauce was too liquid for several readers. One simmered it for 45 minutes and it never emulsified and stayed super brothy, one simmered it for close to an hour, and one still found it fairly liquid after 30 minutes. One of them calls it soupy and fatty as written. Others had no trouble: one had no problems with the sauce emulsifying, one had plenty of liquid but the sauce coated the pasta perfectly, and another probably used more than a cup each of onion and carrot, and thinks that may have helped it cook down.",
           "tried": [2, 3, 8, 14, 16, 18, 27],
-          "against": [1, 28]
+          "against": [1, 5, 28]
         },
         {
           "says": "One reader used 2 cups of broth instead of 3, after reading about watery sauces, and found the dish amazing, with vegan ground meat and oat milk in it too. Another used 2 cups of water with 3 teaspoons of Better Than Bouillon, along with half the lamb and less dairy. A third, whose sauce was still fairly liquid after 30 minutes, will go down to 2 cups next time.",
-          "tried": [6, 20],
-          "said": [3],
+          "tried": [3, 6, 20],
           "change": [{"step": "simmer-sauce", "item": "chicken stock", "set": {"qty": "2 cups"}}]
         },
         {
           "says": "Other readers would cut the broth further. One reduces it by half, one would halve it next time, and one says to use only 1 cup, or maybe a little more. Another cut the liquid to about 2 1/4 cups.",
-          "tried": [2, 16],
-          "said": [18, 23]
+          "tried": [2, 16, 18],
+          "said": [23]
         },
         {
           "says": "One reader used 2 cups of broth and 1 cup of white wine, and added some red pepper. It was perfectly delicious. They do not think the sauce is supposed to thicken, and say the cheese also brings the dish together.",
@@ -159,7 +158,8 @@
         },
         {
           "says": "Two readers suggest white wine without having added it. One of them, who found the flavor in need of more complexity and kick, would perhaps put in a splash.",
-          "said": [1, 18]
+          "tried": [18],
+          "said": [1]
         },
         {
           "says": "One reader could tell halfway through that the dish would not live up to their expectations, and added the liquids in stages. White wine in place of a third of the broth went in first and cooked off for about 40 minutes. Then came whole milk, for about 40 minutes, then half of the broth, for 30, and then the rest, cooked to the texture they wanted. The results were incredible.",
@@ -231,14 +231,14 @@
           "tried": [21, 29]
         },
         {
-          "says": "The dish was bland or underseasoned for two readers. One of them thinks it needs a lot more cheese, much more lemon and something spicy. Others liked its subtlety, or its simplicity.",
+          "says": "The dish was bland or underseasoned for two readers. One of them thinks it needs a lot more cheese, much more lemon and something spicy. The other also found the proportions off for 4 servings. Others liked its subtlety or its simplicity, and one found the flavors complex, and rich but not heavy.",
           "tried": [5, 8],
-          "against": [1, 16]
+          "against": [1, 3, 16]
         },
         {
           "says": "Readers added red pepper flakes, or would next time. One, who liked the simplicity of the dish, did not think it needed them.",
-          "tried": [12, 21, 26],
-          "said": [18, 23],
+          "tried": [12, 18, 21, 26],
+          "said": [23],
           "against": [1],
           "change": [{"step": "toss-pasta", "add": {"item": "red pepper flakes", "note": "amount not given"}}, {"step": "toss-pasta", "replace": ["Season with salt and pepper.", "Season with salt, pepper and red pepper flakes."]}]
         },
@@ -333,16 +333,19 @@
           "says": "One reader used 1/2 cup of chopped asparagus and 1/2 cup of defrosted peas.",
           "tried": [9],
           "change": [
-            {"step": "add-greens", "item": "frozen peas", "set": {"qty": "1/2 cup", "also": null}},
+            {"step": "add-greens", "item": "frozen peas", "remove": true},
+            {"step": "add-greens", "add": {"qty": "1/2 cup", "item": "frozen peas", "note": "thawed"}},
             {"step": "add-greens", "add": {"qty": "1/2 cup", "item": "asparagus", "note": "chopped"}},
-            {"step": "add-greens", "replace": ["add the peas and spinach to the sauce", "add the peas, asparagus and spinach to the sauce"]}
+            {"step": "add-greens", "replace": ["add the peas and spinach to the sauce", "add the peas, asparagus and spinach to the sauce"]},
+            {"step": "add-greens", "replace": ["If fresh peas are available, cook them in the sauce for a few minutes before you stir in the spinach.", ""]}
           ]
         },
         {
           "says": "One reader used asparagus and Swiss chard in place of the peas and spinach.",
           "tried": [21],
           "change": [
-            {"step": "add-greens", "item": "frozen peas", "set": {"item": "asparagus", "qty": null, "also": null, "note": "amount not given"}},
+            {"step": "add-greens", "item": "frozen peas", "remove": true},
+            {"step": "add-greens", "add": {"item": "asparagus", "note": "amount not given"}},
             {"step": "add-greens", "item": "baby spinach", "set": {"item": "Swiss chard"}},
             {"step": "add-greens", "replace": ["Stir in the peas and spinach", "Stir in the asparagus and chard"]},
             {"step": "add-greens", "replace": ["add the peas and spinach to the sauce and stir until the spinach is wilted", "add the asparagus and chard to the sauce and stir until the chard is wilted"]},
@@ -353,7 +356,8 @@
           "says": "Fresh peas need five minutes to cook before you add the spinach, one reader says.",
           "tried": [30],
           "change": [
-            {"step": "add-greens", "item": "frozen peas", "set": {"item": "fresh peas", "note": null, "also": null}},
+            {"step": "add-greens", "item": "frozen peas", "remove": true},
+            {"step": "add-greens", "add": {"item": "fresh peas", "note": "amount not given"}},
             {"step": "add-greens", "replace": ["add the peas and spinach to the sauce and stir until the spinach is wilted.", "add the peas to the sauce and cook for 5 minutes. Add the spinach and stir until it is wilted."]},
             {"step": "add-greens", "minutes": {"active": 5}},
             {"step": "add-greens", "replace": ["If fresh peas are available, cook them in the sauce for a few minutes before you stir in the spinach.", ""]}

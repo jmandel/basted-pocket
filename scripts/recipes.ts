@@ -512,7 +512,9 @@ function check(overlay: Overlay, id: string): Result {
     for (const m of measured(stepText(sentenceText))) if (!by.has(m.n)) errors.push(`sentence ${n} says ${m.text}, but the step that cites it does not`);
   }
   for (const { b } of overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => ({ b }))))) {
-    if (!ownNames(b.item).some(n => everything.includes(n))) look.push(`is "${b.item}" what the source means? It never uses that name`);
+    // "Vegetable or chicken stock" names vegetable stock, though not in one piece.
+    const together = everything.split(/[.\n]|\d /).some(t => ownNames(b.item).some(n => n.includes(' ') && n.split(' ').every(w => says(t, w))));
+    if (!together && !ownNames(b.item).some(n => everything.includes(n))) look.push(`is "${b.item}" what the source means? It never uses that name`);
   }
   const pageNumbers = numbers([...original.values(), ...(live?.recipes ?? []).flatMap(r => [r.yield, r.totalMinutes])].join(' ') + ' ' + scraped.flatMap(r => [r.yield, r.totalMinutes, r.totalMinutes && `${Math.floor(r.totalMinutes / 60)} ${r.totalMinutes % 60}`, ...r.lines!.map(l => l.item)]).join(' '));
   for (const c of overlay.corrections ?? []) for (const n of numbers(c.replace(/\d{4}-\d{2}-\d{2}/g, ''))) if (!pageNumbers.has(n)) look.push(`a correction says ${Number(n)}, which is nowhere in the source: "${c.slice(0, 120)}"`);

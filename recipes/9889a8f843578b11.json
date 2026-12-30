@@ -1,0 +1,163 @@
+{
+  "id": "9889a8f843578b11",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "maangchi.com, read on 2026-12-30",
+  "description": "A Korean street snack: crisp, yeasted pancakes filled with savory sweet potato noodles, chives, carrot and onion.",
+  "corrections": ["The saved copy had no ingredients or steps. Both were read again from the original page."],
+  "recipes": [
+    {
+      "name": "Hotteok Filled with Vegetables and Noodles (Yachae-hotteok, 야채호떡)",
+      "yield": "Makes 9 to 10",
+      "equipment": [
+        {"item": "large pot with a lid"},
+        {"item": "large skillet", "note": "for frying"},
+        {"item": "strainer", "note": "to drain the noodles and the fried hotteok"}
+      ],
+      "steps": [
+        {
+          "id": "make-dough",
+          "part": "Dough",
+          "title": "Make the dough and let it double, 1 to 1 1/2 hours",
+          "instruction": "Combine the water, sugar and yeast in a large bowl and stir well until the yeast is dissolved. Add the salt and oil and stir well. Add the flour and mix with a wooden spoon until the dough looks smooth, about 1 minute. Cover and let it sit until it doubles in size, 1 to 1 1/2 hours.",
+          "minutes": {"active": 1, "wait": 60},
+          "ingredients": [
+            {"qty": "1 cup", "item": "water", "note": "warm"},
+            {"qty": "2 tablespoons", "item": "sugar"},
+            {"qty": "1 packet", "also": ["1/4 ounce", "about 2 teaspoons"], "item": "dry yeast"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt"},
+            {"qty": "1 tablespoon", "item": "vegetable oil"},
+            {"qty": "2 cups", "item": "all-purpose flour"}
+          ],
+          "makes": "doubled dough",
+          "source": ["33.1", "34.1", "35.1", "36.1", "37.1", "38.1", "51.1", "51.2", "52.1", "52.2"]
+        },
+        {
+          "id": "knead-dough",
+          "part": "Dough",
+          "title": "Knead the dough",
+          "instruction": "Knead the dough to remove any gas bubbles. Cover it and let it sit while you prepare the filling.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "doubled dough"}],
+          "makes": "rested dough",
+          "source": ["52.3", "53.1"]
+        },
+        {
+          "id": "boil-noodles",
+          "during": "knead-dough",
+          "part": "Filling",
+          "title": "Boil and chop the noodles",
+          "instruction": "Bring a large pot of water to a boil and add the noodles. Stir with a wooden spoon so that they don’t stick to each other. Cover and cook over medium-high heat for about 6 minutes. If the pot boils over, open the lid and stir the noodles a few times, then let them cook with the lid closed. Taste a noodle to see if they are done. There shouldn’t be any hard bits in it when you chew. Rinse the noodles under cold running water in a strainer, and drain them. Chop them into pieces about 1/4 inch long with a knife or scissors.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"item": "water", "note": "for the pot"},
+            {"qty": "3 ounces", "also": "85 g", "item": "sweet potato starch noodles", "note": "dangmyeon"}
+          ],
+          "makes": "chopped noodles",
+          "source": ["40.1", "55.1", "55.2", "55.3", "55.4", "55.5", "55.6", "56.1", "57.1"]
+        },
+        {
+          "id": "make-filling",
+          "during": "knead-dough",
+          "part": "Filling",
+          "title": "Stir-fry the noodles and mix in the vegetables",
+          "instruction": "Heat the oil in a pan. Add the noodles and stir-fry for a minute, then add the soy sauce, sugar and pepper. Keep stirring until the noodles look translucent and shiny. Add the sesame oil and transfer the noodles to a bowl. Add the carrot, onion and chives, all raw, and mix everything well.",
+          "ingredients": [
+            {"or": [{"qty": "1 tablespoon", "item": "vegetable oil"}, {"qty": "1 tablespoon", "item": "corn oil"}]},
+            {"from": "chopped noodles"},
+            {"qty": "2 tablespoons", "item": "soy sauce"},
+            {"qty": "1 tablespoon", "item": "sugar"},
+            {"qty": "1/4 teaspoon", "item": "black pepper", "note": "ground"},
+            {"qty": "1 teaspoon", "item": "toasted sesame oil"},
+            {"qty": "3 ounces", "item": "carrot", "note": "chopped into small pieces"},
+            {"qty": "1 medium", "item": "onion", "note": "chopped into small chunks"},
+            {"qty": "3 ounces", "item": "Asian chives", "note": "buchu, cut into small pieces"}
+          ],
+          "makes": "filling",
+          "source": ["41.1", "42.1", "43.1", "44.1", "45.1", "46.1", "47.1", "48.1", "58.1", "58.2", "58.3", "58.4", "59.1", "26.4"]
+        },
+        {
+          "id": "heat-oil",
+          "part": "To fry",
+          "title": "Heat the frying oil",
+          "instruction": "Put a little oil in a small bowl, for your hands. Put the frying oil in a large skillet and heat it to 350°F. To test it, drop in a small piece of dough. If several small bubbles pop up, it’s hot enough. Turn the heat down to medium.",
+          "ingredients": [
+            {"or": [
+              {"qty": "about 1 cup", "fixed": true, "item": "vegetable oil", "note": "for frying"},
+              {"qty": "about 1 cup", "fixed": true, "item": "corn oil", "note": "for frying"}
+            ]},
+            {"item": "vegetable oil", "note": "a little more, for your hands"}
+          ],
+          "makes": ["hot frying oil", "bowl of oil for your hands"],
+          "source": ["48.1", "61.1", "62.1", "62.2", "63.1"]
+        },
+        {
+          "id": "fry-hotteok",
+          "part": "To fry",
+          "title": "Fill, seal and fry the hotteok",
+          "instruction": "Rub some of the oil from the bowl between your palms, then flatten about {=1/2 cup} of dough on your hand into a disk. Put some filling into the center with a spoon. Seal the edges with your fingers and make a nice round ball, as best you can. Put it in the skillet with the sealed edges down. About 30 seconds later, flip it over with a spatula and press it down to a disk about 4 inches across. Let it cook for a couple of minutes. Then keep flipping it until all sides are crunchy and golden brown, another couple of minutes. Transfer it to a strainer to drain off any excess oil.",
+          "ingredients": [{"from": "bowl of oil for your hands"}, {"from": "rested dough"}, {"from": "filling"}, {"from": "hot frying oil"}],
+          "asides": [
+            {"kind": "careful", "text": "The dough is very sticky and soft. Put your hands in the oil from time to time so that it doesn’t stick to them, and don’t add too much filling, or it won’t be easy to seal."},
+            {"kind": "repeat", "text": "Do the same with the rest of the dough and filling."}
+          ],
+          "makes": "fried hotteok",
+          "source": ["61.1", "64.1", "65.1", "65.2", "65.3", "66.1", "66.2", "67.1", "67.2", "68.1", "68.2"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve hot",
+          "instruction": "Serve hot for best results. You don’t have to eat hotteok like these right away, as you do the sweet kind. You can serve them several hours later if you have to, and they are still fluffy and savory.",
+          "ingredients": [{"from": "fried hotteok"}],
+          "source": ["28.1", "28.2", "69.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The outer crust is crunchy, the inner crust is yeasty and fluffy, and the filling is savory. If you like croquettes, the author says, you’ll really love these.",
+          "source": ["22.1", "22.2"]
+        },
+        {
+          "title": "Where they come from",
+          "text": "Yachae means vegetables, and hotteok are pancakes usually stuffed with sweet things and nuts. The author, Maangchi, had only known the sweet kind until readers asked for this one. In 2015 she tried it from two vendors at Namdaemun market in Seoul, and looked closely at what was in the filling bucket: starch noodles cooked, chopped and seasoned with soy sauce, as in japchae, and chopped vegetables that went into the dough raw.",
+          "source": ["21.1", "21.2", "21.3", "23.1", "23.2", "23.3", "23.4", "24.1", "24.2", "25.1", "26.1", "26.2", "26.4"]
+        }
+      ],
+      "readers": [
+        {"says": "One reader was clumsy at first but now feels like a hotteok master. Another found them fun to make, and Maangchi’s video very helpful.", "tried": [2, 1]},
+        {
+          "says": "The same reader who was clumsy at first added cooked potato to the filling, and it was so good.",
+          "tried": [2],
+          "change": [
+            {"step": "make-filling", "add": {"item": "potato", "note": "cooked, amount not given"}},
+            {"step": "make-filling", "replace": ["Add the carrot, onion and chives, all raw, and mix everything well.", "Add the carrot, onion and chives, all raw, and the cooked potato, and mix everything well."]}
+          ]
+        },
+        {
+          "says": "One reader made a simple dipping sauce of soy sauce, sugar and mirin.",
+          "tried": [12],
+          "change": [
+            {"step": "fry-hotteok", "addStep": {
+              "id": "make-dipping-sauce",
+              "part": "Dipping sauce",
+              "title": "Mix a dipping sauce",
+              "instruction": "Mix the soy sauce, sugar and mirin.",
+              "ingredients": [
+                {"item": "soy sauce", "note": "for dipping, amount not given"},
+                {"item": "sugar", "note": "for dipping, amount not given"},
+                {"item": "mirin", "note": "for dipping, amount not given"}
+              ],
+              "makes": "dipping sauce"
+            }},
+            {"step": "serve", "add": {"from": "dipping sauce"}},
+            {"step": "serve", "replace": ["Serve hot for best results.", "Serve hot for best results, with the dipping sauce."]}
+          ]
+        },
+        {"says": "Asked about a sauce, one reader says that a street vendor in Seoul had one for these that looked a lot like the dipping sauce for pajeon.", "said": [15, 14]},
+        {"says": "The reader who saw the vendor’s sauce thinks they should go nicely with some soju.", "said": [17]}
+      ]
+    }
+  ],
+  "readersSkipped": [3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 16]
+}

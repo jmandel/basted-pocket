@@ -9,6 +9,11 @@
       "source": "1 to 1 1/2 pounds chopped boneless fish and shellfish, preferably a variety … holding back any fish that has been cooked or will cook in a flash … add remaining fish",
       "problem": "One amount is split between two steps, and how much goes in each depends on which fish the cook bought.",
       "did": "Put the whole amount in the first step, which also makes \"quick-cooking fish\" for the later one."
+    },
+    {
+      "source": "I added a large spoonful of tomato paste",
+      "problem": "The site cannot read \"1 large spoonful\" as an amount.",
+      "did": "Left out the qty and put \"a large spoonful\" in the note of the row the reader change adds."
     }
   ],
   "recipes": [
@@ -28,7 +33,7 @@
         },
         {
           "title": "Choosing the seafood",
-          "text": "Pretty much any combination of fish and shellfish will do, but avoid dark-fleshed fish. Once you have the stock and the seafood, this is no more difficult than making a pot of vegetable soup.",
+          "text": "Buy the seafood when you are ready to make the soup. Pretty much any combination of fish and shellfish will do, but avoid dark-fleshed fish. Once you have the stock and the seafood, this is no more difficult than making a pot of vegetable soup.",
           "source": ["intro.8", "intro.9"]
         }
       ],
@@ -155,7 +160,7 @@
       ],
       "readers": [
         {
-          "says": "Many readers say not to leave out the saffron. It is a must, the soup is not the same without it, and one says it does not taste authentic without it.",
+          "says": "Many readers say not to leave out the saffron. It is a must, the soup is not the same without it, and one says it does not taste authentic without it. For another, saffron and Pernod made the soup perfect.",
           "tried": [8, 10, 17, 20, 23, 27, 29],
           "change": [
             {"step": "cook-vegetables", "item": "saffron", "set": {"optional": null}},
@@ -183,7 +188,7 @@
             {"step": "serve", "replace": ["Serve with the croutons, and the rouille if you are using it.", "Serve with the croutons and rouille."]}
           ]
         },
-        {"says": "One reader says how rouille is made in Provence: a mayonnaise with a fair amount of grated garlic, a little chile and a pinch of saffron.", "said": [4]},
+        {"says": "One reader thought the rouille recipe, which was not saved with this page, felt wrong. They say how it is made in Provence: a mayonnaise with a fair amount of grated garlic, a little chile and a pinch of saffron.", "said": [4]},
         {
           "says": "One reader ended up with something like a fishy tomato sauce, and thought the balance of canned tomatoes and fish broth was wrong. They had made much more broth than they needed, so poured it in, and the result was great.",
           "tried": [4]
@@ -192,7 +197,7 @@
           "says": "One reader says to add more broth and let the soup simmer, covered, before any of the seafood goes in. It brings out much more of the flavor.",
           "said": [24],
           "change": [
-            {"step": "cook-base", "add": {"item": "fish stock", "note": "more, amount not given"}},
+            {"step": "cook-base", "add": {"item": "lobster or fish stock", "note": "more, amount not given"}},
             {"step": "cook-base", "replace": ["Cook until thick and stewy rather than soupy.", "Cook until thick and stewy rather than soupy. Add more stock and let it simmer, covered, before you add any seafood."]}
           ]
         },
@@ -248,7 +253,7 @@
         {"says": "One reader worried that a stock made from shrimp shells would not have enough flavor, but the soup was delicious.", "tried": [29]},
         {"says": "Lobster stock is amazing, one reader says, but the recipe works well with fish stock too, homemade or bought.", "tried": [17]},
         {
-          "says": "Two readers cook the clams and mussels separately and add them at the last minute. One does it to make sure that everything is well cooked. The other steams them so that they do not overcook, takes them as done when they open, and pours their liquid into the soup.",
+          "says": "Two readers cook the shellfish, here the clams and mussels, separately and add it to the soup at the last minute. One, who did not say how they cooked it, wanted to be sure that all of it was well cooked. The other steams it so that it does not overcook, takes the clams as done when they open, and pours the liquid into the soup.",
           "tried": [3, 30],
           "change": [
             {"step": "add-mollusks", "item": "simmering soup", "remove": true},
@@ -259,7 +264,13 @@
             {"step": "add-quick-fish", "item": "soup with clams and mussels", "remove": true},
             {"step": "add-quick-fish", "add": {"from": "simmering soup"}},
             {"step": "add-quick-fish", "add": {"from": "steamed clams and mussels and their liquid"}},
-            {"step": "add-quick-fish", "replace": ["When the clams and mussels have opened, add the remaining fish, which is already cooked or will cook in a flash.", "Add the remaining fish, which is already cooked or will cook in a flash. At the last minute, add the clams and mussels and pour in their liquid."]}
+            {"step": "add-quick-fish", "replace": ["Add the remaining fish and season", "Add the remaining fish and the shellfish, and season"]},
+            {"step": "add-quick-fish", "replace": ["When the clams and mussels have opened, add the remaining fish, which is already cooked or will cook in a flash.", "Add the remaining fish, which is already cooked or will cook in a flash. At the last minute, add the clams and mussels and pour in their liquid."]},
+            {"recipe": {"equipment": [
+              {"item": "baking sheet", "qty": "1"},
+              {"item": "Dutch oven, deep skillet or shallow pot", "qty": "1"},
+              {"item": "another pot", "qty": "1", "note": "for steaming the clams and mussels"}
+            ]}}
           ]
         },
         {
@@ -282,9 +293,10 @@
             {"step": "cook-base", "replace": ["Season with salt and pepper to taste.", "Season with the crushed red pepper, and salt and pepper to taste."]}
           ]
         },
+        {"says": "One reader, who had not made it yet, likes the idea of chopped potato as a thickener. The versions they have made were brothy.", "said": [26]},
         {"says": "One reader added more fennel.", "tried": [3]},
         {"says": "One reader added parsley, basil, fennel and a bay leaf.", "tried": [23]},
-        {"says": "One reader, snowed in without celery, fennel, Pernod, parsley or basil, used leeks, a bit of baby bok choy, a teaspoon of fennel seeds and ouzo instead. It may not have been quite bouillabaisse, but it was absolutely delicious, with a superb texture.", "tried": [18]},
+        {"says": "One reader, snowed in without celery, fennel, Pernod, parsley or basil, used leeks, a bit of baby bok choy, a teaspoon of fennel seeds and ouzo instead. It may not have been quite bouillabaisse, but it was absolutely delicious, with a superb texture, and they call the recipe very forgiving.", "tried": [18]},
         {
           "says": "One reader put garlic as well as olive oil on the bread before roasting it, an idea from another comment, and found it delicious.",
           "tried": [11],
@@ -293,14 +305,14 @@
             {"step": "toast-bread", "replace": ["Brush the bread liberally with olive oil and lay it", "Brush the bread liberally with olive oil, add the garlic, and lay it"]}
           ]
         },
-        {"says": "One reader argues that this may be a good fish soup but is not bouillabaisse, whose base is a broth with lots of fish milled into it. In America they suggest rockfish, which has gelatin that binds the broth. They would marinate the fish first in olive oil, saffron and pastis, then poach it in the broth.", "said": [19]},
+        {"says": "One reader argues that this may be a good fish soup but is not bouillabaisse, whose base is a broth with lots of fish milled into it. The best fish is rascasse, they say, and in America they use rockfish, which is easy to find and which has gelatin that binds the broth. They would marinate the fish first in olive oil, saffron and pastis, then poach it in the broth.", "said": [19]},
         {"says": "One reader asks how to divide 2 sea scallops among 6 people, and says the whole recipe needs to be at least doubled to feed that many.", "said": [21]},
         {"says": "You can make the soup ahead, two readers say, up to the point where the seafood goes in, which makes it good for a party. One says to refrigerate the base overnight.", "said": [15, 22]},
         {"says": "One reader loves flexible recipes like this one that you can eat for several days.", "tried": [10]},
         {"says": "One reader calls it a good weeknight dinner, and thinks it needs the saffron and parsley to bring out the taste.", "tried": [8]},
-        {"says": "One reader recommends serving it with an authentic rouille and grilled bread.", "tried": [22]}
+        {"says": "One reader made it as directed and found it fantastic, but says it needs an authentic rouille and some grilled bread to be the very best.", "tried": [22]}
       ]
     }
   ],
-  "readersSkipped": [1, 2, 12, 16, 26]
+  "readersSkipped": [1, 2, 12, 16]
 }

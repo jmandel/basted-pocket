@@ -162,7 +162,7 @@
       "notes": [
         {
           "title": "What to expect",
-          "text": "This is a take on tres leches, a Latin American cake soaked in whole, condensed and evaporated milk, and the marquee dessert at Golden Diner, in Manhattan’s Chinatown. Served very cold, it melts in the mouth, almost like ice cream. The faint bitterness of the tea checks the sweetness of the cake, so that it is just enough, and the lime zest lends a bright sting.",
+          "text": "This is a take on tres leches, a Latin American cake soaked in three kinds of milk, as the Spanish name says: whole, condensed and unsweetened evaporated. It is the marquee dessert at Golden Diner, in Manhattan’s Chinatown. Served as cold as possible, it melts in the mouth, almost like ice cream. The faint bitterness of the tea checks the sweetness of the cake, so that it is just enough, and the lime zest lends a bright sting.",
           "source": ["intro.1", "intro.6", "intro.7", "intro.8"]
         },
         {
@@ -174,13 +174,13 @@
       ],
       "readers": [
         {
-          "says": "Readers disagree about how long the cake has to soak. After 6 hours, one had some white spots, most likely where the fork had missed, and would soak it overnight next time. After 8 hours, the milk had made it only halfway down for another, who will wait two full days next time. After one night, one wanted a stronger tea taste. After 24 hours, one says to wait at least that long, but for another only about half of the milk had been absorbed. Those who waited two or three days liked the result, and one says it needs at least three.",
-          "tried": [2, 3, 6, 7, 10, 14, 15, 23, 24]
+          "says": "Readers disagree about how long the cake has to soak. After 6 hours, one had some white spots, most likely where the fork had missed, and would soak it overnight next time. After 8 hours, the milk had made it only halfway down for another, who will wait two full days next time. After one night, one wanted a stronger tea taste. One says to let it sit for at least 24 hours, but after that long only about half of the milk had been absorbed for another. Three who waited two or three days were very happy with it. A fourth says it needs at least three, because after two the tea tasted too strong and a bit sour.",
+          "tried": [3, 6, 7, 10, 14, 15, 23, 24],
+          "said": [2]
         },
         {
           "says": "Two readers soaked the cake for 2 days, and it was a hit at one’s dinner party and delicious for the other. A third, whose cake was soaked only halfway down after 8 hours, will wait two full days next time.",
-          "tried": [23, 24],
-          "said": [10],
+          "tried": [10, 23, 24],
           "change": [
             {"step": "soak-cake", "replace": ["Soak the cake overnight, or for at least 3 hours", "Soak the cake for 2 days"]},
             {"step": "soak-cake", "replace": ["refrigerate it overnight, or for at least 3 hours.", "refrigerate it for 2 days."]},
@@ -188,7 +188,7 @@
           ]
         },
         {
-          "says": "Two readers soaked the cake for 3 days. One found it mind-bogglingly good, and lighter than expected. For the other, the tea flavor was too strong and a bit sour after two days, but mellowed on the third.",
+          "says": "Two readers soaked the cake for 3 days. One found it mind-bogglingly good, and lighter than expected. For the other, who used Cha Tra Mue Gold tea mix, the tea flavor was too strong and a bit sour after two days, but mellowed on the third.",
           "tried": [3, 7],
           "change": [
             {"step": "soak-cake", "replace": ["Soak the cake overnight, or for at least 3 hours", "Soak the cake for 3 days"]},
@@ -221,7 +221,7 @@
         },
         {
           "says": "One reader who thought the sponge could be lighter is considering cake flour in place of the all-purpose flour.",
-          "said": [7],
+          "tried": [7],
           "change": [
             {"step": "mix-batter", "item": "all-purpose flour", "set": {"item": "cake flour"}}
           ]
@@ -270,12 +270,12 @@
         },
         {"says": "One reader used liquid Thai tea from Whole Foods, and reduced the condensed milk to make up for the extra liquid. It worked like a charm.", "tried": [24]},
         {"says": "One reader found the cake amazing with 1/2 cup of tea powder, but recommends 0.6 cup.", "tried": [9], "change": [{"step": "make-tres-leches", "item": "Thai tea powder", "set": {"qty": "0.6 cup", "also": null}}]},
-        {"says": "Two readers were disappointed. One, who soaked the cake for one night, wanted the Thai tea to come through more strongly, and thinks two nights may be important. The other, who made it exactly as written, found it tasteless and not particularly sweet. For one the toasted coconut was the most interesting thing about the cake, and for the other it was the coconut and the lime zest.", "tried": [12, 15]},
+        {"says": "Two readers were disappointed. One, who soaked the cake for one night, wanted the Thai tea to come through more strongly, and thinks two nights may be important. The other, who made it exactly as written, found it tasteless and not particularly sweet, and won’t make it again. For one the toasted coconut was the most interesting thing about the cake, and for the other it was the coconut and the lime zest.", "tried": [12, 15]},
         {"says": "One reader bought Thai tea powder at a local Asian grocery. It was orange, and stained a plate.", "tried": [12]},
         {"says": "One reader points out that Wangderm Thai tea contains artificial color, and asks for one without it. No answer was saved.", "said": [21]},
         {"says": "One reader who is very sensitive to caffeine read labels and recipes for Thai tea powder. It seems to be Assam tea and sugar with star anise, cardamom, cinnamon or clove, and sometimes vanilla or pandan. They plan to try it with a decaf Assam from Harney & Sons.", "said": [22]},
         {
-          "says": "One reader misread the name as chai, liked the idea, and steeped 3 tea bags in the evaporated milk overnight in place of the Thai tea. They found it absolutely amazing.",
+          "says": "One reader misread the name as chai, thought it a great idea, and left out the Thai part. They steeped 3 tea bags, which their comment calls Thai, in the evaporated milk overnight, and found the cake absolutely amazing.",
           "tried": [5]
         },
         {"says": "Before buying the Thai tea powder, one reader plans to try steeping black tea in the heated milk, and will risk an unwelcome color. They find most tres leches cakes far too sweet, and like the idea of tea to cut that.", "said": [17]},

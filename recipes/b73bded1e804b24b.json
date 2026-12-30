@@ -1,0 +1,87 @@
+{
+  "id": "b73bded1e804b24b",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "wickedlocal.com, saved on 2025-05-23",
+  "description": "Corn kernels charred on the grill go into the cream along with their cobs. Chef Mel Carden calls it “a really special farm-inspired dessert.”",
+  "recipes": [
+    {
+      "name": "Charred Sweet Corn Ice Cream",
+      "yield": "Makes 1 quart",
+      "equipment": [
+        {"item": "grill"},
+        {"item": "large food storage container", "qty": "1", "grows": true},
+        {"item": "ice cream maker"}
+      ],
+      "before": [
+        {"title": "Start ahead", "text": "The corn soaks for 6 hours or overnight before it is grilled, and the ice cream mixture then rests in the fridge overnight before it is churned.", "source": ["19.1", "20.6"]}
+      ],
+      "steps": [
+        {
+          "id": "soak-corn",
+          "title": "Soak the corn for 6 hours or overnight",
+          "instruction": "Soak the corn in water for 6 hours or overnight, then drain the water.",
+          "minutes": {"wait": 360},
+          "ingredients": [
+            {"qty": "3 ears", "item": "fresh corn", "note": "in the husk"},
+            {"item": "water", "note": "for soaking"}
+          ],
+          "makes": "soaked corn",
+          "source": ["13.1", "19.1", "19.2"]
+        },
+        {
+          "id": "grill-corn",
+          "title": "Char the corn on the grill",
+          "instruction": "Remove most of the husk, but leave one thin layer of leaves. Cook the corn on a hot grill until it is charred a bit in many places, then let it cool.",
+          "ingredients": [{"from": "soaked corn"}],
+          "makes": "charred corn",
+          "source": ["19.3", "19.4", "19.5"]
+        },
+        {
+          "id": "cut-corn",
+          "title": "Cut off the kernels and scrape the cobs",
+          "instruction": "Cut the corn from the cobs. Using a knife, scrape the cobs, and save all the milky liquid and small bits of corn goodness. Cut the cobs in half and save them too.",
+          "ingredients": [{"from": "charred corn"}],
+          "makes": ["corn kernels and scrapings", "halved cobs"],
+          "source": ["19.5", "19.6", "19.7"]
+        },
+        {
+          "id": "warm-cream",
+          "title": "Warm the cream with the corn",
+          "instruction": "Warm the milk, cream and sugar over medium heat just until the sugar is dissolved. Add the corn kernels with the liquid and bits you scraped from the cobs, then the halved cobs, maple syrup and salt. Leave on the heat for 4 minutes. Keep the heat moderate, and do not let the mixture boil.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "1 cup", "item": "whole milk"},
+            {"qty": "2 cups", "item": "heavy cream"},
+            {"qty": "3/4 cup", "item": "sugar"},
+            {"from": "corn kernels and scrapings"},
+            {"from": "halved cobs"},
+            {"qty": "1 tablespoon", "item": "maple syrup"},
+            {"qty": "1/2 teaspoon", "item": "salt"}
+          ],
+          "makes": "warm corn cream",
+          "source": ["14.1", "15.1", "16.1", "17.1", "18.1", "20.1", "20.2", "20.3", "20.4", "20.5"]
+        },
+        {
+          "id": "chill-cream",
+          "title": "Chill overnight",
+          "instruction": "Pour the mixture, including the cobs, into a large food storage container and let it rest in the fridge overnight.",
+          "minutes": {"wait": "overnight"},
+          "ingredients": [{"from": "warm corn cream"}],
+          "makes": "chilled corn cream",
+          "source": ["20.6"]
+        },
+        {
+          "id": "churn",
+          "title": "Churn the ice cream",
+          "instruction": "Remove the cobs and process the mixture in an ice cream maker. It makes {1 quart}.",
+          "ingredients": [{"from": "chilled corn cream"}],
+          "source": ["20.7", "20.8"]
+        }
+      ],
+      "notes": [
+        {"title": "To serve with it", "text": "For guests, the author likes to serve this over grilled pound cake. A boozy salted caramel fudge sauce is fantastic with it. She rails against the bacon trend, but says bacon would pair well here. Or keep it simple and garnish with a lacy Parmesan crisp.", "source": ["21.1", "21.2", "21.3", "21.4"]},
+        {"title": "The idea", "text": "The author has always loved her mother’s homemade succotash, with cream and corn together. She developed this for an early fall harvest dinner at Wright Locke Farm, when there was still some local corn.", "source": ["12.1", "12.2", "12.4", "12.5"]}
+      ]
+    }
+  ]
+}

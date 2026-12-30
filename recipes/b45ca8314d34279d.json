@@ -213,7 +213,7 @@
       ],
       "readers": [
         {
-          "says": "Allow plenty of time. One reader, a self-described slow chopper, spent more than 2 hours washing, chopping and doing the other prep for half a batch. Another calls it a $100 soup that takes all day to make.",
+          "says": "Allow plenty of time. One reader, a self-described slow chopper, spent more than 2 hours washing, chopping and doing the other prep for half a batch. Another calls it a $100 soup that takes all day to make and feeds 2.",
           "tried": [6],
           "said": [30]
         },
@@ -239,12 +239,12 @@
           "tried": [1, 7]
         },
         {
-          "says": "Readers describe kashk as quite funky, as pungent but amazing and very unlike sour cream, and as a bit like feta and yogurt together. For one, it might be too funky for some people.",
+          "says": "Readers describe kashk as quite funky, as pungent but amazing and very unlike sour cream, and as a bit like feta and yogurt together. The first says it might be too funky for some people.",
           "tried": [1, 15],
           "said": [21]
         },
         {
-          "says": "One reader does not love the taste of kashk. They suggest tasting it before you add the full amount, and prefer to use Greek yogurt or sour cream, though it is not as authentic.",
+          "says": "One reader does not love the taste of kashk. They like the soup better with Greek yogurt or sour cream instead, though it is not as authentic.",
           "tried": [18],
           "change": [
             {"step": "add-kashk", "item": "liquid kashk", "remove": true},
@@ -258,12 +258,16 @@
             {"step": "thin-kashk", "replace": ["Thin the kashk for drizzling", "Thin the yogurt or sour cream for drizzling"]},
             {"step": "thin-kashk", "replace": ["Put the kashk in a small bowl", "Put the yogurt or sour cream in a small bowl"]},
             {"step": "thin-kashk", "makes": "thinned yogurt or sour cream"},
+            {"step": "add-kashk", "makes": "soup with yogurt or sour cream"},
+            {"step": "cook-noodles", "item": "soup with kashk", "remove": true},
+            {"step": "cook-noodles", "add": {"from": "soup with yogurt or sour cream"}},
             {"step": "adjust-soup", "replace": ["Keep in mind that both the noodles and the kashk are well salted.", "Keep in mind that the noodles are well salted."]},
             {"step": "serve", "item": "thinned kashk", "remove": true},
             {"step": "serve", "add": {"from": "thinned yogurt or sour cream"}},
             {"step": "serve", "replace": ["the thinned kashk", "the thinned yogurt or sour cream"]}
           ]
         },
+        {"says": "The same reader suggests that people with an American palate taste the kashk before adding the full amount to the soup.", "said": [18]},
         {
           "says": "One reader who has not tried it imagines you could replace the kashk with soft feta whipped with Greek yogurt, or with Greek yogurt alone. Another, who found kashk funky, does not know of a good substitute, and says yogurt is not really it.",
           "said": [21, 1]
@@ -288,18 +292,22 @@
           ]
         },
         {
-          "says": "Readers found kashk and reshteh at Persian, Armenian and Middle Eastern groceries. Two paid $11 or $12 for a jar of kashk, and for one the jar held about a cup and a half, so they used it all. The same reader’s reshteh was labeled “roasted noodles,” and the owner assured them that it was reshteh.",
+          "says": "Readers found kashk, reshteh or both at Persian, Armenian and Middle Eastern groceries. One paid $12 for a 16-ounce jar of kashk, which they thought rather expensive. Another paid $11 for a jar that held about a cup and a half, so they used it all, and saw it sold as a dried powder too. The same reader’s reshteh was labeled “roasted noodles,” and the owner assured them that it was reshteh.",
           "tried": [1, 6, 7, 13, 20]
         },
-        {"says": "Two readers made their own kashk and thought the soup was delicious. One says it is not hard, but it turned the soup into a 2-day process.", "tried": [11, 12]},
+        {"says": "Two readers made their own kashk. One says it is not hard, though it made the soup a 2-day process, and they loved the soup. The other did not want to go all the way to a Middle Eastern store, and found the soup delicious.", "tried": [11, 12]},
         {
-          "says": "One reader could find neither liquid nor powdered kashk, and had to pulverize hard nuggets of it and mix the powder with liquid. It was exceptionally painstaking, but the result was amazing.",
+          "says": "One reader could find neither liquid nor powdered kashk, and had to pulverize hard nuggets of it and mix the powder with liquid. It was exceptionally painstaking, but the result, though pungent, was amazing.",
           "tried": [15]
         },
         {
           "says": "When they cannot find kashk, one reader tops the soup with toum, and it is their favorite thing.",
           "tried": [16],
           "change": [
+            {"step": "add-kashk", "removeStep": true},
+            {"step": "cook-noodles", "item": "soup with kashk", "remove": true},
+            {"step": "cook-noodles", "add": {"from": "bean and greens soup"}},
+            {"step": "adjust-soup", "replace": ["Keep in mind that both the noodles and the kashk are well salted.", "Keep in mind that the noodles are well salted."]},
             {"step": "thin-kashk", "removeStep": true},
             {"step": "serve", "item": "thinned kashk", "remove": true},
             {"step": "serve", "add": {"item": "toum", "note": "amount not given"}},
@@ -367,12 +375,12 @@
           "says": "When you add the dried mint to the oil, an essential step, the same reader says to add a few cloves of minced garlic too. They call it heavenly, and very traditional as far as their grandparents remember.",
           "tried": [19],
           "change": [
-            {"step": "make-mint-oil", "add": {"item": "garlic", "note": "a few cloves, minced"}},
+            {"step": "make-mint-oil", "add": {"qty": "a few cloves", "item": "garlic", "note": "minced"}},
             {"step": "make-mint-oil", "replace": ["stir in the dried mint", "stir in the dried mint and garlic"]}
           ]
         },
         {
-          "says": "Do not skip the toppings. One reader says the fried onions are a must, because they add caramelized sweetness to an earthy, herby stew. Another says the toppings are what really make the dish, and to make them all.",
+          "says": "Two readers insist on the toppings. One says the fried onions are a must, because they add caramelized sweetness to an earthy, herby stew. Another says the toppings are what really make the dish, and to make them all.",
           "tried": [3, 15]
         },
         {
@@ -380,7 +388,7 @@
           "said": [5]
         },
         {
-          "says": "One reader’s Persian mother-in-law melted a whole stick of salted butter into the soup before serving, which made it rich and smooth. She never used kashk in hers, and used leeks instead of spring onions.",
+          "says": "One reader’s Persian mother-in-law melted a whole stick of salted butter into the soup before serving, which made it rich and smooth. She used leeks instead of scallions, and no kashk, probably because they could not get it where they lived.",
           "said": [29],
           "change": [
             {"step": "adjust-soup", "add": {"qty": "1 stick", "item": "salted butter"}},
@@ -402,6 +410,7 @@
         {"says": "Another reader has made the soup many times, both the long way and with shortcuts. Both are excellent, they say, but the long way is best.", "tried": [15]},
         {"says": "One reader found the soup very thick and herby, lovely for a spring evening, and served it with crusty bread and a charcuterie plate.", "tried": [20]},
         {"says": "Two readers mention something sweet for afterwards: a gochujang cookie and a mango, or pomegranate chocolate chip or rose water ice cream from the Middle Eastern grocery.", "tried": [16], "said": [21]},
+        {"says": "One reader usually eats much spicier food, and enjoyed the soup all the same.", "tried": [6]},
         {"says": "Leftovers are the best, says a reader who has made the soup several times.", "tried": [7]}
       ]
     }

@@ -1,0 +1,88 @@
+{
+  "id": "2c8a16442a65d8e7",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "joyva.com, read on 2026-12-30",
+  "description": "Rice Krispies treats with broiled marshmallows, browned butter, tahini and a lot of chopped halvah.",
+  "corrections": ["The saved copy had no ingredients or steps. Both were read again from the original page."],
+  "recipes": [
+    {
+      "name": "Halvah Rice Krispies Treats",
+      "yield": "Makes 24 treats",
+      "equipment": [
+        {"item": "sheet pan", "qty": "1", "grows": true},
+        {"item": "9-by-13-inch baking pan", "qty": "1", "grows": true},
+        {"item": "large pot or skillet"},
+        {"item": "parchment paper"},
+        {"item": "spatula"}
+      ],
+      "steps": [
+        {
+          "id": "freeze-halvah",
+          "title": "Cut up and freeze the halvah",
+          "instruction": "Cut the halvah into small cubes and freeze them.",
+          "ingredients": [{"qty": "1 (8-ounce) package", "item": "halvah", "note": "marble; the page uses Joyva"}],
+          "makes": "frozen halvah",
+          "source": ["22.1"]
+        },
+        {
+          "id": "prepare-pans",
+          "title": "Heat the broiler and line the pans",
+          "instruction": "Heat the broiler. Line a sheet pan with parchment paper. Grease a 9-by-13-inch baking pan and line the bottom with parchment paper.",
+          "makes": ["lined sheet pan", "prepared baking pan"],
+          "source": ["24.1", "24.2"]
+        },
+        {
+          "id": "broil-marshmallows",
+          "title": "Broil the marshmallows about 1 minute",
+          "instruction": "Arrange the marshmallows in a single layer on the lined sheet pan. Place the pan on the center rack of the oven, not the top one. Broil until the tops are deep golden brown, about 1 minute, watching carefully so they do not burn. Take the pan out of the oven and set aside.",
+          "minutes": {"active": 1},
+          "ingredients": [{"qty": "2 (10-ounce) bags", "item": "marshmallows", "note": "regular size"}, {"from": "lined sheet pan"}],
+          "makes": "browned marshmallows",
+          "source": ["16.1", "25.1", "25.2", "25.3"]
+        },
+        {
+          "id": "brown-butter",
+          "title": "Brown the butter and melt in the marshmallows",
+          "instruction": "Melt the butter in a large pot or skillet over medium-low heat. Once it has melted, stir continuously, scraping up any browned bits that form on the bottom of the pot. When the butter turns golden brown and smells nutty, scrape in the marshmallows along with the tahini, vanilla and salt. Stir continuously until everything is completely melted and emulsified.",
+          "ingredients": [
+            {"qty": "1 stick", "also": "8 tablespoons", "item": "unsalted butter"},
+            {"from": "browned marshmallows"},
+            {"qty": "3/4 cup", "item": "tahini", "note": "the page uses Joyva"},
+            {"qty": "1 teaspoon", "item": "vanilla extract"},
+            {"qty": "1/4 teaspoon", "item": "fine sea salt"}
+          ],
+          "makes": "marshmallow mixture",
+          "source": ["17.1", "18.1", "19.1", "20.1", "26.1", "26.2", "26.3", "26.4"]
+        },
+        {
+          "id": "add-cereal",
+          "title": "Stir in the cereal and most of the halvah",
+          "instruction": "Turn off the heat but keep the pot on the burner. Add the cereal and keep stirring to coat it. When it is almost completely coated, add three-quarters of the halvah and stir until fully incorporated. Transfer to the prepared baking pan.",
+          "ingredients": [
+            {"from": "marshmallow mixture"},
+            {"qty": "9 cups", "item": "Rice Krispies cereal"},
+            {"from": "frozen halvah", "qty": "three-quarters"},
+            {"from": "prepared baking pan"}
+          ],
+          "makes": "cereal mixture",
+          "source": ["21.1", "26.5", "26.6", "26.7"]
+        },
+        {
+          "id": "press-and-cool",
+          "title": "Press into the pan and cool",
+          "instruction": "Press the mixture evenly into the pan with a greased spatula, then press the remaining quarter of the halvah into the top. Let cool, cut into squares and serve.",
+          "ingredients": [{"from": "cereal mixture"}, {"from": "frozen halvah", "qty": "the rest"}],
+          "source": ["27.1", "27.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Every part of the traditional treat is upgraded here, so these are sweet-savory, totally decadent and even sophisticated. There are twice as many marshmallows, run under the broiler for much more flavor, and twice as much butter, browned until nutty and toasty. Vanilla, sea salt, a generous scoop of tahini and a lot of chopped halvah go in too.",
+          "source": ["12.1", "12.2", "12.3", "12.4", "12.5"]
+        },
+        {"title": "Storing", "text": "Keep the treats in an airtight container for 3 to 5 days, or in the freezer for up to 3 months.", "source": ["29.1"]}
+      ]
+    }
+  ]
+}

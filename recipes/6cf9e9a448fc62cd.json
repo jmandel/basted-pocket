@@ -1,0 +1,186 @@
+{
+  "id": "6cf9e9a448fc62cd",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "maangchi.com, read on 2026-12-30",
+  "title": "Spinach Side Dish (Sigeumchi-namul, 시금치나물)",
+  "description": "A Korean side dish of briefly blanched spinach seasoned with soy sauce, garlic and toasted sesame oil.",
+  "corrections": ["The saved copy had no ingredients or steps. Both were read again from the original page."],
+  "recipes": [
+    {
+      "name": "Spinach Side Dish (Sigeumchi-namul)",
+      "equipment": [{"item": "large pot"}],
+      "before": [
+        {
+          "title": "Other greens",
+          "text": "You can replace the spinach with bok choy or arugula, or experiment with something new if you want. A reader once brought the author one made with tender kale, blanched and prepared the same way, and it was so delicious.",
+          "source": ["23.1", "23.2", "23.3", "23.4"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "blanch-greens",
+          "title": "Blanch the greens",
+          "instruction": "Boil the water in a large pot. Add the greens and blanch them for 30 seconds to 1 minute with the lid off, stirring with a wooden spoon. They should be only slightly cooked, still a little crisp.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "8 to 10 cups", "item": "water"},
+            {"or": [
+              {"qty": "8 ounces", "item": "fresh spinach", "note": "cleaned and washed"},
+              {"item": "bok choy", "note": "amount not given"},
+              {"item": "arugula", "note": "amount not given"}
+            ]}
+          ],
+          "makes": "blanched greens",
+          "source": ["21.2", "23.1", "26.1", "34.1", "35.1"]
+        },
+        {
+          "id": "rinse-greens",
+          "title": "Rinse, squeeze and cut the greens",
+          "instruction": "Strain the greens and rinse them in cold water a couple of times, to remove any dirt that is left. Squeeze out the excess water, then cut them a few times into bite-size pieces.",
+          "ingredients": [{"from": "blanched greens"}],
+          "makes": "bite-size greens",
+          "source": ["36.1", "37.1"]
+        },
+        {
+          "id": "season-greens",
+          "title": "Season the greens",
+          "instruction": "Put the greens in a mixing bowl with the garlic, green onion, soy sauce, sesame oil and sesame seeds, and mix by hand.",
+          "ingredients": [
+            {"from": "bite-size greens"},
+            {"qty": "1 clove", "item": "garlic", "note": "minced"},
+            {"qty": "1", "item": "green onion", "note": "chopped"},
+            {"qty": "1 1/2 teaspoons", "item": "soy sauce"},
+            {"qty": "1 1/2 teaspoons", "item": "toasted sesame oil"},
+            {"qty": "2 teaspoons", "item": "toasted sesame seeds"}
+          ],
+          "makes": "seasoned greens",
+          "source": ["27.1", "28.1", "29.1", "30.1", "31.1", "38.1"]
+        },
+        {
+          "id": "serve",
+          "title": "Garnish and serve",
+          "instruction": "Transfer the greens to a bowl or plate and garnish with the silgochu, if you are using it. Serve with rice.",
+          "ingredients": [
+            {"from": "seasoned greens"},
+            {"item": "silgochu", "note": "Korean dried shredded red pepper, for garnish", "optional": true},
+            {"item": "rice", "note": "for serving"}
+          ],
+          "source": ["32.1", "39.1", "40.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The spinach is only slightly cooked, which leaves it a little crispy but still soft and tasty.",
+          "source": ["21.1", "21.2"]
+        },
+        {
+          "title": "What to serve with it",
+          "text": "For many Koreans, an easy, simple everyday meal is rice, kimchi, a stew (often doenjang-jjigae), kongnamul-muchim, which is a bean sprout side dish, and this spinach. It is also served at special occasions, family gatherings and barbecue parties, often paired with kongnamul-muchim.",
+          "source": ["21.3", "21.4", "22.1"]
+        }
+      ],
+      "readers": [
+        {"says": "Two readers found it easy to make. One was cooking it for the first time, and the other calls it very simple, yet bursting with flavors.", "tried": [9, 29]},
+        {"says": "One reader, who hated to cook, was surprised at how successful it was, although they burned their sesame seeds.", "tried": [6]},
+        {
+          "says": "One reader normally blanches for 30 seconds, which keeps the spinach from being mushy.",
+          "tried": [20],
+          "change": [{"step": "blanch-greens", "replace": ["for 30 seconds to 1 minute with the lid off", "for 30 seconds, which keeps them from being mushy, with the lid off"]}]
+        },
+        {
+          "says": "One reader had no shredded red pepper, so they sprinkled some coarse ground red pepper on top, and it was delicious.",
+          "tried": [1],
+          "change": [
+            {"step": "serve", "item": "silgochu", "remove": true},
+            {"step": "serve", "add": {"item": "chile flakes", "note": "coarse ground red pepper, for sprinkling"}},
+            {"step": "serve", "replace": ["garnish with the silgochu, if you are using it", "sprinkle some coarse ground red pepper on top"]}
+          ]
+        },
+        {
+          "says": "One reader doubled the sesame seeds, because they love toasted sesame seeds, and found it absolutely delicious.",
+          "tried": [28],
+          "change": [{"step": "season-greens", "item": "toasted sesame seeds", "set": {"qty": "4 teaspoons"}}]
+        },
+        {
+          "says": "Baby spinach or grown spinach? One reader who has used both says the baby spinach is soft and ends up as slimy wads in each bite. Grown spinach is firmer, and its stems give a very nice texture. They would still make it with baby spinach if that is all you have, especially to put in gimbap. The reader who had asked had a big bag of baby spinach to use up, and will compare the two next time.",
+          "tried": [22],
+          "said": [[21, 23]]
+        },
+        {
+          "says": "One reader’s version with organic baby spinach was definitely not the same as the one they buy at the Korean market, which has a tender stalk and small unopened flowers. Another reader thinks that one sounds like yu choy, which has tender leaves, fat succulent stems and tiny flower buds. They think it is probably perfect for this dish, because its leaves cook up like spinach.",
+          "tried": [39],
+          "said": [40]
+        },
+        {
+          "says": "Swiss chard worked perfectly for one reader. They took off the stems and blanched them for 30 seconds more than the leaves, and blanched the leaves for almost 1 minute.",
+          "tried": [41],
+          "change": [
+            {"step": "blanch-greens", "item": "fresh spinach", "remove": true},
+            {"step": "blanch-greens", "add": {"qty": "8 ounces", "item": "Swiss chard", "note": "cleaned and washed, stems removed and kept"}},
+            {
+              "step": "blanch-greens",
+              "replace": [
+                "Add the greens and blanch them for 30 seconds to 1 minute with the lid off, stirring with a wooden spoon.",
+                "Blanch the leaves for almost 1 minute, and the stems for 30 seconds more than that, with the lid off, stirring with a wooden spoon."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader has made it with beet greens and found them really good. Another, who cannot always find grown spinach, plans to try beet greens, and perhaps chard.",
+          "tried": [[24, 27]],
+          "said": [26],
+          "change": [
+            {"step": "blanch-greens", "item": "fresh spinach", "remove": true},
+            {"step": "blanch-greens", "add": {"qty": "8 ounces", "item": "beet greens", "note": "cleaned and washed"}}
+          ]
+        },
+        {
+          "says": "The same reader who liked beet greens cannot recommend sweet potato leaves. The dish looked similar, but the texture was a bit mushy, with something slimy in the leaves.",
+          "tried": [25]
+        },
+        {
+          "says": "One reader asked about water spinach (kangkong), because spinach is expensive in the Philippines. Another has made it with kangkong and says it is nice too, but can’t remember whether they used the stalks.",
+          "tried": [12],
+          "said": [11],
+          "change": [
+            {"step": "blanch-greens", "item": "fresh spinach", "remove": true},
+            {"step": "blanch-greens", "add": {"qty": "8 ounces", "item": "water spinach", "note": "cleaned and washed"}}
+          ]
+        },
+        {
+          "says": "Asked about watercress, Maangchi, the author, says it can be a good substitute for the spinach. The reader also asked whether the seasoning would need to change, and she did not say.",
+          "said": [34, 33],
+          "change": [
+            {"step": "blanch-greens", "item": "fresh spinach", "remove": true},
+            {"step": "blanch-greens", "add": {"qty": "8 ounces", "item": "watercress", "note": "cleaned and washed"}}
+          ]
+        },
+        {
+          "says": "Ssukgat (edible chrysanthemum) will work too, Maangchi told a reader who had bought some to make this with.",
+          "said": [50, 49],
+          "change": [
+            {"step": "blanch-greens", "item": "fresh spinach", "remove": true},
+            {"step": "blanch-greens", "add": {"qty": "8 ounces", "item": "edible chrysanthemum", "note": "ssukgat, cleaned and washed"}}
+          ]
+        },
+        {
+          "says": "Several readers asked how long it keeps in the fridge. Maangchi thinks a few days is fine, but a week is too long. She says it is all right to make it at night, keep it in the fridge and eat it for lunch the next day.",
+          "said": [[45, 48], 13, 17, 44, 47]
+        },
+        {"says": "Asked whether it can be served hot, one reader says they have eaten it hot, after a few seconds in the microwave.", "tried": [43], "said": [42]},
+        {
+          "says": "Leftovers can go into bibimbap. One reader mixes their leftover namul and bits of meat into a big bowl of rice with eggs simmered in soy sauce, some sesame oil and sometimes dried seaweed. Maangchi says that is exactly what she does with her leftovers.",
+          "tried": [35, 36]
+        },
+        {"says": "One reader was planning to use it in gimbap.", "said": [4]},
+        {"says": "One reader loved it alongside the bean sprout side dish and some barbecued chicken.", "tried": [55]},
+        {"says": "One bunch of spinach is not enough, says one reader’s husband, who wants five bunches next time. Maangchi agrees that one is not enough.", "tried": [53], "said": [54]},
+        {"says": "Two readers say it suits their diet. Another has low iron, so the dish is very important to them.", "tried": [46, 51, 31]},
+        {"says": "One reader’s husband calls the dish 시금치무침 (sigeumchi-muchim), and says theirs is better than his.", "tried": [7]}
+      ]
+    }
+  ],
+  "readersSkipped": [2, 3, 5, 8, 10, 14, 15, 16, 18, 19, 30, 32, 37, 38, 52]
+}
