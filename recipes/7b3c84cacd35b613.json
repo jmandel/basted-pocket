@@ -1,13 +1,6 @@
 {
   "id": "7b3c84cacd35b613",
   "sourceHash": "ca9abf209fa8",
-  "misfits": [
-    {
-      "source": "To loosen it up, whisk with a tablespoon or two of water",
-      "problem": "check takes {1 to 2 tablespoons} in an aside for an amount the source does not give, because the source writes it in words.",
-      "did": "Kept the source's words, so this amount does not scale."
-    }
-  ],
   "recipes": [
     {
       "name": "Cold Sesame Noodles With Cucumber, Corn and Basil",
@@ -60,7 +53,7 @@
           "asides": [
             {
               "kind": "know",
-              "text": "You can make the sauce 1 day ahead, but it will thicken over time. To loosen it, whisk in a tablespoon or two of water."
+              "text": "You can make the sauce 1 day ahead, but it will thicken over time. To loosen it, whisk in {1 to 2 tablespoons} of water."
             }
           ],
           "makes": "sesame sauce",
@@ -112,14 +105,14 @@
       "readers": [
         {
           "says": "Many readers found this bland or underwhelming, or say it needs salt. Several also missed acid, and some missed heat, sweetness or umami. One, who would not make it again as written, wonders whether the chile crisp used to test the recipe was bigger in flavor than theirs. Another thought it a waste of farm-fresh corn and cucumbers.",
-          "tried": [2, 3, 5, 7, 9, 11, 13, 14, 16, 18, 20, 24, 25]
+          "tried": [1, 2, 3, 5, 7, 9, 11, 13, 14, 16, 18, 20, 24, 25]
         },
         {
-          "says": "Readers fixed it with salt. One added it when mixing the noodles with the sauce, and loved the dish. One added a good pinch, along with a generous amount of chile crisp and a handful of scallions. Another says to add a bunch.",
-          "tried": [7, 12, 15],
+          "says": "Readers fixed it with salt. One added it when mixing the noodles with the sauce, and found the dish wonderful. One added a good pinch, along with a generous amount of chile crisp and a handful of scallions. Another says to add a bunch.",
+          "tried": [12, 15],
           "said": [25],
           "change": [
-            {"step": "toss-noodles", "add": {"item": "salt", "note": "a good pinch, or to taste"}},
+            {"step": "toss-noodles", "add": {"item": "salt", "note": "a good pinch"}},
             {"step": "toss-noodles", "replace": ["cucumbers and raw corn.", "cucumbers, raw corn and salt."]}
           ]
         },
@@ -132,7 +125,7 @@
           ]
         },
         {
-          "says": "One reader added a splash of tamari, but felt the noodles still needed something sweet and something sour for balance.",
+          "says": "One reader thought this was good but short on salt and acid. They added a splash of tamari, but felt it still needed something sweet and something sour for balance. They will try it again.",
           "tried": [13]
         },
         {
@@ -163,7 +156,7 @@
           "tried": [6]
         },
         {
-          "says": "One reader heeded the warnings about blandness, and really enjoyed it jazzed up. They added soy sauce, a small amount of rice vinegar and honey to the dressing, and made about 1 1/2 times as much of it. They also added a bell pepper, two scallions, more basil, and as much mint as basil, and charred the corn on the grill.",
+          "says": "One reader heeded the warnings about blandness, and really enjoyed it jazzed up. They added soy sauce, a small amount of rice vinegar and honey to the dressing, and made about 1 1/2 times the listed recipe. They also added a bell pepper, two scallions, more basil, and as much mint as basil, and charred the corn on the grill.",
           "tried": [21]
         },
         {
@@ -180,7 +173,7 @@
           "tried": [4],
           "change": [
             {"step": "make-sauce", "item": "tahini", "remove": true},
-            {"step": "make-sauce", "add": {"item": "peanut butter", "note": "smooth, amount not given"}},
+            {"step": "make-sauce", "add": {"qty": "1/4 cup", "item": "peanut butter", "note": "smooth"}},
             {"step": "make-sauce", "replace": ["Put the sesame paste, tahini or peanut butter into a bowl", "Put the peanut butter into a bowl"]}
           ]
         },
@@ -223,18 +216,22 @@
           "said": [10]
         },
         {
-          "says": "Two readers added scallions, one of them with a yellow bell pepper and other vegetables that needed using up. That reader found the dish very good: easy, simple, light and refreshing.",
-          "tried": [15, 22],
+          "says": "One reader threw in a handful of scallions.",
+          "tried": [15],
           "change": [
             {"step": "toss-noodles", "add": {"qty": "1 handful", "item": "scallions"}},
             {"step": "toss-noodles", "replace": ["cucumbers and raw corn.", "cucumbers, scallions and raw corn."]}
           ]
         },
         {
+          "says": "One reader added scallions, a yellow bell pepper and other vegetables that needed using up, and found the dish very good: easy, simple, light and refreshing.",
+          "tried": [22]
+        },
+        {
           "says": "One reader liked how easy it was to make, and the corn and chile crisp, but still found it bland. They want to make it again with some soy sauce, scallions and more basil.",
           "tried": [9]
         },
-        {"says": "One reader found the noodles heavy, with an unpleasant texture.", "tried": [3]},
+        {"says": "One reader did not care for this at all, and found the noodles heavy, with an unpleasant texture.", "tried": [3]},
         {
           "says": "Chile crisp is a crispy, oniony, spicy, oily condiment, one reader explains. You can find it at Trader Joe’s, or make your own from the recipe that the ingredient list on the original page links to.",
           "said": [19, 23]

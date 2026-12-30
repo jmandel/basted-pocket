@@ -1,0 +1,400 @@
+{
+  "id": "80988a6c4b569cd7",
+  "sourceHash": "d606dd2a222d",
+  "recipes": [
+    {
+      "name": "Spring Pasta Bolognese With Lamb and Peas",
+      "yield": "Serves 4",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "large pot or Dutch oven with a lid", "qty": "1", "note": "for the sauce"},
+        {"item": "large pot", "qty": "1", "note": "for the pasta"}
+      ],
+      "steps": [
+        {
+          "id": "soften-vegetables",
+          "title": "Soften the onion and carrot",
+          "instruction": "In a large pot or Dutch oven, heat the oil over medium heat. Add the onion and carrot and cook, stirring occasionally, until the onion is softened, about 5 minutes. Add the garlic and cook, stirring, until fragrant, about 1 minute.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1 cup", "item": "yellow onion", "note": "finely chopped"},
+            {"qty": "1 cup", "item": "carrots", "note": "finely chopped"},
+            {"qty": "6 cloves", "also": "about 2 tablespoons", "item": "garlic", "note": "minced"}
+          ],
+          "makes": "softened vegetables",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "cook-meat",
+          "title": "Cook the ground meat",
+          "instruction": "Add the ground meat to the vegetables and season with salt and pepper. Cook, stirring to break up the meat, until it is no longer pink, about 3 minutes.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "softened vegetables"},
+            {"or": [
+              {"qty": "1 pound", "item": "ground lamb"},
+              {"qty": "1 pound", "item": "ground beef"},
+              {"qty": "1 pound", "item": "ground pork"},
+              {"qty": "1 pound", "item": "ground veal"}
+            ]},
+            {"item": "kosher salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"}
+          ],
+          "makes": "meat and vegetables",
+          "source": ["2.1", "intro.2"]
+        },
+        {
+          "id": "simmer-sauce",
+          "title": "Simmer the sauce for 30 minutes",
+          "instruction": "Stir in the broth, cream and rosemary, and bring to a boil over high heat. The cream helps to tenderize the meat, and gives the sauce body. Reduce the heat to medium and simmer, partly covered and stirring occasionally, until the sauce is thickened, about 30 minutes. It may look broken at first, but it will emulsify as it cooks. Discard the rosemary sprig.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"from": "meat and vegetables"},
+            {"qty": "3 cups", "item": "chicken stock", "note": "low-sodium"},
+            {"qty": "1/2 cup", "item": "heavy cream"},
+            {"qty": "1 large sprig", "item": "fresh rosemary"}
+          ],
+          "makes": "meat sauce",
+          "source": ["2.2", "intro.3", "2.3", "2.4", "2.5"]
+        },
+        {
+          "id": "cook-pasta",
+          "during": "simmer-sauce",
+          "title": "Cook the spaghetti",
+          "instruction": "As the sauce cooks, bring a large pot of well-salted water to a boil. Cook the spaghetti until al dente. Reserve {1 cup} of the pasta water, then drain the pasta.",
+          "ingredients": [
+            {"item": "salt", "note": "for the pasta water"},
+            {"qty": "1 pound", "item": "spaghetti"}
+          ],
+          "makes": ["cooked pasta", "pasta water"],
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "add-greens",
+          "title": "Stir in the peas and spinach",
+          "instruction": "Over medium heat, add the peas and spinach to the sauce and stir until the spinach is wilted.",
+          "ingredients": [
+            {"from": "meat sauce"},
+            {"qty": "1 cup", "also": "about 5 ounces", "item": "frozen peas", "note": "thawed"},
+            {"qty": "5 ounces", "item": "baby spinach"}
+          ],
+          "asides": [{"kind": "or", "text": "If fresh peas are available, cook them in the sauce for a few minutes before you stir in the spinach."}],
+          "makes": "sauce with peas and spinach",
+          "source": ["4.1", "intro.6"]
+        },
+        {
+          "id": "toss-pasta",
+          "title": "Toss the pasta in the sauce",
+          "instruction": "Add the cooked pasta, the butter and {1/2 cup} of the pasta water to the sauce. Toss vigorously until the sauce is thickened and coats the pasta, about 2 minutes. The starchy water and the vigorous stirring are what make the coating glossy and thick. Add more of the pasta water if you want a looser sauce. Remove from the heat and stir in the lemon juice, cheese and parsley. Season with salt and pepper.",
+          "ingredients": [
+            {"from": "sauce with peas and spinach"},
+            {"from": "cooked pasta"},
+            {"qty": "2 tablespoons", "item": "unsalted butter"},
+            {"from": "pasta water", "qty": "1/2 cup"},
+            {"from": "pasta water", "note": "more, if you want a looser sauce"},
+            {"qty": "2 tablespoons", "item": "lemon juice", "note": "fresh"},
+            {"qty": "1/2 cup", "also": "about 2 ounces", "item": "Parmigiano-Reggiano", "note": "freshly grated"},
+            {"qty": "1/4 cup", "item": "fresh parsley", "note": "coarsely chopped"},
+            {"item": "kosher salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"}
+          ],
+          "makes": "sauced pasta",
+          "source": ["4.2", "4.3", "intro.4", "4.4", "4.5"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Divide the pasta among bowls. Garnish with more cheese, parsley and black pepper.",
+          "ingredients": [
+            {"from": "sauced pasta"},
+            {"item": "Parmigiano-Reggiano", "note": "more, freshly grated, for garnish"},
+            {"item": "fresh parsley", "note": "more, coarsely chopped, for garnish"},
+            {"item": "black pepper", "note": "for garnish"}
+          ],
+          "source": ["5.1", "5.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The recipe is inspired by springtime and by Bolognese bianco, or white Bolognese, a hearty Italian meat sauce made without tomato. Spinach, peas and lemon are the fresh, bright notes that balance the rich Bolognese.",
+          "source": ["intro.1", "intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The sauce was too liquid for several readers. One simmered it for 45 minutes and it never emulsified and stayed super brothy, one simmered it for close to an hour, and one still found it fairly liquid after 30 minutes. One of them calls it soupy and fatty as written. Others had no trouble: one had plenty of liquid but the sauce coated the pasta perfectly, and another probably used more than a cup each of onion and carrot, and thinks that may have helped it cook down.",
+          "tried": [2, 3, 8, 14, 16, 18, 27],
+          "against": [1, 28]
+        },
+        {
+          "says": "One reader used 2 cups of broth instead of 3, after reading about watery sauces, and found the dish amazing, with vegan ground meat and oat milk in it too. Another used 2 cups of water with 3 teaspoons of Better Than Bouillon, along with half the lamb and less dairy. A third, whose sauce was still fairly liquid after 30 minutes, will go down to 2 cups next time.",
+          "tried": [6, 20],
+          "said": [3],
+          "change": [{"step": "simmer-sauce", "item": "chicken stock", "set": {"qty": "2 cups"}}]
+        },
+        {
+          "says": "Other readers would cut the broth further. One reduces it by half, one would halve it next time, and one says to use only 1 cup, or maybe a little more. Another cut the liquid to about 2 1/4 cups.",
+          "tried": [2, 16],
+          "said": [18, 23]
+        },
+        {
+          "says": "One reader used 2 cups of broth and 1 cup of white wine, and added some red pepper. It was perfectly delicious. They do not think the sauce is supposed to thicken, and say the cheese also brings the dish together.",
+          "tried": [12],
+          "change": [
+            {"step": "simmer-sauce", "item": "chicken stock", "set": {"qty": "2 cups"}},
+            {"step": "simmer-sauce", "add": {"qty": "1 cup", "item": "white wine"}},
+            {"step": "simmer-sauce", "replace": ["Stir in the broth, cream and rosemary", "Stir in the broth, wine, cream and rosemary"]}
+          ]
+        },
+        {
+          "says": "Several more readers used wine for part of the broth, most of them with less liquid in all: 1 cup of wine and 1 cup of broth; 1 cup of dry vermouth and 1 1/4 cups of stock, cooked down about 10 minutes longer; and 1 cup of wine and 1/2 cup of stock. One used 1 cup of white wine and no stock at all, and says you will have to use some more salt. One says to add 1/2 cup of wine and halve the broth, and one finds that white wine adds complexity.",
+          "tried": [2, 9, 15, 16, 26, 30],
+          "change": [
+            {"step": "simmer-sauce", "item": "chicken stock", "set": {"qty": "1 cup"}},
+            {"step": "simmer-sauce", "add": {"qty": "1 cup", "item": "white wine"}},
+            {"step": "simmer-sauce", "replace": ["Stir in the broth, cream and rosemary", "Stir in the broth, wine, cream and rosemary"]}
+          ]
+        },
+        {
+          "says": "Two readers suggest white wine without having added it. One of them, who found the flavor in need of more complexity and kick, would perhaps put in a splash.",
+          "said": [1, 18]
+        },
+        {
+          "says": "One reader could tell halfway through that the dish would not live up to their expectations, and added the liquids in stages. White wine in place of a third of the broth went in first and cooked off for about 40 minutes. Then came whole milk, for about 40 minutes, then half of the broth, for 30, and then the rest, cooked to the texture they wanted. The results were incredible.",
+          "tried": [24]
+        },
+        {
+          "says": "A cook in Rome says that in Italy a white ragù is cooked in a bit of white wine, about a cup, and never in broth. The sauce is very thick, because the dissolved, slow-cooked meat is the sauce, and pasta water at the end is enough to help it coat the pasta.",
+          "said": [17]
+        },
+        {"says": "The sauce took longer than 30 minutes to thicken for one reader, even with 1 cup of broth and 1 cup of wine in place of the 3 cups of broth.", "tried": [30]},
+        {
+          "says": "One reader simmered the sauce for close to an hour, and it still would not thicken. They mixed a teaspoon of flour with 1/4 cup of cream and stirred that in, and it thickened nicely in 12 minutes. They call the dish worthy of company, even though they forgot the butter.",
+          "tried": [27],
+          "change": [
+            {"step": "simmer-sauce", "add": {"qty": "1 teaspoon", "item": "all-purpose flour", "note": "only if the sauce does not thicken"}},
+            {"step": "simmer-sauce", "add": {"qty": "1/4 cup", "item": "heavy cream", "note": "more, only if the sauce does not thicken"}},
+            {"step": "simmer-sauce", "replace": ["Discard the rosemary sprig.", "If the sauce has not thickened after close to an hour, mix the flour with the extra cream, add it to the sauce and simmer until thickened, about 12 minutes. Discard the rosemary sprig."]},
+            {"step": "simmer-sauce", "minutes": null}
+          ]
+        },
+        {
+          "says": "One reader suggests adding a packet or two of unflavored gelatin to the broth, and maybe using less broth overall, if you find the sauce too liquid. They think the gelatin in veal is probably why the sauce worked well for the reader who used it.",
+          "said": [10],
+          "change": [
+            {"step": "simmer-sauce", "add": {"qty": "1 to 2 packets", "item": "gelatin", "note": "unflavored"}},
+            {"step": "simmer-sauce", "replace": ["Stir in the broth, cream and rosemary", "Add the gelatin to the broth. Stir in the broth, cream and rosemary"]}
+          ]
+        },
+        {
+          "says": "One reader says to drain the fat off the meat, or to skip the olive oil and cook the vegetables in the fat from the lamb. They also left out the butter, halved the cream and the broth, and added 1/2 cup of wine. Unless your meat is super lean, they say, the extra oil and butter are totally unnecessary.",
+          "tried": [2],
+          "change": [
+            {"step": "cook-meat", "replace": ["until it is no longer pink, about 3 minutes.", "until it is no longer pink, about 3 minutes. Drain off the fat."]},
+            {"step": "simmer-sauce", "item": "heavy cream", "set": {"qty": "1/4 cup"}},
+            {"step": "simmer-sauce", "item": "chicken stock", "set": {"qty": "1 1/2 cups"}},
+            {"step": "simmer-sauce", "add": {"qty": "1/2 cup", "item": "wine"}},
+            {"step": "simmer-sauce", "replace": ["Stir in the broth, cream and rosemary", "Stir in the broth, wine, cream and rosemary"]},
+            {"step": "toss-pasta", "item": "unsalted butter", "remove": true},
+            {"step": "toss-pasta", "replace": ["Add the cooked pasta, the butter and {1/2 cup} of the pasta water", "Add the cooked pasta and {1/2 cup} of the pasta water"]}
+          ]
+        },
+        {
+          "says": "One reader used veal, drained the fat off after browning it, used half-and-half, and let the liquid cook down a bit. It was not soupy at all. They also used more spinach, and think that may have helped.",
+          "tried": [11],
+          "change": [
+            {"step": "cook-meat", "item": "ground lamb", "remove": true},
+            {"step": "cook-meat", "add": {"qty": "1 pound", "item": "ground veal"}},
+            {"step": "cook-meat", "replace": ["until it is no longer pink, about 3 minutes.", "until it is no longer pink, about 3 minutes. Drain off the fat."]},
+            {"step": "simmer-sauce", "item": "heavy cream", "set": {"item": "half-and-half"}},
+            {"step": "add-greens", "item": "baby spinach", "set": {"note": "more than this, amount not given"}},
+            {"step": "simmer-sauce", "replace": ["Stir in the broth, cream and rosemary", "Stir in the broth, half-and-half and rosemary"]},
+            {"step": "simmer-sauce", "replace": [" The cream helps to tenderize the meat, and gives the sauce body.", ""]}
+          ]
+        },
+        {
+          "says": "If the sauce goes wrong, one reader wonders, the ground meat may have held a lot of liquid that should have been poured off.",
+          "said": [31]
+        },
+        {
+          "says": "Don’t double it, says one reader who has made it numerous times without trouble. Doubled for a dinner party, it separated and had far too much liquid. They strained out the meat and vegetables, thickened about half of the liquid with cornstarch and an immersion blender, and put the meat and vegetables back before going on with the recipe.",
+          "tried": [7]
+        },
+        {
+          "says": "You don’t need to reserve any pasta water, says one reader, whose sauce had plenty of liquid. Another calls it a great emulsifier, and says to add it judiciously.",
+          "tried": [16, 28]
+        },
+        {
+          "says": "One reader finds it definitely better in one pot. Use a cup or two more chicken broth, they say, and cook the noodles in it. It solved the watery sauce, and tastes better too. Another cooked a narrow macaroni in the sauce as it simmered, and had dinner in 45 minutes, chopping included, with a delicious creamy sauce.",
+          "tried": [21, 29]
+        },
+        {
+          "says": "The dish was bland or underseasoned for two readers. One of them thinks it needs a lot more cheese, much more lemon and something spicy. Others liked its subtlety, or its simplicity.",
+          "tried": [5, 8],
+          "against": [1, 16]
+        },
+        {
+          "says": "Readers added red pepper flakes, or would next time. One, who liked the simplicity of the dish, did not think it needed them.",
+          "tried": [12, 21, 26],
+          "said": [18, 23],
+          "against": [1],
+          "change": [{"step": "toss-pasta", "add": {"item": "red pepper flakes", "note": "amount not given"}}, {"step": "toss-pasta", "replace": ["Season with salt and pepper.", "Season with salt, pepper and red pepper flakes."]}]
+        },
+        {
+          "says": "One reader added a pinch of fennel seeds, along with chile flakes, and the dish turned out quite lovely.",
+          "tried": [26],
+          "change": [{"step": "simmer-sauce", "add": {"qty": "1 pinch", "item": "fennel seeds"}}, {"step": "simmer-sauce", "replace": ["Stir in the broth, cream and rosemary", "Stir in the broth, cream, rosemary and fennel seeds"]}]
+        },
+        {
+          "says": "The lemon at the end is critical, one reader says. One added much more lemon zest when serving, and another used the juice and zest of a Meyer lemon.",
+          "tried": [15, 21, 28]
+        },
+        {
+          "says": "You don’t need that much garlic, say two people. A cook in Rome might brown one whole clove and then remove it, and says Italians would never add 6 chopped ones. One reader agrees, and says to cook a couple of whole cloves in the oil with the vegetables, keep them in as you make the sauce, and take them out later.",
+          "tried": [16],
+          "said": [17],
+          "change": [
+            {"step": "soften-vegetables", "item": "garlic", "set": {"qty": "2 cloves", "also": null, "note": "whole"}},
+            {"step": "soften-vegetables", "replace": ["Add the onion and carrot and cook, stirring occasionally, until the onion is softened, about 5 minutes. Add the garlic and cook, stirring, until fragrant, about 1 minute.", "Add the onion, carrot and whole garlic cloves and cook, stirring occasionally, until the onion is softened, about 5 minutes."]},
+            {"step": "soften-vegetables", "minutes": {"active": 5}},
+            {"step": "simmer-sauce", "replace": ["Discard the rosemary sprig.", "Discard the rosemary sprig and the garlic cloves."]}
+          ]
+        },
+        {
+          "says": "Lamb worked very well with the other flavors for one reader, and another says it is definitely important to use it, because its subtle flavor contrasts with beef. With beef, the peas, parsley and carrots reminded one reader too much of shepherd’s pie.",
+          "tried": [1, 14, 22]
+        },
+        {
+          "says": "One reader used vegan ground meat, Impossible, and it turned out fantastic. They also used oat milk in place of the cream, and 2 cups of chicken broth.",
+          "tried": [20],
+          "change": [
+            {"step": "cook-meat", "item": "ground lamb", "remove": true},
+            {"step": "cook-meat", "add": {"qty": "1 pound", "item": "Impossible meat"}},
+            {"step": "simmer-sauce", "item": "heavy cream", "set": {"item": "oat milk"}},
+            {"step": "simmer-sauce", "item": "chicken stock", "set": {"qty": "2 cups"}},
+            {"step": "simmer-sauce", "replace": ["Stir in the broth, cream and rosemary", "Stir in the broth, oat milk and rosemary"]},
+            {"step": "simmer-sauce", "replace": [" The cream helps to tenderize the meat, and gives the sauce body.", ""]}
+          ]
+        },
+        {
+          "says": "One reader is sure it could be made vegetarian or vegan, with French green lentils and substitutes for the dairy and cheese.",
+          "said": [3]
+        },
+        {
+          "says": "One reader braised a lamb shank in place of the ground lamb, and used all of the remaining braising liquid in the sauce. The flavor was very good, and they think the collagen may have helped the sauce thicken. They would do two shanks next time.",
+          "tried": [25]
+        },
+        {
+          "says": "Readers used half-and-half in place of the heavy cream, and liked the dish. One let it cook a few minutes longer.",
+          "tried": [11, 19, 26, 30],
+          "change": [
+            {"step": "simmer-sauce", "item": "heavy cream", "set": {"item": "half-and-half"}},
+            {"step": "simmer-sauce", "replace": ["Stir in the broth, cream and rosemary", "Stir in the broth, half-and-half and rosemary"]},
+            {"step": "simmer-sauce", "replace": [" The cream helps to tenderize the meat, and gives the sauce body.", ""]}
+          ]
+        },
+        {
+          "says": "One reader used 1/3 to 1/2 cup of milk where the recipe has cream. They also used only half a pound of lamb, and 2 cups of water with 3 teaspoons of Better Than Bouillon for the broth. They added sliced mushrooms once the lamb was cooked, and kept seasoning with salt and pepper throughout.",
+          "tried": [6],
+          "change": [
+            {"step": "cook-meat", "item": "ground lamb", "remove": true},
+            {"step": "cook-meat", "add": {"qty": "1/2 pound", "item": "ground lamb"}},
+            {"step": "cook-meat", "add": {"item": "mushrooms", "note": "sliced, amount not given"}},
+            {"step": "cook-meat", "replace": ["until it is no longer pink, about 3 minutes.", "until it is no longer pink, about 3 minutes. Add the mushrooms."]},
+            {"step": "simmer-sauce", "item": "heavy cream", "set": {"item": "milk", "qty": "1/3 to 1/2 cup"}},
+            {"step": "simmer-sauce", "item": "chicken stock", "remove": true},
+            {"step": "simmer-sauce", "add": {"qty": "2 cups", "item": "water"}},
+            {"step": "simmer-sauce", "add": {"qty": "3 teaspoons", "item": "chicken bouillon", "note": "Better Than Bouillon"}},
+            {"step": "simmer-sauce", "replace": ["Stir in the broth, cream and rosemary", "Season again with salt and pepper, and keep seasoning as you go. Stir in the water, bouillon, milk and rosemary"]},
+            {"step": "simmer-sauce", "replace": [" The cream helps to tenderize the meat, and gives the sauce body.", ""]}
+          ]
+        },
+        {
+          "says": "Two readers added mushrooms, one of them sliced and put in after the lamb was cooked. Another says you definitely could.",
+          "tried": [6, 21],
+          "said": [1],
+          "change": [
+            {"step": "cook-meat", "add": {"item": "mushrooms", "note": "sliced, amount not given"}},
+            {"step": "cook-meat", "replace": ["until it is no longer pink, about 3 minutes.", "until it is no longer pink, about 3 minutes. Add the mushrooms."]}
+          ]
+        },
+        {
+          "says": "Several readers liked more spinach than the recipe has. One added a bit extra, one doubled it and would find a way to get even more vegetables in, and one increased it without saying by how much. Another used only 2 to 3 ounces, which seemed sufficient.",
+          "tried": [11, 22, 25, 30]
+        },
+        {
+          "says": "One reader minced 2 cups of baby spinach, because their child does not like the big leaves.",
+          "tried": [9],
+          "change": [{"step": "add-greens", "item": "baby spinach", "set": {"qty": "2 cups", "note": "minced"}}]
+        },
+        {
+          "says": "One reader used 1/2 cup of chopped asparagus and 1/2 cup of defrosted peas.",
+          "tried": [9],
+          "change": [
+            {"step": "add-greens", "item": "frozen peas", "set": {"qty": "1/2 cup", "also": null}},
+            {"step": "add-greens", "add": {"qty": "1/2 cup", "item": "asparagus", "note": "chopped"}},
+            {"step": "add-greens", "replace": ["add the peas and spinach to the sauce", "add the peas, asparagus and spinach to the sauce"]}
+          ]
+        },
+        {
+          "says": "One reader used asparagus and Swiss chard in place of the peas and spinach.",
+          "tried": [21],
+          "change": [
+            {"step": "add-greens", "item": "frozen peas", "set": {"item": "asparagus", "qty": null, "also": null, "note": "amount not given"}},
+            {"step": "add-greens", "item": "baby spinach", "set": {"item": "Swiss chard"}},
+            {"step": "add-greens", "replace": ["Stir in the peas and spinach", "Stir in the asparagus and chard"]},
+            {"step": "add-greens", "replace": ["add the peas and spinach to the sauce and stir until the spinach is wilted", "add the asparagus and chard to the sauce and stir until the chard is wilted"]},
+            {"step": "add-greens", "replace": ["If fresh peas are available, cook them in the sauce for a few minutes before you stir in the spinach.", ""]}
+          ]
+        },
+        {
+          "says": "Fresh peas need five minutes to cook before you add the spinach, one reader says.",
+          "tried": [30],
+          "change": [
+            {"step": "add-greens", "item": "frozen peas", "set": {"item": "fresh peas", "note": null, "also": null}},
+            {"step": "add-greens", "replace": ["add the peas and spinach to the sauce and stir until the spinach is wilted.", "add the peas to the sauce and cook for 5 minutes. Add the spinach and stir until it is wilted."]},
+            {"step": "add-greens", "minutes": {"active": 5}},
+            {"step": "add-greens", "replace": ["If fresh peas are available, cook them in the sauce for a few minutes before you stir in the spinach.", ""]}
+          ]
+        },
+        {
+          "says": "Spaghetti may not be the best shape. A cook in Rome says it does not pair well with densely textured meat sauces, and that the usual choice is a fresh egg pasta such as tagliatelle. One reader who used spaghetti also thinks another noodle may suit the dish better. Fettuccine worked well for one, and others used egg noodles, narrow macaroni, or three shapes at once.",
+          "tried": [6, 9, 21, 26, 30],
+          "said": [17]
+        },
+        {
+          "says": "One reader made several swaps and found the dish amazing: half yellow onion and half leek, minced; white pepper in place of black; and 1 teaspoon of dried rosemary.",
+          "tried": [9],
+          "change": [
+            {"step": "soften-vegetables", "item": "yellow onion", "set": {"qty": "1/2 cup", "note": "minced"}},
+            {"step": "soften-vegetables", "add": {"qty": "1/2 cup", "item": "leek", "note": "minced"}},
+            {"step": "soften-vegetables", "replace": ["Add the onion and carrot", "Add the onion, leek and carrot"]},
+            {"step": "cook-meat", "item": "black pepper", "set": {"item": "white pepper"}},
+            {"step": "simmer-sauce", "item": "fresh rosemary", "set": {"item": "dried rosemary", "qty": "1 teaspoon"}},
+            {"step": "simmer-sauce", "replace": [" Discard the rosemary sprig.", ""]},
+            {"step": "toss-pasta", "item": "black pepper", "set": {"item": "white pepper"}},
+            {"step": "serve", "item": "black pepper", "set": {"item": "white pepper"}},
+            {"step": "serve", "replace": ["parsley and black pepper", "parsley and white pepper"]}
+          ]
+        },
+        {
+          "says": "One reader will add a little mint at the end next time, in place of the parsley.",
+          "said": [19],
+          "change": [
+            {"step": "toss-pasta", "item": "fresh parsley", "set": {"item": "mint", "qty": null, "note": "a little"}},
+            {"step": "toss-pasta", "replace": ["cheese and parsley", "cheese and mint"]},
+            {"step": "serve", "item": "fresh parsley", "remove": true},
+            {"step": "serve", "replace": ["more cheese, parsley and black pepper", "more cheese and black pepper"]}
+          ]
+        },
+        {
+          "says": "The sauce can be made ahead. One reader cooked it in the late morning up to the point where the pasta starts, cooled it and refrigerated it for a few hours, then reheated it over low heat while the pasta cooked. They froze the rest in portions, and it was just as good as the first time, if not better. Thaw frozen sauce fully before you start the pasta, they say, and have the fresh ingredients ready.",
+          "tried": [4]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [13]
+}

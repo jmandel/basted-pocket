@@ -60,7 +60,7 @@
         {
           "id": "mix-wet",
           "title": "Rub the zest into the sugar and add the wet ingredients",
-          "instruction": "Add the sugar to the lemon zest in the medium bowl. Rub them together with your fingertips until the sugar is fragrant and tinted yellow. Whisk in the sour cream or yogurt, the eggs and the lemon juice until well blended.",
+          "instruction": "Add {1 cup} of the sugar to the lemon zest in the medium bowl. Rub them together with your fingertips until the sugar is fragrant and tinted yellow. Whisk in the sour cream or yogurt, the eggs and the lemon juice until well blended.",
           "ingredients": [
             {"from": "grated zest"},
             {"qty": "1 cup", "also": "200 g", "item": "granulated sugar"},
@@ -79,7 +79,7 @@
         {
           "id": "make-batter",
           "title": "Make the batter and fill the pan",
-          "instruction": "Add the wet mixture to the flour mixture with a spatula, stirring just to blend. Fold in the melted butter. Scrape the batter into the prepared pan and smooth the top. Scatter the lemon slices and sugar over it.",
+          "instruction": "Add the wet mixture to the flour mixture with a spatula, stirring just to blend. Fold in the melted butter. Scrape the batter into the prepared pan and smooth the top. Scatter the lemon slices and the remaining {2 tablespoons} of sugar over it.",
           "ingredients": [
             {"from": "flour mixture"},
             {"from": "wet mixture"},
@@ -120,7 +120,7 @@
         },
         {
           "title": "Make ahead",
-          "text": "The cake can be baked up to 5 days ahead, wrapped tightly and stored at room temperature. It travels well, and can be brought anywhere for any occasion.",
+          "text": "The cake can be baked up to 5 days ahead, wrapped tightly and stored at room temperature. It travels well, and can truly be brought anywhere for any occasion, but most of the time it won’t make it out of your kitchen.",
           "source": ["6.4", "intro.3"]
         }
       ],
@@ -135,9 +135,9 @@
           ]
         },
         {
-          "says": "Several readers would leave the lemon slices off. One found them bitter and rubbery, though really pretty. One says they turn rubbery and are impossible to cut nicely, so the cake is a mess to serve. One found them weird, even cut on a mandoline, and pulled them off after baking. Three baked the cake without them, and one of those says it is still delicious. Others like the slices: one says not to skip them, because you want the sour kick in that bite, and two love the way they caramelize.",
+          "says": "Several readers would leave the lemon slices off. One found them bitter and rubbery, though really pretty. One says they turn rubbery and are impossible to cut nicely, so the cake is a mess to serve. One found them weird, even cut on a mandoline, and pulled them off after baking. One, agreeing with other commenters, says to skip them. Three baked the cake without them: one of those had read that they were tough, and another says the cake is still delicious. Others like the slices: one says not to skip them, because you want the sour kick in that bite, one loves their tartness with the caramelized sugar, and one finds them lovely, crystallized and caramelized, as long as they are very thin. Another’s family liked them too.",
           "tried": [19, 29, 31, 13, 15, 27, 6],
-          "against": [11, 10, 26],
+          "against": [11, 10, 26, 16],
           "change": [
             {"step": "prepare-lemons", "item": "lemon", "remove": true},
             {"step": "prepare-lemons", "makes": ["grated zest", "squeezed juice"]},
@@ -146,14 +146,14 @@
             {"step": "prepare-lemons", "replace": ["Halve that lemon and squeeze", "Halve the lemon and squeeze"]},
             {"step": "prepare-lemons", "replace": [" Cut half of the other lemon into thin rounds, discarding the seeds. Save the other half for another use.", ""]},
             {"step": "make-batter", "item": "lemon slices", "remove": true},
-            {"step": "make-batter", "replace": ["Scatter the lemon slices and sugar over it.", "Scatter the sugar over it."]},
+            {"step": "make-batter", "replace": ["Scatter the lemon slices and the remaining {2 tablespoons} of sugar over it.", "Scatter the remaining {2 tablespoons} of sugar over it."]},
             {"step": "bake-cake", "replace": [" If the lemons are getting too dark, lay a piece of foil on top to keep them from burning.", ""]},
             {"recipe": {"buy": [{"qty": "1", "item": "lemon", "note": "zested and juiced", "gives": ["lemon zest", "lemon juice"]}]}}
           ]
         },
-        {"says": "In place of the slices, one reader plans to sprinkle the top with zest and sugar next time, and another with just sugar.", "said": [29, 31]},
+        {"says": "In place of the slices, one reader would sprinkle the top with zest and sugar if they made the cake again, and another will use just sugar next time.", "said": [29, 31]},
         {
-          "says": "If you are not keen on the lemon slices, one reader suggests grating some fresh ginger, mixing it with turbinado or demerara sugar, and spreading it on top before baking. It caramelizes, and gives the top a nice crispy texture.",
+          "says": "If you are not keen on the lemon slices, one reader suggests grating some fresh ginger, mixing it with turbinado or demerara sugar, and spreading it on top before baking. It adds some zing, caramelizes, and gives the top a nice crispy texture.",
           "said": [14]
         },
         {
@@ -161,7 +161,7 @@
           "said": [24],
           "change": [
             {"step": "prepare-lemons", "replace": ["into thin rounds, discarding the seeds.", "into thin rounds, discarding the seeds, then quarter the rounds."]},
-            {"step": "make-batter", "replace": ["Scatter the lemon slices and sugar over it.", "Arrange the lemon slices on top in a pretty pattern, and scatter the sugar over them."]}
+            {"step": "make-batter", "replace": ["Scatter the lemon slices and the remaining {2 tablespoons} of sugar over it.", "Arrange the lemon slices on top in a pretty pattern, and scatter the remaining {2 tablespoons} of sugar over them."]}
           ]
         },
         {
@@ -172,7 +172,7 @@
           ]
         },
         {
-          "says": "One reader suggests simmering the lemon slices in equal parts sugar and water, just enough to cover them, to make candied slices. Another also thinks that blanching or candying them first might make them nicer to eat.",
+          "says": "One reader suggests simmering the lemon slices in equal parts sugar and water, just enough to cover them, however thick they are, to make candied slices. Another also thinks that blanching or candying them first might make them nicer to eat.",
           "said": [21, 19],
           "change": [
             {"step": "prepare-lemons", "add": {"item": "granulated sugar", "note": "for simmering the slices, as much as the water"}},
@@ -187,7 +187,7 @@
             {"step": "prepare-lemons", "add": {"item": "lemon", "note": "more, cut into very thin rounds for the bottom of the pan, amount not given"}},
             {"step": "prepare-lemons", "add": {"item": "granulated sugar", "note": "for the lemon slices, amount not given"}},
             {"step": "prepare-lemons", "replace": ["Cut half of the other lemon into thin rounds, discarding the seeds.", "Cut half of the other lemon into very thin rounds, along with more slices for the bottom of the pan, discarding the seeds. Let all the slices sit in a bowl with sugar for a while."]},
-            {"step": "make-batter", "replace": ["Scrape the batter into the prepared pan and smooth the top. Scatter the lemon slices and sugar over it.", "Lay some of the lemon slices on the bottom of the prepared pan. Scrape in the batter and smooth the top. Scatter the rest of the slices and the sugar over it."]}
+            {"step": "make-batter", "replace": ["Scrape the batter into the prepared pan and smooth the top. Scatter the lemon slices and the remaining {2 tablespoons} of sugar over it.", "Lay some of the lemon slices on the bottom of the prepared pan. Scrape in the batter and smooth the top. Scatter the rest of the slices and the remaining {2 tablespoons} of sugar over it."]}
           ]
         },
         {"says": "Use the full 2 tablespoons of sugar on top, one reader says. It takes away the bitterness of the lemon slices and adds some needed sweetness.", "tried": [22]},
@@ -205,7 +205,7 @@
           ]
         },
         {
-          "says": "One reader baked 15 mini loaves in a silicone pan, each cup two-thirds full, for 15 minutes at 350°F. They used cooking spray and no parchment, and the loaves came out perfectly. The tops did not brown in that time, so they broiled them just a bit at the end to color them and caramelize the lemons.",
+          "says": "One reader baked 15 mini loaves in a silicone pan, each loaf about 4 1/2 by 1 1/4 by 3/4 inches and the cups two-thirds full, for 15 minutes at 350°F. They used cooking spray and no parchment, and the loaves came out perfectly. The tops did not brown in that time, so they broiled them just a bit at the end to color them and caramelize the lemons.",
           "tried": [5]
         },
         {
@@ -214,12 +214,12 @@
         },
         {"says": "One reader baked the cake in a round metal cake pan greased with butter and sprinkled with sugar. Another used a Nordic Ware Citrus Twist pan and finished the cake with a lemon glaze. Both were very happy with it.", "tried": [7, 15]},
         {
-          "says": "Two readers used gluten-free flour. One used Krusteaz all-purpose. The other used Cup4Cup, and needed about 65 to 70 minutes of baking, which is normal for them with gluten-free flour.",
+          "says": "Two readers used gluten-free flour. One used Krusteaz all-purpose. The other used Cup4Cup, and needed about 65 to 70 minutes of baking, which is normal for them with gluten-free flour. Both loved the cake.",
           "tried": [7, 31],
           "change": [{"step": "whisk-flour", "item": "all-purpose flour", "set": {"item": "gluten-free flour", "also": null, "note": "an all-purpose blend"}}]
         },
         {
-          "says": "A mix of sour cream and yogurt works, say three readers who used what they had. One of them used low-fat yogurt.",
+          "says": "Three readers used a mix of sour cream and yogurt, and liked the cake. For two of them it was what they had on hand, and one of those used low-fat yogurt.",
           "tried": [2, 15, 16]
         },
         {
@@ -232,19 +232,23 @@
           ]
         },
         {
-          "says": "One reader, who has made the cake many times, also makes it with olive oil for the butter and plant-based yogurt for the sour cream, but keeps the eggs. Both versions get raves.",
+          "says": "One reader, who has made the cake many times, also makes it with olive oil for the butter and plant-based yogurt for the sour cream, but keeps the eggs. They skip the whipped cream with it. Both versions get raves.",
           "tried": [6],
           "change": [
             {"step": "make-batter", "item": "unsalted butter", "set": {"item": "olive oil", "also": null, "note": null}},
             {"step": "make-batter", "replace": ["Fold in the melted butter.", "Fold in the olive oil."]},
             {"step": "mix-wet", "item": "sour cream", "remove": true},
             {"step": "mix-wet", "add": {"qty": "3/4 cup", "also": "180 ml", "item": "plant-based yogurt"}},
-            {"step": "mix-wet", "replace": ["Whisk in the sour cream or yogurt,", "Whisk in the plant-based yogurt,"]}
+            {"step": "mix-wet", "replace": ["Whisk in the sour cream or yogurt,", "Whisk in the plant-based yogurt,"]},
+            {"step": "serve", "item": "whipped cream", "remove": true},
+            {"step": "serve", "item": "sour cream", "remove": true},
+            {"step": "serve", "replace": [" Serve with whipped cream, or more sour cream or yogurt, if you like.", ""]}
           ]
         },
         {
           "says": "Two readers’ cakes were dense, though delicious. Two others call the cake light, or super soft and crumbly.",
-          "tried": [9, 4, 1, 11]
+          "tried": [9, 4],
+          "against": [1, 11]
         },
         {
           "says": "One reader suggests using three egg whites and one yolk, whipping the whites to soft peaks and folding them into the batter at the end.",
@@ -300,8 +304,9 @@
           ]
         },
         {
-          "says": "Readers like that the cake is not too sweet, and one says it goes perfectly with tea or coffee. One would still take out 1 or 2 tablespoons of sugar next time, because they do not like sweet things.",
-          "tried": [1, 20, 27, 30]
+          "says": "Readers like that the cake is not too sweet, and one says it is perfect for the morning, with tea or coffee. One would still take out 1 or 2 tablespoons of sugar next time, because they do not like sweet things.",
+          "tried": [1, 20, 27],
+          "against": [30]
         },
         {
           "says": "Two readers finished the cake with a lemon glaze, one of them made with lemon juice and powdered sugar. If you want it a little sweeter, another thinks a light lemon glaze would be perfect.",
@@ -313,7 +318,8 @@
             {"step": "serve", "replace": ["Let the cake cool before slicing.", "Let the cake cool. Mix the lemon juice and powdered sugar into a glaze and spread it over the cake before slicing."]}
           ]
         },
-        {"says": "The cake keeps well, one reader says. Another finds that it gets more moist when it is wrapped and stored at room temperature for 1 to 5 days.", "tried": [22, 28]}
+        {"says": "The cake keeps well, one reader says. Another finds that it gets more moist when it is wrapped and stored at room temperature for 1 to 5 days.", "tried": [22, 28]},
+        {"says": "One reader has made this a couple of times and finds it really great to bring to parties and small, casual gatherings, where everyone has been impressed.", "tried": [26]}
       ]
     }
   ],

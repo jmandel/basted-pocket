@@ -1,0 +1,374 @@
+{
+  "id": "e7d235928fe5a1a7",
+  "sourceHash": "c3a0f6bd14a4",
+  "corrections": [
+    "The page gives a total of 25 minutes, but marinating the tofu takes 20 to 30 minutes before any of the cooking."
+  ],
+  "recipes": [
+    {
+      "name": "Cumin Tofu Stir-Fry",
+      "yield": "Serves 4",
+      "totalMinutes": 25,
+      "equipment": [{"item": "large frying pan", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "marinate-tofu",
+          "part": "Marinated tofu",
+          "title": "Marinate the tofu for 20 to 30 minutes",
+          "instruction": "In a bowl, combine the tamari or soy sauce, the wine and the salt. Add the tofu cubes and toss to coat. Leave them to marinate at room temperature for 20 to 30 minutes.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"or": [{"qty": "1 tablespoon", "item": "tamari"}, {"qty": "1 tablespoon", "item": "soy sauce"}]},
+            {"or": [
+              {"qty": "1 tablespoon", "item": "Shaoxing wine"},
+              {"qty": "1 tablespoon", "item": "dry sherry"},
+              {"qty": "1 tablespoon", "item": "mirin"},
+              {"qty": "1 tablespoon", "item": "white wine"}
+            ]},
+            {"qty": "1/2 teaspoon", "item": "kosher salt"},
+            {"qty": "1 (14-ounce) package", "item": "extra-firm tofu", "note": "drained and cut into 3/4-inch cubes"}
+          ],
+          "makes": "marinated tofu",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "mix-spices",
+          "part": "Spice mix",
+          "during": "marinate-tofu",
+          "title": "Mix the spices",
+          "instruction": "In a small bowl, combine the cumin, the chile flakes, the sugar and the salt. Set aside.",
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "ground cumin"},
+            {"or": [
+              {"qty": "2 teaspoons", "item": "gochugaru"},
+              {"qty": "2 teaspoons", "item": "red-pepper flakes"},
+              {"qty": "2 teaspoons", "item": "Sichuan chile flakes"}
+            ]},
+            {"qty": "1/2 teaspoon", "item": "granulated sugar"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt"}
+          ],
+          "makes": "spice mix",
+          "source": ["2.1"]
+        },
+        {
+          "id": "coat-tofu",
+          "part": "Stir-fry",
+          "title": "Coat the tofu in starch",
+          "instruction": "Drain the tofu. Spread the potato starch or cornstarch in an even layer on a plate, add the tofu cubes and turn them gently to coat.",
+          "ingredients": [
+            {"from": "marinated tofu"},
+            {"or": [{"qty": "3 tablespoons", "item": "potato starch"}, {"qty": "3 tablespoons", "item": "cornstarch"}]}
+          ],
+          "makes": "coated tofu",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "fry-tofu",
+          "part": "Stir-fry",
+          "title": "Fry the tofu until golden",
+          "instruction": "Heat a large frying pan over high heat for 3 minutes. Drizzle in the oil and add one tofu cube. If the oil sizzles, it is hot enough. Add all the tofu cubes, being careful of spattering, and arrange them in one layer, separated from one another. Lower the heat to medium and let the tofu cook, undisturbed, until the bottom is golden, 1 to 2 minutes. Flip the tofu and cook until it is golden on all sides. Transfer it to a plate lined with paper towels, then wipe out the pan.",
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "neutral oil", "note": "such as vegetable oil"},
+            {"from": "coated tofu"}
+          ],
+          "makes": "fried tofu",
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7", "4.8"]
+        },
+        {
+          "id": "stir-fry",
+          "part": "Stir-fry",
+          "title": "Stir-fry the vegetables and add the tofu",
+          "instruction": "Add a little more oil to the pan. Toss in the onion, chile, ginger and garlic, and stir-fry until fragrant, about 1 minute. Add the cauliflower, season it with salt, and stir-fry until it is just tender, 4 to 6 minutes. If it needs help moving along, add the water, while still keeping the dish dry. Add the tofu, along with the spice mix, and stir to combine. Take the pan off the heat.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"item": "neutral oil", "note": "a little more"},
+            {"qty": "1", "item": "onion", "note": "finely sliced"},
+            {"qty": "1", "item": "red chile", "note": "1/2 to 1 inch, such as serrano or jalapeño, sliced diagonally, seeds removed if you like less heat"},
+            {"qty": "1 (1-inch) piece", "item": "fresh ginger", "note": "peeled and finely chopped"},
+            {"qty": "1 clove", "item": "garlic", "note": "finely chopped"},
+            {"qty": "10 1/2 ounces", "also": "about 3 1/2 cups", "item": "cauliflower", "note": "cut into bite-size florets"},
+            {"item": "kosher salt", "note": "for seasoning"},
+            {"qty": "1 to 2 tablespoons", "item": "water", "note": "only if needed"},
+            {"from": "fried tofu"},
+            {"from": "spice mix"}
+          ],
+          "makes": "stir-fry",
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Season, top and serve",
+          "instruction": "Taste the stir-fry and season it with a touch of salt, if needed. Top with the cilantro and sesame seeds, then toss everything together. Serve with rice.",
+          "ingredients": [
+            {"from": "stir-fry"},
+            {"item": "kosher salt", "note": "a touch, if needed"},
+            {"qty": "1 big handful", "item": "cilantro", "note": "leaves"},
+            {"qty": "1 tablespoon", "item": "toasted white sesame seeds"},
+            {"item": "rice", "note": "for serving"}
+          ],
+          "source": ["6.1", "6.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "About the dish",
+          "text": "Many people may not think of cumin as a traditional seasoning for Chinese food, but the earthy spice is found regularly in the cooking of Xi’an, a city in northwest China at the eastern origin of the Silk Road. Cumin, chile and Sichuan peppercorns are used generously there, in bold dishes that are not for the faint of heart and combine Chinese and Middle Eastern flavors. This recipe is adapted from “To Asia, With Love” by Hetty McKinnon. It is a vegan riff, with tofu and cauliflower, on the signature lamb dish at Xi’an Famous Foods, a restaurant chain in New York, which is made with chunks of meat dry-fried in a heavy cumin spice mix.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers found the cumin too much. One calls it way too much, one says that 2 tablespoons in retrospect seems like a lot, and two who love cumin still found it a bit much or way too high for the amount of cauliflower and tofu. Another thinks the dish is very good as it is, but says you have to love cumin. One disagrees: 2 tablespoons was not too much for them.",
+          "tried": [6, 14, 15, 19, 23],
+          "against": [9]
+        },
+        {
+          "says": "Several readers used half of the cumin and half of the chile flakes, or half of the spices. One says it was more than enough flavor for the dish, and two others found the dish delicious, though one of those also left out the fresh chile. For another, half was still too much.",
+          "tried": [3, 4, 8, 13],
+          "change": [
+            {"step": "mix-spices", "item": "ground cumin", "set": {"qty": "1 tablespoon"}},
+            {"step": "mix-spices", "item": "gochugaru", "remove": true},
+            {"step": "mix-spices", "add": {"or": [
+              {"qty": "1 teaspoon", "item": "gochugaru"},
+              {"qty": "1 teaspoon", "item": "red-pepper flakes"},
+              {"qty": "1 teaspoon", "item": "Sichuan chile flakes"}
+            ]}}
+          ]
+        },
+        {
+          "says": "One reader, who found even half of the spices too much, would skip the ground cumin altogether next time and add 1 teaspoon of whole cumin to the hot oil.",
+          "said": [13],
+          "change": [
+            {"step": "mix-spices", "item": "ground cumin", "remove": true},
+            {"step": "mix-spices", "replace": ["combine the cumin, the chile flakes, the sugar and the salt", "combine the chile flakes, the sugar and the salt"]},
+            {"step": "stir-fry", "add": {"qty": "1 teaspoon", "item": "cumin seed"}},
+            {"step": "stir-fry", "replace": ["Add a little more oil to the pan. Toss in", "Add a little more oil to the pan. When it is hot, add the cumin seeds. Toss in"]}
+          ]
+        },
+        {
+          "says": "The cumin tastes raw when it goes in at the end, three readers say. One of them, who also found it powdery and overwhelming, now adds it earlier. For another it was completely raw, and they ended up putting everything in the pressure cooker. They would not recommend the recipe even with adaptations.",
+          "tried": [14, 19, 26]
+        },
+        {
+          "says": "Many readers cook the spice mix with the onions instead of adding it at the end. One adds it right after the onions and sautés it for a minute or two. Another adds it once the onion, chile, ginger and garlic have cooked for a minute, and cooks it until fragrant, about 30 seconds. One who recommends it says that spices need to cook in oil to bring out their flavor and avoid a chalky taste.",
+          "tried": [8, 9, 19, 22, 23],
+          "said": [5, 26, 29],
+          "change": [
+            {"step": "stir-fry", "replace": ["stir-fry until fragrant, about 1 minute.", "stir-fry until fragrant, about 1 minute. Add the spice mix and stir until fragrant, 30 seconds to 2 minutes."]},
+            {"step": "stir-fry", "replace": ["Add the tofu, along with the spice mix, and stir to combine.", "Add the tofu and stir to combine."]}
+          ]
+        },
+        {
+          "says": "One reader stirred water into the spice mix and added it at the end of the vegetables’ cooking time, along with bok choy leaves. The tofu went back in at the very end, to keep it crispy. They loved the dish, and say it tasted just like the cumin lamb at their favorite Chinese restaurant and was so easy to replicate.",
+          "tried": [30],
+          "change": [
+            {"step": "stir-fry", "add": {"item": "water", "note": "amount not given, to mix into the spices"}},
+            {"step": "stir-fry", "replace": ["Add the tofu, along with the spice mix, and stir to combine.", "Stir some water into the spice mix and add it to the vegetables. Add the tofu at the very end, to keep it crispy, and stir to combine."]}
+          ]
+        },
+        {
+          "says": "The dish came out hotter than one reader expected, and they will reduce the peppers next time. Another skipped the fresh chile, and would probably also halve the red-pepper flakes next time.",
+          "tried": [7, 30]
+        },
+        {
+          "says": "If you use red-pepper flakes, use much less, one reader says. They thought the flakes were the same as gochugaru, and the dish came out inedible, too spicy.",
+          "tried": [10]
+        },
+        {
+          "says": "One reader suggests just a touch of crushed red pepper or cayenne, to taste, instead of the gochugaru, and a mild pepper in place of the jalapeño if you do not want any heat.",
+          "said": [25]
+        },
+        {
+          "says": "One reader wanted more kick, even with a mixture of gochugaru and Sichuan peppercorns, both ground and whole. They would add a little crushed red pepper or some dried Chinese chiles next time.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader did not have gochugaru and used “1/2 chile powder and 1/2 paprika” instead. It came out so delicious.",
+          "tried": [2]
+        },
+        {
+          "says": "One reader never buys ground cumin. They ground 2 tablespoons of cumin seeds with the rest of the spice mix in a mortar, and thought the dish was great and very tasty. Another says spices are so much better toasted and ground at home.",
+          "tried": [12],
+          "said": [11],
+          "change": [
+            {"step": "mix-spices", "item": "ground cumin", "set": {"item": "cumin seed"}},
+            {"step": "mix-spices", "replace": ["In a small bowl, combine the cumin, the chile flakes, the sugar and the salt.", "In a mortar, grind the cumin seeds with the chile flakes, the sugar and the salt."]}
+          ]
+        },
+        {
+          "says": "The cauliflower takes much longer to soften, two readers say, and one says it definitely needs water. The other thinks they will steam it a bit first next time.",
+          "tried": [3, 16]
+        },
+        {
+          "says": "One reader steamed the cauliflower for maybe 5 minutes, and found the dish delicious.",
+          "tried": [8],
+          "change": [
+            {"step": "stir-fry", "replace": ["Add a little more oil to the pan.", "Steam the cauliflower for about 5 minutes. Add a little more oil to the pan."]},
+            {"step": "stir-fry", "minutes": {"active": 5, "wait": 5}}
+          ]
+        },
+        {
+          "says": "One reader adds the cauliflower with 2 tablespoons of water, covers the pan and lets it steam for at least 3 minutes over medium-high heat. It should be crisp-tender, and maybe even slightly charred. Another also adds a little water, gives it a good stir and covers the pan.",
+          "tried": [19, 23],
+          "change": [
+            {"step": "stir-fry", "item": "water", "set": {"qty": "2 tablespoons", "note": null}},
+            {"step": "stir-fry", "replace": ["Add the cauliflower, season it with salt, and stir-fry until it is just tender, 4 to 6 minutes. If it needs help moving along, add the water, while still keeping the dish dry.", "Add the cauliflower and the water, season with salt, and give it a good stir. Cover the pan and let the cauliflower steam over medium-high heat until it is crisp-tender, and maybe even slightly charred, at least 3 minutes."]},
+            {"step": "stir-fry", "minutes": {"active": 1, "wait": 3, "atLeast": true}}
+          ]
+        },
+        {
+          "says": "One reader thinks they would prefer to roast the cauliflower for a bit first, then stir it in with the tofu and the onions.",
+          "said": [5]
+        },
+        {
+          "says": "The dish was too dry for some readers. One says there is way too little liquid, especially to serve with rice, and added about a cup of stock to make some sauce. Another added a little chile crisp and a couple of dashes of extra soy sauce, because it was also less flavorful than they had expected.",
+          "tried": [6, 29]
+        },
+        {
+          "says": "One reader doubled the sauce the tofu marinates in, and threw what was left of it into the vegetables after adding the spice mix. It came out really well.",
+          "tried": [1],
+          "change": [
+            {"step": "marinate-tofu", "item": "tamari", "remove": true},
+            {"step": "marinate-tofu", "item": "Shaoxing wine", "remove": true},
+            {"step": "marinate-tofu", "add": {"or": [{"qty": "2 tablespoons", "item": "tamari"}, {"qty": "2 tablespoons", "item": "soy sauce"}]}},
+            {"step": "marinate-tofu", "add": {"or": [
+              {"qty": "2 tablespoons", "item": "Shaoxing wine"},
+              {"qty": "2 tablespoons", "item": "dry sherry"},
+              {"qty": "2 tablespoons", "item": "mirin"},
+              {"qty": "2 tablespoons", "item": "white wine"}
+            ]}},
+            {"step": "marinate-tofu", "item": "kosher salt", "set": {"qty": "1 teaspoon"}},
+            {"step": "coat-tofu", "replace": ["Drain the tofu.", "Drain the tofu, keeping the marinade."]},
+            {"step": "coat-tofu", "makes": ["coated tofu", "leftover marinade"]},
+            {"step": "stir-fry", "add": {"from": "leftover marinade"}},
+            {"step": "stir-fry", "replace": ["Add the tofu, along with the spice mix, and stir to combine.", "Add the tofu, along with the spice mix, then the leftover marinade, and stir to combine."]}
+          ]
+        },
+        {
+          "says": "One reader thought the dish needed a sauce, and would add something like avocado lime, or perhaps Perinaise, next time.",
+          "said": [15]
+        },
+        {
+          "says": "One reader used tofu that had been frozen, and drained it really well. That gives it the meaty texture they look for in this kind of stir-fry. Another always freezes tofu to improve the texture. Once it is defrosted, they press it by hand on a plate and tip the liquid into the sink, again and again, until most of the liquid is gone. The marinade then absorbs completely, and there is nothing to drain.",
+          "tried": [12, 22],
+          "change": [{"step": "marinate-tofu", "item": "extra-firm tofu", "set": {"note": "frozen, defrosted, pressed by hand until most of the liquid is gone, and cut into 3/4-inch cubes"}}]
+        },
+        {
+          "says": "One reader covered the tofu cubes top and bottom with clean towels and pressed them dry between two half-sheet pans for half an hour before marinating. They call the dish fantastic.",
+          "tried": [31],
+          "change": [{"step": "marinate-tofu", "replace": ["In a bowl, combine the tamari", "Cover the tofu cubes top and bottom with clean towels and press them between two half-sheet pans for 30 minutes. In a bowl, combine the tamari"]}, {"step": "marinate-tofu", "minutes": {"wait": 50}}]
+        },
+        {
+          "says": "One reader did not bother with the cornstarch, and the tofu had a nice brown crust without it.",
+          "tried": [1],
+          "change": [
+            {"step": "coat-tofu", "item": "cornstarch", "remove": true},
+            {"step": "coat-tofu", "replace": ["Coat the tofu in starch", "Drain the tofu"]},
+            {"step": "coat-tofu", "replace": ["Drain the tofu. Spread the potato starch or cornstarch in an even layer on a plate, add the tofu cubes and turn them gently to coat.", "Drain the tofu."]},
+            {"step": "coat-tofu", "makes": "drained tofu"},
+            {"step": "fry-tofu", "item": "coated tofu", "remove": true},
+            {"step": "fry-tofu", "add": {"from": "drained tofu"}}
+          ]
+        },
+        {
+          "says": "It is easier, one reader says, to put the cornstarch in a zip-top bag, toss in the tofu and shake it. Another also uses a plastic bag, and a third suggests a small paper bag, to avoid wasting plastic.",
+          "tried": [20, 22],
+          "said": [21],
+          "change": [{"step": "coat-tofu", "replace": ["Spread the potato starch or cornstarch in an even layer on a plate, add the tofu cubes and turn them gently to coat.", "Put the potato starch or cornstarch in a zip-top or small paper bag, toss in the tofu cubes and shake the bag to coat them."]}]
+        },
+        {
+          "says": "One reader, who has made dishes like this one, prefers roasting the marinated tofu on parchment at 400°F for about 25 minutes to frying it. It is less messy and more consistent.",
+          "said": [17],
+          "change": [
+            {"step": "coat-tofu", "item": "cornstarch", "remove": true},
+            {"step": "coat-tofu", "replace": ["Coat the tofu in starch", "Drain the tofu"]},
+            {"step": "coat-tofu", "replace": ["Drain the tofu. Spread the potato starch or cornstarch in an even layer on a plate, add the tofu cubes and turn them gently to coat.", "Drain the tofu."]},
+            {"step": "coat-tofu", "makes": "drained tofu"},
+            {"step": "fry-tofu", "item": "coated tofu", "remove": true},
+            {"step": "fry-tofu", "add": {"from": "drained tofu"}},
+            {"step": "fry-tofu", "replace": ["Fry the tofu until golden", "Roast the tofu for 25 minutes"]},
+            {"step": "fry-tofu", "replace": ["Heat a large frying pan over high heat for 3 minutes. Drizzle in the oil and add one tofu cube. If the oil sizzles, it is hot enough. Add all the tofu cubes, being careful of spattering, and arrange them in one layer, separated from one another. Lower the heat to medium and let the tofu cook, undisturbed, until the bottom is golden, 1 to 2 minutes. Flip the tofu and cook until it is golden on all sides. Transfer it to a plate lined with paper towels, then wipe out the pan.", "Heat the oven to 400°F. Spread the tofu on a baking sheet lined with parchment and roast it for about 25 minutes."]},
+            {"step": "fry-tofu", "item": "neutral oil", "remove": true},
+            {"step": "fry-tofu", "minutes": {"wait": 25}},
+            {"step": "fry-tofu", "makes": "roasted tofu"},
+            {"step": "stir-fry", "item": "fried tofu", "remove": true},
+            {"step": "stir-fry", "add": {"from": "roasted tofu"}},
+            {"step": "stir-fry", "replace": ["Add a little more oil to the pan.", "Heat a little oil in a large frying pan."]},
+            {"recipe": {"equipment": [{"item": "large frying pan", "qty": "1", "grows": true}, {"item": "baking sheet", "qty": "1", "grows": true, "note": "lined with parchment"}]}}
+          ]
+        },
+        {
+          "says": "One reader used a fraction of the oil and cooked the tofu in one pan and the vegetables in another. They know it is not the same, but found it good enough, and fast enough, for a delicious lunch.",
+          "tried": [28]
+        },
+        {
+          "says": "One reader always uses mirin in place of Shaoxing wine.",
+          "tried": [20]
+        },
+        {
+          "says": "One reader preferred to cook the onions alone until they began to caramelize, and then add the garlic and ginger, using twice as much of both. Another also fried the onions before adding the garlic and ginger.",
+          "tried": [8, 27],
+          "change": [{"step": "stir-fry", "replace": ["Toss in the onion, chile, ginger and garlic, and stir-fry until fragrant, about 1 minute.", "Toss in the onion and fry it alone until it begins to caramelize. Add the chile, ginger and garlic, and stir-fry until fragrant, about 1 minute."]},
+            {"step": "stir-fry", "item": "fresh ginger", "set": {"qty": "2 (1-inch) pieces"}},
+            {"step": "stir-fry", "item": "garlic", "set": {"qty": "2 cloves"}}]
+        },
+        {
+          "says": "The only thing one reader would change is to chop the onions instead of slicing them, which would spread them more evenly through the dish.",
+          "said": [8],
+          "change": [{"step": "stir-fry", "item": "onion", "set": {"note": "chopped"}}]
+        },
+        {
+          "says": "You can really use any vegetable, one reader says. They prefer green beans or broccoli for more balanced color, because tofu, cauliflower and rice is too much white.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader prefers broccoli to cauliflower and used that. They thought it was great.",
+          "tried": [12],
+          "change": [
+            {"step": "stir-fry", "item": "cauliflower", "set": {"item": "broccoli"}},
+            {"step": "stir-fry", "replace": ["Add the cauliflower", "Add the broccoli"]}
+          ]
+        },
+        {
+          "says": "One reader used green beans in place of the cauliflower, and will definitely make it again. They also used much less oil, and cooked the tofu and the vegetables in separate pans.",
+          "tried": [28],
+          "change": [
+            {"step": "stir-fry", "item": "cauliflower", "set": {"item": "green beans", "also": null, "note": null}},
+            {"step": "stir-fry", "replace": ["Add the cauliflower, season it with salt, and stir-fry until it is just tender", "Add the green beans, season them with salt, and stir-fry until they are just tender"]},
+            {"step": "stir-fry", "replace": ["If it needs help", "If they need help"]}
+          ]
+        },
+        {
+          "says": "Another used bok choy, carrots and eggplant as the vegetables. One added a red bell pepper, a few heads of baby broccoli and some tiny yellow squash to the cauliflower.",
+          "tried": [27, 30]
+        },
+        {
+          "says": "A few roasted cashews add heft, texture and flavor, and go well with the tofu, one reader says.",
+          "tried": [27],
+          "change": [
+            {"step": "serve", "add": {"item": "cashews", "note": "a few, roasted"}},
+            {"step": "serve", "replace": ["Top with the cilantro and sesame seeds", "Top with the cilantro, sesame seeds and cashews"]}
+          ]
+        },
+        {
+          "says": "One reader added a teaspoon of sesame oil, which gave a nice, subtle nutty undertone. Another used a drizzle of toasted sesame oil in place of the sesame seeds.",
+          "tried": [9, 27]
+        },
+        {
+          "says": "One reader added a couple of sliced scallions to the cilantro and sesame seeds at the end.",
+          "tried": [31],
+          "change": [
+            {"step": "serve", "add": {"qty": "2", "item": "scallions", "note": "sliced"}},
+            {"step": "serve", "replace": ["Top with the cilantro and sesame seeds", "Top with the cilantro, scallions and sesame seeds"]}
+          ]
+        },
+        {
+          "says": "One reader served it on rice with cilantro and lime at the end, and it was over the top. Another served it with black rice, a dollop of Greek yogurt and some more chile sauce, and one had gochugaru paste, a bit like spicy hoisin, as a dip.",
+          "tried": [3, 4, 27]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [18, 24]
+}

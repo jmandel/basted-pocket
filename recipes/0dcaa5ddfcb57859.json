@@ -1,0 +1,262 @@
+{
+  "id": "0dcaa5ddfcb57859",
+  "sourceHash": "02ab82285185",
+  "recipes": [
+    {
+      "name": "Coconut Fish and Tomato Bake",
+      "yield": "Serves 4",
+      "totalMinutes": 20,
+      "equipment": [{"item": "large sheet pan", "qty": "1", "grows": true}],
+      "buy": [{"qty": "2", "item": "limes", "note": "{1} zested and juiced, {1} cut into wedges", "gives": ["lime zest", "lime juice", "lime"]}],
+      "before": [
+        {
+          "title": "Choosing the fish",
+          "text": "The sauce pairs well with anything from snapper to flounder and even salmon, so choose the fillets that look best at the market.",
+          "source": ["intro.4"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "make-marinade",
+          "title": "Make the coconut marinade",
+          "instruction": "In a large bowl, whisk together the coconut milk, ginger, garlic, turmeric, chile flakes, honey and salt. Zest and juice {1} lime directly into the mixture. Stir in half of the cilantro.",
+          "ingredients": [
+            {"qty": "3/4 cup", "item": "coconut milk", "note": "unsweetened"},
+            {"qty": "1 (1-inch) piece", "item": "fresh ginger", "note": "scrubbed and finely grated"},
+            {"qty": "1 clove", "item": "garlic", "note": "finely grated"},
+            {"qty": "1/2 teaspoon", "item": "ground turmeric"},
+            {"qty": "1/2 teaspoon", "item": "chile flakes"},
+            {"qty": "1 tablespoon", "item": "honey"},
+            {"qty": "1 teaspoon", "item": "kosher salt"},
+            {"item": "lime zest", "note": "from {1} lime"},
+            {"item": "lime juice", "note": "from {1} lime"},
+            {"qty": "1/4 cup", "item": "cilantro", "note": "chopped"}
+          ],
+          "makes": "coconut marinade",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "marinate-fish",
+          "title": "Marinate the fish for 15 to 30 minutes",
+          "instruction": "Add the fish fillets to the marinade and turn them to coat. Marinate in the refrigerator for 15 to 30 minutes.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"from": "coconut marinade"},
+            {"qty": "4 (6-ounce) fillets", "item": "fish", "note": "such as snapper, haddock, striped bass, fluke, sablefish or salmon, skin on or off"}
+          ],
+          "makes": "marinated fish",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "heat-oven",
+          "during": "marinate-fish",
+          "title": "Set the racks and heat the oven",
+          "instruction": "Adjust one oven rack to the lower-middle position, and another to the position closest to the broiler. Heat the oven to 425°F.",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "roast-fish",
+          "title": "Roast the fish and tomatoes",
+          "instruction": "Place the tomatoes on a large sheet pan. Drizzle them with {2 tablespoons} of the olive oil, season with salt and toss to coat. Place the fish between the tomatoes and spoon all the marinade from the bowl over the fish. Drizzle the remaining {1 tablespoon} of oil over the fish. Transfer the pan to the lower-middle rack. Roast until the surface of the fish is opaque but the center is not cooked through, 8 to 10 minutes, depending on how thick the fish is. It should not flake easily with a fork yet. Take the pan out of the oven and heat the broiler to high.",
+          "minutes": {"wait": 8},
+          "ingredients": [
+            {"or": [{"qty": "2 pints", "item": "cherry tomatoes"}, {"qty": "2 pints", "item": "grape tomatoes"}]},
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"item": "kosher salt", "note": "for the tomatoes"},
+            {"from": "marinated fish"}
+          ],
+          "makes": "partly cooked fish and tomatoes",
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7"]
+        },
+        {
+          "id": "broil-fish",
+          "title": "Finish the fish under the broiler",
+          "instruction": "Move the pan to the rack under the broiler. Broil, rotating the pan once, until the fish is tender and the tomatoes are just beginning to brown in spots, 5 to 6 minutes, depending on how thick the fish is.",
+          "minutes": {"active": 5},
+          "ingredients": [{"from": "partly cooked fish and tomatoes"}],
+          "makes": "broiled fish and tomatoes",
+          "source": ["5.1"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve with the pan juices and lime",
+          "instruction": "Slice the remaining lime into wedges. Divide the tomatoes and fish among dishes, and tip the pan juices over the fish. Garnish with the remaining cilantro and serve with the lime wedges for squeezing.",
+          "ingredients": [
+            {"from": "broiled fish and tomatoes"},
+            {"qty": "1/4 cup", "item": "cilantro", "note": "chopped"},
+            {"qty": "1", "item": "lime", "note": "cut into wedges"}
+          ],
+          "source": ["5.2", "6.1", "6.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "A coconut-milk dressing with garlic, ginger, turmeric and lime coats the fish. The tomatoes are bright bursts that turn jammy under the broiler and give up some of their juices to the pan sauce, which is packed with flavor and silky enough to coat a spoon.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        },
+        {
+          "title": "Serving",
+          "text": "You will want to sop up the sauce with thick slices of grilled or toasted baguette, or spoon it over steamed rice.",
+          "source": ["intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers prefer a baking dish to a sheet pan, or will use one next time. On a sheet pan the sauce spreads out and is hard to scoop up, and for one it burned a bit where it was thin. One used a glass baking dish. Another used a casserole and did not broil at the end, because their pans say not to.",
+          "tried": [20, 24],
+          "said": [6, 12, 17],
+          "change": [
+            {"step": "roast-fish", "replace": ["on a large sheet pan", "in a baking dish"]},
+            {"step": "roast-fish", "replace": ["the pan", "the dish"]},
+            {"step": "broil-fish", "replace": ["the pan", "the dish"]},
+            {"recipe": {"equipment": [{"item": "baking dish", "qty": "1", "grows": true, "note": "one that can go under the broiler"}]}}
+          ]
+        },
+        {
+          "says": "Several readers cut the tomatoes, or would next time. Whole ones exploded all over the inside of one reader’s oven, and for another some were more cooked than others. One who sliced them calls the dish just excellent. But a reader who left them whole, and gave them a head start in the oven, had no splatter.",
+          "tried": [1],
+          "said": [12, 14, 18],
+          "against": [20],
+          "change": [{"step": "roast-fish", "replace": ["Place the tomatoes on", "Cut the tomatoes in half and place them on"]}]
+        },
+        {
+          "says": "One reader gave the tomatoes a head start of 10 to 12 minutes in the oven before adding the fish, and found the dish amazing. Another passes on a head start of 5 to 12 minutes as advice from others.",
+          "tried": [20],
+          "said": [18],
+          "change": [{"step": "roast-fish", "replace": ["season with salt and toss to coat.", "season with salt and toss to coat. Roast them on their own for 10 to 12 minutes, then take them out."]}, {"step": "roast-fish", "minutes": {"wait": 18}}]
+        },
+        {"says": "Cherry tomatoes are perfect for this, one reader says, but fewer would be better.", "said": [8]},
+        {
+          "says": "One reader says to watch closely under the broiler. It took only about 4 minutes for the tomatoes to brown and blister beautifully.",
+          "tried": [26],
+          "change": [
+            {"step": "broil-fish", "replace": ["5 to 6 minutes, depending on how thick the fish is.", "about 4 minutes, depending on how thick the fish is. Watch closely."]},
+            {"step": "broil-fish", "minutes": {"active": 4}}
+          ]
+        },
+        {
+          "says": "One reader used parchment paper, so did not broil. They raised the oven to 500°F and moved the pan to the bottom shelf for the last few minutes. Their thick cod fillet took a little longer.",
+          "tried": [23],
+          "change": [
+            {"step": "roast-fish", "replace": ["Place the tomatoes on a large sheet pan.", "Line a large sheet pan with parchment paper and place the tomatoes on it."]},
+            {"step": "roast-fish", "replace": ["Take the pan out of the oven and heat the broiler to high.", "Raise the oven temperature to 500°F."]},
+            {"step": "broil-fish", "replace": ["Finish the fish under the broiler", "Finish the fish at 500°F"]},
+            {"step": "broil-fish", "replace": ["Move the pan to the rack under the broiler. Broil, rotating the pan once, until", "Move the pan to the bottom shelf. Roast until"]},
+            {"step": "broil-fish", "replace": ["just beginning to brown in spots, 5 to 6 minutes, depending", "just beginning to brown in spots, a few minutes, depending"]},
+            {"step": "broil-fish", "minutes": null}
+          ]
+        },
+        {"says": "Use fillets of about the same size. One reader cooked snapper beside a smaller piece of orange roughy, which cooked much faster and ended up slightly overdone.", "tried": [8]},
+        {
+          "says": "One reader loves the sauce, but found that it got too watery in the oven with the tomatoes. The next time, they sautéed tilapia in a pan and thickened the sauce separately with a teaspoon of cornstarch, mixed to a slurry. They call it amazing.",
+          "tried": [7]
+        },
+        {"says": "One reader’s canned coconut milk separated, though they had blended it together, and made the dish oilier than they would have liked. They would use a different one next time.", "tried": [12]},
+        {
+          "says": "There is no need for the last tablespoon of oil, one reader says, because the coconut milk marinade has plenty of moisture and fat.",
+          "tried": [26],
+          "change": [
+            {"step": "roast-fish", "item": "olive oil", "set": {"qty": "2 tablespoons"}},
+            {"step": "roast-fish", "replace": ["Drizzle them with {2 tablespoons} of the olive oil,", "Drizzle them with the olive oil,"]},
+            {"step": "roast-fish", "replace": [" Drizzle the remaining {1 tablespoon} of oil over the fish.", ""]}
+          ]
+        },
+        {
+          "says": "One reader found the dish a little on the sweet side, and would use only 1 or 2 teaspoons of honey next time. Another passes on the same from others: too sweet, less honey.",
+          "said": [18, 27],
+          "change": [{"step": "make-marinade", "item": "honey", "set": {"qty": "1 to 2 teaspoons"}}]
+        },
+        {
+          "says": "One reader doubled the marinade, as they say others did, and found the dish just excellent.",
+          "tried": [1],
+          "change": [
+            {"step": "make-marinade", "item": "coconut milk", "set": {"qty": "1 1/2 cups"}},
+            {"step": "make-marinade", "item": "fresh ginger", "set": {"qty": "2 (1-inch) pieces"}},
+            {"step": "make-marinade", "item": "garlic", "set": {"qty": "2 cloves"}},
+            {"step": "make-marinade", "item": "ground turmeric", "set": {"qty": "1 teaspoon"}},
+            {"step": "make-marinade", "item": "chile flakes", "set": {"qty": "1 teaspoon"}},
+            {"step": "make-marinade", "item": "honey", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-marinade", "item": "kosher salt", "set": {"qty": "2 teaspoons"}},
+            {"step": "make-marinade", "item": "lime zest", "set": {"note": "from {2} limes"}},
+            {"step": "make-marinade", "item": "lime juice", "set": {"note": "from {2} limes"}},
+            {"step": "make-marinade", "item": "cilantro", "set": {"qty": "1/2 cup"}},
+            {"step": "make-marinade", "replace": ["Zest and juice {1} lime directly", "Zest and juice {2} limes directly"]},
+            {"step": "make-marinade", "replace": ["Stir in half of the cilantro.", "Stir in {1/2 cup} of the cilantro."]},
+            {"recipe": {"buy": [{"qty": "3", "item": "limes", "note": "{2} zested and juiced, {1} cut into wedges", "gives": ["lime zest", "lime juice", "lime"]}]}}
+          ]
+        },
+        {
+          "says": "One reader put all of the coconut milk in the sauce, and mixed the sauce with jasmine rice in the bowl, with the fish and tomatoes over the top. It was almost like a stew, and so good.",
+          "tried": [4],
+          "change": [{"step": "make-marinade", "item": "coconut milk", "set": {"qty": "1 can"}}]
+        },
+        {"says": "One reader used the whole can of coconut milk with the ginger, garlic, turmeric and the rest, then took out a cup of the mixture and cooked basmati rice in it, with an equal amount of water, in a rice cooker. They call the rice fabulous.", "tried": [22]},
+        {"says": "One reader made yellow rice for the side with the leftover coconut milk.", "tried": [2]},
+        {
+          "says": "One reader used coconut cream because it was all they had, and found the dish absolutely delicious.",
+          "tried": [11],
+          "change": [
+            {"step": "make-marinade", "item": "coconut milk", "set": {"item": "coconut cream"}},
+            {"step": "make-marinade", "replace": ["the coconut milk,", "the coconut cream,"]}
+          ]
+        },
+        {
+          "says": "One reader who dislikes cilantro used flat-leaf parsley instead, and says the sauce is good.",
+          "tried": [8],
+          "change": [
+            {"step": "make-marinade", "item": "cilantro", "set": {"item": "flat-leaf parsley"}},
+            {"step": "make-marinade", "replace": ["half of the cilantro", "half of the parsley"]},
+            {"step": "serve", "item": "cilantro", "set": {"item": "flat-leaf parsley"}},
+            {"step": "serve", "replace": ["the remaining cilantro", "the remaining parsley"]}
+          ]
+        },
+        {
+          "says": "One reader had no cilantro, and the dish was still amazing.",
+          "tried": [22],
+          "change": [
+            {"step": "make-marinade", "item": "cilantro", "remove": true},
+            {"step": "make-marinade", "replace": [" Stir in half of the cilantro.", ""]},
+            {"step": "serve", "item": "cilantro", "remove": true},
+            {"step": "serve", "replace": ["Garnish with the remaining cilantro and serve with", "Serve with"]}
+          ]
+        },
+        {
+          "says": "Readers used snapper, striped bass, tilapia, cod, halibut and arctic char, and liked them all. One calls the snapper reminiscent of Thai flavors, another says their halibut was perfectly cooked, and a third, who is hesitant about fish, found the dish delicious with arctic char.",
+          "tried": [2, 5, 7, 8, 13, 20, 23, 24, 25, 26, 27]
+        },
+        {"says": "One reader used thinly sliced chicken breast, and it worked just as well as the fish.", "tried": [1]},
+        {
+          "says": "One reader suggests adding some spinach when the pan goes under the broiler, where it soaks up the marinade and tomato juices. Another tried spinach in the pan before broiling, but found it just as good, and simpler, to put fresh spinach under the hot fish when serving.",
+          "tried": [24],
+          "said": [16],
+          "change": [
+            {"step": "broil-fish", "add": {"item": "spinach", "note": "some, amount not given"}},
+            {"step": "broil-fish", "replace": ["Move the pan to the rack", "Add the spinach to the pan, and move the pan to the rack"]}
+          ]
+        },
+        {
+          "says": "One reader puts fresh spinach underneath the fish when serving, and it wilts under the heat. Another passes on the same idea from others.",
+          "tried": [24],
+          "said": [18],
+          "change": [
+            {"step": "serve", "add": {"item": "fresh spinach", "note": "amount not given"}},
+            {"step": "serve", "replace": ["Divide the tomatoes and fish among dishes,", "Put fresh spinach in the dishes, divide the tomatoes and fish over it,"]}
+          ]
+        },
+        {"says": "One reader would add some vegetables to the dish next time.", "said": [6]},
+        {"says": "Covering the pan makes cleaning up easy. One reader used heavy-duty foil. Another always uses a silicone sheet, and says that parchment might burn under the broiler.", "tried": [2, 26], "said": [28]},
+        {"says": "One reader’s grandmother cooked fish with coconut milk and turmeric, a very common way in southern Thailand too. If the fish is a fresh catch, or whole, they say, you can marinate or brush it with the mixture and grill it. There is less sauce, but the flavor soaks in. They serve grilled fish with a spicy dipping sauce of fresh chile, garlic, lime juice, sugar and a little fish sauce.", "said": [15]},
+        {"says": "One reader wondered whether roasting acidic tomatoes would harm an aluminum sheet pan. Another answered that a silicone sheet on the pan takes care of it.", "said": [19, 28]},
+        {"says": "Two readers thought it was delicious as written, and one of them found the proportions of the ingredients spot on.", "tried": [3, 17]},
+        {"says": "Several readers call it easy, and one whose children liked it used tilapia for the picky eater.", "tried": [2, 11, 27]},
+        {
+          "says": "Readers served it with basmati, jasmine, yellow or brown rice, with roasted broccoli, or with spinach. One recommends crusty bread, one wished they had some, and one suggests roasted cauliflower on the side.",
+          "tried": [1, 2, 4, 7, 22, 23, 24, 26],
+          "said": [3, 16, 18]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [9, 10, 21]
+}

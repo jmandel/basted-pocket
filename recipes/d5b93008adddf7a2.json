@@ -1,0 +1,278 @@
+{
+  "id": "d5b93008adddf7a2",
+  "sourceHash": "6acb84ec1da4",
+  "recipes": [
+    {
+      "name": "Cold Noodles With Tomatoes",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 20,
+      "steps": [
+        {
+          "id": "salt-tomatoes",
+          "part": "Tomato broth",
+          "title": "Salt the tomatoes for 10 minutes",
+          "instruction": "In a large bowl, toss together the tomatoes and salt. Let them sit until juicy, about 10 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "2 pints", "item": "cherry tomatoes", "note": "ripe, halved"},
+            {"qty": "2 teaspoons", "item": "kosher salt", "note": "Diamond Crystal"}
+          ],
+          "makes": "juicy tomatoes",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "cook-noodles",
+          "during": "salt-tomatoes",
+          "part": "Noodles",
+          "title": "Cook and cool the noodles",
+          "instruction": "Bring a large pot of water to a boil. Cook the noodles according to the package instructions, then drain them and rinse under cold water. Set aside.",
+          "ingredients": [
+            {"or": [
+              {"qty": "12 to 14 ounces", "item": "somyeon", "note": "or somen, or another thin wheat noodle"},
+              {"qty": "12 to 14 ounces", "item": "capellini"}
+            ]}
+          ],
+          "makes": "cooled noodles",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "make-broth",
+          "part": "Tomato broth",
+          "title": "Make the broth",
+          "instruction": "Add the vinegar, soy sauce, sugar, garlic, mustard and sesame oil to the tomatoes, and toss with a spoon until well combined. Stir in the cold water. Sprinkle the sesame seeds, radishes and scallions over the surface of the broth.",
+          "ingredients": [
+            {"from": "juicy tomatoes"},
+            {"qty": "1/4 cup", "item": "rice vinegar"},
+            {"qty": "2 tablespoons", "item": "soy sauce"},
+            {"qty": "2 tablespoons", "item": "granulated sugar"},
+            {"qty": "1 large clove", "item": "garlic", "note": "finely grated"},
+            {"qty": "1/2 teaspoon", "item": "Dijon mustard"},
+            {"qty": "1/2 teaspoon", "item": "toasted sesame oil"},
+            {"qty": "2 cups", "item": "water", "note": "cold, filtered"},
+            {"qty": "1 tablespoon", "item": "toasted sesame seeds"},
+            {"qty": "2", "item": "radishes", "note": "thinly sliced"},
+            {"qty": "2", "item": "scallions", "note": "thinly sliced at an angle"}
+          ],
+          "makes": "tomato broth",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Add the ice and serve",
+          "instruction": "Right before serving, add the ice to the broth. Divide the noodles among bowls, and ladle in the broth and any ice that has not melted. Make sure each serving gets a nice sprinkling of tomatoes, radishes, scallions and sesame seeds.",
+          "ingredients": [
+            {"from": "tomato broth"},
+            {"qty": "2 cups", "item": "ice", "note": "crushed or cubed"},
+            {"from": "cooled noodles"}
+          ],
+          "source": ["4.1", "4.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The halved cherry tomatoes give this a strong flavor foundation. It is savory like gazpacho, and refreshing and filling like naengmyeon, the chilled Korean noodle soup. It is also inspired by oi naengguk, a hydrating cold cucumber soup. The dish leans into the wonders of ripe tomatoes, and lets you taste them as they are, raw and juicy.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Additions",
+          "text": "Julienned cucumber would taste wonderful here, and so would supple poached shrimp or halved hard-boiled eggs.",
+          "source": ["intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Readers disagree about whether the broth is flavorful enough. Some found it too mild, or say it needed help to reach its potential. One did not find it too light, and thinks tomatoes perfectly in season probably helped. Another says to trust the process, and that the amount of water is right.",
+          "tried": [18, 23, 7, 27]
+        },
+        {
+          "says": "Several readers doubled the garlic and Dijon mustard, and were glad they did. Two of them doubled other seasonings too: one the soy sauce, because the broth was too mild, and the other the sesame oil.",
+          "tried": [18, 19, 25],
+          "change": [
+            {"step": "make-broth", "item": "garlic", "set": {"qty": "2 large cloves"}},
+            {"step": "make-broth", "item": "Dijon mustard", "set": {"qty": "1 teaspoon"}}
+          ]
+        },
+        {
+          "says": "One reader who has made this about eight times in one summer uses more Dijon and sesame oil. Another added just a smidge more soy sauce and vinegar, and called it perfect.",
+          "tried": [2, 20]
+        },
+        {
+          "says": "One reader halved the recipe, but used the full amounts of vinegar, soy sauce, garlic, mustard and sesame oil, because others had called the flavors mild. The sugar and water were halved. They thought it was fantastic.",
+          "tried": [6],
+          "change": [
+            {"step": "make-broth", "item": "rice vinegar", "set": {"qty": "1/2 cup"}},
+            {"step": "make-broth", "item": "soy sauce", "set": {"qty": "4 tablespoons"}},
+            {"step": "make-broth", "item": "garlic", "set": {"qty": "2 large cloves"}},
+            {"step": "make-broth", "item": "Dijon mustard", "set": {"qty": "1 teaspoon"}},
+            {"step": "make-broth", "item": "toasted sesame oil", "set": {"qty": "1 teaspoon"}}
+          ]
+        },
+        {
+          "says": "One reader used a whole pound of capellini, so as not to leave 2 ounces in the pantry, and increased everything else except the water. They doubled the radishes and scallions, and may triple them next time.",
+          "tried": [15],
+          "change": [
+            {"step": "cook-noodles", "item": "somyeon", "remove": true},
+            {"step": "cook-noodles", "add": {"qty": "1 pound", "item": "capellini"}},
+            {"step": "make-broth", "item": "radishes", "set": {"qty": "4"}},
+            {"step": "make-broth", "item": "scallions", "set": {"qty": "4"}}
+          ]
+        },
+        {
+          "says": "One reader uses dashi in place of the water, and says it adds an extra dimension that they think the dish needs. Another agrees that it may need a savory note like dashi.",
+          "tried": [4, 1],
+          "change": [
+            {"step": "make-broth", "item": "water", "set": {"item": "dashi", "note": "cold"}},
+            {"step": "make-broth", "replace": ["Stir in the cold water.", "Stir in the cold dashi."]}
+          ]
+        },
+        {"says": "One reader wonders whether beef broth in place of the water, as in some other Korean cold noodle dishes, would improve the dish or take away from its delicate flavors. They may try it next time.", "said": [8]},
+        {
+          "says": "One reader found that the broth needed help, so they added a finely minced chunk of ginger, serrano pepper and generous lime zest. They poured boiling water over everything, which cooked it just enough for the flavors to start to come out and meld, then let the broth cool to room temperature before chilling it in the fridge. The result was terrific.",
+          "tried": [23],
+          "change": [
+            {"step": "make-broth", "add": {"item": "fresh ginger", "note": "a chunk, finely minced"}},
+            {"step": "make-broth", "add": {"item": "serrano pepper", "note": "finely minced, amount not given"}},
+            {"step": "make-broth", "add": {"item": "lime zest", "note": "a generous amount"}},
+            {"step": "make-broth", "item": "water", "set": {"note": "filtered, boiling"}},
+            {"step": "make-broth", "replace": ["garlic, mustard and sesame oil to the tomatoes", "garlic, mustard, sesame oil, ginger, serrano and lime zest to the tomatoes"]},
+            {"step": "make-broth", "replace": ["Stir in the cold water. Sprinkle", "Pour in the boiling water. Let the broth sit until it reaches room temperature, then chill it in the fridge. Sprinkle"]},
+            {"step": "make-broth", "minutes": {"wait": "until ready"}}
+          ]
+        },
+        {"says": "Next time, one reader plans to crush some of the cherry tomatoes to get more flavor out of them, and to let them sit for longer than 10 minutes.", "said": [18]},
+        {"says": "One reader’s only complaint is that the broth does not stand alone without the tomatoes, so you need a tomato in every bite.", "tried": [26]},
+        {
+          "says": "One reader halved the water for a more intense broth. They also skipped the ice, because the cold-water rinse was enough to cool the noodles.",
+          "tried": [16],
+          "change": [
+            {"step": "make-broth", "item": "water", "set": {"qty": "1 cup"}},
+            {"step": "serve", "item": "ice", "remove": true},
+            {"step": "serve", "replace": ["Add the ice and serve", "Serve"]},
+            {"step": "serve", "replace": ["Right before serving, add the ice to the broth. Divide", "Divide"]},
+            {"step": "serve", "replace": ["the broth and any ice that has not melted.", "the broth."]}
+          ]
+        },
+        {
+          "says": "Two readers skipped the ice, and chilled the dish in the fridge or briefly in the freezer instead. The one who used the freezer also used less water. Both loved it.",
+          "tried": [14, 10],
+          "change": [
+            {"step": "make-broth", "replace": ["over the surface of the broth.", "over the surface of the broth. Refrigerate until cold."]},
+            {"step": "make-broth", "minutes": {"wait": "until ready"}},
+            {"step": "serve", "item": "ice", "remove": true},
+            {"step": "serve", "replace": ["Add the ice and serve", "Serve"]},
+            {"step": "serve", "replace": ["Right before serving, add the ice to the broth. Divide", "Divide"]},
+            {"step": "serve", "replace": ["the broth and any ice that has not melted.", "the broth."]}
+          ]
+        },
+        {"says": "One reader keeps a pitcher of cold water in the fridge, so that they do not have to bother with the ice.", "tried": [2]},
+        {
+          "says": "Two readers defend the ice. One was dubious, used it without crushing it, and is now a convert: everything stayed perfectly chilled, and the last of the ice melted just as they finished eating. The other calls the ice key, and says that the shards disappear quickly when they hit the noodles.",
+          "tried": [9, 27]
+        },
+        {
+          "says": "One reader left out the water and made this more like a salad. They doubled the sesame oil, garlic and Dijon, used more sesame seeds, radishes and scallions, and less than half of the vinegar, sugar and salt. They used shirataki noodles because they had them, which gave an effect like rice noodles, and called it a great choice.",
+          "tried": [19]
+        },
+        {
+          "says": "For desk lunches, which cold soup and ice do not suit, one reader made only the tomatoes and seasonings, with a couple of mini cucumbers, and served them over quinoa.",
+          "tried": [5]
+        },
+        {
+          "says": "One reader planned to take this to work by packing the noodles and broth separately, without the ice. Both would spend four hours in the fridge before being mixed.",
+          "said": [21]
+        },
+        {
+          "says": "One reader cooked the noodles ahead of time and put them in the fridge, which made dinner quick. Another spread the rinsed noodles on a sheet tray and put them in the fridge for 15 minutes.",
+          "tried": [6, 18],
+          "change": [
+            {"step": "cook-noodles", "replace": ["rinse under cold water. Set aside.", "rinse under cold water. Spread them out on a sheet tray and put them in the fridge for 15 minutes."]},
+            {"step": "cook-noodles", "minutes": {"wait": 15}}
+          ]
+        },
+        {
+          "says": "Tofu is the protein readers add most. One stirs in half a package (8 ounces) of cubed extra-firm tofu, and finds it best to add it after all the broth ingredients have gone into the tomatoes. Another used 6 or 7 ounces.",
+          "tried": [2, 11, 25],
+          "change": [
+            {"step": "make-broth", "add": {"qty": "8 ounces", "item": "extra-firm tofu", "note": "cubed"}},
+            {"step": "make-broth", "replace": ["Stir in the cold water.", "Stir in the cold water, then the tofu."]}
+          ]
+        },
+        {
+          "says": "One reader added pan-fried tofu with furikake, for more protein.",
+          "tried": [27],
+          "change": [
+            {"step": "serve", "add": {"item": "tofu", "note": "pan-fried, amount not given", "unclear": true}},
+            {"step": "serve", "add": {"item": "furikake", "note": "amount not given"}},
+            {"step": "serve", "replace": ["scallions and sesame seeds.", "scallions and sesame seeds. Top with the fried tofu and furikake."]}
+          ]
+        },
+        {
+          "says": "One reader who halved the recipe added half a pound of poached shrimp, for a little protein.",
+          "tried": [6],
+          "change": [
+            {"step": "serve", "add": {"qty": "1 pound", "item": "shrimp", "note": "poached"}},
+            {"step": "serve", "replace": ["scallions and sesame seeds.", "scallions and sesame seeds. Add the shrimp."]}
+          ]
+        },
+        {
+          "says": "One reader topped it with jammy eggs and shiso (perilla) leaves. They used Sungold and heirloom tomatoes.",
+          "tried": [8],
+          "change": [
+            {"step": "serve", "add": {"item": "eggs", "note": "jammy, amount not given"}},
+            {"step": "serve", "add": {"item": "shiso leaves", "note": "amount not given"}},
+            {"step": "serve", "replace": ["scallions and sesame seeds.", "scallions and sesame seeds. Top with the eggs and shiso leaves."]}
+          ]
+        },
+        {
+          "says": "Several readers added cucumber, and one of them julienned it. Others suggest it too, and one says that julienned carrots can go in as well.",
+          "tried": [5, 16, 18],
+          "said": [3, 11],
+          "change": [
+            {"step": "make-broth", "add": {"item": "cucumber", "note": "julienned, amount not given"}},
+            {"step": "make-broth", "replace": ["radishes and scallions over", "radishes, scallions and cucumber over"]}
+          ]
+        },
+        {
+          "says": "Two readers used other vegetables in place of the radishes, cucumber for one, and cucumber and carrot for the other.",
+          "tried": [10, 27],
+          "change": [
+            {"step": "make-broth", "item": "radishes", "set": {"item": "cucumber", "qty": null, "note": "amount not given"}},
+            {"step": "make-broth", "replace": ["radishes and scallions over", "cucumber and scallions over"]},
+            {"step": "serve", "replace": ["tomatoes, radishes, scallions", "tomatoes, cucumber, scallions"]}
+          ]
+        },
+        {"says": "One reader had no radishes or scallions, and used finely shredded iceberg lettuce, some pickled onions and finely diced cucumber.", "tried": [18]},
+        {
+          "says": "Readers have used other noodles, among them soba, angel hair pasta and Asian wheat noodles from the grocery store.",
+          "tried": [29, 22, 20, 16],
+          "change": [{"step": "cook-noodles", "item": "somyeon", "remove": true}, {"step": "cook-noodles", "add": {"qty": "12 to 14 ounces", "item": "soba"}}]
+        },
+        {
+          "says": "One reader left out the sugar, and otherwise made it faithfully, with dried soba. It was good.",
+          "tried": [29],
+          "change": [
+            {"step": "make-broth", "item": "granulated sugar", "remove": true},
+            {"step": "make-broth", "replace": ["soy sauce, sugar, garlic,", "soy sauce, garlic,"]}
+          ]
+        },
+        {
+          "says": "A quarter of the recipe makes the perfect single bowl, one reader found. They say to add cucumber.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader worked out a single portion: 6 ounces of tomatoes with 1/4 teaspoon of salt, 2 1/2 ounces of soba, 4 teaspoons of rice vinegar, 2 teaspoons of soy sauce, 1/8 of sugar (they gave no unit), 1 very small garlic clove, 1/6 teaspoon each of Dijon and sesame oil, 1/4 cup of water, 2 scallions and 2 ounces of radishes. They cut the tomatoes in the serving bowl, and put the water, radishes and scallions in the freezer until the noodles were cold. They call it really decent, and filling, and think only shrimp or poached chicken would suit it as a protein.",
+          "tried": [22]
+        },
+        {
+          "says": "One reader turned it into a warm soup for a cold day. They heated 6 cups of water with 1 tablespoon of powdered dashi, doubled the other broth ingredients, and added 2 handfuls of baby spinach. They put soba, the tomatoes and extra-firm tofu in 1/2-inch cubes in each bowl.",
+          "tried": [24]
+        },
+        {"says": "One reader explains that somyeon is used a lot in Korea because it is so easy to cook. For hot noodle soup, it goes in a broth of dried anchovy and kelp. They suggest fermented kimchi for a little kick, or a garnish of julienned zucchini sautéed with salt.", "said": [28]},
+        {"says": "One reader says it reminds them of mul naengmyeon, a tangy chilled Korean soup with buckwheat or arrowroot noodles. They say you can even leave out the noodles, for a chilled tomato soup.", "tried": [11]}
+      ]
+    }
+  ],
+  "readersSkipped": [12, 13, 17]
+}

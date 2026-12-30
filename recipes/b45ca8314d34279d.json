@@ -1,0 +1,410 @@
+{
+  "id": "b45ca8314d34279d",
+  "sourceHash": "498579b8f9d2",
+  "corrections": [
+    "The total time on the page does not include soaking the beans overnight.",
+    "For the mint oil, the page says to return the pan to medium heat, and then to warm the oil gently over low heat. We kept both."
+  ],
+  "recipes": [
+    {
+      "name": "Ash Reshteh (Persian Greens, Bean and Noodle Soup)",
+      "yield": "8 to 10 servings (about 4 quarts)",
+      "totalMinutes": 165,
+      "equipment": [
+        {"item": "Dutch oven or stockpot, at least 10 quarts", "qty": "1", "grows": true},
+        {"item": "medium frying pan", "qty": "1"},
+        {"item": "salad spinner"}
+      ],
+      "before": [
+        {
+          "title": "Start the night before",
+          "text": "The chickpeas and white beans soak overnight in the fridge. You can also wash and chop all of the greens and herbs the night before.",
+          "source": ["1.1", "1.3", "2.1", "2.5"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soak-beans",
+          "part": "Soup",
+          "title": "Soak the beans overnight",
+          "instruction": "The night before you plan to cook, put the chickpeas and white beans in a medium bowl. Add the salt and water, and refrigerate overnight.",
+          "minutes": {"wait": "overnight"},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "dried chickpeas"},
+            {"qty": "1/4 cup", "item": "dried white beans", "note": "such as navy or cannellini"},
+            {"qty": "1 generous pinch", "item": "fine sea salt"},
+            {"qty": "2 cups", "item": "water"}
+          ],
+          "makes": "soaked beans",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "prepare-greens",
+          "part": "Soup",
+          "title": "Wash and chop the greens and herbs",
+          "instruction": "Wash the spinach, cilantro and parsley, then dry them very well in a salad spinner. Run a knife through the spinach to cut the leaves into large pieces. Trim the woody ends from the cilantro, parsley and dill, so that only the leaves and tender stems remain. Roughly chop the cilantro, parsley, dill, chives and mint leaves into pieces no larger than a quarter.",
+          "ingredients": [
+            {"qty": "2 pounds", "item": "fresh spinach"},
+            {"qty": "1 pound", "also": "about 3 large bunches", "item": "cilantro"},
+            {"qty": "1 pound", "also": "about 3 large bunches", "item": "Italian parsley"},
+            {"qty": "2 large bunches", "item": "fresh dill"},
+            {"qty": "1 large bunch", "item": "chives"},
+            {"qty": "about 20 large", "item": "fresh mint leaves"}
+          ],
+          "asides": [{"kind": "know", "text": "You can do this the night before or just before cooking. If you do it ahead, wrap the chopped greens and herbs in plastic bags and refrigerate them overnight."}],
+          "makes": "chopped greens and herbs",
+          "source": ["2.1", "2.2", "2.3", "2.4", "2.5"]
+        },
+        {
+          "id": "brown-onion",
+          "part": "Soup",
+          "title": "Brown the chopped onion",
+          "instruction": "Set a large Dutch oven or stockpot, at least {=10 quarts}, over medium heat and add the oil. When the oil shimmers, add the chopped onion and the salt. Cook, stirring regularly, until the onion is tender and golden brown, 16 to 18 minutes. Add the garlic and cook, stirring constantly, for 1 minute.",
+          "minutes": {"active": 17},
+          "ingredients": [
+            {"qty": "4 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1 large", "item": "yellow onion", "note": "finely chopped"},
+            {"qty": "1 generous pinch", "item": "fine sea salt"},
+            {"qty": "2 cloves", "item": "garlic", "note": "minced"}
+          ],
+          "makes": "browned onion",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "simmer-soup",
+          "part": "Soup",
+          "title": "Simmer the beans and greens for 1 hour",
+          "instruction": "Drain the soaked beans and add them to the onion, along with the lentils, turmeric and pepper. Cook for 2 minutes, stirring to coat the beans with the oil and spices. Add the chopped greens and herbs and the stock or water, and stir to combine. Partly cover the pot with a lid and bring it to a boil, then reduce the heat and simmer for 1 hour. Stir regularly, to keep the greens from sticking and burning. If the soup is still very thick even after the greens have wilted, add another {1 to 2 cups} of water, as needed to thin it.",
+          "minutes": {"active": 2, "wait": 60},
+          "ingredients": [
+            {"from": "browned onion"},
+            {"from": "soaked beans"},
+            {"or": [
+              {"qty": "1 cup", "item": "green lentils", "note": "dried"},
+              {"qty": "1 cup", "item": "brown lentils", "note": "dried"}
+            ]},
+            {"qty": "1/2 teaspoon", "item": "ground turmeric"},
+            {"qty": "1 teaspoon", "item": "black pepper", "note": "freshly ground"},
+            {"from": "chopped greens and herbs"},
+            {"or": [
+              {"qty": "2 quarts", "item": "chicken stock", "note": "preferably homemade"},
+              {"qty": "2 quarts", "item": "beef stock", "note": "preferably homemade"},
+              {"qty": "2 quarts", "item": "water"}
+            ]},
+            {"qty": "1 to 2 cups", "item": "water", "note": "more, only if needed"}
+          ],
+          "makes": "bean and greens soup",
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5"]
+        },
+        {
+          "id": "add-kashk",
+          "part": "Soup",
+          "title": "Stir in the kashk",
+          "instruction": "Put the kashk in a medium bowl. Add a ladle or two of the hot soup and whisk until the kashk dissolves, then add the mixture to the pot. The kashk will change the color of the soup from bright to milky green.",
+          "ingredients": [
+            {"from": "bean and greens soup"},
+            {"qty": "1 1/2 cups", "item": "liquid kashk", "note": "Persian sun-dried yogurt or whey"}
+          ],
+          "makes": "soup with kashk",
+          "source": ["5.1", "5.2", "5.3"]
+        },
+        {
+          "id": "cook-noodles",
+          "part": "Soup",
+          "title": "Simmer the noodles in the soup, about 30 minutes",
+          "instruction": "Increase the heat and bring the soup to a boil. Break the noodles in half and add them to the pot. Stir gently to mix them in and keep them from sticking together. Reduce the heat and simmer, stirring occasionally, until the noodles are soft and chewy and the beans are completely tender, about 30 minutes. Make the garnishes while the soup simmers.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"from": "soup with kashk"},
+            {"or": [
+              {"qty": "8 ounces", "item": "reshteh", "note": "Persian soup noodles"},
+              {"item": "linguine", "note": "in a pinch, amount not given"}
+            ]}
+          ],
+          "makes": "noodle soup",
+          "source": ["5.4", "5.5", "6.1", "intro.2"]
+        },
+        {
+          "id": "fry-onions",
+          "part": "Garnishes",
+          "during": "cook-noodles",
+          "title": "Fry the sliced onion",
+          "instruction": "Set a medium frying pan over medium-high heat. When the pan is hot, add the oil. When the oil shimmers, add the sliced onion and the salt. Cook, stirring regularly, until the onion is golden brown and caramelized, 16 to 18 minutes. Spread it on a plate lined with paper towels to absorb the excess oil, and let it cool.",
+          "minutes": {"active": 16},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1 large", "item": "yellow onion", "note": "thinly sliced"},
+            {"qty": "1 generous pinch", "item": "fine sea salt"}
+          ],
+          "makes": "golden onions",
+          "source": ["6.1", "6.2", "6.3", "6.4", "6.5"]
+        },
+        {
+          "id": "make-mint-oil",
+          "part": "Garnishes",
+          "during": "cook-noodles",
+          "title": "Make the mint oil",
+          "instruction": "Wipe out the frying pan and return it to medium heat. Add the oil and warm it gently over low heat, then stir in the dried mint and take the pan off the heat. Set the mint oil aside to steep for at least 5 minutes.",
+          "minutes": {"wait": 5, "atLeast": true},
+          "ingredients": [
+            {"qty": "1/3 cup", "item": "extra-virgin olive oil"},
+            {"qty": "1 tablespoon", "item": "dried mint"}
+          ],
+          "asides": [{"kind": "know", "text": "The page says to return the pan to medium heat, and then to warm the oil over low heat."}],
+          "makes": "mint oil",
+          "source": ["6.6", "6.7", "6.8"]
+        },
+        {
+          "id": "thin-kashk",
+          "part": "Garnishes",
+          "during": "cook-noodles",
+          "title": "Thin the kashk for drizzling",
+          "instruction": "Put the kashk in a small bowl and thin it with a few tablespoons of water, until it has the texture of thin yogurt. Set it aside.",
+          "ingredients": [
+            {"qty": "1/2 cup", "item": "liquid kashk", "note": "for serving"},
+            {"qty": "a few tablespoons", "item": "water"}
+          ],
+          "makes": "thinned kashk",
+          "source": ["7.1", "7.2"]
+        },
+        {
+          "id": "adjust-soup",
+          "part": "To serve",
+          "title": "Check the thickness and seasoning",
+          "instruction": "The soup should be as thick as a hearty chili. If it is any thicker, thin it with water, {=1/2 cup} at a time. Taste it, and add salt as needed. Keep in mind that both the noodles and the kashk are well salted.",
+          "ingredients": [
+            {"from": "noodle soup"},
+            {"item": "water", "note": "only if needed"},
+            {"item": "fine sea salt", "note": "as needed"}
+          ],
+          "makes": "finished soup",
+          "source": ["8.1", "8.2", "8.3"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Garnish and serve",
+          "instruction": "Ladle the soup into individual bowls. Drizzle it with the thinned kashk and the mint oil, then sprinkle the golden onions on top.",
+          "ingredients": [
+            {"from": "finished soup"},
+            {"from": "thinned kashk"},
+            {"from": "mint oil"},
+            {"from": "golden onions"}
+          ],
+          "source": ["9.1", "9.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "About the soup",
+          "text": "Ash reshteh is served during the festivities leading up to Nowruz, the Persian New Year. Two uniquely Persian ingredients, reshteh and kashk, define its flavor.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Reshteh",
+          "text": "Reshteh are soup noodles, saltier and starchier than Italian noodles, and the soup would not be the same without them. In a pinch, you could use linguine. Look for reshteh at a Middle Eastern grocery.",
+          "source": ["intro.2", "intro.6"]
+        },
+        {
+          "title": "Kashk",
+          "text": "Kashk is a form of drained yogurt or whey, saltier and more sour than Greek yogurt or sour cream. Liquid kashk is more like feta than yogurt, and gives the soup its distinct, satisfying flavor. If you cannot find it, buy powdered kashk and mix it with warm water to the consistency of sour cream. Look for it at a Middle Eastern grocery.",
+          "source": ["intro.3", "intro.4", "intro.5", "intro.6"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Allow plenty of time. One reader, a self-described slow chopper, spent more than 2 hours washing, chopping and doing the other prep for half a batch. Another calls it a $100 soup that takes all day to make.",
+          "tried": [6],
+          "said": [30]
+        },
+        {
+          "says": "One reader saved money by buying the herbs at a Middle Eastern or Indian store, where you get more for less. Theirs cost under $10, a little over a dollar a serving, and the other ingredients brought it to about $2 to $3 a serving.",
+          "tried": [10]
+        },
+        {"says": "Persian groceries sell packages of dried chopped herbs for ash reshteh, one reader says. They rehydrate after soaking in water for a few minutes, and taste great in this soup.", "said": [9]},
+        {
+          "says": "To wash parsley or cilantro, one reader holds the bunch by the stems and swishes the leaves around in a large bowl of cold water a few times, then does it once more in fresh water. They shake the bunch dry over the sink and, still holding the stems, chop from the leafy end down until the stems get thick.",
+          "tried": [26]
+        },
+        {
+          "says": "The soup does not taste right until it comes together at the end, one reader found. It can taste like wet, bland, mushy spinach for most of the cooking, but trust the process, they say, because the more subtle, interesting flavors will be there at the end.",
+          "tried": [14]
+        },
+        {
+          "says": "The same reader stuck to the measurements and was glad, because the proportions were perfect. They resisted quadrupling the garlic, so that the subtle flavor of the herbs would come through. Another followed the recipe closely, with maybe just a little more garlic, and thought it was perfect.",
+          "tried": [14, 25]
+        },
+        {
+          "says": "Kashk from a jar can be thick. One reader’s was quite thick, even a bit pasty, and gets thinned with water. Another’s was thick like peanut butter, so they use less than the recipe calls for.",
+          "tried": [1, 7]
+        },
+        {
+          "says": "Readers describe kashk as quite funky, as pungent but amazing and very unlike sour cream, and as a bit like feta and yogurt together. For one, it might be too funky for some people.",
+          "tried": [1, 15],
+          "said": [21]
+        },
+        {
+          "says": "One reader does not love the taste of kashk. They suggest tasting it before you add the full amount, and prefer to use Greek yogurt or sour cream, though it is not as authentic.",
+          "tried": [18],
+          "change": [
+            {"step": "add-kashk", "item": "liquid kashk", "remove": true},
+            {"step": "add-kashk", "add": {"or": [{"qty": "1 1/2 cups", "item": "Greek yogurt"}, {"qty": "1 1/2 cups", "item": "sour cream"}]}},
+            {"step": "add-kashk", "replace": ["Stir in the kashk", "Stir in the yogurt or sour cream"]},
+            {"step": "add-kashk", "replace": ["Put the kashk in a medium bowl.", "Put the yogurt or sour cream in a medium bowl."]},
+            {"step": "add-kashk", "replace": ["whisk until the kashk dissolves", "whisk until it dissolves"]},
+            {"step": "add-kashk", "replace": ["The kashk will change the color", "It will change the color"]},
+            {"step": "thin-kashk", "item": "liquid kashk", "remove": true},
+            {"step": "thin-kashk", "add": {"or": [{"qty": "1/2 cup", "item": "Greek yogurt"}, {"qty": "1/2 cup", "item": "sour cream"}], "note": "for serving"}},
+            {"step": "thin-kashk", "replace": ["Thin the kashk for drizzling", "Thin the yogurt or sour cream for drizzling"]},
+            {"step": "thin-kashk", "replace": ["Put the kashk in a small bowl", "Put the yogurt or sour cream in a small bowl"]},
+            {"step": "thin-kashk", "makes": "thinned yogurt or sour cream"},
+            {"step": "adjust-soup", "replace": ["Keep in mind that both the noodles and the kashk are well salted.", "Keep in mind that the noodles are well salted."]},
+            {"step": "serve", "item": "thinned kashk", "remove": true},
+            {"step": "serve", "add": {"from": "thinned yogurt or sour cream"}},
+            {"step": "serve", "replace": ["the thinned kashk", "the thinned yogurt or sour cream"]}
+          ]
+        },
+        {
+          "says": "One reader who has not tried it imagines you could replace the kashk with soft feta whipped with Greek yogurt, or with Greek yogurt alone. Another, who found kashk funky, does not know of a good substitute, and says yogurt is not really it.",
+          "said": [21, 1]
+        },
+        {"says": "Kashk is essential, one reader says, and you should not skip it. Another decided to buy it instead of using yogurt.", "tried": [28, 14]},
+        {
+          "says": "One reader suggests only 1/2 cup of kashk in the soup, with more added to taste.",
+          "said": [4],
+          "change": [
+            {"step": "add-kashk", "item": "liquid kashk", "set": {"qty": "1/2 cup", "note": "plus more, to taste"}},
+            {"step": "add-kashk", "replace": ["then add the mixture to the pot.", "then add the mixture to the pot. Taste, and add more kashk if you like."]}
+          ]
+        },
+        {
+          "says": "One reader says not to cook the kashk with the soup. Most Iranians add it when serving, they say, and just 1 tablespoon a bowl is enough.",
+          "said": [17],
+          "change": [
+            {"step": "add-kashk", "removeStep": true},
+            {"step": "cook-noodles", "item": "soup with kashk", "remove": true},
+            {"step": "cook-noodles", "add": {"from": "bean and greens soup"}},
+            {"step": "serve", "replace": ["Drizzle it with the thinned kashk and the mint oil,", "Add just {=1 tablespoon} of the thinned kashk to each bowl and drizzle with the mint oil,"]}
+          ]
+        },
+        {
+          "says": "Readers found kashk and reshteh at Persian, Armenian and Middle Eastern groceries. Two paid $11 or $12 for a jar of kashk, and for one the jar held about a cup and a half, so they used it all. The same reader’s reshteh was labeled “roasted noodles,” and the owner assured them that it was reshteh.",
+          "tried": [1, 6, 7, 13, 20]
+        },
+        {"says": "Two readers made their own kashk and thought the soup was delicious. One says it is not hard, but it turned the soup into a 2-day process.", "tried": [11, 12]},
+        {
+          "says": "One reader could find neither liquid nor powdered kashk, and had to pulverize hard nuggets of it and mix the powder with liquid. It was exceptionally painstaking, but the result was amazing.",
+          "tried": [15]
+        },
+        {
+          "says": "When they cannot find kashk, one reader tops the soup with toum, and it is their favorite thing.",
+          "tried": [16],
+          "change": [
+            {"step": "thin-kashk", "removeStep": true},
+            {"step": "serve", "item": "thinned kashk", "remove": true},
+            {"step": "serve", "add": {"item": "toum", "note": "amount not given"}},
+            {"step": "serve", "replace": ["Drizzle it with the thinned kashk and the mint oil,", "Top it with toum, drizzle it with the mint oil,"]}
+          ]
+        },
+        {
+          "says": "One reader suggests half the amount of noodles, broken into fourths.",
+          "said": [4],
+          "change": [
+            {"step": "cook-noodles", "item": "reshteh", "remove": true},
+            {"step": "cook-noodles", "add": {"or": [{"qty": "4 ounces", "item": "reshteh", "note": "Persian soup noodles"}, {"item": "linguine", "note": "in a pinch, amount not given"}]}},
+            {"step": "cook-noodles", "replace": ["Break the noodles in half", "Break the noodles into fourths"]}
+          ]
+        },
+        {"says": "One reader will use fewer noodles next time, and perhaps blend some of the spinach mixture.", "said": [8]},
+        {"says": "If you have to replace the reshteh, which are thin, flat noodles, one reader says to use linguine that is already cooked.", "said": [21]},
+        {
+          "says": "One reader, an Iranian who has cooked forever, says this soup also has red kidney beans and pinto beans, in various proportions. The red of the kidney beans adds to the soup’s colors, and it is delicious.",
+          "said": [22],
+          "change": [
+            {"step": "soak-beans", "add": {"item": "dried red kidney beans", "note": "amount not given"}},
+            {"step": "soak-beans", "add": {"item": "dried pinto beans", "note": "amount not given"}},
+            {"step": "soak-beans", "replace": ["put the chickpeas and white beans in", "put the chickpeas, white beans, kidney beans and pinto beans in"]}
+          ]
+        },
+        {"says": "One reader used black-eyed peas and black lentils, because that is what they had, and the soup was unbelievably delicious.", "tried": [13]},
+        {
+          "says": "The same reader used half the herbs and spinach by mistake, and it was fine.",
+          "tried": [13],
+          "change": [
+            {"step": "prepare-greens", "item": "fresh spinach", "set": {"qty": "1 pound"}},
+            {"step": "prepare-greens", "item": "cilantro", "set": {"qty": "1/2 pound", "also": "about 1 1/2 large bunches"}},
+            {"step": "prepare-greens", "item": "Italian parsley", "set": {"qty": "1/2 pound", "also": "about 1 1/2 large bunches"}},
+            {"step": "prepare-greens", "item": "fresh dill", "set": {"qty": "1 large bunch"}},
+            {"step": "prepare-greens", "item": "chives", "set": {"qty": "1/2 large bunch"}},
+            {"step": "prepare-greens", "item": "fresh mint leaves", "set": {"qty": "about 10 large"}}
+          ]
+        },
+        {
+          "says": "The same reader left out the cilantro, which they do not like.",
+          "tried": [13],
+          "change": [
+            {"step": "prepare-greens", "item": "cilantro", "remove": true},
+            {"step": "prepare-greens", "replace": ["Wash the spinach, cilantro and parsley,", "Wash the spinach and parsley,"]},
+            {"step": "prepare-greens", "replace": ["from the cilantro, parsley and dill,", "from the parsley and dill,"]},
+            {"step": "prepare-greens", "replace": ["chop the cilantro, parsley,", "chop the parsley,"]}
+          ]
+        },
+        {
+          "says": "One reader used half Swiss chard and half spinach, because that is what their garden had, and it was perfect.",
+          "tried": [25],
+          "change": [
+            {"step": "prepare-greens", "item": "fresh spinach", "set": {"qty": "1 pound"}},
+            {"step": "prepare-greens", "add": {"qty": "1 pound", "item": "Swiss chard"}},
+            {"step": "prepare-greens", "replace": ["Wash the spinach, cilantro", "Wash the spinach, chard, cilantro"]},
+            {"step": "prepare-greens", "replace": ["through the spinach to", "through the spinach and chard to"]}
+          ]
+        },
+        {
+          "says": "One reader has made the soup three times in a week for their Persian grandfather, who loves it. They varied the amounts of herbs and greens each time with what they had, and added things such as a leek and some green onions.",
+          "tried": [19]
+        },
+        {
+          "says": "When you add the dried mint to the oil, an essential step, the same reader says to add a few cloves of minced garlic too. They call it heavenly, and very traditional as far as their grandparents remember.",
+          "tried": [19],
+          "change": [
+            {"step": "make-mint-oil", "add": {"item": "garlic", "note": "a few cloves, minced"}},
+            {"step": "make-mint-oil", "replace": ["stir in the dried mint", "stir in the dried mint and garlic"]}
+          ]
+        },
+        {
+          "says": "Do not skip the toppings. One reader says the fried onions are a must, because they add caramelized sweetness to an earthy, herby stew. Another says the toppings are what really make the dish, and to make them all.",
+          "tried": [3, 15]
+        },
+        {
+          "says": "One reader’s mother drizzles her ash with kashk, fried onions and mint oil, and also with golden fried garlic, a few drops of saffron dissolved in warm water, and a bit of ground beef cooked with onions, tomato paste and basic seasoning. She does it in circles, and it looks like an abstract painting.",
+          "said": [5]
+        },
+        {
+          "says": "One reader’s Persian mother-in-law melted a whole stick of salted butter into the soup before serving, which made it rich and smooth. She never used kashk in hers, and used leeks instead of spring onions.",
+          "said": [29],
+          "change": [
+            {"step": "adjust-soup", "add": {"qty": "1 stick", "item": "salted butter"}},
+            {"step": "adjust-soup", "replace": ["Taste it, and add salt as needed.", "Melt the butter into the soup. Taste it, and add salt as needed."]}
+          ]
+        },
+        {
+          "says": "The same mother-in-law added 1 tablespoon of apple cider vinegar before the crunchy fried onions went on, for what the reader calls the perfect acidity.",
+          "said": [29],
+          "change": [
+            {"step": "adjust-soup", "add": {"qty": "1 tablespoon", "item": "apple cider vinegar"}},
+            {"step": "adjust-soup", "replace": ["Taste it, and add salt as needed.", "Stir in the vinegar. Taste the soup, and add salt as needed."]}
+          ]
+        },
+        {
+          "says": "One reader made a vegan version in an hour, and thought it was perfection. They used canned chickpeas, blitzed the herbs, spinach and onions together once they were sautéed, and boiled the soup instead of simmering it after the lentils went in. When the noodles were cooked, they added a can of thick coconut milk and the juice of half a lemon.",
+          "tried": [24]
+        },
+        {"says": "Another reader has made the soup many times, both the long way and with shortcuts. Both are excellent, they say, but the long way is best.", "tried": [15]},
+        {"says": "One reader found the soup very thick and herby, lovely for a spring evening, and served it with crusty bread and a charcuterie plate.", "tried": [20]},
+        {"says": "Two readers mention something sweet for afterwards: a gochujang cookie and a mango, or pomegranate chocolate chip or rose water ice cream from the Middle Eastern grocery.", "tried": [16], "said": [21]},
+        {"says": "Leftovers are the best, says a reader who has made the soup several times.", "tried": [7]}
+      ]
+    }
+  ],
+  "readersSkipped": [2, 23, 27, 31]
+}

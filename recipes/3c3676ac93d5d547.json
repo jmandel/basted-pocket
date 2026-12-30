@@ -34,7 +34,7 @@
           "id": "fry-leeks",
           "part": "Mujadara",
           "title": "Fry the leeks until crisp",
-          "instruction": "Heat the oil in a Dutch oven or large pot over medium-high heat. Add the leeks and cook, stirring occasionally, until golden brown and crispy, 5 to 10 minutes. Transfer half of them to a bowl to use as a garnish, and sprinkle those with the salt.",
+          "instruction": "Heat the oil in a Dutch oven or large pot over medium-high heat. Add the leeks and cook, stirring occasionally, until golden brown and crispy, 5 to 10 minutes. Transfer half of them to a bowl to use as a garnish, and sprinkle those with {1/4 teaspoon} of the salt.",
           "minutes": {"active": 5},
           "ingredients": [
             {"qty": "1/4 cup", "item": "extra-virgin olive oil"},
@@ -70,7 +70,7 @@
           "id": "simmer-lentils",
           "part": "Mujadara",
           "title": "Simmer the lentils and rice for 15 minutes",
-          "instruction": "Drain the lentils and stir them into the pot. Add the water, salt, bay leaf and cinnamon stick. Bring to a simmer, then cover and cook over low heat for 15 minutes.",
+          "instruction": "Drain the lentils and stir them into the pot. Add the water, the remaining {2 teaspoons} of salt, the bay leaf and the cinnamon stick. Bring to a simmer, then cover and cook over low heat for 15 minutes.",
           "minutes": {"wait": 15},
           "ingredients": [
             {"from": "soaking lentils"},
@@ -127,12 +127,12 @@
       ],
       "readers": [
         {
-          "says": "Several readers found it too wet. One made it exactly as written, found it so mushy that it was almost inedible, and wonders about the 4 1/4 cups of water. One thinks there is way too much water, and ended up with a massive pot full of slop, though it tasted good. One found it a bit watery. Another says to use less water and more leeks.",
+          "says": "Several readers found it too wet. One made it exactly as written, found it so mushy that it was almost inedible, and wonders about the 4 1/4 cups of water. One, who gives the amount as 4 1/2 cups, thinks that is way too much, and ended up with a massive pot full of slop, though it tasted good and they will probably try it again. One, who used chicken stock in place of the water, found it a bit watery. Another says to use less water and more leeks.",
           "tried": [7, 5, 6],
           "said": [3]
         },
         {
-          "says": "The rice can turn mushy before the lentils are done. It did for one reader, who says the lentils simply need more time, even after soaking. In the past it always had for another. That reader’s best batch came from simmering the lentils for 5 minutes without the rice, and then adding basmati rice.",
+          "says": "The rice can turn mushy before the lentils are done. It did for one reader, who says the lentils simply need more time, even after soaking. In the past it always had for another. That reader’s best batch came from simmering the lentils for 5 minutes without the rice, and then adding basmati rice. They call that the most important part, but the same batch had cauliflower and cherry tomatoes in place of the greens, and lemon juice.",
           "tried": [2, 21],
           "change": [
             {"step": "toast-rice", "item": "long-grain rice", "remove": true},
@@ -151,12 +151,13 @@
           ]
         },
         {
-          "says": "One reader, whose family makes this as a staple, cooks the lentils for 20 minutes before the rice goes in. They fry the onions in a separate pan, stir the rice into them as the recipe describes, then add all of that to the lentils for about the last 20 minutes. They say to watch the water level: you want it a little mushy and a little dry, with the lentils soft.",
+          "says": "One reader, whose family makes this as a staple, cooks the lentils for 20 minutes before the rice goes in. They fry the onions in a separate pan, stir the rice into them as the recipe describes, then add all of that to the lentils for about the last 20 minutes. They say that soaking the lentils should shorten the cooking, and to watch the water level: you want it a little mushy and a little dry, with the lentils soft.",
           "tried": [28]
         },
         {
           "says": "The leeks did not brown or crisp for several readers. One had far too many, and put half in a separate pan to get anything approaching crisp. Another’s two leeks were big, and ended up steaming. That reader wishes the recipe gave the amount in cups. A third realized that the leeks really take much longer, and need a pan of their own to get crispy. For another reader, the leeks turned out fine.",
-          "tried": [8, 23, 27, 12]
+          "tried": [8, 23, 27],
+          "against": [12]
         },
         {
           "says": "One reader’s leeks were more soggy than crispy. Spreading them on a baking sheet and putting them under the broiler on low helped quite a bit.",
@@ -165,15 +166,15 @@
             {
               "step": "fry-leeks",
               "replace": [
-                "Transfer half of them to a bowl to use as a garnish, and sprinkle those with the salt.",
-                "Take out half of them to use as a garnish. If they are soggy, spread them on a baking sheet and put them under the broiler on low. Transfer them to a bowl and sprinkle them with the salt."
+                "Transfer half of them to a bowl to use as a garnish, and sprinkle those with {1/4 teaspoon} of the salt.",
+                "Take out half of them to use as a garnish. If they are soggy, spread them on a baking sheet and put them under the broiler on low. Transfer them to a bowl and sprinkle them with {1/4 teaspoon} of the salt."
               ]
             },
             {"recipe": {"equipment": [{"item": "Dutch oven or large pot with a lid"}, {"item": "baking sheet", "note": "if the leeks need the broiler"}]}}
           ]
         },
         {
-          "says": "If the oil is not hot enough, one reader says, the leeks soak it all up and make a greasy mess. They say to dry the leeks well, preheat the pan before pouring in the oil, wait until it shimmers, and test it with a few slivers. Then turn the leeks frequently, and lower the heat if they brown too quickly. One huge leek in an 11-inch steel skillet took them 15 minutes.",
+          "says": "If the oil is not hot enough, one reader says, the leeks soak it all up and make a greasy mess. They say to dry the leeks well, preheat the pan before pouring in the oil, wait until it shimmers, and test it with a few slivers. Then turn the leeks frequently, shaking the pan to spread them evenly, and lower the heat if they brown too quickly. One huge leek in an 11-inch steel skillet took them 15 minutes.",
           "tried": [20],
           "change": [
             {
@@ -198,13 +199,14 @@
           "tried": [8, 11]
         },
         {
-          "says": "Readers do not agree on the salt. One says it is way too much, and to use 1 teaspoon at most and adjust at the end. Two waited until serving to add it, though one of them thinks a little could go in with the rice and lentils. Two others added more, and one of those added way more, along with other seasonings, because the dish was pretty bland.",
+          "says": "Readers do not agree on the salt. One says it is way too much, and to use 1 teaspoon at most and adjust at the end. Two waited until serving to add it. One of those, who had used chicken broth, olives and feta, thinks a little could probably go in with the rice and lentils. Two others added more, and one of those added way more, along with other seasonings, because the dish was pretty bland.",
           "tried": [12, 29, 9, 27],
           "said": [4]
         },
         {
-          "says": "Several readers found the flavor lacking. One thought it rather one-note, and might add granulated garlic and onion. One found it a little meh. One felt something was missing even with chicken stock in place of the water. Another found it pretty bland until they added way more salt, cumin, lemon juice, and some garlic and onion powder. But one calls it typically bright and spicy.",
-          "tried": [2, 1, 6, 9, 23]
+          "says": "Several readers found the flavor lacking. One thought it rather one-note, might add granulated garlic and onion, and is not sure about making it again. One found it a little meh. One felt something was missing even with chicken stock in place of the water. Another found it pretty bland until they added way more salt, cumin, lemon juice, and some garlic and onion powder. But one calls it typically bright and spicy.",
+          "tried": [2, 1, 6, 9],
+          "against": [23]
         },
         {
           "says": "Several readers finished the dish with lemon juice. One squeezed on half a lemon, one uses the juice of a whole one, depending on its size, and one drizzled it over the greens. Another had not yet tried it, but thought the dish could use a bit of acid.",
@@ -232,7 +234,7 @@
           ]
         },
         {
-          "says": "Several readers use bulgur instead of rice. One finds the texture far superior. One liked both, and thinks the bulgur was better. A third often uses it. Another used brown rice, and will try bulgur or quinoa next time.",
+          "says": "Several readers use bulgur instead of rice. One finds the texture far superior. One found both great but the bulgur better, as its texture is newer to people. A third often uses it. Another used brown rice, and will try bulgur or quinoa next time.",
           "tried": [16, 27, 15],
           "said": [14],
           "change": [
@@ -247,13 +249,13 @@
           ]
         },
         {
-          "says": "One reader used brown rice, and found the dish so very good.",
+          "says": "One reader used brown rice, and found the dish so very good. They do not say whether it needed longer to cook.",
           "tried": [14],
           "change": [{"step": "toast-rice", "item": "long-grain rice", "set": {"item": "brown rice"}}]
         },
-        {"says": "One reader warns that Consumer Reports has found high arsenic levels in many brands of brown rice, especially those from Texas. They say to be careful where you get it, and always to rinse rice several times before cooking.", "said": [18]},
+        {"says": "One reader warns that Consumer Reports has found high arsenic levels in many brands of brown rice, especially those from Texas, as a holdover from cotton farms. They say to be careful where you get it, and always to rinse rice several times before cooking.", "said": [18]},
         {"says": "One reader would have preferred less rice for the amount of lentils, and will cut it back a bit next time.", "tried": [13]},
-        {"says": "One reader used petite French green lentils without soaking them, and kept to the recipe’s cooking times. They also used ground cinnamon, as they had no sticks, and a splash of red wine vinegar. They were thrilled with the result.", "tried": [12]},
+        {"says": "One reader used petite French green lentils without soaking them, and kept to the recipe’s cooking times. They also used ground cinnamon, as they had no sticks, and a splash of red wine vinegar, and added no salt until it was plated. They were thrilled with the result.", "tried": [12]},
         {
           "says": "For the greens, one reader used chopped chard and one used twice as much kale. One would use chopped kale, because a hearty dish requires a hearty green. Another, who had no greens, used cauliflower and sautéed cherry tomatoes instead.",
           "tried": [12, 29, 21],
@@ -281,7 +283,7 @@
           ]
         },
         {
-          "says": "For more protein, one reader browned ground beef first, took it out, fried the leeks, and put the beef back in after the lentils. It worked out great.",
+          "says": "For more protein, one reader crossed this with the site’s hashweh recipe. They browned ground beef first, took it out, fried the leeks, and put the beef back in after the lentils. It worked out great.",
           "tried": [6],
           "change": [
             {
@@ -314,12 +316,12 @@
           "tried": [26]
         },
         {
-          "says": "It is even better the next day, two readers say. One of them says it is meant to be eaten at room temperature, after a few hours on the counter.",
+          "says": "One reader finds it especially good the day after, once all the flavors “swap around.” Another says it is often better the next day, and is meant to be eaten at room temperature, after a few hours on the counter.",
           "tried": [14, 15]
         },
         {"says": "Doubling the recipe worked fine for one reader, and makes a lot of food. Another had just made it for 40 guests.", "tried": [13, 25]},
         {
-          "says": "One reader’s family serves it with a salad of tomatoes and onions, dressed with olive oil, lemon juice and minced garlic. Another’s had it with a green salad with oil and lemon, and lots of homemade “Syrian” bread. In a third, everyone seasons it at the table with the onions, Greek yogurt, sriracha, or a mix.",
+          "says": "One reader’s family serves it with a salad of tomatoes and onions, dressed with olive oil, lemon juice and minced garlic. Another’s had it with a green salad in an oil and lemon dressing, and lots of homemade “Syrian” bread. In a third, everyone seasons it at the table with the onions, Greek yogurt, sriracha, or a mix.",
           "tried": [22, 15, 17]
         }
       ]

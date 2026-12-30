@@ -101,10 +101,9 @@
           "said": [25]
         },
         {
-          "says": "One reader turned the stove off while adding the eggs, then back on, and used 6 eggs without a problem.",
+          "says": "One reader turned the stove off while adding the eggs, then back on, and thought it was a great recipe.",
           "tried": [19],
           "change": [
-            {"step": "cook-eggs", "item": "eggs", "set": {"qty": "6 large"}},
             {
               "step": "cook-eggs",
               "replace": [
@@ -115,7 +114,12 @@
           ]
         },
         {
-          "says": "Two readers scaled it down for one person, cooked in an 8-inch skillet. One used a quarter of the ingredients, and the egg cooked perfectly in a little less than 2 1/2 minutes.",
+          "says": "The same reader used 6 eggs without a problem.",
+          "tried": [19],
+          "change": [{"step": "cook-eggs", "item": "eggs", "set": {"qty": "6 large"}}]
+        },
+        {
+          "says": "Two readers scaled it down for one person, cooked in an 8-inch skillet. One used a quarter of the ingredients, and the egg cooked perfectly in a little less than 2 1/2 minutes. They found it rich and decadent.",
           "tried": [6, 20]
         },
         {
@@ -127,8 +131,7 @@
           "tried": [14]
         },
         {
-          "says": "The bacon and Parmesan bring plenty of salt. One reader did not need to add any more. Another would use chicken stock with little or no sodium, and skip the added salt.",
-          "tried": [4],
+          "says": "One reader would use chicken stock with little or no sodium, and skip the added salt, because the bacon and Parmesan should have enough.",
           "said": [26],
           "change": [
             {"step": "simmer-orzo", "item": "chicken stock", "remove": true},
@@ -143,7 +146,11 @@
           ]
         },
         {
-          "says": "One reader always doubles the cheese. They joke that {2/3 cup} would be just one handful for them, not several big ones.",
+          "says": "Another reader found the dish plenty salty from the cheese and bacon, and did not need to add more.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader always doubles the cheese. They joke that {=2/3 cup} would be just one handful for them, not several big ones.",
           "tried": [3],
           "change": [{"step": "add-parmesan", "item": "Parmesan", "set": {"qty": "1 1/3 cups"}}]
         },
@@ -184,13 +191,6 @@
             {"step": "toast-orzo", "item": "bacon fat in the pot", "remove": true},
             {"step": "toast-orzo", "add": {"from": "onion and butter in the pot"}},
             {"step": "toast-orzo", "replace": ["Toast the orzo in the bacon fat", "Toast the orzo in the butter"]},
-            {"step": "simmer-orzo", "item": "chicken stock", "remove": true},
-            {"step": "simmer-orzo", "add": {"qty": "2 3/4 cups", "item": "water"}},
-            {"step": "simmer-orzo", "item": "salt", "set": {"note": null}},
-            {"step": "simmer-orzo", "replace": ["Add the stock or water, and scrape up any browned bits from the pot. If you’re using water, add the salt.", "Add the water and salt, and scrape up any browned bits from the pot."]},
-            {"step": "add-parmesan", "item": "chicken stock", "remove": true},
-            {"step": "add-parmesan", "add": {"qty": "1/4 cup", "item": "water", "note": "only if the pasta is dry"}},
-            {"step": "add-parmesan", "replace": ["the extra stock or water", "the extra water"]},
             {"step": "serve", "item": "crisp bacon", "remove": true},
             {"step": "serve", "replace": ["with the bacon and more Parmesan", "with more Parmesan"]}
           ]
@@ -226,7 +226,7 @@
           ]
         },
         {
-          "says": "One reader would add some garlic, and cook it for a minute or two before the broth goes in. They had not made it yet.",
+          "says": "One reader would add some garlic, as Ruth Reichl does in her carbonara, and cook it for a minute or two before the broth goes in. They had not made this yet. They have used her recipe for more than 10 years and never had a problem.",
           "said": [18],
           "change": [
             {"step": "toast-orzo", "add": {"item": "garlic", "note": "amount not given"}},
@@ -273,7 +273,7 @@
           "tried": [7]
         },
         {
-          "says": "In place of orzo, one reader suggests acini di pepe, ditalini or farfalline, a tiny bow-tie pasta. Ronzoni, Barilla and De Cecco make most of them, and Barilla’s website can help you find a shape.",
+          "says": "In place of orzo, one reader suggests acini di pepe, ditalini or farfalline, a tiny bow-tie pasta. Stores near them carry most of these, from Ronzoni, Barilla and De Cecco, and Barilla’s website has a pasta shape locator.",
           "said": [22]
         },
         {"says": "Barilla makes a chickpea orzo, one reader says, which should be easy to find.", "said": [28]},

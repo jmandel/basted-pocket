@@ -1,0 +1,350 @@
+{
+  "id": "f0de5058057f7623",
+  "sourceHash": "a24df12f98d2",
+  "recipes": [
+    {
+      "name": "Spicy Sesame Noodles With Chicken and Peanuts",
+      "yield": "Serves 4",
+      "totalMinutes": 30,
+      "equipment": [
+        {"item": "medium heatproof bowl", "qty": "1"},
+        {"item": "large pot", "qty": "1"},
+        {"item": "large (12-inch) skillet", "qty": "1"}
+      ],
+      "steps": [
+        {
+          "id": "mix-seasonings",
+          "title": "Mix the red-pepper seasoning",
+          "instruction": "In a medium heatproof bowl, stir together the red-pepper flakes, soy sauce and sesame oil. Set the bowl next to the stovetop.",
+          "ingredients": [
+            {"qty": "1 1/2 tablespoons", "item": "red-pepper flakes"},
+            {"qty": "1 1/2 tablespoons", "item": "low-sodium soy sauce"},
+            {"qty": "1 1/2 teaspoons", "item": "toasted sesame oil"}
+          ],
+          "makes": "red-pepper mixture",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "boil-water",
+          "title": "Bring the noodle water to a boil",
+          "instruction": "Bring a large pot of salted water to a boil.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"item": "water", "note": "for boiling the noodles"},
+            {"item": "kosher salt", "note": "for the noodle water"}
+          ],
+          "makes": "boiling salted water",
+          "source": ["2.1"]
+        },
+        {
+          "id": "make-chile-oil",
+          "during": "boil-water",
+          "title": "Make the chile-peanut oil",
+          "instruction": "While the water heats, put the oil, peanuts and orange rind in a large (12-inch) skillet over medium heat. Cook, shaking the pan occasionally, until the peanuts are golden and bubbling, 3 to 5 minutes. Immediately pour everything in the skillet over the red-pepper mixture, and set the bowl aside. As it sits, the flavors become more pronounced and fiery.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "1/2 cup", "item": "neutral oil", "note": "like grapeseed or vegetable"},
+            {"qty": "6 tablespoons", "item": "peanuts", "note": "roasted and salted, coarsely chopped"},
+            {"qty": "1/2", "item": "orange", "note": "rind only, peeled into 2- to 3-inch strips"},
+            {"from": "red-pepper mixture"}
+          ],
+          "asides": [{"kind": "careful", "text": "Be careful of splattering when you pour the sizzling hot oil into the bowl."}],
+          "makes": "chile-peanut oil",
+          "source": ["2.2", "2.3", "intro.1", "intro.2"]
+        },
+        {
+          "id": "brown-chicken",
+          "title": "Brown the chicken",
+          "instruction": "In the same skillet, heat the oil over medium-high heat. Add the chicken, or whichever meat or tofu you are using, and press it down with a wooden spoon into a thin layer. Season with salt and a generous amount of black pepper. Cook without stirring, occasionally pressing the layer down, until the bottom is browned, 5 to 7 minutes. Break it up into small pieces and cook, stirring occasionally, until cooked through, 1 to 2 minutes more.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "neutral oil", "note": "like grapeseed or vegetable"},
+            {"or": [
+              {"qty": "1 pound", "item": "ground chicken"},
+              {"item": "ground pork", "note": "amount not given"},
+              {"item": "ground beef", "note": "amount not given"},
+              {"item": "tofu", "note": "crumbled, amount not given", "unclear": true}
+            ]},
+            {"item": "kosher salt", "note": "to season"},
+            {"item": "black pepper", "note": "a generous amount"}
+          ],
+          "asides": [{"kind": "know", "text": "If you crave something green, throw in a quick-cooking green vegetable when you break up the chicken."}],
+          "makes": "browned chicken",
+          "source": ["3.1", "3.2", "3.3", "3.4", "intro.4", "intro.5"]
+        },
+        {
+          "id": "cook-noodles",
+          "during": "brown-chicken",
+          "title": "Cook the noodles",
+          "instruction": "While the chicken cooks, cook the noodles in the boiling water according to the package directions, until chewy but not soft. Drain them and toss with a bit of sesame oil.",
+          "ingredients": [
+            {"from": "boiling salted water"},
+            {"or": [
+              {"qty": "10 to 12 ounces", "item": "fresh ramen", "note": "preferred"},
+              {"qty": "10 to 12 ounces", "item": "dried ramen"},
+              {"qty": "10 to 12 ounces", "item": "udon noodles", "note": "preferably fresh"}
+            ]},
+            {"item": "toasted sesame oil", "note": "a bit more, for tossing"}
+          ],
+          "makes": "cooked noodles",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "toss-noodles",
+          "title": "Toss everything with the chile-peanut oil",
+          "instruction": "Remove the orange rind from the chile-peanut oil and discard it. Take the skillet off the heat, add enough of the oil to coat the chicken, and stir, scraping up any browned bits from the pan. Add the noodles and toss, adding more of the oil until the noodles and chicken are fully coated. You may not need all of it. Top with the chives and serve at once.",
+          "ingredients": [
+            {"from": "browned chicken"},
+            {"from": "chile-peanut oil"},
+            {"from": "cooked noodles"},
+            {"qty": "3 tablespoons", "item": "chives", "note": "finely chopped"}
+          ],
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "This is a quick, spicy weeknight dish of soft noodles, browned chicken and crunchy peanuts, in which the bright chile-peanut oil shines.", "source": ["intro.1", "intro.3"]},
+        {"title": "Storing", "text": "If you don’t use all of the chile-peanut oil, it keeps in the refrigerator for 2 weeks in an airtight container.", "source": ["5.4"]}
+      ],
+      "readers": [
+        {
+          "says": "Several readers found it bland, flat or one-dimensional. One says it was “two dimensional”, heat and everything else. One, who had added orange zest, garlic and ginger, ended up dousing it in soy sauce, and calls it a pass. Another would add ginger and more soy sauce, because it needed some umami and another aromatic. A reader who cooked it exactly as directed disagrees, and found it full of flavor.",
+          "tried": [3, 4, 6, 8, 17],
+          "against": [23]
+        },
+        {"says": "One reader says it had heat but was missing some zing, and might use ponzu next time, perhaps just pouring the oil and peanuts over it to steep, without frying the orange rind.", "tried": [11]},
+        {
+          "says": "One reader found it too spicy, and so did their kids, who like flavorful foods. They now make double the recipe with just 1 tablespoon of red-pepper flakes in total.",
+          "tried": [13],
+          "change": [{"step": "mix-seasonings", "item": "red-pepper flakes", "set": {"qty": "1/2 tablespoon"}}]
+        },
+        {
+          "says": "One reader will cut the red-pepper flakes in half next time.",
+          "said": [25],
+          "change": [{"step": "mix-seasonings", "item": "red-pepper flakes", "set": {"qty": "3/4 tablespoon"}}]
+        },
+        {"says": "One reader enjoyed it but found it pretty spicy, and felt it needed a vegetable side. Another will use a little less pepper next time.", "tried": [15], "said": [16]},
+        {
+          "says": "One reader added minced garlic and sliced ginger to the chicken, and finished the dish with chopped cilantro, scallions and cucumber. Another comment lists the same additions in the same words.",
+          "tried": [16],
+          "said": [21],
+          "change": [
+            {"step": "brown-chicken", "add": {"qty": "4 cloves", "item": "garlic", "note": "minced"}},
+            {"step": "brown-chicken", "add": {"qty": "2 inches", "item": "fresh ginger", "note": "sliced"}},
+            {"step": "brown-chicken", "replace": ["Season with salt and a generous amount of black pepper.", "Add the garlic and ginger. Season with salt and a generous amount of black pepper."]},
+            {"step": "toss-noodles", "add": {"item": "cilantro", "note": "chopped, amount not given"}},
+            {"step": "toss-noodles", "add": {"item": "scallions", "note": "chopped, amount not given"}},
+            {"step": "toss-noodles", "add": {"item": "cucumber", "note": "chopped, amount not given"}},
+            {"step": "toss-noodles", "replace": ["Top with the chives and serve at once.", "Top with the chives, cilantro, scallions and cucumber, and serve at once."]}
+          ]
+        },
+        {
+          "says": "One garlic lover cooked garlic in the oil with the orange rind and peanuts until it was crispy, then strained the oil over the red-pepper mixture. They chopped up the crispy garlic and peanuts and added it all together. It was a huge hit with both people who ate it.",
+          "tried": [12],
+          "change": [
+            {"step": "make-chile-oil", "add": {"item": "garlic", "note": "amount not given"}},
+            {"step": "make-chile-oil", "replace": ["put the oil, peanuts and orange rind in", "put the oil, peanuts, garlic and orange rind in"]},
+            {"step": "make-chile-oil", "replace": ["until the peanuts are golden and bubbling, 3 to 5 minutes. Immediately pour everything in the skillet over the red-pepper mixture, and set the bowl aside.", "until the peanuts are golden and bubbling and the garlic is crispy, 3 to 5 minutes. Immediately strain the oil over the red-pepper mixture. Chop up the crispy garlic and peanuts, stir them into the bowl with the orange rind, and set the bowl aside."]}
+          ]
+        },
+        {"says": "One reader’s husband made it with ginger, garlic, red peppers for crunch, and orange zest in place of the rind. They say the crispy chicken is key.", "tried": [9]},
+        {"says": "One reader was quite surprised how much flavor the orange peel added. They say to get the rind and not much of the white pith, which can add bitterness, and just used a knife to peel off the top layer.", "tried": [23]},
+        {"says": "One reader enjoyed the orange peel in the hot oil, though they found the dish flat overall. It added a brightness to the spiciness.", "tried": [8]},
+        {
+          "says": "One reader will grate orange zest into the red-pepper mixture next time, instead of just cooking the big pieces of rind and taking them out.",
+          "said": [16],
+          "change": [
+            {"step": "mix-seasonings", "add": {"item": "orange zest", "note": "grated, amount not given"}},
+            {"step": "mix-seasonings", "replace": ["the red-pepper flakes, soy sauce and sesame oil.", "the red-pepper flakes, soy sauce, sesame oil and orange zest."]},
+            {"step": "make-chile-oil", "item": "orange", "remove": true},
+            {"step": "make-chile-oil", "replace": ["put the oil, peanuts and orange rind in", "put the oil and peanuts in"]},
+            {"step": "toss-noodles", "replace": ["Remove the orange rind from the chile-peanut oil and discard it. Take", "Take"]}
+          ]
+        },
+        {
+          "says": "One reader advises cooking the peanuts in the oil in a small pan, then adding 3 tablespoons of soy sauce, 1 tablespoon of sesame oil and the pepper flakes. Let it cool a bit, and add the grated peel of 2 oranges. They think the orange is key.",
+          "said": [7],
+          "change": [
+            {"step": "mix-seasonings", "removeStep": true},
+            {"step": "make-chile-oil", "item": "red-pepper mixture", "remove": true},
+            {"step": "make-chile-oil", "item": "orange", "remove": true},
+            {"step": "make-chile-oil", "add": {"qty": "3 tablespoons", "item": "low-sodium soy sauce"}},
+            {"step": "make-chile-oil", "add": {"qty": "1 tablespoon", "item": "toasted sesame oil"}},
+            {"step": "make-chile-oil", "add": {"qty": "1 1/2 tablespoons", "item": "red-pepper flakes"}},
+            {"step": "make-chile-oil", "add": {"qty": "2", "item": "orange", "note": "peel only, grated"}},
+            {"step": "make-chile-oil", "replace": ["put the oil, peanuts and orange rind in a large (12-inch) skillet over medium heat.", "put the oil and peanuts in a small pan over medium heat."]},
+            {"step": "make-chile-oil", "replace": ["Immediately pour everything in the skillet over the red-pepper mixture, and set the bowl aside.", "Add the soy sauce, sesame oil and red-pepper flakes. Let the mixture cool a bit, then stir in the grated orange peel and set it aside."]},
+            {"step": "make-chile-oil", "replace": ["Be careful of splattering when you pour the sizzling hot oil into the bowl.", "Be careful of splattering when you add the soy sauce to the hot oil."]},
+            {"step": "brown-chicken", "replace": ["In the same skillet, heat the oil", "In a large (12-inch) skillet, heat the oil"]},
+            {"step": "toss-noodles", "replace": ["Remove the orange rind from the chile-peanut oil and discard it. Take", "Take"]},
+            {"recipe": {"equipment": [
+              {"item": "large pot", "qty": "1"},
+              {"item": "small pan", "qty": "1"},
+              {"item": "large (12-inch) skillet", "qty": "1"}
+            ]}}
+          ]
+        },
+        {
+          "says": "The same reader says to halve the noodles.",
+          "said": [7],
+          "change": [
+            {"step": "cook-noodles", "item": "fresh ramen", "remove": true},
+            {"step": "cook-noodles", "add": {"or": [
+              {"qty": "5 to 6 ounces", "item": "fresh ramen", "note": "preferred"},
+              {"qty": "5 to 6 ounces", "item": "dried ramen"},
+              {"qty": "5 to 6 ounces", "item": "udon noodles", "note": "preferably fresh"}
+            ]}}
+          ]
+        },
+        {
+          "says": "The same reader says to marinate the chicken in salt, pepper, ginger and garlic before cooking it.",
+          "said": [7],
+          "change": [
+            {"step": "brown-chicken", "add": {"item": "ginger", "note": "amount not given", "unclear": true}},
+            {"step": "brown-chicken", "add": {"item": "garlic", "note": "amount not given"}},
+            {"step": "brown-chicken", "replace": ["In the same skillet,", "Marinate the chicken in salt, a generous amount of black pepper, the ginger and the garlic. In the same skillet,"]},
+            {"step": "brown-chicken", "replace": ["Season with salt and a generous amount of black pepper. Cook without", "Cook without"]}
+          ]
+        },
+        {
+          "says": "The same reader says to add 8 ounces of spinach just before the noodles.",
+          "said": [7],
+          "change": [
+            {"step": "toss-noodles", "add": {"qty": "8 ounces", "item": "spinach", "unclear": true}},
+            {"step": "toss-noodles", "replace": ["Add the noodles and toss,", "Add the spinach, then the noodles, and toss,"]}
+          ]
+        },
+        {
+          "says": "One reader skipped the orange rind, and whisked a teaspoon of orange marmalade into the soy sauce, sesame oil and red-pepper flakes to make a vinaigrette.",
+          "tried": [29],
+          "change": [
+            {"step": "mix-seasonings", "add": {"qty": "1 teaspoon", "item": "orange marmalade"}},
+            {"step": "mix-seasonings", "replace": ["stir together the red-pepper flakes, soy sauce and sesame oil.", "whisk together the red-pepper flakes, soy sauce, sesame oil and marmalade to make a vinaigrette."]},
+            {"step": "make-chile-oil", "item": "orange", "remove": true},
+            {"step": "make-chile-oil", "replace": ["put the oil, peanuts and orange rind in", "put the oil and peanuts in"]},
+            {"step": "toss-noodles", "replace": ["Remove the orange rind from the chile-peanut oil and discard it. Take", "Take"]}
+          ]
+        },
+        {
+          "says": "The same reader used only 2 tablespoons of grapeseed oil to toast the peanuts. They moved the peanuts to the seasonings with a slotted spoon, instead of emptying in the whole pan, and added no more oil to cook the chicken.",
+          "tried": [29],
+          "change": [
+            {"step": "make-chile-oil", "item": "neutral oil", "set": {"qty": "2 tablespoons", "item": "grapeseed oil", "note": null}},
+            {"step": "make-chile-oil", "replace": ["Immediately pour everything in the skillet over the red-pepper mixture, and set the bowl aside.", "Immediately move the peanuts and orange rind to the red-pepper mixture with a slotted spoon, leaving the oil in the skillet, and set the bowl aside."]},
+            {"step": "make-chile-oil", "replace": ["Be careful of splattering when you pour the sizzling hot oil into the bowl.", ""]},
+            {"step": "brown-chicken", "item": "neutral oil", "remove": true},
+            {"step": "brown-chicken", "replace": ["In the same skillet, heat the oil over medium-high heat.", "Heat the same skillet, with the oil left from the peanuts, over medium-high heat."]}
+          ]
+        },
+        {
+          "says": "The same reader needed a 14-inch skillet to brown that much meat.",
+          "tried": [29],
+          "change": [
+            {"step": "make-chile-oil", "replace": ["large (12-inch) skillet", "large (14-inch) skillet"]},
+            {"recipe": {"equipment": [
+              {"item": "medium heatproof bowl", "qty": "1"},
+              {"item": "large pot", "qty": "1"},
+              {"item": "large (14-inch) skillet", "qty": "1"}
+            ]}}
+          ]
+        },
+        {
+          "says": "The same reader squeezed some orange juice into the skillet to deglaze it.",
+          "tried": [29],
+          "change": [
+            {"step": "toss-noodles", "add": {"item": "orange juice", "note": "some, to deglaze the skillet"}},
+            {"step": "toss-noodles", "replace": ["Take the skillet off the heat, add", "Squeeze the orange juice into the skillet to deglaze it. Take the skillet off the heat, add"]}
+          ]
+        },
+        {
+          "says": "The same reader served it with chopped mint and cilantro as well as the chives.",
+          "tried": [29],
+          "change": [
+            {"step": "toss-noodles", "add": {"item": "mint", "note": "chopped, amount not given"}},
+            {"step": "toss-noodles", "add": {"item": "cilantro", "note": "chopped, amount not given"}},
+            {"step": "toss-noodles", "replace": ["Top with the chives and serve at once.", "Top with the mint, chives and cilantro, and serve at once."]}
+          ]
+        },
+        {
+          "says": "One reader squeezed the juice of the leftover orange generously over the noodles before eating, because all of the oil craved some citrus acid. They also chopped the rest of the fruit and tossed it with the noodles.",
+          "tried": [19],
+          "change": [
+            {"step": "make-chile-oil", "item": "orange", "set": {"qty": "1", "note": "rind of half peeled into 2- to 3-inch strips, fruit kept for serving"}},
+            {"step": "toss-noodles", "replace": ["Top with the chives and serve at once.", "Generously squeeze juice from the peeled orange over the noodles, then chop the remaining fruit and toss it in. Top with the chives and serve at once."]}
+          ]
+        },
+        {
+          "says": "One reader says to definitely add some lime juice at the end, to brighten the dish.",
+          "said": [26],
+          "change": [
+            {"step": "toss-noodles", "add": {"item": "lime juice", "note": "some, amount not given"}},
+            {"step": "toss-noodles", "replace": ["Top with the chives and serve at once.", "Add the lime juice, top with the chives and serve at once."]}
+          ]
+        },
+        {
+          "says": "Readers used very different amounts of the oil. One, who has had this in regular rotation for over a year, tends to double it. One used only about half. Another made half of the blend, scraped the peanuts into the mix, and then added a little more oil.",
+          "tried": [2, 10, 26]
+        },
+        {
+          "says": "Commenters disagree about whether all of the chile oil is meant to go in. One says you make it and have extra. Two say the recipe nowhere tells you to leave any out, and one of those reads the storage advice as meaning that you could make the oil 2 weeks ahead.",
+          "said": [20, 24, 28]
+        },
+        {
+          "says": "One reader asks why not use good Chinese chili oil, to taste, and leave out the large amount of oil and the red-pepper flakes. They would add some grated zest to the soy sauce and sesame oil, and extra chili flakes to taste.",
+          "said": [18]
+        },
+        {
+          "says": "One reader used ground sausage, it seems in place of the chicken. When it was cooked, they added bok choy cut into small strips and cooked it for about 10 more minutes.",
+          "tried": [1],
+          "change": [
+            {"step": "brown-chicken", "item": "ground chicken", "remove": true},
+            {"step": "brown-chicken", "add": {"qty": "1 pound", "item": "sausage", "note": "ground"}},
+            {"step": "brown-chicken", "add": {"item": "bok choy", "note": "cut into small strips, amount not given"}},
+            {"step": "brown-chicken", "replace": ["Add the chicken, or whichever meat or tofu you are using, and press", "Add the sausage and press"]},
+            {"step": "brown-chicken", "replace": ["until cooked through, 1 to 2 minutes more.", "until cooked through, 1 to 2 minutes more. Add the bok choy and cook for about 10 more minutes."]},
+            {"step": "brown-chicken", "replace": ["Brown the chicken", "Brown the sausage and cook the bok choy"]},
+            {"step": "brown-chicken", "replace": ["If you crave something green, throw in a quick-cooking green vegetable when you break up the chicken.", ""]},
+            {"step": "brown-chicken", "minutes": {"active": 16}}
+          ]
+        },
+        {"says": "One reader uses a mix of ground chicken and pork, and calls it almost a perfect recipe.", "tried": [2]},
+        {"says": "One reader is not fond of the ground chicken, and might try chunks of breast or thigh.", "tried": [11]},
+        {
+          "says": "One reader added oyster mushrooms and bok choy for a complete meal. They can’t have garlic or onion, and say it is great to find a stir-fry that doesn’t rely on them for flavor.",
+          "tried": [10],
+          "change": [
+            {"step": "brown-chicken", "add": {"item": "oyster mushrooms", "note": "amount not given"}},
+            {"step": "brown-chicken", "add": {"item": "bok choy", "note": "amount not given"}},
+            {"step": "brown-chicken", "replace": ["Break it up into small pieces and cook,", "Break it up into small pieces, add the mushrooms and bok choy, and cook,"]},
+            {"step": "brown-chicken", "replace": ["If you crave something green, throw in a quick-cooking green vegetable when you break up the chicken.", ""]}
+          ]
+        },
+        {"says": "One reader threw in some mushrooms near the end of cooking the chicken, and thought afterward that red peppers would have added sweetness and crunch. Another thinks a green vegetable and mushrooms, sautéed with the chicken, would be nice.", "tried": [26], "said": [8]},
+        {"says": "One reader cooked rice noodles by accident. They will stick to ramen or udon next time, because they felt the mix needed a beefier noodle.", "tried": [26]},
+        {"says": "One reader had to use gluten-free spaghetti.", "tried": [16], "change": [
+          {"step": "cook-noodles", "item": "fresh ramen", "remove": true},
+          {"step": "cook-noodles", "add": {"qty": "10 to 12 ounces", "item": "gluten-free spaghetti"}},
+          {"step": "cook-noodles", "replace": ["cook the noodles in the boiling water", "cook the spaghetti in the boiling water"]}
+        ]},
+        {
+          "says": "For sesame noodles, one commenter covers the bottom of a small, dry cast-iron pan with white sesame seeds. They start over low heat and slowly raise it, stirring and turning the seeds with a flat-edged spatula until nicely brown with a few smoky black ones. If the heat gets too high, some may pop out of the pan. The seeds cool off the heat while everything else is prepared, and are stirred, crisp, into the noodles with the other ingredients.",
+          "said": [22],
+          "change": [
+            {"step": "start", "addStep": {
+              "id": "toast-sesame",
+              "title": "Toast the sesame seeds",
+              "instruction": "Completely cover the bottom of a small, dry cast-iron pan with the sesame seeds. Start over low heat and increase it slowly, stirring and turning the seeds with a flat-edged spatula, until they are nicely brown with a few smoky black ones. If the heat gets too high, some seeds may pop out of the pan. Take the pan off the heat and let the seeds cool while you prepare everything else.",
+              "ingredients": [{"item": "white sesame seeds", "note": "enough to cover the bottom of a small pan"}],
+              "makes": "toasted sesame seeds"
+            }},
+            {"step": "toss-noodles", "add": {"from": "toasted sesame seeds"}},
+            {"step": "toss-noodles", "replace": ["Add the noodles and toss,", "Add the noodles and sesame seeds and toss,"]}
+          ]
+        },
+        {"says": "Several readers found it quick or easy to make, including one who thought the flavor bland.", "tried": [3, 10, 26]},
+        {"says": "One reader usually serves it with a side of chunked cucumbers, extra peanuts and kimchi. It is a family favorite.", "tried": [14]}
+      ]
+    }
+  ],
+  "readersSkipped": [5, 27]
+}

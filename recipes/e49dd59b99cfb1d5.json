@@ -107,8 +107,9 @@
       ],
       "readers": [
         {
-          "says": "One reader warns not to sear the gnocchi as directed, because they will burn. Leave them uncovered and toss them constantly until they are golden brown. They call the dish simply stellar otherwise. Another agrees with this way of treating the gnocchi.",
-          "tried": [3, 15],
+          "says": "One reader warns not to sear the gnocchi as directed, because they will burn. Leave them uncovered and toss them constantly until they are golden brown. They call the dish simply stellar otherwise. Another, who thinks the recipe is great, agrees with them about how to treat the gnocchi.",
+          "tried": [15],
+          "said": [3],
           "change": [
             {
               "step": "brown-gnocchi",
@@ -117,12 +118,13 @@
                 "Leave the pan uncovered and toss the gnocchi constantly until golden brown."
               ]
             },
-            {"step": "brown-gnocchi", "minutes": null}
+            {"step": "brown-gnocchi", "minutes": null},
+            {"recipe": {"equipment": [{"item": "large (12-inch) skillet", "qty": "1", "grows": true, "note": "it goes under the broiler"}]}}
           ]
         },
         {
-          "says": "One reader found that the gnocchi need far more than 2 to 4 minutes to turn golden brown. Another took the extra time to brown them really well.",
-          "tried": [2, 8]
+          "says": "One reader found that the gnocchi need far more than 2 to 4 minutes to turn golden brown. Another took the extra time to brown them really well, as other readers advised. A third followed the suggestion to brown them, and it worked.",
+          "tried": [2, 8, 14]
         },
         {
           "says": "Browning the gnocchi on only one side left them a bit gummy in the finished dish, one reader found.",
@@ -167,10 +169,11 @@
         },
         {"says": "One reader who loves salt still found this too salty.", "tried": [7]},
         {
-          "says": "Readers used more garlic. One used 5 cloves in a half recipe, and another uses 6 to 8, depending on their size.",
-          "tried": [20, 21],
+          "says": "One reader uses extra garlic, 6 to 8 cloves, depending on their size.",
+          "tried": [21],
           "change": [{"step": "burst-tomatoes", "item": "garlic", "set": {"qty": "6 to 8 cloves"}}]
         },
+        {"says": "Another reader used 5 cloves of garlic in half a recipe.", "tried": [20]},
         {
           "says": "One reader suggests a tablespoon of minced garlic, to marinate with the tomatoes.",
           "said": [16],
@@ -329,7 +332,7 @@
               "step": "broil",
               "replace": [
                 "Broil until the cheese is molten and browned in spots and the tomatoes are blistered in spots, 2 to 4 minutes.",
-                "Bake for about 5 minutes."
+                "Bake until the cheese is molten, about 5 minutes."
               ]
             },
             {"step": "broil", "minutes": {"wait": 5}}
@@ -339,9 +342,13 @@
           "says": "One reader says to eat it the next day. The flavors developed overnight, and the leftovers were amazing. Another halved the recipe for two people, still with all 8 ounces of the mozzarella, and will not make the mistake of halving it again, because they want leftovers.",
           "tried": [2, 20]
         },
+        {
+          "says": "Two readers call this a good weeknight dinner. One makes it exactly as instructed, and it turns out great. The other found it fast and easy.",
+          "tried": [12, 24]
+        },
         {"says": "The best refrigerated gnocchi are by Rana, one reader says.", "said": [17]}
       ]
     }
   ],
-  "readersSkipped": [12, 14]
+  "readersSkipped": []
 }

@@ -15,7 +15,8 @@ Finished means it passes `check`, and an agent that did not write it has compare
 | 4 | 31 from smaller sites | 3 of 31: every amount, temperature and time right. One summary put the egg on the wrong side of the griddle, against our own steps, and two files had dropped the author’s taste and texture comparisons. Both are now rules, and the 84 finished files with text around the recipe were gone over for them. | Rows can link to another saved recipe that makes them. |
 | 5 | the first 25 from New York Times Cooking | 3 of 25: steps clean. Part of a long comment, such as its verdict or its “but”, was missing from findings in all three, so `findings --by-comment` was added and rounds 1 and 5 were gone over with it. | |
 | 6 | the next 25 from New York Times Cooking | 3 of 25: every amount, temperature and time right. One step said “stir in everything else” where only half goes in, so `check` now asks about that, and every finished file was gone over for it. | |
-| 7 | the next 25 from New York Times Cooking | | |
+| 7 | the next 25 from New York Times Cooking | 3 of 25: no serious fault. Small losses remain in reader findings, such as a verdict or an “if”. | |
+| 8 | the next 25 from New York Times Cooking | | |
 
 ## Decisions, for later review
 
@@ -30,3 +31,4 @@ Finished means it passes `check`, and an agent that did not write it has compare
 - **`buy`** says what to buy when the steps split one thing, such as a lemon that gives zest and juice.
 - **A page revised since it was saved:** the saved recipe is kept whole, and an entry called "The page has changed" says what the page now does differently.
 - **A site that refuses is left alone.** Maangchi's seafood soft tofu stew was refused twice, and Food52 and The Kitchn answered with refusals, so those rest on the saved copies.
+- **When an audit finds only shades of a reader's comment missing,** the files it looked at are fixed and the writing goes on. A wrong fact, amount, time, warning or attribution still stops it. Set after round 7, when steps had been clean for four audits and each further pass over the comments found only smaller things.

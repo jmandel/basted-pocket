@@ -6,6 +6,13 @@
     "The page gives 4 cups of flour as 512 grams in the ingredient list and 510 grams in the step. Both are kept.",
     "The page says to oil the bowl but lists no oil and names no kind."
   ],
+  "misfits": [
+    {
+      "source": "1/4 cup/50 grams granulated sugar",
+      "problem": "The dough’s sugar is split into 1 tablespoon and 3 tablespoons, and the 50 grams the page gives for all of it has nowhere to go.",
+      "did": "Gave each step its spoonfuls and left out the grams."
+    }
+  ],
   "recipes": [
     {
       "name": "Lemon Sweet Rolls With Cream Cheese Icing",
@@ -28,7 +35,7 @@
           "id": "proof-yeast",
           "part": "Dough",
           "title": "Wake up the yeast",
-          "instruction": "Combine the yeast, warm buttermilk and sugar, and let sit until foamy, about 5 minutes.",
+          "instruction": "Combine the yeast, warm buttermilk and {1 tablespoon} of the sugar, and let sit until foamy, about 5 minutes.",
           "minutes": {"wait": 5},
           "ingredients": [
             {"qty": "1 package", "also": ["2 1/4 teaspoons", "7 g"], "item": "active dry yeast"},
@@ -42,7 +49,7 @@
           "id": "mix-butter",
           "part": "Dough",
           "title": "Mix the butter, eggs and yeast mixture",
-          "instruction": "Put the butter, sugar, lemon zest, salt and cardamom in the bowl of a stand mixer fitted with the paddle attachment. Mix on low to combine. Add the eggs and the yeast mixture and stir until combined.",
+          "instruction": "Put the butter, the remaining {3 tablespoons} of sugar, the lemon zest, salt and cardamom in the bowl of a stand mixer fitted with the paddle attachment. Mix on low to combine. Add the eggs and the yeast mixture and stir until combined.",
           "ingredients": [
             {"qty": "1/2 cup", "also": "113 g", "item": "unsalted butter", "note": "softened"},
             {"qty": "3 tablespoons", "item": "granulated sugar"},
@@ -59,7 +66,7 @@
           "id": "knead-dough",
           "part": "Dough",
           "title": "Add the flour and knead",
-          "instruction": "With the mixer on low speed, slowly add {4 cups} ({510 g}) of the flour, and stir until all of it is moistened. Switch to the dough hook and mix for 5 more minutes. The dough will be soft and billowy, and it will stick to the bottom of the bowl. Add more of the flour only if the dough seems very, very soft.",
+          "instruction": "With the mixer on low speed, slowly add {4 cups} ({510 g}) of the flour, and stir until all of it is moistened. Switch to the dough hook and mix for 5 more minutes. The dough will be soft and billowy, and it will stick to the bottom of the bowl. Add more of the flour if the dough seems very, very soft.",
           "minutes": {"active": 5},
           "ingredients": [
             {"from": "butter and egg mixture"},
@@ -178,8 +185,8 @@
           "change": [{"step": "make-filling", "item": "granulated sugar", "set": {"qty": "3/4 cup", "also": null}}]
         },
         {
-          "says": "Several readers shaped the rolls, refrigerated them overnight, and baked them in the morning. One let them rise for an hour and a half first, and they turned out perfect. Another took them out of the refrigerator at 6 and turned the oven on at 7 to heat while they walked the dog.",
-          "tried": [1, 5, 28, 30],
+          "says": "Several readers shaped the rolls, refrigerated them overnight, and baked them in the morning. One let them rise for an hour and a half first, and they turned out perfect. Another took them out of the refrigerator at 6 and turned the oven on at 7 to heat while they walked the dog. One more did an overnight rise, without saying whether it was the first or the second.",
+          "tried": [1, 5, 28, 30, 24],
           "change": [
             {"step": "raise-rolls", "replace": ["Let the rolls rise for 1 hour", "Refrigerate the rolls overnight, then let them rise"]},
             {
@@ -215,22 +222,23 @@
             {"step": "knead-dough", "item": "all-purpose flour", "set": {"qty": "4 cups", "also": "510 g"}},
             {"step": "knead-dough", "replace": ["mix for 5 more minutes", "mix for 7 more minutes"]},
             {"step": "knead-dough", "replace": ["slowly add {4 cups} ({510 g}) of the flour", "slowly add the flour"]},
-            {"step": "knead-dough", "replace": ["Add more of the flour only if the dough seems very, very soft.", "The dough is very wet, but do not add extra flour."]},
+            {"step": "knead-dough", "replace": ["Add more of the flour if the dough seems very, very soft.", "The dough is very wet, but do not add extra flour."]},
             {"step": "knead-dough", "minutes": {"active": 7}}
           ]
         },
-        {"says": "Another reader who found the dough very wet says that sticky is OK, but soupy is not.", "tried": [10]},
+        {"says": "Another reader found the dough very wet too, using half pastry flour and half bread flour. They say that sticky is OK, but soupy is not.", "tried": [10]},
         {
           "says": "One reader says to pull the dough from the mixing bowl with a dough scraper, add oil, then turn the dough over so that it is coated. Another uses a bench scraper to move the cut rolls gently to the pan.",
           "tried": [16, 10]
         },
         {"says": "One reader who once happened to have olive oil on their hands found that it makes a sticky dough much easier to handle, with no need for more flour. They do not say that they have made these rolls.", "said": [21]},
         {
-          "says": "The dough was so soft that one reader could not roll it tightly, even with parchment, and had gaps between the layers. They also found it time-consuming to warm the buttermilk to 100°F without curdling it. The rolls were cakey, filling and so-so.",
-          "tried": [11]
+          "says": "The dough was so soft that one reader found it difficult to roll tightly, even with parchment, and had gaps between the layers. They also found it time-consuming to warm the buttermilk to 100°F without curdling it. The rolls were cakey, filling and so-so, and not much fun to make. Others say the opposite: one finds them pretty simple to make, one so easy and one fun, and one finds the dough super easy to work with.",
+          "tried": [11],
+          "against": [1, 2, 25, 9]
         },
         {
-          "says": "Instead of rolling out a rectangle, one reader pressed the dough into a rimmed half sheet pan, and got 12 evenly sized rolls. Next time they might line the pan with parchment to make the rolling a little easier.",
+          "says": "Instead of rolling out a rectangle, one reader pressed the dough into a rimmed half sheet pan, and got 12 evenly sized rolls. Next time they might line the pan with parchment to make the rolling a little easier, because the dough is so soft.",
           "tried": [26],
           "change": [
             {
@@ -263,8 +271,9 @@
         },
         {"says": "The recipe does not say which edge to roll from. One reader guesses the long one.", "said": [3]},
         {
-          "says": "One reader found the first batch delicious but much heavier than they prefer, with a denser, cakier dough. With only one egg, and everything else the same, the rolls were much better. Three others found the rolls or the dough light with the recipe’s eggs, though each of them had changed something else.",
-          "tried": [23, 13, 29, 30],
+          "says": "One reader found the first batch delicious but much heavier than they prefer, with a denser, cakier dough. With only one egg, and everything else the same, the rolls were much better. Another also found the rolls cakey. Three others found the rolls or the dough light with the recipe’s eggs, though each of them had changed something else.",
+          "tried": [23, 11],
+          "against": [13, 29, 30],
           "change": [
             {"step": "mix-butter", "item": "eggs", "set": {"qty": "1 large"}},
             {"step": "mix-butter", "replace": ["Mix the butter, eggs and yeast mixture", "Mix the butter, egg and yeast mixture"]},
@@ -286,7 +295,7 @@
           "tried": [2],
           "change": [
             {"step": "knead-dough", "replace": ["Switch to the dough hook and mix for 5 more minutes.", "Turn the dough out onto the counter and knead it by hand."]},
-            {"step": "knead-dough", "replace": [" and it will stick to the bottom of the bowl.", " and sticky."]},
+            {"step": "knead-dough", "replace": ["soft and billowy, and it will stick to the bottom of the bowl.", "soft and billowy."]},
             {"step": "knead-dough", "minutes": null}
           ]
         },
@@ -309,7 +318,7 @@
           ]
         },
         {
-          "says": "One reader added about 1/4 teaspoon of lemon extract to the icing.",
+          "says": "One reader added about 1/4 teaspoon of lemon extract to the icing, and otherwise followed the recipe. The rolls turned out perfectly.",
           "tried": [5],
           "change": [
             {"step": "make-icing", "add": {"qty": "about 1/4 teaspoon", "item": "lemon extract"}},
@@ -326,29 +335,29 @@
           "tried": [29]
         },
         {
-          "says": "The rolls do without the icing. One reader, who had to throw theirs out, found them sweet and rich without it, and next time will keep back 1 to 2 tablespoons of the filling to sprinkle on top instead. Another scattered leftover lemon sugar over the rolls before baking, which gave them a beautiful sparkling top, and drizzled on a glaze of lemon and confectioners’ sugar in place of the heavier icing. A third thinks the dough would be good even without the cardamom.",
-          "tried": [12, 18],
-          "said": [30]
+          "says": "The rolls do without the icing. One reader, who had to throw theirs out, found them sweet and rich without it, and next time will keep back 1 to 2 tablespoons of the filling to sprinkle on top instead. Another scattered leftover lemon sugar over the rolls before baking, which gave them a beautiful sparkling top, and drizzled on a glaze of lemon and confectioners’ sugar in place of the heavier icing.",
+          "tried": [12, 18]
         },
+        {"says": "One reader thinks the dough would be good even without the cardamom.", "said": [30]},
         {
-          "says": "Two readers divided the rolls between two 8-inch round cake pans. One put 6 rolls in each, and the other made 18.",
+          "says": "Two readers divided the rolls between two 8-inch cake pans. One put 6 rolls in each, and the other made 18.",
           "tried": [18, 13],
           "change": [
-            {"step": "shape-rolls", "replace": ["Line a 9-by-13-inch baking pan with parchment paper, and butter the pan and the paper.", "Line two 8-inch round cake pans with parchment paper, and butter the pans and the paper."]},
+            {"step": "shape-rolls", "replace": ["Line a 9-by-13-inch baking pan with parchment paper, and butter the pan and the paper.", "Line two 8-inch cake pans with parchment paper, and butter the pans and the paper."]},
             {"step": "raise-rolls", "replace": ["Place the rolls in the prepared pan,", "Divide the rolls between the prepared pans,"]},
             {
               "recipe": {
                 "equipment": [
                   {"item": "stand mixer with paddle, dough hook and whisk attachments"},
-                  {"item": "8-inch round cake pan", "qty": "2", "grows": true, "note": "lined with parchment"},
+                  {"item": "8-inch cake pan", "qty": "2", "grows": true, "note": "lined with parchment"},
                   {"item": "serrated knife or length of floss"}
                 ]
               }
             }
           ]
         },
-        {"says": "The dough can make more or fewer rolls. One reader cut it into 8 very large ones. Two others got 18, though one of those had 6 small ones because of uneven rolling.", "tried": [1, 13, 28]},
-        {"says": "Two readers froze some of the rolls. One froze half of theirs along with half of the icing, and the other baked 6 and froze the rest. Neither had yet said how they turned out.", "tried": [13, 28]},
+        {"says": "The dough can make more or fewer rolls. One reader cut it into 8 very large ones. Two others got 18, though one of those had 6 small ones because of uneven rolling, and thinks that 18 even ones are possible with a little practice.", "tried": [1, 13, 28]},
+        {"says": "Two readers froze some of the rolls. One froze half of theirs along with half of the icing, and the other baked 6 in a 9-inch round pan and froze the rest. Neither had yet said how they turned out.", "tried": [13, 28]},
         {
           "says": "One reader made a third of a batch, using 1 egg and 1 1/3 cups of flour. They patted the dough out to 12 by 8 inches, cut it into 8 pieces, and baked them in an 8-inch square glass pan at 350°F for 25 to 30 minutes. In place of the 1/3 cup of buttermilk, they say, you can put 1 tablespoon of lemon juice in the cup and fill it up with milk.",
           "tried": [22]
@@ -361,7 +370,7 @@
           ]
         },
         {
-          "says": "The reader who says this is their bakery’s recipe gives a raspberry version of the filling, with 1 1/2 cups of frozen raspberries tossed with 1/2 tablespoon of cornstarch. Another made it and found it out of this world. The frozen raspberries made the second rise take longer.",
+          "says": "The reader who says this is their bakery’s recipe gives a raspberry version of the filling, with 1 1/2 cups of frozen raspberries tossed with 1/2 tablespoon of cornstarch, and with lemon juice in the icing. Another made it and found it out of this world. The frozen raspberries made the second rise take longer, but it was so worth it.",
           "tried": [16, 9],
           "change": [
             {"step": "shape-rolls", "add": {"qty": "1 1/2 cups", "item": "frozen raspberries"}},

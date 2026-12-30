@@ -1,0 +1,307 @@
+{
+  "id": "01d64feda23728d5",
+  "sourceHash": "431707080b5b",
+  "recipes": [
+    {
+      "name": "Gochujang Burger With Spicy Slaw",
+      "yield": "Serves 4",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "grill"},
+        {"item": "rimmed baking sheet", "qty": "1", "grows": true},
+        {"item": "box grater"}
+      ],
+      "steps": [
+        {
+          "id": "make-sauce",
+          "part": "Gochujang sauce",
+          "title": "Whisk the sauce and divide it",
+          "instruction": "In a large bowl, whisk everything together. Transfer half of the sauce to a medium bowl and set it aside for the slaw. Leave the other half in the large bowl for the pork.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "gochujang"},
+            {"qty": "3 tablespoons", "item": "rice vinegar", "note": "unseasoned"},
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "1 tablespoon", "item": "toasted sesame oil"},
+            {"qty": "1 tablespoon", "item": "granulated sugar"},
+            {"qty": "4 cloves", "item": "garlic", "note": "finely grated"}
+          ],
+          "makes": "gochujang sauce",
+          "source": ["1.1"]
+        },
+        {
+          "id": "mix-pork",
+          "part": "Burgers",
+          "title": "Pull the pork through the sauce",
+          "instruction": "Add the pork, salt and pepper to the sauce in the large bowl. Using 2 forks, pull the ground pork apart as if you were shredding pulled pork. This breaks up the clumps and mixes everything together without compacting the meat into a dense mass. Keep pulling until the meat is thoroughly mixed, no clumps remain and all of the sauce has been absorbed.",
+          "ingredients": [
+            {"from": "gochujang sauce", "qty": "half"},
+            {"qty": "1 1/2 pounds", "item": "ground pork"},
+            {"qty": "1 1/2 teaspoons", "item": "kosher salt", "note": "such as Diamond Crystal"},
+            {"qty": "1/2 teaspoon", "item": "black pepper"}
+          ],
+          "makes": "burger mixture",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "shape-patties",
+          "part": "Burgers",
+          "title": "Shape the patties",
+          "instruction": "Divide the burger mixture into {4} equal portions. Lightly oil your hands. Working with one portion at a time, roll it gently between your hands into a ball. Arrange the balls on a rimmed baking sheet and flatten them into patties about 1 inch thick.",
+          "ingredients": [
+            {"from": "burger mixture"},
+            {"item": "olive oil", "note": "more, for your hands"}
+          ],
+          "makes": "patties",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "make-slaw",
+          "part": "Slaw",
+          "title": "Toss the slaw",
+          "instruction": "Add the cucumber, sprouts, carrot and scallions to the sauce you set aside in the medium bowl, and toss until completely coated. Season with salt and pepper. Let the slaw sit until you are ready to serve.",
+          "ingredients": [
+            {"from": "gochujang sauce", "qty": "half"},
+            {"qty": "1 medium", "item": "Kirby cucumber", "note": "halved lengthwise and thinly sliced"},
+            {"qty": "2 ounces", "also": "about 1 cup", "item": "soybean sprouts", "note": "rinsed and drained"},
+            {"qty": "1 large", "item": "carrot", "note": "grated on the large holes of a box grater"},
+            {"qty": "2", "item": "scallions", "note": "thinly sliced"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "makes": "gochujang slaw",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "heat-grill",
+          "part": "Burgers",
+          "title": "Heat the grill",
+          "instruction": "Prepare a grill for medium-high direct heat. Clean the grates and oil them.",
+          "ingredients": [{"item": "olive oil", "note": "more, for the grill grates"}],
+          "asides": [{"kind": "or", "text": "You can also make the burgers indoors, in a large cast-iron or heavy skillet over medium-high heat."}],
+          "source": ["5.1", "5.2", "intro.4"]
+        },
+        {
+          "id": "toast-buns",
+          "part": "Burgers",
+          "title": "Toast the buns",
+          "instruction": "Grill the buns until toasted on both sides, about 30 seconds to 1 minute per side. Transfer them to a baking sheet.",
+          "minutes": {"active": 1, "per": "side"},
+          "ingredients": [{"qty": "4", "item": "burger buns", "note": "split"}],
+          "makes": "toasted buns",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "grill-patties",
+          "part": "Burgers",
+          "title": "Grill the patties, then rest them for 5 minutes",
+          "instruction": "Brush the patties on both sides with oil. Grill until they are lightly charred on both sides and just cooked through, about 4 minutes per side. If you are using a gas grill, close the lid between flips as needed. Transfer the burgers to a plate and let them sit for 5 minutes.",
+          "ingredients": [
+            {"from": "patties"},
+            {"item": "olive oil", "note": "more, for brushing the patties"}
+          ],
+          "makes": "grilled burgers",
+          "source": ["6.3", "6.4"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Put the burgers together",
+          "instruction": "Spread mayonnaise on the top and bottom halves of each bun. Top with the burgers and the gochujang slaw, and serve.",
+          "ingredients": [
+            {"from": "toasted buns"},
+            {"item": "mayonnaise", "note": "for serving"},
+            {"from": "grilled burgers"},
+            {"from": "gochujang slaw"}
+          ],
+          "source": ["7.1", "7.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "The sauce",
+          "text": "The author thinks this may be the perfect all-purpose sauce for summer cookouts: a barbecue sauce, a marinade and a dressing. Here it does two jobs. It flavors the patties, which are inspired by pork bulgogi, and it dresses the slaw. The tangy, sweet rice vinegar cuts through the spicy richness of the gochujang, and the toasted sesame oil amps up the smokiness from the grill.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The burgers fell apart on the grill for several readers. For one, almost all of them did, and only half could be saved by moving them to a griddle. Another’s fell apart when they flipped them, and a third’s fell apart a little and were hard to turn.",
+          "tried": [3, 11, 13]
+        },
+        {
+          "says": "Two readers found the mixture very loose or super soft, and put the patties in the freezer before grilling, one for 20 minutes and one while the grill started. It was not enough: one had burgers that were still very delicate, and the other’s still fell apart when flipped.",
+          "tried": [11, 27]
+        },
+        {
+          "says": "To help the burgers hold together, one reader wonders about a hard freeze before cooking, or adding an egg. Another will try packing them more densely next time.",
+          "said": [11, 13]
+        },
+        {
+          "says": "One reader, whose meat mixture was super soft, suggests reducing the oil in the sauce that goes into the meat.",
+          "said": [27]
+        },
+        {
+          "says": "Two readers had flames shoot up from the grill, one of them the minute the burgers went on. That reader wonders if it was the pork fat plus the olive and sesame oil. The other used ground beef on low heat, and the burgers were a bit burnt on the outside but still delicious. The only reason they can think of is the amount of olive oil in the meat.",
+          "tried": [13, 25]
+        },
+        {
+          "says": "After flames charred their beef burgers, one reader recommends leaving the olive oil out of the meat, and adding half the amount to the vegetables instead.",
+          "said": [25],
+          "change": [
+            {"step": "make-sauce", "item": "olive oil", "remove": true},
+            {"step": "make-slaw", "add": {"qty": "1 1/2 tablespoons", "item": "olive oil"}},
+            {"step": "make-slaw", "replace": ["Add the cucumber, sprouts, carrot and scallions to the sauce you set aside in the medium bowl,", "Stir the olive oil into the sauce you set aside in the medium bowl. Add the cucumber, sprouts, carrot and scallions,"]}
+          ]
+        },
+        {"says": "One reader finds these really good, but every time they make them their kitchen turns into a smoky mess, and they do not know why.", "tried": [7]},
+        {
+          "says": "Several readers were impressed by mixing the meat with two forks. One had worried about overworking the pork, and says it solved that. One says it made the least dense burger they have ever made, and another that it was key to a lighter burger. Two of them will mix other ground meat this way from now on.",
+          "tried": [5, 17, 23]
+        },
+        {
+          "says": "Readers made these with ground turkey, and found them delicious or fantastic. One used it because no local grocer had ground pork. One has made them with both turkey and pork, and likes both.",
+          "tried": [2, 10, 11, 24],
+          "change": [
+            {"step": "mix-pork", "item": "ground pork", "set": {"item": "ground turkey"}},
+            {"step": "mix-pork", "replace": ["Pull the pork through the sauce", "Pull the turkey through the sauce"]},
+            {"step": "mix-pork", "replace": ["Add the pork,", "Add the turkey,"]},
+            {"step": "mix-pork", "replace": ["pull the ground pork apart", "pull the ground turkey apart"]},
+            {"step": "make-sauce", "replace": ["for the pork", "for the turkey"]}
+          ]
+        },
+        {
+          "says": "Two readers used ground chicken and loved the burgers. One says they were amazing without anything extra added.",
+          "tried": [14, 22],
+          "change": [
+            {"step": "mix-pork", "item": "ground pork", "set": {"item": "ground chicken"}},
+            {"step": "mix-pork", "replace": ["Pull the pork through the sauce", "Pull the chicken through the sauce"]},
+            {"step": "mix-pork", "replace": ["Add the pork,", "Add the chicken,"]},
+            {"step": "mix-pork", "replace": ["pull the ground pork apart", "pull the ground chicken apart"]},
+            {"step": "make-sauce", "replace": ["for the pork", "for the chicken"]}
+          ]
+        },
+        {
+          "says": "One reader used ground beef. The burgers were still really good, though they caused flames on the grill and got a bit burnt on the outside.",
+          "tried": [25],
+          "change": [
+            {"step": "mix-pork", "item": "ground pork", "set": {"item": "ground beef"}},
+            {"step": "mix-pork", "replace": ["Pull the pork through the sauce", "Pull the beef through the sauce"]},
+            {"step": "mix-pork", "replace": ["Add the pork,", "Add the beef,"]},
+            {"step": "mix-pork", "replace": ["pull the ground pork apart", "pull the ground beef apart"]},
+            {"step": "make-sauce", "replace": ["for the pork", "for the beef"]}
+          ]
+        },
+        {"says": "Two readers serve the burgers with a spicy mayonnaise, as others had suggested. One of them makes it with sriracha.", "tried": [1, 8]},
+        {
+          "says": "For burgers like this, one reader always serves a sriracha lime mayonnaise instead of the plain kind, and calls it the keystone. Use more or less sriracha depending on how spicy you like it, and use the mayonnaise as soon as it is mixed. The lime juice makes it runnier than normal.",
+          "said": [16],
+          "change": [
+            {"step": "serve", "item": "mayonnaise", "set": {"qty": "1/4 cup", "note": null}},
+            {"step": "serve", "add": {"qty": "1 to 2 tablespoons", "item": "sriracha", "note": "depending on how spicy you like it"}},
+            {"step": "serve", "add": {"qty": "1", "item": "lime", "note": "zest and juice"}},
+            {"step": "serve", "replace": ["Spread mayonnaise on", "Mix the mayonnaise, sriracha, lime zest and lime juice, and use it immediately. It will be runnier than normal mayonnaise. Spread it on"]}
+          ]
+        },
+        {
+          "says": "Two readers say to add mayonnaise to the slaw. One says it helps even everything out, and the other that it evens out the spiciness, with or without a bun.",
+          "said": [12, 21],
+          "change": [
+            {"step": "make-slaw", "add": {"item": "mayonnaise", "note": "amount not given"}},
+            {"step": "make-slaw", "replace": ["Add the cucumber, sprouts, carrot and scallions to the sauce you set aside in the medium bowl,", "Stir some mayonnaise into the sauce you set aside in the medium bowl. Add the cucumber, sprouts, carrot and scallions,"]}
+          ]
+        },
+        {"says": "One reader thought the sauce was a little heavy for the slaw. They thinned it out, and it was much better.", "tried": [23]},
+        {"says": "Do not leave the slaw in the sauce too long, one reader says, or you will lose the crunch.", "said": [5]},
+        {
+          "says": "The same reader thinks a little lime juice would have taken the slaw up a notch.",
+          "said": [5],
+          "change": [
+            {"step": "make-slaw", "add": {"item": "lime juice", "note": "a little"}},
+            {"step": "make-slaw", "replace": ["Season with salt and pepper.", "Season with the lime juice, salt and pepper."]}
+          ]
+        },
+        {
+          "says": "One reader used shredded red cabbage in place of the sprouts, and got equally rave reviews.",
+          "tried": [11],
+          "change": [
+            {"step": "make-slaw", "item": "soybean sprouts", "set": {"item": "red cabbage", "note": "shredded"}},
+            {"step": "make-slaw", "replace": ["the cucumber, sprouts, carrot", "the cucumber, cabbage, carrot"]}
+          ]
+        },
+        {
+          "says": "Other readers put cabbage in the slaw too. Two added some, red cabbage for one of them. Another used a bell pepper and red cabbage, because that is what they had. The reader who swapped it for the sprouts has also made the slaw with just chopped cabbage, and found that delicious too.",
+          "tried": [2, 5, 6, 13]
+        },
+        {
+          "says": "One reader used mung bean sprouts, because that is what they could find, and was very happy with the result.",
+          "tried": [13],
+          "change": [{"step": "make-slaw", "item": "soybean sprouts", "set": {"item": "bean sprouts"}}]
+        },
+        {"says": "One reader would like more cucumber and fewer sprouts in the slaw, and a leaf of iceberg lettuce with the burger.", "said": [27]},
+        {
+          "says": "One reader added ginger to the slaw and loved it. Pickles on top finished the burger perfectly.",
+          "tried": [9],
+          "change": [
+            {"step": "make-slaw", "add": {"item": "fresh ginger", "note": "amount not given"}},
+            {"step": "make-slaw", "replace": ["Add the cucumber, sprouts, carrot and scallions", "Add the cucumber, sprouts, carrot, scallions and ginger"]},
+            {"step": "serve", "add": {"item": "pickles", "note": "amount not given"}},
+            {"step": "serve", "replace": ["the burgers and the gochujang slaw,", "the burgers, the gochujang slaw and pickles,"]}
+          ]
+        },
+        {
+          "says": "One reader added julienned jalapeños to the slaw.",
+          "tried": [24],
+          "change": [
+            {"step": "make-slaw", "add": {"item": "jalapeño", "note": "julienned, amount not given"}},
+            {"step": "make-slaw", "replace": ["Add the cucumber, sprouts, carrot and scallions", "Add the cucumber, sprouts, carrot, scallions and jalapeños"]}
+          ]
+        },
+        {
+          "says": "Kirby cucumbers are small and are also called pickling cucumbers. One reader says that Persian cucumbers, usually sold as mini cucumbers, or long English cucumbers, also called seedless, are suitable in their place. The common garden cucumber is not, they say, because it holds so much moisture that you would get a soup rather than a slaw.",
+          "said": [18, 30]
+        },
+        {
+          "says": "In one reader’s experience, recipes like this always mean gochujang paste, not the sauce with added ingredients such as sugar and vinegar, and definitely not gochugaru powder.",
+          "said": [19]
+        },
+        {"says": "One reader found the burgers spicy. Another, who made them with turkey, says not to be afraid of the amount of gochujang.", "tried": [8, 10]},
+        {
+          "says": "One reader doubled the sauce and made 6 burgers with 2 pounds of pork, and they were a huge hit.",
+          "tried": [28],
+          "change": [
+            {"step": "make-sauce", "item": "gochujang", "set": {"qty": "6 tablespoons"}},
+            {"step": "make-sauce", "item": "rice vinegar", "set": {"qty": "6 tablespoons"}},
+            {"step": "make-sauce", "item": "olive oil", "set": {"qty": "6 tablespoons"}},
+            {"step": "make-sauce", "item": "toasted sesame oil", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-sauce", "item": "granulated sugar", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-sauce", "item": "garlic", "set": {"qty": "8 cloves"}},
+            {"step": "mix-pork", "item": "ground pork", "set": {"qty": "2 pounds"}},
+            {"step": "shape-patties", "replace": ["into {4} equal portions", "into {6} equal portions"]},
+            {"step": "toast-buns", "item": "burger buns", "set": {"qty": "6"}},
+            {"recipe": {"yield": "Makes 6 burgers"}}
+          ]
+        },
+        {
+          "says": "One reader skipped the slaw and used 1 pound of pork. They cut the sauce to 1 tablespoon each of gochujang, rice vinegar and olive oil, and 1 teaspoon each of toasted sesame oil and sugar. They do not say how much garlic they used.",
+          "tried": [17]
+        },
+        {
+          "says": "One reader put a fried egg on top, and it felt like the finishing touch.",
+          "tried": [4],
+          "change": [
+            {"step": "serve", "add": {"item": "eggs", "note": "fried, amount not given"}},
+            {"step": "serve", "replace": ["the burgers and the gochujang slaw,", "the burgers, the gochujang slaw and a fried egg,"]}
+          ]
+        },
+        {
+          "says": "One reader used brioche buns from Whole Foods.",
+          "tried": [20],
+          "change": [{"step": "toast-buns", "item": "burger buns", "set": {"item": "brioche buns"}}]
+        },
+        {"says": "One reader suggests using small plastic bags for your hands.", "said": [26]},
+        {"says": "One reader was shocked at how much better the leftover burgers were on the second day, since rewarmed grilled burgers are usually worse. The flavors had melded, and they went from pretty good to “omg.”", "tried": [27]}
+      ]
+    }
+  ],
+  "readersSkipped": [15, 29]
+}
