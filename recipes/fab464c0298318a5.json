@@ -1,0 +1,404 @@
+{
+  "id": "fab464c0298318a5",
+  "sourceHash": "9f1221040c42",
+  "corrections": [
+    "The page gives a total of 1 hour, but the two rises take about 2 hours and the baking another 30 to 35 minutes.",
+    "The page gives 4 cups of flour as 512 grams in the ingredient list and 510 grams in the step. Both are kept.",
+    "The page says to oil the bowl but lists no oil and names no kind."
+  ],
+  "recipes": [
+    {
+      "name": "Lemon Sweet Rolls With Cream Cheese Icing",
+      "yield": "12 large rolls",
+      "totalMinutes": 60,
+      "equipment": [
+        {"item": "stand mixer with paddle, dough hook and whisk attachments"},
+        {"item": "9-by-13-inch baking pan", "qty": "1", "grows": true, "note": "lined with parchment"},
+        {"item": "serrated knife or length of floss"}
+      ],
+      "before": [
+        {
+          "title": "Make ahead",
+          "text": "The dough can rise in the refrigerator instead of at room temperature. That way you can serve fresh, warm rolls for breakfast without getting up at the crack of dawn to make them.",
+          "source": ["intro.3"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "proof-yeast",
+          "part": "Dough",
+          "title": "Wake up the yeast",
+          "instruction": "Combine the yeast, warm buttermilk and sugar, and let sit until foamy, about 5 minutes.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"qty": "1 package", "also": ["2 1/4 teaspoons", "7 g"], "item": "active dry yeast"},
+            {"qty": "1 cup", "item": "buttermilk", "note": "warmed to 100°F"},
+            {"qty": "1 tablespoon", "item": "granulated sugar"}
+          ],
+          "makes": "foamy yeast mixture",
+          "source": ["1.1"]
+        },
+        {
+          "id": "mix-butter",
+          "part": "Dough",
+          "title": "Mix the butter, eggs and yeast mixture",
+          "instruction": "Put the butter, sugar, lemon zest, salt and cardamom in the bowl of a stand mixer fitted with the paddle attachment. Mix on low to combine. Add the eggs and the yeast mixture and stir until combined.",
+          "ingredients": [
+            {"qty": "1/2 cup", "also": "113 g", "item": "unsalted butter", "note": "softened"},
+            {"qty": "3 tablespoons", "item": "granulated sugar"},
+            {"qty": "1 tablespoon", "item": "lemon zest", "note": "finely grated"},
+            {"qty": "1 teaspoon", "item": "kosher salt"},
+            {"qty": "1/2 teaspoon", "item": "ground cardamom"},
+            {"qty": "3 large", "item": "eggs", "note": "lightly beaten"},
+            {"from": "foamy yeast mixture"}
+          ],
+          "makes": "butter and egg mixture",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "knead-dough",
+          "part": "Dough",
+          "title": "Add the flour and knead",
+          "instruction": "With the mixer on low speed, slowly add {4 cups} ({510 g}) of the flour, and stir until all of it is moistened. Switch to the dough hook and mix for 5 more minutes. The dough will be soft and billowy, and it will stick to the bottom of the bowl. Add more of the flour only if the dough seems very, very soft.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "butter and egg mixture"},
+            {"qty": "4 to 4 1/2 cups", "also": "512 to 576 g", "item": "all-purpose flour"}
+          ],
+          "makes": "soft dough",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "raise-dough",
+          "part": "Dough",
+          "title": "Let the dough rise for 1 hour",
+          "instruction": "Lightly oil a fresh bowl. Transfer the dough to it and turn the dough to coat it with oil. Cover the bowl with plastic wrap and let the dough rise in a warm spot until doubled in size, about 1 hour.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "soft dough"}, {"item": "oil", "note": "for the bowl"}],
+          "asides": [
+            {
+              "kind": "or",
+              "text": "Before the dough rises, refrigerate it for up to 24 hours, then carry on with the recipe as written. The rolls may need a slightly longer second rise."
+            }
+          ],
+          "makes": "risen dough",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "make-filling",
+          "part": "Filling",
+          "title": "Make the lemon sugar",
+          "instruction": "Combine the sugar, lemon zest, cardamom and salt. Use your fingers to rub the lemon zest into the sugar.",
+          "ingredients": [
+            {"qty": "1 cup", "also": "201 g", "item": "granulated sugar"},
+            {"qty": "1 tablespoon", "item": "lemon zest", "note": "finely grated"},
+            {"qty": "1/4 teaspoon", "item": "ground cardamom"},
+            {"qty": "1 pinch", "item": "kosher salt"}
+          ],
+          "makes": "sugar filling",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "shape-rolls",
+          "part": "Rolls",
+          "title": "Fill, roll and cut",
+          "instruction": "Line a 9-by-13-inch baking pan with parchment paper, and butter the pan and the paper. Gently deflate the dough by folding it over itself a few times in the bowl. Turn it out onto a floured surface and pat or roll it into a rectangle about 12 by 16 inches and 1/4 inch thick. Gently spread the soft butter over the dough and sprinkle the sugar filling evenly over the top. Roll the dough into a tight log. With a serrated knife or a length of floss, cut the log into {12} even pieces.",
+          "ingredients": [
+            {"from": "risen dough"},
+            {"item": "all-purpose flour", "note": "more, for the work surface"},
+            {"qty": "6 tablespoons", "also": "85 g", "item": "unsalted butter", "note": "very soft"},
+            {"from": "sugar filling"},
+            {"item": "unsalted butter", "note": "more, for the pan and parchment paper"}
+          ],
+          "makes": "shaped rolls",
+          "source": ["6.1", "6.2", "6.3", "6.4", "6.5"]
+        },
+        {
+          "id": "raise-rolls",
+          "part": "Rolls",
+          "title": "Let the rolls rise for 1 hour",
+          "instruction": "Place the rolls in the prepared pan, cover, and let rise again until doubled in size, about 1 hour.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "shaped rolls"}],
+          "asides": [
+            {
+              "kind": "or",
+              "text": "To bake the rolls later, refrigerate them before this second rise for up to 24 hours. Then let them rise at room temperature until doubled in size before baking."
+            }
+          ],
+          "makes": "risen rolls",
+          "source": ["7.1", "7.2", "7.3"]
+        },
+        {
+          "id": "bake-rolls",
+          "part": "Rolls",
+          "title": "Bake the rolls",
+          "instruction": "Heat the oven to 350°F. Bake the rolls until they are golden and cooked through, 30 to 35 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "risen rolls"}],
+          "makes": "baked rolls",
+          "source": ["8.1"]
+        },
+        {
+          "id": "make-icing",
+          "during": "bake-rolls",
+          "part": "Cream cheese icing",
+          "title": "Whisk the icing",
+          "instruction": "In the bowl of a stand mixer fitted with the whisk attachment, whisk the cream cheese, powdered sugar and lemon juice until smooth. The icing should be quite thick, but spreadable. Add a little more lemon juice if necessary.",
+          "ingredients": [
+            {"qty": "6 ounces", "also": "170 g", "item": "cream cheese", "note": "softened"},
+            {"qty": "1 cup", "also": "123 g", "item": "powdered sugar"},
+            {"qty": "1 to 2 tablespoons", "item": "lemon juice"},
+            {"item": "lemon juice", "note": "more, as needed"}
+          ],
+          "makes": "icing",
+          "source": ["8.2", "8.3", "8.4"]
+        },
+        {
+          "id": "ice-rolls",
+          "part": "To serve",
+          "title": "Ice the rolls and serve warm",
+          "instruction": "Let the rolls cool for about 5 minutes, then spread the icing over the top. Enjoy them warm.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"from": "baked rolls"}, {"from": "icing"}],
+          "source": ["9.1", "9.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "These sweet, lemony rolls are a fresh alternative to classic cinnamon rolls. The little bit of cardamom in the dough and filling brings out the bright citrus flavor without overtaking it.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers used only 3/4 cup of sugar in the filling, and it worked out well. One did so because they had Meyer lemons, and another because 3/4 cup looked like plenty once it was on the dough.",
+          "tried": [13, 25, 26, 30],
+          "change": [{"step": "make-filling", "item": "granulated sugar", "set": {"qty": "3/4 cup", "also": null}}]
+        },
+        {
+          "says": "Several readers shaped the rolls, refrigerated them overnight, and baked them in the morning. One let them rise for an hour and a half first, and they turned out perfect. Another took them out of the refrigerator at 6 and turned the oven on at 7 to heat while they walked the dog.",
+          "tried": [1, 5, 28, 30],
+          "change": [
+            {"step": "raise-rolls", "replace": ["Let the rolls rise for 1 hour", "Refrigerate the rolls overnight, then let them rise"]},
+            {
+              "step": "raise-rolls",
+              "replace": [
+                "cover, and let rise again until doubled in size, about 1 hour.",
+                "cover, and refrigerate overnight. The next morning, let them rise at room temperature until doubled in size, about 1 1/2 hours."
+              ]
+            },
+            {
+              "step": "raise-rolls",
+              "replace": [
+                "To bake the rolls later, refrigerate them before this second rise for up to 24 hours. Then let them rise at room temperature until doubled in size before baking.",
+                ""
+              ]
+            },
+            {"step": "raise-rolls", "minutes": {"wait": "overnight"}}
+          ]
+        },
+        {
+          "says": "One reader refrigerated the dough overnight in a covered bowl with olive oil, before rolling and filling it, and then let the rolls rise for about 5 hours. They made sure the yeast was alive before they started. Those efforts seemed to do the trick.",
+          "tried": [15]
+        },
+        {
+          "says": "When the power went out near the end of the second rise, one reader kept the rolls cool in the garage overnight and baked them in the morning. They call the rolls stellar.",
+          "tried": [12]
+        },
+        {"says": "One hour of active time is woefully low, says one reader, who will wait for another full day to make these.", "tried": [12]},
+        {
+          "says": "The dough is very wet. One reader, who says this is their bakery’s recipe, kneads it for 7 minutes in a KitchenAid, and says not to add extra flour.",
+          "tried": [16],
+          "change": [
+            {"step": "knead-dough", "item": "all-purpose flour", "set": {"qty": "4 cups", "also": "510 g"}},
+            {"step": "knead-dough", "replace": ["mix for 5 more minutes", "mix for 7 more minutes"]},
+            {"step": "knead-dough", "replace": ["slowly add {4 cups} ({510 g}) of the flour", "slowly add the flour"]},
+            {"step": "knead-dough", "replace": ["Add more of the flour only if the dough seems very, very soft.", "The dough is very wet, but do not add extra flour."]},
+            {"step": "knead-dough", "minutes": {"active": 7}}
+          ]
+        },
+        {"says": "Another reader who found the dough very wet says that sticky is OK, but soupy is not.", "tried": [10]},
+        {
+          "says": "One reader says to pull the dough from the mixing bowl with a dough scraper, add oil, then turn the dough over so that it is coated. Another uses a bench scraper to move the cut rolls gently to the pan.",
+          "tried": [16, 10]
+        },
+        {"says": "One reader who once happened to have olive oil on their hands found that it makes a sticky dough much easier to handle, with no need for more flour. They do not say that they have made these rolls.", "said": [21]},
+        {
+          "says": "The dough was so soft that one reader could not roll it tightly, even with parchment, and had gaps between the layers. They also found it time-consuming to warm the buttermilk to 100°F without curdling it. The rolls were cakey, filling and so-so.",
+          "tried": [11]
+        },
+        {
+          "says": "Instead of rolling out a rectangle, one reader pressed the dough into a rimmed half sheet pan, and got 12 evenly sized rolls. Next time they might line the pan with parchment to make the rolling a little easier.",
+          "tried": [26],
+          "change": [
+            {
+              "step": "shape-rolls",
+              "replace": [
+                "Turn it out onto a floured surface and pat or roll it into a rectangle about 12 by 16 inches and 1/4 inch thick.",
+                "Turn it out into a rimmed half sheet pan and press it into an even rectangle that fills the pan."
+              ]
+            },
+            {"step": "shape-rolls", "item": "all-purpose flour", "remove": true},
+            {
+              "recipe": {
+                "equipment": [
+                  {"item": "stand mixer with paddle, dough hook and whisk attachments"},
+                  {"item": "rimmed half sheet pan", "note": "for shaping the dough"},
+                  {"item": "9-by-13-inch baking pan", "qty": "1", "grows": true, "note": "lined with parchment"},
+                  {"item": "serrated knife or length of floss"}
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "says": "Cut the log with dental floss, several readers say. One says you will have a bad time with a knife. Another notches the log first, which was very effective for getting rolls of an even size.",
+          "tried": [28, 10],
+          "said": [7],
+          "change": [
+            {"step": "shape-rolls", "replace": ["With a serrated knife or a length of floss, cut the log into {12} even pieces.", "Notch the log to mark {12} even pieces, then cut it with a length of dental floss."]}
+          ]
+        },
+        {"says": "The recipe does not say which edge to roll from. One reader guesses the long one.", "said": [3]},
+        {
+          "says": "One reader found the first batch delicious but much heavier than they prefer, with a denser, cakier dough. With only one egg, and everything else the same, the rolls were much better. Three others found the rolls or the dough light with the recipe’s eggs, though each of them had changed something else.",
+          "tried": [23, 13, 29, 30],
+          "change": [
+            {"step": "mix-butter", "item": "eggs", "set": {"qty": "1 large"}},
+            {"step": "mix-butter", "replace": ["Mix the butter, eggs and yeast mixture", "Mix the butter, egg and yeast mixture"]},
+            {"step": "mix-butter", "replace": ["Add the eggs and", "Add the egg and"]}
+          ]
+        },
+        {
+          "says": "The rolls are done at about 190°F inside, two readers say.",
+          "tried": [24, 16],
+          "change": [{"step": "bake-rolls", "replace": ["golden and cooked through,", "golden and cooked through, about 190°F inside,"]}]
+        },
+        {
+          "says": "Start checking the rolls at 28 minutes, one reader says.",
+          "tried": [2],
+          "change": [{"step": "bake-rolls", "replace": ["30 to 35 minutes.", "30 to 35 minutes. Start checking at 28 minutes."]}]
+        },
+        {
+          "says": "One reader used the mixer only to combine the dough, then kneaded it on the counter instead of using the hook. It rose beautifully.",
+          "tried": [2],
+          "change": [
+            {"step": "knead-dough", "replace": ["Switch to the dough hook and mix for 5 more minutes.", "Turn the dough out onto the counter and knead it by hand."]},
+            {"step": "knead-dough", "replace": [" and it will stick to the bottom of the bowl.", " and sticky."]},
+            {"step": "knead-dough", "minutes": null}
+          ]
+        },
+        {
+          "says": "Several readers wanted even more lemon. One added more zest everywhere. One says to definitely add extra lemon. Another will add more zest to the dough next time, and thinks it would be good in the icing too.",
+          "tried": [13, 2],
+          "said": [25]
+        },
+        {
+          "says": "The icing can take more lemon juice. One reader used at least 2 tablespoons, and thinks it could probably handle even more. Another also added more, and it worked out well.",
+          "tried": [24, 25],
+          "change": [{"step": "make-icing", "item": "lemon juice", "set": {"qty": "2 tablespoons"}}]
+        },
+        {
+          "says": "One reader says to drizzle some extra lemon juice over the rolls before icing them, for a great extra tang.",
+          "said": [6],
+          "change": [
+            {"step": "ice-rolls", "add": {"item": "lemon juice", "note": "extra, for drizzling, amount not given"}},
+            {"step": "ice-rolls", "replace": ["then spread the icing over the top.", "then drizzle them with lemon juice and spread the icing over the top."]}
+          ]
+        },
+        {
+          "says": "One reader added about 1/4 teaspoon of lemon extract to the icing.",
+          "tried": [5],
+          "change": [
+            {"step": "make-icing", "add": {"qty": "about 1/4 teaspoon", "item": "lemon extract"}},
+            {"step": "make-icing", "replace": ["powdered sugar and lemon juice until smooth", "powdered sugar, lemon juice and lemon extract until smooth"]}
+          ]
+        },
+        {
+          "says": "One reader used 3/4 cup of powdered sugar in the icing, and it was tangy.",
+          "tried": [29],
+          "change": [{"step": "make-icing", "item": "powdered sugar", "set": {"qty": "3/4 cup", "also": null}}]
+        },
+        {
+          "says": "The same reader used SAF instant yeast, raised the cardamom to a teaspoon, and added 1 tablespoon of Meyer lemon honey and 1 teaspoon of powdered lemon juice. The filling caramelized as it baked, and the rolls were divinely light.",
+          "tried": [29]
+        },
+        {
+          "says": "The rolls do without the icing. One reader, who had to throw theirs out, found them sweet and rich without it, and next time will keep back 1 to 2 tablespoons of the filling to sprinkle on top instead. Another scattered leftover lemon sugar over the rolls before baking, which gave them a beautiful sparkling top, and drizzled on a glaze of lemon and confectioners’ sugar in place of the heavier icing. A third thinks the dough would be good even without the cardamom.",
+          "tried": [12, 18],
+          "said": [30]
+        },
+        {
+          "says": "Two readers divided the rolls between two 8-inch round cake pans. One put 6 rolls in each, and the other made 18.",
+          "tried": [18, 13],
+          "change": [
+            {"step": "shape-rolls", "replace": ["Line a 9-by-13-inch baking pan with parchment paper, and butter the pan and the paper.", "Line two 8-inch round cake pans with parchment paper, and butter the pans and the paper."]},
+            {"step": "raise-rolls", "replace": ["Place the rolls in the prepared pan,", "Divide the rolls between the prepared pans,"]},
+            {
+              "recipe": {
+                "equipment": [
+                  {"item": "stand mixer with paddle, dough hook and whisk attachments"},
+                  {"item": "8-inch round cake pan", "qty": "2", "grows": true, "note": "lined with parchment"},
+                  {"item": "serrated knife or length of floss"}
+                ]
+              }
+            }
+          ]
+        },
+        {"says": "The dough can make more or fewer rolls. One reader cut it into 8 very large ones. Two others got 18, though one of those had 6 small ones because of uneven rolling.", "tried": [1, 13, 28]},
+        {"says": "Two readers froze some of the rolls. One froze half of theirs along with half of the icing, and the other baked 6 and froze the rest. Neither had yet said how they turned out.", "tried": [13, 28]},
+        {
+          "says": "One reader made a third of a batch, using 1 egg and 1 1/3 cups of flour. They patted the dough out to 12 by 8 inches, cut it into 8 pieces, and baked them in an 8-inch square glass pan at 350°F for 25 to 30 minutes.",
+          "tried": [22]
+        },
+        {
+          "says": "A little syrup leaked to the bottom of the pan for one reader. They turned the rolls upside down onto a plate for a minute or so, so that the syrup soaked in before icing.",
+          "tried": [28],
+          "change": [
+            {"step": "ice-rolls", "replace": ["Let the rolls cool for about 5 minutes, then spread", "Let the rolls cool for about 5 minutes. If syrup has leaked to the bottom, invert the rolls onto a plate for a minute or so to let it absorb. Then spread"]}
+          ]
+        },
+        {
+          "says": "The reader who says this is their bakery’s recipe gives a raspberry version of the filling, with 1 1/2 cups of frozen raspberries tossed with 1/2 tablespoon of cornstarch. Another made it and found it out of this world. The frozen raspberries made the second rise take longer.",
+          "tried": [16, 9],
+          "change": [
+            {"step": "shape-rolls", "add": {"qty": "1 1/2 cups", "item": "frozen raspberries"}},
+            {"step": "shape-rolls", "add": {"qty": "1/2 tablespoon", "item": "cornstarch"}},
+            {
+              "step": "shape-rolls",
+              "replace": ["sprinkle the sugar filling evenly over the top.", "sprinkle the sugar filling evenly over the top. Toss the frozen raspberries with the cornstarch and scatter them over the sugar."]
+            },
+            {"step": "raise-rolls", "replace": ["until doubled in size, about 1 hour.", "until doubled in size, about 1 hour or longer, because the frozen raspberries slow the rise."]}
+          ]
+        },
+        {
+          "says": "The recipe can also be made with orange zest and nutmeg in place of the lemon zest and cardamom, one reader says.",
+          "said": [19],
+          "change": [
+            {"step": "mix-butter", "item": "lemon zest", "set": {"item": "orange zest"}},
+            {"step": "mix-butter", "item": "ground cardamom", "set": {"item": "ground nutmeg"}},
+            {"step": "mix-butter", "replace": ["lemon zest, salt and cardamom", "orange zest, salt and nutmeg"]},
+            {"step": "make-filling", "item": "lemon zest", "set": {"item": "orange zest"}},
+            {"step": "make-filling", "item": "ground cardamom", "set": {"item": "ground nutmeg"}},
+            {"step": "make-filling", "replace": ["Make the lemon sugar", "Make the orange sugar"]},
+            {"step": "make-filling", "replace": ["lemon zest, cardamom and salt", "orange zest, nutmeg and salt"]},
+            {"step": "make-filling", "replace": ["rub the lemon zest", "rub the orange zest"]}
+          ]
+        },
+        {"says": "One reader ground black cardamom for these in a coffee grinder.", "tried": [15]},
+        {
+          "says": "One reader made these with half pastry flour and half bread flour from a mill in Los Angeles, and calls them perfection.",
+          "tried": [10]
+        },
+        {
+          "says": "Bob’s Red Mill one-to-one gluten-free flour did not hold up for one reader. The taste was on point, but the rolls were a bit of a mess.",
+          "tried": [4]
+        },
+        {"says": "Buttermilk in place of milk is what makes the difference, says one reader, who calls this the best roll dough they have ever made. Another finds the dough super easy to work with, and may never use another for sweet rolls.", "tried": [8, 9]}
+      ]
+    }
+  ],
+  "readersSkipped": [14, 17, 20, 27]
+}

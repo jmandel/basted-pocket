@@ -1,0 +1,236 @@
+{
+  "id": "64c352f3b87c8327",
+  "sourceHash": "167a12f86112",
+  "recipes": [
+    {
+      "name": "Smoky Confit Tomato and Lemon Pasta",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 60,
+      "equipment": [
+        {"item": "large roasting pan, about 11 by 15 inches", "qty": "1", "grows": true},
+        {"item": "tongs", "note": "for squeezing out the garlic"}
+      ],
+      "steps": [
+        {
+          "id": "fill-pan",
+          "part": "Tomato confit",
+          "title": "Heat the oven and fill the roasting pan",
+          "instruction": "Heat the oven to 425°F. Put the tomatoes, oil, tomato paste, strips of lemon zest, cinnamon sticks, chiles, garlic and oregano in a large roasting pan, about 11 by 15 inches. Season with the salt and pepper. Spread everything into an even layer, with the head of garlic cut side down. Nestle the chiles under the tomatoes, tearing them in half if you need to so that they are immersed.",
+          "ingredients": [
+            {"qty": "2 1/2 pounds", "item": "heirloom tomatoes", "note": "mixed, cut into 1 1/2-inch pieces, or left whole if bite-size"},
+            {"qty": "1 1/4 cups", "item": "olive oil"},
+            {"qty": "2 tablespoons", "item": "tomato paste"},
+            {"qty": "2", "item": "lemons", "note": "zest only, peeled into strips, avoiding the white pith; save the juice for another use"},
+            {"qty": "2", "item": "cinnamon sticks"},
+            {"or": [
+              {"qty": "2 small", "item": "dried ancho chiles"},
+              [{"qty": "1", "item": "red chile", "note": "long"}, {"qty": "1 teaspoon", "item": "smoked paprika"}]
+            ]},
+            {"qty": "1 head", "item": "garlic", "note": "top 1/2 inch cut off"},
+            {"qty": "10 sprigs", "item": "fresh oregano"},
+            {"qty": "1 1/2 teaspoons", "item": "fine sea salt"},
+            {"qty": "1/4 teaspoon", "item": "black pepper", "note": "freshly ground"}
+          ],
+          "makes": "filled roasting pan",
+          "source": ["1.1", "2.1", "2.2", "2.3", "intro.4"]
+        },
+        {
+          "id": "roast-tomatoes",
+          "part": "Tomato confit",
+          "title": "Roast the tomatoes for 35 minutes",
+          "instruction": "Roast for 35 minutes, until the tomatoes are tender and lightly charred.",
+          "minutes": {"wait": 35},
+          "ingredients": [{"from": "filled roasting pan"}],
+          "makes": "roasted tomatoes",
+          "source": ["2.3"]
+        },
+        {
+          "id": "cook-pasta",
+          "part": "Pasta",
+          "during": "roast-tomatoes",
+          "title": "Cook the rigatoni",
+          "instruction": "Bring a large pot of well-salted water to a boil. Add the pasta a few minutes before the tomatoes have finished cooking, and cook it according to the package instructions. Reserve {1/3 cup} of the pasta water, then strain the pasta.",
+          "ingredients": [
+            {"item": "salt", "note": "for the pasta water"},
+            {"qty": "1 pound", "item": "rigatoni", "note": "or another similar shape"}
+          ],
+          "makes": ["cooked pasta", "pasta water"],
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "finish-sauce",
+          "part": "Tomato confit",
+          "title": "Squeeze out the garlic and chop the chiles",
+          "instruction": "With tongs, squeeze the garlic cloves into the roasting pan, and discard the papery skins. Take out the chiles and discard the stems. Chop the chiles finely and return them to the pan.",
+          "ingredients": [{"from": "roasted tomatoes"}],
+          "makes": "tomato confit",
+          "source": ["2.4", "2.5"]
+        },
+        {
+          "id": "toss-pasta",
+          "part": "To serve",
+          "title": "Toss the pasta with the confit and serve",
+          "instruction": "Add the pasta to the roasting pan and stir gently until it has absorbed any cooking liquid from the pan. Add some of the pasta water, a few tablespoons at a time, until the sauce clings nicely to the pasta. Discard the cinnamon sticks. Serve straight from the pan, with the extra oregano sprinkled on top.",
+          "ingredients": [
+            {"from": "tomato confit"},
+            {"from": "cooked pasta"},
+            {"from": "pasta water"},
+            {"qty": "1 sprig", "item": "fresh oregano", "note": "extra, to serve"}
+          ],
+          "source": ["3.4", "3.5", "4.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Everything for the sauce goes into the pan, and simmers gently in a pool of olive oil in the oven, or “confits”, while you prepare the pasta. The ancho chile slowly gives off a subtle smoky spice as it softens in the oil, and the strips of lemon peel sweeten as they cook. Heirloom tomatoes add wonderful fragrance and variety. Some break down into the sauce while others stay firm, for a contrast of textures.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        },
+        {
+          "title": "Swaps",
+          "text": "The recipe is very versatile. You can use a long red chile and {1 teaspoon} of smoked paprika in place of the ancho chile, for example, or other types of tomatoes if they are easier to find.",
+          "source": ["intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers found it too oily. One calls the dish as written an oily mess that does not come together into a cohesive sauce, another followed the recipe exactly and found it oily, and a third found it very flavorful but very oily. A fourth says it does not need all that oil. Another found the oil seemed like a lot, but fine once the pasta was mixed in.",
+          "tried": [14, 26, 17, 9],
+          "against": [23]
+        },
+        {
+          "says": "One reader used half the oil, along with twice the garlic and smoked paprika for the chile. It was very tasty, and they would make it again. Another, who found the full amount very oily, would use perhaps half.",
+          "tried": [2],
+          "said": [17],
+          "change": [{"step": "fill-pan", "item": "olive oil", "set": {"qty": "1/2 cup plus 2 tablespoons"}}]
+        },
+        {
+          "says": "One reader cut the oil to about 1/2 cup, and the dish came out amazing. They had made several other changes.",
+          "tried": [15],
+          "change": [{"step": "fill-pan", "item": "olive oil", "set": {"qty": "about 1/2 cup"}}]
+        },
+        {
+          "says": "One reader made half the recipe with 1 1/2 pounds of heirloom tomatoes, about two cloves of garlic and 1/2 cup of oil, and served it with chicken Italian sausage. They call it excellent and unusual. Good tomatoes are key, they say, and they could have used even more.",
+          "tried": [[4, 6]]
+        },
+        {
+          "says": "One reader, who ended up with tomatoes swimming in oil, found the oil very easy to separate, even as the tomatoes turned mushy and sauce-like. With pasta, they would add the confit to the pasta and not the other way around, to control the amount of oil. They had put it on a risotto, and the flavor was unique and delicious.",
+          "tried": [3],
+          "change": [
+            {
+              "step": "toss-pasta",
+              "replace": [
+                "Add the pasta to the roasting pan and stir gently until it has absorbed any cooking liquid from the pan.",
+                "Return the pasta to its pot. Add the confit to it, leaving behind as much of the oil as you like, and stir gently."
+              ]
+            },
+            {"step": "toss-pasta", "replace": ["Serve straight from the pan", "Serve"]}
+          ]
+        },
+        {
+          "says": "Only the strips of lemon zest go in the pan, several readers say, after others asked whether the lemon itself should too. Two of them quote the article that came with the recipe, where the author writes that he uses only the zest “because tomatoes normally have enough acidity in them to give my pasta a nice sharpness. But extra juice would definitely not hurt, particularly if your tomatoes are extra sweet.” Another says that the article is about cooking with lemons in general, not about using the juice in this recipe.",
+          "said": [18, 19, 28, 30]
+        },
+        {
+          "says": "One reader peeled the zest, then also put half of the lemon, cut side down, in the center of the pan. They made many other changes, and it was delicious.",
+          "tried": [1],
+          "change": [
+            {"step": "fill-pan", "item": "lemons", "set": {"note": "zest peeled into strips, avoiding the white pith; half of one lemon also goes in the pan"}},
+            {"step": "fill-pan", "replace": ["with the head of garlic cut side down.", "with the head of garlic cut side down. Put half of one of the peeled lemons, cut side down, in the center."]}
+          ]
+        },
+        {
+          "says": "Two readers did not like the lemon peel. One found leathery nubs that had to be picked out while eating, and the other did not enjoy chewing on the peels.",
+          "tried": [14, 26]
+        },
+        {
+          "says": "One reader zests lemons and limes with a citrus zester tool.",
+          "tried": [27]
+        },
+        {"says": "For one reader the main flavor was the lemon, and very nice. For another the dish was not lemony.", "tried": [23], "against": [26]},
+        {
+          "says": "One reader was put off by giant cloves of garlic. Another thinks they probably did not roast it long enough, because garlic cooked like this turns into a soft, sweet, sticky mush.",
+          "tried": [26],
+          "said": [27]
+        },
+        {
+          "says": "One reader could not find whole dried anchos and used 1 teaspoon of ground ancho chile, which came out great. They could have used more, for a smokier flavor.",
+          "tried": [3],
+          "change": [
+            {"step": "fill-pan", "item": "dried ancho chiles", "remove": true},
+            {"step": "fill-pan", "add": {"qty": "1 teaspoon", "item": "ground ancho chile", "note": "more for a smokier flavor"}},
+            {"step": "fill-pan", "replace": ["cinnamon sticks, chiles, garlic", "cinnamon sticks, ground chile, garlic"]},
+            {"step": "fill-pan", "replace": [" Nestle the chiles under the tomatoes, tearing them in half if you need to so that they are immersed.", ""]},
+            {"step": "finish-sauce", "replace": [" Take out the chiles and discard the stems. Chop the chiles finely and return them to the pan.", ""]},
+            {"step": "finish-sauce", "replace": ["Squeeze out the garlic and chop the chiles", "Squeeze out the garlic"]}
+          ]
+        },
+        {
+          "says": "Other readers used different chiles, and liked the dish. One left out the chile and added some smoked paprika, one used chili powder and doubled the tomato paste, and one put in 2 dried chipotles by accident.",
+          "tried": [2, 1, 15]
+        },
+        {
+          "says": "In place of the ancho, one reader suggests any kind of smoked chile or smoked chile powder, such as chipotle or mulato, or a spoonful of canned chipotles, for the smokiness and subtle heat. Another says that to replicate its fruity, chocolaty, mildly spicy flavor when no other dried chile is available, you could try a roasted and peeled sweet red pepper with a bit of smoked paprika and a dash of cayenne.",
+          "said": [25, 22]
+        },
+        {
+          "says": "One reader does not think you should soak the dried chiles first, because they could break open. Another points out that they rehydrate as they roast under the tomatoes.",
+          "said": [25, 29]
+        },
+        {
+          "says": "The dish was kind of spicy for one reader, who would use a bit less chile next time and might break up the cinnamon sticks a bit. Another loved the kick of the chile and cinnamon.",
+          "tried": [23, 9]
+        },
+        {
+          "says": "One reader made it first with fresh thyme, and it was extraordinary. With the oregano it did not have the same spark, so they will go back to thyme.",
+          "tried": [8],
+          "change": [
+            {"step": "fill-pan", "item": "fresh oregano", "set": {"item": "fresh thyme"}},
+            {"step": "fill-pan", "replace": ["garlic and oregano", "garlic and thyme"]},
+            {"step": "toss-pasta", "item": "fresh oregano", "set": {"item": "fresh thyme"}},
+            {"step": "toss-pasta", "replace": ["the extra oregano", "the extra thyme"]}
+          ]
+        },
+        {
+          "says": "One reader used less oregano than the recipe says, still found it superfluous, and will skip it next time. The zest, garlic and cinnamon added a super nice kick.",
+          "tried": [10],
+          "change": [
+            {"step": "fill-pan", "item": "fresh oregano", "remove": true},
+            {"step": "fill-pan", "replace": ["chiles, garlic and oregano", "chiles and garlic"]},
+            {"step": "toss-pasta", "item": "fresh oregano", "remove": true},
+            {"step": "toss-pasta", "replace": ["Serve straight from the pan, with the extra oregano sprinkled on top.", "Serve straight from the pan."]}
+          ]
+        },
+        {"says": "One reader forgot the oregano until the end, and another used dried oregano and ground cinnamon.", "tried": [5, 1]},
+        {
+          "says": "One reader used small, sweet grape tomatoes, cut in half, and a little less oil. Everybody loved it, including children of 5 and 7.",
+          "tried": [10],
+          "change": [{"step": "fill-pan", "item": "heirloom tomatoes", "set": {"item": "grape tomatoes", "note": "small and sweet, cut in half"}}]
+        },
+        {
+          "says": "In place of the olive oil, one reader sprinkled a good 10 ounces of chopped raw bacon over the tomatoes. They call the recipe very forgiving, and the result delicious.",
+          "tried": [1],
+          "change": [
+            {"step": "fill-pan", "item": "olive oil", "remove": true},
+            {"step": "fill-pan", "add": {"qty": "10 ounces", "item": "bacon", "note": "raw, chopped"}},
+            {"step": "fill-pan", "replace": ["Put the tomatoes, oil, tomato paste", "Put the tomatoes, tomato paste"]},
+            {"step": "fill-pan", "replace": ["so that they are immersed.", "so that they are immersed. Sprinkle the bacon over the tomatoes."]}
+          ]
+        },
+        {"says": "One reader did not save enough pasta water, and loosened the sauce with half-and-half.", "tried": [1]},
+        {"says": "One reader used Bionaturae gluten-free pasta. It absorbed the sauce nicely, and needed no pasta water.", "tried": [23]},
+        {
+          "says": "One reader served it with gnocchi and chickpeas. They used 1 whole preserved lemon in place of the fresh ones, and blended the sauce with half of the preserved lemon and one of the chipotles.",
+          "tried": [15]
+        },
+        {"says": "If you purée the sauce, take out most of the lemon zest first, one reader says.", "said": [13]},
+        {"says": "So as not to turn on the oven on a hot day, one reader sautéed everything on the stove, then mixed in the pasta until all the liquid was absorbed. It was excellent, and so flavorful.", "tried": [21]},
+        {
+          "says": "Make it a few hours ahead and reheat it, one reader says. The tomatoes get jammier and everything melds perfectly. They suggest serving it with claret.",
+          "said": [24]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [7, 11, 12, 16, 20]
+}

@@ -157,7 +157,7 @@
               "step": "warm-oil",
               "replace": [
                 "In an ovenproof skillet large enough",
-                "Toast the spices in a dry skillet, then grind them gently in a mortar and pestle. In an ovenproof skillet large enough"
+                "Toast the fennel, coriander and cumin seeds in a dry skillet, then grind them gently in a mortar and pestle. In an ovenproof skillet large enough"
               ]
             },
             {"step": "warm-oil", "replace": ["fennel seeds, coriander seeds, salt and pepper", "ground fennel, coriander and cumin, salt and pepper"]},
@@ -207,7 +207,7 @@
           ]
         },
         {
-          "says": "One reader had no fennel seeds, and the dish was still tasty.",
+          "says": "One reader had no fennel seeds, and the dish was still tasty. They had also added jalapeño.",
           "tried": [14],
           "change": [
             {"step": "warm-oil", "item": "fennel seeds", "remove": true},
@@ -215,12 +215,8 @@
           ]
         },
         {
-          "says": "One reader added jalapeño peppers, and found the dish very good.",
-          "tried": [14],
-          "change": [
-            {"step": "warm-oil", "add": {"item": "jalapeño", "note": "amount not given"}},
-            {"step": "warm-oil", "replace": ["salt and pepper.", "jalapeño, salt and pepper."]}
-          ]
+          "says": "One reader added jalapeño peppers, without saying where in the recipe, and found the dish very good.",
+          "tried": [14]
         },
         {"says": "One reader used slightly more red-pepper flakes and smoked paprika, for more heat.", "tried": [26]},
         {"says": "Two readers thought the heat or the spice balance was right as it is.", "tried": [8, 24]},
@@ -256,7 +252,7 @@
           "says": "One reader, who has made this “a thousand times,” uses labneh in place of the feta and adds preserved lemons.",
           "tried": [13],
           "change": [
-            {"step": "serve", "item": "feta", "set": {"item": "labneh", "note": null}},
+            {"step": "serve", "item": "feta", "set": {"item": "labneh", "also": null, "note": null}},
             {"step": "serve", "add": {"item": "preserved lemons", "note": "amount not given"}},
             {"step": "serve", "replace": ["the feta and parsley", "the labneh, preserved lemons and parsley"]}
           ]
@@ -285,7 +281,7 @@
             {"step": "serve", "replace": ["the feta and parsley", "the feta, parsley and pickled red onions"]}
           ]},
         {
-          "says": "In winter, with cucumbers out of season, one reader looked for something else crunchy and settled on a mix of endive, escarole and radicchio.",
+          "says": "In winter, with cucumbers out of season, one reader looked for something else crunchy and settled on a mix of endive, escarole and radicchio. The dish turned out wonderful.",
           "tried": [3],
           "change": [
             {"step": "cut-cucumber", "item": "English cucumber", "remove": true},

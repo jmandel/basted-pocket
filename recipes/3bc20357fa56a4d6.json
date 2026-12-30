@@ -1,0 +1,416 @@
+{
+  "id": "3bc20357fa56a4d6",
+  "sourceHash": "cb57867f7eca",
+  "misfits": [
+    {
+      "source": "1 1/2 pounds chicken thighs and drumsticks",
+      "problem": "One weight covers two cuts that the catalog keeps apart, in any mix.",
+      "did": "Used \"chicken legs\", which both are part of, and named the two cuts in the note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Sheet-Pan Chicken With Potatoes, Arugula and Garlic Yogurt",
+      "yield": "Serves 4",
+      "totalMinutes": 60,
+      "equipment": [{"item": "large rimmed baking sheet", "qty": "1", "grows": true}],
+      "buy": [{"qty": "1/2", "item": "lemon", "note": "zested", "gives": ["lemon zest"]}],
+      "before": [
+        {"title": "Doubling", "text": "Feel free to double the recipe for a crowd, but make sure to use two sheet pans, so that everything is spread out in one layer. That is critical for browning.", "source": ["intro.4"]}
+      ],
+      "steps": [
+        {
+          "id": "marinate-chicken",
+          "part": "Chicken and vegetables",
+          "title": "Marinate the chicken and potatoes for 30 minutes",
+          "instruction": "Combine the chicken and potatoes in a large bowl and season with the salt and pepper. In a small bowl, whisk together the harissa or hot sauce, the cumin and the oil. Pour it over the chicken and potatoes and toss to combine. Let stand at room temperature for 30 minutes, or in the refrigerator for up to 8 hours.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "1 1/2 pounds", "item": "chicken legs", "note": "thighs and drumsticks"},
+            {"qty": "1 1/4 pounds", "item": "Yukon gold potatoes", "note": "small, halved and cut into 1/2-inch slices"},
+            {"qty": "2 1/2 teaspoons", "item": "kosher salt"},
+            {"qty": "1/2 teaspoon", "item": "black pepper"},
+            {"or": [
+              {"qty": "2 tablespoons", "item": "harissa"},
+              {"qty": "2 tablespoons", "item": "hot sauce", "note": "a thick one, such as sriracha"}
+            ]},
+            {"qty": "1/2 teaspoon", "item": "ground cumin"},
+            {"qty": "3 tablespoons", "item": "extra-virgin olive oil"}
+          ],
+          "makes": "marinated chicken and potatoes",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5"]
+        },
+        {
+          "id": "dress-leeks",
+          "during": "marinate-chicken",
+          "part": "Chicken and vegetables",
+          "title": "Dress the leeks",
+          "instruction": "In a medium bowl, combine the leeks, lemon zest, salt and oil.",
+          "ingredients": [
+            {"qty": "2", "item": "leeks", "note": "white and light green parts only, halved lengthwise and thinly sliced"},
+            {"qty": "1/2 teaspoon", "item": "lemon zest"},
+            {"qty": "1 pinch", "item": "kosher salt"},
+            {"qty": "1 1/2 tablespoons", "item": "extra-virgin olive oil"}
+          ],
+          "makes": "dressed leeks",
+          "source": ["2.1"]
+        },
+        {
+          "id": "roast-chicken",
+          "part": "Chicken and vegetables",
+          "title": "Roast the chicken and potatoes for 15 minutes",
+          "instruction": "Heat the oven to 425°F. Arrange the chicken and potatoes on a large rimmed baking sheet in a single layer. Roast for 15 minutes, then toss the potatoes lightly.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "marinated chicken and potatoes"}],
+          "makes": "partly roasted chicken and potatoes",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "add-leeks",
+          "part": "Chicken and vegetables",
+          "title": "Add the leeks and roast until golden",
+          "instruction": "Scatter the leeks over the pan. Roast until the chicken and potatoes are cooked through and everything is golden and slightly crisped, 25 to 30 minutes longer.",
+          "minutes": {"wait": 25},
+          "ingredients": [{"from": "partly roasted chicken and potatoes"}, {"from": "dressed leeks"}],
+          "makes": "roasted chicken and vegetables",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "make-yogurt-sauce",
+          "during": "add-leeks",
+          "part": "Garlic yogurt",
+          "optional": true,
+          "title": "Make the garlic yogurt, if you like",
+          "instruction": "Place the yogurt in a small bowl. Grate the garlic over it, and season to taste with salt and pepper.",
+          "ingredients": [
+            {"qty": "1/3 cup", "item": "plain yogurt", "note": "do not use Greek yogurt", "optional": true},
+            {"qty": "1 small clove", "item": "garlic", "optional": true},
+            {"item": "kosher salt", "note": "to taste", "optional": true},
+            {"item": "black pepper", "note": "to taste", "optional": true}
+          ],
+          "asides": [{"kind": "know", "text": "The savory sauce adds a creamy touch, but you can leave it out if you’re not a fan of yogurt sauce."}],
+          "makes": "garlic yogurt",
+          "source": ["5.1", "5.2", "intro.3"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Top with yogurt, arugula and dill",
+          "instruction": "Spoon the garlic yogurt, if using, over the chicken and vegetables in the pan. Scatter the arugula and dill over the top. Drizzle with olive oil and lemon juice, and serve.",
+          "ingredients": [
+            {"from": "roasted chicken and vegetables"},
+            {"from": "garlic yogurt", "optional": true},
+            {"qty": "2 ounces", "item": "baby arugula"},
+            {"item": "fresh dill", "note": "chopped, as needed"},
+            {"item": "extra-virgin olive oil", "note": "more, as needed, for drizzling"},
+            {"item": "lemon juice", "note": "as needed"}
+          ],
+          "source": ["6.1", "6.2", "6.3"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "Like most sheet-pan chicken, this roasts everything together on one pan. Here potatoes go with the chicken, and fresh herbs and arugula go on top, so it is a true one-pan meal with the salad included.", "source": ["intro.1", "intro.2"]}
+      ],
+      "readers": [
+        {
+          "says": "The recipe says not to use Greek yogurt, but two readers do, because it is what they keep in the house. One says it worked well, and the other always uses it and can see no reason not to.",
+          "tried": [2, 18],
+          "change": [{"step": "make-yogurt-sauce", "item": "plain yogurt", "set": {"item": "Greek yogurt", "note": null}}]
+        },
+        {
+          "says": "One reader had only Greek yogurt and thinned it with water until it was like regular yogurt.",
+          "tried": [9],
+          "change": [
+            {"step": "make-yogurt-sauce", "item": "plain yogurt", "set": {"item": "Greek yogurt", "note": null}},
+            {"step": "make-yogurt-sauce", "add": {"item": "water", "note": "to thin the yogurt", "optional": true}},
+            {"step": "make-yogurt-sauce", "replace": ["Place the yogurt in a small bowl.", "Place the yogurt in a small bowl, and thin it with water until it is like regular yogurt."]}
+          ]
+        },
+        {
+          "says": "One reader had only Greek yogurt on hand, and whisked in a few tablespoons of milk to give it the right consistency.",
+          "tried": [27],
+          "change": [
+            {"step": "make-yogurt-sauce", "item": "plain yogurt", "set": {"item": "Greek yogurt", "note": null}},
+            {"step": "make-yogurt-sauce", "add": {"qty": "a few tablespoons", "item": "milk", "optional": true}},
+            {"step": "make-yogurt-sauce", "replace": ["Place the yogurt in a small bowl.", "Place the yogurt in a small bowl, and whisk in the milk to thin it."]}
+          ]
+        },
+        {
+          "says": "There isn’t enough sauce for several readers. One points out that 1/3 cup gives each of 4 people only a heaping tablespoon, and says it could be doubled or tripled. One can never have enough and recommends making more, and another used much more yogurt and garlic.",
+          "tried": [7, 24, 28],
+          "change": [
+            {"step": "make-yogurt-sauce", "item": "plain yogurt", "set": {"qty": "2/3 cup"}},
+            {"step": "make-yogurt-sauce", "item": "garlic", "set": {"qty": "2 small cloves"}}
+          ]
+        },
+        {
+          "says": "Several readers put dill and lemon juice into the yogurt sauce. One of them mixes in about a tablespoon of chopped dill and a good squeeze of lemon juice.",
+          "tried": [11, 18, 21, 26],
+          "change": [
+            {"step": "make-yogurt-sauce", "add": {"qty": "about 1 tablespoon", "item": "fresh dill", "note": "chopped", "optional": true}},
+            {"step": "make-yogurt-sauce", "add": {"item": "lemon juice", "note": "a good squeeze", "optional": true}},
+            {"step": "make-yogurt-sauce", "replace": ["Grate the garlic over it, and season", "Grate the garlic over it, stir in the dill and lemon juice, and season"]}
+          ]
+        },
+        {
+          "says": "Two readers put the dill, but not the lemon juice, into the yogurt sauce.",
+          "tried": [24, 29],
+          "change": [
+            {"step": "make-yogurt-sauce", "add": {"item": "fresh dill", "note": "chopped, amount not given", "optional": true}},
+            {"step": "make-yogurt-sauce", "replace": ["Grate the garlic over it, and season", "Grate the garlic over it, stir in the dill, and season"]}
+          ]
+        },
+        {
+          "says": "One reader put dried dill in the yogurt sauce rather than buy fresh, which is expensive. They love fresh dill, but the dried was fine.",
+          "tried": [14],
+          "change": [
+            {"step": "make-yogurt-sauce", "add": {"item": "dried dill", "note": "amount not given", "optional": true}},
+            {"step": "make-yogurt-sauce", "replace": ["Grate the garlic over it, and season", "Grate the garlic over it, stir in the dill, and season"]},
+            {"step": "serve", "item": "fresh dill", "remove": true},
+            {"step": "serve", "replace": ["Top with yogurt, arugula and dill", "Top with yogurt and arugula"]},
+            {"step": "serve", "replace": ["Scatter the arugula and dill over the top.", "Scatter the arugula over the top."]}
+          ]
+        },
+        {"says": "To simplify, one reader says you could probably squeeze the lemon juice into the yogurt sauce.", "said": [14]},
+        {
+          "says": "One reader serves the yogurt sauce on the side, rather than spoon it over the crispy chicken skin.",
+          "tried": [18],
+          "change": [{"step": "serve", "replace": ["Spoon the garlic yogurt, if using, over the chicken and vegetables in the pan. Scatter the arugula and dill over the top. Drizzle with olive oil and lemon juice, and serve.", "Scatter the arugula and dill over the chicken and vegetables in the pan. Drizzle with olive oil and lemon juice, and serve with the garlic yogurt, if using, on the side."]}]
+        },
+        {
+          "says": "One reader uses tzatziki in place of the garlic yogurt when they have some.",
+          "tried": [3],
+          "change": [
+            {"step": "make-yogurt-sauce", "removeStep": true},
+            {"step": "serve", "item": "garlic yogurt", "remove": true},
+            {"step": "serve", "add": {"item": "tzatziki", "note": "amount not given"}},
+            {"step": "serve", "replace": ["Top with yogurt, arugula and dill", "Top with tzatziki, arugula and dill"]},
+            {"step": "serve", "replace": ["Spoon the garlic yogurt, if using, over", "Spoon the tzatziki over"]}
+          ]
+        },
+        {"says": "One reader chopped the garlic, because grating it was “just too odd.”", "tried": [28], "change": [{"step": "make-yogurt-sauce", "replace": ["Grate the garlic over it,", "Chop the garlic and add it,"]}]},
+        {
+          "says": "Several readers serve the chicken and potatoes on top of the arugula instead of scattering it over. The heat wilts the greens, and one says the pan drippings make a nice dressing for them. Another squeezes lemon juice on the arugula. One who first scattered it over had lackluster arugula when they reheated the dish the next day, and with the arugula underneath, the greens wilted perfectly and none were left over soggy. Another also suggests it, with just the yogurt and dill on top.",
+          "tried": [3, 24, 25, 26, 29],
+          "said": [13],
+          "change": [
+            {"step": "serve", "replace": ["Top with yogurt, arugula and dill", "Serve over the arugula, with yogurt and dill"]},
+            {"step": "serve", "replace": ["Spoon the garlic yogurt, if using, over the chicken and vegetables in the pan. Scatter the arugula and dill over the top.", "Spread out the arugula as a bed and put the hot chicken and vegetables on top. Spoon the garlic yogurt, if using, over them, and scatter with the dill."]}
+          ]
+        },
+        {
+          "says": "One reader uses baby spinach in place of the arugula, and throws it under the chicken and potatoes once the pan is out of the oven. It just wilts, and soaks up the marinade and chicken juices. Another calls spinach underneath a very good idea.",
+          "tried": [17],
+          "said": [7],
+          "change": [
+            {"step": "serve", "item": "baby arugula", "set": {"item": "baby spinach"}},
+            {"step": "serve", "replace": ["Top with yogurt, arugula and dill", "Add the spinach, yogurt and dill"]},
+            {"step": "serve", "replace": ["Spoon the garlic yogurt, if using, over the chicken and vegetables in the pan. Scatter the arugula and dill over the top.", "Once the pan is out of the oven, put the spinach under the chicken and vegetables, where it will wilt and soak up the juices. Spoon the garlic yogurt, if using, over them, and scatter with the dill."]}
+          ]
+        },
+        {"says": "One reader had to use spinach in place of the arugula, and found the dish very good. They are eager to try it with arugula.", "tried": [16]},
+        {
+          "says": "One reader used 12 ounces of arugula. Another also used much more than the recipe has.",
+          "tried": [24, 28],
+          "change": [{"step": "serve", "item": "baby arugula", "set": {"qty": "12 ounces"}}]
+        },
+        {
+          "says": "For browning and crisping, two readers spread everything over two sheet pans. One of them had 6 thighs and a few extra potatoes, and the other also dried the chicken in the fridge with a dry spice rub.",
+          "tried": [26, 30],
+          "change": [
+            {"recipe": {"equipment": [{"item": "large rimmed baking sheet", "qty": "2", "grows": true}]}},
+            {"step": "roast-chicken", "replace": ["on a large rimmed baking sheet in a single layer.", "on two large rimmed baking sheets in a single layer, well spaced out."]},
+            {"step": "add-leeks", "replace": ["Scatter the leeks over the pan.", "Scatter the leeks over the pans."]}
+          ]
+        },
+        {
+          "says": "One reader had only a harissa spice blend. In the morning they tossed the chicken thighs with a couple of tablespoons of it and some kosher salt, and left them to dry out in the fridge all day. They think the dry spices and the drying made the skin extra crispy.",
+          "tried": [30]
+        },
+        {"says": "For one reader the dish was good but not great. The flavors were a bit muted, and it did not crisp up as much as they had hoped. Next time they would make it spicier, and maybe dry the chicken longer at the start and finish it under the broiler.", "tried": [15]},
+        {
+          "says": "One reader marinated the potatoes overnight with the chicken and they turned brown from the air. They would marinate only the chicken overnight.",
+          "tried": [20]
+        },
+        {
+          "says": "One reader started the potatoes 10 minutes before the chicken, and they were nice and crispy.",
+          "tried": [20],
+          "change": [{"step": "roast-chicken", "replace": ["Arrange the chicken and potatoes on a large rimmed baking sheet in a single layer. Roast for 15 minutes,", "Arrange the potatoes on a large rimmed baking sheet in a single layer, and roast them for 10 minutes. Add the chicken, still in a single layer. Roast for 15 minutes,"]},
+            {"step": "roast-chicken", "replace": ["Roast the chicken and potatoes for 15 minutes", "Roast the potatoes for 10 minutes, then the chicken and potatoes for 15"]},
+            {"step": "roast-chicken", "minutes": {"wait": 25}}]
+        },
+        {
+          "says": "One reader baked the potatoes for 15 minutes before adding the chicken, which was bone-in, skin-on thighs. Then they cooked everything with the leeks for 45 minutes, until it reached 165°F, and it was delicious.",
+          "tried": [6],
+          "change": [
+            {"step": "roast-chicken", "replace": ["Roast the chicken and potatoes for 15 minutes", "Roast the potatoes for 15 minutes"]},
+            {"step": "roast-chicken", "replace": ["Arrange the chicken and potatoes on a large rimmed baking sheet in a single layer.", "Set the chicken aside, and arrange the potatoes on a large rimmed baking sheet in a single layer."]},
+            {"step": "add-leeks", "replace": ["Add the leeks and roast until golden", "Add the chicken and leeks and roast until golden"]},
+            {"step": "add-leeks", "replace": ["Scatter the leeks over the pan.", "Add the chicken to the pan and scatter the leeks over it."]},
+            {"step": "add-leeks", "replace": ["25 to 30 minutes longer.", "45 minutes longer. The chicken should reach 165°F."]},
+            {"step": "add-leeks", "minutes": {"wait": 45}}
+          ]
+        },
+        {
+          "says": "One reader sliced the potatoes super thin by accident, so they marinated them separately and added them to the chicken after 15 minutes. It worked great.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader cut medium potatoes into eighths. The wedges crisped and browned nicely, which was harder to achieve with slices, and were easy to arrange around the chicken.",
+          "tried": [21],
+          "change": [{"step": "marinate-chicken", "item": "Yukon gold potatoes", "set": {"note": "medium, cut into wedges (eighths)"}}]
+        },
+        {"says": "One reader used a mixture of cubed Yukon golds and halved baby red potatoes.", "tried": [29]},
+        {"says": "One reader lined the pan with foil once, and the potatoes stuck to it.", "tried": [7]},
+        {
+          "says": "One reader used a baking sheet with no rim, not the rimmed one the recipe calls for. Oil dripped to the bottom of the oven and started a grease fire.",
+          "tried": [19]
+        },
+        {
+          "says": "One reader’s leeks, twice the amount in the recipe, burned a bit. To avoid burning, one put the leeks on for only the last 20 minutes, and theirs did not burn.",
+          "tried": [11, 20],
+          "change": [
+            {"step": "roast-chicken", "replace": ["Roast the chicken and potatoes for 15 minutes", "Roast the chicken and potatoes for 20 to 25 minutes"]},
+            {"step": "roast-chicken", "replace": ["Roast for 15 minutes, then toss the potatoes lightly.", "Roast for 15 minutes, then toss the potatoes lightly. Roast for 5 to 10 minutes more."]},
+            {"step": "roast-chicken", "minutes": {"wait": 20}},
+            {"step": "add-leeks", "replace": ["25 to 30 minutes longer.", "20 minutes longer."]},
+            {"step": "add-leeks", "minutes": {"wait": 20}}
+          ]
+        },
+        {
+          "says": "One reader, going by other comments, added the leeks when there were about 15 minutes left.",
+          "tried": [26],
+          "change": [
+            {"step": "roast-chicken", "replace": ["Roast the chicken and potatoes for 15 minutes", "Roast the chicken and potatoes for 25 to 30 minutes"]},
+            {"step": "roast-chicken", "replace": ["Roast for 15 minutes, then toss the potatoes lightly.", "Roast for 15 minutes, then toss the potatoes lightly. Roast for 10 to 15 minutes more."]},
+            {"step": "roast-chicken", "minutes": {"wait": 25}},
+            {"step": "add-leeks", "replace": ["25 to 30 minutes longer.", "about 15 minutes longer."]},
+            {"step": "add-leeks", "minutes": {"wait": 15}}
+          ]
+        },
+        {
+          "says": "One reader makes little beds of leeks, puts the chicken on top, and roasts everything together.",
+          "tried": [3],
+          "change": [
+            {"step": "roast-chicken", "add": {"from": "dressed leeks"}},
+            {"step": "roast-chicken", "replace": ["Arrange the chicken and potatoes on a large rimmed baking sheet in a single layer.", "Make little beds of the leeks on a large rimmed baking sheet and put the chicken on top. Arrange the potatoes around it in a single layer."]},
+            {"step": "add-leeks", "item": "dressed leeks", "remove": true},
+            {"step": "add-leeks", "replace": ["Add the leeks and roast until golden", "Roast until golden"]},
+            {"step": "add-leeks", "replace": ["Scatter the leeks over the pan. Roast until", "Return the pan to the oven. Roast until"]}
+          ]
+        },
+        {
+          "says": "One reader, who loves leeks, doubled them. They burned a bit, “but nothing crazy.”",
+          "tried": [11],
+          "change": [{"step": "dress-leeks", "item": "leeks", "set": {"qty": "4"}}]
+        },
+        {
+          "says": "One reader needs a lower temperature and shorter time: 400°F for 15 minutes if the potatoes are in a single layer, or 20 if they overlap more, then 10 to 15 minutes with the leeks.",
+          "tried": [10],
+          "change": [
+            {"step": "roast-chicken", "replace": ["Heat the oven to 425°F.", "Heat the oven to 400°F."]},
+            {"step": "roast-chicken", "replace": ["Roast for 15 minutes, then toss", "Roast for 15 minutes, or 20 if the potatoes overlap more, then toss"]},
+            {"step": "add-leeks", "replace": ["25 to 30 minutes longer.", "10 to 15 minutes longer."]},
+            {"step": "add-leeks", "minutes": {"wait": 10}}
+          ]
+        },
+        {
+          "says": "One reader used about half the oil, didn’t miss it, and still found the dish oilier than necessary. Next time they would cut the oil by three quarters.",
+          "tried": [9],
+          "change": [
+            {"step": "marinate-chicken", "item": "extra-virgin olive oil", "set": {"qty": "1 1/2 tablespoons"}},
+            {"step": "dress-leeks", "item": "extra-virgin olive oil", "set": {"qty": "3/4 tablespoon"}}
+          ]
+        },
+        {
+          "says": "One reader doesn’t think the extra oil is necessary.",
+          "said": [14],
+          "change": [
+            {"step": "serve", "item": "extra-virgin olive oil", "remove": true},
+            {"step": "serve", "replace": ["Drizzle with olive oil and lemon juice,", "Drizzle with lemon juice,"]}
+          ]
+        },
+        {"says": "One reader would reduce the salt next time.", "said": [9]},
+        {
+          "says": "To make it less spicy for small children, one reader used half harissa and half tomato paste, and it was great.",
+          "tried": [2],
+          "change": [
+            {"step": "marinate-chicken", "item": "harissa", "remove": true},
+            {"step": "marinate-chicken", "add": {"qty": "1 tablespoon", "item": "harissa"}},
+            {"step": "marinate-chicken", "add": {"qty": "1 tablespoon", "item": "tomato paste"}},
+            {"step": "marinate-chicken", "replace": ["the harissa or hot sauce, the cumin", "the harissa, tomato paste, cumin"]}
+          ]
+        },
+        {"says": "One reader found the dish quite spicy with 2 tablespoons of harissa, but loved it.", "tried": [24]},
+        {
+          "says": "One reader used sriracha in place of the harissa, and one used Tapatío hot sauce because that is what they had. Both loved the dish.",
+          "tried": [29, 14]
+        },
+        {
+          "says": "One reader left out the harissa and the leeks, and it was still very flavorful.",
+          "tried": [1],
+          "change": [
+            {"step": "marinate-chicken", "item": "harissa", "remove": true},
+            {"step": "marinate-chicken", "replace": ["whisk together the harissa or hot sauce, the cumin and the oil.", "whisk together the cumin and the oil."]},
+            {"step": "dress-leeks", "removeStep": true},
+            {"step": "add-leeks", "item": "dressed leeks", "remove": true},
+            {"step": "add-leeks", "replace": ["Add the leeks and roast until golden", "Roast until golden"]},
+            {"step": "add-leeks", "replace": ["Scatter the leeks over the pan. Roast until", "Return the pan to the oven. Roast until"]}
+          ]
+        },
+        {
+          "says": "One reader used boneless, skinless thighs, which worked fine, and another used boneless thighs and drumsticks. A third would probably use boneless, skinless thighs next time, for the flavor and texture without the fat in the skin.",
+          "tried": [14, 29],
+          "said": [9],
+          "change": [{"step": "marinate-chicken", "item": "chicken legs", "set": {"item": "chicken thighs", "note": "boneless, skinless"}}]
+        },
+        {
+          "says": "One reader had only boneless, skinless breasts, and covered the pan for the first 20 minutes. The chicken was moist and tasty, though they will use thighs next time for an even tastier meal.",
+          "tried": [28],
+          "change": [
+            {"step": "marinate-chicken", "item": "chicken legs", "set": {"item": "chicken breasts", "note": "boneless, skinless"}},
+            {"step": "roast-chicken", "replace": ["Roast the chicken and potatoes for 15 minutes", "Roast the chicken and potatoes, covered, for 15 minutes"]},
+            {"step": "roast-chicken", "replace": ["Roast for 15 minutes, then toss the potatoes lightly.", "Cover the pan and roast for 15 minutes, then toss the potatoes lightly."]},
+            {"step": "add-leeks", "replace": ["Scatter the leeks over the pan. Roast until", "Scatter the leeks over the pan, and cover it again for the next 5 minutes. Roast until"]}
+          ]
+        },
+        {
+          "says": "Two other readers also used chicken breasts. One cut them into cubes, and the recipe worked fine. One doubles the chicken, using skinless, boneless breasts, to have leftovers for pasta, salads and tacos through the week.",
+          "tried": [12, 17]
+        },
+        {"says": "One reader used a mix of skinless, boneless breasts and thighs, with excellent results.", "tried": [21]},
+        {"says": "One reader trimmed the fat from bone-in, skin-on thighs, and it was delicious.", "tried": [6]},
+        {
+          "says": "One reader added 1/4 cup of Greek yogurt to the marinade.",
+          "tried": [6],
+          "change": [
+            {"step": "marinate-chicken", "add": {"qty": "1/4 cup", "item": "Greek yogurt"}},
+            {"step": "marinate-chicken", "replace": ["the harissa or hot sauce, the cumin and the oil.", "the harissa or hot sauce, the cumin, the oil and the yogurt."]}
+          ]
+        },
+        {
+          "says": "One reader thinks 1 1/2 pounds of bone-in chicken is strange for 4 servings. They used 4 whole legs, a little over 3 pounds.",
+          "tried": [24],
+          "change": [{"step": "marinate-chicken", "item": "chicken legs", "set": {"qty": "4", "also": "about 3 pounds", "note": "thigh and drumstick together"}}]
+        },
+        {"says": "One reader made it for dinner guests with 6 chicken thighs and a few more potatoes, and made more marinade and sauce to match. Another will double the chicken next time.", "tried": [26], "said": [9]},
+        {
+          "says": "One reader combined this with another recipe, Roasted Chicken Thighs With Cauliflower and Herby Yogurt, adding its cauliflower and seasoning, and extra spices too. They find the dish super forgiving, and love that it can marinate for hours in one bowl. Another found the two dishes quite similar, and imagines combining them next time.",
+          "tried": [5],
+          "said": [2]
+        },
+        {
+          "says": "One reader had no fresh dill and skipped it, and the whole family loved the dish.",
+          "tried": [9],
+          "change": [
+            {"step": "serve", "item": "fresh dill", "remove": true},
+            {"step": "serve", "replace": ["Top with yogurt, arugula and dill", "Top with yogurt and arugula"]},
+            {"step": "serve", "replace": ["Scatter the arugula and dill over the top.", "Scatter the arugula over the top."]}
+          ]
+        },
+        {"says": "Fresh dill can be frozen, one reader says. Snip it and spread it on a sheet of plastic wrap with wide margins, roll it up like a jelly roll, and close the ends with twist ties, so that you can take out just what you need. It is almost as good as fresh, and certainly better than dried.", "tried": [16]}
+      ]
+    }
+  ],
+  "readersSkipped": [4, 8, 22, 23]
+}

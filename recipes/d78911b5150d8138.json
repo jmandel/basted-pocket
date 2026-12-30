@@ -216,10 +216,18 @@
           "tried": [27],
           "change": [
             {"step": "cook-shrimp", "item": "shrimp", "set": {"item": "bay scallops", "qty": "3/4 pound", "note": null}},
-            {"step": "cook-shrimp", "replace": ["shrimp", "scallops"]},
+            {"step": "cook-shrimp", "replace": ["Sauté the shrimp", "Sauté the scallops"]},
+            {"step": "cook-shrimp", "replace": ["Season the shrimp", "Season the scallops"]},
             {"step": "cook-shrimp", "makes": "sautéed scallops"},
-            {"step": "add-lemon", "replace": ["shrimp", "scallops"]},
+            {"step": "add-lemon", "item": "sautéed shrimp", "remove": true},
+            {"step": "add-lemon", "add": {"from": "sautéed scallops"}},
+            {"step": "add-lemon", "item": "lemon juice", "set": {"note": "all the juice of the lemon, about one-fourth of it for the scallops"}},
+            {"step": "add-lemon", "replace": ["Dress the shrimp", "Dress the scallops"]},
+            {"step": "add-lemon", "replace": ["over the shrimp, or", "over the scallops, or"]},
+            {"step": "add-lemon", "replace": ["over the shrimp.", "over the scallops."]},
             {"step": "add-lemon", "makes": ["lemony scallops", "remaining lemon juice"]},
+            {"step": "serve", "item": "lemony shrimp", "remove": true},
+            {"step": "serve", "add": {"from": "lemony scallops"}},
             {"step": "serve", "replace": ["shrimp", "scallops"]}
           ]
         },
@@ -237,6 +245,7 @@
           "change": [
             {"step": "cook-couscous", "removeStep": true},
             {"step": "make-dressing", "replace": ["While the couscous is cooking, whisk", "Whisk"]},
+            {"step": "toss-salad", "item": "cooked couscous", "remove": true},
             {"step": "toss-salad", "add": {"item": "farro", "note": "cooked, amount not given"}},
             {"step": "toss-salad", "replace": ["Add the couscous", "Add the farro"]}
           ]
@@ -249,11 +258,13 @@
             {"step": "cook-couscous", "replace": ["couscous", "orzo"]},
             {"step": "cook-couscous", "makes": "cooked orzo"},
             {"step": "make-dressing", "replace": ["couscous", "orzo"]},
+            {"step": "toss-salad", "item": "cooked couscous", "remove": true},
+            {"step": "toss-salad", "add": {"from": "cooked orzo"}},
             {"step": "toss-salad", "replace": ["couscous", "orzo"]}
           ]
         },
         {
-          "says": "One reader had no cilantro and used basil, and found the dish easy and delicious.",
+          "says": "One reader used basil in place of the cilantro, because that is what they had, and found the dish easy and delicious.",
           "tried": [1],
           "change": [
             {"step": "toss-salad", "item": "cilantro", "set": {"item": "basil", "note": "thinly sliced"}},
@@ -280,11 +291,12 @@
           "change": [
             {"step": "make-dressing", "item": "extra-virgin olive oil", "set": {"item": "olive oil", "qty": "1/2 cup"}},
             {"step": "make-dressing", "item": "garlic", "set": {"qty": "1 clove"}},
+            {"step": "make-dressing", "item": "remaining lemon juice", "remove": true},
             {"step": "make-dressing", "add": {"qty": "1/4 cup", "item": "red wine vinegar"}},
             {"step": "make-dressing", "add": {"qty": "2 tablespoons", "item": "Dijon mustard", "note": "or to taste"}},
             {"step": "make-dressing", "add": {"qty": "1 teaspoon", "item": "dried oregano"}},
-            {"step": "make-dressing", "add": {"qty": "2 tablespoons", "item": "lemon juice", "note": "from the bowl"}},
-            {"step": "make-dressing", "replace": ["whisk the oil, garlic, salt and pepper into the bowl of lemon juice.", "whisk everything together in a large bowl, using only the lemon juice listed."]}
+            {"step": "make-dressing", "add": {"qty": "2 tablespoons", "item": "lemon juice", "note": "fresh"}},
+            {"step": "make-dressing", "replace": ["whisk the oil, garlic, salt and pepper into the bowl of lemon juice.", "whisk everything together in a large bowl."]}
           ]
         },
         {

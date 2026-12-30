@@ -1,0 +1,248 @@
+{
+  "id": "51e73ddb08f4e913",
+  "sourceHash": "233ae048ea23",
+  "recipes": [
+    {
+      "name": "Miso-Mushroom Barley Soup",
+      "yield": "Serves 4",
+      "totalMinutes": 60,
+      "equipment": [{"item": "large pot", "qty": "1"}],
+      "steps": [
+        {
+          "id": "cook-mushrooms",
+          "title": "Cook the mushrooms",
+          "instruction": "In a large pot, heat the oil over medium-high heat until shimmering. Add the mushrooms and season lightly with salt and a few grinds of pepper. Cook, stirring occasionally, until the mushrooms shrink down and release their juices, 6 to 7 minutes.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "1 1/2 pounds", "item": "cremini mushrooms", "note": "trimmed and quartered"},
+            {"item": "kosher salt", "note": "to season lightly"},
+            {"item": "black pepper", "note": "freshly ground, a few grinds"}
+          ],
+          "asides": [
+            {"kind": "careful", "text": "Resist the urge to salt heavily during most of the cooking. The miso and soy sauce are both high in sodium, and they go in at the end to bring the soup together."},
+            {"kind": "or", "text": "Quartered mushrooms keep some bite. If you’d rather have everything soft and tender, slice them thinly."}
+          ],
+          "makes": "cooked mushrooms",
+          "source": ["1.1", "1.2", "1.3", "intro.2", "intro.3"]
+        },
+        {
+          "id": "soften-scallions",
+          "title": "Soften the scallions",
+          "instruction": "Stir in the scallions and red pepper flakes and cook until softened, about 2 minutes.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"from": "cooked mushrooms"},
+            {"qty": "1 bunch", "item": "scallions", "note": "trimmed, light green and white parts thinly sliced"},
+            {"qty": "1/4 to 1/2 teaspoon", "item": "red pepper flakes", "note": "depending on how much heat you like"}
+          ],
+          "makes": "mushroom and scallion mixture",
+          "source": ["2.1"]
+        },
+        {
+          "id": "simmer-barley",
+          "title": "Simmer the barley for about 30 minutes",
+          "instruction": "Pour in the vegetable broth and water, and add the barley or farro. Raise the heat to bring the liquid to a boil, then lower it to keep a simmer. Cook, stirring occasionally, until the grain is tender, about 30 minutes. The miso and soy sauce go in for the last 5 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"from": "mushroom and scallion mixture"},
+            {"qty": "4 cups", "item": "low-sodium vegetable broth"},
+            {"qty": "2 cups", "item": "water"},
+            {"or": [
+              {"qty": "1 cup", "item": "pearl barley"},
+              {"item": "farro", "note": "amount not given"}
+            ]}
+          ],
+          "makes": "simmering soup",
+          "source": ["3.1", "3.2", "3.3", "4.1", "intro.5"]
+        },
+        {
+          "id": "add-miso",
+          "during": "simmer-barley",
+          "title": "Stir in the miso and soy sauce",
+          "instruction": "During the last 5 minutes of cooking, stir in the miso and soy sauce. Use a rubber spatula or wooden spoon to seek out any clumps of miso, and flatten them against the side of the pot to help them dissolve.",
+          "ingredients": [
+            {"from": "simmering soup"},
+            {"qty": "1 tablespoon plus 1 teaspoon", "item": "white miso"},
+            {"qty": "1 tablespoon", "item": "soy sauce"}
+          ],
+          "makes": "miso soup",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "finish",
+          "title": "Wilt the greens, season and serve",
+          "instruction": "Add the spinach or bok choy in batches, stirring in a handful at a time until wilted. Taste, and season with more soy sauce or salt as needed. Squeeze in half of the lime, if using, and cut the rest into wedges for serving. Finish with some black pepper and serve.",
+          "ingredients": [
+            {"from": "miso soup"},
+            {"or": [
+              {"qty": "5 ounces", "also": "about 5 packed cups", "item": "baby spinach"},
+              {"item": "bok choy", "note": "chopped, amount not given"}
+            ]},
+            {"item": "soy sauce", "note": "more, as needed"},
+            {"item": "kosher salt", "note": "as needed"},
+            {"qty": "1", "item": "lime", "note": "halved", "optional": true},
+            {"item": "black pepper", "note": "freshly ground, to finish"}
+          ],
+          "source": ["5.1", "5.2", "5.3", "5.4", "intro.5"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "This is a hearty, comforting vegan soup, made in one pot and relatively quickly. The miso and soy sauce give it a tremendous amount of depth and flavor.", "source": ["intro.1", "intro.5"]},
+        {"title": "Reheating", "text": "The soup thickens as it sits, so add more water or broth when you reheat it.", "source": ["intro.4"]},
+        {"title": "Swaps", "text": "The soup is accommodating, and a good way to empty your pantry or fridge. You can use farro in place of the barley, and chopped bok choy or other greens in place of the spinach.", "source": ["intro.5"]}
+      ],
+      "readers": [
+        {
+          "says": "To avoid hunting for clumps of miso, one reader says to put the miso and soy sauce in a soup bowl, mix in a ladle or so of the hot stock until it is all dissolved, then pour it back into the pot and stir until blended. In their experience, this is much quicker. Another made the soup by blending the miso with the soy sauce first, and says you’ll never get rid of the lumps any other way.",
+          "tried": [16, 28],
+          "change": [{"step": "add-miso", "replace": ["stir in the miso and soy sauce. Use a rubber spatula or wooden spoon to seek out any clumps of miso, and flatten them against the side of the pot to help them dissolve.", "put the miso and soy sauce into a soup bowl. Add a ladle or so of the hot stock and mix until it is all dissolved. Pour it all back into the pot and stir until blended."]}]
+        },
+        {
+          "says": "One reader says it is a lot easier to dissolve the miso with a small whisk in a small bowl with a cup of the soup liquid, then return it to the simmering soup. They add that in Japan people say not to boil miso, because that kills many of the nutrients, so it goes in at the end.",
+          "said": [22],
+          "change": [{"step": "add-miso", "replace": ["stir in the miso and soy sauce. Use a rubber spatula or wooden spoon to seek out any clumps of miso, and flatten them against the side of the pot to help them dissolve.", "put a cup of the soup liquid in a small bowl and dissolve the miso in it with a small whisk. Return it to the simmering soup, and stir in the soy sauce."]}]
+        },
+        {
+          "says": "Two readers describe how Japanese cooks dissolve miso inside a small strainer dipped in the soup, so that no lumps get through. One works it through the mesh with a spoon, and the other whisks it with a small whisk, and says the same trick works for Better Than Bouillon.",
+          "said": [17, 26],
+          "change": [
+            {"step": "add-miso", "replace": ["stir in the miso and soy sauce. Use a rubber spatula or wooden spoon to seek out any clumps of miso, and flatten them against the side of the pot to help them dissolve.", "put the miso in a small wire-mesh strainer and partly immerse it in the soup. Whisk the miso inside the strainer, or work it through the mesh with a spoon, until it dissolves into the soup. Stir in the soy sauce."]},
+            {"recipe": {"equipment": [{"item": "large pot", "qty": "1"}, {"item": "small wire-mesh strainer"}]}}
+          ]
+        },
+        {
+          "says": "One reader put the miso through a garlic press, and it worked like a charm.",
+          "tried": [14],
+          "change": [
+            {"step": "add-miso", "replace": ["stir in the miso and soy sauce. Use", "press the miso through a garlic press into the soup, and stir it in with the soy sauce. Use"]},
+            {"recipe": {"equipment": [{"item": "large pot", "qty": "1"}, {"item": "garlic press"}]}}
+          ]
+        },
+        {
+          "says": "The lime is optional, but one reader found the soup much better with it, and another calls it a nice touch. A third loved the soup, but wished they’d had a lime. If you leave out the lime, says a fourth, you’ll probably want some other brightener, such as vinegar.",
+          "tried": [10, 24],
+          "said": [4, 12]
+        },
+        {"says": "One reader found the soup really bland, and didn’t understand the good reviews.", "tried": [13]},
+        {
+          "says": "One reader made it with no changes, but without the lime. They are big fans of both mushroom barley soup and miso soup, but the combination of flavors didn’t work for them or their family.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader says the soup needs more soy sauce, maybe 1 tablespoon more.",
+          "tried": [11],
+          "change": [{"step": "add-miso", "item": "soy sauce", "set": {"qty": "2 tablespoons"}}]
+        },
+        {"says": "For more flavor, one reader says you can add instant dashi.", "said": [12]},
+        {
+          "says": "One reader, on a diet for reflux, left out the scallions, red pepper flakes and lime, and used slightly less soy sauce. The soup still tasted wonderful, with great depth.",
+          "tried": [8],
+          "change": [
+            {"step": "soften-scallions", "removeStep": true},
+            {"step": "simmer-barley", "item": "mushroom and scallion mixture", "remove": true},
+            {"step": "simmer-barley", "add": {"from": "cooked mushrooms"}},
+            {"step": "add-miso", "item": "soy sauce", "set": {"note": "scant"}},
+            {"step": "finish", "item": "lime", "remove": true},
+            {"step": "finish", "replace": ["Squeeze in half of the lime, if using, and cut the rest into wedges for serving. ", ""]}
+          ]
+        },
+        {
+          "says": "The soup needs more liquid, says one reader, who added 2 cups of water. They don’t say whether that was besides the 2 cups in the recipe.",
+          "tried": [10]
+        },
+        {
+          "says": "One reader plans to eat the soup the day they make it, or to add quite a bit of water the next day, because the barley really soaks up the liquid overnight.",
+          "tried": [24]
+        },
+        {
+          "says": "One reader’s family loved it and left nothing over. Next time they will double it, and add a little extra barley to make it more like a stew.",
+          "tried": [25]
+        },
+        {
+          "says": "Readers used some shiitakes in place of some of the cremini. One used 2/3 cremini and 1/3 shiitake, and found the soup really satisfying.",
+          "tried": [15, 21],
+          "change": [
+            {"step": "cook-mushrooms", "item": "cremini mushrooms", "set": {"qty": "1 pound"}},
+            {"step": "cook-mushrooms", "add": {"qty": "1/2 pound", "item": "fresh shiitake mushrooms", "note": "trimmed and quartered"}}
+          ]
+        },
+        {
+          "says": "One reader used shiitakes because they didn’t have cremini, and thought the soup very good, and not too fussy for a weekday.",
+          "tried": [23],
+          "change": [{"step": "cook-mushrooms", "item": "cremini mushrooms", "set": {"item": "fresh shiitake mushrooms"}}]
+        },
+        {
+          "says": "One reader used 1 pound of white mushrooms and 8 ounces of baby bella, sliced, and calls the soup delightful.",
+          "tried": [27],
+          "change": [
+            {"step": "cook-mushrooms", "item": "cremini mushrooms", "set": {"qty": "8 ounces", "note": "baby bella, trimmed and sliced"}},
+            {"step": "cook-mushrooms", "add": {"qty": "1 pound", "item": "white mushrooms", "note": "trimmed and sliced"}}
+          ]
+        },
+        {"says": "One reader thought 1 1/2 pounds of mushrooms seemed a lot for a recipe this size, but had not made it yet.", "said": [22]},
+        {
+          "says": "One reader cooked the mushrooms separately and added them back in at the end, and the soup was a hit.",
+          "tried": [29],
+          "change": [
+            {"step": "cook-mushrooms", "replace": ["release their juices, 6 to 7 minutes.", "release their juices, 6 to 7 minutes. Take them out of the pot and set them aside."]},
+            {"step": "soften-scallions", "item": "cooked mushrooms", "remove": true},
+            {"step": "soften-scallions", "replace": ["Stir in the scallions", "Put the scallions"]},
+            {"step": "soften-scallions", "replace": ["and red pepper flakes and cook", "and red pepper flakes in the pot and cook"]},
+            {"step": "finish", "add": {"from": "cooked mushrooms"}},
+            {"step": "finish", "replace": ["until wilted. Taste,", "until wilted. Return the mushrooms to the pot. Taste,"]}
+          ]
+        },
+        {
+          "says": "To reinforce the mushroom flavor, one reader grated in a dried mushroom while the barley was cooking.",
+          "tried": [29],
+          "change": [
+            {"step": "simmer-barley", "add": {"qty": "1", "item": "dried mushroom", "note": "grated"}},
+            {"step": "simmer-barley", "replace": ["to keep a simmer.", "to keep a simmer. Grate in the dried mushroom."]}
+          ]
+        },
+        {
+          "says": "One reader used Knorr mushroom broth cubes in place of the vegetable broth, and found the depth of flavor amazing.",
+          "tried": [28],
+          "change": [
+            {"step": "simmer-barley", "item": "low-sodium vegetable broth", "set": {"item": "mushroom broth", "note": "made from broth cubes, such as Knorr"}},
+            {"step": "simmer-barley", "replace": ["Pour in the vegetable broth", "Pour in the mushroom broth"]}
+          ]
+        },
+        {"says": "One reader wonders how the soup would be with broth made from dried mushrooms, and the soaked mushrooms thrown in.", "said": [24]},
+        {
+          "says": "One reader added onions, garlic and 1 ounce of dried porcini, soaked, and used chicken broth. They don’t say how it turned out.",
+          "tried": [1]
+        },
+        {"says": "Even with a bland vegetable broth, a dash of miso and soy sauce makes a world of difference, one reader found.", "tried": [4]},
+        {
+          "says": "One reader adds firm tofu and kimchi, and says the soup “slaps” with them. Others suggest tofu to add protein or make it a heartier meal, and one of them says silken would do.",
+          "tried": [2],
+          "said": [18, 28, 30],
+          "change": [
+            {"step": "finish", "add": {"item": "firm tofu", "note": "amount not given"}},
+            {"step": "finish", "add": {"item": "kimchi", "note": "amount not given"}},
+            {"step": "finish", "replace": ["Finish with some black pepper and serve.", "Add the tofu and kimchi. Finish with some black pepper and serve."]}
+          ]
+        },
+        {
+          "says": "One reader added rosemary sprigs and honey to the broth, and found it divine. With it they had broccolini, grilled with sesame oil, olive oil, honey and sesame seeds.",
+          "tried": [6],
+          "change": [
+            {"step": "simmer-barley", "add": {"item": "fresh rosemary", "note": "some sprigs"}},
+            {"step": "simmer-barley", "add": {"item": "honey", "note": "amount not given"}},
+            {"step": "simmer-barley", "replace": ["and add the barley or farro.", "and add the barley or farro, the rosemary and the honey."]}
+          ]
+        },
+        {"says": "One reader added some chopped carrots, which are not required but were tasty.", "tried": [10]},
+        {
+          "says": "One reader made a version in the Instant Pot. They sautéed carrot, chopped yellow onion and garlic, then mixed mushrooms until tender. They warmed 1 tablespoon of miso with 2 tablespoons of tamari and 2 tablespoons of chicken broth in the microwave for 30 seconds, so that it would mix, and added it to the pot. With 3/4 cup of barley, 1/2 teaspoon of paprika, 3 to 4 cups of homemade chicken broth and some pepper, it cooked for 20 minutes, and was topped with scallion greens.",
+          "tried": [7]
+        },
+        {"says": "One reader served it with roasted Brussels sprouts, topped with thinly sliced almonds toasted in a pan.", "tried": [23]},
+        {"says": "One reader calls it a nice light soup.", "tried": [12]}
+      ]
+    }
+  ],
+  "readersSkipped": [3, 5, 19, 20]
+}

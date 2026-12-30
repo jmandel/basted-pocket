@@ -425,7 +425,7 @@ function check(overlay: Overlay, id: string): Result {
   for (const b of overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i)))) {
     // "French or helda beans" names French beans.
     const plainWord = (w: string) => w.replace(/[^a-z']/g, '.');
-    const apart = (n: string) => { const w = n.split(' ').map(plainWord); return w.length > 1 && new RegExp(`\\b${w.slice(0, -1).join(' ')}(?: [a-z-]+)?(?: (?:or|and)|,[^.]{0,60}? (?:or|and)) [a-z -]{0,25}${w.at(-1)}`).test(everything); };
+    const apart = (n: string) => { const w = n.split(' ').map(plainWord); return w.length > 1 && new RegExp(`\\b${w.slice(0, -1).join(' ')}(?: [a-z-]+)?(?: (?:or|and)|,[^.]{0,60}? (?:or|and)) [a-z -]{0,25}${w.at(-1)}|${w.at(-1)}(?:e?s)? \\((?:optionally )?${w.slice(0, -1).join(' ')}\\b`).test(everything); };
     if (!names(b.item).some(n => everything.includes(n) || apart(n)) && !(overlay.corrections ?? []).some(c => c.includes(b.item))) errors.push(`the source never names ${b.item}`);
   }
   if (scraped.length === overlay.recipes.length) {
@@ -573,6 +573,10 @@ function check(overlay: Overlay, id: string): Result {
       const { recipe: changed, failed } = applyChanges(r, f.change ?? []);
       for (const c of failed) errors.push(`${where}: this change does not fit the recipe: ${JSON.stringify(c)}`);
       if (f.change) look.push(`${where} makes this: ${[...changed.steps.filter(x => JSON.stringify(x) !== JSON.stringify(r.steps.find(y => y.id === x.id))).map(x => `"${plainSentence(`${x.title}. ${x.instruction}`)}"${x.asides?.length ? ` (${x.asides.map(a => plainSentence(a.text)).join(' ')})` : ''} [${(x.ingredients ?? []).map(i => (isMade(i) ? i.from : plain(i))).join('; ')}]`), ...(f.change.some(c => c.recipe) ? [JSON.stringify(f.change.find(c => c.recipe)!.recipe)] : [])].join(' ')}`);
+      for (const c of f.change ?? []) {
+        const after = c.replace && changed.steps.find(x => x.id === c.step);
+        if (after && !c.replace![1].includes(c.replace![0]) && c.replace![0].split(' ').length > 1 && [after.title, after.instruction, ...(after.asides ?? []).map(a => a.text)].some(t => t?.includes(c.replace![0]))) look.push(`${where}: "${c.replace![0]}" is still in "${after.title}" after the change; it replaces the first one in each sentence block only`);
+      }
       // A food that is gone should not still be named by a later step, an aside or something a step makes.
       const uses = (x: Recipe) => new Set(x.steps.flatMap(y => y.ingredients ?? []).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => b.item))));
       const kept = uses(changed);

@@ -11,6 +11,7 @@
       "totalMinutes": 270,
       "equipment": [
         {"item": "rolling pin"},
+        {"item": "plastic wrap"},
         {"item": "baking sheets, or 1 baking sheet and a large platter", "qty": "2", "grows": true},
         {"item": "large pot with a lid", "qty": "1"},
         {"item": "colander", "qty": "1"},
@@ -67,7 +68,7 @@
             {"or": [{"item": "canola oil"}, {"item": "vegetable oil"}], "note": "for brushing"}
           ],
           "asides": [
-            {"kind": "repeat", "text": "Divide the other half of the dough into two pieces, then roll, oil and cover them in the same way."},
+            {"kind": "repeat", "text": "Unwrap the other half of the dough and divide it into two pieces. Roll each one into an oval of the same size, brush it with a little oil, and transfer it to the baking sheet, oiled side down. Lightly brush the tops with oil and cover them with plastic wrap. You will have {4} ovals in all."},
             {"kind": "know", "text": "The page has a tip for making thinner noodles, but it was not saved."}
           ],
           "makes": "ovals of dough",
@@ -115,7 +116,7 @@
             {"or": [{"item": "canola oil"}, {"item": "vegetable oil"}], "note": "for drizzling"}
           ],
           "asides": [
-            {"kind": "repeat", "text": "Cut, pull and cook the remaining ovals of dough in the same way. Between batches, reduce the heat to low, so that you do not have to refill the pot with water. Just make sure that the water is boiling once the noodles are added."}
+            {"kind": "repeat", "text": "There are {4} ovals, and each one is a batch. Cut the next oval into strips, pull them, and cook, rinse and oil the noodles, until all of the ovals are used. Between batches, reduce the heat to low, so that you do not have to refill the pot with water. Just make sure that the water is boiling once the noodles are added."}
           ],
           "makes": "cooked noodles",
           "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6", "5.7", "5.8", "5.9"]
@@ -141,13 +142,13 @@
         },
         {
           "title": "Serving",
-          "text": "Serve the noodles in a simple broth with fresh vegetables, topped with a tongue-tingling chile crisp.",
+          "text": "You can serve the noodles in a simple broth with fresh vegetables, topped with a tongue-tingling chile crisp.",
           "source": ["intro.5"]
         }
       ],
       "readers": [
         {
-          "says": "Watch the video of the recipe’s author making these noodles, many readers say. One says it makes the whole process easy to understand, and another found it more encouraging than the recipe. It is on YouTube, at https://www.youtube.com/watch?v=r1o0pymTzTQ.",
+          "says": "There is a video of the recipe’s author making these noodles, at https://www.youtube.com/watch?v=r1o0pymTzTQ, and many readers point to it or used it. One calls it essential, because it makes the whole process easy to understand. Another found it more encouraging than the recipe.",
           "tried": [1, 4, 9, 11, 15, 31],
           "said": [5, 14, 23, 27, 30]
         },
@@ -156,8 +157,8 @@
           "said": [18, 23, 27]
         },
         {
-          "says": "The written directions are hard to follow, two readers say. One of them made the noodles, with varied success at pulling the strips to the right shape, and found the directions too vague. The other finds them extremely difficult to visualize.",
-          "tried": [17],
+          "says": "The written directions are hard to follow, some readers say. One of them made the noodles, with varied success at pulling the strips to the right shape, and found the directions too vague. Another finds them extremely difficult to visualize. A third says that the video removes the vagaries of the written recipe.",
+          "tried": [4, 17],
           "said": [19]
         },
         {
@@ -201,17 +202,17 @@
           ]
         },
         {
-          "says": "Several readers found these easy, or not difficult. Another, who has made noodles like these with chefs who pull them for a living, says it is very, very difficult, and that the recipe understates the skill it takes.",
+          "says": "Several readers found these easy, or not difficult. Another, who has made noodles like these with chefs who pull them for a living, says it is very, very difficult, and that to say the recipe downplays the skill it takes is a gross understatement.",
           "tried": [3, 7, 11, 15],
           "against": [16]
         },
         {
-          "says": "They are fun to make with other people, readers found. One had elementary school children helping to pull the noodles, one made them with three generations of the family, and one made them with their son.",
-          "tried": [3, 6, 7]
+          "says": "Several readers had fun making these. One had a blast banging the noodles on the counter, one made them with their son, and one made them with three generations of the family and highly recommends them as a group activity. Another’s elementary school children were able to help pull the noodles.",
+          "tried": [1, 3, 6, 7, 31]
         },
         {
-          "says": "Several readers’ noodles were not perfect, or not as pretty and even as in the picture, and were still great or delicious. One had thought they probably would not make them again, until they tasted them.",
-          "tried": [6, 12, 31]
+          "says": "Several readers’ noodles were not perfect, or not as pretty and even as in the picture, and were still great or delicious. One had thought they probably would not make them again, until they tasted them. Another was not too fussy about uniformity or timing, and the noodles were pretty good.",
+          "tried": [6, 9, 12, 31]
         },
         {"says": "Kneading with the dough hook in a mixer was a snap, one reader says.", "tried": [15]},
         {
@@ -229,7 +230,7 @@
             {"step": "pull-noodles", "replace": ["Cut and pull the noodles from one oval", "Pull one oval into a biang biang noodle"]},
             {"step": "pull-noodles", "replace": ["On a clean work surface, cut one oval of dough crosswise into {=6} strips. If the oval stretches out a bit because it is very relaxed, that is fine. Pick up the end of one strip, leaving the other end on the work surface, and gently pull until the strip is 2 to 2 1/2 feet long and about 1 inch wide. Do not worry if the noodles look very thin, because they will expand once cooked.", "Do not cut the oval. If it stretches out a bit because it is very relaxed, that is fine. On a clean work surface, pull it into one noodle about 7 feet long, then rip it lengthwise down the middle to form a loop about 14 feet around. Do not worry if the noodle looks very thin, because it will expand once cooked."]},
             {"step": "pull-noodles", "replace": ["folding it in half as necessary to fit. Pull the rest of the strips.", "folding it as necessary to fit."]},
-            {"step": "cook-noodles", "replace": ["Cut, pull and cook the remaining ovals", "Pull, rip and cook the remaining ovals"]}
+            {"step": "cook-noodles", "replace": ["Cut the next oval into strips, pull them, and cook, rinse and oil the noodles", "Pull and rip the next oval, and cook, rinse and oil the noodle"]}
           ]
         },
         {

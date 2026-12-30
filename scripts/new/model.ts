@@ -254,6 +254,7 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
     } else if (c.add) (step.ingredients ??= []).push(c.add);
     else if (at < 0) failed.push(c);
     else if (c.remove) step.ingredients!.splice(at, 1);
+    else if (c.set && 'or' in c.set) failed.push(c); // An either/or is replaced with remove and add.
     else if (c.set) {
       const found = step.ingredients![at]!;
       const row = (isMade(found) ? found : eachBought(found).find(b => b.item === c.item)!) as unknown as Record<string, unknown>;

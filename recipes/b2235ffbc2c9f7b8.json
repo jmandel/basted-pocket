@@ -1,0 +1,246 @@
+{
+  "id": "b2235ffbc2c9f7b8",
+  "sourceHash": "5e16d89120e9",
+  "corrections": ["The ingredient list points to a tip about the curry powder that was not saved. The original page has it."],
+  "recipes": [
+    {
+      "name": "Curry Tomatoes and Chickpeas With Cucumber Yogurt",
+      "yield": "Serves 3 to 4",
+      "totalMinutes": 25,
+      "equipment": [
+        {"item": "large skillet", "qty": "1", "grows": true},
+        {"item": "platter or wide, shallow serving bowl", "qty": "1", "grows": true}
+      ],
+      "steps": [
+        {
+          "id": "mix-yogurt",
+          "part": "Cucumber yogurt",
+          "title": "Mix the cucumber yogurt",
+          "instruction": "In a medium bowl, stir together the yogurt, cucumbers, basil or mint, garlic and the zest of half the lemon. Season to taste with salt and pepper. Refrigerate the yogurt until you are ready to serve. Cut the lemon into wedges for serving.",
+          "ingredients": [
+            {"or": [{"qty": "1 1/2 cups", "item": "Greek yogurt", "note": "full-fat"}, {"qty": "1 1/2 cups", "item": "Indian yogurt", "note": "full-fat"}]},
+            {"or": [{"qty": "3", "item": "Persian cucumbers", "note": "finely chopped"}, {"qty": "3", "item": "mini seedless cucumbers", "note": "finely chopped"}]},
+            {"or": [{"qty": "1/4 cup", "item": "basil", "note": "leaves, finely chopped"}, {"qty": "1/4 cup", "item": "fresh mint", "note": "leaves, finely chopped"}]},
+            {"qty": "1 clove", "item": "garlic", "note": "finely grated"},
+            {"qty": "1", "item": "lemon", "note": "zest of half of it, then cut into wedges"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "makes": ["cucumber yogurt", "lemon wedges"],
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "cook-tomatoes",
+          "part": "Curry tomatoes and chickpeas",
+          "title": "Cook the tomatoes until they start to burst",
+          "instruction": "In a large skillet, heat the oil over medium heat until it shimmers. Add the tomatoes and cook, shaking the pan occasionally, until they are browned in spots and starting to burst, 3 to 5 minutes.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "extra-virgin olive oil"},
+            {"qty": "1 pint", "item": "cherry tomatoes"}
+          ],
+          "makes": "cooked tomatoes",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "add-chickpeas",
+          "part": "Curry tomatoes and chickpeas",
+          "title": "Add the chickpeas and curry powder",
+          "instruction": "Add the chickpeas and curry powder to the tomatoes, and season with salt and pepper. Cook, stirring occasionally, until fragrant and most of the tomatoes have burst, 2 to 4 minutes. Turn off the heat, and season to taste with more salt and pepper.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"from": "cooked tomatoes"},
+            {"qty": "1 (15-ounce) can", "item": "canned chickpeas", "note": "drained, rinsed and shaken dry"},
+            {"qty": "1 1/2 teaspoons", "item": "curry powder"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "makes": "tomato and chickpea mixture",
+          "source": ["2.3", "2.4", "2.5"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Top the yogurt and serve right away",
+          "instruction": "Spread the yogurt into an even layer on a platter or in a wide, shallow bowl. Top it with the tomatoes and chickpeas, then with more basil or mint leaves, and the pistachios, if using. Serve right away, with the lemon wedges for squeezing over, and rice, focaccia or flatbread. The yogurt will loosen under the warmth and weight of the topping, and the rice or bread will sop it up.",
+          "ingredients": [
+            {"from": "cucumber yogurt"},
+            {"from": "tomato and chickpea mixture"},
+            {"or": [{"item": "basil"}, {"item": "fresh mint"}], "note": "leaves, more for serving"},
+            {"qty": "3 tablespoons", "item": "pistachios", "note": "raw, or roasted and salted; coarsely chopped", "optional": true},
+            {"from": "lemon wedges"},
+            {"or": [{"item": "rice"}, {"item": "focaccia"}, {"item": "flatbread", "note": "such as roti or doubles"}], "note": "for serving"}
+          ],
+          "source": ["3.1", "3.2", "3.3", "3.4", "intro.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Like chana masala with raita, this dish is all about contrasts: soft, warm chickpeas and tomatoes on a layer of cool, crunchy cucumber yogurt that is zesty with garlic, lemon and herbs. The cooking is quick, just until the tomatoes and chickpeas have softened and smell of the spices.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The dish was bland for two readers. One found it a bit flat, and still not a winner after a lot of extra lemon and salt. They think it might want more curry powder, or chickpeas fried longer until quite crispy. The other says the mildly flavored yogurt swamped the curry, and prefers yogurt as a small side. A third really enjoyed the subtle flavors.",
+          "tried": [1, 3],
+          "against": [12]
+        },
+        {
+          "says": "Two readers doubled the curry powder, and loved the dish.",
+          "tried": [11, 14],
+          "change": [{"step": "add-chickpeas", "item": "curry powder", "set": {"qty": "3 teaspoons"}}]
+        },
+        {"says": "One reader will use more curry powder next time, to give the dish more kick.", "said": [23]},
+        {
+          "says": "One reader added a smidge more curry powder and a teaspoon of dry harissa, and calls the dish fantastic.",
+          "tried": [24],
+          "change": [
+            {"step": "add-chickpeas", "item": "curry powder", "set": {"note": "plus a smidge more"}},
+            {"step": "add-chickpeas", "add": {"qty": "1 teaspoon", "item": "dry harissa"}},
+            {"step": "add-chickpeas", "replace": ["Add the chickpeas and curry powder to the tomatoes", "Add the chickpeas, curry powder and harissa to the tomatoes"]}
+          ]
+        },
+        {
+          "says": "One reader likes a shake more turmeric and cumin.",
+          "tried": [15],
+          "change": [
+            {"step": "add-chickpeas", "add": {"item": "ground turmeric", "note": "a shake"}},
+            {"step": "add-chickpeas", "add": {"item": "ground cumin", "note": "a shake"}},
+            {"step": "add-chickpeas", "replace": ["Add the chickpeas and curry powder to the tomatoes", "Add the chickpeas, curry powder, turmeric and cumin to the tomatoes"]}
+          ]
+        },
+        {
+          "says": "One reader would add the curry powder to the oil so that it blooms, which they say it will not do if it goes in with the tomatoes.",
+          "said": [25],
+          "change": [
+            {"step": "add-chickpeas", "item": "curry powder", "remove": true},
+            {"step": "add-chickpeas", "replace": ["Add the chickpeas and curry powder", "Add the chickpeas"]},
+            {"step": "cook-tomatoes", "add": {"qty": "1 1/2 teaspoons", "item": "curry powder"}},
+            {"step": "cook-tomatoes", "replace": ["until it shimmers. Add the tomatoes", "until it shimmers. Add the curry powder and let it bloom in the oil. Add the tomatoes"]}
+          ]
+        },
+        {
+          "says": "One reader’s favorite curry powder is Vadouvan, which they order by mail from Kalustyan’s in New York. It comes from a part of India influenced by French cooking, and has a flavor that says curry, with a French accent.",
+          "said": [17]
+        },
+        {"says": "A little extra goes a long way, says one reader, who suggests harissa, garlic and chiles. Another served it with harissa because they like the flavor.", "tried": [14], "said": [8]},
+        {
+          "says": "One reader charred and peeled an Anaheim pepper and added it, because they like some heat. They also used a chopped beefsteak tomato and twice the curry powder, and call this a new favorite.",
+          "tried": [14]
+        },
+        {
+          "says": "One reader likes the dish as it is, and has also made a variation with some allspice in the chickpeas along with the curry powder, mint in the yogurt, caramelized red onion on top and toasted slivered almonds, all served on bulgur. Both were good with red chile flakes, if you like gentle heat.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader let the tomatoes cook a little longer, so that they began to break down, and has zero regrets.",
+          "tried": [5],
+          "change": [{"step": "add-chickpeas", "replace": ["and most of the tomatoes have burst, 2 to 4 minutes.", "and the tomatoes begin to break down, a little longer than 2 to 4 minutes."]}]
+        },
+        {
+          "says": "Dry the cherry tomatoes after you rinse them, one reader warns, or suffer a ton of olive oil spatter on your stovetop.",
+          "tried": [27],
+          "change": [{"step": "cook-tomatoes", "item": "cherry tomatoes", "set": {"note": "rinsed and dried"}}]
+        },
+        {
+          "says": "To shake the chickpeas dry, two readers explain, strain them and keep shaking the strainer or colander until the liquid is mostly gone. One of them says chickpeas are too easily squashed to towel off, and that laying them out to dry would probably be overkill.",
+          "said": [20, 26]
+        },
+        {
+          "says": "Two readers used less oil. One found about 2 tablespoons enough in a cast-iron skillet. The other used 3 tablespoons, and could have gone down to 2.",
+          "tried": [18, 21],
+          "change": [{"step": "cook-tomatoes", "item": "extra-virgin olive oil", "set": {"qty": "about 2 tablespoons"}}]
+        },
+        {
+          "says": "Two readers wanted more lemon in the yogurt. One added extra zest to strengthen the flavor, and the other says to zest the whole lemon.",
+          "tried": [23],
+          "said": [21],
+          "change": [
+            {"step": "mix-yogurt", "item": "lemon", "set": {"note": "zest of all of it, then cut into wedges"}},
+            {"step": "mix-yogurt", "replace": ["the zest of half the lemon", "the zest of the whole lemon"]}
+          ]
+        },
+        {
+          "says": "For one reader 2 cucumbers were enough, and 3 would have been too many.",
+          "tried": [11],
+          "change": [
+            {"step": "mix-yogurt", "item": "Persian cucumbers", "set": {"qty": "2"}},
+            {"step": "mix-yogurt", "item": "mini seedless cucumbers", "set": {"qty": "2"}}
+          ]
+        },
+        {"says": "One reader used a regular cucumber, partly peeled and cored.", "tried": [14]},
+        {
+          "says": "One reader had no yogurt and used ricotta, which was amazing.",
+          "tried": [13],
+          "change": [
+            {"step": "mix-yogurt", "item": "Greek yogurt", "remove": true},
+            {"step": "mix-yogurt", "add": {"qty": "1 1/2 cups", "item": "ricotta"}},
+            {"step": "mix-yogurt", "replace": ["yogurt", "ricotta"]},
+            {"step": "mix-yogurt", "replace": ["Refrigerate the yogurt", "Refrigerate the ricotta"]},
+            {"step": "mix-yogurt", "makes": ["cucumber ricotta", "lemon wedges"]},
+            {"step": "serve", "item": "cucumber yogurt", "remove": true},
+            {"step": "serve", "add": {"from": "cucumber ricotta"}},
+            {"step": "serve", "replace": [" The yogurt will loosen under the warmth and weight of the topping, and the rice or bread will sop it up.", ""]},
+            {"step": "serve", "replace": ["the yogurt", "the ricotta"]}
+          ]
+        },
+        {
+          "says": "One reader neutralized the raw garlic with a touch of apple cider vinegar. The tomatoes helped tame it too.",
+          "tried": [13],
+          "change": [
+            {"step": "mix-yogurt", "add": {"item": "apple cider vinegar", "note": "a touch, for the garlic"}},
+            {"step": "mix-yogurt", "replace": ["In a medium bowl, stir together", "In a medium bowl, add a touch of vinegar to the garlic to neutralize it, then stir together"]}
+          ]
+        },
+        {"says": "One reader served it with a fried egg on top. Their toddler devoured the dish, and they found the crisp cucumbers fun.", "tried": [13]},
+        {
+          "says": "One reader had only cilantro, and says it totally worked. They also added shrimp for more protein, and loved it.",
+          "tried": [10],
+          "change": [
+            {"step": "mix-yogurt", "item": "basil", "remove": true},
+            {"step": "mix-yogurt", "add": {"qty": "1/4 cup", "item": "cilantro", "note": "leaves, finely chopped"}},
+            {"step": "mix-yogurt", "replace": ["basil or mint", "cilantro"]},
+            {"step": "serve", "item": "basil", "remove": true},
+            {"step": "serve", "add": {"item": "cilantro", "note": "leaves, more for serving"}},
+            {"step": "serve", "replace": ["basil or mint leaves", "cilantro leaves"]}
+          ]
+        },
+        {"says": "One reader skipped the pistachios because they had none, and another used pepitas, which worked fine.", "tried": [5, 18]},
+        {
+          "says": "In place of pistachios, one reader thinks pine nuts or slivered almonds would be best, as the article with the recipe suggests, because they are also small and neutral. They say walnuts taste much stronger and are much bigger. Another suggests cashews or peanuts.",
+          "said": [19, 22]
+        },
+        {
+          "says": "One reader definitely recommends a little extra salad on top: about half a pint more cherry tomatoes, a handful of chopped flat-leaf parsley and about 1 teaspoon of olive oil. For an extra blast of flavor, they sprinkle on a handful of pomegranate seeds and squeeze a lemon wedge over the finished dish.",
+          "tried": [5],
+          "change": [
+            {"step": "serve", "add": {"qty": "about 1/2 pint", "item": "cherry tomatoes", "note": "for the salad on top"}},
+            {"step": "serve", "add": {"qty": "1 handful", "item": "flat-leaf parsley", "note": "chopped"}},
+            {"step": "serve", "add": {"qty": "about 1 teaspoon", "item": "olive oil"}},
+            {"step": "serve", "add": {"qty": "1 handful", "item": "pomegranate seeds"}},
+            {
+              "step": "serve",
+              "replace": [
+                "Spread the yogurt into an even layer",
+                "Mix the cherry tomatoes, parsley and oil for a small salad. Spread the yogurt into an even layer"
+              ]
+            },
+            {"step": "serve", "replace": ["and the pistachios, if using.", "and the pistachios, if using. Finish with the salad and pomegranate seeds, and squeeze a lemon wedge over the top."]}
+          ]
+        },
+        {
+          "says": "The recipe is small, two readers say. As a dinner, not a shared appetizer, one gets only 2 servings from it, and says to double it and definitely make a side of rice. The other had not much left over, and would double it.",
+          "tried": [7, 10]
+        },
+        {
+          "says": "One reader served it with white basmati rice cooked with a tablespoon of coconut oil, one with a small naan, and one with warm flatbread. Another would serve it over cumin rice, or rice cooked with vegetables such as green peas, with the yogurt on the side.",
+          "tried": [14, 10, 24],
+          "said": [16]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [2, 4, 6]
+}

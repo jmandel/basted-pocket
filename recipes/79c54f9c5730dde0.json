@@ -14,7 +14,7 @@
         {
           "id": "roast-squash",
           "title": "Roast the squash for 25 minutes",
-          "instruction": "Heat the oven to 450°F. On a large sheet pan, combine the squash and oil, and season with salt and pepper. Toss to coat evenly, then arrange the squash in a single layer, cut sides down. Roast until golden and tender, 25 minutes, flipping the squash halfway through.",
+          "instruction": "Heat the oven to 450°F. On a large sheet pan, combine the squash and {2 tablespoons} of the olive oil, and season with salt and pepper. Toss to coat evenly, then arrange the squash in a single layer, cut sides down. Roast until golden and tender, 25 minutes, flipping the squash halfway through.",
           "minutes": {"wait": 25},
           "ingredients": [
             {"or": [
@@ -44,7 +44,7 @@
           "id": "make-dressing",
           "during": "roast-squash",
           "title": "Whisk the sesame dressing",
-          "instruction": "To the medium bowl of sesame seeds, add the tahini, lemon juice, sesame oil, soy sauce, garlic and water. While whisking constantly, slowly drizzle in the olive oil until smooth. Season with salt and pepper.",
+          "instruction": "To the medium bowl of sesame seeds, add the tahini, lemon juice, sesame oil, soy sauce, garlic and water. While whisking constantly, slowly drizzle in the remaining {1/4 cup} of olive oil until smooth. Season with salt and pepper.",
           "ingredients": [
             {"from": "toasted sesame seeds", "qty": "half"},
             {"qty": "2 tablespoons", "item": "tahini"},
@@ -97,13 +97,13 @@
           ]
         },
         {"says": "One reader thought the dressing needed a touch of sweetness.", "tried": [10]},
-        {"says": "Two readers found the dressing too rich. One calls it much too fatty, between the tahini, sesame oil and olive oil, and the other found it bland and heavy and wouldn’t make the salad again.", "tried": [5, 22]},
+        {"says": "Two readers found the dressing heavy or too fatty. One calls it much too fatty, between the tahini, sesame oil and olive oil, and the other found it bland and heavy and wouldn’t make the salad again.", "tried": [5, 22]},
         {
           "says": "One reader left the rest of the olive oil out of the dressing. They also added quinoa, cashews, mint and cilantro, and it was great.",
           "tried": [2],
           "change": [
             {"step": "make-dressing", "item": "extra-virgin olive oil", "remove": true},
-            {"step": "make-dressing", "replace": ["garlic and water. While whisking constantly, slowly drizzle in the olive oil until smooth.", "garlic and water, and whisk until smooth."]}
+            {"step": "make-dressing", "replace": ["garlic and water. While whisking constantly, slowly drizzle in the remaining {1/4 cup} of olive oil until smooth.", "garlic and water, and whisk until smooth."]}
           ]
         },
         {"says": "One reader used a little less than half of the olive oil, figuring that the sesame oil and tahini have the flavor and the olive oil doesn’t. Otherwise they found it a very good way to use winter squash.", "tried": [13]},
@@ -147,7 +147,7 @@
           ]
         },
         {
-          "says": "Two readers used delicata squash, and liked it. Another recommends it if you find raw squash hard to cut, because it is small and easy to handle, has a thinner skin and holds its shape well when roasted.",
+          "says": "Two readers used delicata squash, and liked it. Another recommends it if you find raw squash hard to cut, because it is small and easy to handle, has a thinner skin, holds its shape well when roasted, and is super delicious, skin and all.",
           "tried": [3, 6],
           "said": [20],
           "change": [
@@ -174,7 +174,7 @@
               "step": "roast-squash",
               "replace": [
                 "Heat the oven to 450°F.",
-                "Poke a hole in the whole squash so that it doesn’t explode, and microwave it for 3 to 5 minutes to make it easy to cut. Heat the oven to 450°F."
+                "Poke a hole in the whole squash so that it doesn’t explode, and microwave it for 3 to 5 minutes to make it easy to cut, then cut it up. Heat the oven to 450°F."
               ]
             }
           ]
@@ -194,8 +194,8 @@
             {
               "step": "roast-squash",
               "replace": [
-                "On a large sheet pan, combine the squash and oil, and season with salt and pepper. Toss to coat evenly, then arrange the squash in a single layer",
-                "In a plastic bag, toss the squash with the oil to coat it evenly. Season with salt and pepper, then arrange the squash on a large sheet pan in a single layer"
+                "On a large sheet pan, combine the squash and {2 tablespoons} of the olive oil, and season with salt and pepper. Toss to coat evenly, then arrange the squash in a single layer",
+                "In a plastic bag, toss the squash with {2 tablespoons} of the olive oil to coat it evenly. Season with salt and pepper, then arrange the squash on a large sheet pan in a single layer"
               ]
             }
           ]
@@ -207,7 +207,7 @@
             {"step": "assemble", "item": "scallions", "remove": true},
             {"step": "assemble", "add": {"item": "pecans", "note": "amount not given"}},
             {"step": "assemble", "add": {"item": "dried cranberries", "note": "amount not given"}},
-            {"step": "assemble", "replace": ["on top and drizzle with some of the remaining dressing", "on top, dressed separately with some of the remaining dressing"]},
+            {"step": "assemble", "replace": ["Divide the roasted squash on top and drizzle with some of the remaining dressing.", "Dress the roasted squash separately with some of the remaining dressing, then divide it on top."]},
             {"step": "assemble", "replace": ["some of the scallions and reserved sesame seeds", "some of the pecans, cranberries and reserved sesame seeds"]}
           ]
         },

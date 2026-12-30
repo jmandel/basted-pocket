@@ -6,11 +6,6 @@
   ],
   "misfits": [
     {
-      "source": "3 pounds bone-in, skin-on chicken thighs and legs",
-      "problem": "One weight covers a mix of two cuts, with no split between them. Two rows would need amounts the page does not give, and \"or\" would say to pick one.",
-      "did": "Used \"chicken legs\", which thighs are part of, and named both cuts in the note."
-    },
-    {
       "source": "1 12-ounce beer",
       "problem": "The page does not say whether it is a bottle or a can, and a count needs a container.",
       "did": "Wrote 12 ounces, with \"1 beer\" in the note."
@@ -40,7 +35,7 @@
           "instruction": "With a cleaver, chop the chicken into 2-inch pieces. If you can, use the scraps to make stock. Toss the chicken with the salt and pepper, then cover it with the beer. Marinate in the refrigerator overnight, or for at least a few hours.",
           "minutes": {"wait": "overnight"},
           "ingredients": [
-            {"qty": "3 pounds", "item": "chicken legs", "note": "thighs and legs, bone-in and skin-on"},
+            {"or": [{"qty": "3 pounds", "item": "chicken thighs", "note": "bone-in, skin-on"}, {"qty": "3 pounds", "item": "chicken legs", "note": "bone-in, skin-on"}], "mix": "all"},
             {"qty": "2 teaspoons", "item": "salt"},
             {"qty": "2 teaspoons", "item": "black pepper"},
             {"qty": "12 ounces", "item": "beer", "note": "1 beer, such as Modelo Negra"}
@@ -160,8 +155,8 @@
       ],
       "readers": [
         {
-          "says": "Several readers found the frying too much work or too messy for a home kitchen. One of them used a wok, which they had thought would contain the splatters. Another found it an exceptional amount of work for chicken that was not a great payoff, though they loved the sauce, and one thinks the dish probably works in a restaurant but is too much work at home.",
-          "tried": [1, 9, 12, 25]
+          "says": "Several readers found the frying too much work or too messy for a home kitchen. One of them used a wok, which they had thought would contain the splatters. Another found it an exceptional amount of work for chicken that was not a great payoff, though they loved the sauce, and one thinks the dish probably works in a restaurant but is too much work at home. The reader with the wok would still cook it again, and another, who calls it a process, may well do it again for the result.",
+          "tried": [1, 2, 9, 12, 25]
         },
         {
           "says": "Do not skip frying the chicken twice, says one reader who has made this at least a dozen times. The chicken ends up in the sauce, so you want the skin crispy gone soggy, and not rubbery. Another is not certain that anything was gained by frying it twice and then refrigerating it.",
@@ -171,10 +166,13 @@
         {
           "says": "One reader says to fry the chicken in a deep stock pot or a Dutch oven, which keeps the oil off the cooktop and countertops.",
           "said": [19],
-          "change": [{"step": "fry-chicken", "replace": ["into a wok or a tall, narrow pot.", "into a deep stock pot or a Dutch oven."]}]
+          "change": [
+            {"recipe": {"equipment": [{"item": "cleaver"}, {"item": "deep stock pot or Dutch oven", "qty": "1"}, {"item": "spider or slotted spoon"}]}},
+            {"step": "fry-chicken", "replace": ["into a wok or a tall, narrow pot.", "into a deep stock pot or a Dutch oven."]}
+          ]
         },
         {
-          "says": "Several readers roasted or baked the chicken instead of frying it, and liked the result. One roasted uncut thighs at 450°F for 15 minutes on each side, until brown and crispy. One brushed the pieces with vegetable oil, sprinkled them with salt and baked them on a preheated crisper pan at 240°C (460°F) for 25 minutes. One baked them with a bit of olive oil at 250°C for 40 minutes. Others gave no time, two of them with the oven at 450°F.",
+          "says": "Several readers roasted or baked the chicken instead of frying it, and liked the result. One roasted uncut thighs at 450°F for 15 minutes on each side, until brown and crispy. One brushed the pieces with vegetable oil, sprinkled them with salt and baked them on a preheated crisper pan at 240°C (460°F) for 25 minutes. One baked them with a bit of olive oil at 250°C for 40 minutes. That crisped the chicken and rendered its fat nicely, though they say that everyone’s oven is different. Others gave no time, two of them with the oven at 450°F. One of those two says you can also shallow-fry or sauté the chicken and still end up with a tasty dish.",
           "tried": [6, 18, 21, 22, 23, 28],
           "said": [14]
         },
@@ -183,7 +181,7 @@
           "tried": [23],
           "change": [
             {"recipe": {"equipment": [{"item": "wok", "qty": "1"}]}},
-            {"step": "marinate-chicken", "item": "chicken legs", "set": {"item": "chicken thighs", "note": "bone-in and skin-on"}},
+            {"step": "marinate-chicken", "item": "chicken legs", "remove": true}, {"step": "marinate-chicken", "add": {"qty": "3 pounds", "item": "chicken thighs", "note": "bone-in, skin-on"}},
             {"step": "marinate-chicken", "replace": ["Chop the chicken and marinate it overnight", "Marinate the chicken overnight"]},
             {"step": "marinate-chicken", "replace": ["With a cleaver, chop the chicken into 2-inch pieces. If you can, use the scraps to make stock. Toss the chicken", "Leave the thighs whole. Toss them"]},
             {"step": "marinate-chicken", "replace": ["then cover it with the beer", "then cover them with the beer"]},
@@ -205,7 +203,7 @@
           "tried": [18]
         },
         {
-          "says": "One reader used wings and drumettes, cooked with the air fryer setting on their range at 400 for about 30 minutes, following other readers’ suggestions. There was less oil and no bone shards, and it was fabulous. Another also says to use an air fryer, because it is efficient, easier and neater.",
+          "says": "One reader used wings and drumettes, cooked with the air fryer setting on their range at 400 for about 30 minutes, following other readers’ suggestions. They got the same results with less oil and no bone shards, and it was fabulous. Another also says to use an air fryer, because it is efficient, easier and neater.",
           "tried": [4],
           "said": [15]
         },
@@ -247,11 +245,15 @@
           "tried": [30]
         },
         {
-          "says": "To keep the frying oil, one reader filtered it, once cool, through a paper towel in a sieve set over a funnel, back into its jar. They expect a few more batches from it, kept away from air and light, though it tastes more and more of chicken fat.",
+          "says": "To keep the frying oil, one reader filtered it, once cool, through a paper towel in a sieve set over a funnel, back into its jar. They expect a few more batches from it, kept away from air and light, though it tastes more and more of chicken fat, and will stop using it when it starts to turn rancid.",
           "tried": [17]
         },
         {
-          "says": "One reader says that cooling cooked food on the counter leaves it in the danger zone, between 40°F and 140°F, where bacteria grow. They say to put it in the refrigerator in a shallow pan, not piled up or too close together, unwrapped at first so that it does not go soggy.",
+          "says": "Deep-frying the chicken just until it is cooked does not add much fat to the dish, one reader says, because the steam from the wet meat pushes the fat away.",
+          "said": [17]
+        },
+        {
+          "says": "One reader says that cooling cooked food on the counter leaves it in the danger zone, between 40°F and 140°F, where bacteria grow. They say to put it in the refrigerator in a shallow pan, not piled up or too close together, unwrapped at first so that it does not go soggy, and to wrap it once cool if you plan to store it for more than a few hours.",
           "said": [26]
         },
         {

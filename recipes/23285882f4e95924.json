@@ -1,0 +1,315 @@
+{
+  "id": "23285882f4e95924",
+  "sourceHash": "813274aba988",
+  "corrections": ["The recipe points to a tip about the loaf pan that was not saved. The original page has it."],
+  "misfits": [
+    {
+      "source": "Cut half the remaining whole lemon into thin rounds … (save the other half for another use)",
+      "problem": "Two lemons are bought, but half of one is never used. \"buy\" can only say so in its note.",
+      "did": "Said it in the \"buy\" note, and in the step."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Lemony Turmeric Tea Cake",
+      "yield": "One 9-inch loaf",
+      "totalMinutes": 90,
+      "equipment": [{"item": "4-by-9-inch loaf pan", "qty": "1", "grows": true, "note": "lined with parchment"}],
+      "buy": [
+        {
+          "qty": "2",
+          "item": "lemons",
+          "note": "{1} zested and juiced, half of the other sliced",
+          "gives": ["lemon zest", "lemon juice", "lemon"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "title": "Heat the oven and line the pan",
+          "instruction": "Heat the oven to 350°F. Lightly grease a 4-by-9-inch loaf pan with the cooking spray or butter. Line it with parchment, leaving some overhang on both of the longer sides, so that you can easily lift the cake out after baking.",
+          "ingredients": [{"or": [{"item": "cooking spray", "note": "nonstick, for the pan"}, {"item": "butter", "note": "for the pan"}]}],
+          "makes": "lined pan",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "whisk-flour",
+          "title": "Whisk the dry ingredients",
+          "instruction": "Whisk the flour, baking powder, salt and turmeric in a large bowl.",
+          "ingredients": [
+            {"qty": "1 1/2 cups", "also": "215 g", "item": "all-purpose flour"},
+            {"qty": "2 teaspoons", "item": "baking powder"},
+            {"qty": "1 teaspoon", "item": "kosher salt"},
+            {"qty": "3/4 teaspoon", "item": "ground turmeric"}
+          ],
+          "makes": "flour mixture",
+          "source": ["2.1"]
+        },
+        {
+          "id": "prepare-lemons",
+          "title": "Zest, juice and slice the lemons",
+          "instruction": "Grate the zest from {1} lemon into a medium bowl. Halve that lemon and squeeze the juice into a small bowl. Cut half of the other lemon into thin rounds, discarding the seeds. Save the other half for another use.",
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "lemon zest"},
+            {"qty": "2 tablespoons", "item": "lemon juice"},
+            {"qty": "1/2", "item": "lemon", "note": "cut into thin rounds"}
+          ],
+          "makes": ["grated zest", "squeezed juice", "lemon slices"],
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "mix-wet",
+          "title": "Rub the zest into the sugar and add the wet ingredients",
+          "instruction": "Add the sugar to the lemon zest in the medium bowl. Rub them together with your fingertips until the sugar is fragrant and tinted yellow. Whisk in the sour cream or yogurt, the eggs and the lemon juice until well blended.",
+          "ingredients": [
+            {"from": "grated zest"},
+            {"qty": "1 cup", "also": "200 g", "item": "granulated sugar"},
+            {
+              "or": [
+                {"qty": "3/4 cup", "also": "180 ml", "item": "sour cream"},
+                {"qty": "3/4 cup", "also": "180 ml", "item": "Greek yogurt", "note": "full-fat"}
+              ]
+            },
+            {"qty": "2 large", "item": "eggs"},
+            {"from": "squeezed juice"}
+          ],
+          "makes": "wet mixture",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "make-batter",
+          "title": "Make the batter and fill the pan",
+          "instruction": "Add the wet mixture to the flour mixture with a spatula, stirring just to blend. Fold in the melted butter. Scrape the batter into the prepared pan and smooth the top. Scatter the lemon slices and sugar over it.",
+          "ingredients": [
+            {"from": "flour mixture"},
+            {"from": "wet mixture"},
+            {"qty": "1/2 cup", "also": ["115 g", "1 stick"], "item": "unsalted butter", "note": "melted"},
+            {"from": "lined pan"},
+            {"from": "lemon slices"},
+            {"qty": "2 tablespoons", "item": "granulated sugar", "note": "for sprinkling"}
+          ],
+          "makes": "unbaked cake",
+          "source": ["5.1", "5.2", "5.3", "5.4"]
+        },
+        {
+          "id": "bake-cake",
+          "title": "Bake the cake",
+          "instruction": "Bake until the top is golden brown, the edges pull away from the sides of the pan, and a tester inserted into the center comes out clean, 50 to 60 minutes. If the lemons are getting too dark, lay a piece of foil on top to keep them from burning.",
+          "minutes": {"wait": 50},
+          "ingredients": [{"from": "unbaked cake"}],
+          "makes": "baked cake",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Cool, slice and serve",
+          "instruction": "Let the cake cool before slicing. Serve with whipped cream, or more sour cream or yogurt, if you like.",
+          "ingredients": [
+            {"from": "baked cake"},
+            {"item": "whipped cream", "optional": true},
+            {"or": [{"item": "sour cream"}, {"item": "Greek yogurt"}], "note": "more, for serving", "optional": true}
+          ],
+          "source": ["6.3", "6.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The cake is adapted from “Nothing Fancy: Unfussy Food for Having People Over.” It is so good and so simple to put together that you might come to call it “house cake,” a cake to keep in the house at all times. Just slicing into it makes a bad day better, the baked equivalent of burning sage or palo santo to clear the energy.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Make ahead",
+          "text": "The cake can be baked up to 5 days ahead, wrapped tightly and stored at room temperature. It travels well, and can be brought anywhere for any occasion.",
+          "source": ["6.4", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The lemon slices have to be very thin, several readers say, or the rind is chewy and hard to cut through. One cuts them a millimeter thick or less. Two used a mandoline, and one of them found the slices perfect. But another’s slices were not particularly thin, and came out just right.",
+          "tried": [26, 28, 11, 23, 30],
+          "against": [16],
+          "change": [
+            {"step": "prepare-lemons", "replace": ["Cut half of the other lemon into thin rounds,", "Cut half of the other lemon into very thin rounds, a millimeter thick or less,"]},
+            {"step": "prepare-lemons", "item": "lemon", "set": {"note": "cut into very thin rounds"}}
+          ]
+        },
+        {
+          "says": "Several readers would leave the lemon slices off. One found them bitter and rubbery, though really pretty. One says they turn rubbery and are impossible to cut nicely, so the cake is a mess to serve. One found them weird, even cut on a mandoline, and pulled them off after baking. Three baked the cake without them, and one of those says it is still delicious. Others like the slices: one says not to skip them, because you want the sour kick in that bite, and two love the way they caramelize.",
+          "tried": [19, 29, 31, 13, 15, 27, 6],
+          "against": [11, 10, 26],
+          "change": [
+            {"step": "prepare-lemons", "item": "lemon", "remove": true},
+            {"step": "prepare-lemons", "makes": ["grated zest", "squeezed juice"]},
+            {"step": "prepare-lemons", "replace": ["Zest, juice and slice the lemons", "Zest and juice the lemon"]},
+            {"step": "prepare-lemons", "replace": ["Grate the zest from {1} lemon into", "Grate the zest from the lemon into"]},
+            {"step": "prepare-lemons", "replace": ["Halve that lemon and squeeze", "Halve the lemon and squeeze"]},
+            {"step": "prepare-lemons", "replace": [" Cut half of the other lemon into thin rounds, discarding the seeds. Save the other half for another use.", ""]},
+            {"step": "make-batter", "item": "lemon slices", "remove": true},
+            {"step": "make-batter", "replace": ["Scatter the lemon slices and sugar over it.", "Scatter the sugar over it."]},
+            {"step": "bake-cake", "replace": [" If the lemons are getting too dark, lay a piece of foil on top to keep them from burning.", ""]},
+            {"recipe": {"buy": [{"qty": "1", "item": "lemon", "note": "zested and juiced", "gives": ["lemon zest", "lemon juice"]}]}}
+          ]
+        },
+        {"says": "In place of the slices, one reader plans to sprinkle the top with zest and sugar next time, and another with just sugar.", "said": [29, 31]},
+        {
+          "says": "If you are not keen on the lemon slices, one reader suggests grating some fresh ginger, mixing it with turbinado or demerara sugar, and spreading it on top before baking. It caramelizes, and gives the top a nice crispy texture.",
+          "said": [14]
+        },
+        {
+          "says": "One reader says to quarter the lemon slices and arrange them in a pattern on top, which makes slicing and chewing easier.",
+          "said": [24],
+          "change": [
+            {"step": "prepare-lemons", "replace": ["into thin rounds, discarding the seeds.", "into thin rounds, discarding the seeds, then quarter the rounds."]},
+            {"step": "make-batter", "replace": ["Scatter the lemon slices and sugar over it.", "Arrange the lemon slices on top in a pretty pattern, and scatter the sugar over them."]}
+          ]
+        },
+        {
+          "says": "One reader, who had not made this cake, knows about baking whole lemon slices from making shaker lemon pies. They say to use thin-skinned lemons, such as Meyer lemons, and to partly freeze them before slicing, so that you can cut them as thin as possible.",
+          "said": [18],
+          "change": [
+            {"step": "prepare-lemons", "replace": ["Cut half of the other lemon into thin rounds,", "Partly freeze the other lemon, then cut half of it into rounds as thin as possible,"]}
+          ]
+        },
+        {
+          "says": "One reader suggests simmering the lemon slices in equal parts sugar and water, just enough to cover them, to make candied slices. Another also thinks that blanching or candying them first might make them nicer to eat.",
+          "said": [21, 19],
+          "change": [
+            {"step": "prepare-lemons", "add": {"item": "granulated sugar", "note": "for simmering the slices, as much as the water"}},
+            {"step": "prepare-lemons", "add": {"item": "water", "note": "for simmering the slices, just enough to cover them with the sugar"}},
+            {"step": "prepare-lemons", "replace": ["discarding the seeds.", "discarding the seeds. Simmer the slices in equal parts sugar and water, just enough to cover them."]}
+          ]
+        },
+        {
+          "says": "To make the cake more lemony, one reader lays very thin lemon slices on the bottom of the pan before adding the batter, and they melt into the cake. The slices for the top and the bottom sit in a bowl with sugar for a while first.",
+          "tried": [23],
+          "change": [
+            {"step": "prepare-lemons", "add": {"item": "lemon", "note": "more, cut into very thin rounds for the bottom of the pan, amount not given"}},
+            {"step": "prepare-lemons", "add": {"item": "granulated sugar", "note": "for the lemon slices, amount not given"}},
+            {"step": "prepare-lemons", "replace": ["Cut half of the other lemon into thin rounds, discarding the seeds.", "Cut half of the other lemon into very thin rounds, along with more slices for the bottom of the pan, discarding the seeds. Let all the slices sit in a bowl with sugar for a while."]},
+            {"step": "make-batter", "replace": ["Scrape the batter into the prepared pan and smooth the top. Scatter the lemon slices and sugar over it.", "Lay some of the lemon slices on the bottom of the prepared pan. Scrape in the batter and smooth the top. Scatter the rest of the slices and the sugar over it."]}
+          ]
+        },
+        {"says": "Use the full 2 tablespoons of sugar on top, one reader says. It takes away the bitterness of the lemon slices and adds some needed sweetness.", "tried": [22]},
+        {"says": "It takes more than two lemons to give 2 tablespoons of zest, one reader says.", "tried": [22]},
+        {
+          "says": "The baking time varied. At 60 minutes one reader’s cake was still quite moist inside, and a toothpick did not come out clean, but they took it out and it was baked perfectly. Another’s took just over 60 minutes. One needed more than 90 minutes in an 8 1/2-by-4 1/2-inch metal pan, and called the cake dense but delicious. One, who had doubled the recipe and used oil, among other changes, was done at 40 to 45 minutes, and says longer would have been too dry.",
+          "tried": [22, 16, 4, 3]
+        },
+        {
+          "says": "A 9-by-5-inch loaf pan worked fine for one reader, who says to watch the cooking time.",
+          "tried": [28],
+          "change": [
+            {"step": "prepare-pan", "replace": ["4-by-9-inch loaf pan", "9-by-5-inch loaf pan"]},
+            {"recipe": {"equipment": [{"item": "9-by-5-inch loaf pan", "qty": "1", "grows": true, "note": "lined with parchment"}]}}
+          ]
+        },
+        {
+          "says": "One reader baked 15 mini loaves in a silicone pan, each cup two-thirds full, for 15 minutes at 350°F. They used cooking spray and no parchment, and the loaves came out perfectly. The tops did not brown in that time, so they broiled them just a bit at the end to color them and caramelize the lemons.",
+          "tried": [5]
+        },
+        {
+          "says": "One reader, who wanted more crispy edges, baked the batter in a madeleine pan for about 18 to 20 minutes, without the sliced lemon. It made 2 dozen.",
+          "tried": [27]
+        },
+        {"says": "One reader baked the cake in a round metal cake pan greased with butter and sprinkled with sugar. Another used a Nordic Ware Citrus Twist pan and finished the cake with a lemon glaze. Both were very happy with it.", "tried": [7, 15]},
+        {
+          "says": "Two readers used gluten-free flour. One used Krusteaz all-purpose. The other used Cup4Cup, and needed about 65 to 70 minutes of baking, which is normal for them with gluten-free flour.",
+          "tried": [7, 31],
+          "change": [{"step": "whisk-flour", "item": "all-purpose flour", "set": {"item": "gluten-free flour", "also": null, "note": "an all-purpose blend"}}]
+        },
+        {
+          "says": "A mix of sour cream and yogurt works, say three readers who used what they had. One of them used low-fat yogurt.",
+          "tried": [2, 15, 16]
+        },
+        {
+          "says": "One reader had no Greek yogurt or sour cream, and used regular yogurt. It turned out great.",
+          "tried": [10],
+          "change": [
+            {"step": "mix-wet", "item": "sour cream", "remove": true},
+            {"step": "mix-wet", "add": {"qty": "3/4 cup", "also": "180 ml", "item": "plain yogurt"}},
+            {"step": "mix-wet", "replace": ["Whisk in the sour cream or yogurt,", "Whisk in the yogurt,"]}
+          ]
+        },
+        {
+          "says": "One reader, who has made the cake many times, also makes it with olive oil for the butter and plant-based yogurt for the sour cream, but keeps the eggs. Both versions get raves.",
+          "tried": [6],
+          "change": [
+            {"step": "make-batter", "item": "unsalted butter", "set": {"item": "olive oil", "also": null, "note": null}},
+            {"step": "make-batter", "replace": ["Fold in the melted butter.", "Fold in the olive oil."]},
+            {"step": "mix-wet", "item": "sour cream", "remove": true},
+            {"step": "mix-wet", "add": {"qty": "3/4 cup", "also": "180 ml", "item": "plant-based yogurt"}},
+            {"step": "mix-wet", "replace": ["Whisk in the sour cream or yogurt,", "Whisk in the plant-based yogurt,"]}
+          ]
+        },
+        {
+          "says": "Two readers’ cakes were dense, though delicious. Two others call the cake light, or super soft and crumbly.",
+          "tried": [9, 4, 1, 11]
+        },
+        {
+          "says": "One reader suggests using three egg whites and one yolk, whipping the whites to soft peaks and folding them into the batter at the end.",
+          "said": [8],
+          "change": [
+            {"step": "mix-wet", "item": "eggs", "remove": true},
+            {"step": "mix-wet", "add": {"qty": "1", "item": "egg yolk"}},
+            {"step": "mix-wet", "replace": ["the eggs and the lemon juice", "the egg yolk and the lemon juice"]},
+            {"step": "make-batter", "add": {"qty": "3", "item": "egg whites"}},
+            {"step": "make-batter", "replace": ["Fold in the melted butter.", "Fold in the melted butter. Whip the egg whites to soft peaks and fold them into the batter."]}
+          ]
+        },
+        {
+          "says": "Not everyone finds it exciting. For one reader it tastes good, but they do not get the hype. Another liked the texture and the cheerful color, but found it did not have much flavor and needs something to punch it up. That reader had doubled the recipe, used oil and a little whole wheat flour, and used soy milk with lemon juice.",
+          "tried": [13, 3]
+        },
+        {"says": "Two readers increased the lemon and the turmeric. One doubled the lemon and probably used extra turmeric, and the other added a bit more lemon juice. A third also likes more turmeric.", "tried": [7, 16, 23]},
+        {
+          "says": "Two readers added cardamom. One used a teaspoon, which gives the cake a slight spicy, savory flavor, and will reduce the sugar a bit next time.",
+          "tried": [23, 16],
+          "change": [
+            {"step": "whisk-flour", "add": {"qty": "1 teaspoon", "item": "ground cardamom"}},
+            {"step": "whisk-flour", "replace": ["salt and turmeric", "salt, turmeric and cardamom"]}
+          ]
+        },
+        {"says": "One reader has added grated fresh ginger.", "tried": [23]},
+        {
+          "says": "One reader was short of lemons, and added some lime and orange zest. They put slices of both lemon and orange on top.",
+          "tried": [16]
+        },
+        {
+          "says": "One reader says that Meyer lemons worked beautifully.",
+          "tried": [15],
+          "change": [
+            {"step": "prepare-lemons", "item": "lemon zest", "set": {"item": "Meyer lemon zest"}},
+            {"step": "prepare-lemons", "item": "lemon juice", "set": {"note": "from a Meyer lemon"}},
+            {"step": "prepare-lemons", "item": "lemon", "set": {"item": "Meyer lemon"}},
+            {"recipe": {"buy": [{"qty": "2", "item": "Meyer lemons", "note": "{1} zested and juiced, half of the other sliced", "gives": ["Meyer lemon zest", "lemon juice", "Meyer lemon"]}]}}
+          ]
+        },
+        {
+          "says": "Saffron works wonderfully well instead of turmeric, one reader says.",
+          "tried": [25],
+          "change": [
+            {"step": "whisk-flour", "item": "ground turmeric", "set": {"item": "saffron", "qty": null, "note": "amount not given"}},
+            {"step": "whisk-flour", "replace": ["salt and turmeric", "salt and saffron"]}
+          ]
+        },
+        {
+          "says": "Readers like that the cake is not too sweet. One would still take out 1 or 2 tablespoons of sugar next time, because they do not like sweet things.",
+          "tried": [1, 20, 27, 30]
+        },
+        {
+          "says": "Two readers finished the cake with a lemon glaze, one of them made with lemon juice and powdered sugar. If you want it a little sweeter, another thinks a light lemon glaze would be perfect.",
+          "tried": [3, 15],
+          "said": [27],
+          "change": [
+            {"step": "serve", "add": {"item": "lemon juice", "note": "for a glaze, amount not given"}},
+            {"step": "serve", "add": {"item": "powdered sugar", "note": "for a glaze, amount not given"}},
+            {"step": "serve", "replace": ["Let the cake cool before slicing.", "Let the cake cool. Mix the lemon juice and powdered sugar into a glaze and spread it over the cake before slicing."]}
+          ]
+        },
+        {"says": "The cake keeps well, one reader says. Another finds that it gets more moist when it is wrapped and stored at room temperature for 1 to 5 days.", "tried": [22, 28]}
+      ]
+    }
+  ],
+  "readersSkipped": [12, 17]
+}

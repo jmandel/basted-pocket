@@ -1,0 +1,347 @@
+{
+  "id": "e49dd59b99cfb1d5",
+  "sourceHash": "93df01ea90f9",
+  "corrections": [
+    "The introduction says to add sugar to tart tomatoes in Step 2, but in the page’s own steps the tomatoes are cooked in step 3. The sugar is given where the tomatoes are."
+  ],
+  "misfits": [
+    {
+      "source": "2 tablespoons extra-virgin olive oil … enough olive oil to lightly coat the bottom of the pan (about 1 tablespoon) … Repeat with the remaining gnocchi and olive oil",
+      "problem": "An amount used once per batch cannot be put on the ingredient row, which can only hold the total.",
+      "did": "Gave the total of 2 tablespoons on the row, and the amount for each batch in the note and the instruction."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Crispy Gnocchi With Burst Tomatoes and Mozzarella",
+      "yield": "Serves 4",
+      "totalMinutes": 25,
+      "equipment": [
+        {"item": "large (12-inch) skillet", "qty": "1", "grows": true, "note": "it goes under the broiler"},
+        {"item": "lid or baking sheet", "note": "to cover the skillet"}
+      ],
+      "steps": [
+        {
+          "id": "heat-broiler",
+          "title": "Heat the broiler",
+          "instruction": "Set a rack about 6 inches from the heat source and heat the broiler.",
+          "ingredients": [],
+          "source": ["1.1"]
+        },
+        {
+          "id": "brown-gnocchi",
+          "title": "Brown the gnocchi",
+          "instruction": "Brown the gnocchi in {2} batches. For each batch, heat enough oil to lightly coat the bottom of a large (12-inch) skillet, about {=1 tablespoon}, over medium-high heat. Add half of the gnocchi, breaking up any that are stuck together. Cover with a lid or baking sheet and cook, undisturbed, until golden brown on one side, 2 to 4 minutes. Transfer to a medium bowl, then brown the rest with the remaining oil.",
+          "minutes": {"active": 2, "per": "batch"},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil", "note": "half for each batch"},
+            {"qty": "2 (12- to 18-ounce) packages", "item": "potato gnocchi", "note": "shelf-stable or refrigerated"}
+          ],
+          "asides": [{"kind": "know", "text": "There is no need to boil store-bought gnocchi. Browning them in the pan is enough to give crispy outsides and chewy middles."}],
+          "makes": "browned gnocchi",
+          "source": ["2.1", "2.2", "2.3", "2.4", "2.5", "intro.2"]
+        },
+        {
+          "id": "burst-tomatoes",
+          "title": "Brown the butter and burst the tomatoes",
+          "instruction": "Add the butter to the skillet and cook over medium-high heat, stirring often, until golden brown and toasty, 1 to 2 minutes. Add the garlic, red-pepper flakes, salt and pepper, lowering the heat slightly if you need to so that nothing scorches. Add the tomatoes and water and cook, shaking the pan occasionally, until the tomatoes have softened and the liquid has thickened slightly, 4 to 6 minutes. Smash the tomatoes as they burst to help them along into a bright sauce.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "unsalted butter"},
+            {"qty": "4 cloves", "item": "garlic", "note": "thinly sliced"},
+            {"qty": "1/4 teaspoon", "item": "red-pepper flakes"},
+            {"qty": "1 1/2 teaspoons", "item": "kosher salt"},
+            {"item": "black pepper", "note": "a few grinds"},
+            {"qty": "2 pints", "item": "small tomatoes", "note": "such as cherry, grape or Sungold"},
+            {"qty": "3 tablespoons", "item": "water"},
+            {"qty": "1/2 teaspoon", "item": "sugar", "note": "only if the tomatoes are more tart than sweet"}
+          ],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "Taste your tomatoes. If they are more tart than sweet, add the sugar. The page says to do this in its Step 2, which is browning the gnocchi, before there are any tomatoes in the pan."
+            }
+          ],
+          "makes": "burst tomato sauce",
+          "source": ["3.1", "3.2", "3.3", "3.4", "intro.5", "intro.6"]
+        },
+        {
+          "id": "broil",
+          "title": "Add the mozzarella and broil",
+          "instruction": "Add the gnocchi to the skillet, with the basil if using. Stir to coat, then shake everything into an even layer. Dot with the mozzarella and drizzle lightly with oil. Broil until the cheese is molten and browned in spots and the tomatoes are blistered in spots, 2 to 4 minutes.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"from": "burst tomato sauce"},
+            {"from": "browned gnocchi"},
+            {"qty": "1/4 cup", "item": "basil", "note": "leaves, thinly sliced or torn", "optional": true},
+            {"qty": "8 ounces", "item": "fresh mozzarella", "note": "cut or torn into 1/2-inch pieces"},
+            {"item": "extra-virgin olive oil", "note": "more, for drizzling"}
+          ],
+          "makes": "broiled gnocchi",
+          "source": ["4.1", "4.2", "4.3", "intro.7"]
+        },
+        {
+          "id": "serve",
+          "title": "Top and serve",
+          "instruction": "Top with more basil, red-pepper flakes and black pepper, as you like.",
+          "ingredients": [
+            {"from": "broiled gnocchi"},
+            {"item": "basil", "note": "more, for serving"},
+            {"item": "red-pepper flakes", "note": "more, for serving"},
+            {"item": "black pepper", "note": "more, for serving"}
+          ],
+          "source": ["4.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is like a faster version of baked pasta. The gnocchi are an exciting mix of crispy outsides and chewy middles, studded with juicy tomatoes and melty pockets of mozzarella.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        },
+        {
+          "title": "Tomatoes",
+          "text": "Cherry tomatoes are reliably more flavorful all year than larger, more watery varieties such as beefsteak and heirloom.",
+          "source": ["intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader warns not to sear the gnocchi as directed, because they will burn. Leave them uncovered and toss them constantly until they are golden brown. They call the dish simply stellar otherwise. Another agrees with this way of treating the gnocchi.",
+          "tried": [3, 15],
+          "change": [
+            {
+              "step": "brown-gnocchi",
+              "replace": [
+                "Cover with a lid or baking sheet and cook, undisturbed, until golden brown on one side, 2 to 4 minutes.",
+                "Leave the pan uncovered and toss the gnocchi constantly until golden brown."
+              ]
+            },
+            {"step": "brown-gnocchi", "minutes": null}
+          ]
+        },
+        {
+          "says": "One reader found that the gnocchi need far more than 2 to 4 minutes to turn golden brown. Another took the extra time to brown them really well.",
+          "tried": [2, 8]
+        },
+        {
+          "says": "Browning the gnocchi on only one side left them a bit gummy in the finished dish, one reader found.",
+          "tried": [25]
+        },
+        {
+          "says": "One reader suggests broiling the gnocchi on a sheet pan with olive oil instead. They can all be done at once while you start the sauce.",
+          "said": [18]
+        },
+        {
+          "says": "One reader browns the gnocchi in butter, {=2 tablespoons} for each batch.",
+          "tried": [21],
+          "change": [
+            {"step": "brown-gnocchi", "item": "extra-virgin olive oil", "set": {"qty": "4 tablespoons", "item": "butter"}},
+            {
+              "step": "brown-gnocchi",
+              "replace": [
+                "heat enough oil to lightly coat the bottom of a large (12-inch) skillet, about {=1 tablespoon}, over medium-high heat",
+                "heat {=2 tablespoons} of butter in a large (12-inch) skillet over medium-high heat"
+              ]
+            },
+            {"step": "brown-gnocchi", "replace": ["with the remaining oil", "with the remaining butter"]}
+          ]
+        },
+        {
+          "says": "Remember to set the browned gnocchi aside in a bowl. One reader, not thinking, missed that the second time they made the dish, and wishes the step were clearer. It still tasted good.",
+          "tried": [5]
+        },
+        {
+          "says": "One reader takes the pan off the heat to brown the butter, so that the residual heat does the work without scorching the butter or the thinly sliced garlic. The pan can go back on once it has cooled a bit.",
+          "tried": [15],
+          "change": [
+            {
+              "step": "burst-tomatoes",
+              "replace": [
+                "Add the butter to the skillet and cook over medium-high heat, stirring often, until golden brown and toasty, 1 to 2 minutes. Add the garlic, red-pepper flakes, salt and pepper, lowering the heat slightly if you need to so that nothing scorches.",
+                "Take the skillet off the heat. Add the butter and let it brown in the residual heat, stirring often, until golden brown and toasty. Add the garlic, red-pepper flakes, salt and pepper. When the pan has cooled a bit, put it back over medium-high heat, lowering the heat slightly if you need to so that nothing scorches."
+              ]
+            },
+            {"step": "burst-tomatoes", "minutes": {"active": 4}}
+          ]
+        },
+        {"says": "One reader who loves salt still found this too salty.", "tried": [7]},
+        {
+          "says": "Readers used more garlic. One used 5 cloves in a half recipe, and another uses 6 to 8, depending on their size.",
+          "tried": [20, 21],
+          "change": [{"step": "burst-tomatoes", "item": "garlic", "set": {"qty": "6 to 8 cloves"}}]
+        },
+        {
+          "says": "One reader suggests a tablespoon of minced garlic, to marinate with the tomatoes.",
+          "said": [16],
+          "change": [{"step": "burst-tomatoes", "item": "garlic", "set": {"qty": "1 tablespoon", "note": "minced"}}]
+        },
+        {
+          "says": "One reader suggests replacing the water with white wine.",
+          "said": [11],
+          "change": [
+            {"step": "burst-tomatoes", "item": "water", "set": {"item": "white wine"}},
+            {"step": "burst-tomatoes", "replace": ["tomatoes and water", "tomatoes and wine"]}
+          ]
+        },
+        {
+          "says": "Another says to add a splash of white wine along with the water, maybe in place of a tablespoon of it. They say it takes the dish to the next level.",
+          "said": [26],
+          "change": [
+            {"step": "burst-tomatoes", "item": "water", "set": {"qty": "2 tablespoons"}},
+            {"step": "burst-tomatoes", "add": {"qty": "1 tablespoon", "item": "white wine"}},
+            {"step": "burst-tomatoes", "replace": ["tomatoes and water", "tomatoes, water and wine"]}
+          ]
+        },
+        {
+          "says": "One reader suggests using chicken broth in place of the water.",
+          "said": [16],
+          "change": [
+            {"step": "burst-tomatoes", "item": "water", "set": {"item": "chicken broth"}},
+            {"step": "burst-tomatoes", "replace": ["tomatoes and water", "tomatoes and broth"]}
+          ]
+        },
+        {
+          "says": "One reader used slightly less butter, and chicken broth to make up for the lost liquid. The dish was delicious.",
+          "tried": [24]
+        },
+        {
+          "says": "A light drizzle of honey helps the tomato flavor pop, one reader says, and contrasts nicely with the red pepper.",
+          "said": [16],
+          "change": [
+            {"step": "serve", "add": {"item": "honey", "note": "a light drizzle"}},
+            {"step": "serve", "replace": ["as you like.", "as you like, and a light drizzle of honey."]}
+          ]
+        },
+        {
+          "says": "Two readers suggest nuts. One would add your favorite for texture, and suggests pine nuts. The other made the dish without, and says pine nuts, walnuts or hazelnuts would have been a nice addition.",
+          "said": [16, 24]
+        },
+        {
+          "says": "Several readers added sausage, and liked it. One used spicy Italian sausage, browned and crumbled, as a base, and would otherwise add more herbs because the dish could be a bit bland. One used ground Italian sausage, along with only about half of the tomatoes. One added Italian sausage that was already grilled and sliced.",
+          "tried": [6, 13, 21]
+        },
+        {
+          "says": "One reader sautéed chicken breast with Italian seasoning, basil, salt and pepper before cooking the gnocchi, set it aside, and added it back with the gnocchi. It was delicious, and took no time at all.",
+          "tried": [4],
+          "change": [
+            {
+              "step": "heat-broiler",
+              "addStep": {
+                "id": "cook-chicken",
+                "title": "Sauté the chicken",
+                "instruction": "Sauté the chicken with the Italian seasoning, basil, salt and pepper, then set it aside.",
+                "ingredients": [
+                  {"item": "chicken breast", "note": "amount not given"},
+                  {"item": "Italian seasoning", "note": "some"},
+                  {"item": "basil", "note": "amount not given"},
+                  {"item": "salt", "note": "amount not given"},
+                  {"item": "black pepper", "note": "amount not given"}
+                ],
+                "makes": "cooked chicken"
+              }
+            },
+            {"step": "broil", "add": {"from": "cooked chicken"}},
+            {"step": "broil", "replace": ["Add the gnocchi to the skillet,", "Add the gnocchi and chicken to the skillet,"]}
+          ]
+        },
+        {
+          "says": "To make a more substantial meal with more protein, one reader adds a large crown of broccoli, chopped into florets, and two 15-ounce cans of chickpeas. They do not say when.",
+          "tried": [9]
+        },
+        {"says": "One reader found it perfect as written, and very versatile. They added protein and more vegetables the second time.", "tried": [10]},
+        {
+          "says": "One reader makes their own version of crispy gnocchi with burst tomatoes, and suggests changing the vegetable to blistered green beans or caramelized cabbage. They had never thought to add mozzarella and broil it.",
+          "said": [19]
+        },
+        {
+          "says": "For anyone who avoids nightshades, one reader says the dish is endlessly adaptable. They made it with butternut squash, celeriac and basil oil.",
+          "tried": [28]
+        },
+        {
+          "says": "One reader’s wife called it perfect, but asked for more tomatoes. They used grape tomatoes, which made a very flavorful sauce. Another made do with about half of the tomatoes, and found it delicious, with ground Italian sausage added.",
+          "tried": [13, 20]
+        },
+        {
+          "says": "One reader had no cherry tomatoes or basil. After the garlic and pepper flakes went in, they added a half pint of a friend’s pasta sauce, and returned the gnocchi two minutes later. It was quick and delicious.",
+          "tried": [27],
+          "change": [
+            {"step": "burst-tomatoes", "item": "small tomatoes", "remove": true},
+            {"step": "burst-tomatoes", "item": "water", "remove": true},
+            {"step": "burst-tomatoes", "item": "sugar", "remove": true},
+            {"step": "burst-tomatoes", "add": {"qty": "1/2 pint", "item": "pasta sauce"}},
+            {"step": "burst-tomatoes", "replace": ["Brown the butter and burst the tomatoes", "Brown the butter and add the sauce"]},
+            {
+              "step": "burst-tomatoes",
+              "replace": [
+                "Add the tomatoes and water and cook, shaking the pan occasionally, until the tomatoes have softened and the liquid has thickened slightly, 4 to 6 minutes. Smash the tomatoes as they burst to help them along into a bright sauce.",
+                "Add the pasta sauce and cook for 2 minutes."
+              ]
+            },
+            {
+              "step": "burst-tomatoes",
+              "replace": [
+                "Taste your tomatoes. If they are more tart than sweet, add the sugar. The page says to do this in its Step 2, which is browning the gnocchi, before there are any tomatoes in the pan.",
+                ""
+              ]
+            },
+            {"step": "burst-tomatoes", "minutes": {"active": 3}},
+            {"step": "burst-tomatoes", "makes": "tomato sauce"},
+            {"step": "broil", "item": "burst tomato sauce", "remove": true},
+            {"step": "broil", "add": {"from": "tomato sauce"}},
+            {"step": "broil", "item": "basil", "remove": true},
+            {"step": "broil", "replace": ["Add the gnocchi to the skillet, with the basil if using.", "Add the gnocchi to the skillet."]},
+            {"step": "broil", "replace": ["is molten and browned in spots and the tomatoes are blistered in spots", "is molten and browned in spots"]},
+            {"step": "serve", "item": "basil", "remove": true},
+            {"step": "serve", "replace": ["more basil, red-pepper flakes", "more red-pepper flakes"]}
+          ]
+        },
+        {
+          "says": "One reader’s picky children loved it, and so did their husband, who is not a fan of cooked tomatoes and is now a convert.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader added capers. Next time they may fry them after the gnocchi, take them out, and use them as a topping. Another thinks capers, and maybe some olives, would go well.",
+          "tried": [2],
+          "said": [20]
+        },
+        {"says": "Don’t skimp on the basil, says one reader who calls the dish perfect.", "tried": [29]},
+        {
+          "says": "One reader uses fontina and Parmesan in place of the fresh mozzarella. They find it less chewy, and think it goes better with the rest of the dish.",
+          "tried": [21],
+          "change": [
+            {"step": "broil", "item": "fresh mozzarella", "remove": true},
+            {"step": "broil", "add": {"item": "fontina", "note": "amount not given"}},
+            {"step": "broil", "add": {"item": "Parmesan", "note": "amount not given"}},
+            {"step": "broil", "replace": ["Add the mozzarella and broil", "Add the cheese and broil"]},
+            {"step": "broil", "replace": ["Dot with the mozzarella", "Top with the fontina and Parmesan"]}
+          ]
+        },
+        {"says": "One reader thinks the recipe should say that the skillet has to be oven-proof.", "said": [22]},
+        {
+          "says": "One reader put the skillet in a 400°F oven for about 5 minutes instead of under the broiler, and it worked really well.",
+          "tried": [23],
+          "change": [
+            {"step": "heat-broiler", "replace": ["Heat the broiler", "Heat the oven"]},
+            {"step": "heat-broiler", "replace": ["Set a rack about 6 inches from the heat source and heat the broiler.", "Heat the oven to 400°F."]},
+            {"step": "broil", "replace": ["Add the mozzarella and broil", "Add the mozzarella and bake"]},
+            {
+              "step": "broil",
+              "replace": [
+                "Broil until the cheese is molten and browned in spots and the tomatoes are blistered in spots, 2 to 4 minutes.",
+                "Bake for about 5 minutes."
+              ]
+            },
+            {"step": "broil", "minutes": {"wait": 5}}
+          ]
+        },
+        {
+          "says": "One reader says to eat it the next day. The flavors developed overnight, and the leftovers were amazing. Another halved the recipe for two people, still with all 8 ounces of the mozzarella, and will not make the mistake of halving it again, because they want leftovers.",
+          "tried": [2, 20]
+        },
+        {"says": "The best refrigerated gnocchi are by Rana, one reader says.", "said": [17]}
+      ]
+    }
+  ],
+  "readersSkipped": [12, 14]
+}

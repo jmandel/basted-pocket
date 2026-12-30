@@ -12,7 +12,7 @@
         {
           "id": "shape-meatballs",
           "title": "Mix and shape the meatballs",
-          "instruction": "Set aside about {2 tablespoons} of the dill for garnish. In a medium bowl, gently combine the rest of the dill with everything else, without squeezing too hard or overworking the meat. Lightly wet your palms and shape the mixture into small balls about 1 1/2 inches across, a little smaller than a golf ball. You will have approximately {25} balls.",
+          "instruction": "Set aside about {2 tablespoons} of the dill for garnish. In a medium bowl, gently combine the rest of the dill with the chicken or turkey, feta, {1/4 cup} of the oats, the grated half of the onion, the cumin, {1/2 teaspoon} of the turmeric and {1 teaspoon} of salt, without squeezing too hard or overworking the meat. Lightly wet your palms and shape the mixture into small balls about 1 1/2 inches across, a little smaller than a golf ball. You will have approximately {25} balls.",
           "ingredients": [
             {"or": [
               {"qty": "1 pound", "item": "ground chicken", "note": "preferably dark meat"},
@@ -33,7 +33,7 @@
         {
           "id": "cook-onion",
           "title": "Soften the onion with the spices",
-          "instruction": "Heat the oil in a large Dutch oven or wide pot over medium heat until shimmering. Add the onion, season it with salt, and cook, stirring occasionally, until it begins to soften, about 2 minutes. Add the turmeric and red-pepper flakes, and stir until fragrant, about 30 seconds.",
+          "instruction": "Heat the oil in a large Dutch oven or wide pot over medium heat until shimmering. Add the diced onion, season it with salt, and cook, stirring occasionally, until it begins to soften, about 2 minutes. Add the remaining {1 tablespoon} of turmeric and the red-pepper flakes, and stir until fragrant, about 30 seconds.",
           "minutes": {"active": 2},
           "ingredients": [
             {"qty": "3 tablespoons", "item": "olive oil"},
@@ -57,7 +57,7 @@
         {
           "id": "simmer-soup",
           "title": "Simmer the soup",
-          "instruction": "Pour in the broth or water and the oats, then gently tilt the pot to the right and left to distribute them without disturbing the meatballs. Bring to a gentle boil, then immediately reduce the heat to keep an active simmer. Season with salt. Cook until the oats have softened and the meatballs are cooked through, about 4 minutes more. Stir gently now and then to make sure nothing is sticking to the bottom. The oats thicken the broth and give it a pleasant texture.",
+          "instruction": "Pour in the broth or water and the remaining oats, then gently tilt the pot to the right and left to distribute them without disturbing the meatballs. Bring to a gentle boil, then immediately reduce the heat to keep an active simmer. Season with salt. Cook until the oats have softened and the meatballs are cooked through, about 4 minutes more. Stir gently now and then to make sure nothing is sticking to the bottom. The oats thicken the broth and give it a pleasant texture.",
           "minutes": {"active": 4},
           "ingredients": [
             {"from": "browned meatballs"},
@@ -110,7 +110,7 @@
             {"step": "simmer-soup", "item": "browned meatballs", "remove": true},
             {"step": "simmer-soup", "add": {"from": "spiced onion"}},
             {"step": "simmer-soup", "add": {"from": "baked meatballs"}},
-            {"step": "simmer-soup", "replace": ["Pour in the broth or water and the oats", "Add the baked meatballs to the onion. Pour in the broth or water and the oats"]},
+            {"step": "simmer-soup", "replace": ["Pour in the broth or water and the remaining oats", "Add the baked meatballs to the onion. Pour in the broth or water and the remaining oats"]},
             {
               "recipe": {
                 "equipment": [
@@ -135,45 +135,50 @@
             {
               "step": "simmer-soup",
               "replace": [
-                "Pour in the broth or water and the oats, then gently tilt the pot to the right and left to distribute them without disturbing the meatballs.",
-                "Add {1 cup} of the broth or water to the skillet and simmer for 4 minutes. In a large pot, combine the rest of the broth or water with the oats, then transfer everything from the skillet to the pot."
+                "Pour in the broth or water and the remaining oats, then gently tilt the pot to the right and left to distribute them without disturbing the meatballs.",
+                "Add {1 cup} of the broth or water to the skillet and simmer for 4 minutes. In a large pot, combine the rest of the broth or water with the remaining oats, then transfer everything from the skillet to the pot."
               ]
             },
             {"recipe": {"equipment": [{"item": "nonstick skillet", "qty": "1"}, {"item": "large Dutch oven or wide pot", "qty": "1"}]}}
           ]
         },
         {
-          "says": "The pot needs a wide base. Two dozen meatballs did not fit in one reader’s soup pot, so they sautéed half separately and added them back. Another had 18 meatballs, and all of them fit in a Dutch oven.",
+          "says": "Two dozen meatballs did not fit in one reader’s soup pot, so they sautéed half separately and added them back. They plan to buy a pot with a bigger surface area. Another had 18 meatballs, and all of them fit in a Dutch oven.",
           "tried": [1, 30]
         },
         {"says": "One reader ended up with 18 meatballs and will make them a tad smaller next time. They will also make sure all the feta is well crumbled, because they had ignored some of the bigger pieces.", "tried": [3]},
         {
           "says": "Grating a red onion was not easy for one reader, who minced it instead, and that was fine. Another did not grate it either. They minced it finely, then smashed some of it with the side of the knife.",
           "tried": [3, 22],
-          "change": [{"step": "shape-meatballs", "item": "red onion", "set": {"note": "finely minced"}}]
+          "change": [
+            {"step": "shape-meatballs", "item": "red onion", "set": {"note": "finely minced"}},
+            {"step": "shape-meatballs", "replace": ["the grated half of the onion", "the minced half of the onion"]}
+          ]
         },
         {"says": "Watch the heat when you sauté the onion, says one reader, whose onion burned a bit.", "tried": [22]},
         {
-          "says": "Several readers put orzo in the soup in place of the oats, and kept the oats in the meatballs. One used 1/2 cup, for a more brothy finish, and says it is awesome.",
+          "says": "Several readers used orzo in place of the oats, and two of them say they kept the oats in the meatballs. One used 1/2 cup of orzo in the soup, for a more brothy finish, and says it is awesome. Another would swap it in again.",
           "tried": [20, 25, 26, 27],
           "change": [
             {"step": "simmer-soup", "item": "old-fashioned rolled oats", "set": {"item": "orzo"}},
-            {"step": "simmer-soup", "replace": ["the oats, then gently", "the orzo, then gently"]},
-            {"step": "simmer-soup", "replace": ["until the oats have softened", "until the orzo has softened"]},
+            {"step": "simmer-soup", "replace": ["the remaining oats, then gently", "the orzo, then gently"]},
+            {"step": "simmer-soup", "replace": ["until the oats have softened and the meatballs are cooked through, about 4 minutes more", "until the orzo has softened and the meatballs are cooked through"]},
+            {"step": "simmer-soup", "minutes": null},
             {"step": "simmer-soup", "replace": [" The oats thicken the broth and give it a pleasant texture.", ""]}
           ]
         },
         {
-          "says": "One household uses 1 cup of orzo in the soup in place of the oats, with 6 cups of stock, and does not add salt while it simmers. They describe silken-coated orzo sliding down your gullet.",
+          "says": "One household uses 1 cup of orzo in the soup in place of the oats, with 6 cups of stock, and does not add salt while it simmers. They say the silken-coated orzo sliding down your gullet balances the perfect acidity.",
           "tried": [17],
           "change": [
             {"step": "simmer-soup", "item": "old-fashioned rolled oats", "set": {"item": "orzo", "qty": "1 cup"}},
             {"step": "simmer-soup", "item": "chicken broth", "remove": true},
             {"step": "simmer-soup", "add": {"qty": "6 cups", "item": "chicken broth", "note": "low-sodium"}},
             {"step": "simmer-soup", "item": "kosher salt", "remove": true},
-            {"step": "simmer-soup", "replace": ["the broth or water and the oats", "the broth and the orzo"]},
+            {"step": "simmer-soup", "replace": ["the broth or water and the remaining oats", "the broth and the orzo"]},
             {"step": "simmer-soup", "replace": [" Season with salt.", ""]},
-            {"step": "simmer-soup", "replace": ["until the oats have softened", "until the orzo has softened"]},
+            {"step": "simmer-soup", "replace": ["until the oats have softened and the meatballs are cooked through, about 4 minutes more", "until the orzo has softened and the meatballs are cooked through"]},
+            {"step": "simmer-soup", "minutes": null},
             {"step": "simmer-soup", "replace": [" The oats thicken the broth and give it a pleasant texture.", ""]}
           ]
         },
@@ -182,7 +187,7 @@
           "tried": [3, 8],
           "change": [
             {"step": "simmer-soup", "item": "old-fashioned rolled oats", "set": {"item": "chickpea orzo"}},
-            {"step": "simmer-soup", "replace": ["the oats, then gently", "the orzo, then gently"]},
+            {"step": "simmer-soup", "replace": ["the remaining oats, then gently", "the orzo, then gently"]},
             {"step": "simmer-soup", "replace": ["until the oats have softened", "until the orzo has softened"]},
             {"step": "simmer-soup", "replace": ["about 4 minutes more", "about 6 minutes more"]},
             {"step": "simmer-soup", "replace": [" The oats thicken the broth and give it a pleasant texture.", ""]},
@@ -194,8 +199,9 @@
           "tried": [4],
           "change": [
             {"step": "simmer-soup", "item": "old-fashioned rolled oats", "set": {"item": "medium shell pasta", "qty": null, "note": "amount not given"}},
-            {"step": "simmer-soup", "replace": ["the oats, then gently", "the pasta, then gently"]},
-            {"step": "simmer-soup", "replace": ["until the oats have softened", "until the pasta has softened"]},
+            {"step": "simmer-soup", "replace": ["the remaining oats, then gently", "the pasta, then gently"]},
+            {"step": "simmer-soup", "replace": ["until the oats have softened and the meatballs are cooked through, about 4 minutes more", "until the pasta has softened and the meatballs are cooked through"]},
+            {"step": "simmer-soup", "minutes": null},
             {"step": "simmer-soup", "replace": [" The oats thicken the broth and give it a pleasant texture.", ""]}
           ]
         },
@@ -204,7 +210,7 @@
           "tried": [1],
           "change": [
             {"step": "simmer-soup", "item": "old-fashioned rolled oats", "set": {"item": "quinoa", "qty": null, "note": "cooked, amount not given"}},
-            {"step": "simmer-soup", "replace": ["the oats, then gently", "the quinoa, then gently"]},
+            {"step": "simmer-soup", "replace": ["the remaining oats, then gently", "the quinoa, then gently"]},
             {"step": "simmer-soup", "replace": ["until the oats have softened and the meatballs are cooked through", "until the meatballs are cooked through"]},
             {"step": "simmer-soup", "replace": [" The oats thicken the broth and give it a pleasant texture.", ""]}
           ]
@@ -214,8 +220,9 @@
           "tried": [10],
           "change": [
             {"step": "simmer-soup", "item": "old-fashioned rolled oats", "set": {"item": "bulgur"}},
-            {"step": "simmer-soup", "replace": ["the oats, then gently", "the bulgur, then gently"]},
-            {"step": "simmer-soup", "replace": ["until the oats have softened", "until the bulgur has softened"]},
+            {"step": "simmer-soup", "replace": ["the remaining oats, then gently", "the bulgur, then gently"]},
+            {"step": "simmer-soup", "replace": ["until the oats have softened and the meatballs are cooked through, about 4 minutes more", "until the bulgur has softened and the meatballs are cooked through"]},
+            {"step": "simmer-soup", "minutes": null},
             {"step": "simmer-soup", "replace": [" The oats thicken the broth and give it a pleasant texture.", ""]}
           ]
         },
@@ -226,7 +233,7 @@
           "against": [31]
         },
         {"says": "One reader skipped the oats. They also added celery with the onion and a splash of Marsala while the soup simmered, and call it so good.", "tried": [15]},
-        {"says": "One reader put all the oats in the meatballs by mistake, and they were still so good. Another took the advice of others and went light on the oats in the meatballs, but used all of them in the broth, and calls it the best soup they have ever had.", "tried": [9, 21]},
+        {"says": "One reader put all the oats in the meatballs by mistake, and they were still so good, though they will use fewer next time. Another took the advice of others and went light on the oats in the meatballs, but used all of them in the broth, and calls it the best soup they have ever had.", "tried": [9, 21]},
         {
           "says": "Two readers used 6 cups of broth. One of them also swapped the oats for 1 cup of orzo.",
           "tried": [16, 17],
@@ -244,7 +251,7 @@
           "says": "Two readers found the turmeric excessive or way too powerful, and could hardly taste anything else. One of them almost wants to leave it out next time.",
           "tried": [7, 27]
         },
-        {"says": "One reader, a newcomer who followed the recipe exactly, also found the soup too fatty and with a lot of dill. They would use ground turkey, and make sure it is lean.", "tried": [7]},
+        {"says": "One reader, a newcomer who followed the recipe exactly, found the soup super disappointing: too fatty, too salty and with a lot of dill. They would use ground turkey, and make sure it is lean.", "tried": [7]},
         {"says": "One reader, who had not made the soup, would use a different herb, because they and their wife are not fans of dill.", "said": [18]},
         {"says": "Readers who used turkey liked it. One had no idea ground turkey could be made into something so delicious, and one, who used dark meat, found the soup very flavorful and filling.", "tried": [1, 30]},
         {
@@ -255,7 +262,15 @@
             {"step": "shape-meatballs", "add": {"qty": "1 pound", "item": "chicken sausage", "note": "mild"}},
             {"step": "shape-meatballs", "item": "red onion", "remove": true},
             {"step": "shape-meatballs", "item": "ground cumin", "remove": true},
-            {"step": "shape-meatballs", "item": "ground turmeric", "remove": true}
+            {"step": "shape-meatballs", "item": "ground turmeric", "remove": true},
+            {
+              "step": "shape-meatballs",
+              "replace": [
+                "the chicken or turkey, feta, {1/4 cup} of the oats, the grated half of the onion, the cumin, {1/2 teaspoon} of the turmeric and {1 teaspoon} of salt",
+                "the chicken sausage, feta, {1/4 cup} of the oats and {1 teaspoon} of salt"
+              ]
+            },
+            {"step": "cook-onion", "replace": ["Add the remaining {1 tablespoon} of turmeric", "Add the turmeric"]}
           ]
         },
         {
@@ -273,7 +288,7 @@
           "tried": [15, 17, 20],
           "change": [
             {"step": "cook-onion", "add": {"item": "celery", "note": "amount not given"}},
-            {"step": "cook-onion", "replace": ["Add the onion, season it with salt, and cook, stirring occasionally, until it begins", "Add the onion and celery, season them with salt, and cook, stirring occasionally, until the onion begins"]}
+            {"step": "cook-onion", "replace": ["Add the diced onion, season it with salt, and cook, stirring occasionally, until it begins", "Add the diced onion and celery, season them with salt, and cook, stirring occasionally, until the onion begins"]}
           ]
         },
         {"says": "If you feel like adding celery, one reader suggests fennel instead.", "said": [12]},

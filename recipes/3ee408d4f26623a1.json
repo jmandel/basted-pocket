@@ -1,0 +1,290 @@
+{
+  "id": "3ee408d4f26623a1",
+  "sourceHash": "3b7272511519",
+  "recipes": [
+    {
+      "name": "Skillet Pasta With Bacon and Eggs",
+      "yield": "Serves 4",
+      "totalMinutes": 40,
+      "equipment": [{"item": "large Dutch oven or skillet with a cover", "qty": "1", "grows": true, "note": "preferably nonstick"}],
+      "steps": [
+        {
+          "id": "crisp-bacon",
+          "title": "Crisp the bacon",
+          "instruction": "In a large Dutch oven or skillet that has a cover, preferably nonstick, heat the bacon over medium heat. Cook, stirring occasionally, until golden and crisp, 5 to 8 minutes. Turn off the heat and transfer the bacon to a plate. Pour off all but about {2 tablespoons} of the bacon fat.",
+          "minutes": {"active": 5},
+          "ingredients": [{"qty": "4 slices", "item": "bacon", "note": "thinly sliced"}],
+          "makes": ["crisp bacon", "bacon fat in the pot"],
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "toast-orzo",
+          "title": "Toast the orzo in the bacon fat",
+          "instruction": "Add the orzo and pepper to the pot. Return it to medium heat and cook, stirring occasionally, until the orzo is golden, 3 to 5 minutes.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "bacon fat in the pot"},
+            {"qty": "1 cup", "item": "orzo"},
+            {"item": "black pepper", "note": "a few generous grindings"}
+          ],
+          "makes": "toasted orzo",
+          "source": ["2.1", "2.2", "intro.2"]
+        },
+        {
+          "id": "simmer-orzo",
+          "title": "Simmer the orzo",
+          "instruction": "Add the stock or water, and scrape up any browned bits from the pot. If you’re using water, add the salt. Simmer, stirring often, until the orzo is al dente, 7 to 9 minutes.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"from": "toasted orzo"},
+            {"or": [{"qty": "2 3/4 cups", "item": "chicken stock"}, {"qty": "2 3/4 cups", "item": "water"}]},
+            {"qty": "1 pinch", "item": "salt", "note": "only if using water"}
+          ],
+          "makes": "al dente orzo",
+          "source": ["2.3", "2.4", "2.5"]
+        },
+        {
+          "id": "add-parmesan",
+          "title": "Stir in the Parmesan",
+          "instruction": "Add the Parmesan in big handfuls and stir until melted. Taste, and add salt and pepper as needed. At this point you want the pasta loose, like a stew. If it’s dry, stir in the extra stock or water.",
+          "ingredients": [
+            {"from": "al dente orzo"},
+            {"qty": "2/3 cup", "item": "Parmesan", "note": "grated"},
+            {"item": "salt", "note": "as needed"},
+            {"item": "black pepper", "note": "as needed"},
+            {"or": [{"qty": "1/4 cup", "item": "chicken stock"}, {"qty": "1/4 cup", "item": "water"}], "note": "only if the pasta is dry"}
+          ],
+          "makes": "cheesy orzo",
+          "source": ["3.1", "3.2", "3.3", "intro.3"]
+        },
+        {
+          "id": "cook-eggs",
+          "title": "Cook the eggs in the pasta",
+          "instruction": "Crack the eggs right into the pasta, spacing them apart so they don’t touch. Cover and cook until the whites are just set and creamy and the yolks are still runny, 3 to 5 minutes.",
+          "minutes": {"active": 3},
+          "ingredients": [{"from": "cheesy orzo"}, {"qty": "4 large", "item": "eggs"}],
+          "makes": "pasta and eggs",
+          "source": ["4.1", "intro.3", "intro.4"]
+        },
+        {
+          "id": "serve",
+          "title": "Top and serve",
+          "instruction": "Top the pasta with the bacon and more Parmesan and pepper, then spoon it into bowls. As you eat, break up the egg yolk and stir it into the pasta until creamy, for silky spoonfuls.",
+          "ingredients": [
+            {"from": "pasta and eggs"},
+            {"from": "crisp bacon"},
+            {"item": "Parmesan", "note": "more, grated, for serving"},
+            {"item": "black pepper", "note": "more, for serving"}
+          ],
+          "source": ["5.1", "5.2", "intro.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Emulsifying a creamy carbonara sauce can feel trickier than walking a tightrope. This pasta satisfies the same craving with ease, and all in one pan.",
+          "source": ["intro.1"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "There was too much liquid for two readers. One says theirs came out very soupy, though very tasty, and will use less stock next time. The other says to start with 1 3/4, which we read as cups.",
+          "tried": [13, 15],
+          "change": [
+            {"step": "simmer-orzo", "item": "chicken stock", "remove": true},
+            {"step": "simmer-orzo", "add": {"or": [{"qty": "1 3/4 cups", "item": "chicken stock"}, {"qty": "1 3/4 cups", "item": "water"}]}}
+          ]
+        },
+        {
+          "says": "One reader followed the recipe and was disappointed. It all stuck to the bottom, the eggs overcooked, and it was watery on top. They ask whether the stove should have been turned off once the eggs were in. Another assumes the heat stays on, because the recipe never says to turn it off.",
+          "tried": [8],
+          "said": [25]
+        },
+        {
+          "says": "One reader turned the stove off while adding the eggs, then back on, and used 6 eggs without a problem.",
+          "tried": [19],
+          "change": [
+            {"step": "cook-eggs", "item": "eggs", "set": {"qty": "6 large"}},
+            {
+              "step": "cook-eggs",
+              "replace": [
+                "Crack the eggs right into the pasta, spacing them apart so they don’t touch. Cover and cook",
+                "Turn off the heat and crack the eggs right into the pasta, spacing them apart so they don’t touch. Turn the heat back on, cover and cook"
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Two readers scaled it down for one person, cooked in an 8-inch skillet. One used a quarter of the ingredients, and the egg cooked perfectly in a little less than 2 1/2 minutes.",
+          "tried": [6, 20]
+        },
+        {
+          "says": "One reader recommends pouring off the bacon fat and saving it, then deglazing the pan. Otherwise the little brown bits stuck to the bottom may burn while the orzo toasts, and give the whole dish a burned flavor once the broth goes in.",
+          "said": [5]
+        },
+        {
+          "says": "One reader’s dish was very salty, because they did not taste their stock before adding it. They still call it a great recipe.",
+          "tried": [14]
+        },
+        {
+          "says": "The bacon and Parmesan bring plenty of salt. One reader did not need to add any more. Another would use chicken stock with little or no sodium, and skip the added salt.",
+          "tried": [4],
+          "said": [26],
+          "change": [
+            {"step": "simmer-orzo", "item": "chicken stock", "remove": true},
+            {"step": "simmer-orzo", "add": {"qty": "2 3/4 cups", "item": "chicken stock", "note": "low-sodium or no-sodium"}},
+            {"step": "simmer-orzo", "item": "salt", "remove": true},
+            {"step": "simmer-orzo", "replace": ["Add the stock or water, and scrape up any browned bits from the pot. If you’re using water, add the salt.", "Add the stock, and scrape up any browned bits from the pot."]},
+            {"step": "add-parmesan", "item": "chicken stock", "remove": true},
+            {"step": "add-parmesan", "add": {"qty": "1/4 cup", "item": "chicken stock", "note": "low-sodium or no-sodium, only if the pasta is dry"}},
+            {"step": "add-parmesan", "item": "salt", "remove": true},
+            {"step": "add-parmesan", "replace": ["Taste, and add salt and pepper as needed.", "Taste, and add pepper as needed."]},
+            {"step": "add-parmesan", "replace": ["the extra stock or water", "the extra stock"]}
+          ]
+        },
+        {
+          "says": "One reader always doubles the cheese. They joke that {2/3 cup} would be just one handful for them, not several big ones.",
+          "tried": [3],
+          "change": [{"step": "add-parmesan", "item": "Parmesan", "set": {"qty": "1 1/3 cups"}}]
+        },
+        {
+          "says": "One reader cut the bacon into pieces to fry it, and found there were too many to turn over. They wish they had left it in big pieces and broken it up at the end.",
+          "tried": [4],
+          "change": [
+            {"step": "crisp-bacon", "item": "bacon", "set": {"note": "left in big pieces"}},
+            {"step": "serve", "replace": ["Top the pasta with the bacon", "Break up the bacon. Top the pasta with it"]}
+          ]
+        },
+        {
+          "says": "One reader used turkey bacon, and a big spoonful of butter to make up for the bacon fat. Everyone in the family loved it.",
+          "tried": [10],
+          "change": [
+            {"step": "crisp-bacon", "item": "bacon", "set": {"item": "turkey bacon"}},
+            {"step": "toast-orzo", "add": {"item": "butter", "note": "a big spoonful"}},
+            {"step": "toast-orzo", "replace": ["Add the orzo and pepper to the pot.", "Add the butter, orzo and pepper to the pot."]}
+          ]
+        },
+        {
+          "says": "One reader, a vegetarian, used butter and an onion in place of the bacon, and it was still so good.",
+          "tried": [17],
+          "change": [
+            {"step": "crisp-bacon", "item": "bacon", "remove": true},
+            {"step": "crisp-bacon", "add": {"item": "butter", "note": "amount not given"}},
+            {"step": "crisp-bacon", "add": {"qty": "1", "item": "onion"}},
+            {"step": "crisp-bacon", "replace": ["Crisp the bacon", "Cook the onion"]},
+            {
+              "step": "crisp-bacon",
+              "replace": [
+                "heat the bacon over medium heat. Cook, stirring occasionally, until golden and crisp, 5 to 8 minutes. Turn off the heat and transfer the bacon to a plate. Pour off all but about {2 tablespoons} of the bacon fat.",
+                "cook the onion in the butter over medium heat."
+              ]
+            },
+            {"step": "crisp-bacon", "minutes": null},
+            {"step": "crisp-bacon", "makes": "onion and butter in the pot"},
+            {"step": "toast-orzo", "item": "bacon fat in the pot", "remove": true},
+            {"step": "toast-orzo", "add": {"from": "onion and butter in the pot"}},
+            {"step": "toast-orzo", "replace": ["Toast the orzo in the bacon fat", "Toast the orzo in the butter"]},
+            {"step": "simmer-orzo", "item": "chicken stock", "remove": true},
+            {"step": "simmer-orzo", "add": {"qty": "2 3/4 cups", "item": "water"}},
+            {"step": "simmer-orzo", "item": "salt", "set": {"note": null}},
+            {"step": "simmer-orzo", "replace": ["Add the stock or water, and scrape up any browned bits from the pot. If you’re using water, add the salt.", "Add the water and salt, and scrape up any browned bits from the pot."]},
+            {"step": "add-parmesan", "item": "chicken stock", "remove": true},
+            {"step": "add-parmesan", "add": {"qty": "1/4 cup", "item": "water", "note": "only if the pasta is dry"}},
+            {"step": "add-parmesan", "replace": ["the extra stock or water", "the extra water"]},
+            {"step": "serve", "item": "crisp bacon", "remove": true},
+            {"step": "serve", "replace": ["with the bacon and more Parmesan", "with more Parmesan"]}
+          ]
+        },
+        {
+          "says": "To make this kosher, one reader says, substitute lox for the bacon and vegetable broth for the chicken stock.",
+          "said": [27]
+        },
+        {
+          "says": "One reader cooked green onion whites before toasting the orzo, and used the green parts as a garnish. They added color and some nice flavor.",
+          "tried": [9],
+          "change": [
+            {"step": "toast-orzo", "add": {"item": "scallions", "note": "white parts, amount not given"}},
+            {"step": "toast-orzo", "replace": ["Add the orzo and pepper to the pot. Return it to medium heat and cook,", "Return the pot to medium heat and cook the white parts of the scallions. Add the orzo and pepper and cook,"]},
+            {"step": "serve", "add": {"item": "scallions", "note": "green parts, for garnish"}},
+            {"step": "serve", "replace": ["more Parmesan and pepper,", "more Parmesan and pepper, and the green parts of the scallions,"]}
+          ]
+        },
+        {
+          "says": "One reader adds chopped green onions on top, for a lovely bite and crispness.",
+          "tried": [1],
+          "change": [
+            {"step": "serve", "add": {"item": "scallions", "note": "chopped, amount not given"}},
+            {"step": "serve", "replace": ["more Parmesan and pepper,", "more Parmesan and pepper, and the scallions,"]}
+          ]
+        },
+        {
+          "says": "One reader plans to sauté half an onion, cut into small dice, in the bacon fat before going on with the recipe.",
+          "said": [23],
+          "change": [
+            {"step": "toast-orzo", "add": {"qty": "1/2", "item": "onion", "note": "cut into small dice"}},
+            {"step": "toast-orzo", "replace": ["Add the orzo and pepper to the pot. Return it to medium heat and cook,", "Return the pot to medium heat and sauté the onion in the bacon fat. Add the orzo and pepper and cook,"]}
+          ]
+        },
+        {
+          "says": "One reader would add some garlic, and cook it for a minute or two before the broth goes in. They had not made it yet.",
+          "said": [18],
+          "change": [
+            {"step": "toast-orzo", "add": {"item": "garlic", "note": "amount not given"}},
+            {"step": "toast-orzo", "replace": ["until the orzo is golden, 3 to 5 minutes.", "until the orzo is golden, 3 to 5 minutes. Add the garlic and cook for 1 to 2 minutes."]},
+            {"step": "toast-orzo", "minutes": {"active": 4}}
+          ]
+        },
+        {
+          "says": "One reader added grated tomato and sliced basil at the end. They could live on this pasta, with a green vegetable or salad.",
+          "tried": [2],
+          "change": [
+            {"step": "serve", "add": {"item": "fresh tomato", "note": "grated, amount not given"}},
+            {"step": "serve", "add": {"item": "basil", "note": "sliced, amount not given"}},
+            {"step": "serve", "replace": ["more Parmesan and pepper,", "more Parmesan and pepper, and the tomato and basil,"]}
+          ]
+        },
+        {"says": "One reader used red pepper instead of black pepper, toward the end.", "tried": [20]},
+        {
+          "says": "If you don’t like runny yolks, one reader says, whisk the eggs into the Parmesan, as in a traditional carbonara. Temper the mixture with a little of the pasta water, then whisk it into the pasta. It makes a delicious creamy sauce.",
+          "said": [12]
+        },
+        {"says": "One reader’s children loved mixing up the eggs in their bowls.", "tried": [14]},
+        {
+          "says": "With leftover cooked orzo, one reader says, use about {3 cups}. Cook the bacon, take it out and remove some of the fat. Stir in the orzo with {1/2 cup} of chicken stock or salted water, and heat, stirring often, until the orzo is hot. Adjust the liquid if needed so that it is like a stew, then add the Parmesan and go on with the recipe.",
+          "said": [24],
+          "change": [
+            {"step": "toast-orzo", "removeStep": true},
+            {"step": "simmer-orzo", "item": "toasted orzo", "remove": true},
+            {"step": "simmer-orzo", "add": {"from": "bacon fat in the pot"}},
+            {"step": "simmer-orzo", "add": {"qty": "about 3 cups", "item": "orzo", "note": "cooked"}},
+            {"step": "simmer-orzo", "item": "chicken stock", "remove": true},
+            {"step": "simmer-orzo", "add": {"or": [{"qty": "1/2 cup", "item": "chicken stock"}, {"qty": "1/2 cup", "item": "water"}]}},
+            {"step": "simmer-orzo", "replace": ["Simmer the orzo", "Heat the cooked orzo"]},
+            {"step": "simmer-orzo", "replace": ["Add the stock or water, and scrape up", "Stir in the cooked orzo and the stock or water, and scrape up"]},
+            {"step": "simmer-orzo", "replace": ["Simmer, stirring often, until the orzo is al dente, 7 to 9 minutes.", "Heat, stirring often, until the orzo is hot."]},
+            {"step": "simmer-orzo", "minutes": null},
+            {"step": "simmer-orzo", "makes": "hot orzo"},
+            {"step": "add-parmesan", "item": "al dente orzo", "remove": true},
+            {"step": "add-parmesan", "add": {"from": "hot orzo"}}
+          ]
+        },
+        {
+          "says": "One reader had no orzo, only penne, so they used precooked rice, and think it turned out pretty well.",
+          "tried": [7]
+        },
+        {
+          "says": "In place of orzo, one reader suggests acini di pepe, ditalini or farfalline, a tiny bow-tie pasta. Ronzoni, Barilla and De Cecco make most of them, and Barilla’s website can help you find a shape.",
+          "said": [22]
+        },
+        {"says": "Barilla makes a chickpea orzo, one reader says, which should be easy to find.", "said": [28]},
+        {"says": "Every Safeway or Kroger that one reader has been to sells orzo.", "said": [30]},
+        {
+          "says": "Two readers are reminded of the spaghetti and eggs their families ate, made with leftover spaghetti. In one, the spaghetti was browned in a little butter, lightly beaten eggs were added, and it was served with ketchup on the side. In the other, the eggs went into holes made in the spaghetti in the skillet, and that reader might try this recipe with leftover spaghetti instead of orzo.",
+          "said": [16, 29]
+        },
+        {"says": "Two readers had it for breakfast.", "tried": [4, 20]}
+      ]
+    }
+  ],
+  "readersSkipped": [11, 21]
+}

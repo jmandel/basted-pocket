@@ -1,0 +1,242 @@
+{
+  "id": "7b3c84cacd35b613",
+  "sourceHash": "ca9abf209fa8",
+  "recipes": [
+    {
+      "name": "Cold Sesame Noodles With Cucumber, Corn and Basil",
+      "yield": "Serves 4",
+      "totalMinutes": 25,
+      "equipment": [{"item": "large pot", "qty": "1", "note": "for the noodles"}],
+      "steps": [
+        {
+          "id": "cook-noodles",
+          "title": "Cook and cool the noodles",
+          "instruction": "Bring a large pot of salted water to a boil. Add the noodles and cook according to the packet instructions until al dente. Drain them, refresh them under cold water, and drain again.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"item": "salt", "note": "for the water"},
+            {
+              "or": [
+                {"qty": "10 ounces", "item": "rice noodles", "note": "dried, any thick type"},
+                {"qty": "10 ounces", "item": "wheat noodles", "note": "dried, any thick type"}
+              ]
+            }
+          ],
+          "makes": "cold noodles",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "cut-cucumbers",
+          "title": "Seed and cut the cucumbers",
+          "instruction": "Halve the cucumbers lengthwise. Using a small spoon, scrape out the seeds and discard them. Cut the cucumbers into thin strips.",
+          "ingredients": [{"qty": "4", "also": "about 11 ounces", "item": "Persian cucumbers"}],
+          "makes": "cucumber strips",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "make-sauce",
+          "title": "Make the sesame sauce",
+          "instruction": "Put the sesame paste, tahini or peanut butter into a bowl and add the sesame oil and chile crisp. Add the {1/4 cup} of water and whisk until smooth and pourable. If the sauce is too thick, add another splash of water, until it feels loose enough to coat the noodles.",
+          "ingredients": [
+            {
+              "or": [
+                {"qty": "1/4 cup", "item": "Chinese sesame paste", "note": "or Japanese"},
+                {"qty": "1/4 cup", "item": "tahini"},
+                {"item": "peanut butter", "note": "smooth, if you can’t get sesame paste, amount not given"}
+              ]
+            },
+            {"qty": "4 teaspoons", "item": "toasted sesame oil"},
+            {"qty": "4 to 6 teaspoons", "item": "chile crisp", "note": "to your taste"},
+            {"qty": "1/4 cup", "item": "water"},
+            {"item": "water", "note": "another splash, only if the sauce is too thick"}
+          ],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "You can make the sauce 1 day ahead, but it will thicken over time. To loosen it, whisk in a tablespoon or two of water."
+            }
+          ],
+          "makes": "sesame sauce",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "intro.6"]
+        },
+        {
+          "id": "toss-noodles",
+          "title": "Toss the noodles",
+          "instruction": "Put the noodles into a large bowl and add the sesame sauce, cucumbers and raw corn. Toss to coat the noodles.",
+          "ingredients": [
+            {"from": "cold noodles"},
+            {"from": "sesame sauce"},
+            {"from": "cucumber strips"},
+            {"qty": "2 ears", "also": "about 2 cups", "item": "fresh corn", "note": "kernels removed"}
+          ],
+          "makes": "sesame noodles",
+          "source": ["4.1", "4.2", "intro.1"]
+        },
+        {
+          "id": "serve",
+          "title": "Top and serve",
+          "instruction": "Top with the sesame seeds, basil leaves and a few drops of chile crisp.",
+          "ingredients": [
+            {"from": "sesame noodles"},
+            {"item": "toasted sesame seeds", "note": "white, for serving"},
+            {"qty": "1 handful", "item": "basil", "note": "leaves"},
+            {"item": "chile crisp", "note": "more, a few drops for serving"}
+          ],
+          "source": ["5.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is a summertime update on a beloved Chinese dish, freshened up with crisp cucumbers, raw corn and aromatic basil. The dressing has only three ingredients, chile crisp, sesame oil and sesame paste, but each is dense with flavor, and together they taste more complex than you would expect.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        },
+        {
+          "title": "Sesame paste",
+          "text": "Chinese or Japanese sesame paste is sold at Asian grocery stores and online. It is similar to tahini, but it is made from toasted sesame seeds, so the finish is darker, nuttier and stronger. If you can’t get it, use smooth peanut butter or tahini instead.",
+          "source": ["intro.4", "intro.5", "intro.6"]
+        },
+        {
+          "title": "Noodles",
+          "text": "The choice is flexible, to make space for people with dietary restrictions. Use any type of thick rice or wheat noodle.",
+          "source": ["intro.7"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Many readers found this bland or underwhelming, or say it needs salt. Several also missed acid, and some missed heat, sweetness or umami. One, who would not make it again as written, wonders whether the chile crisp used to test the recipe was bigger in flavor than theirs. Another thought it a waste of farm-fresh corn and cucumbers.",
+          "tried": [2, 3, 5, 7, 9, 11, 13, 14, 16, 18, 20, 24, 25]
+        },
+        {
+          "says": "Readers fixed it with salt. One added it when mixing the noodles with the sauce, and loved the dish. One added a good pinch, along with a generous amount of chile crisp and a handful of scallions. Another says to add a bunch.",
+          "tried": [7, 12, 15],
+          "said": [25],
+          "change": [
+            {"step": "toss-noodles", "add": {"item": "salt", "note": "a good pinch, or to taste"}},
+            {"step": "toss-noodles", "replace": ["cucumbers and raw corn.", "cucumbers, raw corn and salt."]}
+          ]
+        },
+        {
+          "says": "For one reader, a teaspoon of soy sauce made a big difference.",
+          "tried": [20],
+          "change": [
+            {"step": "make-sauce", "add": {"qty": "1 teaspoon", "item": "soy sauce"}},
+            {"step": "make-sauce", "replace": ["add the sesame oil and chile crisp.", "add the sesame oil, chile crisp and soy sauce."]}
+          ]
+        },
+        {
+          "says": "One reader added a splash of tamari, but felt the noodles still needed something sweet and something sour for balance.",
+          "tried": [13]
+        },
+        {
+          "says": "One reader calls white miso and a little garlic an easy fix for the lack of salt and umami. They loved it.",
+          "tried": [1],
+          "change": [
+            {"step": "make-sauce", "add": {"item": "white miso", "note": "amount not given"}},
+            {"step": "make-sauce", "add": {"item": "garlic", "note": "a little"}},
+            {"step": "make-sauce", "replace": ["add the sesame oil and chile crisp.", "add the sesame oil, chile crisp, miso and garlic."]}
+          ]
+        },
+        {
+          "says": "One reader doctored it easily with salt, an acid such as lime juice, and sriracha for a spicy kick.",
+          "tried": [7],
+          "change": [
+            {"step": "make-sauce", "add": {"item": "salt", "note": "to taste"}},
+            {"step": "make-sauce", "add": {"item": "lime juice", "note": "amount not given"}},
+            {"step": "make-sauce", "add": {"item": "sriracha", "note": "amount not given"}},
+            {"step": "make-sauce", "replace": ["add the sesame oil and chile crisp.", "add the sesame oil, chile crisp, salt, lime juice and sriracha."]}
+          ]
+        },
+        {
+          "says": "One reader found it very tasty after adding lime juice, minced ginger, ponzu sauce, and some mint and cilantro.",
+          "tried": [18]
+        },
+        {
+          "says": "One reader agrees that it is tasty once you add a bunch of lime, more ginger, some soy sauce and some chiles. The recipe itself has no ginger.",
+          "tried": [6]
+        },
+        {
+          "says": "One reader heeded the warnings about blandness, and really enjoyed it jazzed up. They added soy sauce, a small amount of rice vinegar and honey to the dressing, and made about 1 1/2 times as much of it. They also added a bell pepper, two scallions, more basil, and as much mint as basil, and charred the corn on the grill.",
+          "tried": [21]
+        },
+        {
+          "says": "One reader added lemon juice and a splash of rice vinegar, which woke the noodles up a little, but felt they still needed something. They were convenient to bring to work for lunch.",
+          "tried": [5]
+        },
+        {"says": "One reader added soy sauce, sugar and fish sauce.", "tried": [17]},
+        {
+          "says": "One reader added mint, lime juice and a little soy sauce, and cooked the corn in a pan. They thought some of the result was good and some not so good, and call it worth trying as an experiment for yourself, but not for family or a date night.",
+          "tried": [8]
+        },
+        {
+          "says": "One reader made it with peanut butter, and the next day with tahini, and thought the peanut butter was much better. It added a nice sweetness that they say the dish really needs.",
+          "tried": [4],
+          "change": [
+            {"step": "make-sauce", "item": "tahini", "remove": true},
+            {"step": "make-sauce", "add": {"item": "peanut butter", "note": "smooth, amount not given"}},
+            {"step": "make-sauce", "replace": ["Put the sesame paste, tahini or peanut butter into a bowl", "Put the peanut butter into a bowl"]}
+          ]
+        },
+        {
+          "says": "The corn is meant to be raw, two readers say. One says that corn doesn’t really need cooking.",
+          "said": [26, 27]
+        },
+        {
+          "says": "One reader put the corn in with the noodles for the last few minutes of cooking, which made it sweeter.",
+          "tried": [12],
+          "change": [
+            {
+              "step": "cook-noodles",
+              "replace": ["until al dente. Drain them, refresh them", "until al dente, adding the corn for the last few minutes. Drain the noodles and corn, refresh them"]
+            },
+            {"step": "cook-noodles", "add": {"qty": "2 ears", "also": "about 2 cups", "item": "fresh corn", "note": "kernels removed"}},
+            {"step": "cook-noodles", "makes": "cold noodles and corn"},
+            {"step": "toss-noodles", "item": "fresh corn", "remove": true},
+            {"step": "toss-noodles", "item": "cold noodles", "remove": true},
+            {"step": "toss-noodles", "add": {"from": "cold noodles and corn"}},
+            {"step": "toss-noodles", "replace": ["Put the noodles into a large bowl and add the sesame sauce, cucumbers and raw corn.", "Put the noodles and corn into a large bowl and add the sesame sauce and cucumbers."]}
+          ]
+        },
+        {
+          "says": "The corn did not mix well with the noodles for two readers. One found that it all ends up at the bottom of the bowl when the noodles are long. The other found it hard to mix the corn and cucumbers in evenly, and had a bit too much corn for the noodles, though their ears may have been large. They would also prefer the corn cooked.",
+          "tried": [7, 18]
+        },
+        {
+          "says": "One reader cut the cucumbers into small chunks, to give you something to stab and wrap the noodles around.",
+          "tried": [12],
+          "change": [
+            {"step": "cut-cucumbers", "replace": ["into thin strips", "into small chunks"]},
+            {"step": "cut-cucumbers", "makes": "cucumber chunks"},
+            {"step": "toss-noodles", "item": "cucumber strips", "remove": true},
+            {"step": "toss-noodles", "add": {"from": "cucumber chunks"}}
+          ]
+        },
+        {
+          "says": "One reader says not to scoop out the center of the cucumbers. Mash them and let them rest in salt to draw out the water, then use that water in the sauce.",
+          "said": [10]
+        },
+        {
+          "says": "Two readers added scallions, one of them with a yellow bell pepper and other vegetables that needed using up. That reader found the dish very good: easy, simple, light and refreshing.",
+          "tried": [15, 22],
+          "change": [
+            {"step": "toss-noodles", "add": {"qty": "1 handful", "item": "scallions"}},
+            {"step": "toss-noodles", "replace": ["cucumbers and raw corn.", "cucumbers, scallions and raw corn."]}
+          ]
+        },
+        {
+          "says": "One reader liked how easy it was to make, and the corn and chile crisp, but still found it bland. They want to make it again with some soy sauce, scallions and more basil.",
+          "tried": [9]
+        },
+        {"says": "One reader found the noodles heavy, with an unpleasant texture.", "tried": [3]},
+        {
+          "says": "Chile crisp is a crispy, oniony, spicy, oily condiment, one reader explains. You can find it at Trader Joe’s, or make your own from the recipe that the ingredient list on the original page links to.",
+          "said": [19, 23]
+        },
+        {
+          "says": "One reader keeps a big glass bowl of pasta salad in the fridge in summer, to graze on through the day, and says this is great for that.",
+          "tried": [15]
+        }
+      ]
+    }
+  ]
+}

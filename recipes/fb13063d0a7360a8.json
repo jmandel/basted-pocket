@@ -106,7 +106,7 @@
           "change": [{"step": "season-serve", "replace": ["Stir in the cilantro, and lime juice to taste.", "Stir in the cilantro, and lime juice to taste, then let the curry simmer so that those flavors mellow."]}]
         },
         {
-          "says": "One reader made their own Punjabi-style garam masala, with whole spices toasted and then ground, from the book “600 Curries.” They say it has much more depth of flavor than the standard kind you can buy, and that the dish definitely needed it. They were making eight times the recipe, and after tasting it they added another tablespoon before the final simmer.",
+          "says": "One reader made their own Punjabi-style garam masala, with whole spices toasted and then ground, from the book “600 Curries.” They say it has much more depth of flavor than the standard kind you can buy, and that the dish definitely needed it. They were making eight times the recipe, and after tasting it they added another tablespoon before the final simmer, which brought the dish to a good place.",
           "tried": [4]
         },
         {
@@ -124,7 +124,7 @@
           ]
         },
         {
-          "says": "Several readers simmered the curry for much longer, to make it thick and rich. One found it very, very soupy after 10 minutes, and gave it 45 minutes to an hour, when it looked just like the picture. One simmers it for close to an hour, and one gave it nearly 30 minutes.",
+          "says": "Several readers simmered the curry for much longer, to make it thick and rich. One found it very, very soupy after 10 minutes, and gave it 45 minutes to an hour, when it looked just like the picture. One simmers it for close to an hour, and says you do want it thick. One gave it nearly 30 minutes, so that the recipe took about 1 hour in all.",
           "tried": [9, 17, 19],
           "change": [
             {"step": "simmer-curry", "replace": ["then keep simmering for 10 minutes, stirring occasionally, to let the flavors meld.", "then keep simmering until the curry is thick and rich, 30 minutes to 1 hour, stirring occasionally, to let the flavors meld."]},
@@ -132,7 +132,7 @@
           ]
         },
         {
-          "says": "Two readers added 1/3 cup of red lentils, one of them to help thicken the curry and the other along with the chickpeas. A third also added red lentils, and they worked a treat.",
+          "says": "Two readers add about 1/3 cup of red lentils, one of them to help thicken the curry and the other along with the chickpeas. A third also added red lentils, and they worked a treat.",
           "tried": [3, 15, 21],
           "change": [
             {"step": "simmer-curry", "add": {"qty": "1/3 cup", "item": "red lentils"}},
@@ -153,7 +153,7 @@
         {
           "says": "One reader pureed the curry a bit with an immersion blender at the end. It thickened up nicely and still had a lot of whole chickpeas in it.",
           "tried": [27],
-          "change": [{"step": "simmer-curry", "replace": ["Add more water if it starts to look too thick.", "Add more water if it starts to look too thick. At the end, purée it a bit with an immersion blender, leaving a lot of the chickpeas whole."]}]
+          "change": [{"recipe": {"equipment": [{"item": "large skillet", "qty": "1", "grows": true}, {"item": "immersion blender"}]}}, {"step": "simmer-curry", "replace": ["Add more water if it starts to look too thick.", "Add more water if it starts to look too thick. At the end, purée it a bit with an immersion blender, leaving a lot of the chickpeas whole."]}]
         },
         {
           "says": "One reader used light coconut milk despite the warning, and thought the curry turned out fine, though doubtless not as rich as with the full-fat kind.",
@@ -170,7 +170,7 @@
           ]
         },
         {
-          "says": "One reader added a 6-ounce bag of spinach at the end, and it became silky and delicious against the rest.",
+          "says": "One reader added a 6-ounce bag of spinach at the end, and says it becomes a silky and delicious counterpoint.",
           "tried": [9],
           "change": [
             {"step": "simmer-curry", "add": {"qty": "6 ounces", "item": "spinach", "unclear": true}},
@@ -202,7 +202,7 @@
         },
         {"says": "One reader added mushrooms, cashews and kale, and it was fantastic.", "tried": [24]},
         {
-          "says": "Readers have also added zucchini; carrots; and carrots, zucchini, red pepper and snap peas together.",
+          "says": "Readers have also added zucchini; carrots, for some color; and carrots, zucchini, red pepper and snap peas together.",
           "tried": [6, 7, 16, 18]
         },
         {
@@ -329,6 +329,16 @@
           "change": [
             {"recipe": {"equipment": [{"item": "cast-iron Dutch oven", "qty": "1", "grows": true}]}},
             {"step": "cook-onion", "replace": ["in a large skillet", "in a cast-iron Dutch oven"]}
+          ]
+        },
+        {
+          "says": "One reader made it with cooking spray in a cast-iron pan, along with light coconut milk, and counted only 3 WW points for 4 servings.",
+          "tried": [22],
+          "change": [
+            {"step": "cook-onion", "item": "neutral oil", "set": {"item": "cooking spray", "qty": null, "note": "amount not given"}},
+            {"step": "cook-onion", "replace": ["Heat the oil in a large skillet", "Heat the cooking spray in a large cast-iron pan"]},
+            {"recipe": {"equipment": [{"item": "large cast-iron pan", "qty": "1", "grows": true}]}},
+            {"step": "simmer-curry", "item": "coconut milk", "set": {"item": "light coconut milk", "note": null}}
           ]
         },
         {"says": "One reader made eight times the recipe for about 50 people, served over rice, and it was warmly received.", "tried": [4]},

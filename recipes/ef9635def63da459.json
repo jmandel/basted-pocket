@@ -113,7 +113,8 @@
             {"step": "build-salad", "item": "marinated feta", "remove": true},
             {"step": "build-salad", "add": {"qty": "4 ounces", "item": "feta", "note": "not crumbled, preferably a creamy type made with some sheep’s milk"}},
             {"step": "dress-salad", "item": "feta oil", "remove": true},
-            {"step": "dress-salad", "replace": [" You can use the oil from the feta, if you like.", ""]}
+            {"step": "dress-salad", "replace": [" You can use the oil from the feta, if you like.", ""]},
+            {"recipe": {"equipment": []}}
           ]
         },
         {
@@ -175,7 +176,9 @@
             {"step": "marinate-feta", "makes": ["marinated goat cheese", "goat cheese oil"]},
             {"step": "build-salad", "item": "marinated feta", "set": {"from": "marinated goat cheese"}},
             {"step": "dress-salad", "item": "feta oil", "set": {"from": "goat cheese oil"}},
-            {"step": "dress-salad", "replace": ["oil from the feta", "oil from the cheese"]}
+            {"step": "dress-salad", "replace": ["oil from the feta", "oil from the cheese"]},
+            {"step": "build-salad", "add": {"item": "fresh tomatoes", "note": "amount not given"}},
+            {"step": "build-salad", "replace": ["Add about 6 chunks of the cheese.", "Add the tomatoes and about 6 chunks of the cheese."]}
           ]
         },
         {

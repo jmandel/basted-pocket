@@ -139,20 +139,20 @@
           ]
         },
         {
-          "says": "One reader made it as written. The leeks dried out, but the mushrooms moistened them again, and the pan never got dry enough to brown anything. The sauce was gray and mushy. Next time they will take the leeks out once they are soft and dry, brown the mushrooms on their own, then put the leeks back.",
+          "says": "One reader made it as written, and it was good, but they will make it differently next time. The leeks dried out, but the mushrooms moistened them again, and the pan never got dry enough to brown anything. The sauce was gray and mushy. They will take the leeks out once they are soft and dry, brown the mushrooms on their own, then put the leeks back.",
           "tried": [30],
           "change": [
             {"step": "cook-leeks", "replace": ["If they look dry at any point, add a drizzle of oil.", "If they look dry at any point, add a drizzle of oil. Take the leeks out of the pan and set them aside."]},
             {"step": "brown-mushrooms", "replace": ["Add the mushrooms to the leeks and season", "Add the mushrooms to the empty pan and season"]},
-            {"step": "brown-mushrooms", "replace": ["about 10 minutes. If", "about 10 minutes. Put the leeks back in the pan. If"]}
+            {"step": "brown-mushrooms", "replace": ["about 10 minutes. If they are done", "about 10 minutes. Put the leeks back in the pan. If the vegetables are done"]}
           ]
         },
         {
-          "says": "For drier, crisper mushrooms that are not watery, one reader says to cook them first, without salt, until they are as brown as you like.",
+          "says": "For drier, crisper, crustier mushrooms that are not watery, one reader says to cook them first, without salt, until they are as brown as you like. They point to Ali Slagle’s recipe for sautéed mushrooms, on the same site.",
           "said": [16]
         },
         {
-          "says": "The dish tasted borderline watery to one reader, who used more mushrooms than the recipe calls for, and regular white ones in place of shiitake and oyster. They gave up a ton of water and never browned as they should have. Next time the reader will stick with meatier mushrooms.",
+          "says": "The dish was pretty good but tasted borderline watery to one reader, who thinks this might be because they used more regular white mushrooms than shiitake and oyster. The mushrooms gave up a ton of water, and although the reader managed to reduce it, they never got as brown as they probably should have. Next time the reader will stick with meatier mushrooms.",
           "tried": [26]
         },
         {
@@ -221,8 +221,8 @@
           ]
         },
         {
-          "says": "Readers disagree about the flavor. One found it pretty bland, and thinks it needed something, maybe garlic and more vinegar. Another made it exactly as written and found it underwhelming. Others say that it burst with flavor, or that the flavor is complex enough to serve to company.",
-          "tried": [9, 25, 14, 11]
+          "says": "Readers disagree about the flavor. One found it pretty bland, and thinks it needed something, maybe garlic and more vinegar. Another made it exactly as written and found it underwhelming. Others say that it burst with flavor, that the flavor is complex enough to serve to company, or that it is woodsy and packed with umami.",
+          "tried": [9, 25, 14, 11, 24]
         },
         {
           "says": "It needed a lot more miso and a lot more vinegar to stop tasting bland, one reader says. They used a combination of sherry and rice vinegar until it tasted right, and got a million compliments.",
@@ -250,7 +250,7 @@
           "change": [{"step": "cook-pasta", "item": "short pasta", "set": {"qty": "1/2 pound"}}]
         },
         {
-          "says": "One reader felt that there was too much pasta and not enough “stuff”. Next time they would use 3/4 pound of pasta and more vegetables.",
+          "says": "One reader felt that there was too much pasta and not enough “stuff”. Next time they would use 3/4 pound of pasta.",
           "said": [18],
           "change": [{"step": "cook-pasta", "item": "short pasta", "set": {"qty": "3/4 pound"}}]
         },
@@ -259,15 +259,15 @@
           "said": [19]
         },
         {
-          "says": "One reader added a pound of fresh asparagus, cut to match the length of the pasta, and cooked it with the pasta for the last 2 to 3 minutes, depending on how thick it was.",
-          "tried": [15],
+          "says": "One reader added a pound of fresh asparagus, cut to match the length of the pasta, and cooked it with the pasta for the last 2 to 3 minutes, depending on how thick it was. Another also added asparagus.",
+          "tried": [15, 8],
           "change": [
             {"step": "cook-pasta", "add": {"qty": "1 pound", "item": "asparagus", "note": "cut into lengths to match the pasta"}},
             {"step": "cook-pasta", "replace": ["Drain the pasta in a colander.", "Add the asparagus for the last 2 to 3 minutes, depending on its thickness. Drain the pasta and asparagus in a colander."]}
           ]
         },
         {
-          "says": "One reader added a zucchini, and it went nicely with the mushrooms and leeks. Another adds some, thinly sliced, to get in more vegetables.",
+          "says": "One reader added a zucchini, and it went nicely with the mushrooms and leeks. Another adds some, thinly sliced, to get in more vegetables. Neither says when it went in.",
           "tried": [21, 3],
           "change": [
             {"step": "brown-mushrooms", "add": {"qty": "1", "item": "zucchini", "note": "thinly sliced"}},
@@ -282,13 +282,16 @@
             {"step": "make-sauce", "replace": ["Take the pan off the heat.", "Stir in the spinach, and take the pan off the heat."]}
           ]
         },
-        {"says": "One reader would add another vegetable, such as kale, for more balance or to fill it out.", "said": [29]},
+        {
+          "says": "The reader who found too little “stuff” would also use more vegetables next time. Another would add one more vegetable, such as kale, for more balance or to fill it out, and a third agrees that you can add more.",
+          "said": [18, 29, 10]
+        },
         {
           "says": "One reader had no leeks, and caramelized 2 large onions in their place. They will make it over and over.",
           "tried": [20],
           "change": [
             {"step": "cook-leeks", "item": "leeks", "remove": true},
-            {"step": "cook-leeks", "add": {"qty": "2 large", "item": "onions", "note": "sliced"}},
+            {"step": "cook-leeks", "add": {"qty": "2 large", "item": "onions"}},
             {"step": "cook-leeks", "replace": ["Soften the leeks", "Caramelize the onions"]},
             {"step": "cook-leeks", "replace": ["Add the leeks, season with salt, and cook, stirring often, until softened, about 5 minutes.", "Add the onions, season with salt, and cook, stirring often, until caramelized."]},
             {"step": "cook-leeks", "minutes": null},
@@ -313,7 +316,7 @@
           "said": [7]
         },
         {
-          "says": "Three readers used Trader Joe’s frozen mixed mushrooms, one of them along with fresh ones. That reader’s results were delicious. Another of them also says yes to mushroom bouillon.",
+          "says": "Three readers used Trader Joe’s mixed mushrooms, and two of them say that theirs were frozen. One of those used them along with fresh ones, and the results were delicious. The reader who does not mention frozen also says yes to mushroom bouillon.",
           "tried": [6, 8, 20]
         },
         {
@@ -321,7 +324,7 @@
           "tried": [28]
         },
         {
-          "says": "One reader used chickpea rotini, with way less pasta than the recipe calls for, and it burst with flavor. They say that the recipe can easily be tried with other vegetables.",
+          "says": "One reader used chickpea rotini, with way less pasta than the recipe calls for, and it burst with flavor. They say that the combination of miso and sherry vinegar made it outstanding, and that the recipe can easily be tried with other vegetables.",
           "tried": [14]
         },
         {
