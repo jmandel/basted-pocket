@@ -16,7 +16,7 @@
         {
           "id": "prepare-pan",
           "title": "Heat the oven and line the pan with blueberries",
-          "instruction": "Heat the oven to 350°F. Grease a 9-inch square cake pan, line the base and sides with parchment paper, and grease the parchment. Sprinkle the sugar over the base of the pan and cover it evenly with the blueberries.",
+          "instruction": "Heat the oven to 350°F. Grease a 9-inch square cake pan, line the base and sides with parchment paper, and grease the parchment. Sprinkle {1/3 cup} of the sugar over the base of the pan and cover it evenly with the blueberries.",
           "ingredients": [
             {"item": "vegetable oil", "note": "for greasing the pan and parchment"},
             {"qty": "1/3 cup", "item": "sugar"},
@@ -28,7 +28,7 @@
         {
           "id": "whisk-eggs",
           "title": "Whisk the eggs, sugar and liquids",
-          "instruction": "In a large mixing bowl, combine the eggs, sugar and orange zest. Whisk until pale and thick. Add the orange juice and the olive or sunflower oil, and whisk until blended.",
+          "instruction": "In a large mixing bowl, combine the eggs, remaining sugar and orange zest. Whisk until pale and thick. Add the orange juice and the olive or sunflower oil, and whisk until blended.",
           "ingredients": [
             {"qty": "2 large", "item": "eggs"},
             {"qty": "1 cup", "item": "sugar"},
@@ -154,7 +154,7 @@
           "tried": [12],
           "change": [
             {"step": "prepare-pan", "add": {"qty": "1/4 teaspoon", "item": "five-spice powder"}},
-            {"step": "prepare-pan", "replace": ["Sprinkle the sugar over", "Mix the sugar with the five-spice powder. Sprinkle it over"]}
+            {"step": "prepare-pan", "replace": ["Sprinkle {1/3 cup} of the sugar over", "Mix {1/3 cup} of the sugar with the five-spice powder. Sprinkle it over"]}
           ]
         },
         {
@@ -202,7 +202,8 @@
           "tried": [30],
           "change": [
             {"step": "prepare-pan", "item": "sugar", "remove": true},
-            {"step": "prepare-pan", "replace": ["Sprinkle the sugar over the base of the pan and cover it evenly with the blueberries.", "Cover the base of the pan evenly with the blueberries."]},
+            {"step": "whisk-eggs", "replace": ["the eggs, remaining sugar and", "the eggs, sugar and"]},
+            {"step": "prepare-pan", "replace": ["Sprinkle {1/3 cup} of the sugar over the base of the pan and cover it evenly with the blueberries.", "Cover the base of the pan evenly with the blueberries."]},
             {"step": "whisk-eggs", "item": "orange zest", "set": {"note": "finely grated, half of it"}}
           ]
         },

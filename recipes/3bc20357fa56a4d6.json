@@ -1,13 +1,6 @@
 {
   "id": "3bc20357fa56a4d6",
   "sourceHash": "cb57867f7eca",
-  "misfits": [
-    {
-      "source": "1 1/2 pounds chicken thighs and drumsticks",
-      "problem": "One weight covers two cuts that the catalog keeps apart, in any mix.",
-      "did": "Used \"chicken legs\", which both are part of, and named the two cuts in the note."
-    }
-  ],
   "recipes": [
     {
       "name": "Sheet-Pan Chicken With Potatoes, Arugula and Garlic Yogurt",
@@ -26,7 +19,10 @@
           "instruction": "Combine the chicken and potatoes in a large bowl and season with the salt and pepper. In a small bowl, whisk together the harissa or hot sauce, the cumin and the oil. Pour it over the chicken and potatoes and toss to combine. Let stand at room temperature for 30 minutes, or in the refrigerator for up to 8 hours.",
           "minutes": {"wait": 30},
           "ingredients": [
-            {"qty": "1 1/2 pounds", "item": "chicken legs", "note": "thighs and drumsticks"},
+            {"or": [
+              {"qty": "1 1/2 pounds", "item": "chicken thighs"},
+              {"qty": "1 1/2 pounds", "item": "chicken drumsticks"}
+            ], "mix": "all"},
             {"qty": "1 1/4 pounds", "item": "Yukon gold potatoes", "note": "small, halved and cut into 1/2-inch slices"},
             {"qty": "2 1/2 teaspoons", "item": "kosher salt"},
             {"qty": "1/2 teaspoon", "item": "black pepper"},
@@ -175,7 +171,8 @@
         {
           "says": "One reader serves the yogurt sauce on the side, rather than spoon it over the crispy chicken skin.",
           "tried": [18],
-          "change": [{"step": "serve", "replace": ["Spoon the garlic yogurt, if using, over the chicken and vegetables in the pan. Scatter the arugula and dill over the top. Drizzle with olive oil and lemon juice, and serve.", "Scatter the arugula and dill over the chicken and vegetables in the pan. Drizzle with olive oil and lemon juice, and serve with the garlic yogurt, if using, on the side."]}]
+          "change": [{"step": "serve", "replace": ["Top with yogurt, arugula and dill", "Top with arugula and dill, with yogurt on the side"]},
+            {"step": "serve", "replace": ["Spoon the garlic yogurt, if using, over the chicken and vegetables in the pan. Scatter the arugula and dill over the top. Drizzle with olive oil and lemon juice, and serve.", "Scatter the arugula and dill over the chicken and vegetables in the pan. Drizzle with olive oil and lemon juice, and serve with the garlic yogurt, if using, on the side."]}]
         },
         {
           "says": "One reader uses tzatziki in place of the garlic yogurt when they have some.",
@@ -210,9 +207,13 @@
         },
         {"says": "One reader had to use spinach in place of the arugula, and found the dish very good. They are eager to try it with arugula.", "tried": [16]},
         {
-          "says": "One reader used 12 ounces of arugula. Another also used much more than the recipe has.",
+          "says": "One reader used 12 ounces of arugula, spread out as a bed for the potatoes, leeks and chicken. Another also used much more than the recipe has.",
           "tried": [24, 28],
-          "change": [{"step": "serve", "item": "baby arugula", "set": {"qty": "12 ounces"}}]
+          "change": [
+            {"step": "serve", "item": "baby arugula", "set": {"qty": "12 ounces"}},
+            {"step": "serve", "replace": ["Top with yogurt, arugula and dill", "Serve over the arugula, with yogurt and dill"]},
+            {"step": "serve", "replace": ["Spoon the garlic yogurt, if using, over the chicken and vegetables in the pan. Scatter the arugula and dill over the top.", "Spread out the arugula as a bed and put the chicken and vegetables on top. Spoon the garlic yogurt, if using, over them, and scatter with the dill."]}
+          ]
         },
         {
           "says": "For browning and crisping, two readers spread everything over two sheet pans. One of them had 6 thighs and a few extra potatoes, and the other also dried the chicken in the fridge with a dry spice rub.",
@@ -245,6 +246,10 @@
           "change": [
             {"step": "roast-chicken", "replace": ["Roast the chicken and potatoes for 15 minutes", "Roast the potatoes for 15 minutes"]},
             {"step": "roast-chicken", "replace": ["Arrange the chicken and potatoes on a large rimmed baking sheet in a single layer.", "Set the chicken aside, and arrange the potatoes on a large rimmed baking sheet in a single layer."]},
+            {"step": "roast-chicken", "makes": ["marinated chicken", "partly roasted potatoes"]},
+            {"step": "add-leeks", "item": "partly roasted chicken and potatoes", "remove": true},
+            {"step": "add-leeks", "add": {"from": "marinated chicken"}},
+            {"step": "add-leeks", "add": {"from": "partly roasted potatoes"}},
             {"step": "add-leeks", "replace": ["Add the leeks and roast until golden", "Add the chicken and leeks and roast until golden"]},
             {"step": "add-leeks", "replace": ["Scatter the leeks over the pan.", "Add the chicken to the pan and scatter the leeks over it."]},
             {"step": "add-leeks", "replace": ["25 to 30 minutes longer.", "45 minutes longer. The chicken should reach 165°F."]},
@@ -261,7 +266,7 @@
           "change": [{"step": "marinate-chicken", "item": "Yukon gold potatoes", "set": {"note": "medium, cut into wedges (eighths)"}}]
         },
         {"says": "One reader used a mixture of cubed Yukon golds and halved baby red potatoes.", "tried": [29]},
-        {"says": "One reader lined the pan with foil once, and the potatoes stuck to it.", "tried": [7]},
+        {"says": "One reader lined the pan with foil once, and the potatoes stuck to it, which made the dish look a little less beautiful.", "tried": [7]},
         {
           "says": "One reader used a baking sheet with no rim, not the rimmed one the recipe calls for. Oil dripped to the bottom of the oven and started a grease fire.",
           "tried": [19]
@@ -362,13 +367,17 @@
           "says": "One reader used boneless, skinless thighs, which worked fine, and another used boneless thighs and drumsticks. A third would probably use boneless, skinless thighs next time, for the flavor and texture without the fat in the skin.",
           "tried": [14, 29],
           "said": [9],
-          "change": [{"step": "marinate-chicken", "item": "chicken legs", "set": {"item": "chicken thighs", "note": "boneless, skinless"}}]
+          "change": [
+            {"step": "marinate-chicken", "item": "chicken thighs", "remove": true},
+            {"step": "marinate-chicken", "add": {"qty": "1 1/2 pounds", "item": "chicken thighs", "note": "boneless, skinless"}}
+          ]
         },
         {
           "says": "One reader had only boneless, skinless breasts, and covered the pan for the first 20 minutes. The chicken was moist and tasty, though they will use thighs next time for an even tastier meal.",
           "tried": [28],
           "change": [
-            {"step": "marinate-chicken", "item": "chicken legs", "set": {"item": "chicken breasts", "note": "boneless, skinless"}},
+            {"step": "marinate-chicken", "item": "chicken thighs", "remove": true},
+            {"step": "marinate-chicken", "add": {"qty": "1 1/2 pounds", "item": "chicken breasts", "note": "boneless, skinless"}},
             {"step": "roast-chicken", "replace": ["Roast the chicken and potatoes for 15 minutes", "Roast the chicken and potatoes, covered, for 15 minutes"]},
             {"step": "roast-chicken", "replace": ["Roast for 15 minutes, then toss the potatoes lightly.", "Cover the pan and roast for 15 minutes, then toss the potatoes lightly."]},
             {"step": "add-leeks", "replace": ["Scatter the leeks over the pan. Roast until", "Scatter the leeks over the pan, and cover it again for the next 5 minutes. Roast until"]}
@@ -391,7 +400,10 @@
         {
           "says": "One reader thinks 1 1/2 pounds of bone-in chicken is strange for 4 servings. They used 4 whole legs, a little over 3 pounds.",
           "tried": [24],
-          "change": [{"step": "marinate-chicken", "item": "chicken legs", "set": {"qty": "4", "also": "about 3 pounds", "note": "thigh and drumstick together"}}]
+          "change": [
+            {"step": "marinate-chicken", "item": "chicken thighs", "remove": true},
+            {"step": "marinate-chicken", "add": {"qty": "4", "also": "about 3 pounds", "item": "chicken legs", "note": "whole, bone-in, thigh and drumstick together"}}
+          ]
         },
         {"says": "One reader made it for dinner guests with 6 chicken thighs and a few more potatoes, and made more marinade and sauce to match. Another will double the chicken next time.", "tried": [26], "said": [9]},
         {

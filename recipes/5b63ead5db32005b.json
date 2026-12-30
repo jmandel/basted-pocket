@@ -31,7 +31,7 @@
           "during": "cook-rice",
           "part": "Cod",
           "title": "Mix the miso-butter bread crumbs",
-          "instruction": "In a small bowl, use a spoon to mash together the butter, ginger, garlic, miso and oil. Mix well, then fold in the panko.",
+          "instruction": "In a small bowl, use a spoon to mash together the butter, ginger, garlic, {3 teaspoons} of the miso and half of the oil. Mix well, then fold in the panko.",
           "ingredients": [
             {"qty": "2 tablespoons", "item": "unsalted butter", "note": "at room temperature"},
             {"qty": "2 teaspoons", "item": "fresh ginger", "note": "peeled and grated"},
@@ -48,7 +48,7 @@
           "during": "cook-rice",
           "part": "Cod",
           "title": "Top the cod with miso and crumbs",
-          "instruction": "Arrange the cod on a large rimmed baking sheet lined with parchment or foil. Rub it with the oil and season lightly with salt and pepper. Using the back of a spoon or a butter knife, spread {=1 teaspoon} of miso over each fillet. Divide the miso-butter bread crumbs equally among the fillets, sprinkling them in an even layer on top. Press gently, but do not pack them down.",
+          "instruction": "Arrange the cod on a large rimmed baking sheet lined with parchment or foil. Rub it with the rest of the oil and season lightly with salt and pepper. Using the back of a spoon or a butter knife, spread {=1 teaspoon} of miso over each fillet. Divide the miso-butter bread crumbs equally among the fillets, sprinkling them in an even layer on top. Press gently, but do not pack them down.",
           "ingredients": [
             {"qty": "4 (6-ounce) fillets", "item": "cod", "note": "skinless"},
             {"qty": "1 tablespoon", "item": "canola oil"},
@@ -122,7 +122,7 @@
           "change": [
             {"step": "make-topping", "item": "white miso", "set": {"qty": "2 teaspoons"}},
             {"step": "make-topping", "add": {"qty": "1 teaspoon", "item": "brown sugar"}},
-            {"step": "make-topping", "replace": ["garlic, miso and oil", "garlic, miso, brown sugar and oil"]},
+            {"step": "make-topping", "replace": ["garlic, {3 teaspoons} of the miso and half of the oil", "garlic, miso, brown sugar and half of the oil"]},
             {"step": "top-cod", "item": "white miso", "remove": true},
             {"step": "top-cod", "replace": ["Top the cod with miso and crumbs", "Top the cod with the crumbs"]},
             {"step": "top-cod", "replace": [" Using the back of a spoon or a butter knife, spread {=1 teaspoon} of miso over each fillet.", ""]}
@@ -134,6 +134,7 @@
           "said": [14],
           "change": [
             {"step": "make-topping", "item": "white miso", "set": {"qty": "1 1/2 teaspoons"}},
+            {"step": "make-topping", "replace": ["{3 teaspoons} of the miso", "{1 1/2 teaspoons} of the miso"]},
             {"step": "make-topping", "item": "fresh ginger", "set": {"qty": "4 teaspoons"}},
             {"step": "top-cod", "item": "white miso", "set": {"qty": "2 teaspoons"}},
             {"step": "top-cod", "replace": ["{=1 teaspoon} of miso", "{=1/2 teaspoon} of miso"]}
@@ -189,8 +190,9 @@
             {"step": "make-topping", "add": {"item": "chile flakes", "note": "a few"}},
             {"step": "make-topping", "item": "panko", "remove": true},
             {"step": "make-topping", "replace": ["Mix the miso-butter bread crumbs", "Mix the miso butter"]},
-            {"step": "make-topping", "replace": ["garlic, miso and oil. Mix well, then fold in the panko.", "garlic, miso and chile flakes. Mix well."]},
+            {"step": "make-topping", "replace": ["garlic, {3 teaspoons} of the miso and half of the oil. Mix well, then fold in the panko.", "garlic, miso and chile flakes. Mix well."]},
             {"step": "make-topping", "item": "canola oil", "remove": true},
+            {"step": "top-cod", "replace": ["the rest of the oil", "the oil"]},
             {"step": "make-topping", "makes": "miso butter"},
             {"step": "top-cod", "item": "white miso", "remove": true},
             {"step": "top-cod", "item": "miso-butter bread crumbs", "remove": true},
@@ -216,7 +218,8 @@
             {"step": "make-topping", "item": "panko", "remove": true},
             {"step": "make-topping", "replace": ["Mix the miso-butter bread crumbs", "Mix the miso paste"]},
             {"step": "make-topping", "item": "canola oil", "remove": true},
-            {"step": "make-topping", "replace": ["garlic, miso and oil. Mix well, then fold in the panko.", "garlic and miso. Mix well into a paste."]},
+            {"step": "top-cod", "replace": ["the rest of the oil", "the oil"]},
+            {"step": "make-topping", "replace": ["garlic, {3 teaspoons} of the miso and half of the oil. Mix well, then fold in the panko.", "garlic and miso. Mix well into a paste."]},
             {"step": "make-topping", "makes": "miso-butter paste"},
             {"step": "top-cod", "item": "white miso", "remove": true},
             {"step": "top-cod", "item": "miso-butter bread crumbs", "remove": true},

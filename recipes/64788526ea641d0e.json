@@ -11,7 +11,7 @@
         {
           "id": "toast-nuts",
           "title": "Sizzle the nuts with turmeric",
-          "instruction": "Heat the oil in a 12-inch skillet or small Dutch oven over medium-low heat. Add the pine nuts or almonds. When the oil starts to sizzle, stir occasionally until the nuts are golden brown, about 5 minutes. Turn off the heat. Stir in the turmeric and season lightly with salt and pepper. Transfer the nuts and their oil to a small serving bowl.",
+          "instruction": "Heat most of the oil in a 12-inch skillet or small Dutch oven over medium-low heat. Add the pine nuts or almonds. When the oil starts to sizzle, stir occasionally until the nuts are golden brown, about 5 minutes. Turn off the heat. Stir in the turmeric and season lightly with salt and pepper. Transfer the nuts and their oil to a small serving bowl.",
           "minutes": {"active": 5},
           "ingredients": [
             {"qty": "6 tablespoons", "item": "olive oil"},
@@ -26,7 +26,7 @@
         {
           "id": "cook-beans",
           "title": "Cook the shallots and add the beans",
-          "instruction": "Heat the oil in the same skillet over medium-high heat. When it is warm, add the shallots and salt. Cook, stirring, until just softened, about 3 minutes. Stir in the garlic and, when it is sizzling, about 1 minute, stir in the beans and stock. Bring to a simmer, then turn the heat down to low.",
+          "instruction": "Heat the rest of the oil in the same skillet over medium-high heat. When it is warm, add the shallots and salt. Cook, stirring, until just softened, about 3 minutes. Stir in the garlic and, when it is sizzling, about 1 minute, stir in the beans and stock. Bring to a simmer, then turn the heat down to low.",
           "ingredients": [
             {"qty": "2 tablespoons", "item": "olive oil"},
             {"qty": "3 large", "also": "about 2 cups", "item": "shallots", "note": "thinly sliced"},
@@ -84,6 +84,7 @@
           "tried": [2],
           "change": [
             {"step": "toast-nuts", "item": "olive oil", "set": {"qty": "2 tablespoons"}},
+            {"step": "toast-nuts", "replace": ["Heat most of the oil", "Heat the oil"]},
             {
               "step": "toast-nuts",
               "replace": [
@@ -93,7 +94,7 @@
             },
             {"step": "toast-nuts", "makes": "sizzled nuts"},
             {"step": "cook-beans", "item": "olive oil", "remove": true},
-            {"step": "cook-beans", "replace": ["Heat the oil in the same skillet over", "Heat the oil left in the skillet over"]},
+            {"step": "cook-beans", "replace": ["Heat the rest of the oil in the same skillet over", "Heat the oil left in the skillet over"]},
             {"step": "serve", "replace": ["Drizzle them with the nuts and their golden oil and a squeeze of lemon juice", "Top them with the nuts and a squeeze of lemon juice"]},
             {"step": "serve", "item": "sizzled nuts in oil", "remove": true},
             {"step": "serve", "add": {"from": "sizzled nuts"}}

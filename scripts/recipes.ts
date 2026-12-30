@@ -101,6 +101,7 @@ const digits = (s: string) => s
   .replace(/\bthree[- ]quarters of an? /gi, '3/4 ')
   .replace(/\b(?:the|an) (?:remaining|extra|additional|other) (?=(?:teaspoon|tablespoon|cup)\b)/gi, '1 ')
   .replace(/⁄/g, '/')
+  .replace(/\ban? (teaspoon|tablespoon|cup) or two\b/gi, '1 to 2 $1s')
   .replace(/\ba (?=\d[\d/ ½¼¾]*-(?:inch|cm) (?:piece|knob|stick))/gi, '1 x ')
   .replace(/\b(one|two|three|four) (?=(?:[½¼¾⅓⅔⅛]|\d\/\d)-(?:ounce|pound|inch))/gi, '$1 x ')
   .replace(/(?<!half )\ban inch\b/gi, '1 inch')
@@ -426,7 +427,7 @@ function check(overlay: Overlay, id: string): Result {
     // "French or helda beans" names French beans.
     const plainWord = (w: string) => w.replace(/[^a-z']/g, '.');
     const apart = (n: string) => { const w = n.split(' ').map(plainWord); return w.length > 1 && new RegExp(`\\b${w.slice(0, -1).join(' ')}(?: [a-z-]+)?(?: (?:or|and)|,[^.]{0,60}? (?:or|and)) [a-z -]{0,25}${w.at(-1)}|${w.at(-1)}(?:e?s)? \\((?:optionally )?${w.slice(0, -1).join(' ')}\\b`).test(everything); };
-    if (!names(b.item).some(n => everything.includes(n) || apart(n)) && !(overlay.corrections ?? []).some(c => c.includes(b.item))) errors.push(`the source never names ${b.item}`);
+    if (!names(b.item).some(n => everything.includes(n) || apart(n) || (/ green$/.test(n) && everything.includes(n.replace(/ green$/, '')))) && !(overlay.corrections ?? []).some(c => c.includes(b.item))) errors.push(`the source never names ${b.item}`);
   }
   if (scraped.length === overlay.recipes.length) {
     scraped.forEach((s, n) => {
@@ -477,7 +478,8 @@ function check(overlay: Overlay, id: string): Result {
     const words = 'text' in x ? x.text : [`${x.title}. ${x.instruction}`, ...(x.asides ?? []).map(a => a.text)].join(' ');
     for (const { n, text } of measured(plainSentence(words))) {
       // A number from elsewhere on the page, such as an equipment list, has no sentence to cite.
-      if (!said.has(n) && (anywhere.has(n) || !known.has(n))) errors.push(`${where} says ${text}, which its source sentences do not`);
+      // "{2 tablespoons} of the olive oil" may repeat the step's own row, which is checked against the ingredient list.
+      if (!said.has(n) && !('ingredients' in x && units(x.ingredients).has(n)) && (anywhere.has(n) || !known.has(n))) errors.push(`${where} says ${text}, which its source sentences do not`);
     }
     const counts = numbers(cited.join(' '));
     for (const p of sentence(words)) for (const n of p.amount ? numbers(p.amount.text) : []) if (!counts.has(n)) look.push(`${where} has {${p.amount!.text}}, a number its source sentences do not have`);
@@ -573,9 +575,12 @@ function check(overlay: Overlay, id: string): Result {
       const { recipe: changed, failed } = applyChanges(r, f.change ?? []);
       for (const c of failed) errors.push(`${where}: this change does not fit the recipe: ${JSON.stringify(c)}`);
       if (f.change) look.push(`${where} makes this: ${[...changed.steps.filter(x => JSON.stringify(x) !== JSON.stringify(r.steps.find(y => y.id === x.id))).map(x => `"${plainSentence(`${x.title}. ${x.instruction}`)}"${x.asides?.length ? ` (${x.asides.map(a => plainSentence(a.text)).join(' ')})` : ''} [${(x.ingredients ?? []).map(i => (isMade(i) ? i.from : plain(i))).join('; ')}]`), ...(f.change.some(c => c.recipe) ? [JSON.stringify(f.change.find(c => c.recipe)!.recipe)] : [])].join(' ')}`);
+      for (const [k, x] of changed.steps.entries()) {
+        for (const i of x.ingredients ?? []) if (isMade(i) && !changed.steps.slice(0, k).some(y => madeBy(y).includes(i.from))) errors.push(`${where}: after this change "${x.title}" uses "${i.from}", which no earlier step makes`);
+      }
       for (const c of f.change ?? []) {
         const after = c.replace && changed.steps.find(x => x.id === c.step);
-        if (after && !c.replace![1].includes(c.replace![0]) && c.replace![0].split(' ').length > 1 && [after.title, after.instruction, ...(after.asides ?? []).map(a => a.text)].some(t => t?.includes(c.replace![0]))) look.push(`${where}: "${c.replace![0]}" is still in "${after.title}" after the change; it replaces the first one in each sentence block only`);
+        if (after && !c.replace![1].includes(c.replace![0]) && c.replace![0].split(' ').length > 1 && [after.title, after.instruction, ...(after.asides ?? []).map(a => a.text)].some(t => t?.includes(c.replace![0]))) look.push(`${where}: "${c.replace![0]}" is still in "${after.title}" after the change`);
       }
       // A food that is gone should not still be named by a later step, an aside or something a step makes.
       const uses = (x: Recipe) => new Set(x.steps.flatMap(y => y.ingredients ?? []).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => b.item))));

@@ -45,7 +45,7 @@
         {
           "id": "crust-salmon",
           "title": "Season the salmon",
-          "instruction": "Pat the salmon dry and sprinkle it with salt and pepper. In a small bowl, combine the za’atar and sumac, then sprinkle the mixture all over the top of the salmon to create a crust.",
+          "instruction": "Pat the salmon dry and sprinkle it with salt and pepper. In a small bowl, combine the za’atar and most of the sumac, then sprinkle the mixture all over the top of the salmon to create a crust.",
           "ingredients": [
             {"qty": "4", "also": "600 g", "item": "salmon fillets", "note": "skin on, pin bones removed"},
             {"item": "salt", "note": "for sprinkling"},
@@ -59,7 +59,7 @@
         {
           "id": "wilt-spinach",
           "title": "Wilt the spinach",
-          "instruction": "Place a large ovenproof sauté pan over medium-high heat and add the oil. Once it is hot, add the spinach, salt and pepper and cook until just wilted, 2 to 3 minutes.",
+          "instruction": "Place a large ovenproof sauté pan over medium-high heat and add {1 tablespoon} of the oil. Once it is hot, add the spinach, salt and pepper and cook until just wilted, 2 to 3 minutes.",
           "minutes": {"active": 2},
           "ingredients": [
             {"qty": "1 tablespoon", "item": "olive oil"},
@@ -73,7 +73,7 @@
         {
           "id": "bake-salmon",
           "title": "Bake the salmon on the spinach 5 minutes",
-          "instruction": "Lay the salmon on top of the spinach, skin side down, and drizzle the oil over the top of the fish. Bake for 5 minutes.",
+          "instruction": "Lay the salmon on top of the spinach, skin side down, and drizzle {2 tablespoons} of the oil over the top of the fish. Bake for 5 minutes.",
           "minutes": {"wait": 5},
           "ingredients": [{"from": "wilted spinach"}, {"from": "crusted salmon"}, {"qty": "2 tablespoons", "item": "olive oil"}],
           "makes": "part-baked salmon",
@@ -83,7 +83,7 @@
           "id": "make-tahini-sauce",
           "during": "bake-salmon",
           "title": "Make the tahini sauce",
-          "instruction": "In a small bowl, whisk everything together until smooth and quite runny.",
+          "instruction": "In a small bowl, whisk everything together, with only {2 1/2 tablespoons} of the lemon juice, until smooth and quite runny.",
           "ingredients": [
             {"qty": "90 g", "item": "tahini"},
             {"qty": "3 cloves", "item": "garlic", "note": "crushed"},
@@ -106,7 +106,7 @@
         {
           "id": "finish",
           "title": "Finish and serve",
-          "instruction": "Spoon over the lemon juice and oil, and top with the cilantro and sumac. Eat it shortly after cooking.",
+          "instruction": "Spoon over the rest of the lemon juice and oil, and top with the cilantro and the rest of the sumac. Eat it shortly after cooking.",
           "ingredients": [
             {"from": "baked salmon"},
             {"qty": "1 tablespoon", "item": "lemon juice"},

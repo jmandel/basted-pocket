@@ -28,7 +28,7 @@
         {
           "id": "char-cabbage",
           "title": "Char the cabbage in butter",
-          "instruction": "Add the butter to the pan and stir until melted. Add the cabbage, season with salt and pepper, and cook, stirring occasionally, until it is crisp-tender and golden in spots, 5 minutes. The butter browns as the cabbage cooks and chars, which adds richness to the lean vegetable.",
+          "instruction": "Add {2 tablespoons} of the butter to the pan and stir until melted. Add the cabbage, season with salt and pepper, and cook, stirring occasionally, until it is crisp-tender and golden in spots, 5 minutes. The butter browns as the cabbage cooks and chars, which adds richness to the lean vegetable.",
           "minutes": {"active": 5},
           "ingredients": [
             {"qty": "2 tablespoons", "item": "unsalted butter"},
@@ -45,7 +45,7 @@
         {
           "id": "combine",
           "title": "Combine the pork, cabbage and seasonings",
-          "instruction": "Stir the pork mixture and any juices that have collected into the cabbage. Add the fish sauce, lime juice, crushed red pepper or chile, and butter, and mix well. Turn off the heat. Season with salt and pepper, and stir in the cilantro.",
+          "instruction": "Stir the pork mixture and any juices that have collected into the cabbage. Add the fish sauce, lime juice, crushed red pepper or chile, and the rest of the butter, and mix well. Turn off the heat. Season with salt and pepper, and stir in the cilantro.",
           "ingredients": [
             {"from": "charred cabbage"},
             {"from": "pork mixture"},
@@ -129,7 +129,7 @@
           "tried": [3],
           "change": [
             {"step": "combine", "item": "unsalted butter", "remove": true},
-            {"step": "combine", "replace": ["lime juice, crushed red pepper or chile, and butter, and mix well.", "lime juice, and crushed red pepper or chile, and mix well."]}
+            {"step": "combine", "replace": ["lime juice, crushed red pepper or chile, and the rest of the butter, and mix well.", "lime juice, and crushed red pepper or chile, and mix well."]}
           ]
         },
         {
@@ -143,10 +143,10 @@
           "change": [
             {"step": "char-cabbage", "item": "unsalted butter", "set": {"item": "neutral oil"}},
             {"step": "char-cabbage", "replace": ["Char the cabbage in butter", "Char the cabbage in oil"]},
-            {"step": "char-cabbage", "replace": ["Add the butter to the pan and stir until melted.", "Heat the oil in the pan."]},
+            {"step": "char-cabbage", "replace": ["Add {2 tablespoons} of the butter to the pan and stir until melted.", "Heat {2 tablespoons} of the oil in the pan."]},
             {"step": "char-cabbage", "replace": [" The butter browns as the cabbage cooks and chars, which adds richness to the lean vegetable.", ""]},
             {"step": "combine", "item": "unsalted butter", "set": {"item": "neutral oil"}},
-            {"step": "combine", "replace": ["crushed red pepper or chile, and butter, and mix well.", "crushed red pepper or chile, and oil, and mix well."]}
+            {"step": "combine", "replace": ["crushed red pepper or chile, and the rest of the butter, and mix well.", "crushed red pepper or chile, and the rest of the oil, and mix well."]}
           ]
         },
         {
@@ -161,7 +161,7 @@
         {
           "says": "Cabbage needs a blazing heat, says one reader, so that its sugars char and caramelize before it gets soggy. They plan to use a wok or heavy-bottomed skillet next time.",
           "said": [11],
-          "change": [{"step": "char-cabbage", "replace": ["Add the butter to the pan", "Raise the heat to high. Add the butter to the pan"]}]
+          "change": [{"step": "char-cabbage", "replace": ["Add {2 tablespoons} of the butter to the pan", "Raise the heat to high. Add {2 tablespoons} of the butter to the pan"]}]
         },
         {"says": "The cabbage came out slightly firmer than one reader would like, but they would make it again.", "tried": [12]},
         {
@@ -202,7 +202,7 @@
             {"step": "cook-pork", "add": {"qty": "1", "item": "jalapeño", "note": "diced"}},
             {"step": "cook-pork", "replace": ["Add the scallions, garlic and ginger,", "Add the scallions, garlic, ginger and jalapeño,"]},
             {"step": "combine", "item": "crushed red pepper", "remove": true},
-            {"step": "combine", "replace": ["Add the fish sauce, lime juice, crushed red pepper or chile, and butter, and mix well.", "Add the fish sauce, lime juice and butter, and mix well."]}
+            {"step": "combine", "replace": ["Add the fish sauce, lime juice, crushed red pepper or chile, and the rest of the butter, and mix well.", "Add the fish sauce, lime juice and the rest of the butter, and mix well."]}
           ]
         },
         {"says": "One reader used a dried bird’s-eye chile.", "tried": [30]},

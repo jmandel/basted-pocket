@@ -28,7 +28,7 @@
           "id": "season-eggs",
           "during": "soak-noodles",
           "title": "Whisk and season the eggs",
-          "instruction": "Whisk the eggs in a large bowl until combined. Add everything else and whisk again to combine.",
+          "instruction": "Whisk the eggs in a large bowl until combined. Add everything else, keeping back {1} of the scallions for the top, and whisk again to combine.",
           "ingredients": [
             {"qty": "8 large", "item": "eggs"},
             {"or": [{"qty": "4 teaspoons", "item": "soy sauce"}, {"qty": "4 teaspoons", "item": "tamari"}]},
@@ -90,7 +90,7 @@
         {
           "id": "serve",
           "title": "Top and serve",
-          "instruction": "Drizzle each pancake with the Sriracha and mayonnaise, and scatter the sesame seeds and scallions over the top.",
+          "instruction": "Drizzle each pancake with the Sriracha and mayonnaise, and scatter the sesame seeds and the rest of the scallions over the top.",
           "ingredients": [
             {"from": "cooked pancakes"},
             {"item": "sriracha", "note": "for serving"},
@@ -279,10 +279,11 @@
           "tried": [6],
           "change": [
             {"step": "season-eggs", "item": "scallions", "remove": true},
+            {"step": "season-eggs", "replace": [", keeping back {1} of the scallions for the top, and whisk", " and whisk"]},
             {"step": "season-eggs", "add": {"item": "shallots", "note": "sautéed, amount not given"}},
             {"step": "season-eggs", "add": {"item": "garlic", "note": "sautéed, amount not given"}},
             {"step": "serve", "item": "scallion", "remove": true},
-            {"step": "serve", "replace": ["scatter the sesame seeds and scallions over the top", "scatter the sesame seeds over the top"]}
+            {"step": "serve", "replace": ["scatter the sesame seeds and the rest of the scallions over the top", "scatter the sesame seeds over the top"]}
           ]
         },
         {

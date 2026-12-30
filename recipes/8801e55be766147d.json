@@ -99,7 +99,7 @@
       ],
       "readers": [
         {
-          "says": "Several readers found the salad too salty, or can see how it would be. One made it exactly as written and found it very salty, and another found it much too salty. Both would leave out the added salt next time, and one would cut down on the miso while the other possibly would, a bit. A third used half the miso, and cannot imagine how insanely salty the full amount would be. They think brands must differ. A fourth says not to underestimate how salty your miso is.",
+          "says": "Several readers found the salad too salty, or can see how it would be. One made it exactly as written and found it very salty, and would still make it again. Another found it much too salty. Both would leave out the added salt next time, and one would cut down on the miso while the other possibly would, a bit. A third used half the miso, and cannot imagine how insanely salty the full amount would be. They think brands must differ. A fourth says not to underestimate how salty your miso is.",
           "tried": [14, 16, 1, 3]
         },
         {
@@ -133,7 +133,10 @@
         {
           "says": "The reader who found it very salty as written would also add another 4 ounces of pasta next time, and probably more celery.",
           "said": [14],
-          "change": [{"step": "cook-pasta", "item": "ditalini", "set": {"qty": "12 ounces"}}]
+          "change": [
+            {"step": "cook-pasta", "item": "ditalini", "set": {"qty": "12 ounces"}},
+            {"step": "mix-salad", "item": "celery", "set": {"note": "plus some more, amount not given; peeled and finely chopped"}}
+          ]
         },
         {
           "says": "For 8 ounces of ditalini, one reader’s note gives a smaller amount of dressing: 2 tablespoons each of white miso, lemon juice and mayonnaise, with 1/2 tablespoon of harissa. They do not say how it turned out.",
@@ -153,13 +156,12 @@
           ]
         },
         {
-          "says": "One reader’s amounts for the dressing were 4 tablespoons of miso, 1 tablespoon of sugar, 5 tablespoons of lemon juice and 1 1/2 tablespoons of minced chipotle, plus mayonnaise. They cooked the pasta in water salted like good chicken soup, and added no more salt to the cooked pasta. For a big upgrade, they shake on some white Alba truffle powder.",
+          "says": "One reader’s amounts for the dressing were 4 tablespoons of miso, 1 tablespoon of sugar, 5 tablespoons of lemon juice and 1 1/2 tablespoons of minced chipotle, plus mayonnaise. They cooked the pasta in water salted like good chicken soup, and added no more salt to the cooked pasta. For a big upgrade, they say, shake on some white Alba truffle powder.",
           "tried": [25],
           "change": [
-            {"step": "cook-pasta", "item": "kosher salt", "set": {"note": "enough to make the pasta water taste like good chicken soup"}},
+            {"step": "cook-pasta", "item": "kosher salt", "set": {"note": "enough to make the pasta water as salty as good chicken soup"}},
             {"step": "mix-salad", "item": "kosher salt", "remove": true},
-            {"step": "mix-salad", "item": "granulated sugar", "remove": true},
-            {"step": "mix-salad", "replace": ["Season with the salt and sugar, and toss to combine.", "Toss to combine."]},
+            {"step": "mix-salad", "replace": ["Season with the salt and sugar", "Season with the sugar"]},
             {"step": "make-dressing", "item": "white miso", "set": {"qty": "4 tablespoons"}},
             {"step": "make-dressing", "item": "yellow miso", "set": {"qty": "4 tablespoons"}},
             {"step": "make-dressing", "item": "lemon juice", "set": {"qty": "5 tablespoons"}},
@@ -178,12 +180,11 @@
           "tried": [9, 13, 26]
         },
         {
-          "says": "One reader blanched the whole cobs for 2 1/2 minutes, then shocked them in an ice bath before cutting off the kernels. The corn was crunchy and not too heavy on the raw starch taste, which they wanted to avoid. They think the recipe uses raw corn for the most crunch against the pasta.",
+          "says": "One reader blanched the whole cobs for 2 1/2 minutes, then shocked them in an ice bath before cutting off the kernels. The corn was crunchy and not too heavy on the raw starch taste, which they wanted to avoid, and the salad was delicious. They think the recipe uses raw corn for the most crunch against the pasta.",
           "tried": [15],
           "change": [
             {"step": "cut-corn", "replace": ["Set a smaller bowl upside down", "Blanch the whole ears for 2 1/2 minutes, then shock them in an ice bath. Set a smaller bowl upside down"]},
-            {"step": "cut-corn", "replace": ["Cut the corn off the cobs", "Blanch the corn and cut it off the cobs"]},
-            {"step": "cut-corn", "minutes": {"active": 2}}
+            {"step": "cut-corn", "replace": ["Cut the corn off the cobs", "Blanch the corn and cut it off the cobs"]}
           ]
         },
         {
@@ -191,12 +192,12 @@
           "tried": [2]
         },
         {
-          "says": "One reader used 2 cups of frozen corn. It was so easy, and still delicious.",
+          "says": "One reader used 2 cups of frozen corn. It was so easy, and still delicious. They do not say whether they thawed it first.",
           "tried": [6],
           "change": [
             {"step": "cut-corn", "removeStep": true},
             {"step": "mix-salad", "item": "corn kernels", "remove": true},
-            {"step": "mix-salad", "add": {"qty": "2 cups", "item": "frozen corn"}},
+            {"step": "mix-salad", "add": {"qty": "2 cups", "item": "frozen corn", "note": "the reader does not say whether it was thawed"}},
             {"step": "mix-salad", "replace": ["Add the cooked ditalini, celery and chives to the corn in the large bowl.", "Put the corn, cooked ditalini, celery and chives in a large bowl."]},
             {"step": "make-dressing", "replace": ["In the smaller bowl", "In a smaller bowl"]}
           ]
@@ -212,8 +213,7 @@
           "tried": [3, 7, 23]
         },
         {"says": "One reader used scallions in place of the chives, and calls that a nice touch too.", "tried": [3], "change": [
-          {"step": "mix-salad", "item": "fresh chives", "set": {"item": "scallions", "note": "chopped"}},
-          {"step": "mix-salad", "replace": ["celery and chives", "celery and scallions"]},
+          {"step": "mix-salad", "item": "fresh chives", "set": {"item": "scallions"}},
           {"step": "mix-salad", "replace": ["celery and chives", "celery and scallions"]}
         ]},
         {
@@ -223,7 +223,10 @@
         {
           "says": "One reader used Calabrian chile from a jar, packed in oil, and thinks the oil took the magic away. The sauce was bright orange, and no tweaking made it what they think it is supposed to be. The salad was still pretty good, easy and quick. Next time they will drain the chopped chiles, and maybe even rinse them, first.",
           "tried": [27],
-          "change": [{"step": "make-dressing", "item": "Calabrian chiles", "set": {"note": "finely chopped; drained if packed in oil"}}]
+          "change": [
+            {"step": "make-dressing", "item": "Calabrian chiles", "set": {"note": "finely chopped; drained if packed in oil"}},
+            {"step": "dress-salad", "item": "Calabrian chiles", "set": {"note": "drained if packed in oil"}}
+          ]
         },
         {"says": "For one reader the Calabrian chiles add just enough heat to let you know they are there, without overpowering the dish.", "tried": [8]},
         {"says": "One reader had the first roasted green chile of the season and added it. It was their only change, and they thought the salad was very good.", "tried": [21]},
@@ -252,7 +255,7 @@
         },
         {"says": "One reader made it with orzo because they had no ditalini, and another with bean pasta for added protein.", "tried": [17, 8]},
         {
-          "says": "One reader used light mayonnaise, and it still tasted amazing. They are sure full-fat would be even better. Another used avocado oil mayonnaise.",
+          "says": "One reader used light mayonnaise, and says it tastes amazing if you are trying to keep the calories reasonable. They are sure full-fat would be even better. Another used avocado oil mayonnaise.",
           "tried": [24, 8]
         },
         {
@@ -278,7 +281,7 @@
           ]
         },
         {"says": "Two readers added shrimp. One found it very good, and the other chopped it and added feta and blanched asparagus too.", "tried": [18, 23]},
-        {"says": "One reader added pancetta.", "tried": [7]},
+        {"says": "One reader added pancetta, and loved the salad.", "tried": [7]},
         {
           "says": "One reader added diced Granny Smith apples to a salad they found much too salty, and thought the apples rounded out the flavors nicely.",
           "tried": [16],
@@ -289,7 +292,7 @@
         },
         {"says": "For one reader it tasted like watery macaroni salad, less than the sum of its ingredients.", "tried": [5]},
         {"says": "One reader found the salad strangely addictive, but also unusual in its flavor. They prefer it at room temperature.", "tried": [13]},
-        {"says": "One reader who served it to guests as a side salad thinks it makes many more than 4 to 6 servings. Everyone went back for seconds.", "tried": [9]}
+        {"says": "One reader who served it to guests as a side salad thinks it makes many more than 4 to 6 servings. Everyone went back for seconds. They would like to try the miso dressing, which was delicious, with other pasta salads.", "tried": [9]}
       ]
     }
   ],

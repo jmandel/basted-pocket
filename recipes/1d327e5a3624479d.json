@@ -30,7 +30,7 @@
         {
           "id": "dress-tomatoes",
           "title": "Dress the tomatoes",
-          "instruction": "In a small bowl, stir together the olive oil, shallot, tomato paste, garlic, rosemary, red pepper flakes and sugar. Put the tomatoes on a large baking sheet and toss them with this dressing. Season generously with salt and pepper, then spread the tomatoes in an even layer.",
+          "instruction": "In a small bowl, stir together {1/4 cup} of the olive oil, the shallot, tomato paste, garlic, rosemary, red pepper flakes and sugar. Put the tomatoes on a large baking sheet and toss them with this dressing. Season generously with salt and pepper, then spread the tomatoes in an even layer.",
           "ingredients": [
             {"qty": "1/4 cup", "item": "extra-virgin olive oil"},
             {"qty": "1 large", "item": "shallot", "note": "finely minced"},
@@ -52,7 +52,7 @@
         {
           "id": "season-beans",
           "title": "Season the beans",
-          "instruction": "Put the beans on a second baking sheet and toss them with the olive oil. Season generously with salt and pepper.",
+          "instruction": "Put the beans on a second baking sheet and toss them with {2 tablespoons} of the olive oil. Season generously with salt and pepper.",
           "ingredients": [
             {"or": [
               {"qty": "1 (15-ounce) can", "item": "canned white beans", "note": "small, preferably navy or cannellini beans, rinsed"},
@@ -102,7 +102,7 @@
         {
           "id": "toss",
           "title": "Stir until saucy and serve",
-          "instruction": "Add the pasta and the olive oil to the pot and stir vigorously until saucy. Season generously with salt and pepper, then add more of the pasta water as needed to moisten the pasta, until it is glossy. Divide among wide, shallow bowls and top with grated cheese, if you like.",
+          "instruction": "Add the pasta and the rest of the olive oil to the pot and stir vigorously until saucy. Season generously with salt and pepper, then add more of the pasta water as needed to moisten the pasta, until it is glossy. Divide among wide, shallow bowls and top with grated cheese, if you like.",
           "ingredients": [
             {"from": "tomatoes and beans"},
             {"from": "cooked pasta"},
@@ -199,7 +199,7 @@
             {"step": "scrape-pan", "replace": ["Scrape the browned bits into the pot", "Add the beans to the skillet"]},
             {"step": "scrape-pan", "replace": ["Transfer the beans and tomatoes to the pot. Pour {1/4 cup} of the pasta water onto the baking sheet that held the tomatoes, scrape the browned bits from the bottom with a flexible spatula, and transfer it all to the pot. Repeat with another {1/4 cup} of the pasta water.", "Transfer the skillet of tomatoes to the stovetop and add the beans."]},
             {"step": "scrape-pan", "item": "pasta water", "remove": true},
-            {"step": "toss", "replace": ["Add the pasta and the olive oil to the pot and stir", "Scoop the pasta directly into the skillet, with the water still clinging to it. Add the olive oil and stir"]},
+            {"step": "toss", "replace": ["Add the pasta and the rest of the olive oil to the pot and stir", "Scoop the pasta directly into the skillet, with the water still clinging to it. Add the rest of the olive oil and stir"]},
             {"recipe": {"equipment": [
               {"item": "large pot", "qty": "1"},
               {"item": "large ovenproof skillet", "qty": "1", "grows": true},
@@ -225,7 +225,7 @@
           "tried": [8, 9],
           "change": [
             {"step": "toss", "item": "extra-virgin olive oil", "remove": true},
-            {"step": "toss", "replace": ["Add the pasta and the olive oil to the pot", "Add the pasta to the pot"]}
+            {"step": "toss", "replace": ["Add the pasta and the rest of the olive oil to the pot", "Add the pasta to the pot"]}
           ]
         },
         {
@@ -233,7 +233,9 @@
           "tried": [24, 29],
           "change": [
             {"step": "dress-tomatoes", "item": "extra-virgin olive oil", "set": {"qty": "2 tablespoons"}},
+            {"step": "dress-tomatoes", "replace": ["{1/4 cup} of the olive oil", "{2 tablespoons} of the olive oil"]},
             {"step": "season-beans", "item": "extra-virgin olive oil", "set": {"qty": "1 tablespoon"}},
+            {"step": "season-beans", "replace": ["{2 tablespoons} of the olive oil", "{1 tablespoon} of the olive oil"]},
             {"step": "toss", "item": "extra-virgin olive oil", "set": {"qty": "1/4 cup"}}
           ]
         },

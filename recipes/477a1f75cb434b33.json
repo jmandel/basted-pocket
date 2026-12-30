@@ -1,0 +1,300 @@
+{
+  "id": "477a1f75cb434b33",
+  "sourceHash": "499ca6f7e425",
+  "recipes": [
+    {
+      "name": "Lemony Pearl Barley Soup",
+      "yield": "Serves 4",
+      "totalMinutes": 45,
+      "equipment": [{"item": "large pot with a lid", "qty": "1"}],
+      "buy": [{"qty": "1 large", "item": "lemon", "note": "juiced", "gives": ["lemon juice"]}],
+      "steps": [
+        {
+          "id": "cook-vegetables",
+          "title": "Soften the onion, garlic and celery",
+          "instruction": "Heat a large pot over medium-high heat. Add the olive oil and the onion and cook, stirring, until the onion has softened, 2 to 3 minutes. Add the garlic, the celery, half of the dill or other herb, and the salt. Stir until fragrant, 1 to 2 minutes.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "1 to 2 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1", "item": "yellow onion", "note": "finely diced"},
+            {"qty": "2 cloves", "item": "garlic", "note": "finely chopped"},
+            {"qty": "2 stalks", "item": "celery", "note": "thinly sliced"},
+            {"or": [
+              {"qty": "1/2 cup", "item": "fresh dill", "note": "leaves and stalks, chopped"},
+              {"item": "fresh parsley", "note": "amount not given"},
+              {"item": "cilantro", "note": "amount not given"},
+              {"item": "chives", "note": "amount not given"}
+            ]},
+            {"qty": "1/2 teaspoon", "item": "salt", "note": "preferably sea salt"}
+          ],
+          "makes": "cooked vegetables",
+          "source": ["1.1", "1.2", "1.3", "intro.4"]
+        },
+        {
+          "id": "simmer-barley",
+          "title": "Simmer the barley until tender",
+          "instruction": "Add the pearl barley and stock to the pot and bring to a boil. Cover, lower the heat to medium and cook, stirring occasionally, until the barley is swollen and tender, 25 to 30 minutes.",
+          "minutes": {"wait": 25},
+          "ingredients": [
+            {"from": "cooked vegetables"},
+            {"qty": "1 cup", "also": "6 ounces", "item": "pearl barley"},
+            {"qty": "6 cups", "item": "vegetable stock"}
+          ],
+          "makes": "barley soup",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "season-soup",
+          "title": "Season with lemon, salt and pepper",
+          "instruction": "Turn off the heat. Add the lemon juice, and season with salt and pepper. Taste to make sure the seasoning is to your liking, and adjust the salt and lemon as needed.",
+          "ingredients": [
+            {"from": "barley soup"},
+            {"qty": "3 to 4 tablespoons", "item": "lemon juice"},
+            {"item": "salt", "note": "preferably sea salt, to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "makes": "seasoned soup",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "wilt-spinach",
+          "title": "Stir in the spinach",
+          "instruction": "With the heat still off, stir in the spinach and let the heat left in the soup wilt the leaves. Adding it at the very end keeps the greens bright, with a little bite.",
+          "ingredients": [{"from": "seasoned soup"}, {"qty": "2 ounces", "item": "baby spinach"}],
+          "makes": "finished soup",
+          "source": ["4.1", "intro.5"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Top and serve",
+          "instruction": "Ladle the soup into bowls. Top each with a dollop of yogurt or crème fraîche and the remaining dill or other herb, and drizzle generously with olive oil. Serve with lemon wedges.",
+          "ingredients": [
+            {"from": "finished soup"},
+            {"or": [{"item": "Greek yogurt"}, {"item": "coconut yogurt"}, {"item": "crème fraîche"}], "note": "for serving"},
+            {"or": [
+              {"qty": "1/2 cup", "item": "fresh dill", "note": "leaves and stalks, chopped"},
+              {"item": "fresh parsley", "note": "amount not given"},
+              {"item": "cilantro", "note": "amount not given"},
+              {"item": "chives", "note": "amount not given"}
+            ]},
+            {"item": "extra-virgin olive oil", "note": "for drizzling"},
+            {"item": "lemon", "note": "extra wedges, for serving"}
+          ],
+          "source": ["5.1", "5.2", "intro.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is a comforting, low-fuss soup, made with pantry staples, for when you do not feel like cooking. It is hearty, but the lemon makes it feel light and restorative too. The dill, used generously, reinforces the citrus and brings an assertive herbal edge.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        },
+        {
+          "title": "Make ahead and leftovers",
+          "text": "The soup thickens over time. If you make it ahead or have leftovers, loosen it with more stock or water when you reheat it.",
+          "source": ["intro.6"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers used farro in place of the barley. One highly recommends it, one has made the soup that way several times and it has become a favorite, and one used a quick-cooking kind. Another, who also swapped the dill for cilantro, found the soup springy and bright but nothing special, and would not make it again.",
+          "tried": [1, 4, 13, 26],
+          "change": [
+            {"step": "simmer-barley", "item": "pearl barley", "set": {"item": "farro", "also": null}},
+            {"step": "simmer-barley", "replace": ["Simmer the barley until tender", "Simmer the farro until tender"]},
+            {"step": "simmer-barley", "replace": ["Add the pearl barley and stock", "Add the farro and stock"]},
+            {"step": "simmer-barley", "replace": ["until the barley is swollen", "until the farro is swollen"]}
+          ]
+        },
+        {
+          "says": "One reader used orzo, an idea from another comment, and found the soup really delicious. They also added a shallot and two sliced chicken apple sausages. Another thinks orzo would be really good.",
+          "tried": [11],
+          "said": [17],
+          "change": [
+            {"step": "simmer-barley", "item": "pearl barley", "set": {"item": "orzo", "also": null}},
+            {"step": "simmer-barley", "minutes": null},
+            {"step": "simmer-barley", "replace": ["Simmer the barley until tender", "Simmer the orzo until tender"]},
+            {"step": "simmer-barley", "replace": ["Add the pearl barley and stock", "Add the orzo and stock"]},
+            {"step": "simmer-barley", "replace": ["until the barley is swollen and tender, 25 to 30 minutes.", "until the orzo is tender. The reader did not say how long it took."]}
+          ]
+        },
+        {
+          "says": "One reader used rice because that is what they had, and will absolutely make the soup again. They also added cooked chicken and carrots.",
+          "tried": [9],
+          "change": [
+            {"step": "simmer-barley", "item": "pearl barley", "set": {"item": "rice", "also": null}},
+            {"step": "simmer-barley", "minutes": null},
+            {"step": "simmer-barley", "replace": ["Simmer the barley until tender", "Simmer the rice until tender"]},
+            {"step": "simmer-barley", "replace": ["Add the pearl barley and stock", "Add the rice and stock"]},
+            {"step": "simmer-barley", "replace": ["until the barley is swollen and tender, 25 to 30 minutes.", "until the rice is tender. The reader did not say how long it took."]}
+          ]
+        },
+        {"says": "One reader added lentils by mistake instead of the barley, and it turned out awesome anyway. They planned to make it again with barley.", "tried": [27]},
+        {
+          "says": "One reader used two-thirds of the barley, with chicken broth, and calls it a nice, healthy soup.",
+          "tried": [3],
+          "change": [{"step": "simmer-barley", "item": "pearl barley", "set": {"qty": "2/3 cup", "also": null}}]
+        },
+        {
+          "says": "The proportions are fine when you first make it, one reader says, but by the next day almost all of the liquid has been absorbed. They would start with 50 percent more next time. Another has found the same with mushroom barley soup: however much liquid you add, you have to add more the next day.",
+          "tried": [6],
+          "said": [5],
+          "change": [{"step": "simmer-barley", "item": "vegetable stock", "set": {"qty": "9 cups"}}]
+        },
+        {"says": "One reader doubled the recipe, and added 4 shredded chicken thighs and 4 more cups of liquid.", "tried": [7]},
+        {
+          "says": "One reader used chicken broth.",
+          "tried": [3],
+          "change": [{"step": "simmer-barley", "item": "vegetable stock", "set": {"item": "chicken broth"}}]
+        },
+        {
+          "says": "One reader used half vegetable broth and half chicken broth.",
+          "tried": [12],
+          "change": [
+            {"step": "simmer-barley", "item": "vegetable stock", "set": {"qty": "3 cups"}},
+            {"step": "simmer-barley", "add": {"qty": "3 cups", "item": "chicken broth"}}
+          ]
+        },
+        {"says": "One reader who has always loved this soup makes it somewhat differently, with lamb broth made from neck bones, lots of carrots, and nearly a whole bunch of parsley as well as the dill.", "tried": [21]},
+        {
+          "says": "A heaping teaspoon of Better Than Bouillon helped lift the flavor for one reader, who also added diced potato and sliced carrot.",
+          "tried": [8],
+          "change": [
+            {"step": "simmer-barley", "add": {"qty": "1 heaping teaspoon", "item": "bouillon paste", "note": "such as Better Than Bouillon"}},
+            {"step": "simmer-barley", "replace": ["Add the pearl barley and stock", "Add the pearl barley, stock and bouillon"]}
+          ]
+        },
+        {"says": "One reader found the soup very bland until they added fresh garlic, za’atar, carrots, a poblano pepper and a can of chickpeas. Then it tasted yummy.", "tried": [28]},
+        {
+          "says": "Carrots are the most common addition. One reader put a chopped carrot in with the onion, celery and garlic, another sliced theirs, another used 2, and one used them because they were short of celery.",
+          "tried": [2, 8, 9, 12, 17, 21, 28, 31],
+          "change": [
+            {"step": "cook-vegetables", "add": {"qty": "1", "item": "carrot", "note": "chopped"}},
+            {"step": "cook-vegetables", "replace": ["Add the garlic, the celery,", "Add the garlic, the celery, the carrot,"]}
+          ]
+        },
+        {
+          "says": "Readers added potato: a small, cubed Yukon Gold cooked with the onion, celery and garlic, a diced potato, or leftover baby potatoes to give the soup some heft. Another plans to add small diced Yukon Golds next time to thicken it, or to blend potato into the stock ahead of time to make it a bit heartier.",
+          "tried": [8, 12, 26],
+          "said": [18],
+          "change": [
+            {"step": "cook-vegetables", "add": {"qty": "1 small", "item": "Yukon Gold potato", "note": "cubed"}},
+            {"step": "cook-vegetables", "replace": ["Add the garlic, the celery,", "Add the garlic, the celery, the potato,"]}
+          ]
+        },
+        {
+          "says": "Readers added cooked chicken, one of them to make the soup a main dish. One added a shredded rotisserie chicken breast with the broth, and others used rotisserie chicken, shredded thighs or cooked chicken.",
+          "tried": [7, 9, 12, 14],
+          "change": [
+            {"step": "simmer-barley", "add": {"qty": "1", "item": "chicken breast", "note": "from a rotisserie chicken, shredded"}},
+            {"step": "simmer-barley", "replace": ["Add the pearl barley and stock", "Add the pearl barley, stock and chicken"]}
+          ]
+        },
+        {
+          "says": "Readers added chickpeas. One drained a can and added it with the broth.",
+          "tried": [12, 26, 28],
+          "change": [
+            {"step": "simmer-barley", "add": {"qty": "1 can", "item": "canned chickpeas", "note": "drained"}},
+            {"step": "simmer-barley", "replace": ["Add the pearl barley and stock", "Add the pearl barley, stock and chickpeas"]}
+          ]
+        },
+        {"says": "One reader added carrot and great northern beans, and found the soup truly good and super easy.", "tried": [2]},
+        {"says": "One reader added a chopped can of artichoke hearts, the kind in water, and thought it was a great addition.", "tried": [16]},
+        {
+          "says": "One reader topped the soup with chopped charred shrimp.",
+          "tried": [18],
+          "change": [
+            {"step": "serve", "add": {"item": "shrimp", "note": "charred and chopped, amount not given"}},
+            {"step": "serve", "replace": ["Serve with lemon wedges.", "Finish with the shrimp, and serve with lemon wedges."]}
+          ]
+        },
+        {"says": "One reader’s favorite addition is roasted, peppered salmon, from Changing Seas, to serve. It adds something smoky and peppery, and makes the soup feel like a full meal.", "tried": [13]},
+        {"says": "One reader wonders whether a soft poached egg would be good in it.", "said": [19]},
+        {
+          "says": "One reader added a pinch of cayenne for a little kick, and suggests chile flakes as another way.",
+          "tried": [18],
+          "change": [
+            {"step": "season-soup", "add": {"qty": "1 pinch", "item": "cayenne"}},
+            {"step": "season-soup", "replace": ["season with salt and pepper.", "season with salt, pepper and the cayenne."]}
+          ]
+        },
+        {"says": "To spice it up, one reader added red pepper flakes and oil infused with Calabrian chile, along with more lemon juice.", "tried": [2]},
+        {"says": "Lemon makes the soup, one reader says. Another added more lemon juice than the recipe gives, and a third would aim for more.", "tried": [2, 3], "said": [26]},
+        {
+          "says": "One reader did not stir the lemon juice into the pot, and served the soup with a squeeze of lemon among the toppings instead.",
+          "tried": [4],
+          "change": [
+            {"step": "season-soup", "item": "lemon juice", "remove": true},
+            {"step": "season-soup", "replace": ["Season with lemon, salt and pepper", "Season with salt and pepper"]},
+            {"step": "season-soup", "replace": ["Add the lemon juice, and season with salt and pepper.", "Season with salt and pepper."]},
+            {"step": "season-soup", "replace": ["adjust the salt and lemon as needed", "adjust the salt as needed"]},
+            {"step": "serve", "item": "lemon", "set": {"note": "wedges, for squeezing over"}},
+            {"step": "serve", "replace": ["Serve with lemon wedges.", "Finish with a squeeze of lemon."]},
+            {"recipe": {"buy": []}}
+          ]
+        },
+        {"says": "Readers speak up for the dill. One says it is such a bright, fresh addition that they would not skip it, and another thinks it adds something special. One tried parsley instead, which was fine, but says that dill is definitely where it’s at.", "tried": [13, 26, 27]},
+        {"says": "Readers disagree about dried dill. One says it just doesn’t cut it, and to find fresh. Another used a little under 1/4 cup of dried dill in place of the fresh, and calls the soup a keeper.", "tried": [8], "against": [7]},
+        {
+          "says": "One reader used only 1/2 cup of dill, leaving out the dill for serving, and it was perfect.",
+          "tried": [15],
+          "change": [
+            {"step": "serve", "item": "fresh dill", "remove": true},
+            {"step": "serve", "replace": ["Top each with a dollop of yogurt or crème fraîche and the remaining dill or other herb, and drizzle", "Top each with a dollop of yogurt or crème fraîche, and drizzle"]},
+            {"step": "cook-vegetables", "replace": ["half of the dill or other herb", "the dill or other herb"]}
+          ]
+        },
+        {"says": "Two readers used parsley along with the dill. One adds nearly a whole bunch as well as all of the dill.", "tried": [4, 21]},
+        {"says": "One reader was out of other fresh herbs and used fresh thyme, and found the soup delicious.", "tried": [31]},
+        {
+          "says": "One reader who cannot have garlic used chopped fresh ginger instead, and will make the soup again.",
+          "tried": [31],
+          "change": [
+            {"step": "cook-vegetables", "item": "garlic", "set": {"item": "fresh ginger", "qty": null, "note": "chopped, amount not given"}},
+            {"step": "cook-vegetables", "replace": ["Soften the onion, garlic and celery", "Soften the onion, ginger and celery"]},
+            {"step": "cook-vegetables", "replace": ["Add the garlic,", "Add the ginger,"]}
+          ]
+        },
+        {
+          "says": "One reader skips the celery when they don’t have it, and the soup is still great.",
+          "tried": [13],
+          "change": [
+            {"step": "cook-vegetables", "item": "celery", "remove": true},
+            {"step": "cook-vegetables", "replace": ["Soften the onion, garlic and celery", "Soften the onion and garlic"]},
+            {"step": "cook-vegetables", "replace": ["Add the garlic, the celery,", "Add the garlic,"]}
+          ]
+        },
+        {
+          "says": "One reader stirred a drizzle of olive oil into the pot before serving. They find it brings the flavors of a vegetable soup together.",
+          "tried": [22],
+          "change": [
+            {"step": "wilt-spinach", "add": {"item": "extra-virgin olive oil", "note": "a drizzle"}},
+            {"step": "wilt-spinach", "replace": ["with a little bite.", "with a little bite. Stir in a drizzle of olive oil."]}
+          ]
+        },
+        {"says": "One reader thinks they will add some sorrel from the garden at the end, with the spinach.", "said": [25]},
+        {
+          "says": "You can cook the vegetables and barley in an Instant Pot, one reader says, without saying they had done it with this soup. Their rule of thumb is a third of the stovetop time, so about 8 to 10 minutes here, depending on the cooker. The greens, herbs and seasoning go in once the pressure is released, with the cooker on warm.",
+          "said": [29],
+          "change": [
+            {"step": "cook-vegetables", "replace": ["Heat a large pot over medium-high heat.", "Heat an Instant Pot."]},
+            {"step": "simmer-barley", "replace": ["Simmer the barley until tender", "Pressure cook the barley until tender"]},
+            {"step": "simmer-barley", "replace": ["to the pot and bring to a boil. Cover, lower the heat to medium and cook, stirring occasionally, until the barley is swollen and tender, 25 to 30 minutes.", "to the Instant Pot. Cook under pressure until the barley is swollen and tender, about 8 to 10 minutes, depending on your cooker. Release the pressure."]},
+            {"step": "simmer-barley", "minutes": {"wait": 8}},
+            {"step": "season-soup", "replace": ["Turn off the heat.", "Set the cooker to warm."]},
+            {"step": "wilt-spinach", "replace": ["With the heat still off, stir in", "With the cooker still on warm, stir in"]},
+            {"recipe": {"equipment": [{"item": "Instant Pot", "qty": "1"}]}}
+          ]
+        },
+        {"says": "One reader, answering a comment that was not saved, plans to double the time: 30 minutes for the barley in the broth without the vegetables, then 30 more with the vegetables in.", "said": [23]},
+        {"says": "One reader made it exactly as written, and found it relatively quick for a soup. Another says it is so easy you could make it with your eyes closed.", "tried": [4, 20]},
+        {"says": "One reader, who adores dill, has made it three times without changing anything, and calls it a light, brothy soup. Another found it fresh and filling as written, apart from leaving out the dill for serving.", "tried": [15, 30]},
+        {"says": "One reader thinks it is perfect for late winter into spring: the barley is a substantial base, and the spinach and lemon juice add brightness.", "tried": [22]},
+        {"says": "Readers served it with crusty bread, sourdough bread or crusty baked rolls, and one added large croutons and a glass of wine.", "tried": [9, 12, 21, 22]},
+        {"says": "One reader topped each serving with a dollop of nonfat Greek yogurt.", "tried": [12]}
+      ]
+    }
+  ],
+  "readersSkipped": [10, 24]
+}

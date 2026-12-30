@@ -40,7 +40,7 @@
         {
           "id": "saute-corn",
           "title": "Sauté the corn and set half aside",
-          "instruction": "Heat a medium (3-quart) saucepan over medium-high heat for 1 minute. Once it is hot, add the butter and olive oil and let them warm. Add the corn and salt and sauté just until the corn softens a bit, 4 to 5 minutes. Scoop half of the corn into a food processor or blender and set it aside.",
+          "instruction": "Heat a medium (3-quart) saucepan over medium-high heat for 1 minute. Once it is hot, add {1 tablespoon} of the butter and the olive oil and let them warm. Add the corn and salt and sauté just until the corn softens a bit, 4 to 5 minutes. Scoop half of the corn into a food processor or blender and set it aside.",
           "ingredients": [
             {"qty": "1 tablespoon", "item": "unsalted butter"},
             {"qty": "1 tablespoon", "also": "15 g", "item": "olive oil"},
@@ -87,7 +87,7 @@
           "id": "blend-corn-butter",
           "during": "simmer-farro",
           "title": "Blend the corn butter",
-          "instruction": "Add the butter to the corn in the food processor or blender. The correct amount of butter is whatever is in your heart that day; both levels work. Blend until absolutely smooth. Taste and add more salt, blending to mix it in. The author usually adds the amount listed here.",
+          "instruction": "Add the rest of the butter to the corn in the food processor or blender. The correct amount of butter is whatever is in your heart that day; both levels work. Blend until absolutely smooth. Taste and add more salt, blending to mix it in. The author usually adds the amount listed here.",
           "ingredients": [
             {"from": "corn for the butter"},
             {"qty": "2 to 3 tablespoons", "item": "unsalted butter"},
@@ -190,7 +190,7 @@
           "says": "After cutting off the kernels, scrape the cobs with the back of a spoon for extra pulp. One reader adds it to the corn that gets blended, so it is not lost when the farro is drained.",
           "tried": [["74.1", "74.2"]],
           "change": [
-            {"step": "blend-corn-butter", "replace": ["Add the butter to the corn", "Scrape the bare cobs with the back of a spoon, and add the pulp and the butter to the corn"]}
+            {"step": "blend-corn-butter", "replace": ["Add the rest of the butter to the corn", "Scrape the bare cobs with the back of a spoon, and add the pulp and the rest of the butter to the corn"]}
           ]
         },
         {
@@ -568,9 +568,9 @@
           "change": [
             {"step": "saute-corn", "item": "unsalted butter", "remove": true},
             {"step": "saute-corn", "item": "olive oil", "set": {"qty": "2 tablespoons", "also": null}},
-            {"step": "saute-corn", "replace": ["add the butter and olive oil and let them warm", "add the olive oil and let it warm"]},
+            {"step": "saute-corn", "replace": ["add {1 tablespoon} of the butter and the olive oil and let them warm", "add {2 tablespoons} of the olive oil and let it warm"]},
             {"step": "blend-corn-butter", "item": "unsalted butter", "set": {"item": "olive oil"}},
-            {"step": "blend-corn-butter", "replace": ["Add the butter to the corn", "Add the olive oil to the corn"]},
+            {"step": "blend-corn-butter", "replace": ["Add the rest of the butter to the corn", "Add the rest of the olive oil to the corn"]},
             {"step": "blend-corn-butter", "replace": ["The correct amount of butter is", "The correct amount is"]},
             {"step": "serve", "item": "Parmesan", "remove": true},
             {"step": "serve", "replace": [", and Parmesan if you wish. You could skip the Parmesan; the farro is plenty amazing without it.", "."]}

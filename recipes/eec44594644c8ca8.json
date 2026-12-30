@@ -12,7 +12,7 @@
         {
           "id": "cook-sweet-potato",
           "title": "Cook the sweet potato",
-          "instruction": "In a 12-inch nonstick skillet, heat the oil over medium heat. Add the sweet potato, season with salt and pepper, and stir to coat it evenly in the oil. Cover and cook, stirring halfway through, until golden and tender, about 8 minutes. The lid speeds up the cooking. Transfer the sweet potato to a plate.",
+          "instruction": "In a 12-inch nonstick skillet, heat {1 tablespoon} of the oil over medium heat. Add the sweet potato, season with salt and pepper, and stir to coat it evenly in the oil. Cover and cook, stirring halfway through, until golden and tender, about 8 minutes. The lid speeds up the cooking. Transfer the sweet potato to a plate.",
           "minutes": {"active": 8},
           "ingredients": [
             {"qty": "1 tablespoon", "item": "neutral oil", "note": "such as canola or safflower"},
@@ -26,7 +26,7 @@
         {
           "id": "cook-meat",
           "title": "Cook the meat with the aromatics",
-          "instruction": "Add the oil, scallions, garlic and ginger to the skillet and cook, stirring, until fragrant, 30 seconds. Add the chicken or pork, season with salt and pepper, and cook, breaking up the meat, until it is no longer pink, about 5 minutes.",
+          "instruction": "Add the rest of the oil, the scallions, garlic and ginger to the skillet and cook, stirring, until fragrant, 30 seconds. Add the chicken or pork, season with salt and pepper, and cook, breaking up the meat, until it is no longer pink, about 5 minutes.",
           "minutes": {"active": 5},
           "ingredients": [
             {"qty": "2 tablespoons", "item": "neutral oil", "note": "such as canola or safflower"},
@@ -157,10 +157,10 @@
           "says": "The same reader would cook the sweet potato in an air fryer next time, for 10 to 12 minutes, while doing the rest of the prep.",
           "said": [25],
           "change": [
-            {"step": "cook-sweet-potato", "replace": ["In a 12-inch nonstick skillet, heat the oil over medium heat. Add the sweet potato, season with salt and pepper, and stir to coat it evenly in the oil. Cover and cook, stirring halfway through, until golden and tender, about 8 minutes. The lid speeds up the cooking. Transfer the sweet potato to a plate.", "Season the sweet potato with salt and pepper, and stir to coat it evenly in the oil. Cook it in an air fryer until golden and tender, 10 to 12 minutes, while you prepare the other ingredients. Set it aside."]},
+            {"step": "cook-sweet-potato", "replace": ["In a 12-inch nonstick skillet, heat {1 tablespoon} of the oil over medium heat. Add the sweet potato, season with salt and pepper, and stir to coat it evenly in the oil. Cover and cook, stirring halfway through, until golden and tender, about 8 minutes. The lid speeds up the cooking. Transfer the sweet potato to a plate.", "Season the sweet potato with salt and pepper, and stir to coat it evenly in {1 tablespoon} of the oil. Cook it in an air fryer until golden and tender, 10 to 12 minutes, while you prepare the other ingredients. Set it aside."]},
             {"step": "cook-sweet-potato", "minutes": {"wait": 10}},
             {"recipe": {"equipment": [{"item": "12-inch nonstick skillet"}, {"item": "air fryer"}]}},
-            {"step": "cook-meat", "replace": ["Add the oil, scallions, garlic and ginger to the skillet and cook,", "Heat a 12-inch nonstick skillet over medium heat. Add the oil, scallions, garlic and ginger and cook,"]}
+            {"step": "cook-meat", "replace": ["Add the rest of the oil, the scallions, garlic and ginger to the skillet and cook,", "Heat a 12-inch nonstick skillet over medium heat. Add the rest of the oil, the scallions, garlic and ginger and cook,"]}
           ]
         },
         {"says": "The dish probably took one reader closer to an hour from beginning to end, with all the prep and steps. Another calls it quick, and a third found the prep and cooking painless. One who had not made it yet doubts that anyone could do it in twenty minutes.", "tried": [5, 14, 16], "said": [23]},

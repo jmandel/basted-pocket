@@ -1,0 +1,240 @@
+{
+  "id": "84fc7f6870c99ad2",
+  "sourceHash": "3d1f3fe67722",
+  "recipes": [
+    {
+      "name": "Cauliflower Shawarma With Spicy Tahini",
+      "yield": "Serves 2",
+      "totalMinutes": 45,
+      "equipment": [{"item": "rimmed baking sheet", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "coat-vegetables",
+          "part": "Cauliflower",
+          "title": "Heat the oven and coat the vegetables",
+          "instruction": "Arrange racks in the upper and lower thirds of the oven, then heat the oven to 425°F. In a large bowl, whisk together the olive oil, spices and salt. Add the cauliflower and onion, and toss until well coated. Spread everything in a single layer on a rimmed baking sheet.",
+          "ingredients": [
+            {"qty": "5 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1 1/4 teaspoons", "item": "ground cumin"},
+            {"qty": "1 1/4 teaspoons", "item": "sweet paprika"},
+            {"or": [{"qty": "3/4 teaspoon", "item": "fine sea salt"}, {"qty": "3/4 teaspoon", "item": "table salt"}]},
+            {"qty": "1 teaspoon", "item": "ground coriander"},
+            {"qty": "1/4 teaspoon", "item": "ground turmeric"},
+            {"qty": "1/4 teaspoon", "item": "black pepper", "note": "freshly ground"},
+            {"qty": "1 pinch", "item": "ground cayenne"},
+            {"qty": "1 large head", "also": "about 2 1/2 pounds", "item": "cauliflower", "note": "trimmed and cut into bite-size florets"},
+            {"qty": "1 large", "item": "red onion", "note": "cut into 1/4-inch wedges"}
+          ],
+          "makes": "spiced vegetables",
+          "source": ["1.1", "1.2", "2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "roast-vegetables",
+          "part": "Cauliflower",
+          "title": "Roast the vegetables",
+          "instruction": "Roast on the top oven rack until the vegetables are golden brown, slightly crisp and tender, 30 to 40 minutes. Stir once or twice. If they look dry as they roast, drizzle them with a little more olive oil.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "spiced vegetables"}, {"item": "extra-virgin olive oil", "note": "more, as needed"}],
+          "makes": "roasted vegetables",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "make-sauce",
+          "during": "roast-vegetables",
+          "part": "Spicy tahini",
+          "title": "Whisk the spicy tahini sauce",
+          "instruction": "In a small bowl, whisk together the lemon juice, garlic, salt, and {1 teaspoon} of the harissa or the pinch of Urfa or Aleppo pepper. Let it sit for a minute or two to mellow the garlic. Whisk in the tahini. Then whisk in the ice water, {=1 tablespoon} at a time, until the sauce is smooth and thin enough to drizzle. You may not need all of the water, or you may need a little more, because tahini brands vary a lot. Taste, and add more harissa or pepper, lemon juice and salt if you like. The sauce should taste zippy and creamy.",
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "lemon juice", "note": "fresh, plus more to taste"},
+            {"or": [
+              {"qty": "1 to 2 teaspoons", "item": "harissa paste", "note": "or other hot sauce"},
+              {"qty": "1 large pinch", "item": "Urfa pepper"},
+              {"qty": "1 large pinch", "item": "Aleppo pepper"}
+            ], "note": "plus more to taste"},
+            {"qty": "1 clove", "item": "garlic", "note": "fat, finely grated, passed through a press or minced"},
+            {"or": [{"qty": "1/4 teaspoon", "item": "fine sea salt"}, {"qty": "1/4 teaspoon", "item": "table salt"}], "note": "plus more to taste"},
+            {"qty": "1/3 cup", "item": "tahini"},
+            {"qty": "1/3 cup", "item": "ice water", "note": "plus more as needed"}
+          ],
+          "makes": "spicy tahini sauce",
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5", "4.6"]
+        },
+        {
+          "id": "warm-bread",
+          "during": "roast-vegetables",
+          "part": "To serve",
+          "title": "Warm the bread",
+          "instruction": "For the last 5 minutes that the vegetables roast, put the pitas or flatbread directly on the bottom oven rack to warm.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"or": [{"item": "pita"}, {"item": "flatbread"}], "note": "for serving"}],
+          "asides": [{"kind": "or", "text": "Warm the bread on another baking pan, if that is easier for you."}],
+          "makes": "warm bread",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Top and serve",
+          "instruction": "Scatter the parsley over the roasted vegetables. Serve with the warm bread, tahini sauce, tomato, cucumber and olives. You can tuck everything into the bread, or keep it on the side and let everyone put together their own sandwiches at the table.",
+          "ingredients": [
+            {"from": "roasted vegetables"},
+            {"qty": "1/4 cup", "item": "fresh parsley", "note": "coarsely chopped, plus more for serving"},
+            {"from": "warm bread"},
+            {"from": "spicy tahini sauce"},
+            {"item": "fresh tomato", "note": "chopped, for serving", "optional": true},
+            {"item": "cucumber", "note": "chopped, for serving", "optional": true},
+            {"item": "olives", "note": "chopped, for serving", "optional": true}
+          ],
+          "asides": [{"kind": "know", "text": "The tomato, cucumber and olives are optional, but they add a juicy brightness against the aromatic, roasted flavors."}],
+          "source": ["6.1", "intro.3", "intro.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "In this vegetarian take on shawarma, cauliflower and onion stand in for the usual spiced lamb, chicken or turkey. They are tossed with a classic combination of cumin, paprika and coriander, and roasted until browned, fragrant and very tender. The tahini sauce, spiked with hot sauce, adds creaminess and heat.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Two readers had more cauliflower than the spiced oil could coat. One, whose cauliflower weighed 2 1/2 pounds, found the dish bland, and it did not fit on one baking sheet. They wonder whether the recipe was meant for a smaller cauliflower. The other had not weighed theirs. It was still really good but needed more flavor, and they will watch the proportions next time.",
+          "tried": [8, 12]
+        },
+        {
+          "says": "It is key to mix the spices into the oil, then toss the vegetables very well so that they are fully coated, one reader says.",
+          "tried": [24]
+        },
+        {"says": "One reader added a bit more of the spices. Another suggests trying extra if you like them.", "tried": [7], "said": [28]},
+        {
+          "says": "Readers found that this feeds more than 2. One says it is far too much for 2 servings. Another says that a 2 1/2-pound cauliflower makes closer to 5 or 6 servings in pita.",
+          "tried": [8, 28],
+          "change": [{"recipe": {"yield": "Serves 5 to 6"}}]
+        },
+        {"says": "One household loves having leftovers for lunch the next day.", "tried": [13]},
+        {
+          "says": "One reader finds tahini bitter, and balanced it with salt, lime juice and extra harissa.",
+          "tried": [28],
+          "change": [
+            {"step": "make-sauce", "add": {"item": "lime juice", "note": "to taste"}},
+            {"step": "make-sauce", "replace": ["lemon juice and salt if you like.", "lemon juice and salt if you like. If the tahini is bitter, balance it with lime juice, salt and extra harissa or pepper."]}
+          ]
+        },
+        {
+          "says": "One reader served tzatziki as well, because not everyone at home loves the same level of heat, and the two sauces were so good together. Another says you cannot have enough sauces with a dish like this. They make Mark Bittman’s hummus, and buy tzatziki or a similar yogurt sauce.",
+          "tried": [10, 14],
+          "change": [
+            {"step": "serve", "add": {"item": "tzatziki", "note": "for serving"}},
+            {"step": "serve", "replace": ["tahini sauce, tomato,", "tahini sauce, tzatziki, tomato,"]}
+          ]
+        },
+        {
+          "says": "Two readers served hummus with it, one of them for anyone who wanted some chickpeas or added protein.",
+          "tried": [14, 24],
+          "change": [
+            {"step": "serve", "add": {"item": "hummus", "note": "for serving"}},
+            {"step": "serve", "replace": ["tahini sauce, tomato,", "tahini sauce, hummus, tomato,"]}
+          ]
+        },
+        {
+          "says": "One reader added tofu, which gave the dish some protein. They drained a container of firm tofu, broke it up by hand, and tossed it in the spiced oil with the cauliflower and onion. The craggy edges held the spices beautifully. Another sometimes adds tofu too.",
+          "tried": [25, 5],
+          "change": [
+            {"step": "coat-vegetables", "add": {"qty": "1 container", "item": "firm tofu", "note": "drained and broken up by hand"}},
+            {"step": "coat-vegetables", "replace": ["Add the cauliflower and onion,", "Add the cauliflower, onion and tofu,"]}
+          ]
+        },
+        {
+          "says": "One reader added a can of chickpeas to the other vegetables. Another suggests chickpeas or some feta for protein, to make it a complete meal.",
+          "tried": [22],
+          "said": [29],
+          "change": [
+            {"step": "coat-vegetables", "add": {"qty": "1 can", "item": "canned chickpeas", "note": "rinsed and patted dry"}},
+            {"step": "coat-vegetables", "replace": ["Add the cauliflower and onion,", "Add the cauliflower, onion and chickpeas,"]}
+          ]
+        },
+        {
+          "says": "One reader used berbere in place of the paprika, because they prefer the flavor.",
+          "tried": [22],
+          "change": [{"step": "coat-vegetables", "item": "sweet paprika", "set": {"item": "berbere"}}]
+        },
+        {
+          "says": "One reader put a pinch of asafetida on the cauliflower and onions, and says it gave them a good savory hit.",
+          "tried": [26],
+          "change": [{"step": "coat-vegetables", "add": {"qty": "1 pinch", "item": "asafetida"}}]
+        },
+        {
+          "says": "One reader adds carrots to their own version, which is almost identical to this one.",
+          "tried": [4],
+          "change": [
+            {"step": "coat-vegetables", "add": {"item": "carrots", "note": "amount not given"}},
+            {"step": "coat-vegetables", "replace": ["Add the cauliflower and onion,", "Add the cauliflower, onion and carrots,"]}
+          ]
+        },
+        {
+          "says": "One reader loves adding some mushrooms and eggplant for a different flavor and texture, with the cauliflower still the main attraction.",
+          "tried": [14],
+          "change": [
+            {"step": "coat-vegetables", "add": {"item": "fresh mushrooms", "note": "amount not given"}},
+            {"step": "coat-vegetables", "add": {"item": "eggplant", "note": "amount not given"}},
+            {"step": "coat-vegetables", "replace": ["Add the cauliflower and onion,", "Add the cauliflower, onion, mushrooms and eggplant,"]}
+          ]
+        },
+        {
+          "says": "One reader roasted a red bell pepper with the other vegetables.",
+          "tried": [24],
+          "change": [
+            {"step": "coat-vegetables", "add": {"qty": "1", "item": "red bell pepper"}},
+            {"step": "coat-vegetables", "replace": ["Add the cauliflower and onion,", "Add the cauliflower, onion and bell pepper,"]}
+          ]
+        },
+        {
+          "says": "Three readers have made it with chicken as well as the cauliflower. One made a second bowl of the spiced oil and tossed cubed boneless, skinless chicken breast in it. They cooked two trays of cauliflower and one of chicken on convection, and took the chicken out about 10 minutes before the cauliflower. Dinner was perfect.",
+          "tried": [2, 3, 4]
+        },
+        {"says": "One reader had ground turkey to use up, so they browned it and added a similar mix of shawarma spices. It was wonderful with everything else and the sauce.", "tried": [31]},
+        {"says": "One reader cooks the cauliflower in an air fryer. It comes out crispy, and cleaning up is easy.", "tried": [21]},
+        {
+          "says": "One reader says the olives, tomatoes and cucumbers make the dish, and another calls them mandatory, with cilantro or parsley. A third had none of the three, and says it was still perfect.",
+          "tried": [6, 24, 7]
+        },
+        {
+          "says": "One reader had no olives, and crumbled feta on top for the same salty brininess.",
+          "tried": [26],
+          "change": [
+            {"step": "serve", "item": "olives", "remove": true},
+            {"step": "serve", "add": {"item": "feta", "note": "crumbled, for serving"}},
+            {"step": "serve", "replace": ["tomato, cucumber and olives. You", "tomato, cucumber and feta. You"]},
+            {"step": "serve", "replace": ["The tomato, cucumber and olives are optional", "The tomato and cucumber are optional"]}
+          ]
+        },
+        {"says": "One reader suggests a few capers if you do not have olives, and cubes of avocado that is not mushy. They go well with tomatoes and cucumbers.", "said": [23]},
+        {"says": "One reader topped it, a bit like a taco garnish, with a salad of cucumber, red onion, cherry tomato, feta and avocado, with lemon juice and dill.", "tried": [27]},
+        {"says": "One reader added carrot and cucumber matchsticks on top, quick-pickled in rice wine vinegar.", "tried": [31]},
+        {
+          "says": "One reader used fresh cilantro in place of the parsley, and found the dinner perfect.",
+          "tried": [19],
+          "change": [
+            {"step": "serve", "item": "fresh parsley", "set": {"item": "cilantro"}},
+            {"step": "serve", "replace": ["Scatter the parsley", "Scatter the cilantro"]}
+          ]
+        },
+        {
+          "says": "Three readers served it over or with rice instead of bread. One of them used basmati, and one drizzled the tahini sauce over everything.",
+          "tried": [11, 19, 31],
+          "change": [
+            {"step": "warm-bread", "removeStep": true},
+            {"step": "serve", "item": "warm bread", "remove": true},
+            {"step": "serve", "add": {"item": "rice", "note": "cooked, for serving"}},
+            {"step": "serve", "replace": ["Serve with the warm bread,", "Serve with the rice,"]},
+            {"step": "serve", "replace": [" You can tuck everything into the bread, or keep it on the side and let everyone put together their own sandwiches at the table.", ""]}
+          ]
+        },
+        {"says": "Readers also served it in corn tortillas, in whole wheat and flax tortillas warmed in the microwave, and with naan. One has tried different breads, and likes whole wheat pita best for its flavor and for stuffing.", "tried": [21, 1, 5, 14]},
+        {"says": "One reader made quick flatbreads in the time the rest took to cook. Another says it is fun to make pitas with this, since the oven is already hot.", "tried": [7, 12]},
+        {"says": "One reader also has the roasted cauliflower as a side dish, without the tahini sauce.", "tried": [16]}
+      ]
+    }
+  ],
+  "readersSkipped": [9, 15, 17, 18, 20, 30]
+}

@@ -1,0 +1,378 @@
+{
+  "id": "1b9f69878b21166b",
+  "sourceHash": "e379b770ae3a",
+  "corrections": ["The ingredient list points to a tip about the noodles that was not saved. The original page has it."],
+  "recipes": [
+    {
+      "name": "Cold Noodles With Zucchini",
+      "yield": "1 serving",
+      "totalMinutes": 15,
+      "equipment": [
+        {"item": "large skillet", "qty": "1", "grows": true},
+        {"item": "pot", "qty": "1", "note": "for the noodles"}
+      ],
+      "steps": [
+        {
+          "id": "salt-zucchini",
+          "title": "Salt the zucchini for at least 10 minutes",
+          "instruction": "Trim off the tips of the zucchini, then halve it lengthwise and slice it into 1/3-inch half-moons. Sprinkle with the salt directly on the cutting board and toss to combine. Let sit for at least 10 minutes, and up to 30 minutes, to draw out excess moisture, so that the zucchini keeps its texture and doesn’t turn to mush.",
+          "minutes": {"wait": 10, "atLeast": true},
+          "ingredients": [
+            {"qty": "1 large", "also": "about 8 ounces", "item": "zucchini"},
+            {"or": [{"qty": "1/2 teaspoon", "item": "kosher salt", "note": "coarse"}, {"qty": "1/2 teaspoon", "item": "fine sea salt"}]}
+          ],
+          "makes": "salted zucchini",
+          "source": ["1.1", "1.2", "intro.1", "intro.2"]
+        },
+        {
+          "id": "cook-noodles",
+          "during": "salt-zucchini",
+          "title": "Cook and cool the noodles",
+          "instruction": "Bring a pot of water to a boil. Cook the noodles according to the package instructions. Drain, then rinse them under cold water until cool to the touch. Transfer to an individual serving bowl.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {
+              "or": [
+                {"qty": "3 to 4 ounces", "item": "dried ramen noodles"},
+                {"qty": "3 to 4 ounces", "item": "somen", "note": "dried"},
+                {"qty": "3 to 4 ounces", "item": "capellini", "note": "dried"}
+              ]
+            }
+          ],
+          "makes": "cold noodles",
+          "source": ["2.1", "2.2", "2.3", "2.4"]
+        },
+        {
+          "id": "make-dressing",
+          "during": "salt-zucchini",
+          "title": "Mix the dressing",
+          "instruction": "In a medium bowl, stir everything together. Set aside.",
+          "ingredients": [
+            {"qty": "2 teaspoons", "item": "maple syrup"},
+            {"qty": "1 1/2 teaspoons", "item": "soy sauce"},
+            {"qty": "1 teaspoon", "item": "fish sauce"},
+            {"qty": "1/8 teaspoon", "item": "garlic powder"}
+          ],
+          "makes": "maple-soy dressing",
+          "source": ["3.1"]
+        },
+        {
+          "id": "fry-zucchini",
+          "title": "Brown the zucchini",
+          "instruction": "Pat the zucchini dry. Heat a large skillet over high heat, then add the oil. When you see a wisp of smoke, carefully arrange the zucchini in an even layer and season with salt. Cook undisturbed until browned on one side, 1 to 2 minutes. Flip the pieces and cook until tender-crisp, about 1 minute.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"from": "salted zucchini"},
+            {
+              "or": [
+                {"qty": "1 tablespoon", "item": "avocado oil"},
+                {"qty": "1 tablespoon", "item": "grapeseed oil"},
+                {"qty": "1 tablespoon", "item": "canola oil"}
+              ]
+            },
+            {"or": [{"item": "kosher salt"}, {"item": "fine sea salt"}], "note": "to season"}
+          ],
+          "makes": "browned zucchini",
+          "source": ["4.1", "4.2", "4.3", "4.4", "intro.2"]
+        },
+        {
+          "id": "chill-zucchini",
+          "title": "Toss the zucchini with the dressing and ice",
+          "instruction": "Transfer the zucchini to the bowl with the dressing. Add the ice, then quickly toss a few times until the zucchini is cool. Taste, and add more salt if needed. The dressing should taste boldly salty at this stage, because the melting ice, and later the noodles, will dilute it.",
+          "ingredients": [
+            {"from": "maple-soy dressing"},
+            {"from": "browned zucchini"},
+            {"qty": "1/2 cup", "item": "ice", "note": "cubed"},
+            {"or": [{"item": "kosher salt"}, {"item": "fine sea salt"}], "note": "more, if needed"}
+          ],
+          "makes": "dressed zucchini",
+          "source": ["5.1", "5.2", "5.3", "5.4"]
+        },
+        {
+          "id": "serve",
+          "title": "Pour over the noodles and serve",
+          "instruction": "Pour the zucchini and its dressing over the noodles. Spritz with lemon or lime, top with the scallions, and eat immediately. As you eat, add more maple syrup, soy sauce or fish sauce if you’d like. A sprinkle of sesame seeds, furikake or shichimi togarashi at the table is welcome too.",
+          "ingredients": [
+            {"from": "cold noodles"},
+            {"from": "dressed zucchini"},
+            {"or": [{"item": "lemon"}, {"item": "lime"}], "note": "cut into wedges, for serving"},
+            {"item": "scallions", "note": "thinly sliced, for serving"},
+            {"item": "maple syrup", "note": "more, to taste"},
+            {"item": "soy sauce", "note": "more, to taste"},
+            {"item": "fish sauce", "note": "more, to taste"},
+            {
+              "or": [{"item": "toasted sesame seeds"}, {"item": "furikake"}, {"item": "shichimi togarashi"}],
+              "note": "for sprinkling",
+              "optional": true
+            }
+          ],
+          "asides": [
+            {
+              "kind": "careful",
+              "text": "Don’t skip the final spritz of citrus. It is not optional: it finishes the dressing, and makes this chill meal taste multidimensional."
+            }
+          ],
+          "source": ["6.1", "6.2", "6.3", "intro.5", "intro.6"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Why it works",
+          "text": "Zucchini loves the kiss of heat but easily turns to mush. Salting and drying it briefly, then stir-frying it quickly, mostly on one side, keeps its texture and gives it a lot of flavor. The dressing seasons both the zucchini and the noodles, with a pinch of concentrated savoriness from the garlic powder.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        },
+        {
+          "title": "The ice",
+          "text": "Ice is the secret ingredient. It cools the noodles so you can eat quickly, and as it melts, the water opens up the flavors of the dressing while you eat.",
+          "source": ["intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers would skip salting the zucchini at the start, or did. One liked the recipe but, like others, found the salt too much, and does not think they would do it again. One did not find that it makes a big difference for the bother. One left it out, and thought the dish was fine. Another, who has not tried this recipe, gets a nice brown sear on sautéed zucchini without all the salting and draining.",
+          "tried": [3, 9, 14],
+          "said": [7],
+          "change": [
+            {"step": "salt-zucchini", "item": "kosher salt", "remove": true},
+            {"step": "salt-zucchini", "replace": ["Salt the zucchini for at least 10 minutes", "Slice the zucchini"]},
+            {
+              "step": "salt-zucchini",
+              "replace": [
+                " Sprinkle with the salt directly on the cutting board and toss to combine. Let sit for at least 10 minutes, and up to 30 minutes, to draw out excess moisture, so that the zucchini keeps its texture and doesn’t turn to mush.",
+                ""
+              ]
+            },
+            {"step": "salt-zucchini", "minutes": null},
+            {"step": "salt-zucchini", "makes": "sliced zucchini"},
+            {"step": "fry-zucchini", "item": "salted zucchini", "remove": true},
+            {"step": "fry-zucchini", "add": {"from": "sliced zucchini"}}
+          ]
+        },
+        {
+          "says": "For less salt, one reader says to salt the zucchini in a colander, rinse and dry it 10 minutes later, and not salt it again in the pan.",
+          "said": [11],
+          "change": [
+            {"step": "salt-zucchini", "replace": ["Salt the zucchini for at least 10 minutes", "Salt the zucchini for 10 minutes"]},
+            {
+              "step": "salt-zucchini",
+              "replace": [
+                "Sprinkle with the salt directly on the cutting board and toss to combine. Let sit for at least 10 minutes, and up to 30 minutes, to draw out excess moisture, so that the zucchini keeps its texture and doesn’t turn to mush.",
+                "Put it in a colander, sprinkle with the salt and toss to combine. Let sit for 10 minutes to draw out excess moisture, so that the zucchini keeps its texture and doesn’t turn to mush. Rinse off the salt."
+              ]
+            },
+            {"step": "salt-zucchini", "minutes": {"wait": 10}},
+            {"step": "fry-zucchini", "item": "kosher salt", "remove": true},
+            {"step": "fry-zucchini", "replace": ["in an even layer and season with salt.", "in an even layer."]}
+          ]
+        },
+        {"says": "One reader thinks the zucchini should be salted in a colander rather than on the cutting board, to help the moisture drain.", "said": [26]},
+        {
+          "says": "One reader says to use a salad spinner to dry the zucchini.",
+          "said": [25],
+          "change": [{"step": "fry-zucchini", "replace": ["Pat the zucchini dry.", "Dry the zucchini in a salad spinner."]}]
+        },
+        {
+          "says": "One reader will not make this because of its sodium, which they give as nearly 3,000 mg a serving, almost two days’ worth for them. Another answers that this kind of iced noodle dish is common in Japan, and that you are not supposed to drink the dressing. There is more of it than you will eat, because it needs volume to be saucy and stay cold.",
+          "said": [8, 17]
+        },
+        {
+          "says": "To cut the sodium, one reader suggests leaving the zucchini unsalted, perhaps draining the slices on a towel, maybe lightly weighted, though the result may be slightly different. They also suggest a different noodle, since some brands of capellini have no sodium, and a lower-sodium substitute for the soy sauce. Another would use pad thai rice noodles, and liquid coconut aminos in place of the soy sauce, but had not tried it yet.",
+          "said": [7, 21]
+        },
+        {
+          "says": "One reader found it way too sweet, and would cut the maple syrup considerably next time.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader has made it twice, with Trader Joe’s squiggly knife-cut noodles, and keeps ending up with bland noodles and watery sauce. They wonder about a more absorbent noodle, or skipping the ice and refrigerating the dish for a few hours so the noodles absorb the sauce. Another found it a little bland, and agrees that the sauce needs to be thicker.",
+          "tried": [5, 28]
+        },
+        {"says": "The sauce isn’t meant to be thick, says one reader who found the dish easy and delicious.", "tried": [22]},
+        {
+          "says": "One reader makes double the sauce, does not rinse the noodles, and pours half of the sauce over them while they are hot and drained. The noodles absorb some of it and are so much more flavorful. Another agrees that adding sauce to warm noodles gives more flavor, but finds the ice cubes so fun.",
+          "tried": [19],
+          "said": [11],
+          "change": [
+            {"step": "make-dressing", "item": "maple syrup", "set": {"qty": "4 teaspoons"}},
+            {"step": "make-dressing", "item": "soy sauce", "set": {"qty": "3 teaspoons"}},
+            {"step": "make-dressing", "item": "fish sauce", "set": {"qty": "2 teaspoons"}},
+            {"step": "make-dressing", "item": "garlic powder", "set": {"qty": "1/4 teaspoon"}},
+            {"step": "cook-noodles", "removeStep": true},
+            {
+              "step": "make-dressing",
+              "addStep": {
+                "id": "cook-noodles-hot",
+                "during": "salt-zucchini",
+                "title": "Cook the noodles and dress them hot",
+                "instruction": "Bring a pot of water to a boil. Cook the noodles according to the package instructions. Drain them without rinsing, transfer to an individual serving bowl, and pour half of the dressing over them while they are hot.",
+                "ingredients": [
+                  {
+                    "or": [
+                      {"qty": "3 to 4 ounces", "item": "dried ramen noodles"},
+                      {"qty": "3 to 4 ounces", "item": "somen", "note": "dried"},
+                      {"qty": "3 to 4 ounces", "item": "capellini", "note": "dried"}
+                    ]
+                  },
+                  {"from": "maple-soy dressing", "qty": "half"}
+                ],
+                "makes": "dressed noodles"
+              }
+            },
+            {"step": "chill-zucchini", "item": "maple-soy dressing", "set": {"qty": "the other half"}},
+            {"step": "serve", "item": "cold noodles", "remove": true},
+            {"step": "serve", "add": {"from": "dressed noodles"}}
+          ]
+        },
+        {
+          "says": "Don’t skip rinsing the noodles, one reader answers. It is a critical step that removes their starch as well as cooling them.",
+          "said": [8]
+        },
+        {
+          "says": "One reader used less ice than the recipe calls for, and the sauce was fine.",
+          "tried": [29]
+        },
+        {"says": "To chill the dish quickly, one reader says, you can always set it in another dish of ice cubes and cold water.", "said": [11]},
+        {"says": "One reader thinks they would like this better hot, with water added to the sauce.", "said": [2]},
+        {
+          "says": "One reader found that it got better after the noodles soaked in the sauce for a bit, and that the lemon really made it pop.",
+          "tried": [20]
+        },
+        {
+          "says": "One reader calls the lime a delicious finish, and used plenty. They swapped the ramen for udon, with 1 1/2 times the noodles and twice the sauce, and 3 cloves of minced garlic instead of the garlic powder. Two people ate it all.",
+          "tried": [4]
+        },
+        {
+          "says": "Two readers used fresh garlic in place of the garlic powder. One used 3 minced cloves, but had also doubled the sauce.",
+          "tried": [4, 15],
+          "change": [{"step": "make-dressing", "item": "garlic powder", "set": {"item": "garlic", "qty": null, "note": "fresh, amount not given"}}]
+        },
+        {
+          "says": "One reader asks why not fry a smashed clove of garlic with the zucchini, then take it out.",
+          "said": [30],
+          "change": [
+            {"step": "fry-zucchini", "add": {"qty": "1 clove", "item": "garlic", "note": "smashed"}},
+            {"step": "fry-zucchini", "replace": ["carefully arrange the zucchini in an even layer", "carefully arrange the zucchini in an even layer, add the garlic,"]},
+            {"step": "fry-zucchini", "replace": ["until tender-crisp, about 1 minute.", "until tender-crisp, about 1 minute. Take out the garlic."]}
+          ]
+        },
+        {
+          "says": "One reader, a vegetarian, left out the fish sauce and used fresh garlic, and found the dish sumptuous.",
+          "tried": [15],
+          "change": [
+            {"step": "make-dressing", "item": "fish sauce", "remove": true},
+            {"step": "serve", "item": "fish sauce", "remove": true},
+            {"step": "serve", "replace": ["maple syrup, soy sauce or fish sauce", "maple syrup or soy sauce"]}
+          ]
+        },
+        {
+          "says": "For vegetarians and vegans, one reader uses the same amount of kimchi juice in place of the fish sauce. They had good results with it in a similar dish.",
+          "said": [18],
+          "change": [
+            {"step": "make-dressing", "item": "fish sauce", "set": {"item": "kimchi juice"}},
+            {"step": "serve", "item": "fish sauce", "set": {"item": "kimchi juice"}},
+            {"step": "serve", "replace": ["soy sauce or fish sauce", "soy sauce or kimchi juice"]}
+          ]
+        },
+        {
+          "says": "One reader adds an extra half teaspoon each of maple syrup and fish sauce, to counteract the saltiness of the soy sauce. They warn against pouring the sauce over the noodles, which makes them too salty. Put the zucchini in the sauce, then put just the zucchini over the noodles.",
+          "tried": [12],
+          "change": [
+            {"step": "make-dressing", "item": "maple syrup", "set": {"qty": "2 1/2 teaspoons"}},
+            {"step": "make-dressing", "item": "fish sauce", "set": {"qty": "1 1/2 teaspoons"}},
+            {"step": "serve", "replace": ["Pour over the noodles and serve", "Top the noodles and serve"]},
+            {"step": "serve", "replace": ["Pour the zucchini and its dressing over the noodles.", "Lift the zucchini out of its dressing and put it over the noodles, without pouring the dressing on."]}
+          ]
+        },
+        {
+          "says": "The same reader likes ponzu sauce in place of the soy sauce, for a more citrus taste.",
+          "tried": [12],
+          "change": [
+            {"step": "make-dressing", "item": "soy sauce", "set": {"item": "ponzu sauce"}},
+            {"step": "serve", "item": "soy sauce", "set": {"item": "ponzu sauce"}},
+            {"step": "serve", "replace": ["soy sauce", "ponzu sauce"]}
+          ]
+        },
+        {"says": "The same reader found that air frying the zucchini works best and is easiest, and says it also reduces the sodium.", "tried": [12]},
+        {
+          "says": "One reader microwaved the zucchini on a steamy day, rather than use the stove. They trimmed it, cut a couple of slits in it, microwaved it for 2 minutes, let it cool for 1 minute, and then cut it up and went on with the recipe. The texture is different, but they are willing to make that trade in a hot kitchen.",
+          "tried": [6],
+          "change": [
+            {"step": "salt-zucchini", "item": "kosher salt", "remove": true},
+            {"step": "salt-zucchini", "replace": ["Salt the zucchini for at least 10 minutes", "Microwave the zucchini"]},
+            {
+              "step": "salt-zucchini",
+              "replace": [
+                "Trim off the tips of the zucchini, then halve it lengthwise and slice it into 1/3-inch half-moons. Sprinkle with the salt directly on the cutting board and toss to combine. Let sit for at least 10 minutes, and up to 30 minutes, to draw out excess moisture, so that the zucchini keeps its texture and doesn’t turn to mush.",
+                "Trim off the tips of the zucchini and cut a couple of slits in it. Microwave it for 2 minutes. Let it cool for 1 minute, then cut it into whatever size you like."
+              ]
+            },
+            {"step": "salt-zucchini", "minutes": {"wait": 3}},
+            {"step": "salt-zucchini", "makes": "microwaved zucchini"},
+            {"step": "fry-zucchini", "removeStep": true},
+            {"step": "chill-zucchini", "item": "browned zucchini", "remove": true},
+            {"step": "chill-zucchini", "add": {"from": "microwaved zucchini"}},
+            {"recipe": {"equipment": [{"item": "pot", "qty": "1", "note": "for the noodles"}]}}
+          ]
+        },
+        {
+          "says": "One reader wants to cook the zucchini in a grill pan on the grill next time, to keep the house cooler. Another thinks you could grill halves and then slice them. When they grill zucchini planks without oil, and toss them in oil afterward, the texture is similar.",
+          "said": [3, 14]
+        },
+        {
+          "says": "One reader slices the zucchini into rounds and cuts them in half only after they are crisped, so there are fewer pieces to turn in the pan.",
+          "tried": [16],
+          "change": [
+            {"step": "salt-zucchini", "replace": ["then halve it lengthwise and slice it into 1/3-inch half-moons", "then slice it into 1/3-inch rounds"]},
+            {"step": "fry-zucchini", "replace": ["until tender-crisp, about 1 minute.", "until tender-crisp, about 1 minute. Cut the rounds in half."]}
+          ]
+        },
+        {
+          "says": "To beat the heat, one reader suggests cooking the ramen early in the morning, tossing it with a little sesame oil once cool, and refrigerating it. Let it come to room temperature later, top it with sliced or grated raw zucchini, add the sauce and stir. If you want the zucchini cooked, heat the sauce briefly and pour it over the noodles and zucchini.",
+          "said": [23]
+        },
+        {
+          "says": "One reader cooked the ramen before the zucchini, and put a few drops of sesame oil on it so it didn’t clump in the fridge. They added shredded carrots and cashews but still found the dish a little bland, and think red pepper flakes and crunchy water chestnuts might help.",
+          "tried": [28]
+        },
+        {
+          "says": "One reader skipped the zucchini because the kitchen was too hot to heat oil. They put the drained noodles on a bowl of cold leaf lettuce and arugula, poured over the dressing with its melting ice, and topped it with peanuts, scallions, cilantro, sesame seeds and lime juice. It was cold and delicious, with fresh Thai rolls.",
+          "tried": [24]
+        },
+        {
+          "says": "Several readers topped it with peanuts, one of them for crunch.",
+          "tried": [10, 20, 24],
+          "change": [
+            {"step": "serve", "add": {"item": "peanuts", "note": "chopped or whole, amount not given"}},
+            {"step": "serve", "replace": ["top with the scallions,", "top with the scallions and peanuts,"]}
+          ]
+        },
+        {
+          "says": "One reader had no scallions and used some torn mint, which gives a nice freshness. They highly recommend it.",
+          "tried": [10],
+          "change": [
+            {"step": "serve", "item": "scallions", "set": {"item": "fresh mint", "note": "torn, for serving"}},
+            {"step": "serve", "replace": ["the scallions", "the mint"]}
+          ]
+        },
+        {
+          "says": "Readers added tofu. One sautéed slices of it, dredged in sweet potato flour, which get crispy. One briefly boiled cubes of extra-firm tofu in salted water before the ramen, and tossed them with sesame oil. One added cubes of cold tofu for protein.",
+          "tried": [9, 12, 13]
+        },
+        {
+          "says": "One reader used whole wheat ramen, added ginger and chile-garlic sauce to the sauce, and finished it with a jammy egg, toasted cashews, green onion and lime.",
+          "tried": [19]
+        },
+        {
+          "says": "One reader topped it with corn kernels and chopped squash blossom as well as the scallions, used lime, and says it is great with some chile oil.",
+          "tried": [13]
+        },
+        {
+          "says": "One reader made it for two by doubling the zucchini and adding another ounce of ramen, along with sautéed tofu. Another, who also made it for two, says to cook the zucchini in batches, depending on the size of your pan and how hot your stove gets.",
+          "tried": [9, 27]
+        },
+        {"says": "One reader who lives alone was glad to find a recipe made for one person, without leftovers or having to adjust it.", "said": [11]}
+      ]
+    }
+  ],
+  "readersSkipped": []
+}

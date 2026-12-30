@@ -54,7 +54,7 @@
         {
           "id": "bake",
           "title": "Bake for about 40 minutes",
-          "instruction": "Bake until the cheese is golden and the casserole is bubbling, about 40 minutes. Let it cool for a few minutes, then top it with the basil, if using, and serve.",
+          "instruction": "Put the pan in the oven and bake until the cheese is golden and the casserole is bubbling, about 40 minutes. Let it cool for a few minutes, then top it with the basil, if using, and serve.",
           "minutes": {"wait": 40},
           "ingredients": [
             {"from": "unbaked casserole"},
@@ -73,13 +73,13 @@
       ],
       "readers": [
         {
-          "says": "Two readers say frying gives the better dish. One has made it both ways. With roasted cauliflower the dish was very “saucy”, while fried made a more satisfying main course and let the cauliflower flavor come through. They found both delicious, but fried was their favorite, and they call panko key.",
-          "tried": [18, 20]
+          "says": "Several readers prefer the cauliflower fried. One has made it both ways, and calls the results two different dishes. With roasted cauliflower the flavor and texture were very “saucy”, while fried made a more satisfying main course and let the cauliflower flavor come through. They found both delicious, but fried was their favorite, and they call panko key. Another fried it and says it was better, and a third is on the “fried” team.",
+          "tried": [18, 20, 15]
         },
         {"says": "For one reader, the fried panko coating became complete mush in the sauce, and this was the first recipe from the site that they did not like.", "tried": [4]},
-        {"says": "One reader was glad of the frying in the end, because the cauliflower was delicious, but it took a lot of effort.", "tried": [2]},
+        {"says": "For one reader, frying the cauliflower took a lot of effort, but it was delicious. They wonder whether roasting it in the oven is any easier.", "tried": [2]},
         {
-          "says": "Several readers air-fried the cauliflower, most of them after coating it. One had also fried it before, and found it nice and crisp from the air fryer, with no oily mess or smell, and the dish even better. Another uses the air-fry setting on their oven and still gets all the crunch with less oil. A third did it to save a mess.",
+          "says": "Several readers air-fried the cauliflower, and two of them say they coated it first. One had also fried it before, and found it nice and crisp from the air fryer, with no oily mess or smell, and the dish even better. Another uses the air-fry setting on their oven and still gets all the crunch with less oil. A third did it to save a mess.",
           "tried": [3, 8, 11, 21]
         },
         {
@@ -134,11 +134,12 @@
                 "Roast the florets for 30 minutes."
               ]
             },
-            {"step": "fry-cauliflower", "minutes": {"wait": 30}}
+            {"step": "fry-cauliflower", "minutes": {"wait": 30}},
+            {"step": "layer-casserole", "item": "tomato sauce", "set": {"note": "less than this, amount not given; the page uses its own Simple Tomato Sauce"}}
           ]
         },
         {
-          "says": "Two readers roasted the cauliflower and put panko, toasted on the stove with a little olive oil, into the dish for texture. One put it between the layers and on top with the Parmesan. The other layered it on the cauliflower before baking, and added more before serving for extra crunch. One roasted at 425°F for 30 minutes, the other until golden. Both also added garlic, and loved the dish.",
+          "says": "Two readers roasted the cauliflower and put panko, toasted on the stove with olive oil, into the dish for texture. One put it between the layers and on top with the Parmesan. The other layered it on the cauliflower before baking, and added more before serving for extra crunch. One roasted at 425°F for 30 minutes, the other until golden. Both also added garlic, and loved the dish.",
           "tried": [17, 19]
         },
         {
@@ -147,7 +148,7 @@
         },
         {"says": "One reader will cut the cauliflower into slices next time, to cover the baking dish better, and bake it for only 25 to 30 minutes.", "said": [1]},
         {
-          "says": "Others suggest roasting the cauliflower instead of coating and frying it. One, who wants to avoid the oil, the trouble of breading and the “soggy glop” trap, especially when it is reheated, would slice it thicker, roast it at 400°F for more crisping, and turn it every 12 to 15 minutes so that it browns evenly. Another says to roast it with olive oil, to avoid the carbs. A third points to a recipe for baked garlic Parmesan cauliflower bites, which they say come out crunchy and crispy without the oil.",
+          "says": "Others suggest not frying the cauliflower. One, who wants to avoid the oil, the trouble of breading and the “soggy glop” trap, especially when it is reheated, would roast it instead: slice it thicker, roast it at 400°F for more crisping, and turn it every 12 to 15 minutes so that it browns evenly. Another says to forget the coating and roast it with olive oil, to avoid carbs, not calories. A third points to a recipe for baked garlic Parmesan cauliflower bites, which they say come out crunchy and crispy without the oil.",
           "said": [22, 26, 23]
         },
         {
@@ -200,7 +201,7 @@
         {
           "says": "One reader was wary of burning the cheese, so they covered the dish with foil until the last 15 minutes. The cheese browned just right.",
           "tried": [5],
-          "change": [{"step": "bake", "replace": ["Bake until the cheese", "Cover the pan with foil and bake, taking the foil off for the last 15 minutes, until the cheese"]}]
+          "change": [{"step": "bake", "replace": ["Put the pan in the oven and bake until the cheese", "Cover the pan with foil, put it in the oven and bake, taking the foil off for the last 15 minutes, until the cheese"]}]
         },
         {
           "says": "Two readers made it without the mozzarella and thought it was delicious or great. One says it is really the Parmesan that adds the flavor.",
@@ -212,7 +213,7 @@
           ]
         },
         {"says": "Readers used other cheeses: smoky cheddar, and fresh mozzarella that one had smoked themselves. Both loved the dish.", "tried": [8, 27]},
-        {"says": "One reader made it once with broccoli, and thinks it tastes much better with cauliflower. They also add some nutmeg.", "tried": [13]},
+        {"says": "One reader made it once with broccoli, and thinks it tastes much better with cauliflower. They have made the dish several times and also add some nutmeg. They say it is low in glycemic value, which is good for them as a diabetic.", "tried": [13]},
         {
           "says": "One reader added sautéed leeks, onions and several cloves of garlic, and another sautéed leeks, green onions, onion, mushrooms, fennel, green bell pepper and spinach, to clean out the fridge. Both thought the dish was lovely or wonderful.",
           "tried": [19, 29]
@@ -220,7 +221,10 @@
         {
           "says": "One reader added another clove or two of garlic to the sauce, because they like things garlicky.",
           "tried": [17],
-          "change": [{"step": "layer-casserole", "add": {"qty": "1 to 2 cloves", "item": "garlic", "note": "more, in the sauce"}}]
+          "change": [
+            {"step": "layer-casserole", "add": {"qty": "1 to 2 cloves", "item": "garlic", "note": "more, in the sauce"}},
+            {"step": "layer-casserole", "replace": ["Spoon a thin layer", "Add the garlic to the sauce. Spoon a thin layer"]}
+          ]
         },
         {
           "says": "In a vegetarian family, the one who is not vegetarian found the breaded cauliflower so rich and tender that he thought he was eating meat, which was a compliment. Another reader calls the dish decadent.",

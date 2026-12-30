@@ -12,7 +12,7 @@
         {
           "id": "reduce-chickpeas",
           "title": "Boil the chickpeas in their brine",
-          "instruction": "Heat a deep, medium skillet or pot over medium-high heat. When it is hot, drizzle in the olive oil. Add the garlic and cook until fragrant, 15 to 30 seconds. Stir in the chickpeas and their brine, then bring to a boil. Let the brine bubble rapidly until it has reduced and thickened, 8 to 10 minutes. The brine, also known as aquafaba, becomes thick and silky as it cooks down.",
+          "instruction": "Heat a deep, medium skillet or pot over medium-high heat. When it is hot, drizzle in {1 tablespoon} of the olive oil. Add the garlic and cook until fragrant, 15 to 30 seconds. Stir in the chickpeas and their brine, then bring to a boil. Let the brine bubble rapidly until it has reduced and thickened, 8 to 10 minutes. The brine, also known as aquafaba, becomes thick and silky as it cooks down.",
           "minutes": {"active": 1, "wait": 8},
           "ingredients": [
             {"qty": "1 tablespoon", "item": "extra-virgin olive oil"},
@@ -26,7 +26,7 @@
           "id": "mix-lemon-parmesan",
           "during": "reduce-chickpeas",
           "title": "Combine the lemon juice and Parmesan",
-          "instruction": "Put the lemon juice, Parmesan and olive oil in a large bowl.",
+          "instruction": "Put the lemon juice, Parmesan and {1/4 cup} of the olive oil in a large bowl.",
           "ingredients": [
             {"qty": "1/4 cup", "item": "lemon juice"},
             {"qty": "1 cup", "item": "Parmesan", "note": "finely grated"},
@@ -130,6 +130,7 @@
           "tried": [3],
           "change": [
             {"step": "mix-lemon-parmesan", "item": "extra-virgin olive oil", "set": {"qty": "1 to 2 tablespoons"}},
+            {"step": "mix-lemon-parmesan", "replace": ["{1/4 cup} of the olive oil", "{1 to 2 tablespoons} of the olive oil"]},
             {"step": "mix-lemon-parmesan", "item": "Parmesan", "set": {"qty": null, "note": "finely grated, to taste"}}
           ]
         },

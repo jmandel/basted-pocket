@@ -26,7 +26,7 @@
         {
           "id": "heat-oven",
           "title": "Heat the oven and grease the pan",
-          "instruction": "Heat the oven to 425°F. Grease a rimmed sheet pan with the melted butter.",
+          "instruction": "Heat the oven to 425°F. Grease a rimmed sheet pan with half of the melted butter.",
           "ingredients": [{"qty": "1 tablespoon", "item": "unsalted butter", "note": "melted and cooled"}],
           "makes": "greased sheet pan",
           "source": ["1.1", "1.2"]
@@ -34,7 +34,7 @@
         {
           "id": "soak-bread",
           "title": "Soak the bread",
-          "instruction": "In a large, shallow dish, whisk together the egg, milk, Parmesan, salt, pepper and melted butter. Add the bread and let it soak for about 2 minutes per side. It should be soft and soaked through, but not falling apart.",
+          "instruction": "In a large, shallow dish, whisk together the egg, milk, {1/4 cup} of the Parmesan, the salt, the pepper and the rest of the melted butter. Add the bread and let it soak for about 2 minutes per side. It should be soft and soaked through, but not falling apart.",
           "minutes": {"wait": 2, "per": "side"},
           "ingredients": [
             {"qty": "1 large", "item": "egg"},
@@ -59,7 +59,7 @@
         {
           "id": "add-asparagus",
           "title": "Add the asparagus to the pan",
-          "instruction": "Put the asparagus, scallions, thyme, salt and pepper on the other side of the sheet pan. Drizzle the asparagus with the olive oil, toss well, and spread it into an even single layer.",
+          "instruction": "Put the asparagus, half of the scallions, the thyme, salt and pepper on the other side of the sheet pan. Drizzle the asparagus with the olive oil, toss well, and spread it into an even single layer.",
           "ingredients": [
             {"from": "bread on the pan"},
             {"qty": "8 ounces", "item": "asparagus", "note": "trimmed"},
@@ -84,7 +84,7 @@
         {
           "id": "add-eggs",
           "title": "Flip the bread and add the eggs",
-          "instruction": "Using a spatula, flip the bread slices and the cut-out rounds. Crack the eggs into the holes, one in each. They may overflow a bit, and that is OK. Season the eggs lightly with salt and pepper, then sprinkle the Parmesan on top of the eggs and bread.",
+          "instruction": "Using a spatula, flip the bread slices and the cut-out rounds. Crack the eggs into the holes, one in each. They may overflow a bit, and that is OK. Season the eggs lightly with salt and pepper, then sprinkle the rest of the Parmesan on top of the eggs and bread.",
           "ingredients": [
             {"from": "half-baked bread and asparagus"},
             {"qty": "4 large", "item": "eggs"},
@@ -110,7 +110,7 @@
         {
           "id": "serve",
           "title": "Top the toasts and serve",
-          "instruction": "Put the egg toasts on plates. Discard the thyme sprigs, and top the toasts with the asparagus, divided evenly between them. Garnish with the scallions.",
+          "instruction": "Put the egg toasts on plates. Discard the thyme sprigs, and top the toasts with the asparagus, divided evenly between them. Garnish with the rest of the scallions.",
           "ingredients": [
             {"from": "egg toasts and asparagus"},
             {"qty": "1 1/2", "item": "scallions", "note": "thinly sliced"}
@@ -158,8 +158,9 @@
           "change": [
             {"step": "heat-oven", "item": "unsalted butter", "remove": true},
             {"step": "heat-oven", "replace": ["Heat the oven and grease the pan", "Heat the oven and line the pan"]},
-            {"step": "heat-oven", "replace": ["Grease a rimmed sheet pan with the melted butter.", "Line a rimmed sheet pan with parchment paper."]},
+            {"step": "heat-oven", "replace": ["Grease a rimmed sheet pan with half of the melted butter.", "Line a rimmed sheet pan with parchment paper."]},
             {"step": "heat-oven", "makes": "lined sheet pan"},
+            {"step": "soak-bread", "replace": ["the rest of the melted butter", "the melted butter"]},
             {"step": "cut-holes", "replace": ["the greased sheet pan", "the lined sheet pan"]},
             {"step": "cut-holes", "item": "greased sheet pan", "remove": true},
             {"step": "cut-holes", "add": {"from": "lined sheet pan"}}
@@ -169,7 +170,7 @@
           "says": "To make cleanup a breeze, one reader says to cover the pan with parchment paper, and then grease the paper with butter or olive oil. They say the results are the same.",
           "said": [16],
           "change": [
-            {"step": "heat-oven", "replace": ["Grease a rimmed sheet pan with the melted butter.", "Cover a rimmed sheet pan with parchment paper, then grease the paper with the melted butter."]}
+            {"step": "heat-oven", "replace": ["Grease a rimmed sheet pan with half of the melted butter.", "Cover a rimmed sheet pan with parchment paper, then grease the paper with half of the melted butter."]}
           ]
         },
         {
@@ -210,9 +211,9 @@
           "tried": [4],
           "change": [
             {"step": "add-asparagus", "item": "scallions", "set": {"item": "ramps", "qty": null, "note": "amount not given"}},
-            {"step": "add-asparagus", "replace": ["the asparagus, scallions, thyme", "the asparagus, ramps, thyme"]},
+            {"step": "add-asparagus", "replace": ["the asparagus, half of the scallions, the thyme", "the asparagus, half of the ramps, the thyme"]},
             {"step": "serve", "item": "scallions", "set": {"item": "ramps", "qty": null, "note": "amount not given"}},
-            {"step": "serve", "replace": ["Garnish with the scallions.", "Garnish with the ramps."]}
+            {"step": "serve", "replace": ["Garnish with the rest of the scallions.", "Garnish with the rest of the ramps."]}
           ]
         },
         {
@@ -227,7 +228,7 @@
           "says": "Another reader who does not like crunchy asparagus puts it on a piece of foil, and folds a couple of inches of the foil over the tips. That keeps the tips from charring while the uncovered stalks cook until tender.",
           "tried": [19],
           "change": [
-            {"step": "add-asparagus", "replace": ["Put the asparagus, scallions, thyme, salt and pepper on the other side of the sheet pan.", "Lay a piece of foil on the other side of the sheet pan, and put the asparagus, scallions, thyme, salt and pepper on it."]},
+            {"step": "add-asparagus", "replace": ["Put the asparagus, half of the scallions, the thyme, salt and pepper on the other side of the sheet pan.", "Lay a piece of foil on the other side of the sheet pan, and put the asparagus, half of the scallions, the thyme, salt and pepper on it."]},
             {"step": "add-asparagus", "replace": ["spread it into an even single layer.", "spread it into an even single layer. Fold a couple of inches of the foil over the asparagus tips."]}
           ]
         },
@@ -240,7 +241,7 @@
           "tried": [6],
           "change": [
             {"step": "serve", "add": {"item": "hollandaise sauce", "note": "amount not given"}},
-            {"step": "serve", "replace": ["Garnish with the scallions.", "Drizzle the hollandaise sauce all over, and garnish with the scallions."]}
+            {"step": "serve", "replace": ["Garnish with the rest of the scallions.", "Drizzle the hollandaise sauce all over, and garnish with the rest of the scallions."]}
           ]
         },
         {

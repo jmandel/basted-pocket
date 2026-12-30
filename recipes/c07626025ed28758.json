@@ -25,7 +25,7 @@
         {
           "id": "make-slurry",
           "title": "Mix the cornstarch slurry",
-          "instruction": "In a small bowl, combine the cornstarch with the stock, dashi or water, stirring to dissolve the starch.",
+          "instruction": "In a small bowl, combine the cornstarch with {1/4 cup} of the stock, dashi or water, stirring to dissolve the starch.",
           "ingredients": [
             {"qty": "3 tablespoons", "also": "28 g", "item": "cornstarch"},
             {"or": [
@@ -69,7 +69,7 @@
         {
           "id": "make-sauce",
           "title": "Make the sauce with the tofu",
-          "instruction": "Add the wine to the wok and cook for a few seconds, swirling as it sizzles. Add the stock, dashi or water, and the peas if you are using them. Stir the rest of the cornstarch slurry to redistribute the starch, then stir it into the wok. Add the tofu and stir it in very gently, so it does not break. Bring to a simmer, stirring gently, then reduce the heat to maintain a simmer and cook until the sauce is thick enough to coat the back of a spoon, about 45 seconds. Adjust the seasoning to taste with salt, white pepper and MSG, if using.",
+          "instruction": "Add the wine to the wok and cook for a few seconds, swirling as it sizzles. Add the rest of the stock, dashi or water, and the peas if you are using them. Stir the rest of the cornstarch slurry to redistribute the starch, then stir it into the wok. Add the tofu and stir it in very gently, so it does not break. Bring to a simmer, stirring gently, then reduce the heat to maintain a simmer and cook until the sauce is thick enough to coat the back of a spoon, about 45 seconds. Adjust the seasoning to taste with salt, white pepper and MSG, if using.",
           "minutes": {"active": 1},
           "ingredients": [
             {"from": "stir-fried aromatics"},
@@ -141,7 +141,7 @@
           "change": [
             {"step": "make-sauce", "item": "frozen peas", "remove": true},
             {"step": "make-sauce", "add": {"item": "asparagus", "note": "amount not given"}},
-            {"step": "make-sauce", "replace": ["Add the stock, dashi or water, and the peas if you are using them.", "Add the stock, dashi or water, and the asparagus."]}
+            {"step": "make-sauce", "replace": ["Add the rest of the stock, dashi or water, and the peas if you are using them.", "Add the rest of the stock, dashi or water, and the asparagus."]}
           ]
         },
         {

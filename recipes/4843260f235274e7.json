@@ -95,7 +95,7 @@
       ],
       "readers": [
         {
-          "says": "Readers think the pimentón matters most here. One calls it super important and says it adds some smoky heat, one says a good-quality hot paprika is key, and one who has made the stew many times calls hot pimentón picante essential.",
+          "says": "Several readers say the pimentón really matters. One calls it super important and says it adds some smoky heat, one says a good-quality hot paprika is key, and one who has made the stew many times calls hot pimentón picante essential.",
           "tried": [3, 14, [20, 26]]
         },
         {
@@ -186,10 +186,10 @@
           ]
         },
         {
-          "says": "One reader put everything in a pressure cooker without browning the meat, and it took 40 minutes. It came out gloriously, fast and easy. They had used two lamb shanks, 2 1/4 pounds with the bone, along with 20 ounces of fresh tomatoes, about 1 1/2 cups of red wine and probably only 1 cup of broth, and forgot the beans.",
+          "says": "One reader put everything in a pressure cooker without browning the meat, and it took 40 minutes. It came out gloriously, fast and easy. They say to save yourself all the trouble of browning. They had used two lamb shanks, 2 1/4 pounds with the bone, along with 20 ounces of fresh tomatoes, about 1 1/2 cups of red wine and probably only 1 cup of broth, and forgot the beans.",
           "tried": [10]
         },
-        {"says": "The stew lends itself to a long simmer in a slow cooker, until you want to add the beans and eat, says one reader who made it many times over a winter.", "tried": [18]},
+        {"says": "The stew lends itself to a long simmer in a slow cooker, until you want to add the beans and eat, says one reader who made it many times over a winter.", "said": [18]},
         {
           "says": "Readers used other cuts. Shoulder chops on the bone made a more elegant presentation for one, who used 4 pounds and might use 5 next time. Another used shoulder chops with two bones, browned without flour, and skimmed off the fat. One used 2 pounds of shoulder with bones, and fished them out at the end. One whose butcher had only stew meat from the leg found it good, but will use shoulder next time.",
           "tried": [23, 8, 1, 11]
@@ -214,9 +214,16 @@
           "tried": [27, 25, 20]
         },
         {
-          "says": "Two readers used other vinegars and thought the stew was delicious or amazing. One used half balsamic and half white vinegar, and the other a balsamic cream made from Spanish sherry vinegar.",
-          "tried": [15, 7]
+          "says": "One reader used half balsamic and half white vinegar in place of the red wine vinegar, and the stew was delicious.",
+          "tried": [15],
+          "change": [
+            {"step": "add-liquids", "item": "sherry vinegar", "remove": true},
+            {"step": "add-liquids", "add": {"qty": "1 tablespoon", "item": "balsamic vinegar"}},
+            {"step": "add-liquids", "add": {"qty": "1 tablespoon", "item": "distilled white vinegar"}},
+            {"step": "add-liquids", "replace": ["Add the wine, stock, vinegar", "Add the wine, stock, both vinegars"]}
+          ]
         },
+        {"says": "One reader used a balsamic cream made from Spanish sherry vinegar, and the stew turned out amazing.", "tried": [7]},
         {"says": "One reader’s husband, who is sensitive to vinegar, found it too strong.", "tried": [30]},
         {
           "says": "The juice of half a lemon at the end really elevated the stew for one reader. Another agrees that lemon juice lifted the flavors. A third would add a bit of lemon at the end to round out the flavor.",
@@ -256,11 +263,11 @@
         },
         {"says": "One reader used potatoes instead of the beans, and the stew is a new favorite. Another may try that next time.", "tried": [14], "said": [24]},
         {
-          "says": "One reader browned some sliced Spanish chorizo with the lamb. They also added small yellow potatoes, used 2 cans of Great Northern beans, and had only one 14-ounce can of tomatoes, so they added a large blob of tomato paste. They loved it.",
+          "says": "One reader browned some sliced Spanish chorizo with the lamb. They also added small yellow potatoes, used 2 cans of Great Northern beans, and had only one 14-ounce can of tomatoes, so they added a large blob of tomato paste. They floured the lamb too, and loved the stew.",
           "tried": [6],
           "change": [
             {"step": "brown-lamb", "add": {"item": "Spanish chorizo", "note": "sliced; amount not given"}},
-            {"step": "brown-lamb", "replace": ["Move the pieces to a plate as they brown.", "Brown the chorizo with the lamb. Move the pieces to a plate as they brown."]}
+            {"step": "brown-lamb", "replace": ["Cook it in batches", "Cook it with the chorizo, in batches"]}
           ]
         },
         {

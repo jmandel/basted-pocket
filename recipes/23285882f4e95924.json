@@ -71,7 +71,7 @@
               ]
             },
             {"qty": "2 large", "item": "eggs"},
-            {"from": "squeezed juice"}
+            {"from": "squeezed juice", "qty": "2 tablespoons"}
           ],
           "makes": "wet mixture",
           "source": ["4.1", "4.2"]
@@ -193,7 +193,7 @@
         {"says": "Use the full 2 tablespoons of sugar on top, one reader says. It takes away the bitterness of the lemon slices and adds some needed sweetness.", "tried": [22]},
         {"says": "It takes more than two lemons to give 2 tablespoons of zest, one reader says.", "tried": [22]},
         {
-          "says": "The baking time varied. At 60 minutes one reader’s cake was still quite moist inside, and a toothpick did not come out clean, but they took it out and it was baked perfectly. Another’s took just over 60 minutes. One needed more than 90 minutes in an 8 1/2-by-4 1/2-inch metal pan, and called the cake dense but delicious. One, who had doubled the recipe and used oil, among other changes, was done at 40 to 45 minutes, and says longer would have been too dry.",
+          "says": "The baking time varied. At 60 minutes one reader’s cake was still quite moist inside, and a toothpick did not come out clean, but they took it out and it was baked perfectly. Another’s took just over 60 minutes. One needed more than 90 minutes in an 8 1/2-by-4 1/2-inch metal pan, and broiled the cake at the end. One, who had doubled the recipe and used oil, among other changes, was done at 40 to 45 minutes, and says longer would have been too dry.",
           "tried": [22, 16, 4, 3]
         },
         {
@@ -276,13 +276,19 @@
           "tried": [16]
         },
         {
-          "says": "One reader says that Meyer lemons worked beautifully.",
+          "says": "Meyer lemons worked beautifully for one reader, who left the lemon slices off.",
           "tried": [15],
           "change": [
             {"step": "prepare-lemons", "item": "lemon zest", "set": {"item": "Meyer lemon zest"}},
             {"step": "prepare-lemons", "item": "lemon juice", "set": {"note": "from a Meyer lemon"}},
-            {"step": "prepare-lemons", "item": "lemon", "set": {"item": "Meyer lemon"}},
-            {"recipe": {"buy": [{"qty": "2", "item": "Meyer lemons", "note": "{1} zested and juiced, half of the other sliced", "gives": ["Meyer lemon zest", "lemon juice", "Meyer lemon"]}]}}
+            {
+              "recipe": {
+                "buy": [
+                  {"qty": "1", "item": "Meyer lemon", "note": "zested and juiced", "gives": ["Meyer lemon zest", "lemon juice"]},
+                  {"qty": "1", "item": "lemon", "note": "half of it sliced", "gives": ["lemon"]}
+                ]
+              }
+            }
           ]
         },
         {
@@ -294,7 +300,7 @@
           ]
         },
         {
-          "says": "Readers like that the cake is not too sweet. One would still take out 1 or 2 tablespoons of sugar next time, because they do not like sweet things.",
+          "says": "Readers like that the cake is not too sweet, and one says it goes perfectly with tea or coffee. One would still take out 1 or 2 tablespoons of sugar next time, because they do not like sweet things.",
           "tried": [1, 20, 27, 30]
         },
         {

@@ -243,7 +243,7 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
     else if (c.replace) {
       const [from, to] = c.replace;
       let found = false;
-      const swap = (text: string) => { if (text.includes(from)) found = true; return text.replace(from, to); };
+      const swap = (text: string) => { if (text.includes(from)) found = true; return text.replaceAll(from, to); };
       step.instruction = swap(step.instruction);
       if (step.title) step.title = swap(step.title);
       // Replacing all of an aside with nothing takes it away.

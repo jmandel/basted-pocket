@@ -1,0 +1,340 @@
+{
+  "id": "3d8ebe7eed0d2fdc",
+  "sourceHash": "718b6cc627fc",
+  "recipes": [
+    {
+      "name": "Creamy, Spicy Tomato Beans and Greens",
+      "yield": "Serves 4",
+      "totalMinutes": 40,
+      "equipment": [{"item": "medium skillet", "qty": "1"}],
+      "buy": [{"qty": "1", "item": "lemon", "note": "zested and juiced", "gives": ["lemon zest", "lemon juice"]}],
+      "steps": [
+        {
+          "id": "toast-panko",
+          "part": "Crisp breadcrumbs",
+          "title": "Toast the panko",
+          "instruction": "In a medium skillet, heat the oil over medium. Stir in the panko and season with salt and pepper. Cook, stirring frequently and shaking the pan, until toasted and golden, about 3 minutes. Transfer the panko to a plate lined with paper towels, then wipe out the skillet.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "2/3 cup", "item": "panko"},
+            {"item": "salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"}
+          ],
+          "makes": "seasoned breadcrumbs",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "soften-onion",
+          "part": "Tomato beans",
+          "title": "Soften the onion and garlic",
+          "instruction": "Heat the oil in the skillet over medium. Add the onion, garlic and chile flakes, and season with salt and pepper. Cook, stirring frequently, until softened, about 4 minutes.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "1 medium", "item": "yellow onion", "note": "minced"},
+            {"qty": "4 cloves", "item": "garlic", "note": "minced"},
+            {"qty": "1/2 teaspoon", "item": "chile flakes"},
+            {"item": "salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"}
+          ],
+          "makes": "softened onion mixture",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "darken-paste",
+          "part": "Tomato beans",
+          "title": "Darken the tomato paste",
+          "instruction": "Add the tomato paste to the skillet and stir until it has darkened and everything is combined, about 3 minutes.",
+          "minutes": {"active": 3},
+          "ingredients": [{"from": "softened onion mixture"}, {"qty": "1/3 cup", "item": "tomato paste"}],
+          "makes": "tomato base",
+          "source": ["3.1"]
+        },
+        {
+          "id": "simmer-beans",
+          "part": "Tomato beans",
+          "title": "Simmer the beans",
+          "instruction": "Stir in the beans, cream, sun-dried tomatoes and water. Simmer, stirring occasionally, until the flavors meld, about 5 minutes. Stir in the cheese, then season to taste with salt and pepper.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "tomato base"},
+            {"qty": "2 (14-ounce) cans", "item": "canned cannellini beans", "note": "or other creamy white beans, rinsed"},
+            {"qty": "1 cup", "item": "heavy cream"},
+            {"qty": "1/2 cup", "item": "sun-dried tomatoes", "note": "jarred in oil, chopped"},
+            {"qty": "1/3 cup", "item": "water"},
+            {"or": [{"qty": "1/3 cup", "item": "pecorino", "note": "finely grated"}, {"qty": "1/3 cup", "item": "Parmesan", "note": "finely grated"}]},
+            {"item": "salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "makes": "creamy tomato beans",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "toss-salad",
+          "part": "Lemony salad",
+          "title": "Toss the salad",
+          "instruction": "In a medium bowl, toss the arugula with the toasted breadcrumbs, lemon zest, lemon juice, cheese and oil. Season with salt and pepper.",
+          "ingredients": [
+            {"qty": "4 cups", "also": "3 ounces", "item": "arugula", "note": "baby leaves, packed"},
+            {"from": "seasoned breadcrumbs"},
+            {"qty": "2 teaspoons", "item": "lemon zest", "note": "finely grated"},
+            {"qty": "4 teaspoons", "item": "lemon juice"},
+            {"or": [{"qty": "1/3 cup", "item": "pecorino", "note": "finely grated"}, {"qty": "1/3 cup", "item": "Parmesan", "note": "finely grated"}]},
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"item": "salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"}
+          ],
+          "makes": "lemony salad",
+          "source": ["5.1"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Top the beans and serve",
+          "instruction": "Pile the salad at the center of the beans. Serve with toasted bread, if you like.",
+          "ingredients": [
+            {"from": "creamy tomato beans"},
+            {"from": "lemony salad"},
+            {"item": "bread", "note": "toasted, for serving", "optional": true}
+          ],
+          "source": ["5.2", "5.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This turns a modest can of beans into a spectacular weeknight dinner. The beans are inspired by the flavors of red pesto, and taste complex and rich. With the lemony arugula and fried breadcrumbs on top, every bite is crunchy, chewy, crispy and creamy.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers think there is more cream than the dish needs. One found the full cup overwhelmingly heavy, and another felt that it muted the flavors. One has never used the full cup and never plans to. One points out that the beans add creaminess of their own. Another found the dish very rich but so worth it, and might replace some or all of the cream next time.",
+          "tried": [19, 10, 15, 24, 12]
+        },
+        {
+          "says": "One reader used just 1/4 cup of cream and a little extra water. It worked out fine, looked just like the picture and tasted wonderful.",
+          "tried": [14],
+          "change": [
+            {"step": "simmer-beans", "item": "heavy cream", "set": {"qty": "1/4 cup"}},
+            {"step": "simmer-beans", "item": "water", "set": {"note": "plus a little extra"}}
+          ]
+        },
+        {
+          "says": "Another reader cut the cream to 1/4 cup and doubled the sun-dried tomatoes, and found it fantastic.",
+          "tried": [19],
+          "change": [
+            {"step": "simmer-beans", "item": "heavy cream", "set": {"qty": "1/4 cup"}},
+            {"step": "simmer-beans", "item": "sun-dried tomatoes", "set": {"qty": "1 cup"}}
+          ]
+        },
+        {
+          "says": "Several readers used milk in place of the cream. One says the dish did not suffer in any way, and that their dad does the same. One used whole milk and found it delicious. Another never has cream, and says milk is fine.",
+          "tried": [5, 22, 28],
+          "change": [
+            {"step": "simmer-beans", "item": "heavy cream", "set": {"item": "milk"}},
+            {"step": "simmer-beans", "replace": ["Stir in the beans, cream,", "Stir in the beans, milk,"]}
+          ]
+        },
+        {
+          "says": "One reader used 2% milk mixed with cornstarch in place of the cream, and gives the dish 10 out of 10.",
+          "tried": [25],
+          "change": [
+            {"step": "simmer-beans", "item": "heavy cream", "set": {"item": "milk", "note": "2%"}},
+            {"step": "simmer-beans", "add": {"item": "cornstarch", "note": "mixed into the milk, amount not given"}},
+            {"step": "simmer-beans", "replace": ["Stir in the beans, cream,", "Mix the cornstarch into the milk. Stir in the beans, milk mixture,"]}
+          ]
+        },
+        {
+          "says": "Two readers used half-and-half in place of the cream. One found it plenty creamy.",
+          "tried": [18, 30],
+          "change": [
+            {"step": "simmer-beans", "item": "heavy cream", "set": {"item": "half-and-half"}},
+            {"step": "simmer-beans", "replace": ["Stir in the beans, cream,", "Stir in the beans, half-and-half,"]}
+          ]
+        },
+        {
+          "says": "One reader used about 1/2 cup of Greek yogurt mixed with 1/2 cup of 1% milk, and calls it a great substitute for the cream. Another, who wants to make the dish lighter, would consider the same mix.",
+          "tried": [17],
+          "said": [10],
+          "change": [
+            {"step": "simmer-beans", "item": "heavy cream", "remove": true},
+            {"step": "simmer-beans", "add": {"qty": "about 1/2 cup", "item": "Greek yogurt"}},
+            {"step": "simmer-beans", "add": {"qty": "1/2 cup", "item": "milk", "note": "1%"}},
+            {"step": "simmer-beans", "replace": ["Stir in the beans, cream,", "Mix the yogurt with the milk. Stir in the beans, yogurt mixture,"]}
+          ]
+        },
+        {"says": "One reader usually has yogurt on hand, and uses it in place of the cream.", "tried": [3]},
+        {
+          "says": "One reader, who has made this three times, now uses 2% evaporated milk in place of the cream, and adds a big squeeze of lemon to the beans at the end.",
+          "tried": [11],
+          "change": [
+            {"step": "simmer-beans", "item": "heavy cream", "set": {"item": "evaporated milk", "note": "2%"}},
+            {"step": "simmer-beans", "add": {"item": "lemon juice", "note": "a big squeeze, extra"}},
+            {"step": "simmer-beans", "replace": ["Stir in the beans, cream,", "Stir in the beans, evaporated milk,"]},
+            {"step": "simmer-beans", "replace": ["Stir in the cheese, then season to taste with salt and pepper.", "Stir in the cheese, then season to taste with salt and pepper. Finish with a big squeeze of lemon."]}
+          ]
+        },
+        {
+          "says": "One reader makes it vegan with a can of coconut cream in place of the cream. They add about a teaspoon of whole-grain mustard and a tablespoon of nutritional yeast to the beans, and about a teaspoon each of nutritional yeast and paprika to the breadcrumbs. They dress the arugula with a good glug of the oil from the sun-dried tomatoes. They call it bright and rich, and say it will be a staple.",
+          "tried": [16],
+          "change": [
+            {"step": "toast-panko", "add": {"qty": "about 1 teaspoon", "item": "nutritional yeast"}},
+            {"step": "toast-panko", "add": {"qty": "about 1 teaspoon", "item": "paprika"}},
+            {"step": "toast-panko", "replace": ["Transfer the panko", "Stir in the nutritional yeast and paprika. Transfer the panko"]},
+            {"step": "simmer-beans", "item": "heavy cream", "set": {"qty": "1 can", "item": "coconut cream"}},
+            {"step": "simmer-beans", "item": "pecorino", "remove": true},
+            {"step": "simmer-beans", "add": {"qty": "about 1 teaspoon", "item": "whole-grain mustard"}},
+            {"step": "simmer-beans", "add": {"qty": "1 tablespoon", "item": "nutritional yeast"}},
+            {"step": "simmer-beans", "replace": ["Stir in the beans, cream,", "Stir in the beans, coconut cream, mustard, nutritional yeast,"]},
+            {"step": "simmer-beans", "replace": ["Stir in the cheese, then season", "Season"]},
+            {"step": "toss-salad", "item": "pecorino", "remove": true},
+            {"step": "toss-salad", "item": "olive oil", "set": {"qty": null, "item": "oil", "note": "a good glug, from the jar of sun-dried tomatoes"}},
+            {"step": "toss-salad", "replace": ["lemon juice, cheese and oil.", "lemon juice and the oil from the sun-dried tomatoes."]}
+          ]
+        },
+        {
+          "says": "Another vegan version, from a reader who can’t do coconut, replaces the cream and cheese with a box of silken tofu, blended with a couple of tablespoons of nutritional yeast and a teaspoon of mustard.",
+          "tried": [29],
+          "change": [
+            {"step": "simmer-beans", "item": "heavy cream", "remove": true},
+            {"step": "simmer-beans", "item": "pecorino", "remove": true},
+            {"step": "simmer-beans", "add": {"qty": "1 box", "item": "silken tofu"}},
+            {"step": "simmer-beans", "add": {"qty": "2 tablespoons", "item": "nutritional yeast"}},
+            {"step": "simmer-beans", "add": {"qty": "1 teaspoon", "item": "mustard"}},
+            {"step": "simmer-beans", "replace": ["Stir in the beans, cream,", "In a blender, blend the tofu with the nutritional yeast and mustard. Stir in the beans, tofu mixture,"]},
+            {"step": "simmer-beans", "replace": ["Stir in the cheese, then season", "Season"]},
+            {"step": "toss-salad", "item": "pecorino", "remove": true},
+            {"step": "toss-salad", "replace": ["lemon juice, cheese and oil.", "lemon juice and oil."]},
+            {"recipe": {"equipment": [{"item": "medium skillet", "qty": "1"}, {"item": "blender"}]}}
+          ]
+        },
+        {
+          "says": "One reader used coconut milk in place of the cream, with some of the pecorino Romano. They also added a can of diced tomatoes, because they wanted more tomato flavor. Next time they will use a whole 6-ounce can of tomato paste and twice as much garlic.",
+          "tried": [4],
+          "change": [
+            {"step": "simmer-beans", "item": "heavy cream", "set": {"item": "coconut milk"}},
+            {"step": "simmer-beans", "add": {"qty": "1 can", "item": "canned diced tomatoes"}},
+            {"step": "simmer-beans", "replace": ["Stir in the beans, cream,", "Stir in the beans, coconut milk, diced tomatoes,"]}
+          ]
+        },
+        {
+          "says": "In place of the cream, one reader blends 1/2 cup of pumpkin seeds with enough hot water to cover them. They also use only a teaspoon of oil. They work it out at about 450 calories a serving instead of 650, with a lot more protein and fiber, and say it is still creamy.",
+          "tried": [21]
+        },
+        {
+          "says": "One reader, who found the dish just fine, thought it not worth the calories in the cream and oil. They would probably use half the oil another time, and try sun-dried tomatoes rehydrated in hot water in place of the ones packed in oil.",
+          "tried": [10]
+        },
+        {
+          "says": "Readers disagree about the cheese. Two chose pecorino because they had heard or thought that Parmesan would be less flavorful in this dish. Another could not taste the Parmesan over the cream, and might leave it out of the beans.",
+          "tried": [24, 25, 10]
+        },
+        {
+          "says": "The adaptations in the comments show how sturdy the recipe is, one reader says. You can tweak quite a bit and still get a creamy bowl of beans and tomatoes.",
+          "tried": [15]
+        },
+        {
+          "says": "The salad can stand on its own. One reader has eaten it at least twice a week for a year, and has served it at holiday lunches and dinner parties. They keep toasted breadcrumbs, a block of cheese and lemons in the refrigerator for it.",
+          "tried": [8]
+        },
+        {
+          "says": "One reader would rather have the salad on the side. It was so bright and delicious on its own that putting it on the beans masked it. For others the contrast is the point: one calls the lemon a great counterpoint to the rich sauce, one says the salad adds a fresh tang and the crumbs a great crunch, and one says the contrast of textures and flavors was perfect.",
+          "tried": [10],
+          "against": [18, 24, 12]
+        },
+        {
+          "says": "One reader grates the lemon zest into the cooked breadcrumbs, and dresses the arugula with the oil and lemon juice. They top the beans with the arugula, and then the crumbs.",
+          "tried": [26],
+          "change": [
+            {"step": "toast-panko", "add": {"qty": "2 teaspoons", "item": "lemon zest", "note": "finely grated"}},
+            {"step": "toast-panko", "replace": ["Transfer the panko to a plate lined with paper towels, then wipe out the skillet.", "Transfer the panko to a plate lined with paper towels and grate the lemon zest into it, then wipe out the skillet."]},
+            {"step": "toss-salad", "item": "lemon zest", "remove": true},
+            {"step": "toss-salad", "item": "seasoned breadcrumbs", "remove": true},
+            {"step": "toss-salad", "replace": ["toss the arugula with the toasted breadcrumbs, lemon zest, lemon juice, cheese and oil.", "toss the arugula with the lemon juice, cheese and oil."]},
+            {"step": "serve", "add": {"from": "seasoned breadcrumbs"}},
+            {"step": "serve", "replace": ["Pile the salad at the center of the beans.", "Pile the salad at the center of the beans, then top it with the breadcrumbs."]}
+          ]
+        },
+        {
+          "says": "The salad, breadcrumbs and all, keeps for a day in the refrigerator, to one reader’s surprise.",
+          "tried": [27]
+        },
+        {
+          "says": "The leftovers were fantastic for one reader. Another thinks the dish gets better after a day in the refrigerator.",
+          "tried": [18, 30]
+        },
+        {
+          "says": "One reader simmers the beans for more than 5 minutes, to reduce the liquid.",
+          "tried": [30],
+          "change": [
+            {"step": "simmer-beans", "replace": ["until the flavors meld, about 5 minutes.", "until the flavors meld and the liquid has reduced, more than 5 minutes."]},
+            {"step": "simmer-beans", "minutes": {"active": 5, "atLeast": true}}
+          ]
+        },
+        {
+          "says": "One reader does not wipe out the skillet between toasting the panko and cooking the onion, because it seemed a silly waste.",
+          "tried": [14],
+          "change": [{"step": "toast-panko", "replace": ["a plate lined with paper towels, then wipe out the skillet.", "a plate lined with paper towels."]}]
+        },
+        {
+          "says": "One reader’s sun-dried tomatoes were not particularly messy to chop, with a big cutting board and a very sharp knife.",
+          "tried": [14]
+        },
+        {
+          "says": "In place of the sun-dried tomatoes, one reader used chopped tomatoes. Another often has none, and finds fresh grape tomatoes or a brick of crushed tomatoes fine too.",
+          "tried": [18, 28]
+        },
+        {
+          "says": "In place of the arugula, one reader used baby spinach, and one a mix of arugula and baby spinach. Their dad used kale.",
+          "tried": [17, 5],
+          "change": [
+            {"step": "toss-salad", "item": "arugula", "set": {"item": "baby spinach", "also": null, "note": "packed"}},
+            {"step": "toss-salad", "replace": ["toss the arugula", "toss the spinach"]}
+          ]
+        },
+        {"says": "One reader used great northern beans, and calls this their favorite recipe from the site.", "tried": [22]},
+        {
+          "says": "One reader adds half to a whole jar of capers, brine included, at the very end, to make it brighter and more acidic.",
+          "tried": [3],
+          "change": [
+            {"step": "simmer-beans", "add": {"qty": "1/2 to 1 jar", "item": "capers", "note": "with their brine"}},
+            {"step": "simmer-beans", "replace": ["Stir in the cheese, then season to taste with salt and pepper.", "Stir in the cheese, then season to taste with salt and pepper. At the very end, stir in the capers and their brine."]}
+          ]
+        },
+        {
+          "says": "One reader likes the flavor of a little bay leaf in the beans, and adds two or three.",
+          "tried": [27],
+          "change": [
+            {"step": "simmer-beans", "add": {"qty": "2 to 3", "item": "bay leaves", "unclear": true}},
+            {"step": "simmer-beans", "replace": ["Stir in the beans, cream, sun-dried tomatoes and water.", "Stir in the beans, cream, sun-dried tomatoes, water and bay leaves."]}
+          ]
+        },
+        {
+          "says": "One reader added some chopped garlic and oregano during the cooking, and topped the dish with tons of fresh parsley.",
+          "tried": [30]
+        },
+        {
+          "says": "One reader adds chopped pepperoni and calls it “Pizza Beans.” It is one of their favorites.",
+          "tried": [1],
+          "change": [
+            {"step": "simmer-beans", "add": {"item": "pepperoni", "note": "chopped, amount not given"}},
+            {"step": "simmer-beans", "replace": ["Stir in the beans, cream, sun-dried tomatoes and water.", "Stir in the beans, cream, sun-dried tomatoes, water and pepperoni."]}
+          ]
+        },
+        {
+          "says": "For more plant protein, crumbled tempeh works great, one reader says.",
+          "said": [20],
+          "change": [
+            {"step": "simmer-beans", "add": {"item": "tempeh", "note": "crumbled, amount not given"}},
+            {"step": "simmer-beans", "replace": ["Stir in the beans, cream, sun-dried tomatoes and water.", "Stir in the beans, cream, sun-dried tomatoes, water and tempeh."]}
+          ]
+        },
+        {"says": "One reader accidentally bought breadcrumbs seasoned with pecorino. The dish was delicious, and they would probably use them again.", "tried": [25]},
+        {"says": "For the best beans on toast ever, one reader says, eat it with a hearty rye.", "tried": [28]}
+      ]
+    }
+  ],
+  "readersSkipped": [2, 6, 7, 9, 13, 23]
+}

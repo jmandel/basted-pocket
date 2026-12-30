@@ -14,7 +14,7 @@
         {
           "id": "roast-salmon",
           "title": "Roast the salmon for 25 to 30 minutes",
-          "instruction": "Heat the oven to 325°F. Put the salmon on a baking sheet, drizzle it with the sesame oil and sprinkle it with salt. Roast until cooked, 25 to 30 minutes. Take the salmon out of the oven and let it rest for another 5 minutes.",
+          "instruction": "Heat the oven to 325°F. Put the salmon on a baking sheet, drizzle it with {1 tablespoon} of the sesame oil and sprinkle it with salt. Roast until cooked, 25 to 30 minutes. Take the salmon out of the oven and let it rest for another 5 minutes.",
           "minutes": {"wait": 30},
           "ingredients": [
             {"qty": "1 (1 1/2-pound) piece", "item": "salmon", "note": "skin-on or skinless"},
@@ -28,7 +28,7 @@
           "id": "cook-vegetables",
           "during": "roast-salmon",
           "title": "Cook the leeks and mushrooms",
-          "instruction": "While the salmon roasts, heat the sesame oil in a pot over medium heat. Add the leeks and mushrooms and season with salt. Cook, stirring occasionally, until they are lightly golden on the edges, 8 to 10 minutes. Don’t worry if the pan seems dry. The moisture that comes out of the mushrooms and leeks will help steam them and keep them from burning.",
+          "instruction": "While the salmon roasts, heat another {1 tablespoon} of the sesame oil in a pot over medium heat. Add the leeks and mushrooms and season with salt. Cook, stirring occasionally, until they are lightly golden on the edges, 8 to 10 minutes. Don’t worry if the pan seems dry. The moisture that comes out of the mushrooms and leeks will help steam them and keep them from burning.",
           "minutes": {"active": 8},
           "ingredients": [
             {"qty": "1 tablespoon", "item": "sesame oil"},
@@ -280,7 +280,7 @@
           "tried": [29],
           "change": [
             {"step": "roast-salmon", "add": {"item": "fresh ginger", "note": "peeled and cut into very thin matchsticks"}},
-            {"step": "roast-salmon", "replace": ["Put the salmon on a baking sheet, drizzle it with the sesame oil", "Fry the ginger matchsticks in the sesame oil, then set the ginger aside and let the oil cool. Put the salmon on a baking sheet, drizzle it with the cooled oil"]},
+            {"step": "roast-salmon", "replace": ["Put the salmon on a baking sheet, drizzle it with {1 tablespoon} of the sesame oil", "Fry the ginger matchsticks in {1 tablespoon} of the sesame oil, then set the ginger aside and let the oil cool. Put the salmon on a baking sheet, drizzle it with the cooled oil"]},
             {"step": "roast-salmon", "makes": ["roasted salmon", "fried ginger"]},
             {"step": "serve", "item": "fresh ginger", "remove": true},
             {"step": "serve", "add": {"from": "fried ginger"}},
