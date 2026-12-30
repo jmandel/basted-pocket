@@ -77,9 +77,9 @@
           "instruction": "Scoop balls of the dough onto a baking sheet. Use either a large cookie scoop, which holds {=3 tablespoons}, or a medium one, which holds {=1 1/2 tablespoons}. Put the balls in the fridge to chill for 1 hour.",
           "minutes": {"wait": 60},
           "ingredients": [{"from": "cookie dough"}],
-          "asides": [{"kind": "know", "text": "The author got {10} cookies with a 3-tablespoon scoop and {22} with a small ice cream scoop. The page gives only one baking time, without saying which size it is for."}],
+          "asides": [{"kind": "know", "text": "The author got {10} cookies with a 3-tablespoon scoop and {22} with a small ice cream scoop. The page’s baking time comes with the {=10} larger cookies, baked {=6} and then {=4}. It gives no time for smaller ones."}],
           "makes": "chilled dough balls",
-          "source": ["4.1", "5.1", "live.13"]
+          "source": ["4.1", "5.1", "7.1", "7.4", "live.13"]
         },
         {
           "id": "heat-oven",
@@ -114,7 +114,7 @@
         },
         {
           "title": "What the miso does",
-          "text": "The miso gives the cookies a rich, savory nuttiness, but they don’t really taste of miso. At first bite the flavor is so subtle that you have to think about it. The recipe was tested with miso, so don’t leave it out. For cookies without it, the author suggests her brown butter chocolate chip cookies instead.",
+          "text": "The miso gives the cookies a rich, savory nuttiness, but they don’t really taste of miso. At first bite the flavor is so subtle that you have to think about it. Can you skip it? The author says only that the recipe was tested with miso, and suggests her brown butter chocolate chip cookies if you want a different one.",
           "source": ["intro.3", "page.13", "page.36", "page.37", "page.38", "page.39"]
         },
         {
@@ -132,16 +132,16 @@
       "readers": [
         {
           "says": "Two readers say to weigh the flour or measure in grams. One, who has made these three times, calls it a must, and the other says the cup measurements don’t come out the same. A third thinks they added too much flour, and may weigh it next time.",
-          "tried": [4, 5, "live.26"]
+          "tried": [4, 5, ["live.25", "live.26"]]
         },
         {
           "says": "The same reader who thinks they added too much flour may just cut it to 1 1/2 cups next time instead of weighing it.",
-          "said": ["live.26"],
+          "said": [["live.25", "live.26"]],
           "change": [{"step": "mix-dry", "item": "all-purpose flour", "set": {"qty": "1 1/2 cups", "also": null}}]
         },
         {
-          "says": "One reader used the full 210 g of flour, and the mix seemed so dense, with so little butter, that they doubted the cookies would spread. The cookies came out exactly as described, with crispy edges and chewy centers.",
-          "tried": ["live.22"]
+          "says": "One reader used the full 210 g of flour, and the mix seemed so dense, with so little butter, that they doubted the cookies would spread. The cookies came out exactly as described, with crispy edges and chewy centers. This reader also used a mix of semisweet chocolate chips and chopped unsweetened chocolate.",
+          "tried": [["live.22", "live.23"]]
         },
         {
           "says": "One reader’s cookies puffed up in the oven but did not flatten as they cooled, so they were more like cake. They were not sure what had gone wrong. Another’s did not really spread much either, but they still thought the cookies delicious.",
@@ -152,14 +152,13 @@
           "tried": [3],
           "change": [{"step": "bake-cookies", "replace": ["Bake until the edges are lightly golden brown, about 12 to 14 minutes.", "Bake until the cookies are golden but still slightly undone in the center, about 12 to 14 minutes."]}]
         },
-        {"says": "One reader took one batch out earlier, for softer cookies, and left one in a little later, for crispier ones.", "tried": [2]},
-        {"says": "One reader found that letting the ingredients come to room temperature really helps. Their cookies were some of the softest and chewiest they have made, though they wonder whether that is just their climate.", "tried": [4]},
+        {"says": "The same reader who has made these three times found that letting the ingredients come to room temperature really helps. Their cookies were some of the softest and chewiest they have made, though they wonder whether that is just their climate.", "tried": [4]},
         {
-          "says": "One reader found the miso not very noticeable once baked, though it was more pronounced in the raw dough, and might add more next time. Another was not sure they really detected it, but says it works.",
-          "tried": [3, "live.22"]
+          "says": "The same reader who takes the cookies out slightly undone found the miso not very noticeable once baked, though it was more pronounced in the raw dough, and might add more next time. Another, who used the full 210 g of flour, was not sure they really detected it, but says it works. Two more did notice it. One liked the touch of miso, and the other, who used coconut oil, coconut sugar and einkorn flour, found just a hint, which added a mysterious depth of flavor.",
+          "tried": [3, ["live.22", "live.23"], ["live.25", "live.26"], 6]
         },
         {
-          "says": "One reader had only red miso, so they used 1 tablespoon less of it and 1 tablespoon more butter, and the cookies were really good. They also reduced the sugars a little and judged the flour by eye.",
+          "says": "One reader had only red miso, so they used 1 tablespoon less of it and 1 tablespoon more butter, and the cookies were really good. They also reduced the sugars a little, judged the flour by eye, and used chocolate chips.",
           "tried": [2],
           "change": [
             {"step": "cream-butter", "item": "white miso", "remove": true},
@@ -170,6 +169,7 @@
             {"step": "cream-butter", "item": "dark brown sugar", "set": {"note": "a little less"}}
           ]
         },
+        {"says": "The same reader who used less red miso and more butter took one batch out earlier, for softer cookies, and left one in a little later, for crispier ones.", "tried": [2]},
         {
           "says": "One reader used heaped tablespoons of red miso, and the dough was much too dry and crumbly. They added a second egg and baked the cookies for 13 minutes, with an excellent result.",
           "tried": [7],
@@ -195,8 +195,8 @@
           ]
         },
         {
-          "says": "One reader used 3 ounces of semisweet chocolate chips and 1 ounce of chopped unsweetened chocolate, and thought it turned out great.",
-          "tried": ["live.23"],
+          "says": "The same reader who used the full 210 g of flour used 3 ounces of semisweet chocolate chips and 1 ounce of chopped unsweetened chocolate, and thought it turned out great.",
+          "tried": [["live.22", "live.23"]],
           "change": [
             {"step": "finish-dough", "item": "dark chocolate", "remove": true},
             {"step": "finish-dough", "add": {"qty": "3 ounces", "item": "semisweet chocolate chips"}},
@@ -206,7 +206,7 @@
         },
         {
           "says": "The same reader who mixed semisweet chips with unsweetened chocolate might use 2 ounces of each next time, because they like the contrast with the sweet dough.",
-          "said": ["live.23"],
+          "said": [["live.22", "live.23"]],
           "change": [
             {"step": "finish-dough", "item": "dark chocolate", "remove": true},
             {"step": "finish-dough", "add": {"qty": "2 ounces", "item": "semisweet chocolate chips"}},
@@ -216,15 +216,15 @@
         },
         {
           "says": "The same reader who mixed semisweet chips with unsweetened chocolate thinks they would also increase the vanilla, to 1 teaspoon.",
-          "said": ["live.23"],
+          "said": [["live.22", "live.23"]],
           "change": [{"step": "cream-butter", "item": "vanilla extract", "set": {"qty": "1 teaspoon"}}]
         },
         {
-          "says": "One reader used coconut oil at room temperature in place of the butter, along with coconut sugar and 210 g of einkorn flour, and could not believe how delicious the cookies were. They found just a hint of miso. They don’t say whether the coconut sugar replaced one of the sugars or both.",
+          "says": "One reader used coconut oil at room temperature in place of the butter, along with coconut sugar and 210 g of einkorn flour, and could not believe how delicious the cookies were. They don’t say whether the coconut sugar replaced one of the sugars or both.",
           "tried": [6]
         },
-        {"says": "One reader liked these for being not too sweet.", "tried": [8]},
-        {"says": "The same reader who doubted that the cookies would spread found them especially good with a pinch of flaked salt.", "tried": ["live.22"]},
+        {"says": "The same reader whose cookies did not really spread much says they are perfect if you are looking for something that’s not too sweet.", "tried": [8]},
+        {"says": "The same reader who used the full 210 g of flour found them especially good with a pinch of flaked salt.", "tried": [["live.22", "live.23"]]},
         {"says": "One reader says they taste fabulous with a splash of bourbon, but not whether it went into the dough or alongside.", "tried": [9]},
         {"says": "The same reader who used less red miso and more butter baked a few in a cast-iron skillet with bacon grease in it, which gave them “a very interesting flavor”.", "tried": [2]}
       ]

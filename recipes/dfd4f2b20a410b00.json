@@ -1,0 +1,288 @@
+{
+  "id": "dfd4f2b20a410b00",
+  "sourceHash": "be3a1704ed63",
+  "corrections": ["The page gives the oven temperature as 200°C without a fan and as 375°F, which are not the same. Both are kept."],
+  "recipes": [
+    {
+      "name": "Devil’s Food Cake With Hazelnut Praline",
+      "yield": "Serves 8",
+      "totalMinutes": 90,
+      "equipment": [
+        {"item": "8-inch (20 cm) cake pan", "qty": "2", "grows": true, "note": "with a removable base, or regular"},
+        {"item": "medium baking sheet", "qty": "1", "note": "lined with parchment"},
+        {"item": "large saucepan", "qty": "1"},
+        {"item": "food processor"},
+        {"item": "stand mixer"},
+        {"item": "cake stand or serving platter", "qty": "1"}
+      ],
+      "steps": [
+        {
+          "id": "prepare-pans",
+          "part": "Cake",
+          "title": "Heat the oven and line the pans",
+          "instruction": "Heat the oven to 375°F (200°C). Line the bottoms of {2} 8-inch (20 cm) cake pans that have a removable base with parchment paper, and grease the sides.",
+          "ingredients": [{"item": "sunflower oil", "note": "more, for greasing the pans"}],
+          "asides": [
+            {"kind": "or", "text": "With regular 8-inch (20 cm) cake pans, grease the bottoms and sides, line them with parchment, and grease the parchment too."},
+            {"kind": "know", "text": "The page gives 375°F and 200°C, which are not the same."}
+          ],
+          "makes": "lined pans",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "mix-dry",
+          "part": "Cake",
+          "title": "Whisk the dry ingredients",
+          "instruction": "In a large bowl, whisk everything together.",
+          "ingredients": [
+            {"qty": "3/4 cup", "also": "75 g", "item": "Dutch-processed cocoa powder", "note": "unsweetened"},
+            {"qty": "1 1/2 cups", "also": "192 g", "item": "all-purpose flour"},
+            {"qty": "1 teaspoon", "item": "baking powder"},
+            {"qty": "1 teaspoon", "item": "baking soda"},
+            {"qty": "1 teaspoon", "item": "salt"},
+            {"or": [
+              {"qty": "1 cup", "also": "200 g", "item": "superfine sugar"},
+              {"qty": "1 cup", "also": "200 g", "item": "granulated sugar"}
+            ]},
+            {"qty": "1/2 cup", "also": "100 g", "item": "dark brown sugar", "note": "lightly packed"}
+          ],
+          "makes": "dry mixture",
+          "source": ["2.1"]
+        },
+        {
+          "id": "mix-batter",
+          "part": "Cake",
+          "title": "Make the batter",
+          "instruction": "Put the oil, eggs and kefir or buttermilk in a separate bowl and whisk just to combine. Add them to the dry mixture and gently fold through with a spatula. Add the hot coffee and mix gently to combine. The batter will look very runny at first, but will soon come together and turn glossy and pourable.",
+          "ingredients": [
+            {"qty": "5 1/3 ounces", "also": "150 g", "item": "sunflower oil", "note": "by weight, not by volume"},
+            {"qty": "2 large", "item": "eggs"},
+            {"or": [
+              {"qty": "1/2 cup plus 1 tablespoon", "also": "150 g", "item": "plain kefir"},
+              {"qty": "1/2 cup plus 1 tablespoon", "also": "150 g", "item": "buttermilk"}
+            ]},
+            {"from": "dry mixture"},
+            {"qty": "3/4 cup plus 3 tablespoons", "also": "220 g", "item": "brewed coffee", "note": "very hot"}
+          ],
+          "makes": "batter",
+          "source": ["2.2", "2.3", "2.4", "2.5"]
+        },
+        {
+          "id": "bake-cakes",
+          "part": "Cake",
+          "title": "Bake the cakes for 30 minutes",
+          "instruction": "Divide the batter evenly between the {2} pans, about {=21 ounces} ({=600 g}) in each. Bake for 30 minutes, or until a skewer inserted into the middle comes out clean. Leave the oven on for the hazelnuts.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "batter"}, {"from": "lined pans"}],
+          "makes": "baked cakes",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "cool-cakes",
+          "part": "Cake",
+          "title": "Cool for 30 minutes, then brush with coffee",
+          "instruction": "Set the cakes aside to cool for about 30 minutes. Slide a butter knife along the sides to help release them. Brush the tops lightly with the coffee, and discard any that is left over.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"from": "baked cakes"},
+            {"qty": "1 tablespoon", "also": "14 g", "item": "brewed coffee", "note": "at room temperature, for brushing"}
+          ],
+          "makes": "brushed cakes",
+          "source": ["3.3", "3.4"]
+        },
+        {
+          "id": "turn-out-cakes",
+          "part": "Cake",
+          "title": "Turn out the cakes and cool completely",
+          "instruction": "Invert one cake onto a board and remove the parchment. Invert it again onto a cake stand, or the platter you will serve it on, so that the domed side is up. Invert the other cake onto a board, but don’t remove the paper. Invert it again onto a plate, so that it is paper side down, which helps prevent it from sticking. Set both cakes aside to cool completely.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "brushed cakes"}],
+          "makes": ["cake on the stand", "cake on its paper"],
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5"]
+        },
+        {
+          "id": "toast-hazelnuts",
+          "part": "Hazelnut praline",
+          "during": "turn-out-cakes",
+          "title": "Toast the hazelnuts",
+          "instruction": "With the oven still at 375°F (200°C), spread the hazelnuts on a medium baking sheet lined with parchment. Bake until deeply golden, 12 to 15 minutes, shaking the pan halfway through. Set the hazelnuts aside, and keep the baking sheet and its parchment for the praline.",
+          "minutes": {"wait": 12},
+          "ingredients": [{"qty": "1 1/2 cups", "also": "200 g", "item": "hazelnuts", "note": "blanched"}],
+          "makes": ["toasted hazelnuts", "parchment-lined baking sheet"],
+          "source": ["5.1", "5.2", "5.3"]
+        },
+        {
+          "id": "make-caramel",
+          "part": "Hazelnut praline",
+          "title": "Make the praline and cool completely",
+          "instruction": "Place a large saucepan over medium-high heat. Once it is quite hot, sprinkle in a third of the sugar to cover the base. It should start to melt at the sides immediately, but not brown too quickly. Swirl the sugar in the pan a little, then add another third. Let that melt a little before adding the rest. Turn the heat down to medium and cook until the sugar is an amber caramel, stirring with a spatula just a couple of times and not much more. Add the hazelnuts and salt and stir to coat, then quickly transfer the mixture to the parchment-lined baking sheet. Leave it to cool completely.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"or": [
+              {"qty": "3/4 cup plus 2 tablespoons", "also": "180 g", "item": "superfine sugar"},
+              {"qty": "3/4 cup plus 2 tablespoons", "also": "180 g", "item": "granulated sugar"}
+            ]},
+            {"from": "toasted hazelnuts"},
+            {"qty": "1/4 teaspoon", "item": "salt"},
+            {"from": "parchment-lined baking sheet"}
+          ],
+          "makes": "cooled praline",
+          "source": ["6.1", "6.2", "6.3", "6.4", "6.5"]
+        },
+        {
+          "id": "grind-praline",
+          "part": "Hazelnut praline",
+          "title": "Grind the praline",
+          "instruction": "Roughly break apart the cooled praline and put it in a food processor. Pulse a few times until you have very coarse crumbs. Measure out about {1/2 cup} ({75 g}) of this praline crumble into a bowl. Blitz the rest until it has the consistency of a smooth nut butter, about 5 minutes, stopping to scrape the inside of the bowl as necessary. Transfer this smooth praline to a separate bowl.",
+          "ingredients": [{"from": "cooled praline"}],
+          "makes": ["praline crumble", "smooth praline"],
+          "source": ["7.1", "7.2", "7.3", "7.4"]
+        },
+        {
+          "id": "whip-cream",
+          "part": "Mascarpone cream",
+          "title": "Whip the mascarpone cream",
+          "instruction": "Put everything in a stand mixer and beat on medium-high speed until you have medium peaks, 1 1/2 to 2 minutes. You want the cream nice and cold, so refrigerate it if you are not assembling the cake right away.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "1 1/4 cups", "also": "300 g", "item": "heavy cream", "note": "cold"},
+            {"qty": "1/3 cup plus 1 tablespoon", "also": "95 g", "item": "mascarpone"},
+            {"qty": "2 tablespoons", "item": "malted milk powder", "note": "such as Horlick’s"},
+            {"qty": "1/4 cup plus 2 teaspoons", "also": "30 g", "item": "confectioners’ sugar"},
+            {"qty": "1 pinch", "item": "salt", "note": "tiny"}
+          ],
+          "makes": "mascarpone cream",
+          "source": ["8.1", "8.2"]
+        },
+        {
+          "id": "fill-cake",
+          "part": "To assemble",
+          "title": "Fill the cake",
+          "instruction": "Top the cake on the stand with half of the mascarpone cream. Spoon about {2 tablespoons} of the smooth praline over it and gently swirl it through the cream with a spatula. Top with another {2 tablespoons} of the smooth praline, this time without swirling. Sprinkle with half of the praline crumble. Carefully invert the other cake on top and remove its paper.",
+          "ingredients": [
+            {"from": "cake on the stand"},
+            {"from": "mascarpone cream", "qty": "half"},
+            {"from": "smooth praline", "qty": "4 tablespoons"},
+            {"from": "praline crumble", "qty": "half"},
+            {"from": "cake on its paper"}
+          ],
+          "makes": "filled cake",
+          "source": ["9.1", "9.2", "9.3", "9.4", "9.5"]
+        },
+        {
+          "id": "top-cake",
+          "part": "To assemble",
+          "title": "Top the cake and serve",
+          "instruction": "Spread the remaining mascarpone cream over the top. Spoon on about {2 tablespoons} of the smooth praline and gently swirl it through the cream. Top with another {2 tablespoons} of the smooth praline, without swirling, and sprinkle with the remaining praline crumble. Serve right away, or refrigerate overnight to firm up the cream before serving.",
+          "ingredients": [
+            {"from": "filled cake"},
+            {"from": "mascarpone cream", "qty": "half"},
+            {"from": "smooth praline", "qty": "4 tablespoons"},
+            {"from": "praline crumble", "qty": "half"}
+          ],
+          "source": ["9.2", "9.3", "9.4", "9.6", "9.7"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "The cake will keep in the refrigerator for up to 3 days.", "source": ["9.8"]},
+        {
+          "title": "Extra praline",
+          "text": "You will make more smooth praline than you need. Keep the extra in a jar in the fridge to spread on toast, or mix it with cocoa powder for something like Nutella.",
+          "source": ["intro.3", "intro.4"]
+        },
+        {
+          "title": "When to make it",
+          "text": "Chocolate cake doesn’t need a season, or even a reason. The malted cream and the hazelnut praline are what make this one “pure joy” in dessert form.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {"says": "One reader found that this took significantly longer than the time given. They did it methodically, and it was probably the best cake they have ever made. Another calls it a bit of a chore, but worth it in the end.", "tried": [1, 2]},
+        {"says": "Two readers made the cake by the weights and not the cup measurements. One has made it four times that way.", "tried": [5, 8]},
+        {
+          "says": "One reader makes the cake and the praline the day before, wraps the cake and keeps it in the refrigerator overnight. The cream is quick to make on the day and the cake easy to put together. They chill it for a few hours before serving.",
+          "tried": [4]
+        },
+        {"says": "One reader finds the cake even better after a day in the fridge, once assembled.", "tried": [10]},
+        {
+          "says": "Take your time with each step, one reader says, and take extra care when pulsing the praline. It can go to dust very quickly, and you want some good-sized crunchy bits for the top. They sometimes make an extra quarter batch just to get the texture right.",
+          "tried": [5],
+          "change": [{"step": "grind-praline", "replace": ["until you have very coarse crumbs.", "until you have very coarse crumbs, with some good-sized crunchy bits. Take extra care, because it can go to dust very quickly."]}]
+        },
+        {
+          "says": "One reader found the caramel instructions a bit unclear and burned it twice. If you are not used to making caramel, they suggest watching a video about caramel praline first.",
+          "tried": [6]
+        },
+        {"says": "One reader says the praline cools immediately, so you need to work very quickly.", "tried": [2]},
+        {"says": "One reader recommends the microwave caramel in Barbara Kafka’s microwave book as almost foolproof and free of stress.", "said": [28]},
+        {
+          "says": "One reader thinks the hazelnuts probably need less than 10 minutes of toasting.",
+          "tried": [2],
+          "change": [
+            {"step": "toast-hazelnuts", "replace": ["12 to 15 minutes", "probably less than 10 minutes"]},
+            {"step": "toast-hazelnuts", "minutes": {"wait": "until ready"}}
+          ]
+        },
+        {
+          "says": "One reader saw no point in making the smooth praline and not using it all. They spread it on as a first layer, then topped it with the cream.",
+          "tried": [2]
+        },
+        {
+          "says": "One reader says to double the cream, so that you can coat the whole cake.",
+          "said": [6]
+        },
+        {
+          "says": "One reader used ordinary full-fat milk powder in place of the malted kind, and added some vanilla to the cream. It was great, and they wonder if the milk powder is needed at all.",
+          "tried": [2],
+          "change": [
+            {"step": "whip-cream", "item": "malted milk powder", "set": {"item": "whole milk powder", "note": null}},
+            {"step": "whip-cream", "add": {"item": "vanilla extract", "note": "some, amount not given"}}
+          ]
+        },
+        {
+          "says": "One reader who has never had malted milk powder would leave it out or use vanilla instead, because vanilla brightens mascarpone. They say crushed amaretti cookies take mascarpone over the top.",
+          "said": [19]
+        },
+        {
+          "says": "On a second go, one reader made several changes at once, and the cake was as spectacular as the first time. They used almonds instead of hazelnuts, a full 8-ounce tub of mascarpone, and some rum instead of the malted milk powder. They also kept more brittle bits and made less nut butter.",
+          "tried": [9],
+          "change": [
+            {"step": "toast-hazelnuts", "item": "hazelnuts", "set": {"item": "almonds"}},
+            {"step": "toast-hazelnuts", "replace": ["Toast the hazelnuts", "Toast the almonds"]},
+            {"step": "toast-hazelnuts", "replace": ["spread the hazelnuts on", "spread the almonds on"]},
+            {"step": "toast-hazelnuts", "replace": ["Set the hazelnuts aside", "Set the almonds aside"]},
+            {"step": "toast-hazelnuts", "makes": ["toasted almonds", "parchment-lined baking sheet"]},
+            {"step": "make-caramel", "item": "toasted hazelnuts", "set": {"from": "toasted almonds"}},
+            {"step": "make-caramel", "replace": ["Add the hazelnuts and salt", "Add the almonds and salt"]},
+            {"step": "bake-cakes", "replace": ["for the hazelnuts", "for the almonds"]},
+            {"step": "grind-praline", "replace": ["Measure out about {1/2 cup} ({75 g}) of this praline crumble into a bowl.", "Measure out more than {1/2 cup} ({75 g}) of this praline crumble into a bowl."]},
+            {"step": "whip-cream", "item": "mascarpone", "set": {"qty": "1 (8-ounce) tub", "also": null}},
+            {"step": "whip-cream", "item": "malted milk powder", "set": {"item": "rum", "qty": null, "note": "some, amount not given"}}
+          ]
+        },
+        {"says": "One reader used dry-toasted, unsalted sliced almonds from Trader Joe’s the first time.", "tried": [13]},
+        {"says": "One reader baked a single layer in a larger tart pan, and it turned out wonderfully. They wished for far more praline, to put on everything.", "tried": [12]},
+        {"says": "One reader has made this three years in a row as a Yule log, using the chocolate roll cake recipe from sugarsaltmagic.com.", "tried": [11]},
+        {"says": "One reader served it with a scoop of vanilla ice cream, which goes perfectly with the mascarpone filling. They found the cake moist, and the coffee a subtle twist.", "tried": [8]},
+        {"says": "Sunflower oil has virtually no taste, one reader says, so you can use another unflavored oil.", "said": [26]},
+        {
+          "says": "If you don’t keep kefir or buttermilk, one reader suggests powdered buttermilk, which lasts a very long time on the shelf, and supposes Greek yogurt might do. They had misread the amount as 1 tablespoon, and two others point out that it is 1/2 cup plus 1 tablespoon.",
+          "said": [15, 17, 27]
+        },
+        {
+          "says": "Leftover buttermilk keeps quite a long time in the refrigerator, one reader says, and goes into cakes, waffles and pancakes. Another freezes it in ice cube trays, after measuring how much water a cube holds, and stores the cubes in zip-top bags.",
+          "tried": [18],
+          "said": [17]
+        },
+        {"says": "One reader finds malted milk powder near the Ovaltine and hot cocoa at the grocery store, about $4 for a bottle of Carnation. Another says to buy it on Amazon.", "said": [16, 23]},
+        {
+          "says": "For what is left of the malted milk powder, readers suggest pancakes, chocolate chip cookies, milk, milkshakes, soft pretzels, English muffins, and sprinkling it on ice cream.",
+          "said": [16, 21, 24, 25]
+        },
+        {"says": "To readers who don’t know malted milk powder, one describes its distinctive flavor as the malt in a malted milkshake. Another says it gives richness to whatever it is in, and a third points to malted milk balls.", "said": [22, 21, 29]},
+        {"says": "One reader says mascarpone is a wonderful stabilizer for whipped cream.", "said": [28]}
+      ]
+    }
+  ],
+  "readersSkipped": [3, 7, 14, 20]
+}

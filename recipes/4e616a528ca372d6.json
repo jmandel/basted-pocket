@@ -1,0 +1,414 @@
+{
+  "id": "4e616a528ca372d6",
+  "sourceHash": "3c63917780b8",
+  "corrections": [
+    "The ingredient list asks for more neutral oil for drizzling, but no step says when to drizzle it."
+  ],
+  "misfits": [
+    {
+      "source": "2 pounds squash … (about 5 loose cups) … 1 pound turnips … (about 3 1/2 loose cups)",
+      "problem": "The site cannot read \"loose cups\" in \"also\", and check says \"about 5 cups\" is not in the source.",
+      "did": "Wrote the cups in words in the note, where they do not scale."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Sheet-Pan Gochujang Chicken and Roasted Vegetables",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "rimmed baking sheet", "qty": "1", "grows": true},
+        {"item": "mandoline", "note": "or a sharp knife, for the radishes"}
+      ],
+      "steps": [
+        {
+          "id": "mix-glaze",
+          "part": "Chicken and vegetables",
+          "title": "Heat the oven and mix the glaze",
+          "instruction": "Heat the oven to 425°F. In a medium bowl or a resealable bag, combine the gochujang, soy sauce, ginger and oil.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "gochujang"},
+            {"qty": "2 tablespoons", "item": "soy sauce"},
+            {"qty": "1 (1-inch) piece", "also": "about 1 tablespoon", "item": "fresh ginger", "note": "peeled and grated"},
+            {"qty": "3 tablespoons", "item": "neutral oil", "note": "such as grapeseed or canola"}
+          ],
+          "makes": "gochujang glaze",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "glaze-vegetables",
+          "part": "Chicken and vegetables",
+          "title": "Glaze the vegetables",
+          "instruction": "Add the squash, turnips and scallion whites to the glaze and toss to coat, or seal the bag and shake it. Season lightly with salt. Transfer the vegetables to a rimmed baking sheet, and keep whatever is left of the glaze in the bowl or bag. Keep the scallion greens for the pickle.",
+          "ingredients": [
+            {"from": "gochujang glaze"},
+            {"qty": "2 pounds", "item": "winter squash", "note": "such as butternut, acorn or delicata, unpeeled, seeded and cut into 2-inch pieces (about five loose cups)"},
+            {"qty": "1 pound", "item": "turnips", "note": "trimmed and cut into 2-inch pieces (about three and a half loose cups)"},
+            {"qty": "10", "item": "scallions", "note": "ends trimmed, green and white parts separated but not chopped"},
+            {"item": "kosher salt", "note": "to season lightly"}
+          ],
+          "makes": ["glazed vegetables", "leftover glaze", "scallion greens"],
+          "source": ["1.3", "1.4", "2.1"]
+        },
+        {
+          "id": "glaze-chicken",
+          "part": "Chicken and vegetables",
+          "title": "Glaze the chicken",
+          "instruction": "Season the chicken with salt and toss it in the glaze left in the bowl or bag to coat. Arrange the pieces skin-side up between the vegetables on the baking sheet.",
+          "ingredients": [
+            {"or": [
+              {"qty": "2 1/2 to 3 pounds", "item": "chicken thighs", "note": "bone-in, skin-on, patted dry"},
+              {"qty": "2 1/2 to 3 pounds", "item": "chicken drumsticks", "note": "bone-in, skin-on, patted dry"},
+              {"qty": "2 1/2 to 3 pounds", "item": "chicken breasts", "note": "bone-in, skin-on, patted dry"}
+            ]},
+            {"item": "kosher salt", "note": "to season"},
+            {"from": "leftover glaze"},
+            {"from": "glazed vegetables"},
+            {"item": "neutral oil", "note": "more, for drizzling"}
+          ],
+          "asides": [{"kind": "know", "text": "The page lists more oil for drizzling, but never says when to use it."}],
+          "makes": "sheet of chicken and vegetables",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "roast",
+          "part": "Chicken and vegetables",
+          "title": "Roast for 40 minutes",
+          "instruction": "Roast until the vegetables are tender, the chicken is cooked through and the skin is crispy and browned in spots, about 40 minutes.",
+          "minutes": {"wait": 40},
+          "ingredients": [{"from": "sheet of chicken and vegetables"}],
+          "makes": "roast chicken and vegetables",
+          "source": ["3.1"]
+        },
+        {
+          "id": "pickle-radishes",
+          "during": "roast",
+          "part": "Quick pickle",
+          "title": "Pickle the scallions and radishes",
+          "instruction": "Thinly slice the scallion greens. With a sharp knife or a mandoline, cut the radishes into thin rounds. Toss both in a small bowl with the rice vinegar, and the sesame oil if using. Season to taste with salt and set aside to pickle lightly.",
+          "ingredients": [
+            {"from": "scallion greens"},
+            {"qty": "1 bunch", "also": "about 10 ounces", "item": "radishes", "note": "trimmed"},
+            {"qty": "2 tablespoons", "item": "rice vinegar"},
+            {"qty": "1 tablespoon", "item": "sesame oil", "optional": true},
+            {"item": "kosher salt", "note": "to taste"}
+          ],
+          "makes": "scallion-radish pickle",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Top and serve",
+          "instruction": "Top the roast chicken and vegetables with the scallion-radish pickle and transfer to serving plates. Serve with steamed rice, if you like.",
+          "ingredients": [
+            {"from": "roast chicken and vegetables"},
+            {"from": "scallion-radish pickle"},
+            {"item": "rice", "note": "steamed, for serving", "optional": true}
+          ],
+          "source": ["5.1", "5.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Other vegetables",
+          "text": "The squash and turnips make a wintry mix. Equal amounts of root vegetables such as carrots, potatoes and beets, or of lighter vegetables such as cauliflower, brussels sprouts or broccoli, will work well too.",
+          "source": ["intro.3"]
+        },
+        {
+          "title": "Gochujang",
+          "text": "Gochujang is a Korean fermented chile paste. It gives the chicken and vegetables a salty, spicy layer of flavor, rich in umami. The fresh ginger, scallions and quick-pickled radishes lift the flavor further.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Make more of the glaze, many readers say. Several doubled it or made extra, and one of them says they were glad they did. One who would make extra found the dish a little dry on a bed of rice, though still very flavorful.",
+          "tried": [10, 11, 14, 21, 26],
+          "said": [9, 12, 13, 15, 18, 23],
+          "change": [
+            {"step": "mix-glaze", "item": "gochujang", "set": {"qty": "6 tablespoons"}},
+            {"step": "mix-glaze", "item": "soy sauce", "set": {"qty": "4 tablespoons"}},
+            {"step": "mix-glaze", "item": "fresh ginger", "set": {"qty": "2 (1-inch) pieces", "also": "about 2 tablespoons"}},
+            {"step": "mix-glaze", "item": "neutral oil", "set": {"qty": "6 tablespoons"}}
+          ]
+        },
+        {
+          "says": "Several readers marinated the chicken in the glaze before cooking it: one for half an hour, two for about 1 hour, and one for about 1 1/2 hours. One of them then patted the skin dry, and it crisped nicely. Another marinated the vegetables too, separately. Others suggest marinating too, one of them for at least an hour in a zip-top bag.",
+          "tried": [10, 12, 14, 21],
+          "said": [1, 13, 18, 23],
+          "change": [
+            {
+              "step": "mix-glaze",
+              "addStep": {
+                "id": "marinate-chicken",
+                "part": "Chicken and vegetables",
+                "title": "Marinate the chicken for 1 hour",
+                "instruction": "Toss the chicken in the glaze and let it marinate for about 1 hour. Lift it out, leaving the rest of the glaze for the vegetables, and pat the skin dry.",
+                "minutes": {"wait": 60},
+                "ingredients": [
+                  {"from": "gochujang glaze"},
+                  {"or": [
+                    {"qty": "2 1/2 to 3 pounds", "item": "chicken thighs", "note": "bone-in, skin-on"},
+                    {"qty": "2 1/2 to 3 pounds", "item": "chicken drumsticks", "note": "bone-in, skin-on"},
+                    {"qty": "2 1/2 to 3 pounds", "item": "chicken breasts", "note": "bone-in, skin-on"}
+                  ]}
+                ],
+                "makes": "marinated chicken"
+              }
+            },
+            {"step": "glaze-vegetables", "replace": ["Transfer the vegetables to a rimmed baking sheet, and keep whatever is left of the glaze in the bowl or bag.", "Transfer the vegetables to a rimmed baking sheet."]},
+            {"step": "glaze-vegetables", "makes": ["glazed vegetables", "scallion greens"]},
+            {"step": "glaze-chicken", "item": "chicken thighs", "remove": true},
+            {"step": "glaze-chicken", "item": "leftover glaze", "remove": true},
+            {"step": "glaze-chicken", "add": {"from": "marinated chicken"}},
+            {"step": "glaze-chicken", "replace": ["Glaze the chicken", "Arrange the chicken on the sheet"]},
+            {"step": "glaze-chicken", "replace": ["Season the chicken with salt and toss it in the glaze left in the bowl or bag to coat.", "Season the marinated chicken with salt."]}
+          ]
+        },
+        {
+          "says": "One reader made it with broccoli, which grabbed all of the glaze, was too spicy, and left none for the chicken. They strongly suggest putting the chicken in the glaze rather than the vegetables.",
+          "tried": [30]
+        },
+        {
+          "says": "One reader cooked the vegetables separately, without the glaze, and spooned the sauce over everything at the end. Another suggests roasting the chicken on a separate sheet pan from the vegetables.",
+          "tried": [10],
+          "said": [18]
+        },
+        {
+          "says": "Several readers used boneless chicken thighs, some of them skinless too. Two think they work better, one because they stay intact while the little bits meld into the vegetables. They cooked faster: 20 minutes for one reader, 20 to 30 for another.",
+          "tried": [2, 9, 14, 19, 26],
+          "change": [
+            {"step": "glaze-chicken", "item": "chicken thighs", "remove": true},
+            {"step": "glaze-chicken", "add": {"qty": "2 1/2 to 3 pounds", "item": "chicken thighs", "note": "boneless, skinless, patted dry"}},
+            {"step": "glaze-chicken", "replace": ["Arrange the pieces skin-side up between", "Arrange the pieces between"]},
+            {"step": "roast", "replace": ["Roast for 40 minutes", "Roast for 20 to 30 minutes"]},
+            {"step": "roast", "replace": ["the vegetables are tender, the chicken is cooked through and the skin is crispy and browned in spots, about 40 minutes", "the vegetables are tender and the chicken is cooked through, 20 to 30 minutes"]},
+            {"step": "roast", "minutes": {"wait": 20}}
+          ]
+        },
+        {
+          "says": "You can use boneless chicken breasts and trade out the vegetables to your liking, one reader says, or add chili sauce.",
+          "said": [13]
+        },
+        {
+          "says": "One reader mixed dollops of mayonnaise into the glaze, so that it clings to the chicken better. They used boneless thighs.",
+          "tried": [2],
+          "change": [
+            {"step": "mix-glaze", "add": {"item": "mayonnaise", "note": "a few dollops"}},
+            {"step": "mix-glaze", "replace": ["soy sauce, ginger and oil", "soy sauce, ginger, oil and mayonnaise"]}
+          ]
+        },
+        {
+          "says": "A single baking sheet is too crowded, say several readers. Two used two, and one of those found both completely full. One suggests two for more even browning, and one says a single crowded pan cannot brown the way the picture shows. Another used one crowded sheet, which let the vegetables cook while browning only on top.",
+          "tried": [15, 21, 22],
+          "said": [23, 27],
+          "change": [
+            {"step": "glaze-vegetables", "replace": ["to a rimmed baking sheet", "to two rimmed baking sheets"]},
+            {"step": "glaze-chicken", "replace": ["on the baking sheet", "on the baking sheets"]}
+          ]
+        },
+        {
+          "says": "Line the baking sheet with foil, two readers say. One found the baked-on sauce a bear to remove, and the other says foil makes cleaning up vastly easier.",
+          "said": [21, 23],
+          "change": [{"step": "glaze-vegetables", "replace": ["to a rimmed baking sheet", "to a rimmed baking sheet lined with foil"]}]
+        },
+        {
+          "says": "Readers disagree about the squash skin. Several left it on, one with acorn squash and one with delicata, and the one with acorn had been skeptical but found it fabulous. One who cut themselves peeling an acorn squash, and needed 2 stitches, recommends leaving the skin on. Another says delicata does not need peeling. Against that, two readers say to peel the squash, and a third says to peel butternut.",
+          "tried": [14, 17, 19, 29],
+          "said": [28, 23],
+          "against": [16, 24]
+        },
+        {
+          "says": "To peel squash easily, prick it with a fork and microwave it for a minute or so, one reader says. Moisture builds up under the peel, and it comes right off. It is easier with butternut than with acorn and all its ridges.",
+          "said": [20],
+          "change": [
+            {"step": "glaze-vegetables", "item": "winter squash", "set": {"note": "such as butternut, acorn or delicata, pricked with a fork, microwaved for a minute or so, peeled, seeded and cut into 2-inch pieces (about five loose cups)"}}
+          ]
+        },
+        {
+          "says": "One reader microwaved a delicata squash before cutting it up.",
+          "tried": [14]
+        },
+        {
+          "says": "One reader cut the squash into 1/2-inch cubes, which cooked a bit too fast. They think 1-inch cubes would be perfect.",
+          "tried": [22],
+          "change": [
+            {"step": "glaze-vegetables", "item": "winter squash", "set": {"note": "such as butternut, acorn or delicata, unpeeled, seeded and cut into 1-inch cubes"}}
+          ]
+        },
+        {
+          "says": "The chicken and vegetables were done in only 20 minutes for one reader, on convection at 400°F. They used cauliflower and 20 ounces of ready-cut butternut squash, in much smaller cubes than the recipe calls for.",
+          "tried": [15]
+        },
+        {
+          "says": "One reader feels that calling this a 45-minute recipe is misleading. The roasting alone takes 40 minutes, and they reckon the whole recipe takes more than an hour.",
+          "said": [8]
+        },
+        {
+          "says": "One reader used only carrots, potatoes and sweet potatoes, because that is what they had, and it was still perfection.",
+          "tried": [2],
+          "change": [
+            {"step": "glaze-vegetables", "item": "winter squash", "remove": true},
+            {"step": "glaze-vegetables", "item": "turnips", "remove": true},
+            {"step": "glaze-vegetables", "add": {"item": "carrots", "note": "amount not given"}},
+            {"step": "glaze-vegetables", "add": {"item": "potatoes", "note": "amount not given"}},
+            {"step": "glaze-vegetables", "add": {"item": "sweet potatoes", "note": "amount not given"}},
+            {"step": "glaze-vegetables", "replace": ["Add the squash, turnips and scallion whites", "Add the carrots, potatoes, sweet potatoes and scallion whites"]}
+          ]
+        },
+        {
+          "says": "One reader used purple sweet potato with the turnips, and called the dish great.",
+          "tried": [11],
+          "change": [
+            {"step": "glaze-vegetables", "item": "winter squash", "remove": true},
+            {"step": "glaze-vegetables", "add": {"item": "sweet potatoes", "note": "purple, amount not given"}},
+            {"step": "glaze-vegetables", "replace": ["Add the squash, turnips", "Add the sweet potatoes, turnips"]}
+          ]
+        },
+        {
+          "says": "One reader used parsnips instead of turnips, because they had them, and everyone ate every bit.",
+          "tried": [26],
+          "change": [
+            {"step": "glaze-vegetables", "item": "turnips", "set": {"item": "parsnips", "note": "cut into 2-inch pieces"}},
+            {"step": "glaze-vegetables", "replace": ["squash, turnips and", "squash, parsnips and"]}
+          ]
+        },
+        {
+          "says": "One reader says to use Yukon Gold potatoes in place of the turnips.",
+          "said": [23],
+          "change": [
+            {"step": "glaze-vegetables", "item": "turnips", "set": {"item": "Yukon Gold potatoes", "note": "cut into 2-inch pieces"}},
+            {"step": "glaze-vegetables", "replace": ["squash, turnips and", "squash, potatoes and"]}
+          ]
+        },
+        {
+          "says": "One reader added wedges of red onion.",
+          "tried": [29],
+          "change": [
+            {"step": "glaze-vegetables", "add": {"item": "red onion", "note": "cut into wedges, amount not given"}},
+            {"step": "glaze-vegetables", "replace": ["squash, turnips and", "squash, turnips, red onion and"]}
+          ]
+        },
+        {
+          "says": "One reader used cubed extra-firm tofu instead of chicken, and it turned out phenomenally. Their butternut squash needed 10 more minutes.",
+          "tried": [25],
+          "change": [
+            {"step": "glaze-chicken", "item": "chicken thighs", "remove": true},
+            {"step": "glaze-chicken", "add": {"item": "extra-firm tofu", "note": "cubed, amount not given"}},
+            {"step": "glaze-chicken", "replace": ["Glaze the chicken", "Glaze the tofu"]},
+            {"step": "glaze-chicken", "replace": ["Season the chicken with salt", "Season the tofu with salt"]},
+            {"step": "glaze-chicken", "replace": ["Arrange the pieces skin-side up between", "Arrange the pieces between"]},
+            {"step": "glaze-chicken", "makes": "sheet of tofu and vegetables"},
+            {"step": "roast", "item": "sheet of chicken and vegetables", "remove": true},
+            {"step": "roast", "add": {"from": "sheet of tofu and vegetables"}},
+            {"step": "roast", "replace": ["Roast for 40 minutes", "Roast for 50 minutes"]},
+            {"step": "roast", "replace": ["until the vegetables are tender, the chicken is cooked through and the skin is crispy and browned in spots, about 40 minutes", "until the vegetables are tender, about 50 minutes"]},
+            {"step": "roast", "minutes": {"wait": 50}},
+            {"step": "roast", "makes": "roast tofu and vegetables"},
+            {"step": "serve", "item": "roast chicken and vegetables", "remove": true},
+            {"step": "serve", "add": {"from": "roast tofu and vegetables"}},
+            {"step": "serve", "replace": ["the roast chicken and vegetables", "the roast tofu and vegetables"]}
+          ]
+        },
+        {
+          "says": "For a vegetarian version, one reader suggests drying the tofu and cutting it into bite-size pieces, then roasting it at 400°F with a dash of salt, pepper, garlic and olive oil until firm, 20 to 30 minutes. Toss it with the roasted vegetables and drizzle with the glaze. Another would happily use tofu too.",
+          "said": [18, 1]
+        },
+        {
+          "says": "The brand of gochujang can make a very different dish, says one reader, who recommends looking into it. They used Mother-in-Law’s with garlic, which was not overly hot and had a nice balance of sweet and savory.",
+          "tried": [12]
+        },
+        {
+          "says": "Two readers increased the gochujang as well as making more of the glaze.",
+          "tried": [11, 26]
+        },
+        {
+          "says": "One reader added lemon, honey and fresh garlic to a doubled sauce. They thought the recipe was not bad, but did not fall in love with it.",
+          "tried": [10],
+          "change": [
+            {"step": "mix-glaze", "item": "gochujang", "set": {"qty": "6 tablespoons"}},
+            {"step": "mix-glaze", "item": "soy sauce", "set": {"qty": "4 tablespoons"}},
+            {"step": "mix-glaze", "item": "fresh ginger", "set": {"qty": "2 (1-inch) pieces", "also": "about 2 tablespoons"}},
+            {"step": "mix-glaze", "item": "neutral oil", "set": {"qty": "6 tablespoons"}},
+            {"step": "mix-glaze", "add": {"item": "lemon", "note": "amount not given"}},
+            {"step": "mix-glaze", "add": {"item": "honey", "note": "amount not given"}},
+            {"step": "mix-glaze", "add": {"item": "garlic", "note": "fresh, amount not given"}},
+            {"step": "mix-glaze", "replace": ["soy sauce, ginger and oil", "soy sauce, ginger, oil, lemon, honey and garlic"]}
+          ]
+        },
+        {
+          "says": "One reader will add some honey to the glaze next time, for the extra layer of flavor they were craving.",
+          "said": [11],
+          "change": [
+            {"step": "mix-glaze", "add": {"item": "honey", "note": "amount not given"}},
+            {"step": "mix-glaze", "replace": ["soy sauce, ginger and oil", "soy sauce, ginger, oil and honey"]}
+          ]
+        },
+        {
+          "says": "One reader will add garlic to the glaze next time.",
+          "said": [29],
+          "change": [
+            {"step": "mix-glaze", "add": {"item": "garlic", "note": "amount not given"}},
+            {"step": "mix-glaze", "replace": ["soy sauce, ginger and oil", "soy sauce, ginger, oil and garlic"]}
+          ]
+        },
+        {
+          "says": "One reader stirred 1 cup of chopped parsley into the radishes and scallions to make them more zesty and herby, and thinks it is an important improvement.",
+          "tried": [2],
+          "change": [
+            {"step": "pickle-radishes", "add": {"qty": "1 cup", "item": "fresh parsley", "note": "chopped"}},
+            {"step": "pickle-radishes", "replace": ["Toss both in a small bowl with the rice vinegar,", "Toss both in a small bowl with the parsley, the rice vinegar,"]}
+          ]
+        },
+        {
+          "says": "One reader used cucumbers with the scallions instead of radishes.",
+          "tried": [26],
+          "change": [
+            {"step": "pickle-radishes", "item": "radishes", "set": {"item": "cucumbers", "qty": null, "also": null, "note": "amount not given"}},
+            {"step": "pickle-radishes", "replace": ["Pickle the scallions and radishes", "Pickle the scallions and cucumbers"]},
+            {"step": "pickle-radishes", "replace": ["cut the radishes into", "cut the cucumbers into"]},
+            {"step": "pickle-radishes", "makes": "scallion-cucumber pickle"},
+            {"step": "serve", "item": "scallion-radish pickle", "remove": true},
+            {"step": "serve", "add": {"from": "scallion-cucumber pickle"}},
+            {"step": "serve", "replace": ["scallion-radish pickle", "scallion-cucumber pickle"]}
+          ]
+        },
+        {
+          "says": "One reader used a watermelon radish, which was good, but thinks that paper-thin slices, cut on a mandoline, would really make the salad shine.",
+          "tried": [1],
+          "change": [
+            {"step": "pickle-radishes", "replace": ["With a sharp knife or a mandoline, cut the radishes into thin rounds.", "With a mandoline, cut the radishes into paper-thin rounds."]}
+          ]
+        },
+        {
+          "says": "Two readers single out the pickled topping, one of them for its zing.",
+          "tried": [15, 30]
+        },
+        {
+          "says": "One reader pours the pan juices into a gravy boat, to serve over rice.",
+          "tried": [19],
+          "change": [{"step": "serve", "replace": ["Serve with steamed rice, if you like.", "Pour the pan juices into a gravy boat, and serve them over steamed rice."]}]
+        },
+        {
+          "says": "One reader added some kimchi to their plate.",
+          "tried": [11],
+          "change": [
+            {"step": "serve", "add": {"item": "kimchi", "note": "for serving"}},
+            {"step": "serve", "replace": ["Serve with steamed rice, if you like.", "Serve with some kimchi, and with steamed rice, if you like."]}
+          ]
+        },
+        {
+          "says": "One reader served it over brown rice, and another suggests brown rice with coconut oil. A third sees no need for rice if you have squash and potatoes.",
+          "tried": [10],
+          "said": [18, 9]
+        },
+        {
+          "says": "A couple of days later, one reader made burritos from the leftover chicken in 15 minutes. They warmed black beans with grated ginger and gochujang, then wrapped them with the warmed chicken, leftover radishes, cucumbers, cilantro, basil and avocado. Leftover rice would be good in them too, they say.",
+          "tried": [24]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [3, 4, 5, 6, 7]
+}

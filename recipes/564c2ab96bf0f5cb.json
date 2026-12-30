@@ -1,0 +1,248 @@
+{
+  "id": "564c2ab96bf0f5cb",
+  "sourceHash": "ecef3d94a80a",
+  "corrections": ["The page gives a total of 1 hour 20 minutes, but the baking and cooling alone take at least 1 hour 25 minutes."],
+  "recipes": [
+    {
+      "name": "Earl Grey Cardamom Crumb Cake",
+      "yield": "Serves 16 to 24",
+      "totalMinutes": 80,
+      "equipment": [
+        {"item": "9-by-13-inch metal or glass baking pan", "qty": "1", "grows": true},
+        {"item": "parchment paper"},
+        {"item": "cooling rack"}
+      ],
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "part": "Pan",
+          "title": "Heat the oven and line the pan",
+          "instruction": "Heat the oven to 350°F. Lightly grease a 9-by-13-inch metal or glass baking pan with olive oil. Line it with parchment paper, leaving an overhang on two sides.",
+          "ingredients": [{"item": "extra-virgin olive oil", "note": "more, for greasing the pan"}],
+          "makes": "lined baking pan",
+          "source": ["1.1", "2.1"]
+        },
+        {
+          "id": "make-streusel",
+          "part": "Streusel",
+          "title": "Make the streusel",
+          "instruction": "In a medium bowl, combine the flour, brown sugar, cardamom and salt. Add the melted butter and stir with a fork until evenly moistened, with crumbs of various sizes. Refrigerate the streusel while you make the cake batter.",
+          "ingredients": [
+            {"qty": "1 cup", "also": "128 g", "item": "all-purpose flour"},
+            {"or": [
+              {"qty": "1 cup", "also": "220 g", "item": "light brown sugar", "note": "packed"},
+              {"qty": "1 cup", "also": "220 g", "item": "dark brown sugar", "note": "packed"}
+            ]},
+            {"qty": "1 1/2 teaspoons", "item": "ground cardamom"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"},
+            {"qty": "1/2 cup", "also": "115 g", "item": "unsalted butter", "note": "melted"}
+          ],
+          "makes": "chilled streusel",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "mix-wet",
+          "part": "Cake",
+          "title": "Mix the tea sugar and the wet ingredients",
+          "instruction": "In a large bowl, rub the granulated sugar and tea leaves together with your fingertips until the mixture is fragrant. Add the baking powder, baking soda and salt, and whisk to combine. Add the sour cream or yogurt, olive oil, eggs and vanilla, and whisk until very smooth.",
+          "ingredients": [
+            {"qty": "1 1/2 cups", "also": "300 g", "item": "granulated sugar"},
+            {"qty": "2 tablespoons", "item": "Earl Grey tea", "note": "loose, from about {6} tea bags"},
+            {"qty": "2 teaspoons", "item": "baking powder"},
+            {"qty": "1/2 teaspoon", "item": "baking soda"},
+            {"qty": "1 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"},
+            {"or": [
+              {"qty": "2 cups", "also": "480 g", "item": "sour cream"},
+              {"qty": "2 cups", "also": "480 g", "item": "Greek yogurt", "note": "whole-milk, plain"}
+            ]},
+            {"qty": "1 cup", "also": "240 ml", "item": "extra-virgin olive oil"},
+            {"qty": "3 large", "item": "eggs"},
+            {"qty": "2 teaspoons", "item": "vanilla extract"}
+          ],
+          "makes": "wet mixture",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "add-flour",
+          "part": "Cake",
+          "title": "Stir in the flour",
+          "instruction": "Add the flour to the wet mixture and stir gently until just combined. Do not overmix. A few small lumps are fine.",
+          "ingredients": [{"from": "wet mixture"}, {"qty": "3 cups", "also": "384 g", "item": "all-purpose flour"}],
+          "makes": "cake batter",
+          "source": ["5.1"]
+        },
+        {
+          "id": "fill-pan",
+          "part": "Cake",
+          "title": "Fill the pan and add the streusel",
+          "instruction": "Transfer the batter to the lined baking pan and spread it in an even layer. Crumble the streusel evenly over the top.",
+          "ingredients": [{"from": "cake batter"}, {"from": "lined baking pan"}, {"from": "chilled streusel"}],
+          "makes": "unbaked cake",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "bake-cake",
+          "part": "Cake",
+          "title": "Bake the cake",
+          "instruction": "Bake until the streusel is browned and a toothpick inserted into the center of the cake comes out clean, 40 to 50 minutes.",
+          "minutes": {"wait": 40},
+          "ingredients": [{"from": "unbaked cake"}],
+          "makes": "baked cake",
+          "source": ["7.1"]
+        },
+        {
+          "id": "cool-serve",
+          "part": "Cake",
+          "title": "Cool for at least 45 minutes and serve",
+          "instruction": "Put the cake, still in its pan, on a rack to cool for at least 45 minutes. Run a knife around the edges, then use the parchment overhang to lift the cake onto a cutting board. Cut it into squares and serve. You can also serve it directly from the pan.",
+          "minutes": {"wait": 45, "atLeast": true},
+          "ingredients": [{"from": "baked cake"}],
+          "source": ["8.1", "8.2", "8.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Making ahead and storing",
+          "text": "The cake can be baked ahead without compromise. The sour cream or yogurt, and olive oil rather than butter, make it ultratender and keep it that way for days. It will keep at room temperature, well wrapped or in an airtight container, for up to 4 days. You can also freeze it for up to 3 months.",
+          "source": ["8.4", "8.5", "intro.4"]
+        },
+        {
+          "title": "What to expect",
+          "text": "The cake is moist and fragrant, and just sweet enough for breakfast, brunch or a mid-afternoon treat. The tea pairs surprisingly well with the cardamom, as each brings out the other’s citrusy brightness and delicate floral notes. Cardamom’s sweet, peppery flavor adds extra warmth to every bite.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Readers do not agree on how well the Earl Grey holds up. It held its own for one, was lovely for another who used ordinary jarred cardamom, and came through for a third who found the cake bland. One who made the cake without the streusel called it strong. But one feels the cardamom overshadows it, and another says the two seem to battle it out, though the cake is delicious.",
+          "tried": [10, 11, 8, 12, 20, 7]
+        },
+        {
+          "says": "One reader used a really beautiful loose-leaf Earl Grey and ground it to a powder in a spice grinder. The flavor was very strong, and played well with the cardamom. They think typical grocery store tea bags will not be good enough.",
+          "tried": [4],
+          "change": [
+            {"step": "mix-wet", "item": "Earl Grey tea", "set": {"note": "loose, ground to a powder in a spice grinder"}},
+            {"step": "mix-wet", "replace": ["rub the granulated sugar and tea leaves together", "rub the granulated sugar and ground tea together"]}
+          ]
+        },
+        {
+          "says": "One reader put 2 tablespoons of the tea in the streusel as well, by accident. It was delicious, and they say it totally fixes the problem of not tasting the Earl Grey.",
+          "tried": [6],
+          "change": [
+            {"step": "make-streusel", "add": {"qty": "2 tablespoons", "item": "Earl Grey tea", "note": "loose"}},
+            {"step": "make-streusel", "replace": ["combine the flour, brown sugar, cardamom and salt.", "combine the flour, brown sugar, tea, cardamom and salt."]}
+          ]
+        },
+        {
+          "says": "One reader used a Victorian London Fog tea blend from Harney & Sons, which has lavender in it. It worked beautifully, and was the main flavor. They also used a little less cardamom.",
+          "tried": [25],
+          "change": [{"step": "mix-wet", "item": "Earl Grey tea", "set": {"note": "loose, a London Fog blend with lavender"}}]
+        },
+        {
+          "says": "For a stronger tea flavor, one reader suggests Fortnum & Mason’s Victoria Grey, which includes lavender and is very floral and potent, though it might be too much with the cardamom. Another loves micro-ground Earl Grey in cakes, and gets it from Genuine Tea in Canada. A third wonders about just adding bergamot.",
+          "said": [22, 24, 23]
+        },
+        {
+          "says": "If the cardamom hides the Earl Grey, one reader would leave the tea out of the cake, and serve it brewed and hot alongside.",
+          "said": [19]
+        },
+        {
+          "says": "One reader used the tea from only 5 tea bags, and found that plenty.",
+          "tried": [7],
+          "change": [{"step": "mix-wet", "item": "Earl Grey tea", "set": {"qty": null, "note": "loose, from {5} tea bags"}}]
+        },
+        {
+          "says": "One reader used only 1/2 teaspoon of cardamom in the streusel, and the cake came out wonderful.",
+          "tried": [7],
+          "change": [{"step": "make-streusel", "item": "ground cardamom", "set": {"qty": "1/2 teaspoon"}}]
+        },
+        {
+          "says": "One reader ground the seeds from about 5 green cardamom pods with a mortar and pestle, for half the recipe. That was a bit less cardamom than it calls for, and they still feel it overshadows the tea.",
+          "tried": [20]
+        },
+        {
+          "says": "One reader found the cake kind of bland, though its texture was great. They had used vegetable oil for half of the olive oil, and some whole wheat flour. They recommend slightly more tea, more cardamom, with some in the cake itself, and walnuts in the streusel. Freshly ground cardamom may not need increasing.",
+          "tried": [8]
+        },
+        {
+          "says": "One reader found that the olive oil overwhelmed both the tea and the cardamom, and would use a neutral oil next time.",
+          "tried": [14],
+          "change": [
+            {"step": "mix-wet", "item": "extra-virgin olive oil", "set": {"item": "neutral oil"}},
+            {"step": "mix-wet", "replace": ["yogurt, olive oil, eggs", "yogurt, neutral oil, eggs"]}
+          ]
+        },
+        {
+          "says": "One reader used half avocado oil and half coconut oil in place of the olive oil, and the cake was delicious and fluffy.",
+          "tried": [7],
+          "change": [
+            {"step": "mix-wet", "item": "extra-virgin olive oil", "remove": true},
+            {"step": "mix-wet", "add": {"qty": "1/2 cup", "item": "avocado oil"}},
+            {"step": "mix-wet", "add": {"qty": "1/2 cup", "item": "coconut oil"}},
+            {"step": "mix-wet", "replace": ["yogurt, olive oil, eggs", "yogurt, avocado oil, coconut oil, eggs"]}
+          ]
+        },
+        {"says": "One reader used less salt in the batter, going by how salty the streusel was.", "tried": [7]},
+        {
+          "says": "One reader made it without the streusel, and with honey yogurt because they had no plain. It was very fluffy and light, and barely sweet, in a lovely way. They do not think it needs anything else.",
+          "tried": [12],
+          "change": [
+            {"step": "make-streusel", "removeStep": true},
+            {"step": "mix-wet", "item": "sour cream", "remove": true},
+            {"step": "mix-wet", "add": {"qty": "2 cups", "item": "honey yogurt"}},
+            {"step": "mix-wet", "replace": ["Add the sour cream or yogurt,", "Add the honey yogurt,"]},
+            {"step": "fill-pan", "item": "chilled streusel", "remove": true},
+            {"step": "fill-pan", "replace": ["Fill the pan and add the streusel", "Fill the pan"]},
+            {"step": "fill-pan", "replace": [" Crumble the streusel evenly over the top.", ""]},
+            {"step": "bake-cake", "replace": ["until the streusel is browned and a toothpick", "until a toothpick"]}
+          ]
+        },
+        {
+          "says": "The cake may need longer than 40 minutes. It took one reader about 50 minutes in a glass pan. Another, who left off the streusel and used honey yogurt, says it needed something like an extra 30 to 40 minutes.",
+          "tried": [11, 12]
+        },
+        {
+          "says": "One reader added the zest of a lemon to the sugar and tea, and found the cake delightful, light and complex.",
+          "tried": [11],
+          "change": [
+            {"step": "mix-wet", "add": {"item": "lemon zest", "note": "from {1} lemon"}},
+            {"step": "mix-wet", "replace": ["rub the granulated sugar and tea leaves together", "rub the granulated sugar, tea leaves and lemon zest together"]}
+          ]
+        },
+        {
+          "says": "One reader added a bit of orange zest to the batter.",
+          "tried": [2],
+          "change": [
+            {"step": "mix-wet", "add": {"item": "orange zest", "note": "a bit"}},
+            {"step": "mix-wet", "replace": ["olive oil, eggs and vanilla,", "olive oil, eggs, vanilla and orange zest,"]}
+          ]
+        },
+        {
+          "says": "One reader added some frozen blueberries.",
+          "tried": [7],
+          "change": [
+            {"step": "add-flour", "add": {"item": "frozen blueberries", "note": "amount not given"}},
+            {"step": "add-flour", "replace": ["A few small lumps are fine.", "A few small lumps are fine. Add the blueberries."]}
+          ]
+        },
+        {
+          "says": "One reader added a bit of vanilla bean paste to the streusel.",
+          "tried": [25],
+          "change": [
+            {"step": "make-streusel", "add": {"item": "vanilla bean paste", "note": "a bit"}},
+            {"step": "make-streusel", "replace": ["Add the melted butter and stir", "Add the melted butter and vanilla bean paste, and stir"]}
+          ]
+        },
+        {
+          "says": "This is a big cake, and too much for one reader, who would love to adapt it for a loaf pan or a 9-by-9-inch pan. Another made half the recipe, and it was nice, moist and not too sweet.",
+          "tried": [10, 20]
+        },
+        {
+          "says": "With recipes this big, one reader often fills 2 smaller pans instead, such as 8-by-8-inch or round ones, or a loaf pan. Watch the cake carefully while it bakes, they say.",
+          "said": [9]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 3, 5, 13, 15, 16, 17, 18, 21, 26]
+}

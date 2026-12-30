@@ -1,0 +1,197 @@
+{
+  "id": "eae03d9bdc636311",
+  "sourceHash": "3385a2e95c29",
+  "recipes": [
+    {
+      "name": "Carrot-Orange Olive Oil Cake",
+      "yield": "One 9-inch cake (8 servings)",
+      "totalMinutes": 110,
+      "buy": [{"qty": "1", "item": "orange", "note": "zested, then juiced", "gives": ["orange zest", "orange juice"]}],
+      "equipment": [
+        {"item": "9-inch springform pan, cake pan or cast-iron skillet", "qty": "1", "grows": true},
+        {"item": "parchment paper"},
+        {"item": "blender"},
+        {"item": "wire rack"}
+      ],
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "title": "Heat the oven and line the pan",
+          "instruction": "Arrange a rack in the center of the oven, and heat the oven to 375°F. Grease a 9-inch springform pan, cake pan or cast-iron skillet with the cooking spray or butter, and line the bottom and sides with parchment paper.",
+          "ingredients": [{"or": [{"item": "nonstick cooking spray", "note": "for greasing"}, {"item": "butter", "note": "for greasing"}]}],
+          "makes": "lined pan",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "whisk-dry",
+          "title": "Whisk the dry ingredients",
+          "instruction": "In a large bowl, whisk everything together. Make a well in the middle and set the bowl aside.",
+          "ingredients": [
+            {"qty": "1 1/3 cups", "also": "175 g", "item": "all-purpose flour"},
+            {"qty": "1 tablespoon", "item": "baking powder"},
+            {"qty": "1 teaspoon", "item": "ground cardamom"},
+            {"qty": "1 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"},
+            {"qty": "1/4 teaspoon", "item": "baking soda"}
+          ],
+          "makes": "dry ingredients",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "blend-wet",
+          "title": "Blend the carrots with the wet ingredients",
+          "instruction": "In a blender, combine everything and blend until smooth.",
+          "ingredients": [
+            {"qty": "5 medium", "also": ["about 10 ounces", "300 g", "about 2 cups"], "item": "carrots", "note": "peeled and roughly chopped"},
+            {"qty": "1 cup", "also": "210 g", "item": "extra-virgin olive oil"},
+            {"qty": "1 cup", "also": "200 g", "item": "granulated sugar"},
+            {"qty": "2 large", "item": "eggs", "note": "at room temperature"},
+            {"item": "orange zest", "note": "from {1} orange"},
+            {"qty": "1/4 cup", "item": "orange juice"}
+          ],
+          "makes": "carrot mixture",
+          "source": ["3.1"]
+        },
+        {
+          "id": "mix-batter",
+          "title": "Mix the batter",
+          "instruction": "Pour the carrot mixture into the middle of the well in the dry ingredients. Starting in the center, use a whisk to slowly work in the flour mixture until there is no visible flour.",
+          "ingredients": [{"from": "dry ingredients"}, {"from": "carrot mixture"}],
+          "makes": "cake batter",
+          "source": ["3.2", "3.3"]
+        },
+        {
+          "id": "bake-cake",
+          "title": "Bake the cake",
+          "instruction": "Pour the batter into the lined pan. Lower the oven to 350°F and immediately put the cake on the middle rack. Bake for 35 to 45 minutes, until a toothpick poked into the center comes out clean.",
+          "minutes": {"wait": 35},
+          "ingredients": [{"from": "lined pan"}, {"from": "cake batter"}],
+          "makes": "baked cake",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "cool-serve",
+          "title": "Cool for about 1 hour, then serve",
+          "instruction": "Let the cake cool on a wire rack for about 1 hour, then remove it from the pan. Before serving, dust it with powdered sugar.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "baked cake"}, {"item": "powdered sugar", "note": "for serving"}],
+          "source": ["5.1", "5.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "About the cake",
+          "text": "Carrot cake can feel like a fall and winter dessert, with its warming spices, dried fruits and nuts. This one is lighter and brighter, inspired by Italian citrus cakes made with olive oil. It is quick to put together because there is no grating. Blending the carrots makes the texture smooth and the cake much lighter, with no bits of carrot, fruit and nuts to weigh it down. Orange zest and juice brighten it, and cardamom gives the warmth you want in a carrot cake while keeping it distinct from the classic. Bolo de cenoura, popular in Brazil, is another light, fluffy carrot cake made with a blended batter.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.4", "intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Two readers made this with gluten-free flour, and both thought it came out well. One used King Arthur’s 1-to-1 blend, in the blue bag, and says the texture did not suffer. The other says it was still pretty great, consistency-wise.",
+          "tried": [1, 2],
+          "change": [{"step": "whisk-dry", "item": "all-purpose flour", "set": {"item": "gluten-free flour blend", "also": null, "note": "1-to-1"}}]
+        },
+        {
+          "says": "To use some almond flour, two readers say you can replace a quarter of the all-purpose flour, going by the bag. One of them does this with all their cakes, typically chocolate, and they always come out moist and delicious. Neither says they have tried it here, and a third reader would like to.",
+          "said": [21, 28, 30],
+          "change": [
+            {"step": "whisk-dry", "item": "all-purpose flour", "set": {"qty": "1 cup", "also": null}},
+            {"step": "whisk-dry", "add": {"qty": "1/3 cup", "item": "almond flour"}}
+          ]
+        },
+        {
+          "says": "One reader used Morton kosher salt and could taste bits of salt in the cake. They will use regular salt next time.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader who loves cardamom added an extra teaspoon of it.",
+          "tried": [15],
+          "change": [{"step": "whisk-dry", "item": "ground cardamom", "set": {"qty": "2 teaspoons"}}]
+        },
+        {"says": "One reader might double the cardamom or use even more, and says you could easily add some other spices too.", "said": [4]},
+        {
+          "says": "One reader had no ground cardamom, and used a scant 2 teaspoons of cardamom bitters. It came through nicely in the cake.",
+          "tried": [16],
+          "change": [
+            {"step": "whisk-dry", "item": "ground cardamom", "remove": true},
+            {"step": "blend-wet", "add": {"qty": "2 teaspoons", "item": "cardamom bitters", "note": "scant"}}
+          ]
+        },
+        {
+          "says": "One reader added ginger and vanilla to the wet batter, and found the cake really unique and delicious. They had also used gluten-free flour.",
+          "tried": [1],
+          "change": [
+            {"step": "blend-wet", "add": {"item": "ginger", "unclear": true, "note": "amount not given"}},
+            {"step": "blend-wet", "add": {"item": "vanilla", "unclear": true, "note": "amount not given"}}
+          ]
+        },
+        {
+          "says": "The cake is lightly sweetened or not too sweet, say several readers who liked it.",
+          "tried": [4, 7, 18, 21]
+        },
+        {"says": "Two readers wonder whether the cake needs all of the sugar. One might cut it a bit.", "said": [4, 5]},
+        {
+          "says": "Several readers found the cake very moist, and one says they would never call it oily, as a couple of others did. One who found it delicious will still use a bit less olive oil next time. Another reader, who does not say they made it, cringes at 1 cup of oil for 1 1/3 cups of flour.",
+          "tried": [4, 5, 18, 21],
+          "said": [9, 17]
+        },
+        {"says": "To cut the oil, one reader suggests replacing some of it with yogurt or buttermilk. They say plain applesauce can often stand in for some of the oil, but are not sure it would work in this cake.", "said": [27]},
+        {"says": "One reader plans to add a bit of orange extract next time.", "said": [17]},
+        {"says": "If you want to avoid orange entirely, one reader says, you would need to replace the juice with some other liquid. They did not find the orange overpowering.", "said": [32]},
+        {"says": "One reader finds the cake very carroty, and another says the carrot flavor is amazing. To another, the carrot, orange and cardamom are all subtle.", "tried": [2, 5, 18]},
+        {
+          "says": "One reader baked the cake in a 10-inch cast-iron pan, and did not need the parchment.",
+          "tried": [5],
+          "change": [
+            {"step": "prepare-pan", "replace": ["Grease a 9-inch springform pan, cake pan or cast-iron skillet with the cooking spray or butter, and line the bottom and sides with parchment paper.", "Grease a 10-inch cast-iron pan with the cooking spray or butter."]},
+            {"step": "prepare-pan", "replace": ["Heat the oven and line the pan", "Heat the oven and grease the pan"]},
+            {"step": "prepare-pan", "makes": "greased pan"},
+            {"step": "bake-cake", "item": "lined pan", "remove": true},
+            {"step": "bake-cake", "add": {"from": "greased pan"}},
+            {"step": "bake-cake", "replace": ["into the lined pan", "into the greased pan"]}
+          ]
+        },
+        {
+          "says": "To line the pan, one reader cuts a circle of parchment, using the bottom of the pan as a template, and a strip a little wider than the pan is deep and 2 to 3 inches longer than its circumference. They oil the inside of the pan, put in the circle, and run the strip around the edge. The oil should make the parchment stick.",
+          "said": [19],
+          "change": [
+            {
+              "step": "prepare-pan",
+              "replace": [
+                "and line the bottom and sides with parchment paper.",
+                "and line the bottom and sides with parchment paper. To do this, cut a circle using the bottom of the pan as a template, and a strip a little wider than the pan is deep and 2 to 3 inches longer than its circumference. Put the circle on the greased bottom, then run the strip around the inside of the greased edge."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Another way to line the pan is to cut one piece of parchment large enough to cover the bottom and sides with ease. Dampen it, crumple it into a ball, then unfold it and spread it in the pan, up the sides and over the rim, wrinkles and all. It looks a mess but works like a dream, says the reader who suggests it.",
+          "said": [22],
+          "change": [
+            {
+              "step": "prepare-pan",
+              "replace": [
+                "and line the bottom and sides with parchment paper.",
+                "and line the bottom and sides with parchment paper. To do this, cut one piece large enough to cover them with ease. Dampen it, crumple it into a ball, then unfold it and spread it into the pan, up the sides and over the rim, wrinkles and all."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader used pre-peeled baby carrots and a Vitamix, which made the cake super quick and easy.",
+          "tried": [5]
+        },
+        {"says": "One reader’s wet mixture completely submerged the dry ingredients, so the well did not work as described. It made no difference to the finished cake.", "tried": [6]},
+        {
+          "says": "One reader explains the two temperatures. The heat at the start gives the batter the most rise, from the baking powder and from the water in the eggs and orange juice. Lowering it lets the cake bake all the way through without burning the outside or making the edges tough and dry.",
+          "said": [25]
+        },
+        {
+          "says": "You can definitely make the cake a day ahead, says one reader who has made it twice. Serve it at room temperature or cold, freshly dusted with powdered sugar. They think it will keep for a few days, but theirs disappeared as soon as they served it.",
+          "said": [12]
+        },
+        {"says": "One reader served it with blueberries, whipped cream and lemon gelato. Another will add a dollop of softly whipped cream next time.", "tried": [2], "said": [18]}
+      ]
+    }
+  ],
+  "readersSkipped": [8, 10, 11, 13, 14, 20, 23, 24, 26, 29, 31]
+}

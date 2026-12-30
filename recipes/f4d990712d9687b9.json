@@ -1,0 +1,126 @@
+{
+  "id": "f4d990712d9687b9",
+  "sourceHash": "54430d95e161",
+  "corrections": [
+    "The page says to line “the bottom sides” of the pan with parchment. We read this as the bottom and sides."
+  ],
+  "recipes": [
+    {
+      "name": "Lemon Poppy Seed Bars",
+      "yield": "16 squares",
+      "totalMinutes": 150,
+      "equipment": [
+        {"item": "8-inch square metal baking pan", "qty": "1", "grows": true},
+        {"item": "parchment paper"},
+        {"item": "stand mixer with a paddle attachment"},
+        {"item": "wire rack"}
+      ],
+      "buy": [{"qty": "2", "item": "lemons", "note": "zest finely grated", "gives": ["lemon zest"]}],
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "title": "Heat the oven and line the pan",
+          "instruction": "Heat the oven to 350°F. Butter an 8-inch square metal baking pan and line the bottom and sides with parchment, leaving 1 inch of overhang all around.",
+          "ingredients": [{"item": "unsalted butter", "note": "more, for the pan"}],
+          "makes": "lined pan",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "mix-lemon-sugar",
+          "title": "Mix the sugar with the lemon zest",
+          "instruction": "Put the sugar and salt in the bowl of a stand mixer fitted with the paddle attachment. Add the lemon zest and mix until the sugar is moist and fragrant, about 1 minute.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "2/3 cup", "also": "130 g", "item": "granulated sugar"},
+            {"qty": "3/4 teaspoon", "item": "fine sea salt"},
+            {"item": "lemon zest", "note": "finely grated, all of it"}
+          ],
+          "makes": "lemon sugar",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "beat-butter",
+          "title": "Beat in the butter and extract",
+          "instruction": "Add the butter to the lemon sugar and beat on medium speed until smooth, 1 to 3 minutes. Beat in the vanilla or almond extract.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "lemon sugar"},
+            {"qty": "1 cup", "also": "228 g", "item": "unsalted butter", "note": "at room temperature"},
+            {"or": [{"qty": "2 teaspoons", "item": "vanilla extract", "note": "pure"}, {"qty": "1/4 teaspoon", "item": "almond extract"}]}
+          ],
+          "makes": "butter mixture",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "mix-dough",
+          "title": "Mix in the flour and poppy seeds",
+          "instruction": "Turn off the mixer and add the flour, then mix on low speed until combined, about 1 minute. Add the poppy seeds and keep mixing on low until they are incorporated but the dough is still crumbly, about 1 minute. Do not overmix the dough.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"from": "butter mixture"},
+            {"qty": "2 1/4 cups", "also": "270 g", "item": "all-purpose flour"},
+            {"qty": "2 tablespoons", "item": "poppy seeds"}
+          ],
+          "makes": "crumbly dough",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "assemble-bars",
+          "title": "Layer the crust, curd and topping",
+          "instruction": "Transfer {1 cup} of the crumbly dough to a small bowl and set aside for the topping. Put the rest in the lined pan and flatten it into an even layer with the flat bottom of a glass or your hands. Spread the lemon curd, jam or marmalade in an even layer over the crust. Sprinkle the reserved dough on top, crumbling it into pieces as you go.",
+          "ingredients": [
+            {"from": "lined pan"},
+            {"from": "crumbly dough"},
+            {
+              "or": [
+                {"qty": "1 cup", "also": "240 g", "item": "lemon curd", "note": "homemade or store-bought"},
+                {"item": "jam", "note": "a thick fruit jam, amount not given"},
+                {"item": "marmalade", "note": "amount not given"}
+              ]
+            }
+          ],
+          "makes": "unbaked bars",
+          "source": ["5.1", "5.2", "5.3", "intro.2"]
+        },
+        {
+          "id": "bake-bars",
+          "title": "Bake the bars",
+          "instruction": "Bake until the crumb topping is golden brown and the curd bubbles at the edges, 40 to 48 minutes. Rotate the pan after 20 minutes.",
+          "minutes": {"wait": 40},
+          "ingredients": [{"from": "unbaked bars"}],
+          "makes": "baked bars",
+          "source": ["6.1"]
+        },
+        {
+          "id": "cool-bars",
+          "title": "Cool for at least 1 1/2 hours",
+          "instruction": "Transfer the pan to a wire rack and let the bars cool completely in the pan, at least 1 1/2 hours.",
+          "minutes": {"wait": 90, "atLeast": true},
+          "ingredients": [{"from": "baked bars"}],
+          "makes": "cooled bars",
+          "source": ["6.2"]
+        },
+        {
+          "id": "cut-bars",
+          "title": "Cut into squares",
+          "instruction": "Use the parchment to lift the bars out of the pan onto a cutting board. Trim the parchment off the edges and cut the bars into {16} squares.",
+          "ingredients": [{"from": "cooled bars"}],
+          "source": ["7.1", "7.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "These split the difference between lemon bars and lemon poppy seed cake, with a crust like shortbread, a curd filling and a crumbly streusel topping studded with poppy seeds.",
+          "source": ["intro.1"]
+        },
+        {
+          "title": "Lemon curd",
+          "text": "If you don’t feel like making lemon curd, store-bought works perfectly.",
+          "source": ["intro.2"]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 2, 3, 4]
+}

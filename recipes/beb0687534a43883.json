@@ -1,0 +1,325 @@
+{
+  "id": "beb0687534a43883",
+  "sourceHash": "a148c98b8675",
+  "recipes": [
+    {
+      "name": "Noodle Okonomiyaki (Cabbage and Egg Pancakes)",
+      "yield": "Serves 4",
+      "totalMinutes": 50,
+      "equipment": [
+        {"item": "6-inch or 8-inch nonstick skillet", "qty": "1", "note": "with a lid, or a large skillet or sheet pan to cover it"},
+        {"item": "spatula", "note": "a flexible fish spatula works well"},
+        {"item": "plate slightly bigger than the skillet", "note": "for flipping"}
+      ],
+      "steps": [
+        {
+          "id": "soak-noodles",
+          "title": "Soak the noodles",
+          "instruction": "Put the noodles in a large, heatproof bowl. Pour the just-boiled water over them and soak for 7 to 8 minutes.",
+          "minutes": {"wait": 7},
+          "ingredients": [
+            {"qty": "2 (3-ounce) packages", "item": "instant ramen", "note": "seasoning packets discarded"},
+            {"qty": "about 6 cups", "item": "water", "note": "just boiled"}
+          ],
+          "makes": "soaked noodles",
+          "source": ["1.1"]
+        },
+        {
+          "id": "season-eggs",
+          "during": "soak-noodles",
+          "title": "Whisk and season the eggs",
+          "instruction": "Whisk the eggs in a large bowl until combined. Add everything else and whisk again to combine.",
+          "ingredients": [
+            {"qty": "8 large", "item": "eggs"},
+            {"or": [{"qty": "4 teaspoons", "item": "soy sauce"}, {"qty": "4 teaspoons", "item": "tamari"}]},
+            {"qty": "4 teaspoons", "item": "toasted sesame oil"},
+            {"qty": "3", "item": "scallions", "note": "thinly sliced"},
+            {"qty": "about 1 teaspoon", "item": "salt"},
+            {"or": [{"qty": "about 1 teaspoon", "item": "white pepper", "note": "preferred"}, {"qty": "about 1 teaspoon", "item": "black pepper"}]}
+          ],
+          "makes": "seasoned eggs",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "mix-batter",
+          "title": "Mix the noodles and cabbage into the eggs",
+          "instruction": "Drain the noodles and loosen them with tongs or your hands. Add the noodles and cabbage to the eggs, and toss well to make sure everything is coated.",
+          "ingredients": [
+            {"from": "soaked noodles"},
+            {"from": "seasoned eggs"},
+            {
+              "or": [
+                {"qty": "1/2 medium", "also": "1 1/4 to 1 1/2 pounds", "item": "green cabbage"},
+                {"qty": "1/2 medium", "also": "1 1/4 to 1 1/2 pounds", "item": "red cabbage"},
+                {"qty": "1/2 medium", "also": "1 1/4 to 1 1/2 pounds", "item": "savoy cabbage"}
+              ],
+              "note": "halved, cored and thinly sliced crosswise"
+            }
+          ],
+          "makes": "cabbage and noodle mixture",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "cook-first-side",
+          "title": "Cook the first side of a pancake",
+          "instruction": "Heat a small nonstick skillet, 6 or 8 inches across, over medium-high heat. When it is hot, drizzle in some oil and add a quarter of the cabbage and noodle mixture. Tuck in the sides around the skillet with a spatula. Lower the heat to medium, cover the skillet, and leave the pancake to cook until the bottom is golden, 3 to 4 minutes.",
+          "minutes": {"wait": 3, "per": "pancake"},
+          "ingredients": [
+            {"or": [{"item": "vegetable oil"}, {"item": "sunflower oil"}], "note": "a drizzle for each pancake"},
+            {"from": "cabbage and noodle mixture"}
+          ],
+          "asides": [{"kind": "or", "text": "If you do not have a lid, cover the skillet with a large skillet or a sheet pan."}],
+          "makes": "half-cooked pancake",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "cook-second-side",
+          "title": "Flip the pancake and cook the other side",
+          "instruction": "Uncover the skillet and top it with a plate that is slightly bigger than the skillet. Flip confidently, so that the pancake lands on the plate with its cooked side up. Slide it back into the skillet and leave it to cook over medium heat, uncovered, for another 3 to 4 minutes. Transfer the pancake to a plate.",
+          "minutes": {"wait": 3, "per": "pancake"},
+          "ingredients": [{"from": "half-cooked pancake"}],
+          "asides": [
+            {
+              "kind": "repeat",
+              "text": "Wipe the skillet clean, add another drizzle of oil and cook the next pancake the same way, starting from “Cook the first side of a pancake”, until you have {4} pancakes."
+            }
+          ],
+          "makes": "cooked pancakes",
+          "source": ["4.5", "4.6", "4.7", "5.1"]
+        },
+        {
+          "id": "serve",
+          "title": "Top and serve",
+          "instruction": "Drizzle each pancake with the Sriracha and mayonnaise, and scatter the sesame seeds and scallions over the top.",
+          "ingredients": [
+            {"from": "cooked pancakes"},
+            {"item": "sriracha", "note": "for serving"},
+            {"item": "mayonnaise", "note": "preferably Kewpie, for serving"},
+            {"item": "white sesame seeds", "note": "for serving"},
+            {"qty": "1", "item": "scallion", "note": "thinly sliced"}
+          ],
+          "source": ["6.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Make ahead",
+          "text": "The cooked pancakes keep in the fridge, in an airtight container, for up to 24 hours. Reheat them in the skillet or the microwave.",
+          "source": ["6.2", "6.3"]
+        },
+        {
+          "title": "Other vegetables",
+          "text": "A little cabbage goes a long way here, so this is a good chance to use up a leftover wedge. There is room to try other vegetables too, such as carrots, bean sprouts, potato or broccoli. The recipe is meant to work with whatever you have.",
+          "source": ["intro.3", "intro.4", "intro.7"]
+        },
+        {
+          "title": "Other seasonings",
+          "text": "The soy sauce, scallions and sesame oil in the eggs are flexible as well. Try adding a dab of miso paste, a drizzle of chile crisp, some Maggi seasoning, or a spice paste like gochujang.",
+          "source": ["intro.5"]
+        },
+        {"title": "Gluten-free", "text": "For a gluten-free alternative, use glass noodles.", "source": ["intro.6"]},
+        {
+          "title": "What to expect",
+          "text": "This is a weeknight shortcut, loosely inspired by Hiroshima-style okonomiyaki. The pancakes are thick, hearty and vegetarian, with big umami flavors, and make a main meal.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers sautéed the cabbage before it went into the eggs. One cooked it, with shredded carrot and onion, until soft and brown, and one does it while the noodles soak.",
+          "tried": [6, 8, 17, 21, 30],
+          "change": [{"step": "mix-batter", "replace": ["Drain the noodles and loosen them with tongs or your hands. Add", "Sauté the cabbage. Drain the noodles and loosen them with tongs or your hands. Add"]}]
+        },
+        {
+          "says": "Two readers added carrot, one grated and one shredded.",
+          "tried": [8, 17],
+          "change": [
+            {"step": "mix-batter", "add": {"item": "carrot", "note": "grated or shredded, amount not given"}},
+            {"step": "mix-batter", "replace": ["Add the noodles and cabbage to the eggs", "Add the noodles, cabbage and carrot to the eggs"]}
+          ]
+        },
+        {
+          "says": "One reader used a bagged coleslaw mix, sautéed with onion, and broke up the ramen before softening it. The pancakes were very tasty, and reminded them of egg foo young.",
+          "tried": [21],
+          "change": [
+            {"step": "soak-noodles", "replace": ["Put the noodles in a large, heatproof bowl.", "Break up the noodles and put them in a large, heatproof bowl."]},
+            {"step": "mix-batter", "item": "green cabbage", "remove": true},
+            {"step": "mix-batter", "add": {"item": "coleslaw mix", "note": "1 bag, size not given"}},
+            {"step": "mix-batter", "add": {"item": "onion", "note": "amount not given"}},
+            {"step": "mix-batter", "replace": ["Drain the noodles", "Sauté the coleslaw mix with the onion. Drain the noodles"]},
+            {"step": "mix-batter", "replace": ["Add the noodles and cabbage to the eggs", "Add the noodles and coleslaw mixture to the eggs"]}
+          ]
+        },
+        {
+          "says": "Two readers used Just Egg, a plant-based egg, and it worked great. The carton says 3 tablespoons for each egg, and one of them would use 1/4 cup for each next time.",
+          "tried": [2, 10],
+          "change": [
+            {"step": "season-eggs", "item": "eggs", "set": {"item": "plant-based egg", "qty": "24 tablespoons", "note": "such as Just Egg"}},
+            {"step": "season-eggs", "replace": ["Whisk and season the eggs", "Whisk and season the plant-based egg"]},
+            {"step": "season-eggs", "replace": ["Whisk the eggs in a large bowl until combined.", "Whisk the plant-based egg in a large bowl."]}
+          ]
+        },
+        {
+          "says": "Several readers had no trouble flipping the pancakes, one of them without a plate. Another took a few pancakes to get the hang of it.",
+          "tried": [3, 11, 12, 30]
+        },
+        {
+          "says": "One reader flipped the pancake onto the pan’s lid and slipped it right back into the pan, without a problem.",
+          "tried": [2],
+          "change": [
+            {
+              "step": "cook-second-side",
+              "replace": [
+                "Uncover the skillet and top it with a plate that is slightly bigger than the skillet. Flip confidently, so that the pancake lands on the plate with its cooked side up.",
+                "Flip the pancake confidently onto the skillet’s lid, so that its cooked side is up."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "If you are timid about flipping a heavy pan, one reader suggests sliding the pancake onto a plate, putting another plate on top, flipping the two together, and sliding the pancake back into the pan. Another reader did this, and it worked.",
+          "tried": [18, 24],
+          "change": [
+            {
+              "step": "cook-second-side",
+              "replace": [
+                "Uncover the skillet and top it with a plate that is slightly bigger than the skillet. Flip confidently, so that the pancake lands on the plate with its cooked side up.",
+                "Uncover the skillet and slide the pancake onto a plate. Put another plate on top of the pancake and flip them together, so that the cooked side is up."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader advises against flipping the barely cooked top onto a plate. Slide the pancake, browned side down, onto the upturned lid and let it dry for 20 seconds, they say. Then turn the pan over on top of the pancake, and flip the whole thing back over.",
+          "said": [16],
+          "change": [
+            {
+              "step": "cook-second-side",
+              "replace": [
+                "Uncover the skillet and top it with a plate that is slightly bigger than the skillet. Flip confidently, so that the pancake lands on the plate with its cooked side up. Slide it back into the skillet and leave it to cook",
+                "Uncover the skillet and turn the lid upside down. Slide the pancake onto the lid, browned side down, and let it dry for 20 seconds. Turn the skillet upside down over the lid and pancake, then flip the whole thing back over. Leave the pancake to cook"
+              ]
+            }
+          ]
+        },
+        {"says": "There is no need for a plate, one reader says: flip the pancake as you would when frying eggs.", "tried": [15]},
+        {
+          "says": "To avoid flipping altogether, one reader suggests using a broiler-safe pan and putting it under the broiler once the first side is done, as you would for a frittata.",
+          "said": [22],
+          "change": [
+            {"step": "cook-first-side", "replace": ["Heat a small nonstick skillet", "Heat a small broiler-safe skillet"]},
+            {"step": "cook-second-side", "replace": ["Flip the pancake and cook the other side", "Broil the top of the pancake"]},
+            {
+              "step": "cook-second-side",
+              "replace": [
+                "Uncover the skillet and top it with a plate that is slightly bigger than the skillet. Flip confidently, so that the pancake lands on the plate with its cooked side up. Slide it back into the skillet and leave it to cook over medium heat, uncovered, for another 3 to 4 minutes.",
+                "Uncover the skillet and slide it under the broiler to cook the top, as you would a frittata. The reader does not say for how long."
+              ]
+            },
+            {"step": "cook-second-side", "minutes": {"wait": "until ready"}}
+          ]
+        },
+        {"says": "Extra-wide spatulas made for okonomiyaki work great, one reader says. Another bought one 6 1/2 by 7 inches to flip classic okonomiyaki.", "tried": [19, 26]},
+        {"says": "For flipping onto a big dinner plate, one reader wears silicone oven gloves, which make it feel very safe. They do this with a Spanish tortilla in a 10-inch skillet.", "said": [23]},
+        {
+          "says": "Two readers cooked half the recipe as one pancake in a 10-inch pan. For one of them it flipped easily and looked beautiful.",
+          "tried": [17, 30]
+        },
+        {
+          "says": "One reader got four pancakes from half the recipe, each 3/8 inch thick and about 7 inches across, fried in a large cast-iron skillet.",
+          "tried": [3]
+        },
+        {"says": "Smaller pans make the pancakes easier to flip, says one reader, who has made them in both small and large ones.", "tried": [8]},
+        {
+          "says": "One reader makes a quarter of the recipe for a fast breakfast. They heat the noodles and water in the microwave, and cut the pancake into quarters in the pan to flip it. They leave out the extra salt and add onion powder.",
+          "tried": [7],
+          "change": [
+            {"step": "season-eggs", "item": "salt", "remove": true},
+            {"step": "season-eggs", "add": {"item": "onion powder", "note": "amount not given"}},
+            {
+              "step": "soak-noodles",
+              "replace": ["Pour the just-boiled water over them and soak for 7 to 8 minutes.", "Add the water and heat them in the microwave. The reader does not say for how long."]
+            },
+            {"step": "soak-noodles", "item": "water", "set": {"note": null}},
+            {"step": "soak-noodles", "minutes": {"wait": "until ready"}},
+            {
+              "step": "cook-second-side",
+              "replace": [
+                "Uncover the skillet and top it with a plate that is slightly bigger than the skillet. Flip confidently, so that the pancake lands on the plate with its cooked side up. Slide it back into the skillet and leave it to cook",
+                "Uncover the skillet, cut the pancake into quarters in the pan and flip each one. Leave them to cook"
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader swaps vermicelli for the ramen, and highly recommends it. It gives a texture like a crab cake, which they say the ramen does not.",
+          "tried": [15]
+        },
+        {"says": "Readers also used brown rice ramen, which one loved, and protein ramen.", "tried": [10, 13]},
+        {
+          "says": "Two readers who had used flour in okonomiyaki before liked having noodles instead.",
+          "tried": [14, 29]
+        },
+        {
+          "says": "One reader’s Japanese friend makes this without any noodles, with whatever vegetables are in the fridge alongside the cabbage. The reader liked it with noodles too, and says to make smaller pancakes.",
+          "tried": [5]
+        },
+        {
+          "says": "One reader had no scallions, and sautéed some shallots and garlic to use instead. The pancakes were delicious.",
+          "tried": [6],
+          "change": [
+            {"step": "season-eggs", "item": "scallions", "remove": true},
+            {"step": "season-eggs", "add": {"item": "shallots", "note": "sautéed, amount not given"}},
+            {"step": "season-eggs", "add": {"item": "garlic", "note": "sautéed, amount not given"}},
+            {"step": "serve", "item": "scallion", "remove": true},
+            {"step": "serve", "replace": ["scatter the sesame seeds and scallions over the top", "scatter the sesame seeds over the top"]}
+          ]
+        },
+        {
+          "says": "One reader added some shrimp to the pancakes before the flip, and they cooked through without any trouble.",
+          "tried": [29],
+          "change": [
+            {"step": "cook-second-side", "add": {"item": "shrimp", "note": "amount not given"}},
+            {"step": "cook-second-side", "replace": ["Uncover the skillet and top it", "Uncover the skillet, add the shrimp to the pancake and top it"]}
+          ]
+        },
+        {"says": "One reader may add crab next time.", "said": [30]},
+        {
+          "says": "The sauces matter, several readers say. One calls them a must, one definitely recommends them, and one says the Kewpie mayonnaise makes a huge difference and balances everything.",
+          "tried": [7, 11, 12]
+        },
+        {
+          "says": "Readers tried other toppings: sriracha mixed into ordinary mayonnaise, spicy Kewpie, vegan mayonnaise with sriracha and homemade chile crisp, sriracha with furikake and Kewpie, and barbecue sauce mixed with tahini when there was no Sriracha.",
+          "tried": [6, 8, 10, 12, 15]
+        },
+        {
+          "says": "A little bonito flake sprinkled on top just before serving adds another dimension of umami, one reader says.",
+          "said": [27],
+          "change": [
+            {"step": "serve", "add": {"item": "bonito flakes", "note": "a little"}},
+            {"step": "serve", "replace": ["scallions over the top.", "scallions over the top. Sprinkle on the bonito flakes just before serving."]}
+          ]
+        },
+        {
+          "says": "One reader suggests a quick okonomiyaki sauce: 4 parts ketchup, 3 parts Worcestershire sauce, 2 parts oyster sauce and 1 part sugar or rice wine vinegar, refrigerated for about 1 hour. It keeps well in the refrigerator. They use it with Kewpie mayonnaise and Everything Bagel seasoning, on classic okonomiyaki.",
+          "tried": [19]
+        },
+        {
+          "says": "Two picky children, 5 and 9, loved this cut like a pizza, with ranch dressing. They had no idea they were eating cabbage.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader found it okay as written, and would add more things to the mix next time. Half a recipe left them with enough for 3 more days.",
+          "tried": [9]
+        },
+        {"says": "One reader thinks this would be excellent with Indian seasonings, made smaller to eat with your fingers, perhaps with a yogurt dip on the side.", "said": [21]},
+        {
+          "says": "One reader, just back from Hiroshima, finds this closer to Korean seafood pancakes than to the dish they had there. Another, who loves Korean pajeon made with zucchini, says this satisfies the same craving when zucchini is out of season.",
+          "tried": [3],
+          "said": [28]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 20, 25]
+}

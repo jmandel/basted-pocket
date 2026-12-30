@@ -3,11 +3,6 @@
   "sourceHash": "dd8d875d62a3",
   "misfits": [
     {
-      "source": "1 batch Matcha Shokupan dough … Make the Matcha Shokupan dough according to the recipe.",
-      "problem": "An ingredient that is another recipe on the same site. It is also in this collection (870e84c8a8c4a88c), but nothing can link to it, and its ingredients are missing from the shopping list.",
-      "did": "Listed \"matcha shokupan dough\" and said that it is a separate recipe."
-    },
-    {
       "source": "You can make larger or smaller buns, by dividing the dough into 4's or 8's.",
       "problem": "Another way to do one step, away from the step. No baking time is given for the other sizes.",
       "did": "Put it in an \"or\" aside at the cutting step."
@@ -26,7 +21,7 @@
         {"item": "wire cooling rack"}
       ],
       "before": [
-        {"title": "Make the dough first", "text": "The matcha shokupan dough is a separate recipe, also from Sift & Simmer. It is made with tangzhong, which gives the buns a tender, light texture that keeps well for a few days.", "source": ["1.1", "page.11", "page.14"]},
+        {"title": "Make the dough first", "text": "The matcha shokupan dough is a separate recipe, also from Sift & Simmer. It is made with tangzhong, which gives the buns a tender, light texture that keeps well at room temperature for a few days.", "source": ["1.1", "page.11", "page.14"]},
         {"title": "Weigh the ingredients", "text": "For accuracy, use the metric weights when they are given.", "source": ["page.53"]}
       ],
       "steps": [
@@ -34,7 +29,7 @@
           "id": "make-dough",
           "part": "Dough",
           "title": "Make the matcha shokupan dough",
-          "instruction": "Make the matcha shokupan dough according to its own recipe, and let it rise.",
+          "instruction": "Make the matcha shokupan dough according to its own recipe, as far as the point where it has risen and is ready to be deflated.",
           "ingredients": [{"qty": "1 batch", "item": "matcha shokupan dough", "recipe": "870e84c8a8c4a88c"}],
           "makes": "risen matcha dough",
           "source": ["1.1", "3.1"]
@@ -107,8 +102,9 @@
           "instruction": "Once the buns are puffy, take off the plastic wrap and bake them at 350°F (177°C) for 20 to 22 minutes. If the tops are browning too quickly, cover them with foil halfway through.",
           "minutes": {"wait": 20},
           "ingredients": [{"from": "puffy buns"}],
+          "asides": [{"kind": "know", "text": "In its overview of the steps, the page covers the tops with foil about halfway through without saying that it depends on how brown they are."}],
           "makes": "baked buns",
-          "source": ["9.1", "9.2"]
+          "source": ["9.1", "9.2", "page.27"]
         },
         {
           "id": "cool-buns",
@@ -153,16 +149,16 @@
           "text": "Chinese sesame paste is made from toasted white sesame seeds. It is darker and browner than tahini, with a nuttier flavor. You can find it and black sesame powder at Asian supermarkets or large grocery stores.",
           "source": ["page.16", "page.18"]
         },
-        {"title": "The flavor", "text": "These are a twist on cinnamon buns. The filling tastes like Chinese black sesame soup, and the dough is flavored with matcha.", "source": ["intro.1", "intro.2", "page.10", "page.12"]}
+        {"title": "The flavor", "text": "These are a twist on cinnamon buns, with black sesame and sugar for the filling in place of cinnamon sugar, and matcha in the dough. If you enjoy the flavor of Chinese black sesame soup, this is an extension of it.", "source": ["intro.1", "intro.2", "page.10", "page.12"]}
       ],
       "readers": [
         {
-          "says": "Asked how to make the filling with just the black sesame powder, the author, Michelle, says you could leave out the tahini. She found, though, that the paste really helps the powder stick to the buns and not leak all over.",
-          "said": ["live.13"]
+          "says": "Asked how to make the filling with just the black sesame powder, the author, Michelle, highly recommends the tahini. She says you could leave it out, but she found that the paste really helps the powder stick to the buns and not leak all over.",
+          "said": [["live.32", "live.13"]]
         },
         {
           "says": "To make the filling without tahini, the author, Michelle, says you can use honey in its place and leave out the granulated sugar.",
-          "said": ["live.13"],
+          "said": [["live.32", "live.13"]],
           "change": [
             {"step": "make-filling", "item": "tahini", "remove": true},
             {"step": "make-filling", "add": {"item": "honey", "note": "in place of the sesame paste, amount not given"}},

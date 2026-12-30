@@ -83,7 +83,7 @@
             {"item": "black pepper", "note": "freshly ground"}
           ],
           "makes": "garam masala dressing",
-          "source": ["4.1"]
+          "source": ["4.1", "line.14"]
         },
         {
           "id": "dress-and-serve",
@@ -132,7 +132,7 @@
         },
         {"says": "One reader found there was not enough dressing, and wanted extra to drizzle. It was their only complaint.", "tried": [19]},
         {
-          "says": "One reader had some cauliflower and beets to use up, and replaced some of the carrots with them. It was as excellent as the original. They also left out the garam masala that time.",
+          "says": "One reader had some cauliflower and beets to use up, and replaced some of the carrots with them. They found both versions excellent. They also used other spices in place of the garam masala that time.",
           "tried": [1],
           "change": [
             {
@@ -143,7 +143,12 @@
             {"step": "roast-carrots", "add": {"item": "cauliflower", "note": "amount not given"}},
             {"step": "roast-carrots", "add": {"item": "beets", "note": "amount not given"}},
             {"step": "roast-carrots", "replace": ["Put the carrots in a large bowl.", "Put the carrots, cauliflower and beets in a large bowl."]},
-            {"step": "roast-carrots", "replace": ["Transfer the carrots to", "Transfer the vegetables to"]}
+            {"step": "roast-carrots", "replace": ["Transfer the carrots to", "Transfer the vegetables to"]},
+            {"step": "roast-carrots", "replace": ["Roast the carrots", "Roast the vegetables"]},
+            {"step": "roast-carrots", "makes": "roasted vegetables"},
+            {"step": "cool-and-combine", "item": "roasted carrots", "remove": true},
+            {"step": "cool-and-combine", "add": {"from": "roasted vegetables"}},
+            {"step": "cool-and-combine", "replace": ["Put the carrots and lentils", "Put the roasted vegetables and lentils"]}
           ]
         },
         {
@@ -161,20 +166,20 @@
           "says": "One reader used curry powder in place of the garam masala, and loved it.",
           "tried": [11],
           "change": [
-            {"step": "whisk-dressing", "item": "garam masala", "set": {"item": "curry powder"}},
+            {"step": "whisk-dressing", "item": "garam masala", "set": {"item": "curry powder", "qty": null, "note": "amount not given"}},
             {"step": "whisk-dressing", "replace": [" Use less garam masala if you don’t completely love it.", ""]}
           ]
         },
         {
-          "says": "One reader did not skimp on the garam masala, and was glad to have used the full teaspoon. For another, the dressing was the favorite part.",
-          "tried": [6, 19]
+          "says": "One reader did not skimp on the garam masala, and was glad to have used the full teaspoon. For another, the dressing was the favorite part, and a third found it really tasty and an excellent match for the rest of the salad.",
+          "tried": [6, 13, 19]
         },
         {
           "says": "Two readers have used spinach. One put it in place of the arugula, and it worked well. The other uses whatever greens are on hand.",
           "tried": [5, 12],
           "change": [
             {"step": "cool-and-combine", "item": "baby arugula", "remove": true},
-            {"step": "cool-and-combine", "add": {"qty": "2 cups", "item": "fresh spinach", "note": "firmly packed"}}
+            {"step": "cool-and-combine", "add": {"item": "fresh spinach", "note": "amount not given"}}
           ]
         },
         {
@@ -182,7 +187,7 @@
           "tried": [12, 16],
           "change": [
             {"step": "cool-and-combine", "item": "baby arugula", "remove": true},
-            {"step": "cool-and-combine", "add": {"qty": "2 cups", "item": "kale", "note": "chopped, firmly packed"}}
+            {"step": "cool-and-combine", "add": {"item": "kale", "note": "chopped, amount not given"}}
           ]
         },
         {
@@ -190,7 +195,7 @@
           "tried": [12],
           "change": [
             {"step": "cool-and-combine", "item": "baby arugula", "remove": true},
-            {"step": "cool-and-combine", "add": {"qty": "2 cups", "item": "chard", "note": "firmly packed"}}
+            {"step": "cool-and-combine", "add": {"item": "chard", "note": "amount not given"}}
           ]
         },
         {
@@ -210,7 +215,7 @@
           "says": "One reader used an old bottle of pomegranate vinegar from Trader Joe’s in place of both the cider vinegar and the pomegranate molasses, and found the salad delicious.",
           "tried": [9],
           "change": [
-            {"step": "whisk-dressing", "item": "apple cider vinegar", "set": {"item": "pomegranate vinegar"}},
+            {"step": "whisk-dressing", "item": "apple cider vinegar", "set": {"item": "pomegranate vinegar", "qty": null, "note": "amount not given"}},
             {"step": "dress-and-serve", "item": "pomegranate molasses", "remove": true},
             {"step": "dress-and-serve", "replace": [" Drizzle with the pomegranate molasses, if you are using it, and offer", " Offer"]},
             {
@@ -267,7 +272,7 @@
           "says": "One reader finds it delicious with a soft poached egg on top.",
           "tried": [7],
           "change": [
-            {"step": "dress-and-serve", "add": {"item": "eggs", "note": "soft poached, for the top"}},
+            {"step": "dress-and-serve", "add": {"item": "eggs", "note": "soft poached, for the top, amount not given"}},
             {"step": "dress-and-serve", "replace": ["on the side.", "on the side. Top with a soft poached egg."]}
           ]
         },

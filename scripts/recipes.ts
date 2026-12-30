@@ -101,6 +101,7 @@ const digits = (s: string) => s
   .replace(/\bthree[- ]quarters of an? /gi, '3/4 ')
   .replace(/\b(?:the|an) (?:remaining|extra|additional|other) (?=(?:teaspoon|tablespoon|cup)\b)/gi, '1 ')
   .replace(/⁄/g, '/')
+  .replace(/(?<!half )\ban inch\b/gi, '1 inch')
   .replace(/([\d½¼¾⅓⅔]) (?:heaping|heaped|rounded|level|scant|packed) (?=tea|table|tsp|tbsp|cup)/gi, '$1 ')
   .replace(/\b(\d{2,}) ?[x×] ?(?=\d+ ?cm)/gi, '$1 cm x ')
   .replace(/(\d)[oº] ?([CF])\b/g, '$1°$2')
@@ -183,7 +184,7 @@ function leadingAmount(line: string): string | undefined {
 
 const FIELDS = {
   file: ['id', 'sourceHash', 'basis', 'title', 'description', 'totalMinutes', 'yield', 'corrections', 'incomplete', 'misfits', 'readersSkipped', 'recipes'],
-  recipe: ['name', 'yield', 'totalMinutes', 'steps', 'buy', 'equipment', 'before', 'notes', 'readers'], whole: ['qty', 'item', 'note', 'gives', 'part'],
+  recipe: ['name', 'yield', 'totalMinutes', 'steps', 'buy', 'equipment', 'before', 'notes', 'readers'], whole: ['qty', 'also', 'item', 'note', 'gives', 'part'],
   tool: ['item', 'qty', 'grows', 'note'],
   finding: ['says', 'tried', 'said', 'against', 'change'], change: ['step', 'recipe', 'minutes', 'addStep', 'removeStep', 'makes', 'replace', 'item', 'set', 'remove', 'add'],
   step: ['id', 'part', 'title', 'optional', 'instruction', 'during', 'minutes', 'ingredients', 'asides', 'makes', 'source'],
@@ -407,7 +408,8 @@ function check(overlay: Overlay, id: string): Result {
   const everything = [scraped.flatMap(r => [...r.lines!.map(l => l.item), ...r.steps.map(s => s.instruction)]), live?.text ?? '', readableText(loadScraped(id)?.main_html_content ?? ''), ...sourceSentences(id, scraped).values()].flat().join(' ').toLowerCase().replace(/[’‘]/g, "'");
   for (const b of overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i)))) {
     // "French or helda beans" names French beans.
-    const apart = (n: string) => { const w = n.split(' '); return w.length === 2 && new RegExp(`\\b${w[0]!.replace(/[^a-z']/g, '.')} ?(?:(?:or|and)|,[^.]{0,60}? (?:or|and)) [a-z -]{0,25}${w[1]!.replace(/[^a-z']/g, '.')}`).test(everything); };
+    const plainWord = (w: string) => w.replace(/[^a-z']/g, '.');
+    const apart = (n: string) => { const w = n.split(' ').map(plainWord); return w.length > 1 && new RegExp(`\\b${w.slice(0, -1).join(' ')}(?: [a-z-]+)?(?: (?:or|and)|,[^.]{0,60}? (?:or|and)) [a-z -]{0,25}${w.at(-1)}`).test(everything); };
     if (!names(b.item).some(n => everything.includes(n) || apart(n)) && !(overlay.corrections ?? []).some(c => c.includes(b.item))) errors.push(`the source never names ${b.item}`);
   }
   if (scraped.length === overlay.recipes.length) {
@@ -485,7 +487,7 @@ function check(overlay: Overlay, id: string): Result {
   for (const { b } of overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => ({ b }))))) {
     if (!ownNames(b.item).some(n => everything.includes(n))) look.push(`is "${b.item}" what the source means? It never uses that name`);
   }
-  const pageNumbers = numbers([...original.values(), ...(live?.recipes ?? []).flatMap(r => [r.yield, r.totalMinutes])].join(' ') + ' ' + scraped.flatMap(r => [r.yield, r.totalMinutes, ...r.lines!.map(l => l.item)]).join(' '));
+  const pageNumbers = numbers([...original.values(), ...(live?.recipes ?? []).flatMap(r => [r.yield, r.totalMinutes])].join(' ') + ' ' + scraped.flatMap(r => [r.yield, r.totalMinutes, r.totalMinutes && `${Math.floor(r.totalMinutes / 60)} ${r.totalMinutes % 60}`, ...r.lines!.map(l => l.item)]).join(' '));
   for (const c of overlay.corrections ?? []) for (const n of numbers(c.replace(/\d{4}-\d{2}-\d{2}/g, ''))) if (!pageNumbers.has(n)) look.push(`a correction says ${Number(n)}, which is nowhere in the source: "${c.slice(0, 120)}"`);
   const pointer = [...original.values()].concat(scraped.flatMap(r => r.lines!.map(l => l.item))).find(t => /\bsee (?:the )?(?:tips?|notes?)\b/i.test(t));
   if (pointer && ![...carried].some(n => n.startsWith('live.')) && !/\b(?:tip|note)s?\b/i.test([...(overlay.corrections ?? []), ...(overlay.recipes.flatMap(r => [...(r.notes ?? []), ...(r.before ?? [])]).map(n => n.text))].join(' '))) look.push(`the source points to a tip or note ("${pointer.slice(0, 90)}"); if it was not saved, say so in corrections`);

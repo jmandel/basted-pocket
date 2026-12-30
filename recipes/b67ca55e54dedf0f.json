@@ -5,7 +5,9 @@
     "The page gives the water temperature as 176 to 185°F (80 to 85°C) in the recipe and as 176 to 194°F (80 to 90°C) in the advice above it. The step uses the recipe’s, and says so.",
     "The page gives three kneading times: about 5 minutes in the recipe, about 10 minutes in its list of equipment, and at least 5 minutes by hand or about 3 minutes in a stand mixer in its questions. The step uses the recipe’s, and lists the others.",
     "For rolling with a pasta machine, the page gives a first thickness of ¾ cm or ½ inch, which are not the same. Both are kept.",
-    "The recipe never says what to do with the scraps of dough after setting them aside. The page’s ideas for leftover dough are in the notes."
+    "The recipe never says what to do with the scraps of dough after setting them aside. The page’s ideas for leftover dough are in the notes.",
+    "The page gives the resting time as about 30 minutes in the recipe, and 20 to 30 minutes in its questions. The step uses the recipe’s, and says so.",
+    "The page describes one filling on the author’s site as “spicy lentil and sun-dried potato”. The note keeps its words."
   ],
   "misfits": [
     {
@@ -40,8 +42,8 @@
         },
         {
           "title": "Weigh the flour",
-          "text": "Weigh the ingredients if you can. The results are very consistent, and it is easier and quicker. Measuring flour by the cup is very inaccurate. Depending on how you fill it, 1 US cup of flour can weigh from 120 to 140 g, so with 4 cups you could add as much as 1/2 cup too much.",
-          "source": ["4.4", "page.13", "page.48", "page.49", "page.50"]
+          "text": "Weigh the ingredients if you can. The results are very consistent, and it is easier and quicker. Measuring flour by the cup is very inaccurate. Depending on how you fill it, 1 US cup of flour can weigh from 120 to 140 g, so with 4 cups you could add as much as 1/2 cup too much. The page’s cup is a US cup of 240 ml, not a European one of 250 ml.",
+          "source": ["4.4", "page.13", "page.48", "page.49", "page.50", "page.51"]
         },
         {
           "title": "How many it makes",
@@ -54,7 +56,7 @@
           "id": "mix-flour",
           "part": "Dough",
           "title": "Mix the flour and salt",
-          "instruction": "Put the flour and salt in a large bowl and mix them together.",
+          "instruction": "Put the flour and salt in a large bowl and mix them together. The dough should be seasoned too, not only the filling.",
           "ingredients": [
             {"qty": "4 cups", "also": ["500 g", "17.5 ounces"], "item": "all-purpose flour", "note": "spooned and leveled"},
             {"qty": "1 teaspoon", "item": "salt"}
@@ -91,7 +93,7 @@
           "id": "knead-dough",
           "part": "Dough",
           "title": "Mix and knead the dough",
-          "instruction": "Pour the hot water and butter into the flour and mix with a wooden spoon until roughly combined. Knead with your hands, in a stand mixer with the dough hook, or in a food processor with the dough blade, for about 5 minutes. The dough should be smooth, soft and elastic, and should not stick to your hands. If it is too dry, add some water. If it is too wet, add a little flour. If it already forms a ball and is relatively smooth but still tough, it is not ready, so keep kneading until it is soft and elastic. It will be even softer after it rests.",
+          "instruction": "Pour the hot water and butter into the flour and mix with a wooden spoon until roughly combined. Knead with your hands, in a stand mixer with the dough hook, or in a food processor with the dough blade, for about 5 minutes. The dough should be smooth, soft and elastic, and should not stick to your hands. It should be perfect if you followed the recipe, especially if you weighed the ingredients. But if it is too dry, add some water, and if it is too wet, add a little flour. If it already forms a ball and is relatively smooth but still tough, it is not ready, so keep kneading until it is soft and elastic. It will be even softer after it rests.",
           "minutes": {"active": 5},
           "ingredients": [
             {"from": "salted flour"},
@@ -102,7 +104,7 @@
           "asides": [
             {
               "kind": "know",
-              "text": "Good kneading is one of the most important things here. Go by how the dough feels, since it can take longer or shorter. The page also gives a minimum of 5 minutes by hand or about 3 minutes in a stand mixer, and in another place about 10 minutes."
+              "text": "Good kneading is one of the most important things here. Go by how the dough feels, since it can take longer or shorter. The page also gives a minimum of 5 minutes by hand or about 3 minutes in a stand mixer, and in another place about 10 minutes. The author prefers a stand mixer to a food processor."
             }
           ],
           "makes": "kneaded dough",
@@ -115,7 +117,7 @@
           "instruction": "Wrap the dough in plastic wrap so it does not dry out, and leave it to rest for about 30 minutes. After that it will be much softer and easy to roll out.",
           "minutes": {"wait": 30},
           "ingredients": [{"from": "kneaded dough"}],
-          "asides": [{"kind": "careful", "text": "Dough that has not rested can be too elastic, and shrinks as you try to roll it out."}],
+          "asides": [{"kind": "careful", "text": "Dough that has not rested can be too elastic, and shrinks as you try to roll it out. Elsewhere, the page gives the rest as 20 to 30 minutes."}],
           "makes": "rested dough",
           "source": ["5.1", "page.15", "page.87"]
         },
@@ -128,11 +130,11 @@
           "asides": [
             {
               "kind": "know",
-              "text": "The thickness is a matter of taste. The author likes her dough not very thin, but not very thick either, so she can taste it along with lots of filling. She really dislikes it too thick, and says thinly rolled dough literally melts in your mouth. Roll it evenly, or the pierogi will come out in different sizes."
+              "text": "The thickness is a matter of taste. The author likes her dough not very thin, but not very thick either, so she can taste it along with lots of filling. She really dislikes it too thick, and says thinly rolled dough literally melts in your mouth. Roll it evenly, or the pierogi will come out in different sizes. If the dough is the same thickness, small and big ones can be cooked the same way."
             },
             {
               "kind": "or",
-              "text": "Roll the dough with a pasta machine. It has to be at room temperature, smooth, and well sprinkled with flour, or it will tear. Roll it out slightly with a rolling pin first, to about ½ inch or ¾ cm (the page gives both, and they are not the same). The author then puts it straight through setting 4 of her KitchenAid pasta roller, without working up through the settings, because dough without egg is easier to roll."
+              "text": "Roll the dough with a pasta machine. It has to be at room temperature, smooth, and well sprinkled with flour, or it will tear. Roll it out slightly with a rolling pin first, to about ½ inch or ¾ cm (the page gives both, and they are not the same). The author then puts it straight through setting 4 of her KitchenAid pasta roller, without working up through the settings, because dough without egg is easier to roll. The author finds rolling by hand just as easy."
             }
           ],
           "makes": "rolled dough",
@@ -194,7 +196,7 @@
         },
         {
           "title": "Fillings",
-          "text": "The most popular pierogi are filled with potato and cheese, sauerkraut and mushrooms, or meat. In summer they are filled with fruit, such as strawberries or blueberries. The author’s site also has recipes for cheddar and potato, for spinach, feta, potato and onion, for spicy lentils with sun-dried tomatoes, and for porcini.",
+          "text": "The most popular pierogi are filled with potato and cheese, sauerkraut and mushrooms, or meat. In summer they are filled with fruit, such as strawberries or blueberries. The author’s site also has recipes for cheddar and potato, for spinach, feta, potato and onion, for “spicy lentil and sun-dried potato”, and for porcini.",
           "source": ["page.6", "page.90", "page.91", "page.92", "page.93", "page.94", "page.95"]
         },
         {
@@ -239,6 +241,11 @@
           "source": ["page.5", "page.6", "page.9"]
         },
         {
+          "title": "Baked pierogi",
+          "text": "Pierogi can also be baked. Wrap the filling in shortbread pastry and bake until golden. This kind is not that popular, but in some regions people make it.",
+          "source": ["page.75"]
+        },
+        {
           "title": "With children",
           "text": "Try making pierogi with your kids. The author thinks rolling the dough, cutting out rounds and shaping the pierogi is fascinating for every child.",
           "source": ["page.30"]
@@ -252,6 +259,14 @@
         {
           "says": "Several readers weighed the ingredients. Two say the dough came out perfect or rolled out beautifully, and another found that weighing worked best. One of them weighed even the salt, and still added small amounts of flour because the dough was a little sticky.",
           "tried": [4, 7, 9, "live.34", "live.35"]
+        },
+        {
+          "says": "Several readers found the dough easy to work with. One has tried several pierogi recipes and says this dough is by far the easiest, and for another it is the only one that has worked.",
+          "tried": [1, 5, 8, "live.34", "live.36"]
+        },
+        {
+          "says": "One reader had just made a dough with eggs, melted butter and sour cream and no liquid, and it was awful. This recipe worked for them, and is now their go-to.",
+          "tried": ["live.34"]
         },
         {"says": "One reader found the dough easy to correct in the way the recipe describes.", "tried": [5]},
         {
@@ -282,7 +297,7 @@
           "tried": [3]
         },
         {
-          "says": "One reader boiled the pierogi for 3 minutes, fried them in some vegetable oil, and served them with sour cream. They think these were the best they have ever eaten.",
+          "says": "One reader boiled the pierogi for 3 minutes, fried them in some vegetable oil, and served them with sour cream. They do not say whether the 3 minutes were counted from when the pierogi floated. They think these were the best they have ever eaten.",
           "tried": [4],
           "change": [
             {"step": "cook-pierogi", "minutes": {"active": 3, "per": "batch"}},
@@ -307,5 +322,5 @@
       ]
     }
   ],
-  "readersSkipped": [2, "live.36", "live.37", "live.40"]
+  "readersSkipped": [2, "live.37", "live.40"]
 }

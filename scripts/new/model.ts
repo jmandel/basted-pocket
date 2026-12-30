@@ -109,7 +109,7 @@ export interface Recipe {
 }
 
 /** One thing to buy, and the rows of the steps, by name, that all come from it. With `part`, only the rows of that part. */
-export interface Whole { qty: string; item: string; note?: string; gives: string[]; part?: string }
+export interface Whole { qty: string; also?: string | string[]; item: string; note?: string; gives: string[]; part?: string }
 
 /** One entry in the list at the top of a recipe: the same food from several steps is added together. */
 export type Needed = (Bought | Choice) & { part?: string };
