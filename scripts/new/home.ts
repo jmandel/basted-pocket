@@ -83,6 +83,8 @@ function update() {
     note.hidden = !lines.length;
     note.textContent = lines.length ? 'Uses ' + lines.join('; ') : '';
     if (about) about.hidden = lines.length > 0;
+    // The tags already chosen are the same on every card.
+    for (const a of entry.card.querySelectorAll<HTMLElement>('a[data-tag]')) a.hidden = tags.includes(a.dataset.tag!);
   }
   grid.append(...found.map(f => f.entry.card));
 

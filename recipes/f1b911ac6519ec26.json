@@ -1,0 +1,79 @@
+{
+  "id": "f1b911ac6519ec26",
+  "sourceHash": "c7d49bd1110b",
+  "misfits": [
+    {
+      "source": "salted water",
+      "problem": "No amount is given for the salt or the water.",
+      "did": "Listed the salt without an amount."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Dan Dan Noodle Salad",
+      "yield": "Serves 4",
+      "totalMinutes": 25,
+      "steps": [
+        {
+          "id": "boil-water",
+          "title": "Boil a large pot of salted water",
+          "instruction": "Bring it to a boil for the noodles and vegetables.",
+          "ingredients": [{"item": "sea salt"}],
+          "makes": "boiling salted water"
+        },
+        {
+          "id": "cut-bok-choy",
+          "during": "boil-water",
+          "title": "Cut and rinse the bok choy",
+          "instruction": "Separate the white parts from the green leaves and slice the white parts into thick pieces. Rinse well in a colander to wash out any grit, then drain. Keep the whites and leaves apart.",
+          "ingredients": [{"qty": "10 ounces", "also": "about 4", "item": "baby bok choy"}],
+          "makes": ["bok choy whites", "bok choy leaves"]
+        },
+        {
+          "id": "cook-noodles",
+          "title": "Cook the noodles and vegetables",
+          "instruction": "Boil the ramen until al dente, following the packet for the time. About 1½ minutes before it is ready, add the bok choy whites and the corn. Just before the end, add the leaves and cook until wilted, about 20 seconds. Drain at once, rinse under cold running water and drain again. Leave to cool while you make the dressing.",
+          "ingredients": [
+            {"qty": "10 ounces", "item": "ramen noodles", "note": "fresh or frozen"},
+            {"qty": "2 cups", "also": "10 ounces", "item": "corn kernels", "note": "fresh, canned or thawed from frozen"},
+            {"from": "boiling salted water"},
+            {"from": "bok choy whites"},
+            {"from": "bok choy leaves"}
+          ],
+          "makes": "cooled noodles and vegetables"
+        },
+        {
+          "id": "make-dressing",
+          "title": "Make the dan dan dressing",
+          "instruction": "Whisk everything except the milk in a small bowl to a chunky paste. Whisk in 2 tablespoons of the milk, then a third if needed, until smooth and as pourable as cream.",
+          "ingredients": [
+            {"or": [{"qty": "2 tablespoons", "item": "Chinese sesame paste"}, {"qty": "2 tablespoons", "item": "tahini"}]},
+            {"or": [{"qty": "2 tablespoons", "item": "chile oil"}, {"qty": "2 tablespoons", "item": "chile crisp"}]},
+            {"or": [{"qty": "1 tablespoon", "item": "soy sauce"}, {"qty": "1 tablespoon", "item": "tamari"}]},
+            {"or": [{"qty": "2 teaspoons", "item": "black vinegar"}, {"qty": "2 teaspoons", "item": "rice vinegar"}]},
+            {"qty": "2 teaspoons", "item": "sugar"},
+            {"qty": "1 clove", "item": "garlic", "note": "grated"},
+            {"or": [{"qty": "2 to 3 tablespoons", "item": "nondairy milk", "note": "unsweetened, such as soy or oat"}, {"qty": "2 to 3 tablespoons", "item": "water"}]}
+          ],
+          "makes": "dan dan dressing"
+        },
+        {
+          "id": "toss-and-serve",
+          "title": "Toss and serve",
+          "instruction": "Put the noodles and vegetables in a large shallow bowl, add the dressing and toss to coat. Top with the sesame seeds, scallions and a few drops of chile oil. Taste, and add salt if needed. Serve at room temperature.",
+          "ingredients": [
+            {"from": "cooled noodles and vegetables"},
+            {"from": "dan dan dressing"},
+            {"qty": "2 tablespoons", "item": "toasted sesame seeds", "note": "white"},
+            {"qty": "2", "item": "scallions", "note": "thinly sliced"},
+            {"or": [{"qty": "a few drops", "item": "chile oil"}, {"qty": "a few drops", "item": "chile crisp"}], "note": "plus more to serve"},
+            {"item": "sea salt", "note": "to taste"}
+          ]
+        }
+      ],
+      "notes": [
+        "The dressing keeps for up to 2 days in a sealed jar in the fridge. It thickens there, so loosen it with a splash or two of milk or water before using."
+      ]
+    }
+  ]
+}

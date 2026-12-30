@@ -3,7 +3,8 @@
 import { copyFileSync, mkdirSync, writeFileSync } from 'fs';
 import sharp from 'sharp';
 import { writeExports } from './new/export.ts';
-import { formatMinutes, isMade, loadEntries, shoppingList, type Bought, type Entry, type Recipe, type Step } from './new/data.ts';
+import { formatMinutes, isChoice, isMade, loadEntries, madeBy, shoppingList, type Bought, type Choice, type Entry, type Recipe, type Step, eachBought } from './new/data.ts';
+import { others, tidy, view } from './new/lines.ts';
 import { findFood, FOODS, lineage } from './new/foods.ts';
 
 const OUT = 'dist/new';
@@ -79,24 +80,32 @@ ${entries.map(card).join('\n')}
 /** Ingredient lines for search. Broader and other names are added, so "chile" finds cayenne and "green onion" finds scallions. */
 function searchLines(r: Recipe): Array<string | [string, string]> {
   if (r.lines) return r.lines.map(l => l.item);
-  return shoppingList(r).flatMap(i => [i, ...(i.or ?? [])]).map(i => {
-    const key = findFood(i.item);
-    const other = key ? lineage(key).flatMap(k => [FOODS[k]!.name, ...(FOODS[k]!.aka ?? [])]).filter(n => n !== i.item) : [];
-    const text = [i.qty, i.item].filter(Boolean).join(' ');
+  return shoppingList(r).map(i => {
+    const v = view(i);
+    const keys = eachBought(i).flatMap(b => lineage(findFood(b.item) ?? ''));
+    const other = [...new Set([...eachBought(i).map(b => b.item), ...keys.flatMap(k => [FOODS[k]!.name, ...(FOODS[k]!.aka ?? [])]), v.note])].filter(n => n && n !== v.food);
+    const text = [v.qty, v.food].filter(Boolean).join(' ');
     return other.length ? [text, other.join(' ')] : text;
   });
 }
 
-/** One row per choice: the food at the left edge, its amount at the right. */
-function bought(i: Bought): string {
-  return [i, ...(i.or ?? [])].map((x: Omit<Bought, 'or'>, n) => {
-    const note = [x.metric, x.note, x.optional && 'optional'].filter(Boolean).join(', ');
-    return `<span class="row">${x.qty ? `<span class="amount q">${esc(tidy(x.qty))}</span> ` : ''}<span class="food">${n ? '<span class="note or">or </span>' : ''}<b>${esc(x.item)}</b>${note ? `<span class="note">, <span class="q">${esc(tidy(note))}</span></span>` : ''}</span></span>`;
-  }).join('');
+/** The plural to use when scaling makes one thing into several. */
+function many(i: Bought | Choice): string {
+  if (isChoice(i) || !/^\d+(?: (?:whole|large|medium|small))?$/.test(i.qty ?? '')) return '';
+  const food = FOODS[findFood(i.item) ?? ''];
+  return food?.plural ? ` data-one="${esc(food.name)}" data-many="${esc(food.plural)}"` : '';
 }
 
-const GLYPHS: Record<string, string> = { '1/2': '½', '1/4': '¼', '3/4': '¾', '1/3': '⅓', '2/3': '⅔', '1/8': '⅛', '3/8': '⅜', '5/8': '⅝', '7/8': '⅞' };
-const tidy = (s: string) => s.replace(/(?:(\d+) )?\b(\d\/\d)\b/g, (m, whole, f) => (GLYPHS[f] ? `${whole ?? ''}${GLYPHS[f]}` : m));
+const scaled = (s: string) => `<span class="q">${esc(s)}</span>`;
+
+/** The food at the left edge, its amount at the right. A choice with several amounts spells them out underneath. */
+function bought(i: Bought | Choice): string {
+  const v = view(i);
+  const amount = (s: string) => (v.fixed ? esc(s) : s.split(', ').map(scaled).join(', '));
+  const note = (v.also ? `, ${amount(v.also)}` : '') + (v.note ? `<span class="note">, ${esc(v.note)}</span>` : '') + (v.fixed ? '<span class="note">, the same for any number of servings</span>' : '');
+  const detail = v.detail ? `<span class="detail">${v.detail.map(p => (p.q ? scaled(p.text) : esc(p.text))).join('')}</span>` : '';
+  return `<span class="row">${v.qty ? `<span class="amount${v.fixed ? '' : ' q'}">${esc(v.qty)}</span> ` : ''}<span class="food"><b${many(i)}>${esc(v.food)}</b>${note}${detail}</span></span>`;
+}
 
 /** Inserts a heading whenever an item's part differs from the one before it. */
 function grouped<T extends { part?: string }>(items: T[], render: (item: T, i: number) => string): string {
@@ -104,10 +113,15 @@ function grouped<T extends { part?: string }>(items: T[], render: (item: T, i: n
 }
 
 function stepItem(step: Step, n: number, recipe: Recipe, at: string): string {
-  const number = (id: string) => recipe.steps.findIndex(s => s.id === id) + 1;
-  const rows = (step.ingredients ?? []).map(i => isMade(i)
-    ? `<li>${esc(recipe.steps[number(i.from) - 1]!.makes)} <span class="note">from step ${number(i.from)}</span></li>`
-    : `<li class="rows">${bought(i)}</li>`);
+  const maker = (name: string) => recipe.steps.findIndex(s => madeBy(s).includes(name));
+  const rows = (step.ingredients ?? []).flatMap(i => {
+    if (!isMade(i)) return [`<li class="rows">${bought(i)}</li>`];
+    const from = maker(i.from);
+    // What the last step just left in the bowl needs no reminder, unless only part of it is used.
+    if (from === n - 1 && madeBy(recipe.steps[from]!).length === 1 && !i.qty && !i.note) return [];
+    const note = [`from step ${from + 1}`, others(i.also), i.note && tidy(i.note)].filter(Boolean).join(', ');
+    return [`<li class="rows"><span class="row">${i.qty ? `<span class="amount q">${esc(tidy(i.qty))}</span> ` : ''}<span class="food">${esc(i.from)} <span class="note">${esc(note)}</span></span></span></li>`];
+  });
   // Said where the waiting starts, so it is read in time to use it.
   const meanwhile = recipe.steps.flatMap((s, k) => (step.id && s.during === step.id ? [k + 1] : []));
   return `<li class="step"><label><input type="checkbox" data-tick="${at}s${n}" aria-label="Step ${n + 1} done"><span class="n">${n + 1}</span>${step.title ? `<span class="title">${esc(step.title)}</span>` : ''}</label><div><p>${esc(step.instruction)}</p>${rows.length ? `<ul class="uses">${rows.join('')}</ul>` : ''}${meanwhile.length ? `<p class="meanwhile">While you wait, do step ${meanwhile.join(' and step ')}.</p>` : ''}</div></li>`;
@@ -118,7 +132,7 @@ const needed = (n: number, k: number, line: string) => `<li><label><input class=
 function recipeSection(r: Recipe, n: number, e: Entry): string {
   const only = e.recipes.length === 1;
   const facts = [r.totalMinutes && `<b>${formatMinutes(r.totalMinutes)}</b>`, r.yield && `<span data-yield>${esc(r.yield)}</span>`].filter(Boolean).join('');
-  return `<section class="recipe"${only ? ' data-only="1"' : ''}>
+  return `<section class="recipe" id="r${n}"${only ? ' data-only="1"' : ''}>
 ${only ? '' : `<h2>${esc(r.name)}</h2>${facts ? `<p class="meta">${facts}</p>` : ''}`}
 <div class="cook">
 <div class="need">
@@ -127,9 +141,10 @@ ${only ? '' : `<h2>${esc(r.name)}</h2>${facts ? `<p class="meta">${facts}</p>` :
 <button class="plain copy" type="button">Copy ingredients</button>
 </div>
 <div>
-<div class="head"><h3>Steps</h3>${n === 0 ? '<label class="awake" hidden><input class="tick" id="awake" type="checkbox">Keep screen on</label>' : ''}</div>
-<p class="hint" data-rest="${e.structured ? 'Pan sizes, times and amounts inside sentences are as written.' : 'Amounts written in these steps are not.'}" hidden></p>
+<div class="head"><h3>Steps</h3>${n === 0 ? '<p class="note" id="awake" hidden>Tick a step to keep the screen on.</p>' : ''}</div>
+<p class="hint" data-rest="${e.structured ? 'Pan sizes and times are as written.' : 'Amounts written in these steps are not.'}" hidden></p>
 <ol class="steps">${grouped(r.steps, (s, k) => stepItem(s, k, r, String(n)))}</ol>
+${each(r.notes ?? [], t => `<p class="keep">${esc(t)}</p>`)}
 </div>
 </div>
 </section>`;
@@ -146,7 +161,8 @@ function entryPage(e: Entry): string {
   const facts = [
     e.totalMinutes && `<b>${formatMinutes(e.totalMinutes)}</b>`,
     e.yield && `<b data-yield>${esc(e.yield)}</b>`,
-    `<span>${esc([e.author, e.source].filter(Boolean).join(', '))}</span>`,
+    `<span>${e.author ? `${esc(e.author)}, ` : ''}<a href="${esc(e.url)}">${esc(e.source)}</a></span>`,
+    e.video && `<a href="${esc(e.video)}">Video</a>`,
   ].filter(Boolean).join('');
   const main = `<main class="wrap page">
 <div class="lead${e.image ? '' : ' bare'}">
@@ -156,12 +172,13 @@ ${e.image ? `<img src="img/${e.id}-full.webp" alt="" width="1200" height="800">`
 <p class="meta">${facts}</p>
 ${e.description && !(e.text.length && !e.recipes.length) ? `<p class="about" id="about">${esc(e.description)}</p><button class="plain" id="more" type="button" aria-controls="about" hidden>Show full description</button>` : ''}
 ${e.tags.length ? `<p class="in">${tagLinks(e.tags)}</p>` : ''}
-<p class="links"><a class="open" href="${esc(e.url)}">Open original</a>${e.video ? `<a href="${esc(e.video)}">Watch the video</a>` : ''}<a href="${REPO}/blob/main/links.md?plain=1#L${e.linksLine}">Edit tags</a></p>
+${e.recipes.length > 1 ? `<ul class="jump">${each(e.recipes, (r, n) => `<li><a href="#r${n}">${esc(r.name)}</a>${r.totalMinutes ? ` ${formatMinutes(r.totalMinutes)}` : ''}</li>`)}</ul>` : ''}
 </div>
 </div>
 ${each(e.recipes, (r, n) => recipeSection(r, n, e))}
 ${e.recipes.length ? origin(e) : e.text.length ? `<section class="saved"><h2>Text saved from the page</h2>${each(e.text, t => `<p>${esc(t)}</p>`)}</section>` : ''}
 ${e.notes.length ? `<details><summary>${e.notes.length} reader ${e.notes.length === 1 ? 'note' : 'notes'}</summary><ul class="notes">${each(e.notes, n => `<li>${n.author ? `<b>${esc(n.author)}</b><br>` : ''}${esc(n.text)}</li>`)}</ul></details>` : ''}
+<p class="foot"><a href="${REPO}/blob/main/links.md?plain=1#L${e.linksLine}">Edit tags</a></p>
 </main>`;
   return layout({ title: `${e.title} - Basted Pocket`, bodyClass: 'recipe-page', id: e.id, search: 'Search recipes', main,
     head: `<link rel="alternate" type="application/json" href="${e.id}.json">\n<link rel="alternate" type="text/markdown" href="${e.id}.md">\n`, script: 'recipe.js' });

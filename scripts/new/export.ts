@@ -1,16 +1,12 @@
 /** Plain JSON and Markdown copies of the collection, for agents and scripts. */
 import { writeFileSync } from 'fs';
-import { formatMinutes, isMade, shoppingList, type Bought, type Entry, type Recipe } from './data.ts';
+import { eachBought, formatMinutes, isChoice, isMade, madeBy, shoppingList, type Bought, type Choice, type Entry, type Recipe } from './data.ts';
 import { findFood, FOODS, lineage } from './foods.ts';
+import { plain } from './lines.ts';
 
 const SITE = 'https://joshuamandel.com/basted-pocket/new/';
 
-const one = (i: Omit<Bought, 'or'>) =>
-  [i.qty, i.metric && `(${i.metric})`, i.item].filter(Boolean).join(' ') + [i.note, i.optional && 'optional'].filter(Boolean).map(n => `, ${n}`).join('');
-const line = (i: Bought) => [i, ...(i.or ?? [])].map(one).join(' or ');
-
-const items = (r: Recipe) => shoppingList(r).flatMap(i => [i, ...(i.or ?? [])]).map(i => findFood(i.item)).filter(k => k !== undefined);
-const foods = (e: Entry) => [...new Set(e.recipes.flatMap(items))];
+const foods = (e: Entry) => [...new Set(e.recipes.flatMap(shoppingList).flatMap(eachBought).map(b => findFood(b.item)).filter(k => k !== undefined))];
 
 function summary(e: Entry) {
   return {
@@ -32,12 +28,13 @@ function summary(e: Entry) {
   };
 }
 
+const named = (b: Bought) => ({ ...b, food: findFood(b.item), aisle: FOODS[findFood(b.item) ?? '']?.aisle });
+const withFoods = (i: Bought | Choice) => (isChoice(i) ? { ...i, or: i.or.map(o => (Array.isArray(o) ? o.map(named) : named(o))) } : named(i));
+
 /** `ingredients` is the shopping list. In recipe files it is added up from the steps, and each entry names its food. */
 const recipeJson = ({ lines, ...r }: Recipe) => ({
   ...r,
-  ingredients: lines
-    ? lines.map(l => ({ text: l.item }))
-    : shoppingList(r).map(i => ({ ...i, text: line(i), food: findFood(i.item), aisle: FOODS[findFood(i.item) ?? '']?.aisle })),
+  ingredients: lines ? lines.map(l => ({ text: l.item })) : shoppingList(r).map(i => ({ ...withFoods(i), text: plain(i) })),
 });
 
 function full(e: Entry) {
@@ -60,7 +57,7 @@ function recipeMarkdown(r: Recipe, showName: boolean): string {
   if (showName) out.push(`## ${r.name}`, '', ...(facts ? [facts, ''] : []));
   let part: string | undefined;
   out.push(`${showName ? '###' : '##'} Ingredients`, '');
-  const needed = r.lines ? r.lines.map(l => ({ part: undefined, text: l.item })) : shoppingList(r).map(i => ({ part: i.part, text: line(i) }));
+  const needed = r.lines ? r.lines.map(l => ({ part: undefined, text: l.item })) : shoppingList(r).map(i => ({ part: i.part, text: plain(i) }));
   for (const i of needed) {
     if (i.part && i.part !== part) out.push(...(part ? [''] : []), `**${i.part}**`, '');
     part = i.part;
@@ -73,8 +70,9 @@ function recipeMarkdown(r: Recipe, showName: boolean): string {
     if (s.part && s.part !== part) out.push(...(n ? [''] : []), `**${s.part}**`, '');
     part = s.part;
     out.push(`${n + 1}. ${s.title ? `**${s.title}.** ` : ''}${s.during ? `(During step ${number(s.during)}.) ` : ''}${s.instruction}`);
-    for (const i of s.ingredients ?? []) out.push(`   - ${isMade(i) ? `${r.steps[number(i.from) - 1]!.makes}, from step ${number(i.from)}` : line(i)}`);
+    for (const i of s.ingredients ?? []) out.push(`   - ${isMade(i) ? `${[i.qty, i.from].filter(Boolean).join(' ')}, from step ${r.steps.findIndex(x => madeBy(x).includes(i.from)) + 1}${i.note ? `, ${i.note}` : ''}` : plain(i)}`);
   });
+  if (r.notes?.length) out.push('', ...r.notes);
   return out.join('\n') + '\n';
 }
 
@@ -119,8 +117,8 @@ Everything is a static file, read with a plain GET. There is no API key and no s
 - \`content\` is \`recipe\` (${count(e => e.recipes.length > 0)} links), \`text\` (${count(e => !e.recipes.length && e.text.length > 0)} links: article text without separate ingredients), or \`link\` (${count(e => !e.recipes.length && !e.text.length)} links: only the original address is known).
 - A link can hold several recipes, so \`recipes\` is a list. Time and yield are then on each recipe, not on the link.
 - \`ingredients\` is the shopping list. \`ingredients[].text\` is the full line and is always present.
-- \`stepIngredients: true\` (${count(e => e.structured)} links so far) means the recipe was rewritten so that each step lists its own \`ingredients\`, with an amount or \`from\` an earlier step. \`during\` names a step it can be done alongside, \`or\` lists alternatives, and \`minutes\` separates hands-on time from waiting.
-- Those recipes also give each ingredient a \`food\` key, defined in [foods.json](${SITE}foods.json) with its aisle, allergens (\`contains\`), broader \`kind\` and whether it is a pantry \`staple\`. Two lines with the same \`food\` are the same thing to buy. foods.json also lists the recipes that use each food.
+- \`stepIngredients: true\` (${count(e => e.structured)} links so far) means the recipe was rewritten so that each step lists its own \`ingredients\`, with an amount or \`from\` an earlier step. \`during\` names a step it can be done alongside, and \`minutes\` separates hands-on time from waiting, but only for times the source states, so it does not add up to a total. A row with \`or\` is a choice: every option is complete, and an option that is a list is used together.
+- Those recipes also give each ingredient a \`food\` key, defined in [foods.json](${SITE}foods.json) with its aisle, allergens (\`contains\`), broader \`kind\` and whether it is a pantry \`staple\`. A food without \`contains\` has no allergen recorded, which does not mean it has none. Two lines with the same \`food\` are the same thing to buy. foods.json also lists the recipes that use each food.
 - \`tags\` were chosen by hand. \`tried-and-true\` marks recipes cooked and liked. \`veg\` is vegetarian and \`gf\` is gluten free, but check the ingredients before relying on either for an allergy.
 - \`totalMinutes\` includes waiting, such as marinating and chilling. If it is missing, the time is unknown.
 - \`readerNotes\` are comments from the original site, and are other people's opinions.

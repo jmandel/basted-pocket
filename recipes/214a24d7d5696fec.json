@@ -1,0 +1,92 @@
+{
+  "id": "214a24d7d5696fec",
+  "sourceHash": "47f13541d746",
+  "misfits": [
+    {
+      "source": "Add enough fresh cream to infused cream to top it up to 1 1/2 cups total",
+      "problem": "A target total is not an amount to add, and it should scale with the recipe.",
+      "did": "Left \"1½ cups\" in the sentence, where it does not scale."
+    },
+    {
+      "source": "4 (4- or 6-ounce) ramekins",
+      "problem": "There is no place for equipment, and the number should scale.",
+      "did": "Put it in the title and the instruction."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Roasted-Buckwheat Custards (Soba-Cha Puddings)",
+      "yield": "Serves 4",
+      "totalMinutes": 310,
+      "steps": [
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven and boil a kettle",
+          "instruction": "Set the oven to 300°F (150°C). Bring a kettle of water to a boil for the water bath.",
+          "makes": "boiling water"
+        },
+        {
+          "id": "infuse-cream",
+          "title": "Infuse the cream",
+          "instruction": "Bring the cream and soba-cha to a bare simmer in a medium saucier or saucepan over medium heat. Stir and scrape the bottom and sides often with a rubber or silicone spatula so the cream does not scorch. Take off the heat and steep 5 minutes.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"qty": "1 1/2 cups", "also": ["12 ounces", "355 ml"], "item": "heavy cream"},
+            {"qty": "1/4 cup", "also": ["1 1/2 ounces", "45 g"], "item": "soba-cha", "note": "roasted buckwheat seeds sold as tea"}
+          ],
+          "makes": "steeped cream"
+        },
+        {
+          "id": "strain-cream",
+          "title": "Strain the cream and top it up",
+          "instruction": "Strain through a fine-mesh strainer into a heatproof measuring cup, pressing hard on the soba-cha, then discard it. Add fresh cream to bring the total back to 1½ cups. Season with the salt.",
+          "ingredients": [{"from": "steeped cream"}, {"item": "heavy cream", "note": "more as needed to top up"}, {"qty": "1 scant pinch", "item": "kosher salt"}],
+          "makes": "hot infused cream"
+        },
+        {
+          "id": "cook-custard",
+          "title": "Cook the custard to 140°F",
+          "instruction": "Whisk the yolks and sugar in a clean medium saucier or saucepan. The same pan is fine if it is cool enough not to cook the yolks. Pour in the hot cream, whisking constantly. Set over medium-low heat and cook, stirring and scraping the bottom and sides with the spatula, until an instant-read thermometer shows 140°F (60°C). Take off the heat.",
+          "ingredients": [
+            {"qty": "6 large", "also": ["about 4 ounces", "115 g"], "item": "egg yolks"},
+            {"qty": "7 tablespoons", "also": ["3 ounces", "85 g"], "item": "sugar"},
+            {"from": "hot infused cream"}
+          ],
+          "makes": "custard"
+        },
+        {
+          "id": "fill-ramekins",
+          "title": "Strain into 4 ramekins",
+          "instruction": "Pour the custard through the fine-mesh strainer and divide it among 4 ramekins, 4- or 6-ounce size. Set them in a baking dish and cover the dish with foil, leaving a small opening.",
+          "ingredients": [{"from": "custard"}],
+          "makes": "filled ramekins"
+        },
+        {
+          "id": "bake-custards",
+          "title": "Bake in a water bath 30 to 45 minutes",
+          "instruction": "Put the baking dish in the oven. Through the opening, pour in boiling water to about ¾ of the way up the ramekins, without splashing any into them. Seal the foil and bake 30 to 45 minutes, until the custards are just set.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "filled ramekins"}, {"from": "boiling water"}],
+          "makes": "baked custards"
+        },
+        {
+          "id": "cool-and-chill",
+          "title": "Cool 1 hour, then chill 3 hours",
+          "instruction": "Take the dish out carefully so the water does not slosh. Let the custards cool in the water bath for about 1 hour. Lift out the ramekins, cover with plastic wrap and refrigerate until fully chilled, at least 3 hours.",
+          "minutes": {"wait": 240},
+          "ingredients": [{"from": "baked custards"}],
+          "makes": "chilled custards"
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Top with whipped cream and a few stray soba-cha seeds.",
+          "ingredients": [{"from": "chilled custards"}, {"item": "whipped cream"}, {"item": "soba-cha", "note": "a few seeds for garnish"}]
+        }
+      ],
+      "notes": [
+        "The baked custards keep in the fridge for up to 5 days."
+      ]
+    }
+  ]
+}

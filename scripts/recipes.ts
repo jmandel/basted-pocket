@@ -4,13 +4,14 @@
  *   bun run recipes todo              links with missing or odd recipe data, and links with no recipe file
  *   bun run recipes source <id>       what the scraper saved for a link (--live reads the page again)
  *   bun run recipes check [id...]     compare recipe files with their source
+ *   bun run recipes misfits           what the format could not say cleanly, from every file
  */
-import { existsSync, readdirSync } from 'fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs';
 import {
-  buildEntry, findRecipes, hashRecipes, isMade, loadOverlay, loadScraped, plainText, readableText, shoppingList,
-  type Overlay, type Recipe,
+  buildEntry, eachBought, findRecipes, hashRecipes, isChoice, isMade, loadOverlay, loadScraped, madeBy, plainText, readableText, shoppingList,
+  type Bought, type Made, type Overlay, type Recipe,
 } from './new/data.ts';
-import { findFood } from './new/foods.ts';
+import { catalogErrors, findFood, FOODS, lineage } from './new/foods.ts';
 import { parseAmount } from './new/scale.ts';
 import { parseLinksMarkdown } from './parseLinks.ts';
 
@@ -33,18 +34,28 @@ async function livePage(url: string): Promise<{ recipes: Recipe[]; text: string[
   return { recipes: findRecipes({ json_ld_objects }), text: readableText(html) };
 }
 
+interface LivePage { url: string; readOn: string; recipes: Recipe[]; text: string }
+const liveFile = (id: string) => `recipes/sources/${id}.json`;
+const loadLive = (id: string): LivePage | undefined => (existsSync(liveFile(id)) ? JSON.parse(readFileSync(liveFile(id), 'utf8')) : undefined);
+
 async function source(id: string, live: boolean) {
   const link = links.find(l => l.id === id);
   if (!link) throw new Error(`No link in links.md has the id ${id}`);
   const data = loadScraped(id);
   const recipes = findRecipes(data);
-  const page = live ? await livePage(link.original_url) : undefined;
+  if (live) {
+    // Kept, so the recipe can still be compared with what was read when the page changes or disappears.
+    const page = await livePage(link.original_url);
+    mkdirSync('recipes/sources', { recursive: true });
+    const saved: LivePage = { url: link.original_url, readOn: new Date().toISOString().slice(0, 10), recipes: page.recipes, text: page.text.join('\n').slice(0, 20000) };
+    writeFileSync(liveFile(id), JSON.stringify(saved, null, 1) + '\n');
+  }
   const entry = buildEntry(link, 0);
   console.log(JSON.stringify({
     id, url: link.original_url, title: entry.title, description: entry.description, tags: link.user_tags,
     sourceHash: hashRecipes(recipes), recipes,
-    savedText: recipes.length ? undefined : readableText(data?.main_html_content ?? '').join('\n').slice(0, 14000) || plainText(data?.main_text_content),
-    livePage: page && { recipes: page.recipes, text: page.recipes.length ? undefined : page.text.join('\n').slice(0, 20000) },
+    savedText: readableText(data?.main_html_content ?? '').join('\n').slice(0, 14000) || plainText(data?.main_text_content),
+    livePage: loadLive(id),
   }, null, 1));
 }
 
@@ -71,61 +82,188 @@ function problems(id: string): string[] {
   return [...new Set(found)];
 }
 
-const TEMPERATURE = /(\d{2,3})\s*(?:°|º|degrees|[FC]\b)/g;
-const DURATION = /(\d+)(?:\s*(?:to|-|–|or)\s*(\d+))?[\s-]*(?:minutes?|mins?|hours?|hrs?|seconds?|secs?)\b/gi;
 const AMOUNT = /\d+\s*[½¼¾⅓⅔⅛⅜⅝⅞]|[½¼¾⅓⅔⅛⅜⅝⅞]|\d+\s+\d+\/\d+|\d+\/\d+|\d*\.\d+|\d+/g;
+const UNIT = /^[\s-]*(teaspoons?|tsp|tablespoons?|tbsp|tbs|cups?|ounces?|oz|pounds?|lbs?|grams?|g|kg|ml|liters?|litres?|l|quarts?|pints?|[°º]\s?[CF]?|[CF]|degrees|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
+const NUMBER_WORDS: Record<string, number> = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, 'forty-five': 45 };
 
-function check(overlay: Overlay, id: string): string[] {
+/** "two and a half hours" and "an hour" as digits, so times written in words are compared too. */
+const digits = (s: string) => s
+  .replace(/\b(forty-five|one|two|three|four|five|six|seven|eight|nine|ten|twelve|fifteen|twenty|thirty|forty)\b/gi, w => String(NUMBER_WORDS[w.toLowerCase()]))
+  .replace(/(\d+) and a half\b/gi, '$1 1/2')
+  .replace(/\bhalf an hour\b/gi, '30 minutes')
+  .replace(/\b(?:an? )?(half|third|quarter|eighth)(?:[- ]|(?: of)? an? )(?=(?:teaspoon|tablespoon|cup|pound)s?\b)/gi, (_, f) => ({ half: '1/2 ', third: '1/3 ', quarter: '1/4 ', eighth: '1/8 ' })[f.toLowerCase() as 'half'])
+  .replace(/\b(?:an?|another|1 more) (?=(?:hour|minute)\b)/gi, '1 ');
+const key = (s: string) => parseAmount(s.trim()).toFixed(2);
+const numbers = (s: string) => new Set((digits(s).match(AMOUNT) ?? []).map(key));
+const UNIT_NAMES: Record<string, string> = { tsp: 'teaspoon', tbsp: 'tablespoon', tb: 'tablespoon', oz: 'ounce', lb: 'pound', g: 'gram', litre: 'liter', l: 'liter', '°': 'degree', 'º': 'degree', min: 'minute', hr: 'hour', sec: 'second' };
+const unitName = (u: string) => { const one = u.toLowerCase().replace(/^(?:[°º].*|[cf])$/, 'degree').replace(/s$/, ''); return UNIT_NAMES[one] ?? one; };
+/** Amounts, temperatures and times: numbers followed by a unit, including the first of "4 to 5 minutes". */
+function measured(s: string): Array<{ n: string; text: string }> {
+  const line = digits(s);
+  return [...line.matchAll(AMOUNT)].flatMap(m => {
+    const after = line.slice(m.index! + m[0].length);
+    const unit = after.match(UNIT) ?? after.replace(/^[\s-]*(?:to|or|-|–)\s*[\d/.½¼¾⅓⅔]+(?:\s\d\/\d)?/, '').match(UNIT);
+    return unit ? [{ n: `${key(m[0])} ${unitName(unit[1]!)}`, text: `${m[0]} ${unit[1]}` }] : [];
+  });
+}
+
+/** Milliliters or grams, to compare an ingredient the steps split in other units. */
+const BASE: Record<string, number> = { teaspoon: 5, tsp: 5, tablespoon: 15, tbsp: 15, cup: 240, ml: 1, milliliter: 1, liter: 1000, litre: 1000, l: 1000, quart: 960, pint: 480, g: 1, gram: 1, kg: 1000, ounce: 28.35, oz: 28.35, pound: 453.6, lb: 453.6 };
+function inBase(s: string): number | undefined {
+  const m = digits(s).match(new RegExp(`^\\s*(${AMOUNT.source})\\s*([a-z]+)`, 'i'));
+  const unit = m && BASE[m[2]!.toLowerCase().replace(/s$/, '')];
+  return m && unit ? parseAmount(m[1]!.trim()) * unit : undefined;
+}
+
+/** Whether the rows add up to the source lines. True when they are in units that cannot be compared. */
+function totalsAgree(lines: string[], rows: Bought[]): boolean {
+  const add = (all: Array<string | undefined>) => all.reduce<number>((sum, s) => sum + (inBase(s ?? '') ?? NaN), 0);
+  const want = lines.some(l => /\bplus \d/i.test(l)) ? NaN : add(lines);
+  const got = add(rows.filter(r => r.qty).map(r => r.qty));
+  // A tablespoon is not exactly 15 ml, so a split may be a little off.
+  return Number.isNaN(want) || Number.isNaN(got) || Math.abs(got - want) / want < 0.08;
+}
+
+const FIELDS = {
+  file: ['id', 'sourceHash', 'basis', 'title', 'description', 'totalMinutes', 'yield', 'corrections', 'misfits', 'recipes'],
+  recipe: ['name', 'yield', 'totalMinutes', 'steps', 'notes'],
+  step: ['id', 'part', 'title', 'instruction', 'during', 'minutes', 'ingredients', 'makes'],
+  misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional'], choice: ['or', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note'],
+};
+
+/** Every amount has to be one the site can scale and convert: a number or range, an optional size, and a known unit or none. */
+const N = '(?:\\d+ \\d\\/\\d|\\d+\\/\\d+|\\d*\\.\\d+|\\d+)';
+const UNITS = 'teaspoons?|tablespoons?|cups?|pints?|quarts?|fluid ounces?|ounces?|pounds?|g|kg|ml|liters?|pinch(?:es)?|handfuls?|drops?|cloves?|sprigs?|stalks?|heads?|bunch(?:es)?|slices?|wedges?|sticks?|sheets?|cans?|jars?|packages?|packets?|pieces?|inch(?:es)?|leaves|leaf|ears?';
+const GOOD_AMOUNT = new RegExp(`^(?:about )?(?:(?:scant|heaping|generous) )?(?:${N}(?: (?:to|or) ${N})?|a few)(?: \\([\\d /.-]+(?:to [\\d /.-]+)?[- ]?(?:${UNITS})\\))?(?: (?:small|medium|large|extra-large|whole|scant|heaping|generous|thick|thin))?(?: (?:${UNITS}))?(?: (?:plus )?${N} (?:${UNITS}))?$`);
+const HIDDEN_AMOUNT = new RegExp(`${N} ?(?:teaspoons?|tablespoons?|cups?|fluid ounces?|ounces?|pounds?|g|kg|ml|liters?)\\b`);
+
+interface Result { errors: string[]; unknownFoods: string[] }
+
+function check(overlay: Overlay, id: string): Result {
   const errors: string[] = [];
-  const allowed = new Set(['id', 'sourceHash', 'basis', 'title', 'description', 'corrections', 'recipes', 'patch']);
-  for (const key of Object.keys(overlay)) if (!allowed.has(key)) errors.push(`unknown field "${key}"`);
+  const unknown = new Set<string>();
+  const fields = (o: object, kind: keyof typeof FIELDS, where: string) => {
+    for (const k of Object.keys(o)) if (!FIELDS[kind].includes(k)) errors.push(`${where} has an unknown field "${k}"`);
+  };
+  fields(overlay, 'file', 'the file');
+  for (const m of overlay.misfits ?? []) {
+    fields(m, 'misfit', 'a misfit');
+    if (!m.source || !m.problem || !m.did) errors.push('a misfit needs source, problem and did');
+  }
+  const amountsOf = (i: { qty?: string; also?: string | string[]; note?: string }, where: string, share?: RegExp) => {
+    for (const a of [i.qty ?? [], i.also ?? []].flat()) if (!GOOD_AMOUNT.test(a) && !share?.test(a)) errors.push(`${where}: "${a}" is not an amount the site can scale`);
+    const hidden = i.note?.match(HIDDEN_AMOUNT);
+    if (hidden) errors.push(`${where}: "${hidden[0]}" is in a note; put it in "also"`);
+  };
   if (overlay.id !== id) errors.push(`id is "${overlay.id}" but the file is ${id}.json`);
   if (!links.some(l => l.id === id)) errors.push('no link in links.md has this id');
+  if (!overlay.recipes) return { errors, unknownFoods: [] };
   const scraped = findRecipes(loadScraped(id));
-  if (!overlay.recipes) return errors;
+  const live = loadLive(id);
   if (overlay.sourceHash !== hashRecipes(scraped)) errors.push(`sourceHash should be ${hashRecipes(scraped)}; the saved page changed or the hash is missing`);
-  if (!scraped.length && !overlay.basis) errors.push('no recipe was scraped, so "basis" must say where the content came from');
+  if (!scraped.length && !(overlay.basis && live)) errors.push('no recipe was scraped, so it needs "basis" and the page kept by `source --live`');
 
   for (const r of overlay.recipes) {
     const at = overlay.recipes.length > 1 ? `${r.name}: ` : '';
-    const earlier = new Map<string, string | undefined>();
-    const taken = new Set<string>();
+    fields(r, 'recipe', at || 'the recipe');
+    const ids = new Set<string>();
+    const made = new Map<string, boolean>();
     r.steps.forEach((step, n) => {
       const where = `${at}step ${n + 1}`;
+      fields(step, 'step', where);
+      if (step.minutes) fields(step.minutes, 'minutes', `${where} minutes`);
       if (!step.id || !step.title) errors.push(`${where} needs an id and a title`);
-      if (earlier.has(step.id!)) errors.push(`${where} repeats the id "${step.id}"`);
-      if (step.during && !earlier.has(step.during)) errors.push(`${where} is during "${step.during}", which is not an earlier step`);
+      if (ids.has(step.id!)) errors.push(`${where} repeats the id "${step.id}"`);
+      if (step.during && !ids.has(step.during)) errors.push(`${where} is during "${step.during}", which is not an earlier step`);
+      if (/\bsteps? \d/i.test(step.instruction)) errors.push(`${where} mentions a step by number; use its title`);
       for (const i of step.ingredients ?? []) {
         if (isMade(i)) {
-          if (!earlier.get(i.from)) errors.push(`${where} takes from "${i.from}", which is not an earlier step that makes something`);
-          taken.add(i.from);
+          fields(i, 'made', where);
+          amountsOf(i, where, /^(?:half|a third|two-thirds|a quarter|three-quarters|the rest|some)$/);
+          if (!made.has(i.from)) errors.push(`${where} uses "${i.from}", which no earlier step makes`);
+          made.set(i.from, true);
           continue;
         }
-        for (const choice of [i, ...(i.or ?? [])]) {
-          if (!findFood(choice.item)) errors.push(`${where}: "${choice.item}" is not in config/foods.json`);
-          if (/^\d/.test(choice.item)) errors.push(`${where}: put the amount of "${choice.item}" in qty`);
+        if (isChoice(i)) {
+          fields(i, 'choice', where);
+          amountsOf(i, where);
+          if (i.or.length < 2) errors.push(`${where} has a choice with only one option`);
+          const options = i.or.map(o => [o].flat().map(b => findFood(b.item) ?? b.item).join('+'));
+          if (new Set(options).size < options.length) errors.push(`${where} offers the same food twice; put the difference in a note`);
+        }
+        for (const b of eachBought(i)) {
+          fields(b, 'food', where);
+          amountsOf(b, where);
+          if (!b.item) errors.push(`${where} has an ingredient without an item`);
+          else if (!findFood(b.item)) unknown.add(b.item);
+          if (/^\d/.test(b.item ?? '')) errors.push(`${where}: put the amount of "${b.item}" in qty`);
         }
       }
-      earlier.set(step.id!, step.makes);
+      for (const name of madeBy(step)) {
+        if (made.has(name)) errors.push(`${where} makes "${name}", but so does an earlier step`);
+        made.set(name, false);
+      }
+      ids.add(step.id!);
     });
-    for (const [id, makes] of earlier) if (makes && !taken.has(id)) errors.push(`${at}"${makes}" from step "${id}" is never used`);
+    for (const [name, used] of made) if (!used) errors.push(`${at}"${name}" is made but never used`);
   }
 
-  // Every number that matters in the source has to survive: ingredient amounts, temperatures and times.
-  const list = overlay.recipes.flatMap(r => [...r.steps.flatMap(s => s.ingredients ?? []), ...shoppingList(r)]);
-  const amounts = new Set((JSON.stringify(list).match(AMOUNT) ?? []).map(a => parseAmount(a).toFixed(2)));
-  const corrected = (overlay.corrections ?? []).join(' ');
-  for (const line of scraped.flatMap(r => r.lines!)) {
-    const lost = (line.item.match(AMOUNT) ?? []).filter(a => !amounts.has(parseAmount(a).toFixed(2)) && !corrected.includes(a));
-    if (lost.length) errors.push(`ingredient amount ${lost.join(', ')} is missing: "${line.item}"`);
+  const corrected = numbers((overlay.corrections ?? []).join(' '));
+  const names = (item: string) => {
+    const food = findFood(item);
+    const all = food ? lineage(food).flatMap(k => [FOODS[k]!.name, FOODS[k]!.plural ?? '', ...(FOODS[k]!.aka ?? [])]) : [];
+    return [item, ...all].filter(Boolean).flatMap(n => [n, n.replace(/^(fresh|ground|fine|dried|light|dry|whole|large|white|black|plain|ready-made) /i, '')]).map(n => n.toLowerCase().replace(/[’‘]/g, "'").replace(/ \(.*/, '').replace(/s$/, ''));
+  };
+  // Pages with several recipes are compared one recipe at a time when the file has the same ones.
+  const pairs = scraped.length === overlay.recipes.length ? scraped.map((r, n) => ({ source: [r], written: [overlay.recipes![n]!] })) : [{ source: scraped, written: overlay.recipes }];
+  for (const { source, written } of pairs) {
+    const rows = written.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => ({ b, choice: isChoice(i) ? [i.also, i.note] : undefined }))));
+    const totals = written.flatMap(shoppingList).flatMap(eachBought);
+    const linesOf = new Map<string, string[]>();
+    // Each source line has to turn up as its own food with its own amounts. A second amount in
+    // brackets or after a slash may be left out, since it says the same thing again.
+    for (const { item } of source.flatMap(r => r.lines!)) {
+      const line = item.toLowerCase().replace(/[’‘]/g, "'");
+      const fits = (b: Bought) => Math.max(0, ...names(b.item).filter(n => line.includes(n)).map(n => n.length));
+      const found = rows.map(r => ({ r, fit: fits(r.b) })).sort((a, b) => b.fit - a.fit)[0];
+      if (!found?.fit) { errors.push(`no step uses: "${item}"`); continue; }
+      const food = findFood(found.r.b.item) ?? found.r.b.item;
+      linesOf.set(food, [...(linesOf.get(food) ?? []), item]);
+      const have = numbers(JSON.stringify([rows.filter(r => fits(r.b)), totals.filter(fits)]));
+      const needed = line.replace(/\([^)]*\)/g, ' ').replace(/([a-z])\s*\/\s*\d[\d\s/.½¼¾⅓⅔]*[a-z]+/g, '$1 ');
+      const lost = [...new Set(needed.match(AMOUNT) ?? [])].filter(n => !have.has(key(n)) && !corrected.has(key(n)));
+      if (lost.length && !inBase(item)) errors.push(`${lost.join(' and ')} is missing or changed: "${item}"`);
+      else if (lost.length && !totalsAgree([item], rows.filter(r => findFood(r.b.item) === food).map(r => r.b))) errors.push(`${lost.join(' and ')} is missing or changed: "${item}"`);
+    }
+    for (const [food, lines] of linesOf) {
+      const mine = rows.filter(r => (findFood(r.b.item) ?? r.b.item) === food).map(r => r.b);
+      // A second amount may be left out, but when it is given it has to be this food's.
+      const inLines = numbers(lines.join(' '));
+      for (const b of mine) for (const n of numbers([b.also ?? []].flat().join(' '))) if (!inLines.has(n) && mine.length <= lines.length) errors.push(`${[b.also].flat().join(', ')} of ${b.item} is not in: ${lines.map(l => `"${l}"`).join(', ')}`);
+      if (lines.length > 1 && !totalsAgree(lines, mine)) errors.push(`the amounts of ${mine[0]!.item} do not add up to: ${lines.map(l => `"${l}"`).join(', ')}`);
+    }
   }
-  const written = JSON.stringify(overlay.recipes) + corrected;
-  const original = scraped.flatMap(r => r.steps).map(s => s.instruction).join(' ');
-  for (const m of original.matchAll(TEMPERATURE)) if (!new RegExp(`\\b${m[1]}\\b`).test(written)) errors.push(`temperature ${m[0].trim()} is missing`);
-  for (const m of original.matchAll(DURATION)) {
-    for (const n of [m[1], m[2]]) if (n && !new RegExp(`\\b${n}\\b`).test(written)) errors.push(`time "${m[0]}" is missing`);
+
+  // Amounts, temperatures and times in the source's steps have to survive, and nothing may be made
+  // up. Both compare a number together with its unit; sums and remainders of a split food are fine.
+  const all = overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap((i): Array<Bought | Made> => (isMade(i) ? [i] : eachBought(i)));
+  const totals = overlay.recipes.flatMap(shoppingList).flatMap(eachBought);
+  const strings = (o: unknown): string[] => (typeof o === 'string' ? [o] : o && typeof o === 'object' ? Object.values(o).flatMap(strings) : []);
+  const units = (o: unknown) => new Set(strings(o).flatMap(measured).map(m => m.n));
+  const written = units([overlay, totals]);
+  for (const { n, text } of scraped.flatMap(r => r.steps).flatMap(s => measured(s.instruction))) {
+    if (!written.has(n)) errors.push(`"${text}" from the source's steps is missing`);
   }
-  return [...new Set(errors)];
+  const known = units([scraped, live?.recipes, live?.text, overlay.corrections, readableText(loadScraped(id)?.main_html_content ?? '')]);
+  const foodOf = (i: (typeof all)[number]) => ('item' in i ? findFood(i.item) ?? i.item : i.from);
+  for (const i of all) {
+    if (all.filter(x => foodOf(x) === foodOf(i)).length > 1) continue;
+    for (const { n, text } of [i.qty ?? [], i.also ?? []].flat().flatMap(measured)) if (!known.has(n)) errors.push(`${text} of ${'item' in i ? i.item : i.from} is not in the source`);
+  }
+  for (const { n, text } of overlay.recipes.flatMap(r => r.steps).flatMap(s => measured(`${s.title}. ${s.instruction}`))) {
+    if (!known.has(n)) errors.push(`"${text}" is not in the source`);
+  }
+  return { errors: [...new Set(errors)], unknownFoods: [...unknown] };
 }
 
 const [command, ...args] = process.argv.slice(2);
@@ -134,13 +272,27 @@ if (command === 'source' && args[0]) {
 } else if (command === 'check') {
   const ids = args.length ? args : readdirSync('recipes').filter(f => f.endsWith('.json')).map(f => f.replace('.json', ''));
   let failed = 0;
+  const unknown = new Map<string, string[]>();
   for (const id of ids) {
     const overlay = loadOverlay(id);
-    const errors = overlay ? check(overlay, id) : ['recipes/' + id + '.json does not exist'];
+    const { errors, unknownFoods } = overlay ? check(overlay, id) : { errors: [`recipes/${id}.json does not exist`], unknownFoods: [] };
+    for (const food of unknownFoods) unknown.set(food, [...(unknown.get(food) ?? []), id]);
     if (errors.length) { failed++; console.log(`${id} ${overlay?.title ?? overlay?.recipes?.[0]?.name ?? ''}\n  ${errors.join('\n  ')}`); }
   }
+  if (catalogErrors.length) console.log(`config/foods.json\n  ${catalogErrors.join('\n  ')}`);
+  if (unknown.size) console.log(`Foods to add to config/foods.json:\n  ${[...unknown].map(([food, at]) => `${food} (${at.join(', ')})`).join('\n  ')}`);
   console.log(`${ids.length - failed} of ${ids.length} recipe files pass`);
-  process.exit(failed ? 1 : 0);
+  process.exit(failed || catalogErrors.length ? 1 : 0);
+} else if (command === 'misfits') {
+  let count = 0;
+  for (const file of readdirSync('recipes').filter(f => f.endsWith('.json'))) {
+    const overlay = loadOverlay(file.replace('.json', ''))!;
+    if (!overlay.misfits?.length) continue;
+    count += overlay.misfits.length;
+    console.log(`${overlay.title ?? overlay.recipes?.[0]?.name} (${overlay.id})`);
+    for (const m of overlay.misfits) console.log(`  "${m.source}"\n    Problem: ${m.problem}\n    Did: ${m.did}`);
+  }
+  console.log(`${count} misfits`);
 } else if (command === 'todo') {
   const rows = links.map(l => ({ l, entry: buildEntry(l, 0), found: problems(l.id), done: existsSync(`recipes/${l.id}.json`) }));
   const open = rows.filter(r => !r.done);
@@ -148,5 +300,5 @@ if (command === 'source' && args[0]) {
   console.log(`\n${rows.length - open.length} links have a recipe file. ${open.filter(r => r.found.length).length} of the other ${open.length} have missing or odd data.`);
   if (args.includes('--all')) console.log(open.filter(r => !r.found.length).map(r => `${r.l.id}  ${r.entry.title}`).join('\n'));
 } else {
-  console.log('Usage: bun run recipes todo | source <id> [--live] | check [id...]');
+  console.log('Usage: bun run recipes todo | source <id> [--live] | check [id...] | misfits');
 }

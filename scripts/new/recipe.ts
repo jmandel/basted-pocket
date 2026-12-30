@@ -1,7 +1,7 @@
 /// <reference lib="dom" />
 /// <reference lib="dom.iterable" />
 /** Scaling, ticking off, copying and keeping the screen on for a recipe page. */
-import { scaleText, scaleYield } from './scale.ts';
+import { measurable, scaleText, scaleYield } from './scale.ts';
 
 const list = sessionStorage.getItem('list');
 if (list) document.querySelector<HTMLAnchorElement>('.brand')!.href = './?' + list;
@@ -57,7 +57,11 @@ document.querySelectorAll<HTMLElement>('.recipe').forEach((recipe, n) => {
     buttons.forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.factor) === factor)));
     hint.hidden = factor === 1;
     hint.textContent = `The ingredients are ${SCALED[factor]}. ${hint.dataset.rest}`;
-    for (const { el, text } of amounts) el.textContent = scaleText(text, factor);
+    for (const { el, text } of amounts) el.textContent = factor === 1 ? text : measurable(scaleText(text, factor));
+    for (const food of recipe.querySelectorAll<HTMLElement>('b[data-many]')) {
+      const count = food.closest('.row')!.querySelector('.amount')?.textContent ?? '';
+      food.textContent = (/^(?:1|½|¼|¾|⅓|⅔)(?!\d|½|¼|¾|⅓|⅔)/.test(count) ? food.dataset.one : food.dataset.many)!;
+    }
     for (const { el, text } of yields) el.textContent = scaleYield(text, factor);
   };
   if (state.scale[n]) scale(state.scale[n]);
@@ -80,8 +84,10 @@ document.querySelectorAll<HTMLElement>('.recipe').forEach((recipe, n) => {
       if (li.querySelector('input:checked')) continue;
       if (part) lines.push(...(lines.length ? [''] : []), part);
       part = '';
-      const rows = [...li.querySelectorAll('.row')].map(row => [text(row.querySelector('.amount')), text(row.querySelector('.food')).replace(/^or /, '')].filter(Boolean).join(' '));
-      lines.push(rows.length ? rows.join(' or ') : text(li.querySelector('label > span')));
+      const row = li.querySelector('.row');
+      const detail = row?.querySelector('.detail') ?? null;
+      if (detail) lines.push(text(detail) + text(row!.querySelector('.food > .note')));
+      else lines.push(row ? [text(row.querySelector('.amount')), text(row.querySelector('.food'))].filter(Boolean).join(' ') : text(li.querySelector('label > span')));
     }
     await navigator.clipboard.writeText(lines.join('\n'));
     copy.textContent = 'Copied';
@@ -89,16 +95,26 @@ document.querySelectorAll<HTMLElement>('.recipe').forEach((recipe, n) => {
   });
 });
 
-const awake = document.querySelector<HTMLInputElement>('#awake');
-if (awake && 'wakeLock' in navigator) {
-  awake.closest('label')!.hidden = false;
+// Ticking a step means someone is cooking, so the screen stays on from then until the last step.
+const cooking = () => {
+  const steps = boxes.filter(b => b.closest('.step'));
+  return steps.some(b => b.checked) && !steps.every(b => b.checked);
+};
+if ('wakeLock' in navigator) {
+  document.getElementById('awake')?.removeAttribute('hidden');
   let lock: WakeLockSentinel | undefined;
   const sync = async () => {
-    if (awake.checked && document.visibilityState === 'visible') {
-      try { lock = await navigator.wakeLock.request('screen'); } catch { awake.checked = false; }
-    } else if (!awake.checked) { await lock?.release(); lock = undefined; }
+    if (cooking() && document.visibilityState === 'visible') {
+      if (!lock || lock.released) lock = await navigator.wakeLock.request('screen').catch(() => undefined);
+    } else {
+      await lock?.release();
+      lock = undefined;
+    }
   };
-  awake.addEventListener('change', sync);
+  document.addEventListener('change', sync);
   // The browser drops the lock when the tab is hidden.
   document.addEventListener('visibilitychange', sync);
+  sync();
 }
+// Coming back to a recipe in progress opens it where it was left.
+if (cooking() && !location.hash) document.querySelector('.step.next')?.scrollIntoView();

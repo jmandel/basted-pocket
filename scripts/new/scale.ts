@@ -11,10 +11,12 @@ const METRIC = '(?:grams?|g|kg|kilograms?|ml|millilit(?:er|re)s?|cl|l|lit(?:er|r
 const MEASURE = `(?:${METRIC}|cups?|teaspoons?|tsp|tablespoons?|tbsp|tbs|ounces?|oz|pounds?|lbs?|quarts?|pints?|sticks?|cloves?|sprigs?|bunch(?:es)?|heads?|ears?|eggs?|tea bags?|pinch(?:es)?|handfuls?)`;
 const IS_METRIC = new RegExp(`^\\s*${METRIC}\\b`, 'i');
 const IS_MEASURE = new RegExp(`^\\s*(?:[a-z]+\\s+)?${MEASURE}\\b`, 'i');
+/** "One 14-ounce can" and "a pinch" count; "a third" and "a few drops" do not. */
+const COUNT_WORD = new RegExp(`^(?:(?:one|two|three|four|five|six)(?=\\s(?!thirds?|quarters?|hal))|an?(?=\\s${MEASURE}\\b))`, 'i');
 const PLURALS: Record<string, string> = {
   cup: 'cups', teaspoon: 'teaspoons', tablespoon: 'tablespoons', ounce: 'ounces', pound: 'pounds', quart: 'quarts',
   pint: 'pints', stick: 'sticks', clove: 'cloves', sprig: 'sprigs', can: 'cans', bunch: 'bunches', head: 'heads',
-  package: 'packages', jar: 'jars', slice: 'slices', pinch: 'pinches', handful: 'handfuls', stalk: 'stalks', gram: 'grams', egg: 'eggs',
+  package: 'packages', jar: 'jars', slice: 'slices', pinch: 'pinches', handful: 'handfuls', stalk: 'stalks', gram: 'grams', egg: 'eggs', piece: 'pieces', wedge: 'wedges', sheet: 'sheets',
 };
 const SINGULARS = Object.fromEntries(Object.entries(PLURALS).map(([one, many]) => [many, one]));
 
@@ -41,26 +43,30 @@ export function formatAmount(n: number, decimal: boolean): string {
   return units ? `${units}${glyph.includes('/') ? ' ' : ''}${glyph}` : glyph;
 }
 
-/** Adds two amounts with the same unit ("1 teaspoon" and "1/4 teaspoon"), or joins them with a plus sign. */
+/** Adds two amounts in the same unit ("1 teaspoon" and "1/4 teaspoon"), or joins them with a plus sign. */
 export function addAmounts(a?: string, b?: string): string | undefined {
   if (!a || !b) return a ?? b;
   const read = (s: string) => {
-    const m = s.match(new RegExp(`^(${NUMBER.source})\\s*(.*)$`));
-    const unit = m?.[2]?.toLowerCase() ?? '';
-    return m && { n: parseAmount(m[1]!), rest: unit.replace(/^\w+/, w => SINGULARS[w] ?? w) };
+    const m = s.match(new RegExp(`^(${NUMBER.source})(?:\\s*(?:to|-|–)\\s*(${NUMBER.source}))?\\s*(\\D*)$`));
+    if (!m) return undefined;
+    const low = parseAmount(m[1]!);
+    return { low, high: m[2] ? parseAmount(m[2]) : low, unit: m[3]!.toLowerCase().replace(/^\w+/, w => SINGULARS[w] ?? w) };
   };
   const x = read(a);
   const y = read(b);
-  if (!x || !y || x.rest !== y.rest) return `${a} + ${b}`;
-  const total = x.n + y.n;
-  return [formatAmount(total, IS_METRIC.test(x.rest)), total > 1 ? x.rest.replace(/^\w+/, w => PLURALS[w] ?? w) : x.rest].filter(Boolean).join(' ');
+  if (!x || !y || x.unit !== y.unit) return `${a} + ${b}`;
+  const metric = IS_METRIC.test(x.unit);
+  const low = x.low + y.low;
+  const high = x.high + y.high;
+  const number = low === high ? formatAmount(low, metric) : `${formatAmount(low, metric)} to ${formatAmount(high, metric)}`;
+  return [number, high > 1 ? x.unit.replace(/^\w+/, w => PLURALS[w] ?? w) : x.unit].filter(Boolean).join(' ');
 }
 
 export interface Piece { text: string; changed: boolean }
 
 export function scaleLine(source: string, factor: number): Piece[] {
   if (factor === 1) return [{ text: source, changed: false }];
-  const line = source.replace(/^(one|two|three|four|five|six|an?)(?=\s)/i, w => WORDS[w.toLowerCase()]!);
+  const line = source.replace(COUNT_WORD, w => WORDS[w.toLowerCase()]!);
   const pieces: Piece[] = [];
   const push = (text: string, changed: boolean) => { if (text) pieces.push({ text, changed }); };
 
@@ -115,4 +121,24 @@ export const scaleText = (line: string, factor: number) => scaleLine(line, facto
 export function scaleYield(text: string, factor: number): string {
   if (factor === 1) return text;
   return /^(?:Serves|Makes|About|\d)/i.test(text) ? text.replace(/^(\D*)(.*)$/, (_, lead, rest) => lead + scaleText(rest, factor)) : text;
+}
+
+/** After scaling, writes amounts the way they are measured: 8 tablespoons is 1/2 cup, and there is no 1/6 cup measure. */
+export function measurable(amount: string): string {
+  const m = amount.match(new RegExp(`^(${NUMBER.source}) (teaspoon|tablespoon|cup)s?$`));
+  if (!m) return amount;
+  const each = { teaspoon: 1, tablespoon: 3, cup: 48 }[m[2] as 'cup'];
+  let left = parseAmount(m[1]!) * each;
+  const plain = (n: number, unit: string) => `${formatAmount(n, false)} ${n > 1 ? PLURALS[unit] : unit}`;
+  const near = (n: number, of: number) => Math.abs(n / of - Math.round(n / of)) < 0.02;
+  // A whole number of quarter, third or half cups; then whole or half tablespoons; then teaspoons.
+  if (left >= 12 && (near(left, 12) || near(left, 16))) return plain(left / 48, 'cup');
+  if (left >= 3 && near(left, 1.5)) return plain(left / 3, 'tablespoon');
+  const parts: string[] = [];
+  const cups = Math.floor(left / 12 + 0.01) * 12;
+  if (cups) { parts.push(plain(cups / 48, 'cup')); left -= cups; }
+  const spoons = Math.floor(left / 3 + 0.01);
+  if (spoons) { parts.push(plain(spoons, 'tablespoon')); left -= spoons * 3; }
+  if (left > 0.05) parts.push(near(left, 0.25) || near(left, 1 / 8) && left < 0.5 ? plain(left, 'teaspoon') : near(left - 0.5, 1 / 8) && left > 0.5 && left < 1 ? `½ teaspoon + ${plain(left - 0.5, 'teaspoon')}` : plain(left, 'teaspoon'));
+  return parts.join(' + ');
 }

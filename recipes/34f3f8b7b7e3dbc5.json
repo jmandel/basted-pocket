@@ -2,7 +2,14 @@
   "id": "34f3f8b7b7e3dbc5",
   "sourceHash": "f8c9bd962f4d",
   "corrections": [
-    "The page listed salt, sugar and MSG two or three times without saying which was for the brine, the seasoning or the flour. They are separated here."
+    "The page listed the ingredients for the brine, the seasoning and the coating together, with salt, sugar and MSG twice each. They are separated here."
+  ],
+  "misfits": [
+    {
+      "source": "Fill a large Dutch oven with enough oil to come halfway up the sides",
+      "problem": "The amount depends on the pot, not on the servings.",
+      "did": "Gave the source’s 5 to 8 cups and marked it fixed so it does not scale."
+    }
   ],
   "recipes": [
     {
@@ -12,12 +19,12 @@
       "steps": [
         {
           "id": "mix-brine",
-          "part": "The day before",
+          "part": "Brine",
           "title": "Mix the brine",
           "instruction": "Whisk the water, salt, sugar and MSG in a container that holds at least 6 quarts, until the salt and sugar dissolve. Two 3-quart containers also work.",
           "ingredients": [
             {"qty": "2 quarts", "item": "water"},
-            {"qty": "3 tablespoons", "item": "kosher salt", "note": "such as Diamond Crystal", "or": [{"qty": "1 1/2 tablespoons", "item": "fine salt"}]},
+            {"or": [{"qty": "3 tablespoons", "item": "kosher salt", "note": "such as Diamond Crystal"}, {"qty": "1 1/2 tablespoons", "item": "fine salt"}]},
             {"qty": "3 tablespoons", "item": "granulated sugar"},
             {"qty": "1 1/2 teaspoons", "item": "MSG", "optional": true}
           ],
@@ -25,16 +32,22 @@
         },
         {
           "id": "brine-chicken",
-          "part": "The day before",
-          "title": "Brine the chicken 24 to 36 hours",
+          "part": "Brine",
+          "title": "The day before, brine the chicken 24 to 36 hours",
           "instruction": "Split whole legs into drumsticks and thighs by cutting through the knee joint along the white fat line. Trim excess fat, put the pieces in the brine, cover and refrigerate.",
           "minutes": {"wait": 1440},
-          "ingredients": [{"qty": "8 whole", "item": "chicken legs", "note": "about 6 pounds, or the same number each of drumsticks and thighs"}, {"from": "mix-brine"}],
+          "ingredients": [
+            {
+              "or": [{"qty": "8 whole", "item": "chicken legs"}, [{"qty": "8", "item": "chicken drumsticks"}, {"qty": "8", "item": "chicken thighs"}]],
+              "also": "about 6 pounds"
+            },
+            {"from": "brine"}
+          ],
           "makes": "brined chicken"
         },
         {
           "id": "mix-seasoning",
-          "part": "The day before",
+          "part": "Herb seasoning",
           "title": "Mix the herb seasoning",
           "instruction": "Crumble the parsley between your fingers until fine, then stir in the rest. This goes on after frying.",
           "ingredients": [
@@ -51,69 +64,65 @@
         },
         {
           "id": "heat-oil",
-          "part": "Fry",
+          "part": "Chicken",
           "title": "Heat the oil",
           "instruction": "Fill a large Dutch oven halfway with oil, clip on a thermometer and heat to 325°F over medium-high. Line one sheet tray with paper towels and set a wire rack in another.",
-          "ingredients": [{"qty": "5 to 8 cups", "item": "peanut oil", "or": [{"qty": "5 to 8 cups", "item": "safflower oil"}]}],
+          "ingredients": [{"or": [{"qty": "5 to 8 cups", "fixed": true, "item": "peanut oil"}, {"qty": "5 to 8 cups", "fixed": true, "item": "safflower oil"}]}],
           "makes": "hot oil"
         },
         {
           "id": "fry-sage",
-          "part": "Fry",
+          "part": "Chicken",
           "title": "Fry the sage as the oil heats",
           "instruction": "When the oil passes 275°F, add the sage leaves and stir until the bubbling dies down, about 2 minutes. Lift them onto the paper towels.",
           "minutes": {"active": 2},
-          "ingredients": [{"qty": "1/3 cup", "item": "fresh sage leaves", "note": "lightly packed"}, {"from": "heat-oil"}],
-          "makes": "fried sage"
+          "ingredients": [{"qty": "1/3 cup", "item": "fresh sage leaves", "note": "lightly packed"}, {"from": "hot oil"}],
+          "makes": "fried sage",
+          "during": "heat-oil"
         },
         {
           "id": "prepare-flour",
           "during": "heat-oil",
-          "part": "Fry",
+          "part": "Chicken",
           "title": "Prepare the flour",
-          "instruction": "Whisk the flour and salt in a large bowl. Drizzle in ¼ cup of brine from the chicken and toss with your hands to make small clumps. These become the craggy crust.",
+          "instruction": "Whisk the flour and salt in a large bowl. Drizzle in the brine and toss with your hands to make small clumps. These become the craggy crust.",
           "ingredients": [
-            {"qty": "5 cups", "item": "all-purpose flour", "or": [{"qty": "5 cups", "item": "Italian 00 flour"}]},
-            {"qty": "2 teaspoons", "item": "kosher salt", "note": "such as Diamond Crystal", "or": [{"qty": "1 teaspoon", "item": "fine salt"}]}
+            {"or": [{"qty": "5 cups", "item": "all-purpose flour"}, {"qty": "5 cups", "item": "Italian 00 flour"}]},
+            {"or": [{"qty": "2 teaspoons", "item": "kosher salt", "note": "such as Diamond Crystal"}, {"qty": "1 teaspoon", "item": "fine salt"}]},
+            {"from": "brine", "qty": "1/4 cup", "note": "from the chicken"}
           ],
           "makes": "seasoned flour"
         },
         {
           "id": "coat-chicken",
-          "part": "Fry",
+          "part": "Chicken",
           "title": "Coat the chicken",
           "instruction": "Work one piece at a time. With one hand, lift it from the brine straight into the flour. With the other, dry hand, bury it and press hard so clumps stick on every side. Shake off loose flour and put it in the oil.",
-          "ingredients": [{"from": "brine-chicken"}, {"from": "prepare-flour"}]
+          "ingredients": [{"from": "brined chicken"}, {"from": "seasoned flour"}],
+          "makes": "coated chicken"
         },
         {
           "id": "fry-chicken",
-          "part": "Fry",
-          "title": "Fry in 2 or 3 batches",
-          "instruction": "Fit the pieces closely together. Fry 7 to 9 minutes per side, flipping once, until golden all over and at least 175°F inside.",
-          "minutes": {"active": 18},
-          "ingredients": [{"from": "heat-oil"}],
+          "part": "Chicken",
+          "title": "Fry in 2 or 3 batches, 7 to 9 minutes per side",
+          "instruction": "Fit the pieces closely together. The oil drops to between 250 and 275°F when they go in. Leave the heat alone: it should reach 300°F after 10 minutes, and if not, turn it up. Once it is back at 325°F, lower the heat to hold it there. Flip once, and fry until golden all over and at least 175°F inside. Without a meat thermometer, go by the color and the time. Turn the heat to low between batches, because an empty pot heats fast.",
+          "ingredients": [{"from": "hot oil"}, {"from": "coated chicken"}],
           "makes": "fried chicken"
         },
         {
-          "id": "hold-temperature",
-          "part": "Fry",
-          "title": "Watch the oil temperature",
-          "instruction": "It drops to between 250 and 275°F when the chicken goes in. Leave the heat alone: it should reach 300°F after 10 minutes, and if not, turn it up. Once it is back at 325°F, lower the heat to hold it there. Between batches turn it down to low, because an empty pot heats fast."
-        },
-        {
           "id": "season-and-rest",
-          "part": "Fry",
+          "part": "Chicken",
           "title": "Season and rest",
           "instruction": "Blot each piece briefly on the paper towels, move it to the rack and coat generously with the herb seasoning. Rest at least 5 minutes and up to 1 hour.",
           "minutes": {"wait": 5},
-          "ingredients": [{"from": "fry-chicken"}, {"from": "mix-seasoning"}]
+          "ingredients": [{"from": "fried chicken"}, {"from": "herb seasoning"}]
         },
         {
           "id": "serve",
-          "part": "Fry",
+          "part": "Chicken",
           "title": "Serve",
           "instruction": "Crumble the fried sage over the chicken and finely grate on the lemon zest. Cut the lemons into wedges for squeezing.",
-          "ingredients": [{"qty": "2", "item": "lemons"}, {"from": "fry-sage"}]
+          "ingredients": [{"qty": "2", "item": "lemons"}, {"from": "fried sage"}]
         }
       ]
     }

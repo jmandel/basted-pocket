@@ -15,10 +15,24 @@ export interface Food {
 
 export const FOODS: Record<string, Food> = JSON.parse(readFileSync('config/foods.json', 'utf8'));
 
-const byName = new Map(Object.entries(FOODS).flatMap(([key, f]) => [f.name, f.plural, ...(f.aka ?? [])].filter(n => n !== undefined).map(n => [n.toLowerCase(), key] as const)));
+const plain = (s: string) => s.toLowerCase().replace(/[’‘]/g, "'").trim();
+const names = (f: Food) => [f.name, f.plural, ...(f.aka ?? [])].filter(n => n !== undefined).map(plain);
+const byName = new Map<string, string>();
+/** Mistakes in the catalog itself, for `recipes check`. */
+export const catalogErrors: string[] = [];
+for (const [key, food] of Object.entries(FOODS)) {
+  if (food.kind && !FOODS[food.kind]) catalogErrors.push(`"${key}" is a kind of "${food.kind}", which is not in the catalog`);
+  for (const name of new Set(names(food))) {
+    if (byName.has(name)) catalogErrors.push(`"${name}" names both "${byName.get(name)}" and "${key}"`);
+    byName.set(name, key);
+  }
+}
 
 /** The key of the food an ingredient's `item` names, or undefined if the catalog does not have it. */
-export const findFood = (item: string): string | undefined => byName.get(item.toLowerCase());
+export function findFood(item: string): string | undefined {
+  const name = plain(item);
+  return byName.get(name) ?? byName.get(name.replace(/s$/, '')) ?? byName.get(name.replace(/es$/, '')) ?? byName.get(name.replace(/ies$/, 'y'));
+}
 
 /** The food's key followed by every broader food above it. */
 export function lineage(key: string): string[] {

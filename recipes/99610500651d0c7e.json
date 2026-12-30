@@ -1,0 +1,234 @@
+{
+  "id": "99610500651d0c7e",
+  "sourceHash": "e14b6f021143",
+  "corrections": [
+    "The page ran each recipe’s ingredients together in one list. They are separated here.",
+    "The page’s oven temperatures for the flatbreads disagree: 425°F is about 220°C, not 240°C, and 390°F is about 200°C, not 220°C. Both are given as written."
+  ],
+  "misfits": [
+    {
+      "source": "400g Greek yoghurt or 300g ready-made labneh",
+      "problem": "One option skips the whole step.",
+      "did": "Wrote \"Skip this step if you have ready-made labneh\" in the instruction."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Shish barak with pine nut oil",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 80,
+      "steps": [
+        {
+          "id": "make-dough",
+          "part": "Dough",
+          "title": "Make the dough",
+          "instruction": "Stir the flour, sugar and salt together in a bowl. Pour in the oil and milk, mix well, then knead until smooth. Cover with a cloth and set aside while you make the filling.",
+          "ingredients": [
+            {"qty": "180 g", "item": "all-purpose flour"},
+            {"qty": "1 1/2 teaspoons", "item": "sugar"},
+            {"qty": "1/2 teaspoon", "item": "fine sea salt"},
+            {"qty": "40 ml", "item": "olive oil"},
+            {"qty": "80 ml", "item": "milk"}
+          ],
+          "makes": "dough"
+        },
+        {
+          "id": "cook-onions",
+          "part": "Filling",
+          "title": "Cook the onions 20 minutes, then cool",
+          "instruction": "Heat a sauté pan over medium heat. Once it is hot, add everything and cook 20 minutes, stirring often, until the onions are soft and translucent. Take the pan off the heat and let it cool.",
+          "minutes": {"active": 20},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "olive oil"},
+            {"qty": "1", "also": "150 g", "item": "onion", "note": "peeled and finely chopped"},
+            {"qty": "30 g", "item": "pine nuts"},
+            {"qty": "3 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "1 tablespoon", "item": "Lebanese seven-spice", "note": "or any other spice mix you like"}
+          ],
+          "makes": "cooled onion mix"
+        },
+        {
+          "id": "roll-meatballs",
+          "part": "Filling",
+          "title": "Mix the filling and roll 40 meatballs",
+          "instruction": "Stir the lamb, herbs and salt into the cooled onion mix. Divide into 40 pieces of roughly 10 g each, roll into little balls and put them on a tray. The lamb goes into the pastry raw.",
+          "ingredients": [
+            {"from": "cooled onion mix"},
+            {"qty": "250 g", "item": "ground lamb"},
+            {"qty": "10 g", "item": "parsley", "note": "leaves and soft stems, finely chopped"},
+            {"qty": "10 g", "item": "mint", "note": "leaves, finely chopped"},
+            {"qty": "1/2 teaspoon", "item": "fine sea salt"}
+          ],
+          "makes": "meatballs"
+        },
+        {
+          "id": "cut-circles",
+          "part": "Pastries",
+          "title": "Cut 40 pastry circles",
+          "instruction": "Roll out the dough on a clean work surface to 3 mm thick and cut as many 7 cm circles as you can. Cover them with a clean kitchen towel so they do not dry out. Re-roll the scraps and keep cutting until you have 40, adding a splash of water if the dough needs softening.",
+          "ingredients": [{"from": "dough"}],
+          "makes": "pastry circles"
+        },
+        {
+          "id": "shape-pastries",
+          "part": "Pastries",
+          "title": "Fill and shape the pastries",
+          "instruction": "Line a large oven tray with parchment paper. Put a meatball in the center of a circle, stretch the dough over it into a crescent and pinch the edges well to seal. Fold the two pointed ends over so they meet and overlap, then pinch them together, like tortellini. Set on the tray rounded side up and repeat with the rest. Once shaped, they freeze well.",
+          "ingredients": [{"from": "meatballs"}, {"from": "pastry circles"}],
+          "makes": "filled pastries"
+        },
+        {
+          "id": "bake-pastries",
+          "part": "Pastries",
+          "title": "Bake the pastries",
+          "instruction": "Heat the oven to 390°F (200°C, 180°C fan, gas 6). Bake 20 to 25 minutes, until golden all over.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"from": "filled pastries"}],
+          "makes": "baked pastries"
+        },
+        {
+          "id": "make-yogurt-sauce",
+          "during": "bake-pastries",
+          "part": "Yogurt sauce",
+          "title": "Make the yogurt sauce",
+          "instruction": "Put the cornstarch in a saucepan and whisk in the water and salt, then stir in the yogurt. Warm over medium heat for 4 to 5 minutes. Do not let it get too hot, or it will split. Keep it warm, or reheat it later.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "1 teaspoon", "item": "cornstarch"},
+            {"qty": "200 ml", "item": "water", "note": "cold"},
+            {"qty": "1/2 teaspoon", "item": "fine sea salt"},
+            {"qty": "400 g", "item": "plain yogurt"}
+          ],
+          "makes": "yogurt sauce"
+        },
+        {
+          "id": "make-pine-nut-oil",
+          "during": "bake-pastries",
+          "part": "Pine nut oil",
+          "title": "Make the pine nut oil",
+          "instruction": "Toast the pine nuts in a small pan over medium heat for 4 to 5 minutes, until golden all over. Pour in the oil. Once it is hot, take the pan off the heat and stir in the chile flakes, paprika and salt.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "60 g", "item": "pine nuts"},
+            {"qty": "120 ml", "item": "olive oil"},
+            {"qty": "1 teaspoon", "item": "chile flakes"},
+            {"qty": "1/2 teaspoon", "item": "smoked paprika"},
+            {"qty": "1/8 teaspoon", "item": "fine sea salt"}
+          ],
+          "makes": "pine nut oil"
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve right away",
+          "instruction": "Divide the pastries and yogurt sauce between bowls and spoon the pine nut oil on top.",
+          "ingredients": [{"from": "baked pastries"}, {"from": "yogurt sauce"}, {"from": "pine nut oil"}]
+        }
+      ]
+    },
+    {
+      "name": "Manakish (flatbreads topped with labneh)",
+      "yield": "Makes 12",
+      "totalMinutes": 2195,
+      "steps": [
+        {
+          "id": "strain-labneh",
+          "part": "Labneh",
+          "title": "Strain the labneh 24 to 36 hours",
+          "instruction": "Skip this step if you have ready-made labneh. Whisk the salt into the yogurt. Line a deep bowl with cheesecloth or a clean kitchen towel, spoon in the yogurt, gather the corners into a tight bundle and tie firmly with string. Hang it from a wooden spoon over a pitcher or bowl in the fridge for 24 to 36 hours. It should be thick and quite dry, though the center may still be a bit creamy.",
+          "minutes": {"wait": 1440},
+          "ingredients": [
+            {"or": [{"qty": "400 g", "item": "Greek yogurt"}, {"qty": "300 g", "item": "labneh", "note": "ready-made"}]},
+            {"qty": "1/2 teaspoon", "item": "flaky sea salt"}
+          ],
+          "makes": "labneh"
+        },
+        {
+          "id": "start-yeast",
+          "part": "Breads",
+          "title": "Start the yeast, 15 minutes",
+          "instruction": "Whisk the yeast, sugar and water until the yeast dissolves. Set aside for 15 minutes, until it starts to froth.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"qty": "2 teaspoons", "item": "active dry yeast"}, {"qty": "1/4 teaspoon", "item": "superfine sugar"}, {"qty": "300 ml", "item": "water", "note": "lukewarm"}],
+          "makes": "yeast mix"
+        },
+        {
+          "id": "knead-and-rise",
+          "part": "Breads",
+          "title": "Knead, then let rise 1 hour",
+          "instruction": "Put the flour and salt in the bowl of a mixer fitted with the dough hook. Add the yeast mix and oil and work on low for 2 minutes, just until the dough comes together. Turn up to medium-high for 2 minutes more, until smooth and elastic. Move to a large oiled bowl, cover with reusable kitchen wrap or similar and leave somewhere warm for 1 hour, until doubled in size.",
+          "minutes": {"active": 4, "wait": 60},
+          "ingredients": [
+            {"qty": "500 g", "item": "bread flour", "note": "white"},
+            {"qty": "2 teaspoons", "item": "flaky sea salt"},
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"from": "yeast mix"}
+          ],
+          "makes": "risen dough"
+        },
+        {
+          "id": "divide-dough",
+          "part": "Breads",
+          "title": "Roll into 12 balls and rest",
+          "instruction": "Divide the dough into 12 equal pieces and roll each into a smooth ball. Cover with a kitchen towel and rest 5 minutes.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"from": "risen dough"}],
+          "makes": "dough balls"
+        },
+        {
+          "id": "press-breads",
+          "part": "Breads",
+          "title": "Press out the breads",
+          "instruction": "Cut 2 sheets of parchment paper, each 30 cm square. With your fingertips, press one ball at a time into a circle 10 to 12 cm wide, much as for focaccia, and put it on the parchment. Fit 6 breads on each sheet.",
+          "ingredients": [{"from": "dough balls"}],
+          "makes": "shaped breads"
+        },
+        {
+          "id": "heat-oven",
+          "part": "Breads",
+          "title": "Heat the oven and trays",
+          "instruction": "Put 2 large baking trays in the oven and heat it to 425°F (240°C, 220°C fan, gas 7).",
+          "makes": "hot trays"
+        },
+        {
+          "id": "mix-zaatar-oil",
+          "during": "heat-oven",
+          "part": "Breads",
+          "title": "Mix the za’atar oil",
+          "instruction": "Stir the za’atar into the oil in a small bowl.",
+          "ingredients": [{"qty": "15 g", "item": "za’atar"}, {"qty": "75 ml", "item": "olive oil"}],
+          "makes": "za’atar oil"
+        },
+        {
+          "id": "top-breads",
+          "part": "Breads",
+          "title": "Top the breads",
+          "instruction": "Spread the labneh over each bread, right to the edges. Spoon on some of the za’atar oil and keep the rest for serving. Sprinkle the salt over all of the breads.",
+          "ingredients": [
+            {"from": "shaped breads"},
+            {"from": "labneh"},
+            {"from": "za’atar oil", "note": "some; keep the rest for serving"},
+            {"qty": "1/2 teaspoon", "item": "flaky sea salt"}
+          ],
+          "makes": "topped breads"
+        },
+        {
+          "id": "bake-breads",
+          "part": "Breads",
+          "title": "Bake, then rest 5 minutes",
+          "instruction": "Take the hot trays out of the oven and carefully slide a sheet of breads, still on its parchment, onto each one. Turn the oven down to 390°F (220°C, 200°C fan, gas 6). Bake 11 to 12 minutes, until golden brown on top and underneath. Cool 5 minutes.",
+          "minutes": {"wait": 16},
+          "ingredients": [{"from": "topped breads"}, {"from": "hot trays"}],
+          "makes": "manakish"
+        },
+        {
+          "id": "serve",
+          "part": "Breads",
+          "title": "Serve",
+          "instruction": "Spoon any remaining za’atar oil on top.",
+          "ingredients": [{"from": "manakish"}, {"from": "za’atar oil"}]
+        }
+      ]
+    }
+  ]
+}

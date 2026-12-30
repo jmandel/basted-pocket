@@ -1,5 +1,5 @@
 import { expect, test } from 'bun:test';
-import { addAmounts, scaleText, scaleYield } from './scale.ts';
+import { addAmounts, measurable, scaleText, scaleYield } from './scale.ts';
 
 const cases: Array<[string, number, string]> = [
   ['1 cup/126 grams all-purpose flour', 2, '2 cups/252 grams all-purpose flour'],
@@ -20,6 +20,11 @@ const cases: Array<[string, number, string]> = [
   ['1 small clove garlic', 2, '2 small cloves garlic'],
   ['or 5 teaspoons black lime powder', 2, 'or 10 teaspoons black lime powder'],
   ['about 1 cup', 2, 'about 2 cups'],
+  ['a third', 2, 'a third'],
+  ['a few drops', 2, 'a few drops'],
+  ['a pinch', 2, '2 pinches'],
+  ['half', 2, 'half'],
+  ['1 (15-ounce) can', 2, '2 (15-ounce) can'],
   ['1 head garlic, top 1/2 inch of the bulbs removed', 2, '2 heads garlic, top 1/2 inch of the bulbs removed'],
   ['75g feta cut into 2cm cubes', 2, '150g feta cut into 2cm cubes'],
   ['2 cups flour', 0.5, '1 cup flour'],
@@ -39,4 +44,21 @@ test('adding amounts', () => {
   expect(addAmounts('80 g', '45 g')).toBe('125 g');
   expect(addAmounts('1 cup', '2 tablespoons')).toBe('1 cup + 2 tablespoons');
   expect(addAmounts('2', '1')).toBe('3');
+  expect(addAmounts('1 to 2 tablespoons', '1 to 2 tablespoons')).toBe('2 to 4 tablespoons');
+  expect(addAmounts('1 to 2 cups', '1 cup')).toBe('2 to 3 cups');
+  expect(addAmounts('2 tablespoons plus 1 teaspoon', '1 teaspoon')).toBe('2 tablespoons plus 1 teaspoon + 1 teaspoon');
+});
+
+test('amounts people can measure', () => {
+  const at = (s: string, f: number) => measurable(scaleText(s, f));
+  expect(at('4 tablespoons', 2)).toBe('½ cup');
+  expect(at('1 1/2 teaspoons', 2)).toBe('1 tablespoon');
+  expect(at('2 1/2 teaspoons', 2)).toBe('1 tablespoon + 2 teaspoons');
+  expect(at('1/3 cup', 0.5)).toBe('2 tablespoons + 2 teaspoons');
+  expect(at('1 1/4 teaspoons', 0.5)).toBe('½ teaspoon + ⅛ teaspoon');
+  expect(at('1/3 cup', 2)).toBe('⅔ cup');
+  expect(at('1 cup', 3)).toBe('3 cups');
+  expect(at('1/4 teaspoon', 0.5)).toBe('⅛ teaspoon');
+  expect(at('5 to 8 cups', 2)).toBe('10 to 16 cups');
+  expect(at('1 small clove', 2)).toBe('2 small cloves');
 });

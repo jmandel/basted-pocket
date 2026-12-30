@@ -1,0 +1,99 @@
+{
+  "id": "b4f0988bcd45204c",
+  "sourceHash": "71a4ff691b9b",
+  "basis": "servings and time from afghancooks.com, read on 2026-12-30",
+  "corrections": [
+    "The saved copy gave 50 minutes and no servings. The page now says 85 minutes and 8 servings, so those are used here.",
+    "The page serves the soup with a yogurt sauce but does not list it or say how to make it."
+  ],
+  "misfits": [
+    {
+      "source": "1 cup kidney beans dried or canned",
+      "problem": "Dried beans go in one step and canned beans in another. Listing both would double the shopping list.",
+      "did": "Listed them once, in the earlier step, with a note."
+    },
+    {
+      "source": "serve with yogurt sauce",
+      "problem": "The source never lists the sauce or says how to make it.",
+      "did": "Listed it as something to have, and said so in corrections."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Mashawa Soup (Afghan Vegetable and Barley Soup)",
+      "yield": "Serves 8",
+      "totalMinutes": 85,
+      "steps": [
+        {
+          "id": "cook-lentils",
+          "title": "Cook the lentils",
+          "instruction": "Wash and drain the lentils several times. Put them in a medium pot with water to about 3 inches above them and bring to a boil. Turn down to medium-low, cover and cook 6 to 15 minutes. Split lentils take less time than whole ones. Drain and set aside.",
+          "minutes": {"wait": 6},
+          "ingredients": [{"qty": "1 1/2 cups", "item": "lentils"}],
+          "makes": "cooked lentils"
+        },
+        {
+          "id": "fry-onion",
+          "title": "Fry the onion",
+          "instruction": "Heat the oil in a pressure cooker or Instant Pot. Fry the onion until light golden brown, without rushing it. Add the ginger garlic paste and cook 1 minute more.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "oil"},
+            {"qty": "1 large", "item": "onion", "note": "chopped"},
+            {
+              "or": [
+                {"qty": "2 tablespoons", "item": "ginger garlic paste"},
+                [{"qty": "4 cloves", "item": "garlic", "note": "minced"}, {"qty": "2 teaspoons", "item": "ginger", "note": "minced"}]
+              ]
+            }
+          ],
+          "makes": "fried onion"
+        },
+        {
+          "id": "make-tomato-base",
+          "title": "Make the spiced tomato base",
+          "instruction": "Stir the tomato paste and all of the seasonings into the onion and cook until the paste turns dark red. Add the tomatoes and cook until they break down.",
+          "ingredients": [
+            {"from": "fried onion"},
+            {"qty": "2 tablespoons", "item": "tomato paste"},
+            {"qty": "1 tablespoon", "item": "ground coriander"},
+            {"qty": "1 tablespoon", "item": "ground cumin"},
+            {"qty": "2 teaspoons", "item": "ground turmeric"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"},
+            {"item": "chile flakes", "note": "to taste"},
+            {"qty": "2 large", "item": "tomatoes", "note": "or 4 small, chopped"}
+          ],
+          "makes": "spiced tomato base"
+        },
+        {
+          "id": "cook-barley",
+          "title": "Pressure-cook the barley about 20 minutes",
+          "instruction": "Rinse and drain the barley and add it to the cooker. Add the kidney beans and chickpeas now only if they are dried. Cover with the water, using more or less to suit the size of your cooker, and cook about 20 minutes. The barley and beans should give when you bite them but not be mushy, and the liquid should be thick. Stir in more water if it needs it. Check the salt, and add more spices if you like.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"from": "spiced tomato base"},
+            {"or": [{"qty": "1 cup", "item": "barley"}, {"qty": "1 cup", "item": "cracked wheat"}]},
+            {"qty": "1 cup", "item": "kidney beans", "note": "dried, or canned to add at the end"},
+            {"qty": "1 cup", "item": "chickpeas", "note": "dried, or canned to add at the end"},
+            {"qty": "4 to 6 cups", "item": "water"}
+          ],
+          "makes": "barley soup"
+        },
+        {
+          "id": "warm-through",
+          "title": "Add the lentils and warm through",
+          "instruction": "Stir in the lentils and dill, and the kidney beans and chickpeas if they are canned. Warm thoroughly, about 5 minutes.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"from": "barley soup"}, {"from": "cooked lentils"}, {"qty": "1 tablespoon", "item": "dill"}],
+          "makes": "mashawa"
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Top with the scallions, yogurt sauce and herbs.",
+          "ingredients": [{"from": "mashawa"}, {"item": "scallions"}, {"item": "yogurt sauce"}, {"or": [{"item": "cilantro"}, {"item": "parsley"}]}]
+        }
+      ]
+    }
+  ]
+}

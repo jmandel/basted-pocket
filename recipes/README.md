@@ -1,82 +1,118 @@
 # Recipe files
 
-A file here is laid over what the scraper saved in `archive/`. The scraper never writes to this directory. Each file is named after its link: `recipes/<link id>.json`. The model is borrowed from snarked.com's Reci-pop: steps own their ingredients, and the shopping list is worked out from the steps.
+A file here is laid over what the scraper saved in `archive/`. The scraper never writes to this directory. Each file is named after its link: `recipes/<link id>.json`. As on snarked.com, steps own their ingredients, and the shopping list is added up from the steps.
+
+The format aims for three things: someone can cook from a phone without scrolling back, amounts scale and convert almost perfectly, and recipes can be searched and grouped by food.
+
+Every recipe is written by reading its source. Scripts check the result; they never write it.
 
 ```bash
 bun run recipes todo                 # links with missing or odd recipe data; --all lists the rest too
-bun run recipes source <id> --live   # what was saved, plus the page as it is now
+bun run recipes source <id>          # everything the scraper saved for a link
+bun run recipes source <id> --live   # also reads the page now, and keeps it in recipes/sources/
 bun run recipes check [id...]        # compare recipe files with their source
+bun run recipes misfits              # what the format could not say cleanly, from every file
 bun run generate                     # build the site; recipe pages are in dist/new
 ```
 
-## Fixing one field
-
-When the scraped recipe is good apart from its time, servings, title or description:
-
-```json
-{ "id": "<link id>", "patch": { "totalMinutes": 90 }, "corrections": ["<what was wrong, in one sentence>"] }
-```
-
-## Writing a whole recipe
-
-`recipes` replaces the scraped recipe. A page with several recipes has several entries.
+## Format
 
 ```json
 {
   "id": "<link id>",
   "sourceHash": "<from recipes source>",
-  "basis": "<site and date read, only when the archive did not have the recipe>",
-  "corrections": ["<what was wrong with the scraped data; shown on the page>"],
+  "corrections": ["<something wrong in the source, and what was done about it>"],
   "recipes": [{
     "name": "<dish>",
     "yield": "Serves <n>",
+    "totalMinutes": 90,
     "steps": [
-      { "id": "<verb-thing>", "part": "<component, for recipes with several>", "title": "<verb first>", "instruction": "<what to do>",
+      { "id": "<verb-thing>", "part": "<component>", "title": "<verb first>", "instruction": "<what to do>",
         "minutes": { "active": 2, "wait": 30 },
         "ingredients": [
-          { "qty": "1/2 cup", "metric": "112 g", "item": "<food>", "note": "<preparation>", "optional": true },
-          { "qty": "2", "item": "<food>", "or": [{ "qty": "1 cup", "item": "<other choice>" }] },
-          { "from": "<id of an earlier step>" }
+          { "qty": "1/2 cup", "also": "112 g", "item": "<food>", "note": "<preparation>" },
+          { "item": "<food>", "note": "to taste" },
+          { "or": [{ "qty": "1 cup", "item": "<food>" }, { "qty": "2 cups", "item": "<other food>" }] },
+          { "from": "<something made earlier>", "qty": "half" }
         ],
-        "makes": "<name of what this step leaves you with, if a later step uses it>" },
-      { "id": "<id>", "during": "<id of an earlier step that runs unattended>", "title": "...", "instruction": "..." }
-    ]
+        "makes": "<what this leaves you with>" },
+      { "id": "<id>", "during": "<id of an earlier step>", "title": "...", "instruction": "..." }
+    ],
+    "notes": ["<storage or make-ahead advice from the source>"]
   }]
 }
 ```
 
-Times and servings for the whole recipe come from the scraped data. Use `patch` if they are wrong or missing.
+- **Only one or two things wrong?** Leave out `recipes` and give just `title`, `description`, `totalMinutes` or `yield` beside `id`.
+- **`totalMinutes` and `yield`** are the source's. Leave them out if it gives none. Never add up the steps.
+- **`minutes`** holds only times the source states, using the low end of a range. `wait` means you can walk away.
+- **`part`** names a component with its own ingredients, such as a sauce. It is never a stage of the day.
+- **`makes`** names what a later step will use, and can be a list: `["cooked chicken", "chicken stock"]`. `from` uses those names.
+- **`basis`** is the site and date, when the content came from the live page: `"maangchi.com, read on 2026-12-30"`. If the live page has changed, use it and say so in `corrections`.
+- **`description`** is only for a page whose own description is missing or broken.
 
-### Foods
+### Ingredients
 
-`item` is a plain food name that `config/foods.json` knows. That file is where names are tied together: `kind` links fine sea salt to salt, `aka` holds other names, and `aisle`, `contains` (allergens) and `staple` serve shopping. Recipes stay readable, and searching or grouping by food needs no change to them. If a food is missing, add it there; use `kind` for a variety of something already listed.
+- **`qty`** is the first amount the source gives, with its unit spelled out, even when that is metric. Package sizes stay inside it: `"1 (15-ounce) can"`. Sizes and counted units too: `"2 large"`, `"3 cloves"`.
+- **`also`** is the same amount said another way by the source: `"112 g"`, `"about 6 pounds"`, or a list of several. Never put a weight or volume in `note`.
+- **`fixed`: true** marks an amount that does not change with the servings, such as frying oil that fills the pot halfway.
+- **Amounts are read by the site**, which scales them and will convert them: a number or range, a size if any, and a unit if any. `check` rejects anything else. Never convert one yourself. If a number in a sentence ought to scale, reword it into the list, or record a misfit.
+- **No amount?** Leave `qty` out and say what it is for in `note`: "to taste", "for serving". Salt and pepper are two rows.
+- **`item`** is what you would buy, by a name `config/foods.json` knows. Everything else goes in `note`: hot, softened, chopped, canned or dried.
+- **Split between steps?** Give each step its own amount, in the step's own unit. "Half" and "the remaining 3 tablespoons" are fine to work out.
+- **Water, salt and oil** that a step measures are rows too, even if the source's list leaves them out.
 
-### How to write the steps
+### Either/or
+
+- Use `or` when the source offers **different foods**. Write out every option in full, in the source's order; none of them is the main one. The page names the row after what the options have in common, and shows the amount once if they agree.
+- If one option takes two foods together, make that option a list: garlic paste, or garlic *and* ginger is `"or": [{...paste}, [{...garlic}, {...ginger}]]`.
+- The **same food** in another state is a `note`: "fresh or frozen", "or 4 small".
+- **"Such as" and "or other"** are not choices. `item` is the kind the source names, "neutral oil", and the examples go in `note`.
+
+## How to write the steps
 
 The reader is cooking from a phone with messy hands and should never need to scroll back to the ingredient list.
 
-1. A step is one job that ends somewhere you could pause: a bowl of something, a pan in the oven. Split a source step that holds several jobs, and join source steps that are one job.
+1. A step is one job that ends somewhere you could pause: a bowl of something, a pan in the oven. Split a source step that holds several jobs, and join source steps that are one job. Advice about a job belongs inside that job's step.
 2. The title says what the step does. Put a long wait in the title, so it is seen while planning.
-3. Name the ingredients in the instruction, but leave their amounts to the list under it. Amounts in the list scale; amounts in the text do not.
-4. When an ingredient is split between steps, give each step its own amount. They are added up for the shopping list.
+3. Name the ingredients, or say "everything except the oil", but leave the amounts to the list. Amounts in the list scale; amounts in the text do not.
+4. Say every action, even an obvious one, such as pouring the batter into the pan.
 5. Keep every temperature, time and sign of doneness from the source.
-6. Use `during` only when the other step really is unattended: baking, simmering, chilling. Nobody chops onions while stirring a roux.
+6. Use `during` only when the earlier step runs unattended and everything needed is ready.
 7. Reorder only so the recipe works when read straight through.
-8. Add nothing the source does not say: no substitutions, tips or conversions of your own. `metric` is only for weights and volumes the source gives.
-9. List salt, water and oil that a step measures, even if the source's own list leaves out the amount.
-10. When the source runs several components' ingredients together, separate them with `part` and say so in `corrections`.
-11. Write plain, short sentences in American spelling.
+8. Add nothing the source does not say: no substitutions, tips or conversions.
+9. If the source contradicts itself, keep what it says and explain in `corrections`. Running several components' ingredients together is normal and needs no correction.
+10. Refer to another step by its title, never its number.
+11. Plain, short sentences, in American spelling and American food names. `aka` in the catalog holds the others.
 
-`check` fails when an amount, temperature or time from the source is missing, a food is unknown, or a step refers to something not made yet. It cannot tell whether a step reads well or an amount is in the wrong step.
+## When something does not fit
 
-## Writing many at once
+Write the best honest version, and record what was lost in `misfits`, beside `recipes`:
 
-Work in batches small enough to review, and settle the rules above on a few examples first.
+```json
+"misfits": [{ "source": "<the source's words>", "problem": "<what the format cannot say>", "did": "<what you wrote instead>" }]
+```
 
-1. **Pick** a batch of about 10 similar recipes from `recipes todo` or one source site. Mixed batches hide repeated mistakes.
-2. **Write.** One agent per batch gets this file, two finished recipes as examples, and the output of `recipes source` for each link. It runs `check` until its files pass. It lists foods missing from `config/foods.json` instead of editing that file, so parallel batches do not collide.
-3. **Merge foods.** One person or agent adds the new foods from every batch, joining duplicates such as "green onion" and "scallion".
-4. **Compare.** A different agent, which did not write the recipe, reads each `dist/new/<id>.md` beside the original wording and looks for what `check` cannot see: an amount in the wrong step, a lost warning, a changed meaning, a step that cannot be followed on its own.
-5. **Read** two or three pages from each batch yourself. When something is wrong in more than one, fix the rule here and rerun the batch rather than the file.
+Record it whenever you had to bend something: an amount left in a sentence, a note doing a field's job, a rule here that gave no answer or a bad one. A small awkwardness counts. Misfits are not published. After each round they are read together, the format or these rules are changed where several agree, and the recipes that recorded them are revised and the entries removed.
+
+## Foods
+
+`config/foods.json` says what each food is, apart from how a recipe words it. `kind` ties varieties together: kosher salt and fine salt are kinds of salt. `aka` holds other names, and `aisle`, `contains` (allergens) and `staple` serve shopping. Parts get their own entry with a `kind`: lemon juice is a kind of lemon, egg yolk a kind of egg. Avoid a name that means two things: "coriander" is a leaf in Britain and a seed in America.
+
+## What `check` can and cannot see
+
+It ties each source ingredient to its own food and amount, and compares every measured amount, temperature and time in both directions, so it catches things lost, changed or made up. It lists foods the catalog lacks without failing the file. It cannot see an ingredient in the wrong step, a lost warning, or a step that is hard to follow. If it is wrong about a file, leave the file true to its source and report it. Never bend a recipe to pass.
+
+## Writing many
+
+1. **Foods first.** Build the catalog from the saved ingredient lines before writing recipes, so names are settled once.
+2. **Write.** One agent takes about 10 recipes from one source site, reads this file and two finished examples, and writes each recipe from `recipes source`. It lists foods the catalog lacks instead of adding them.
+3. **Reread.** A different agent reads each finished page beside its source, looking for what `check` cannot see. It fixes the file and adds any misfit the writer did not record.
+4. **Improve.** Read `recipes misfits` and two or three pages from the batch. Change the format or a rule where it falls short, revise the recipes affected, and only then start the next batch.
 
 If a source cannot be read, leave the link without a file. Never fill gaps from memory.
+
+## Planned
+
+- **Units:** a switch between cups and grams. It needs a weight per cup for each food in `config/foods.json`, taken from the saved recipes that give both ("1 cup/126 grams all-purpose flour"). 212 saved lines do, for 96 foods, and they agree closely.
+- **Counts in sentences:** numbers that should scale but sit in the instruction, such as "divide into 16 pieces". See `recipes misfits`.

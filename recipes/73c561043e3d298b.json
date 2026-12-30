@@ -1,12 +1,12 @@
 {
   "id": "73c561043e3d298b",
   "sourceHash": "4f53cda18c2b",
+  "basis": "maangchi.com, read on 2026-12-30",
   "title": "Dumpling Soup (Mandu-guk, 만두국)",
   "description": "Dumplings in a garlicky beef brisket broth, finished with egg, green onion and sesame oil.",
   "corrections": [
     "The saved copy had no ingredients or steps. Both were read again from the original page."
   ],
-  "basis": "maangchi.com, read on 2026-12-30",
   "recipes": [
     {
       "name": "Dumpling Soup",
@@ -15,11 +15,11 @@
         {
           "id": "make-stock",
           "title": "Make the beef stock",
-          "instruction": "Bring the water to a boil over medium-high heat. Add the brisket and garlic, cover, and boil over medium heat for 30 minutes. If the beef is still tough, add more water and keep going until it is tender.",
+          "instruction": "Bring the water to a boil over medium-high heat. Add the brisket and garlic, cover, and boil over medium heat for 30 minutes. Taste a piece: if it is still tough, add more water and keep going until it is tender.",
           "minutes": {"wait": 30},
           "ingredients": [
             {"qty": "8 cups", "item": "water"},
-            {"qty": "1/2 pound", "item": "beef brisket", "note": "about 230 grams, cut into small pieces"},
+            {"qty": "1/2 pound", "also": "about 230 g", "item": "beef brisket", "note": "cut into small pieces"},
             {"qty": "3 cloves", "item": "garlic", "note": "minced"}
           ],
           "makes": "beef stock"
@@ -28,8 +28,8 @@
           "id": "cook-dumplings",
           "title": "Cook the dumplings",
           "instruction": "Turn the heat up to medium-high and add the dumplings. They are done when they all float and look translucent: about 7 minutes if fresh, 10 to 12 minutes from frozen.",
-          "minutes": {"wait": 12},
-          "ingredients": [{"qty": "14", "item": "shrimp and Asian chive dumplings", "note": "homemade, or any frozen dumplings"}, {"from": "make-stock"}]
+          "minutes": {"wait": 7},
+          "ingredients": [{"qty": "14", "item": "shrimp and Asian chive dumplings", "note": "homemade, or any frozen dumplings"}, {"from": "beef stock"}]
         },
         {
           "id": "season",
@@ -38,7 +38,7 @@
           "minutes": {"active": 1},
           "ingredients": [
             {"qty": "1 tablespoon", "item": "fish sauce"},
-            {"qty": "2", "item": "scallions", "note": "sliced", "or": [{"qty": "1/2 cup", "item": "large green onion (dae-pa)", "note": "sliced"}]}
+            {"or": [{"qty": "2", "item": "scallions", "note": "sliced"}, {"qty": "1/2 cup", "item": "large green onion (dae-pa)", "note": "sliced"}]}
           ]
         },
         {
@@ -50,34 +50,34 @@
         {
           "id": "finish",
           "title": "Finish",
-          "instruction": "Add the sesame oil and pepper, take the pot off the heat and serve right away, with kimchi and other side dishes.",
+          "instruction": "Add the sesame oil and pepper, take the pot off the heat and serve right away, with kimchi and other side dishes. The egg garnish, below, goes on top if you make it.",
           "ingredients": [{"qty": "1 teaspoon", "item": "toasted sesame oil"}, {"qty": "1/2 teaspoon", "item": "black pepper"}]
         }
       ]
     },
     {
-      "name": "Egg garnish (Gyeran-jidan)",
+      "name": "Egg garnish (Gyeran-jidan), if you like",
       "steps": [
         {
           "id": "separate-eggs",
           "title": "Separate the eggs",
           "instruction": "Put the yolks in one bowl and the whites in another. Remove the white stringy bits from the yolks. Mix a pinch of salt into each bowl.",
           "ingredients": [{"qty": "2", "item": "eggs"}, {"qty": "2 pinches", "item": "kosher salt"}],
-          "makes": "yolks and whites"
+          "makes": ["egg yolks", "egg whites"]
         },
         {
           "id": "cook-yolks",
           "title": "Cook the yolks",
-          "instruction": "Heat a nonstick pan, swirl in the oil and wipe out all but a thin film. Turn off the heat, pour in the yolks and tilt to spread them thin. Leave about 1 minute, flip, and leave 1 more minute.",
+          "instruction": "Heat a nonstick pan over low heat, swirl in the oil and wipe out all but a thin film. Turn off the heat, pour in the yolks and tilt to spread them thin. Leave about 1 minute, flip, and leave 1 more minute.",
           "minutes": {"active": 2},
-          "ingredients": [{"qty": "1 teaspoon", "item": "vegetable oil"}, {"from": "separate-eggs"}]
+          "ingredients": [{"qty": "1 teaspoon", "item": "vegetable oil"}, {"from": "egg yolks"}]
         },
         {
           "id": "cook-whites",
           "title": "Cook the whites the same way",
           "instruction": "Oil and wipe the pan again first.",
           "minutes": {"active": 2},
-          "ingredients": [{"qty": "1 teaspoon", "item": "vegetable oil"}]
+          "ingredients": [{"qty": "1 teaspoon", "item": "vegetable oil"}, {"from": "egg whites"}]
         },
         {"id": "slice", "title": "Slice", "instruction": "Roll up each sheet and cut it into thin ribbons."}
       ]

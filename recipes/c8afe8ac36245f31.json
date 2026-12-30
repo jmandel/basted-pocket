@@ -1,0 +1,103 @@
+{
+  "id": "c8afe8ac36245f31",
+  "sourceHash": "3daba5ecd250",
+  "misfits": [
+    {
+      "source": "6 hard-boiled eggs, peeled and halved",
+      "problem": "They must be cooked before the last step, but the source never says when.",
+      "did": "Listed them in the last step as already boiled."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Arroz Caldo (Chicken Rice Porridge)",
+      "yield": "Serves 6",
+      "steps": [
+        {
+          "id": "soak-rice",
+          "title": "Soak the rice",
+          "instruction": "Put both kinds of rice in a bowl, cover with cold water and leave to soak while the chicken cooks.",
+          "ingredients": [
+            {"qty": "1 cup", "also": ["7 ounces", "200 g"], "item": "glutinous rice", "note": "white"},
+            {
+              "or": [
+                {"qty": "1/2 cup", "also": ["3 1/2 ounces", "100 g"], "item": "jasmine rice"},
+                {"qty": "1/2 cup", "also": ["3 1/2 ounces", "100 g"], "item": "medium-grain rice"}
+              ]
+            }
+          ],
+          "makes": "soaked rice"
+        },
+        {
+          "id": "simmer-chicken",
+          "during": "soak-rice",
+          "title": "Simmer the chicken 40 minutes",
+          "instruction": "Put the chicken in a large saucepan or stockpot and cover with the water. Bring to a boil over medium heat, skimming off any scum. Turn down to medium-low and simmer 40 minutes, or until the juices run clear when you pierce the thickest part of the thigh with a knife. Lift out the chicken to cool slightly, and keep the stock.",
+          "minutes": {"wait": 40},
+          "ingredients": [
+            {"qty": "1", "also": ["3 pounds 12 ounces", "1.7 kg"], "item": "whole chicken", "note": "cut into 4 pieces, bone in"},
+            {"qty": "10 cups", "also": "2.5 liters", "item": "water"}
+          ],
+          "makes": ["cooked chicken", "chicken stock"]
+        },
+        {
+          "id": "fry-garlic",
+          "during": "simmer-chicken",
+          "title": "Fry the garlic chips",
+          "instruction": "Put the oil and sliced garlic in a large saucepan over medium heat and stir constantly for 5 minutes, or until golden. Lift out with a slotted spoon and drain on paper towels. Leave the oil in the pan.",
+          "minutes": {"active": 5},
+          "ingredients": [{"qty": "1/4 cup", "also": ["2 fluid ounces", "60 ml"], "item": "vegetable oil"}, {"qty": "6 cloves", "item": "garlic", "note": "thinly sliced"}],
+          "makes": ["garlic chips", "garlic oil"]
+        },
+        {
+          "id": "soften-onion",
+          "title": "Soften the onion, garlic and ginger",
+          "instruction": "Return the pan of oil to the heat. Add the onion and stir for 5 minutes, until soft. Add the chopped garlic and ginger and stir 2 minutes more, or until fragrant.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"from": "garlic oil"},
+            {"qty": "1 large", "item": "onion", "note": "finely chopped"},
+            {"qty": "3 cloves", "item": "garlic", "note": "finely chopped"},
+            {"qty": "1 piece", "item": "ginger", "note": "1 1/2-inch (4 cm), peeled and cut into julienne"}
+          ],
+          "makes": "onion mixture"
+        },
+        {
+          "id": "cook-porridge",
+          "title": "Cook the porridge 20 minutes",
+          "instruction": "Drain the rice, add it to the onion mixture and stir 2 minutes, until the grains are well coated. Add the fish sauce and stock and bring to a boil. Turn down to medium and cook 20 minutes, or until the rice is very soft and starting to break up and the mixture is thick. Thin with a little more stock until it is like porridge, then season with the salt.",
+          "minutes": {"active": 2, "wait": 20},
+          "ingredients": [
+            {"from": "soaked rice"},
+            {"from": "onion mixture"},
+            {"qty": "1/4 cup", "also": ["2 fluid ounces", "60 ml"], "item": "fish sauce"},
+            {"from": "chicken stock", "qty": "8 cups", "also": "2 liters", "note": "plus a little more to thin"},
+            {"item": "flaky sea salt", "note": "to taste"}
+          ],
+          "makes": "rice porridge"
+        },
+        {
+          "id": "shred-chicken",
+          "title": "Shred the chicken",
+          "instruction": "Pull the meat into shreds and discard the skin and bones.",
+          "ingredients": [{"from": "cooked chicken"}],
+          "makes": "shredded chicken"
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Divide three-quarters of the chicken among the bowls and ladle the porridge over it. Top with the rest of the chicken, then scatter on the garlic chips and scallions. Serve with the eggs, sesame oil and kalamansi.",
+          "ingredients": [
+            {"from": "shredded chicken"},
+            {"from": "rice porridge"},
+            {"from": "garlic chips"},
+            {"qty": "2", "item": "scallions", "note": "very thinly sliced"},
+            {"qty": "6", "item": "eggs", "note": "hard-boiled, peeled and halved"},
+            {"item": "sesame oil", "optional": true},
+            {"or": [{"qty": "8", "item": "kalamansi"}, {"qty": "8 wedges", "item": "lime"}]}
+          ]
+        }
+      ]
+    }
+  ]
+}
