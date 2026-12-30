@@ -3,6 +3,8 @@
 :root {
   --paper: #ffffff; --wash: #f9fafb; --ink: #111827; --soft: #4b5563; --line: #d1d5db;
   --orange: #d97706; --orange-dark: #b45309; --green: #047857;
+  --tick: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23fff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8.5l3.5 3.5L13 4.5'/%3E%3C/svg%3E");
+  --tick-grey: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%236b7280' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8.5l3.5 3.5L13 4.5'/%3E%3C/svg%3E");
   color-scheme: light;
 }
 * { box-sizing: border-box; }
@@ -58,6 +60,7 @@ button, select, label, summary { cursor: pointer; }
 .in { position: relative; display: flex; flex-wrap: wrap; gap: .375rem; margin-top: .5rem; }
 .in a { padding: .125rem .625rem; border-radius: .375rem; background: var(--green); color: #fff; font-size: .875rem; text-decoration: none; }
 .in a:hover { text-decoration: underline; }
+#untimed { margin: -.5rem 0 1rem; }
 .none { padding: 2rem 0 6rem; max-width: 36rem; }
 
 /* Recipe page */
@@ -86,31 +89,42 @@ button, select, label, summary { cursor: pointer; }
 .scale button + button { border-left: 1px solid var(--line); }
 .scale button[aria-pressed='true'] { background: var(--orange-dark); color: #fff; font-weight: 700; }
 .scale button:focus-visible { outline-offset: -5px; outline-color: currentColor; }
-.hint { margin-bottom: .5rem; font-size: .9375rem; color: var(--soft); }
+.hint { margin-bottom: .75rem; font-weight: 650; }
 .group { margin: 1rem 0 .25rem; font-size: 1rem; font-weight: 750; color: var(--orange-dark); }
-.need label { display: flex; gap: .625rem; padding: .3125rem 0; }
-.tick { appearance: none; flex: none; width: 1.25rem; height: 1.25rem; margin: .125rem 0 0; border: 2px solid var(--orange-dark); border-radius: .3125rem; background: var(--paper); }
-.tick:checked { background: var(--orange-dark) linear-gradient(#fff, #fff) center / .625rem .1875rem no-repeat; }
+.need label { display: flex; gap: .625rem; padding: .4375rem 0; }
+.tick { appearance: none; flex: none; width: 1.5rem; height: 1.5rem; margin: 0; border: 2px solid var(--orange-dark); border-radius: .3125rem; background: var(--paper); }
+.tick:checked { background: var(--orange-dark) var(--tick) center / 1rem no-repeat; }
 .need label:has(:checked) > span { color: var(--soft); text-decoration: line-through; }
-.amount { font-weight: 700; }
-.metric, .note { color: var(--soft); }
-.q b { font-weight: 750; }
+.note { color: var(--soft); }
+/* The amount moves under the food when large text leaves no room beside it. */
+.rows { flex: 1; min-width: 0; }
+.row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 .75rem; }
+.row .food { flex: 1 1 8.5rem; min-width: 0; }
+.row .amount { order: 1; }
+.need li:not(.group) + li:not(.group), .uses li + li { border-top: 1px solid #e5e7eb; }
+/* The food is what the eye looks for in a list; the amount is read once it is found. */
+.need li b, .uses b { font-weight: 650; }
 
 .awake { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.5rem; }
 .awake .tick { margin: 0; }
 .steps > .group { margin: 1.75rem 0 .5rem; font-size: 1.125rem; }
 .steps > .group:first-child { margin-top: 0; }
-.step { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: 0 .875rem; padding-bottom: 1.375rem; font-size: 1.0625rem; }
-.step > label { position: relative; height: 2.25rem; }
-.step > label input { position: absolute; inset: 0; opacity: 0; margin: 0; width: 100%; height: 100%; cursor: pointer; }
-.step > label span { display: grid; place-items: center; height: 100%; border: 2px solid var(--orange-dark); border-radius: 50%; color: var(--orange-dark); font-weight: 750; }
-.step > label input:checked + span { background: var(--orange-dark); color: #fff; }
-.step > label input:focus-visible + span { outline: 3px solid var(--orange-dark); outline-offset: 2px; }
-.step > div { max-width: 40rem; padding-top: .3125rem; }
-.step:has(input:checked) > div { color: var(--soft); }
-.step h4 { margin: 0 0 .125rem; font-size: 1.125rem; line-height: 1.35; font-weight: 700; }
-.during { color: var(--soft); }
-.uses { margin: .5rem 0 0; padding: .125rem 0 .125rem .875rem; border-left: 3px solid var(--line); }
+.step { padding-bottom: 1.375rem; font-size: 1.0625rem; }
+.step > label { position: relative; display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: 0 .875rem; align-items: center; min-height: 2.75rem; }
+.step > label input { position: absolute; opacity: 0; }
+.step .n { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border: 2px solid var(--orange-dark); border-radius: 50%; color: var(--orange-dark); font-weight: 750; }
+.step .title { font-size: 1.25rem; line-height: 1.25; font-weight: 750; }
+.step > label input:focus-visible + .n { outline: 3px solid var(--orange-dark); outline-offset: 2px; }
+.step > div { max-width: 40rem; margin-left: 3.125rem; }
+/* Steps without a title start beside their number. */
+.step > label:not(:has(.title)) { float: left; width: 3.125rem; }
+.step > label:not(:has(.title)) + div { padding-top: .5625rem; }
+/* The next step stands out; finished ones step back. */
+.step.next .n { background: var(--orange-dark); color: #fff; }
+.step:has(input:checked) { color: #6b7280; }
+.step input:checked + .n { border-color: #9ca3af; color: transparent; background: var(--tick-grey) center / 1.25rem no-repeat; }
+.meanwhile { margin-top: .5rem; font-weight: 650; }
+.uses { max-width: 26rem; margin: .5rem 0 0; padding: .125rem 0 .125rem .875rem; border-left: 3px solid var(--line); }
 .uses li { padding: .125rem 0; }
 .origin { margin-top: .5rem; color: var(--soft); font-size: .9375rem; }
 .origin p { margin-bottom: .375rem; }

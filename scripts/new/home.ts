@@ -13,6 +13,8 @@ const sort = $<HTMLSelectElement>('sort');
 const count = $('count');
 const none = $('none');
 const clear = $('clear');
+const untimed = $('untimed');
+let showUntimed = false;
 const grid = $('grid');
 const chips = [...document.querySelectorAll<HTMLButtonElement>('.chip')];
 
@@ -30,6 +32,9 @@ const starts = (list: string[], term: string) => list.some(w => w.startsWith(ter
 
 /** Higher is better; undefined means no match. `lines` are the ingredient lines that explain a match. */
 function match(entry: (typeof index)[number], terms: string[]) {
+  // "sour cream" should first find sour cream, not sourdough in one line and cream in another.
+  const whole = terms.length > 1 ? entry.ingredients.findIndex(words => terms.every(t => starts(words, t))) : -1;
+  if (whole >= 0 && !terms.every(t => starts(entry.title, t))) return { score: 6 * terms.length, lines: [entry.lines[whole]!] };
   let score = 0;
   const lines: string[] = [];
   for (const term of terms) {
@@ -57,11 +62,14 @@ function update() {
   const tags = chips.filter(c => c.getAttribute('aria-pressed') === 'true').map(c => c.dataset.tag!);
   const limit = Number(time.value) || Infinity;
 
-  const found = index.flatMap(entry => {
-    const inTime = limit === Infinity || (entry.row.m ?? Infinity) <= limit;
-    const hit = inTime && tags.every(t => entry.row.g.includes(t)) ? match(entry, terms) : undefined;
+  const matching = index.flatMap(entry => {
+    const hit = tags.every(t => entry.row.g.includes(t)) ? match(entry, terms) : undefined;
     return hit ? [{ entry, ...hit }] : [];
   });
+  const found = matching.filter(({ entry: { row } }) => limit === Infinity || (row.m === undefined ? showUntimed : row.m <= limit));
+  const unknown = limit === Infinity || showUntimed ? 0 : matching.filter(f => f.entry.row.m === undefined).length;
+  untimed.hidden = !unknown;
+  untimed.querySelector('span')!.textContent = `${unknown} more ${unknown === 1 ? 'recipe matches but has' : 'recipes match but have'} no time saved.`;
   found.sort((a, b) =>
     sort.value === 'quick' ? (a.entry.row.m ?? 1e9) - (b.entry.row.m ?? 1e9)
       : sort.value === 'az' ? a.entry.row.t.localeCompare(b.entry.row.t)
@@ -102,7 +110,8 @@ function update() {
 const changed = () => { update(); if (scrollY > 0) scrollTo(0, 0); };
 search.addEventListener('input', changed);
 search.form!.addEventListener('submit', e => { e.preventDefault(); search.blur(); });
-time.addEventListener('change', changed);
+time.addEventListener('change', () => { showUntimed = false; changed(); });
+untimed.querySelector('button')!.addEventListener('click', () => { showUntimed = true; changed(); });
 sort.addEventListener('change', changed);
 chips.forEach(chip => chip.addEventListener('click', () => {
   chip.setAttribute('aria-pressed', String(chip.getAttribute('aria-pressed') !== 'true'));

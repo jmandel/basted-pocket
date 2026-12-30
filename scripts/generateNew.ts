@@ -66,6 +66,7 @@ function homePage(entries: Entry[]): string {
 <label>Time <select id="time"><option value="">Any</option><option value="30">30 min or less</option><option value="60">1 hour or less</option><option value="120">2 hours or less</option></select></label>
 <label>Sort <select id="sort"><option value="">Newest</option><option value="quick">Quickest</option><option value="az">A to Z</option></select></label>
 </div>
+<p id="untimed" hidden><span></span> <button class="plain" type="button">Show them</button></p>
 <p class="none" id="none" hidden>No recipes match. Try fewer words, or clear the filters.</p>
 <ul class="grid" id="grid">
 ${entries.map(card).join('\n')}
@@ -86,12 +87,12 @@ function searchLines(r: Recipe): Array<string | [string, string]> {
   });
 }
 
+/** One row per choice: the food at the left edge, its amount at the right. */
 function bought(i: Bought): string {
-  const one = (x: Omit<Bought, 'or'>) => {
-    const note = [x.note, x.optional && 'optional'].filter(Boolean).join(', ');
-    return `${x.qty ? `<span class="amount q">${esc(tidy(x.qty))}</span> ` : ''}${x.metric ? `<span class="metric q">(${esc(x.metric)})</span> ` : ''}${esc(x.item)}${note ? `<span class="note">, <span class="q">${esc(tidy(note))}</span></span>` : ''}`;
-  };
-  return [i, ...(i.or ?? [])].map(one).join(' <span class="note">or</span> ');
+  return [i, ...(i.or ?? [])].map((x: Omit<Bought, 'or'>, n) => {
+    const note = [x.metric, x.note, x.optional && 'optional'].filter(Boolean).join(', ');
+    return `<span class="row">${x.qty ? `<span class="amount q">${esc(tidy(x.qty))}</span> ` : ''}<span class="food">${n ? '<span class="note or">or </span>' : ''}<b>${esc(x.item)}</b>${note ? `<span class="note">, <span class="q">${esc(tidy(note))}</span></span>` : ''}</span></span>`;
+  }).join('');
 }
 
 const GLYPHS: Record<string, string> = { '1/2': '½', '1/4': '¼', '3/4': '¾', '1/3': '⅓', '2/3': '⅔', '1/8': '⅛', '3/8': '⅜', '5/8': '⅝', '7/8': '⅞' };
@@ -106,8 +107,10 @@ function stepItem(step: Step, n: number, recipe: Recipe, at: string): string {
   const number = (id: string) => recipe.steps.findIndex(s => s.id === id) + 1;
   const rows = (step.ingredients ?? []).map(i => isMade(i)
     ? `<li>${esc(recipe.steps[number(i.from) - 1]!.makes)} <span class="note">from step ${number(i.from)}</span></li>`
-    : `<li>${bought(i)}</li>`);
-  return `<li class="step"><label><input type="checkbox" data-tick="${at}s${n}" aria-label="Step ${n + 1} done"><span>${n + 1}</span></label><div>${step.title ? `<h4>${esc(step.title)}</h4>` : ''}${step.during ? `<p class="during">Do this during step ${number(step.during)}.</p>` : ''}<p>${esc(step.instruction)}</p>${rows.length ? `<ul class="uses">${rows.join('')}</ul>` : ''}</div></li>`;
+    : `<li class="rows">${bought(i)}</li>`);
+  // Said where the waiting starts, so it is read in time to use it.
+  const meanwhile = recipe.steps.flatMap((s, k) => (step.id && s.during === step.id ? [k + 1] : []));
+  return `<li class="step"><label><input type="checkbox" data-tick="${at}s${n}" aria-label="Step ${n + 1} done"><span class="n">${n + 1}</span>${step.title ? `<span class="title">${esc(step.title)}</span>` : ''}</label><div><p>${esc(step.instruction)}</p>${rows.length ? `<ul class="uses">${rows.join('')}</ul>` : ''}${meanwhile.length ? `<p class="meanwhile">While you wait, do step ${meanwhile.join(' and step ')}.</p>` : ''}</div></li>`;
 }
 
 const needed = (n: number, k: number, line: string) => `<li><label><input class="tick" type="checkbox" data-tick="${n}i${k}">${line}</label></li>`;
@@ -120,12 +123,12 @@ ${only ? '' : `<h2>${esc(r.name)}</h2>${facts ? `<p class="meta">${facts}</p>` :
 <div class="cook">
 <div class="need">
 <div class="head"><h3>Ingredients</h3><div class="scale" role="group" aria-label="Scale the amounts">${each([[0.5, '½×'], [1, '1×'], [2, '2×'], [3, '3×']] as const, ([f, label]) => `<button type="button" data-factor="${f}" aria-pressed="${f === 1}">${label}</button>`)}</div></div>
-<p class="hint" hidden>${e.structured ? 'Pan sizes and cooking times stay as written.' : 'Amounts, pan sizes and times inside the steps stay as written.'}</p>
-<ul>${r.lines ? each(r.lines, (l, k) => needed(n, k, `<span class="q">${esc(l.item)}</span>`)) : grouped(shoppingList(r), (i, k) => needed(n, k, `<span>${bought(i)}</span>`))}</ul>
+<ul>${r.lines ? each(r.lines, (l, k) => needed(n, k, `<span class="q">${esc(l.item)}</span>`)) : grouped(shoppingList(r), (i, k) => needed(n, k, `<span class="rows">${bought(i)}</span>`))}</ul>
 <button class="plain copy" type="button">Copy ingredients</button>
 </div>
 <div>
 <div class="head"><h3>Steps</h3>${n === 0 ? '<label class="awake" hidden><input class="tick" id="awake" type="checkbox">Keep screen on</label>' : ''}</div>
+<p class="hint" data-rest="${e.structured ? 'Pan sizes, times and amounts inside sentences are as written.' : 'Amounts written in these steps are not.'}" hidden></p>
 <ol class="steps">${grouped(r.steps, (s, k) => stepItem(s, k, r, String(n)))}</ol>
 </div>
 </div>
@@ -186,7 +189,8 @@ async function images(entries: Entry[]): Promise<number> {
   return failed;
 }
 
-const entries = loadEntries();
+// Links whose page could not be saved have nothing to choose by, so they come last.
+const entries = loadEntries().sort((a, b) => Number(b.saved) - Number(a.saved));
 for (const dir of ['assets', 'img']) mkdirSync(`${OUT}/${dir}`, { recursive: true });
 await images(entries);
 const built = await Bun.build({ entrypoints: ['scripts/new/home.ts', 'scripts/new/recipe.ts'], outdir: `${OUT}/assets`, minify: true });
