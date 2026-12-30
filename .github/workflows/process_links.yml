@@ -6,6 +6,7 @@ on:
     paths: 
       - 'links.md'
       - 'config/**'
+      - 'recipes/**'
       - 'scripts/**'
       - '.github/workflows/**'
   workflow_dispatch: # Allow manual triggering
@@ -58,7 +59,7 @@ jobs:
         bun run scripts/scrapeContent.ts
 
     - name: Generate static site
-      run: bun run scripts/generateSite.ts
+      run: bun run generate
     
     - name: Commit scraped data back to repository
       run: |

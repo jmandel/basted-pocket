@@ -5,23 +5,26 @@
   "description": "AI-Enhanced Recipe Collection - Your GitOps-powered read-it-later service",
   "scripts": {
     "import": "bun run scripts/importPocket.ts",
-    "build": "bun run scripts/scrapeContent.ts && bun run scripts/generateSite.ts",
+    "build": "bun run scrape && bun run generate",
     "scrape": "bun run scripts/scrapeContent.ts",
     "scrape:refresh": "bun run scripts/scrapeContent.ts --refresh-older-than",
-    "generate": "bun run scripts/generateSite.ts",
+    "generate": "bun run scripts/generateSite.ts && bun run scripts/generateNew.ts",
     "add": "bun run scripts/addLink.ts",
     "restore": "tar -xzf data-backup.tar.gz",
     "serve": "cd dist && python3 -m http.server 8000",
     "deploy": "bun run build && echo 'Site built! Deploy dist/ folder to your hosting service.'",
     "clean": "rm -rf dist *.tar.gz",
-    "resurrect": "bun run scripts/resurrect.ts"
+    "resurrect": "bun run scripts/resurrect.ts",
+    "recipes": "bun run scripts/recipes.ts"
   },
   "dependencies": {
-    "csv-parse": "^5.5.2",
-    "commander": "^11.1.0",
-    "chalk": "^5.3.0",
+    "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.1",
     "@google/genai": "^1.0.1",
-    "mime": "^4.0.1"
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "csv-parse": "^5.5.2",
+    "mime": "^4.0.1",
+    "sharp": "^0.35.6"
   },
   "optionalDependencies": {
     "playwright": "^1.66.1"

@@ -1,0 +1,324 @@
+import { createHash } from 'crypto';
+import { existsSync, readFileSync } from 'fs';
+import { parseLinksMarkdown, type ParsedLink } from '../parseLinks.ts';
+
+/** One line of an ingredient list. `metric` is only set when the source gives it. */
+export interface Ingredient {
+  id: string;
+  qty?: string;
+  metric?: string;
+  item: string;
+  note?: string;
+  group?: string;
+  optional?: boolean;
+}
+
+/** An ingredient as used in one step. `qty` is set when a step uses only part of it. */
+export interface Use {
+  id: string;
+  qty?: string;
+  metric?: string;
+}
+
+export interface Step {
+  title?: string;
+  instruction: string;
+  uses?: Use[];
+  /** Things made in earlier steps that this step uses, by their `makes` name. */
+  from?: string[];
+  makes?: string;
+  group?: string;
+}
+
+export interface Recipe {
+  name: string;
+  yield?: string;
+  totalMinutes?: number;
+  activeMinutes?: number;
+  ingredients: Ingredient[];
+  steps: Step[];
+}
+
+/** A checked-in file, recipes/<link id>.json, laid over the scraped data. */
+export interface Overlay {
+  id: string;
+  /** Hash of the scraped recipe this was written from; `check` reports it when the source changes. */
+  sourceHash?: string;
+  /** Where the content came from when the archive did not have the whole recipe. */
+  basis?: string;
+  title?: string;
+  description?: string;
+  /** What was wrong in the scraped data, in plain words. */
+  corrections?: string[];
+  recipes?: Recipe[];
+  /** Field fixes for recipes that otherwise keep the scraped content. */
+  patch?: { totalMinutes?: number | null; yield?: string | null };
+}
+
+export interface Note { author?: string; text: string }
+
+export interface Entry {
+  id: string;
+  url: string;
+  title: string;
+  description: string;
+  source: string;
+  author?: string;
+  tags: string[];
+  added?: string;
+  image?: string;
+  saved: boolean;
+  totalMinutes?: number;
+  yield?: string;
+  /** Best available recipes: the overlay's when it has them, otherwise the scraped ones. */
+  recipes: Recipe[];
+  /** The scraped recipes, kept so an overlay page can still show the original wording. */
+  scraped: Recipe[];
+  structured: boolean;
+  corrections: string[];
+  basis?: string;
+  notes: Note[];
+  video?: string;
+  text: string[];
+  linksLine: number;
+}
+
+const ENTITIES: Record<string, string> = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', frac12: '½', frac14: '¼', frac34: '¾',
+  deg: '°', eacute: 'é', egrave: 'è', ntilde: 'ñ', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“',
+  ndash: '–', mdash: '—', hellip: '…', times: '×',
+};
+
+export function plainText(value: unknown): string {
+  let s = String(value ?? '');
+  // Some sites escape twice, so decode until nothing changes.
+  for (let i = 0; i < 3; i++) {
+    const next = s
+      .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+      .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
+      .replace(/&([a-z]+\d*);/gi, (m, n) => ENTITIES[n.toLowerCase()] ?? m);
+    if (next === s) break;
+    s = next;
+  }
+  return s.replace(/<br\s*\/?>/gi, ' ').replace(/<\/?[a-z][^>]*>/gi, '').replace(/\s+/g, ' ').trim();
+}
+
+export function parseMinutes(value: unknown): number | undefined {
+  const m = typeof value === 'string' && value.match(/^P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:([\d.]+)S)?)?$/);
+  if (!m) return undefined;
+  const total = Number(m[1] ?? 0) * 1440 + Number(m[2] ?? 0) * 60 + Number(m[3] ?? 0) + Number(m[4] ?? 0) / 60;
+  return total >= 1 ? Math.round(total) : undefined;
+}
+
+export function formatMinutes(total: number): string {
+  if (total < 60) return `${total} min`;
+  if (total >= 2880) return `${Math.round(total / 1440)} days`;
+  const h = Math.floor(total / 60);
+  const m = total % 60;
+  return m ? `${h} hr ${m} min` : `${h} hr`;
+}
+
+function cleanIngredient(line: string): string {
+  return plainText(line)
+    .replace(/(\d)\.0(?=\D|$)/g, '$1')
+    .replace(/\(\s*,\s*/g, '(')
+    .replace(/\s+([,;)])/g, '$1');
+}
+
+function cleanYield(value: unknown): string | undefined {
+  const options = [value].flat().map(v => plainText(v)).filter(Boolean);
+  const best = options.find(o => /[a-z]/i.test(o) && !/^\d+ items?$/i.test(o)) ?? options[0];
+  if (!best) return undefined;
+  const s = best.replace(/(\d)\.0/g, '$1').replace(/^(serves|makes)\s+/i, (_, w) => w[0].toUpperCase() + w.slice(1).toLowerCase() + ' ');
+  if (/^\d+$/.test(s)) return `Serves ${s}`;
+  return s.replace(/^(\d+(?:\s*(?:to|-|–)\s*\d+)?) (servings|people)$/i, 'Serves $1');
+}
+
+function walk(node: any, visit: (o: any) => void): void {
+  if (Array.isArray(node)) node.forEach(n => walk(n, visit));
+  else if (node && typeof node === 'object') {
+    visit(node);
+    Object.values(node).forEach(n => walk(n, visit));
+  }
+}
+
+const isType = (o: any, type: string) => [o?.['@type']].flat().includes(type);
+
+function readSteps(node: any, group?: string): Step[] {
+  if (!node) return [];
+  if (Array.isArray(node)) return node.flatMap(n => readSteps(n, group));
+  if (typeof node === 'string') {
+    return node.split(/\n+/).map(plainText).filter(Boolean).map(instruction => ({ instruction, group }));
+  }
+  if (isType(node, 'HowToSection')) return readSteps(node.itemListElement, plainText(node.name).replace(/:$/, '') || group);
+  const instruction = plainText(node.text || node.name);
+  return instruction ? [{ instruction, group }] : [];
+}
+
+export function readRecipe(raw: any): Recipe {
+  const ingredients = [raw.recipeIngredient ?? []].flat().map(cleanIngredient).filter(Boolean);
+  const prep = parseMinutes(raw.prepTime) ?? 0;
+  const cook = parseMinutes(raw.cookTime) ?? 0;
+  return {
+    name: cleanTitle(plainText(raw.name)),
+    yield: cleanYield(raw.recipeYield),
+    totalMinutes: parseMinutes(raw.totalTime) ?? (prep + cook || undefined),
+    ingredients: ingredients.map((item, i) => ({ id: `i${i + 1}`, item })),
+    steps: readSteps(raw.recipeInstructions),
+  };
+}
+
+const SOURCES: Record<string, string> = {
+  'cooking.nytimes.com': 'NYT Cooking', 'nytimes.com': 'The New York Times', 'maangchi.com': 'Maangchi',
+  'theguardian.com': 'The Guardian', 'seriouseats.com': 'Serious Eats', 'epicurious.com': 'Epicurious',
+  'kingarthurbaking.com': 'King Arthur Baking', 'food52.com': 'Food52', 'smittenkitchen.com': 'Smitten Kitchen',
+  'bonappetit.com': 'Bon Appétit', '101cookbooks.com': '101 Cookbooks', 'joyva.com': 'Joyva',
+  'thewoksoflife.com': 'The Woks of Life', 'ottolenghi.co.uk': 'Ottolenghi', 'youtube.com': 'YouTube',
+  'americastestkitchen.com': 'America’s Test Kitchen', 'thekitchn.com': 'The Kitchn', 'pbs.org': 'PBS',
+  'washingtonpost.com': 'The Washington Post', 'siftandsimmer.com': 'Sift & Simmer',
+  'cooking-therapy.com': 'Cooking Therapy', 'olivemagazine.com': 'Olive', 'independent.co.uk': 'The Independent',
+};
+
+function sourceName(url: string): string {
+  const original = url.match(/web\.archive\.org\/web\/\d+\/(.+)/)?.[1] ?? url;
+  const host = new URL(original).hostname.replace(/^www\./, '');
+  return SOURCES[host] ?? host;
+}
+
+export function cleanTitle(title: string): string {
+  return title
+    .split(/\s+\|\s+/)[0]!
+    .replace(/\s+[-–—]\s+(NYT Cooking|Maangchi(\.com)?|Joyva|YouTube|The Woks of Life|101 Cookbooks|Cooking Therapy|The New York Times|The Washington Post|Wishbone Kitchen|So Many Miles|RecipeTin \w+|Swasthi.s Recipes|A Cozy Kitchen|smitten kitchen|Patagonia Provisions)$/i, '')
+    .replace(/\s+recipe by Maangchi$/i, '')
+    .replace(/\s+recipe\s+[-–—]\s+Ma\w*(\.c\w*)?$/i, '')
+    .replace(/\*/g, '')
+    .replace(/\s+recipe$/i, '')
+    .trim();
+}
+
+function titleFromUrl(url: string): string {
+  const slug = new URL(url).pathname.split('/').filter(Boolean).pop() ?? url;
+  const words = decodeURIComponent(slug).replace(/\.\w+$/, '').replace(/^\d+-/, '').split('-');
+  const small = new Set(['and', 'with', 'of', 'the', 'in', 'on', 'a', 'to', 'for']);
+  return words.map((w, i) => (i && small.has(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
+}
+
+/** Readable paragraphs from saved HTML, for pages that carry no recipe data. */
+export function readableText(html: string): string[] {
+  const body = html
+    .replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/<(script|style|nav|header|footer|aside|form|svg|noscript|button|figure|iframe)\b[\s\S]*?<\/\1>/gi, ' ')
+    // Saved pages are cut at a fixed length, which can leave a script without its closing tag.
+    .replace(/<(script|style|svg)\b[\s\S]*$/i, ' ')
+    .replace(/<!doctype[^>]*>/gi, ' ');
+  return body
+    .split(/<\/?(?:p|li|h[1-6]|div|ul|ol|section|article|table|tr|td|blockquote|br)\b[^>]*>/i)
+    .map(plainText)
+    .filter(t => t.length > 2 && /[a-z]/i.test(t) && !/^(class|href|id|rel|data-[\w-]+)=|^https?:\S+$|^(skip )?advertisement$|[{};]\s*["}\w.]+\s*[:{(]/i.test(t));
+}
+
+export function findRecipes(scraped: any): Recipe[] {
+  const byName = new Map<string, Recipe>();
+  walk(scraped?.json_ld_objects, o => {
+    if (!isType(o, 'Recipe')) return;
+    const recipe = readRecipe(o);
+    const size = recipe.ingredients.length + recipe.steps.length;
+    const seen = byName.get(recipe.name);
+    if (size && (!seen || size > seen.ingredients.length + seen.steps.length)) byName.set(recipe.name, recipe);
+  });
+  return [...byName.values()];
+}
+
+export const hashRecipes = (recipes: Recipe[]) =>
+  createHash('sha256').update(JSON.stringify(recipes)).digest('hex').slice(0, 12);
+
+export function loadScraped(id: string): any | undefined {
+  const file = `archive/${id}/data.json`;
+  return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : undefined;
+}
+
+export function loadOverlay(id: string): Overlay | undefined {
+  const file = `recipes/${id}.json`;
+  return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : undefined;
+}
+
+function readNotes(scraped: any): Note[] {
+  const notes = new Map<string, Note>();
+  walk(scraped?.json_ld_objects, o => {
+    if (!isType(o, 'Review') && !isType(o, 'Comment')) return;
+    const text = plainText(o.reviewBody ?? o.text);
+    if (text.length > 20) notes.set(text, { author: plainText(o.author?.name) || undefined, text });
+  });
+  return [...notes.values()];
+}
+
+export function buildEntry(link: ParsedLink, linksLine: number): Entry {
+  const data = loadScraped(link.id);
+  const saved = data?.scraping_status === 'scraped';
+  const overlay = loadOverlay(link.id);
+  const scraped = saved ? findRecipes(data) : [];
+  const recipes = overlay?.recipes ?? scraped;
+
+  let raw: any;
+  let video: string | undefined;
+  walk(data?.json_ld_objects, o => {
+    if (!raw && isType(o, 'Recipe')) raw = o;
+    if (!video && isType(o, 'VideoObject')) {
+      const url = [o.url, o.embedUrl, o.contentUrl].find(u => /^https?:/.test(u ?? ''));
+      video = url?.replace(/youtube\.com\/embed\/([\w-]+).*/, 'youtube.com/watch?v=$1');
+    }
+  });
+
+  // Older saves recorded the photo under a directory that has since been renamed to archive/.
+  const image = data?.local_image_path && `archive/${link.id}/${data.local_image_path.split('/').pop()}`;
+
+  const isUrl = (s?: string) => !s || /^https?:/.test(s);
+  // Titles imported from Pocket were cut off at 75 characters.
+  const userTitle = (link.user_title?.length ?? 0) >= 74 && !isUrl(data?.fetched_title) ? undefined : link.user_title;
+  const pageTitle = [userTitle, data?.fetched_title].map(t => plainText(t)).find(t => !isUrl(t));
+  const title = overlay?.title
+    ?? (recipes.length === 1 && recipes[0]!.name ? recipes[0]!.name : undefined)
+    ?? (cleanTitle(pageTitle ?? '') || titleFromUrl(link.original_url));
+
+  const author = plainText([raw?.author].flat().map((a: any) => a?.name ?? (typeof a === 'string' ? a : '')).filter(Boolean).join(', '));
+  const one = recipes.length === 1 ? recipes[0] : undefined;
+  const text = saved && !recipes.length ? readableText(data.main_html_content ?? '') : [];
+  const patched = <T>(value: T | null | undefined, fallback: T | undefined) => (value === undefined ? fallback : value ?? undefined);
+
+  return {
+    id: link.id,
+    url: data?.archived_url ?? link.original_url,
+    title,
+    description: overlay?.description
+      ?? (plainText(raw?.description) || (text.find(t => t.length > 80) ?? plainText(data?.main_text_content)).slice(0, 220)),
+    source: sourceName(link.original_url),
+    author: author && !/^https?:|^www\./.test(author) ? author : undefined,
+    tags: [...new Set(link.user_tags)],
+    added: link.user_notes?.match(/(\d{4}-\d{2}-\d{2})/)?.[1],
+    image: image && existsSync(image) ? image : undefined,
+    saved: saved || !!overlay?.recipes,
+    totalMinutes: patched(overlay?.patch?.totalMinutes, one?.totalMinutes),
+    yield: patched(overlay?.patch?.yield, one?.yield),
+    recipes,
+    scraped,
+    structured: !!overlay?.recipes,
+    corrections: overlay?.corrections ?? [],
+    basis: overlay?.basis,
+    notes: readNotes(data),
+    video,
+    text: text.join('').length > 400 ? text : [],
+    linksLine,
+  };
+}
+
+export function loadEntries(): Entry[] {
+  const lines = readFileSync('links.md', 'utf8').split('\n');
+  // A link listed twice is one recipe with the tags from both lines.
+  const links = new Map<string, ParsedLink>();
+  for (const link of parseLinksMarkdown()) {
+    const first = links.get(link.id);
+    if (first) first.user_tags.push(...link.user_tags);
+    else links.set(link.id, link);
+  }
+  return [...links.values()].map(link => buildEntry(link, lines.findIndex(l => l.includes(link.original_url)) + 1));
+}

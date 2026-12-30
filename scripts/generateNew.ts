@@ -1,0 +1,193 @@
+#!/usr/bin/env bun
+/** Builds the redesigned site into dist/new. */
+import { copyFileSync, mkdirSync, writeFileSync } from 'fs';
+import sharp from 'sharp';
+import { formatMinutes, loadEntries, type Entry, type Ingredient, type Recipe, type Step } from './new/data.ts';
+
+const OUT = 'dist/new';
+const REPO = 'https://github.com/jmandel/basted-pocket';
+const FONT = 'atkinson-hyperlegible-next-latin-wght-normal.woff2';
+
+const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+const each = <T>(list: T[], render: (item: T, i: number) => string) => list.map(render).join('');
+
+function layout(o: { title: string; bodyClass: string; id?: string; search: string; main: string; script: string; data?: string }): string {
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(o.title)}</title>
+<link rel="preload" href="assets/${FONT}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="${o.bodyClass}"${o.id ? ` data-id="${o.id}"` : ''}>
+<header class="top"><div class="wrap">
+<a class="brand" href="./">👨‍🍳 Basted Pocket</a>
+<form class="search" action="./" role="search"><input id="q" name="q" type="search" placeholder="${o.search}" aria-label="${o.search}" autocomplete="off" enterkeyhint="search"></form>
+</div></header>
+${o.main}
+${o.data ?? ''}<script type="module" src="assets/${o.script}"></script>
+</body>
+</html>
+`;
+}
+
+const tagLinks = (tags: string[]) => each(tags, t => `<a href="./?tag=${encodeURIComponent(t)}" data-tag="${esc(t)}">${esc(t)}</a>`);
+
+function card(e: Entry, i: number): string {
+  const href = e.saved ? `${e.id}.html` : e.url;
+  return `<li class="card" id="c-${e.id}">
+${e.image ? `<img src="img/${e.id}-card.webp" alt="" width="640" height="427"${i < 3 ? '' : ' loading="lazy"'} decoding="async">\n` : ''}<h2><a href="${esc(href)}">${esc(e.title)}</a></h2>
+<p class="meta">${e.totalMinutes ? `<b>${formatMinutes(e.totalMinutes)}</b>` : ''}<span>${esc(e.source)}</span></p>
+<p class="match" hidden></p>
+${e.saved ? (e.description ? `<p class="about">${esc(e.description.slice(0, 180))}</p>` : '') : `<p class="about">This page could not be saved. The link opens ${esc(e.source)}.</p>`}
+${e.tags.length ? `<p class="in">${tagLinks(e.tags)}</p>` : ''}
+</li>`;
+}
+
+function homePage(entries: Entry[]): string {
+  const counts = new Map<string, number>();
+  for (const e of entries) for (const t of e.tags) counts.set(t, (counts.get(t) ?? 0) + 1);
+  const tags = [...counts].sort((a, b) => b[1] - a[1]);
+  const data = entries.map(e => ({
+    id: e.id, t: e.title, g: e.tags, s: e.source, m: e.totalMinutes,
+    i: e.recipes.flatMap(r => r.ingredients.map(ingredientText)),
+  }));
+  return layout({
+    title: 'Basted Pocket', bodyClass: 'home', search: 'Search dishes and ingredients', script: 'home.js',
+    main: `<main class="wrap">
+<div class="tags" role="group" aria-label="Tags">${each(tags, ([t, n]) => `<button class="chip" type="button" aria-pressed="false" data-tag="${esc(t)}">${esc(t)} <span>${n}</span></button>`)}</div>
+<div class="bar">
+<div class="count"><output id="count">${entries.length} recipes</output><button class="plain" id="clear" type="button" hidden>Clear filters</button></div>
+<label>Time <select id="time"><option value="">Any</option><option value="30">30 min or less</option><option value="60">1 hour or less</option><option value="120">2 hours or less</option></select></label>
+<label>Sort <select id="sort"><option value="">Newest</option><option value="quick">Quickest</option><option value="az">A to Z</option></select></label>
+</div>
+<p class="none" id="none" hidden>No recipes match. Try fewer words, or clear the filters.</p>
+<ul class="grid" id="grid">
+${entries.map(card).join('\n')}
+</ul>
+</main>`,
+    data: `<script type="application/json" id="data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>\n`,
+  });
+}
+
+const ingredientText = (i: Ingredient) => [i.qty, i.item].filter(Boolean).join(' ') + (i.note ? `, ${i.note}` : '');
+
+function amount(i: { qty?: string; metric?: string }): string {
+  if (!i.qty) return '';
+  return `<span class="amount q">${esc(i.qty)}</span> ${i.metric ? `<span class="metric q">(${esc(i.metric)})</span> ` : ''}`;
+}
+
+function ingredientLine(i: Ingredient, structured: boolean): string {
+  if (!structured) return `<span class="q">${esc(i.item)}</span>`;
+  const note = [i.note, i.optional && 'optional'].filter(Boolean).join(', ');
+  return `<span>${amount(i)}${esc(i.item)}${note ? `<span class="note">, <span class="q">${esc(note)}</span></span>` : ''}</span>`;
+}
+
+/** Inserts a heading whenever an item's group differs from the one before it. */
+function grouped<T extends { group?: string }>(items: T[], render: (item: T, i: number) => string): string {
+  return each(items, (item, i) => (item.group && item.group !== items[i - 1]?.group ? `<li class="group">${esc(item.group)}</li>` : '') + render(item, i));
+}
+
+function stepItem(step: Step, n: number, recipe: Recipe, at: string): string {
+  const byId = new Map(recipe.ingredients.map(i => [i.id, i]));
+  const uses = (step.uses ?? []).map(use => {
+    const i = byId.get(use.id)!;
+    const whole = !use.qty;
+    // Preparation notes matter where the ingredient is used; "divided" is already answered by the step's own amount.
+    const note = [i.note !== 'divided' && i.note, i.optional && 'optional'].filter(Boolean).join(', ');
+    return `<li>${amount(whole ? i : use)}${esc(i.item)}${note ? `<span class="note">, <span class="q">${esc(note)}</span></span>` : ''}</li>`;
+  });
+  const from = (step.from ?? []).map(name => {
+    const made = recipe.steps.findIndex(s => s.makes === name) + 1;
+    return `<li>${esc(name)} <span class="note">from step ${made}</span></li>`;
+  });
+  return `<li class="step"><label><input type="checkbox" data-tick="${at}s${n}" aria-label="Step ${n + 1} done"><span>${n + 1}</span></label><div>${step.title ? `<h4>${esc(step.title)}</h4>` : ''}<p>${esc(step.instruction)}</p>${uses.length + from.length ? `<ul class="uses">${uses.join('')}${from.join('')}</ul>` : ''}</div></li>`;
+}
+
+function recipeSection(r: Recipe, n: number, e: Entry): string {
+  const only = e.recipes.length === 1;
+  const facts = [r.totalMinutes && `<b>${formatMinutes(r.totalMinutes)}</b>`, r.yield && `<span data-yield>${esc(r.yield)}</span>`].filter(Boolean).join('');
+  return `<section class="recipe"${only ? ' data-only="1"' : ''}>
+${only ? '' : `<h2>${esc(r.name)}</h2>${facts ? `<p class="meta">${facts}</p>` : ''}`}
+<div class="cook">
+<div class="need">
+<div class="head"><h3>Ingredients</h3><div class="scale" role="group" aria-label="Scale the amounts">${each([[0.5, '½×'], [1, '1×'], [2, '2×'], [3, '3×']] as const, ([f, label]) => `<button type="button" data-factor="${f}" aria-pressed="${f === 1}">${label}</button>`)}</div></div>
+<p class="hint" hidden>${e.structured ? 'Pan sizes and cooking times stay as written.' : 'Amounts, pan sizes and times inside the steps stay as written.'}</p>
+<ul>${grouped(r.ingredients, (i, k) => `<li><label><input class="tick" type="checkbox" data-tick="${n}i${k}">${ingredientLine(i, e.structured)}</label></li>`)}</ul>
+<button class="plain copy" type="button">Copy ingredients</button>
+</div>
+<div>
+<div class="head"><h3>Steps</h3>${n === 0 ? '<label class="awake" hidden><input class="tick" id="awake" type="checkbox">Keep screen on</label>' : ''}</div>
+<ol class="steps">${grouped(r.steps, (s, k) => stepItem(s, k, r, String(n)))}</ol>
+</div>
+</div>
+</section>`;
+}
+
+function origin(e: Entry): string {
+  if (!e.structured) return e.corrections.length ? `<div class="origin">${each(e.corrections, c => `<p>${esc(c)}</p>`)}</div>` : '';
+  const from = e.basis ?? e.source;
+  return `<div class="origin"><p>An AI rewrote these steps from ${esc(from)} so that each one lists its own ingredients.</p>${each(e.corrections, c => `<p>${esc(c)}</p>`)}</div>
+${e.scraped.length ? `<details><summary>Original wording</summary>${each(e.scraped, r => `${e.scraped.length > 1 ? `<h3>${esc(r.name)}</h3>` : ''}<ul class="original ing">${each(r.ingredients, i => `<li>${esc(i.item)}</li>`)}</ul><br><ol class="original">${each(r.steps, s => `<li>${esc(s.instruction)}</li>`)}</ol>`)}</details>` : ''}`;
+}
+
+function entryPage(e: Entry): string {
+  const facts = [
+    e.totalMinutes && `<b>${formatMinutes(e.totalMinutes)}</b>`,
+    e.yield && `<b data-yield>${esc(e.yield)}</b>`,
+    `<span>${esc([e.author, e.source].filter(Boolean).join(', '))}</span>`,
+  ].filter(Boolean).join('');
+  const main = `<main class="wrap page">
+<div class="lead${e.image ? '' : ' bare'}">
+${e.image ? `<img src="img/${e.id}-full.webp" alt="" width="1200" height="800">` : ''}
+<div>
+<h1>${esc(e.title)}</h1>
+<p class="meta">${facts}</p>
+${e.description && !(e.text.length && !e.recipes.length) ? `<p class="about" id="about">${esc(e.description)}</p><button class="plain" id="more" type="button" aria-controls="about" hidden>Show full description</button>` : ''}
+${e.tags.length ? `<p class="in">${tagLinks(e.tags)}</p>` : ''}
+<p class="links"><a class="open" href="${esc(e.url)}">Open original</a>${e.video ? `<a href="${esc(e.video)}">Watch the video</a>` : ''}<a href="${REPO}/blob/main/links.md?plain=1#L${e.linksLine}">Edit tags</a></p>
+</div>
+</div>
+${each(e.recipes, (r, n) => recipeSection(r, n, e))}
+${e.recipes.length ? origin(e) : e.text.length ? `<section class="saved"><h2>Text saved from the page</h2>${each(e.text, t => `<p>${esc(t)}</p>`)}</section>` : ''}
+${e.notes.length ? `<details><summary>${e.notes.length} reader ${e.notes.length === 1 ? 'note' : 'notes'}</summary><ul class="notes">${each(e.notes, n => `<li>${n.author ? `<b>${esc(n.author)}</b><br>` : ''}${esc(n.text)}</li>`)}</ul></details>` : ''}
+</main>`;
+  return layout({ title: `${e.title} - Basted Pocket`, bodyClass: 'recipe-page', id: e.id, search: 'Search recipes', main, script: 'recipe.js' });
+}
+
+async function images(entries: Entry[]): Promise<number> {
+  const queue = entries.filter(e => e.image);
+  let failed = 0;
+  const worker = async () => {
+    for (let e = queue.pop(); e; e = queue.pop()) {
+      try {
+        const photo = sharp(e.image).rotate();
+        await Promise.all([
+          photo.clone().resize(640, 427, { fit: 'cover' }).webp({ quality: 70 }).toFile(`${OUT}/img/${e.id}-card.webp`),
+          photo.clone().resize({ width: 1200, withoutEnlargement: true }).webp({ quality: 74 }).toFile(`${OUT}/img/${e.id}-full.webp`),
+        ]);
+      } catch (error) {
+        failed++;
+        console.warn(`No photo for ${e.title}: ${error instanceof Error ? error.message : error}`);
+        e.image = undefined;
+      }
+    }
+  };
+  await Promise.all(Array.from({ length: 8 }, worker));
+  return failed;
+}
+
+const entries = loadEntries();
+for (const dir of ['assets', 'img']) mkdirSync(`${OUT}/${dir}`, { recursive: true });
+await images(entries);
+const built = await Bun.build({ entrypoints: ['scripts/new/home.ts', 'scripts/new/recipe.ts'], outdir: `${OUT}/assets`, minify: true });
+if (!built.success) throw new AggregateError(built.logs, 'Could not build the page scripts');
+copyFileSync(`node_modules/@fontsource-variable/atkinson-hyperlegible-next/files/${FONT}`, `${OUT}/assets/${FONT}`);
+const face = `@font-face{font-family:'Atkinson Hyperlegible Next Variable';font-weight:200 800;font-display:swap;src:url(${FONT}) format('woff2')}\n`;
+writeFileSync(`${OUT}/assets/style.css`, face + (await Bun.file('scripts/new/style.css').text()));
+writeFileSync(`${OUT}/index.html`, homePage(entries));
+const pages = entries.filter(e => e.saved);
+for (const e of pages) writeFileSync(`${OUT}/${e.id}.html`, entryPage(e));
+console.log(`Built ${OUT}: ${entries.length} links, ${pages.length} pages, ${pages.filter(e => e.structured).length} with step-by-step ingredients`);
