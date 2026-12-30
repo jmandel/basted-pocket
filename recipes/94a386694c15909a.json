@@ -5,7 +5,8 @@
   "incomplete": "The saved copy has no amounts for the ghee that the pork is cooked in, or for anything in the sauce: yogurt, Dijon mustard, sugar, salt and chili flakes.",
   "corrections": [
     "The saved copy lost the ingredient list for the sauce. The yogurt, Dijon mustard, sugar, salt and chili flakes are named only in its directions, without amounts. The amount of ghee was lost too. The original page may have them.",
-    "The page says \"Serves 13-14\". The list also has 13 to 14 sage leaves, one for each donut, so this may be the number of donuts."
+    "The page says \"Serves 13-14\". The list also has 13 to 14 sage leaves, one for each donut, so this may be the number of donuts.",
+    "The ingredient list says \"plus more as needed\" for the water, but the directions use only 1 cup and never say when to add more."
   ],
   "misfits": [
     {
@@ -42,6 +43,9 @@
             {"qty": "1 cup", "item": "water", "note": "plus more as needed"},
             {"qty": "1 1/2 teaspoons", "item": "baking powder"}
           ],
+          "asides": [
+            {"kind": "know", "text": "The ingredient list says to have more water as needed, but the page never says when to add it."}
+          ],
           "makes": "mixed dough",
           "source": ["1.1", "1.2", "1.3", "1.4"]
         },
@@ -60,7 +64,7 @@
           "during": "rise-dough",
           "part": "Filling and coating",
           "title": "Flour the sage and set out flour for dusting",
-          "instruction": "Wash and dry the sage leaves, toss them with a bit of all-purpose flour and set aside. Put the rest of the flour in another small bowl and set it aside for dusting the filling.",
+          "instruction": "Wash and dry the sage leaves, toss them with a bit of all-purpose flour and set aside. Put the {3 tablespoons} of flour for dusting the filling in another small bowl and set it aside.",
           "ingredients": [
             {"qty": "13 to 14", "item": "fresh sage", "note": "leaves"},
             {"item": "all-purpose flour", "note": "a bit, for the sage"},
@@ -147,7 +151,7 @@
           "minutes": {"active": 2, "per": "donut"},
           "ingredients": [{"from": "filled donuts"}, {"from": "hot oil"}, {"from": "yogurt sauce"}],
           "asides": [
-            {"kind": "repeat", "text": "Go back to “Cover a ball of filling in dough” and do the same with the rest of the pork and dough."}
+            {"kind": "repeat", "text": "Go back to “Cover a ball of filling in dough” and, starting from rolling the filling, do the same with the rest of the pork and dough."}
           ],
           "source": ["5.4", "5.5", "5.6", "5.7", "5.8"]
         }

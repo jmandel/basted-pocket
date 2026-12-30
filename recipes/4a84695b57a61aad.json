@@ -1,0 +1,261 @@
+{
+  "id": "4a84695b57a61aad",
+  "sourceHash": "917b152a9f5e",
+  "recipes": [
+    {
+      "name": "My Grandma’s Banh Cuon",
+      "yield": "Serves 4",
+      "totalMinutes": 105,
+      "equipment": [
+        {"item": "8-inch round nonstick pan with a lid"},
+        {"item": "large pan for the filling"},
+        {"item": "liquid measuring cup"}
+      ],
+      "before": [
+        {
+          "title": "Batter mix",
+          "text": "If you don’t have time to make the batter, you can get the dry ingredients already mixed at Asian grocery stores or on Amazon. The author’s mother uses the mix, and both methods give the same result.",
+          "source": ["page.5"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "mix-batter",
+          "part": "Batter",
+          "title": "Mix the batter and let it rest 30 minutes",
+          "instruction": "Combine everything for the batter in a large bowl. Mix well, then let it rest for 30 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "1 cup", "item": "rice flour"},
+            {"qty": "1 cup", "item": "tapioca flour"},
+            {"qty": "4 cups", "item": "water", "note": "at room temperature"},
+            {"qty": "1 tablespoon", "item": "vegetable oil"},
+            {"qty": "1 teaspoon", "item": "salt"}
+          ],
+          "makes": "rested batter",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "soak-mushrooms",
+          "during": "mix-batter",
+          "part": "Filling",
+          "title": "Soak the mushrooms for 20 minutes",
+          "instruction": "Soak the wood ear mushrooms in a bowl of water for 20 minutes. Wring out as much water as possible, then coarsely chop them into small pieces and set aside.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"qty": "1/2 cup", "item": "wood ear mushrooms"}, {"item": "water", "note": "for soaking"}],
+          "makes": "chopped mushrooms",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "marinate-pork",
+          "during": "soak-mushrooms",
+          "part": "Filling",
+          "title": "Marinate the pork for 10 minutes",
+          "instruction": "Combine the pork, fish sauce, sugar and pepper. Let it marinate for 10 minutes, and set aside.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "1 pound", "item": "ground pork"},
+            {"qty": "2 teaspoons", "item": "fish sauce"},
+            {"qty": "1 teaspoon", "item": "sugar"},
+            {"qty": "1 teaspoon", "item": "black pepper"}
+          ],
+          "makes": "marinated pork",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "cook-filling",
+          "part": "Filling",
+          "title": "Cook the filling",
+          "instruction": "In a large pan, heat the oil over medium-high heat. Add the onion and cook for 30 seconds. Add the marinated pork and the mushrooms and cook until well done, about 2 to 3 minutes. Set the filling aside.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "vegetable oil"},
+            {"qty": "1/2", "item": "yellow onion", "note": "minced"},
+            {"from": "marinated pork"},
+            {"from": "chopped mushrooms"}
+          ],
+          "makes": "filling",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "change-water",
+          "part": "Batter",
+          "title": "Swap the water in the batter",
+          "instruction": "Once the batter has rested for 30 minutes, the water should have separated from the rice flour mixture below. Pour the water on top into a liquid measuring cup. Note how much there is, and throw it away. Fill the measuring cup with the same amount of fresh water, pour it into the batter and mix. Set aside.",
+          "ingredients": [{"from": "rested batter"}, {"item": "water", "note": "as much as you pour out"}],
+          "makes": "finished batter",
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6"]
+        },
+        {
+          "id": "cook-skin",
+          "part": "Rolls",
+          "title": "Cook a skin",
+          "instruction": "Have the batter, the filling and a flat surface for rolling ready next to the stove. Heat an 8-inch round nonstick pan over low heat. Once it is hot, spoon in {=1/8 cup} of batter, in a thin layer covering the bottom of the pan. Cover with the lid and cook for 1 to 2 minutes. The skin should be so thin and transparent that you can see the pan through it. Quickly flip the pan upside down onto the flat surface, so the skin comes out in one piece.",
+          "minutes": {"active": 1, "per": "skin"},
+          "ingredients": [{"from": "finished batter"}],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "This is probably the most difficult part of the recipe, and it may take some practice. It is important that the roll has a thin skin. The author tossed more than a few skins, the first time because some of the edges stuck together."
+            }
+          ],
+          "makes": "banh cuon skin",
+          "source": ["6.1", "6.2", "6.3", "6.4", "6.5", "6.6", "6.7", "6.8", "page.9", "page.10"]
+        },
+        {
+          "id": "fill-and-roll",
+          "part": "Rolls",
+          "title": "Fill and roll it, with the next skin cooking",
+          "instruction": "Let the skin cool for about 10 seconds, so you don’t burn your fingers. While it cools, add the batter for the next skin to the pan. As the second skin cooks, fill the first one with {=1 tablespoon} of filling and roll it up like an egg roll.",
+          "ingredients": [{"from": "banh cuon skin"}, {"from": "filling"}, {"from": "finished batter"}],
+          "asides": [
+            {
+              "kind": "repeat",
+              "text": "Keep cooking, filling and rolling skins the same way until all the batter is used up. As you do it, you will get into a rhythm, and it will get easier."
+            }
+          ],
+          "makes": "banh cuon",
+          "source": ["6.9", "6.10", "7.1", "page.11"]
+        },
+        {
+          "id": "make-scallion-oil",
+          "part": "To serve",
+          "title": "Make the scallion oil",
+          "instruction": "Put the scallions in a small bowl. Heat the oil over medium-high heat until it starts to sizzle, 1 to 2 minutes, then pour the hot oil over the scallions.",
+          "minutes": {"active": 1},
+          "ingredients": [{"qty": "1/2 cup", "item": "vegetable oil"}, {"qty": "3 stalks", "item": "scallions", "note": "minced"}],
+          "makes": "scallion oil",
+          "source": ["8.1", "8.2"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Put the plates together",
+          "instruction": "Add some banh cuon to a plate and spoon some scallion oil over the top. Top with the cha lua, mint, fried shallots and cucumbers. Sprinkle nuoc cham over everything.",
+          "ingredients": [
+            {"from": "banh cuon"},
+            {"from": "scallion oil"},
+            {"qty": "1", "item": "cha lua", "note": "thinly sliced"},
+            {"qty": "12 leaves", "item": "fresh mint"},
+            {"qty": "1 tablespoon", "item": "fried shallots"},
+            {"qty": "2", "item": "cucumbers", "note": "thinly sliced"},
+            {"item": "nuoc cham", "note": "Vietnamese dipping sauce, for sprinkling"}
+          ],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "You can customize the toppings however you like. The author loves the cha lua, but a friend who wasn’t a huge fan of it ate the banh cuon with just the cucumbers."
+            }
+          ],
+          "source": ["9.1", "9.2", "9.3", "9.4", "page.12"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What banh cuon is",
+          "text": "Banh cuon is a soft rice roll, filled here with ground pork and wood ear mushrooms, and eaten with some fresh vegetables and a little nuoc cham. The author also has a vegan version, banh cuon chay.",
+          "source": ["page.4", "live.2"]
+        },
+        {
+          "title": "Wood ear mushrooms",
+          "text": "You can usually find these in Asian grocery stores or on Amazon, whole or shredded. The author recommends shredded, because they are going into a small rice roll and need less cutting.",
+          "source": ["page.7"]
+        },
+        {"title": "Nuoc cham", "text": "The page gives no recipe for the dipping sauce. It says to search the site for “nuoc cham”.", "source": ["page.27"]},
+        {"title": "Extra filling", "text": "You can also eat the filling by itself. The author often has some left over, and has it over rice.", "source": ["page.6"]}
+      ],
+      "readers": [
+        {
+          "says": "One reader found that the batter came out far too thick, and the result was more like a burrito, when banh cuon should be paper thin.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader who found the batter far too thick kept adding water, and a touch more oil, to get it to the right consistency. They usually use a packaged mix.",
+          "tried": ["live.72"],
+          "change": [
+            {"step": "change-water", "add": {"item": "water", "note": "more, to thin the batter; amount not given"}},
+            {"step": "change-water", "add": {"item": "vegetable oil", "note": "a touch more"}},
+            {
+              "step": "change-water",
+              "replace": ["pour it into the batter and mix.", "pour it into the batter and mix. If the batter is too thick, keep adding water, and a touch more oil, until it is the right consistency."]
+            }
+          ]
+        },
+        {
+          "says": "One reader says the consistency comes out just like the restaurants, and makes these whenever the craving strikes. Another had always been afraid to make banh cuon at home, and found it very easy.",
+          "tried": ["live.55", "live.65"]
+        },
+        {
+          "says": "One first-time reader found that the batter, with equal parts of the two flours, was too sticky and fell apart, though it tasted very good. They made 6 test skins, on low and medium-low heat and with longer steaming at each, and all turned out the same.",
+          "tried": [2]
+        },
+        {
+          "says": "The reader whose batter was too sticky and fell apart is going to try 1 1/2 cups of rice flour next time.",
+          "said": [2],
+          "change": [{"step": "mix-batter", "item": "rice flour", "set": {"qty": "1 1/2 cups"}}]
+        },
+        {
+          "says": "One reader added the oil after replacing the water, not before, along with other changes, and called the recipe a success. Another had wondered whether adding it before tossing out the water was a waste. The author, Becca Du, says it might seem like a weird technique but it works for her, and you can definitely add the oil afterward.",
+          "tried": ["live.28"],
+          "said": [3, "live.39"],
+          "change": [
+            {"step": "mix-batter", "item": "vegetable oil", "remove": true},
+            {"step": "change-water", "add": {"qty": "1 tablespoon", "item": "vegetable oil"}},
+            {"step": "change-water", "replace": ["pour it into the batter and mix.", "pour it into the batter, add the oil and mix."]}
+          ]
+        },
+        {
+          "says": "One reader cooked the skins on medium heat instead of low, and had to use a whole ladle of batter and 2 tablespoons of filling for each one to balance it out. They also added the oil after replacing the water, and called the recipe a success.",
+          "tried": ["live.28"],
+          "change": [
+            {"step": "cook-skin", "replace": ["over low heat", "over medium heat"]},
+            {"step": "cook-skin", "replace": ["spoon in {=1/8 cup} of batter", "pour in a whole ladle of batter"]},
+            {"step": "fill-and-roll", "replace": ["{=1 tablespoon} of filling", "{=2 tablespoons} of filling"]}
+          ]
+        },
+        {
+          "says": "One reader’s skins were perfect on the side touching the pan, bouncy, moist and soft, but the top was dry and rough, and nothing they tried fixed it. The author, Becca Du, suggests making the skins as thin as possible and cooking them for the shortest time possible.",
+          "tried": ["live.43"],
+          "said": ["live.45"]
+        },
+        {
+          "says": "Asked why the water is taken out of the batter and replaced, the author, Becca Du, is not sure. It is how her grandmother does it. Her guess is that it gets rid of some of the starchiness of the rice, much like rinsing rice before cooking it.",
+          "said": ["live.78"]
+        },
+        {
+          "says": "One reader warns against boiling water, which they found cooked the tapioca at once and made lumps, and says to add more water and oil. In reply, the author, Becca Du, said she recommended a mix of room-temperature and boiling water, and that all warm water is fine too. The recipe now calls for all room-temperature water.",
+          "tried": ["live.61"],
+          "said": ["live.63"]
+        },
+        {
+          "says": "Asked about replacing the tapioca flour, the author, Becca Du, had read that 1 tablespoon of cornstarch can stand in for every 2 tablespoons of tapioca. That makes 1/2 cup here. She had not tested it, and did not know how it would affect the texture.",
+          "said": ["live.60"],
+          "change": [{"step": "mix-batter", "item": "tapioca flour", "set": {"item": "cornstarch", "qty": "1/2 cup"}}]
+        },
+        {
+          "says": "One commenter, who had not made it, thought cooking the pork for only 3 minutes was unsafe. The author, Becca Du, says the thin layer of batter will overcook if it is cooked longer. This is how her grandmother did it, and she and her family have never gotten sick from it.",
+          "tried": ["live.48"],
+          "said": ["live.46"]
+        },
+        {"says": "One reader found the filling delicious, and ate it over rice. Another says it is seasoned just right.", "tried": [2, "live.55"]},
+        {
+          "says": "Asked about making these the night before a party, the author, Becca Du, says you can, but be careful reheating them, because she has taken it too far and the skin melted. She would microwave them for 1 to 2 minutes, checking every minute or 2 to see if they are warm enough.",
+          "tried": ["live.42"]
+        },
+        {
+          "says": "To reheat without a microwave, the author, Becca Du, would steam them so they don’t dry out. Fill a pot with 2 to 3 cups of water, stand a cup in the center, and bring the water to a boil. Set the banh cuon on a plate on top of the cup, cover the pot, and steam for 5 to 10 minutes.",
+          "said": ["live.54"]
+        },
+        {
+          "says": "The author, Becca Du, says these keep for up to a week in the fridge and up to 3 months in the freezer. Thaw them, and reheat them in the microwave when you are ready to eat.",
+          "said": ["live.80"]
+        },
+        {
+          "says": "One reader, still looking for a steamed recipe, says that steaming banh cuon makes the texture a tad different, and the raw rice flavor is totally gone. For ingredients in San Francisco, they suggest the Asian markets on Clement, such as New May Wah and New Lien Hing, or on Irving, over Amazon.",
+          "said": ["live.21"]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "13c3ef7732f884c6",
+  "sourceHash": "31c924d0d82d",
+  "misfits": [
+    {
+      "source": "season … Season, then bake",
+      "problem": "The source says \"season\" three times without ever naming salt or pepper, and the guide gives no rule for whether they become rows.",
+      "did": "Kept \"season\" and added no rows."
+    },
+    {
+      "source": "(or veggie alternative) 50g parmesan grated",
+      "problem": "The alternative is a kind of food with no name of its own in the catalog, so it cannot be an option in an \"or\".",
+      "did": "Put it in the note on the Parmesan."
+    },
+    {
+      "source": "1 tsp caster sugar heaped",
+      "problem": "There is no way to say that a spoonful is heaped in \"qty\" that the checker accepts.",
+      "did": "Put \"heaped\" in the note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Cauliflower Sformato with Crispy Kale and Caramelized Pine Nuts",
+      "yield": "Serves 4",
+      "totalMinutes": 120,
+      "equipment": [
+        {"item": "snug roasting pan"},
+        {"item": "23 cm springform pan", "qty": "1", "grows": true},
+        {"item": "parchment paper"},
+        {"item": "large dinner plate and a serving plate, for turning it out"}
+      ],
+      "steps": [
+        {
+          "id": "roast-cauliflower",
+          "part": "Sformato",
+          "title": "Roast the cauliflower for 50 minutes to 1 hour",
+          "instruction": "Heat the oven to 180°C. Cut the cauliflower into florets and put them in a snug roasting pan in a single layer. Drizzle over the oil, scatter on the sage and season, tossing to mix. Roast for 50 minutes to 1 hour, or until soft and lightly caramelized in places. Stir once or twice during cooking to make sure it roasts evenly.",
+          "minutes": {"wait": 50},
+          "ingredients": [
+            {"qty": "1 large", "item": "cauliflower", "note": "leaves removed"},
+            {"qty": "2 to 3 tablespoons", "item": "olive oil"},
+            {"qty": "1 small bunch", "item": "fresh sage", "note": "chopped"}
+          ],
+          "makes": "roasted cauliflower",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5"]
+        },
+        {
+          "id": "make-cheese-sauce",
+          "during": "roast-cauliflower",
+          "part": "Sformato",
+          "title": "Make the cheese sauce",
+          "instruction": "Melt the butter with the oil in a large pan. Add the onion and cook gently, stirring regularly, for 15 minutes, until it is soft. Sprinkle in the flour and stir well over the heat for a minute. Gradually pour in the milk, whisking until you have a sauce. Bring to a boil, then let it bubble for 5 minutes, stirring frequently, until thick and creamy. Stir in the Parmesan and mustard, and season. Take the pan off the heat.",
+          "minutes": {"active": 21},
+          "ingredients": [
+            {"qty": "80 g", "item": "butter"},
+            {"qty": "1 tablespoon", "item": "olive oil"},
+            {"qty": "1", "item": "red onion", "note": "finely chopped"},
+            {"qty": "80 g", "item": "all-purpose flour"},
+            {"qty": "800 ml", "item": "milk"},
+            {"qty": "50 g", "item": "Parmesan", "note": "grated; or use a vegetarian alternative"},
+            {"or": [{"qty": "1 teaspoon", "item": "English mustard"}, {"qty": "1 teaspoon", "item": "Dijon mustard"}]}
+          ],
+          "makes": "cheese sauce",
+          "source": ["2.1", "2.2", "2.3", "2.4", "2.5", "2.6", "2.7"]
+        },
+        {
+          "id": "mix-sformato",
+          "part": "Sformato",
+          "title": "Mix the sformato",
+          "instruction": "Let the roasted cauliflower cool for a few minutes, but leave the oven on. Butter a 23 cm springform pan and line it with parchment paper. Chop the cauliflower into little pieces of about 1 to 2 cm. Beat the eggs into the cheese sauce, then gently stir in the cauliflower. Pour the mixture into the pan.",
+          "ingredients": [
+            {"from": "roasted cauliflower"},
+            {"item": "butter", "note": "for the pan"},
+            {"qty": "5 large", "item": "eggs"},
+            {"from": "cheese sauce"}
+          ],
+          "makes": "filled pan",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "bake-sformato",
+          "part": "Sformato",
+          "title": "Bake for 45 to 50 minutes",
+          "instruction": "Bake until a skewer inserted into the center comes out clean, about 45 to 50 minutes. It should be set, but with a touch of wobble in the center. Leave the oven on for the kale.",
+          "minutes": {"wait": 45},
+          "ingredients": [{"from": "filled pan"}],
+          "makes": "baked sformato",
+          "source": ["3.4", "3.5"]
+        },
+        {
+          "id": "turn-out",
+          "part": "Sformato",
+          "title": "Cool for 10 minutes and turn out",
+          "instruction": "Cool for 10 minutes in the pan. Put a large dinner plate over the top and invert the pan onto the plate. Release the latch, take off the pan and remove the parchment paper. Put a serving plate over the sformato and invert once more, so it is top side up.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"from": "baked sformato"}],
+          "makes": "turned-out sformato",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "crisp-kale",
+          "during": "turn-out",
+          "part": "Garnishes",
+          "title": "Crisp the kale",
+          "instruction": "Spread the kale out in a single layer on a baking sheet and drizzle over the oil, tossing well to mix. Season, then bake until crisp, about 10 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "100 g", "item": "kale", "note": "washed and shaken dry"},
+            {"qty": "1 tablespoon", "item": "olive oil"}
+          ],
+          "makes": "crispy kale",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "caramelize-nuts",
+          "during": "crisp-kale",
+          "part": "Garnishes",
+          "title": "Caramelize the pine nuts",
+          "instruction": "Put the pine nuts, sugar and paprika in a small frying pan over medium-high heat. As the sugar begins to melt, stir to coat the nuts evenly. Cook for a few minutes until golden and caramelized, then let them cool a little on a plate.",
+          "ingredients": [
+            {"qty": "75 g", "item": "pine nuts"},
+            {"qty": "1 teaspoon", "item": "superfine sugar", "note": "heaped"},
+            {"qty": "1 generous pinch", "item": "smoked paprika"}
+          ],
+          "makes": "caramelized pine nuts",
+          "source": ["6.1", "6.2", "6.3"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Garnish and serve",
+          "instruction": "Scatter the crispy kale and pine nuts over the sformato and cut it into wedges. It tastes great hot or at room temperature.",
+          "ingredients": [{"from": "turned-out sformato"}, {"from": "crispy kale"}, {"from": "caramelized pine nuts"}],
+          "source": ["7.1", "7.2"]
+        }
+      ]
+    }
+  ]
+}

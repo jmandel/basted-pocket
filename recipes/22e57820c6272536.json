@@ -1,0 +1,133 @@
+{
+  "id": "22e57820c6272536",
+  "sourceHash": "358c77bdbed6",
+  "misfits": [
+    {
+      "source": "Feel free to substitute 6 cups of drained, canned beans … reduce the amount of water to 3-4 cups",
+      "problem": "Choosing canned beans skips one step and changes the water in a later one. An \"or\" on the ingredient cannot carry that, and an \"or\" aside has no ingredient rows.",
+      "did": "Wrote the dried beans as the recipe, and put the canned beans in an \"or\" aside at the soaking step and another at the step that adds the water."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Brazilian Feijoada (Black Bean Stew)",
+      "yield": "Serves 10",
+      "totalMinutes": 165,
+      "equipment": [{"item": "large heavy-bottomed soup pot with a lid"}],
+      "before": [
+        {"title": "Plan ahead", "text": "Start the night before by soaking the beans. This is very important to get the proper texture in the stew. Most of the time after that is hands-off.", "source": ["intro.1", "page.21", "page.22"]},
+        {
+          "title": "Serve with farofa",
+          "text": "Farofa, which is toasted cassava flour, is an extra step if you make it yourself, but the author says it is so worth it, and definitely recommends serving it with this stew.",
+          "source": ["page.1", "page.37"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soak-beans",
+          "title": "Soak the beans overnight",
+          "instruction": "Put the beans in a large bowl with water and soak them overnight.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"qty": "1 pound", "also": "2 cups", "item": "dried black beans"}, {"item": "water", "note": "for soaking"}],
+          "asides": [{"kind": "or", "text": "Use {6 cups} of drained canned beans instead. You will need less water in the stew."}],
+          "makes": "soaked beans",
+          "source": ["1.1", "page.15", "page.66"]
+        },
+        {
+          "id": "crisp-bacon",
+          "title": "Cook the bacon until crisp",
+          "instruction": "When you are ready to make the stew, put the oil and bacon in a large heavy-bottomed soup pot over medium heat. Cook until the bacon is crisp, then transfer it to a plate.",
+          "ingredients": [{"qty": "1 tablespoon", "item": "olive oil"}, {"qty": "4 ounces", "item": "slab bacon", "note": "rind removed, diced"}],
+          "makes": "crisp bacon",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "brown-meat",
+          "title": "Brown the ribs and sausages in batches",
+          "instruction": "In the same pot, brown the ribs and the smoked sausage in batches. Cook the chorizo on its own, as it can be very greasy, and drain off the grease before you continue. Set each meat aside as it is done.",
+          "ingredients": [
+            {"qty": "1 pound", "item": "pork ribs", "note": "cut into individual ribs"},
+            {"qty": "1 (roughly 7-ounce)", "item": "smoked sausage", "note": "such as linguica or kielbasa, sliced"},
+            {"qty": "2 (roughly 11-ounce)", "item": "Mexican chorizo", "note": "sliced"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "Cook the chorizo first in a separate pan, and drain off the oil."},
+            {"kind": "know", "text": "Browning each meat separately may seem like a waste of time, but it lets the flavors of each set. It also renders out any excess fat, so it does not end up in the stew."}
+          ],
+          "makes": "browned meats",
+          "source": ["3.1", "3.2", "3.3", "3.4", "page.19", "page.29"]
+        },
+        {
+          "id": "cook-aromatics",
+          "title": "Soften the onion, garlic and tomatoes",
+          "instruction": "Add more oil to the pot if it needs it. Sauté the onion and garlic over medium-high heat until soft and translucent, about 5 minutes. Add the tomatoes and cook for another 3 minutes.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"item": "olive oil", "note": "more, if needed"},
+            {"qty": "1 large", "item": "onion", "note": "chopped"},
+            {"qty": "4 cloves", "item": "garlic", "note": "minced"},
+            {"qty": "3", "item": "fresh tomatoes", "note": "diced"}
+          ],
+          "makes": "softened vegetables",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "combine-stew",
+          "title": "Add the beans, meat and water",
+          "instruction": "Taste the meats before you add them. If any are very salty, cut back on the salt or skip it. Drain and rinse the soaked beans. Add them to the pot with the bacon, ribs, sausages, salt, pepper and bay leaves, and cover with the water.",
+          "ingredients": [
+            {"from": "softened vegetables"},
+            {"from": "soaked beans"},
+            {"from": "crisp bacon"},
+            {"from": "browned meats"},
+            {"qty": "1 teaspoon", "item": "salt"},
+            {"qty": "1 teaspoon", "item": "black pepper", "note": "ground"},
+            {"qty": "3", "item": "bay leaves", "unclear": true},
+            {"qty": "about 8 cups", "item": "water"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "With canned beans, use only {3 to 4 cups} of water, since the beans will not absorb much as they cook."},
+            {"kind": "careful", "text": "You can always add more salt to taste towards the end, but it is hard to take out once it is in there."}
+          ],
+          "makes": "uncooked stew",
+          "source": ["5.1", "5.2", "5.3", "page.30", "page.66"]
+        },
+        {
+          "id": "simmer-stew",
+          "title": "Simmer 2 to 2 1/2 hours",
+          "instruction": "Bring the stew to a boil, then lower the heat to low. Cover and cook until the beans are soft, 2 to 2 1/2 hours. If the stew is too liquidy, uncover the pot and cook for another 20 minutes to let some of the liquid evaporate.",
+          "minutes": {"wait": 120},
+          "ingredients": [{"from": "uncooked stew"}],
+          "asides": [{"kind": "or", "text": "Use a slow cooker. Once the meat is browned and the vegetables are sautéed, put everything in the slow cooker and cook on low for 10 hours."}],
+          "makes": "feijoada",
+          "source": ["6.1", "6.2", "7.1", "page.27"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve with rice and farofa",
+          "instruction": "Serve the stew with white rice, and sprinkle some farofa on top.",
+          "ingredients": [{"from": "feijoada"}, {"item": "white rice", "note": "for serving"}, {"item": "farofa", "note": "for serving"}],
+          "source": ["8.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "The stew keeps well in the freezer for up to 3 months. Freeze leftovers in individual portions, to reheat easily on the stovetop or in the microwave.", "source": ["page.45"]},
+        {
+          "title": "The meat",
+          "text": "Traditional feijoada is made with pig’s ears, feet and snout, along with Brazilian sausage and carne seca (salted dried beef). Mexican chorizo is the most widely used substitute for Brazilian sausage, which is quite hard to find outside Brazil, though it does not give quite the same flavor. If you can only find 9-ounce chorizo sausages, {2} of that size will work just fine.",
+          "source": ["page.2", "page.16", "page.17", "page.18", "page.67"]
+        },
+        {
+          "title": "What to serve with it",
+          "text": "Feijoada is traditionally served with farofa, rice and orange slices. For a feijoada completa (complete feijoada), start with fried cassava as an appetizer, then serve the stew with white rice, fried plantains, farofa and sliced oranges. Drink fresh juice, caipirinhas or beer with it. Finish with fruit compote or Romeu e Julieta.",
+          "source": ["page.36", "page.39", "page.40", "page.41", "page.42", "page.43"]
+        },
+        {
+          "title": "Feijoada",
+          "text": "Feijoada, pronounced fay-jwa-da, is named after its main ingredient, black beans (feijão), and many call it the national dish of Brazil. It is a great dish for big groups, easy to make and very cost-effective. Brazilians usually eat it on Wednesdays and Saturdays.",
+          "source": ["page.1", "page.2", "page.9", "page.14", "page.32"]
+        }
+      ]
+    }
+  ]
+}

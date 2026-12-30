@@ -230,7 +230,9 @@ export function sourceSentences(id: string, scraped: Recipe[]): Map<string, stri
   const page = scraped.length && saved?.main_html_content ? readableText(saved.main_html_content).filter(t => t.length > 20).slice(0, 250) : [];
   // The scraper kept only the first 50,000 characters of a page. When the page has been read again, "live.N" is what it has beyond that.
   const had = page.join('\n').toLowerCase();
-  const again = scraped.length ? [...new Set((loadLive(id)?.text ?? '').split('\n').map(t => t.trim()))].filter(t => t.length > 40 && !had.includes(t.toLowerCase())).slice(0, 250) : [];
+  const fresh = scraped.length ? [...new Set((loadLive(id)?.text ?? '').split('\n').map(t => t.trim()))].filter(t => !had.includes(t.toLowerCase())) : [];
+  // Short lines, such as "Hi Kamini – uncovered throughout.", are counted after the long ones.
+  const again = [...fresh.filter(t => t.length > 40).slice(0, 250), ...fresh.filter(t => t.length <= 40 && t.split(/\s+/).length > 3).slice(0, 250)];
   // A whole paragraph, or one sentence of it: "page.12" and "page.12.2".
   const numbered = (paragraphs: string[], kind: string) => paragraphs.flatMap((t, k) => {
     const parts = [...sentences([{ name: '', steps: [{ instruction: t }] }]).values()];

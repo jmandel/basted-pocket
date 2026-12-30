@@ -1,0 +1,100 @@
+{
+  "id": "5e43595d851f3c6a",
+  "sourceHash": "b3d40cc11305",
+  "corrections": [
+    "The recipe card lines two half-sheet pans, while the text says you will need two or three batches on a half-sheet pan. Both are kept."
+  ],
+  "recipes": [
+    {
+      "name": "Seeded Cheese Crisps",
+      "yield": "15 pieces",
+      "totalMinutes": 20,
+      "equipment": [
+        {"item": "half-sheet pans", "qty": "2", "grows": true},
+        {"item": "parchment paper"},
+        {"item": "box grater"},
+        {"item": "wire rack"},
+        {"item": "offset spatula"}
+      ],
+      "before": [
+        {
+          "title": "Keep the cheese cold",
+          "text": "Keep the cheeses cold until you grate them. They are a bit soft, so they do not grate as well at room temperature as a harder cheese such as Parmesan does.",
+          "source": ["page.8", "page.29"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven and line the pans",
+          "instruction": "Heat the oven to 375°F. Line {2} half-sheet pans with parchment paper.",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "mix-cheese-seeds",
+          "title": "Mix the cheeses and seeds",
+          "instruction": "Grate the cheeses on the big holes of a box grater. Combine them with all the seeds and the salt in a small bowl. Mix well.",
+          "ingredients": [
+            {"qty": "3 ounces", "also": "1 1/3 cups", "item": "Asiago", "note": "grated; rosemary Asiago or plain"},
+            {"qty": "1 ounce", "also": "1/3 cup", "item": "fontina", "note": "grated; Fontina Fontal"},
+            {"qty": "3 1/2 ounces", "also": "2/3 cup", "item": "pumpkin seeds", "note": "raw, shelled"},
+            {"qty": "1 ounce", "also": "1/4 cup", "item": "sunflower seeds", "note": "raw, shelled"},
+            {"qty": "3 tablespoons", "also": "1 ounce", "item": "sesame seeds"},
+            {"qty": "1 tablespoon", "also": "1/2 ounce", "item": "flaxseed"},
+            {"qty": "1 tablespoon", "also": "1/3 ounce", "item": "poppy seeds"},
+            {"qty": "3/4 teaspoon", "item": "kosher salt"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The Asiago adds a bit of tang, and the fontina is a sublime melting cheese. The author used a rosemary Asiago, but plain works well too."}
+          ],
+          "makes": "cheese and seed mixture",
+          "source": ["2.1", "2.2", "page.8", "page.9", "page.28"]
+        },
+        {
+          "id": "shape-crisps",
+          "title": "Shape the crisps on the pans",
+          "instruction": "Put the mixture on the lined pans, {=2 tablespoons} for each crisp. Stir it as you go, because the smaller seeds may settle. Leave a little space between the crisps. They do not spread much, but the space makes them easier to remove. Flatten any mounds with your fingertips to a uniform thickness, so the crisps cook evenly.",
+          "ingredients": [{"from": "cheese and seed mixture"}],
+          "makes": "shaped crisps",
+          "source": ["2.3", "3.1", "3.2", "page.9", "page.10"]
+        },
+        {
+          "id": "bake-crisps",
+          "title": "Bake 7 to 8 minutes",
+          "instruction": "Bake until the crisps are lightly golden, 7 to 8 minutes.",
+          "minutes": {"wait": 7},
+          "ingredients": [{"from": "shaped crisps"}],
+          "asides": [
+            {"kind": "repeat", "text": "You will need {2 to 3} batches on a half-sheet pan to bake all the mixture. If you use a pan again, let it cool to room temperature first so it does not throw off your oven timing."}
+          ],
+          "makes": "baked crisps",
+          "source": ["4.1", "page.10", "page.11"]
+        },
+        {
+          "id": "cool-crisps",
+          "title": "Cool until firm, then move to a rack",
+          "instruction": "Let the crisps cool slightly on the pans until they firm up. Then quickly transfer them to a wire rack with an offset spatula and let them cool.",
+          "ingredients": [{"from": "baked crisps"}],
+          "source": ["4.2", "page.11"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "Once they are cool, store the crisps in an airtight container.", "source": ["4.3"]},
+        {"title": "Serving", "text": "Put them on top of soups and salads, or serve them with a cheese or meze spread. They are not sturdy like a Ritz cracker, so don’t plan to spread anything on them.", "source": ["intro.1", "page.12", "page.30"]},
+        {"title": "Making more", "text": "The author suggests doubling the recipe, because you will want more.", "source": ["intro.3", "intro.4"]}
+      ],
+      "readers": [
+        {
+          "says": "One reader, who had not seen this recipe, made a similar one after eating the same crackle from Market Hall in Berkeley. They soaked the flax seeds first, and used Parmesan, Asiago and Pecorino Romano with pumpkin, sunflower and poppy seeds and salt. They pressed the mixture in a thin layer on a foil-lined cookie sheet and baked it at 375°F for about 8 to 10 minutes, until the cheese melted and the pumpkin seeds were toasted, then broke it into pieces. They had good results.",
+          "tried": ["live.9"]
+        },
+        {"says": "Katy Keck, the author, loves the idea of one big sheet, which she thinks would be great for topping salads. She had thought soaked flax might be too gummy, but is sure it binds well.", "said": ["live.10"]},
+        {"says": "One reader who knows the original from Market Hall in Berkeley says these are spot on.", "tried": [4]},
+        {"says": "The author says the mixture is so crumbly going into the oven that you will think it can’t possibly work, and minutes later it does. The flavor comes from the Asiago, she says, and the fontina does the melting and binding.", "said": ["live.34"]},
+        {"says": "The author says the ingredients are on the pricey side. She also says the crisps are great for people who can’t eat gluten.", "said": ["live.41", "live.36"]},
+        {"says": "One reader’s sister made these for another sister’s 60th birthday party, and they couldn’t stop eating them.", "tried": [3]}
+      ]
+    }
+  ],
+  "readersSkipped": [1, 2, 5, "live.7", "live.8", "live.11", "live.13", "live.14", "live.15", "live.16", "live.17", "live.25", "live.26", "live.28", "live.30", "live.32", "live.35", "live.38", "live.39", "live.40"]
+}

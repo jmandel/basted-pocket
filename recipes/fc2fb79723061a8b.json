@@ -1,11 +1,11 @@
 {
   "id": "fc2fb79723061a8b",
   "sourceHash": "9ae9c7eec2ed",
+  "basis": "maangchi.com, read on 2026-12-30",
   "title": "Kimchi Sundubu-jjigae (Spicy Soft Tofu Stew with Kimchi and Pork Belly)",
   "description": "A hot, spicy, filling Korean soft tofu stew with kimchi and pork belly.",
-  "incomplete": "The saved copy has no amounts for the dried anchovies, radish and dried kelp in the stock, or for the hot pepper flakes and sesame oil.",
   "corrections": [
-    "The saved copy lost the ingredient lists for the stock and the hot pepper mixture. The dried anchovies, radish, dried kelp, hot pepper flakes and sesame oil are named only in its directions, without amounts. The original page has them."
+    "The saved copy lost the ingredient lists for the stock and the hot pepper mixture. The dried anchovies, radish, dried kelp, hot pepper flakes and sesame oil, and the advice on cooking for more people, were read again from the original page."
   ],
   "recipes": [
     {
@@ -14,37 +14,39 @@
       "totalMinutes": 43,
       "equipment": [
         {"item": "3-cup earthenware pot (ttukbaegi) or small heavy pan or pot, with a lid", "qty": "1"},
-        {"item": "wooden spoon"},
         {"item": "strainer"}
+      ],
+      "before": [
+        {"title": "Cooking for more", "text": "This serves 1 or 2, but you can double or triple it and cook it in a large stainless steel or cast iron pot. To serve everyone in a ttukbaegi, you will need to cook them on multiple burners, just like a restaurant.", "source": ["live.4"]}
       ],
       "steps": [
         {
           "id": "make-stock",
           "part": "Anchovy stock",
-          "title": "Make the anchovy stock",
+          "title": "Make the anchovy kelp stock (myeolchi dasima yuksu)",
           "instruction": "Put the dried anchovies, radish, dried kelp and water in a pot. Cover and boil over medium-high heat for 10 minutes, until it starts boiling. Reduce the heat to low and boil for another 20 minutes. Remove from the heat and strain. It will make about {2 cups} of stock.",
           "minutes": {"wait": 30},
           "ingredients": [
-            {"item": "dried anchovies", "note": "amount not saved"},
-            {"item": "radish", "note": "amount not saved"},
-            {"item": "dried kelp", "note": "amount not saved"},
+            {"qty": "8 large", "item": "dried anchovies", "note": "heads and guts removed"},
+            {"qty": "5 ounces", "item": "radish", "note": "Korean, peeled, washed and thinly sliced"},
+            {"qty": "1 (6 x 4-inch) piece", "item": "dried kelp"},
             {"qty": "4 cups", "item": "water"}
           ],
           "makes": "anchovy stock",
-          "source": ["1.1", "1.2", "1.3", "1.4"]
+          "source": ["live.6", "live.7", "live.11", "1.1", "1.2", "1.3", "1.4"]
         },
         {
           "id": "mix-pepper",
           "during": "make-stock",
           "part": "Stew",
-          "title": "Mix the hot pepper flakes with sesame oil",
+          "title": "Make the spicy paste",
           "instruction": "Combine the hot pepper flakes and the sesame oil in a small bowl and mix well.",
           "ingredients": [
-            {"item": "gochugaru", "note": "Korean hot pepper flakes; amount not saved"},
-            {"item": "sesame oil", "note": "amount not saved"}
+            {"qty": "2 tablespoons", "item": "gochugaru", "note": "Korean hot pepper flakes"},
+            {"qty": "1 teaspoon", "item": "toasted sesame oil"}
           ],
           "makes": "hot pepper mixture",
-          "source": ["2.1"]
+          "source": ["live.8", "2.1"]
         },
         {
           "id": "cook-pork",
@@ -106,9 +108,12 @@
           "source": ["4.1", "4.2", "4.3"]
         }
       ],
+      "notes": [
+        {"title": "Seafood version", "text": "Maangchi also has a seafood sundubu-jjigae, which is her favorite. She has learned that this one, with kimchi and pork belly, is more popular, and says it is really hard to go wrong with.", "source": ["live.3"]}
+      ],
       "readers": [
         {
-          "says": "Make your own stock, one reader says after following the recipe exactly for the first time. Every time before, they had used chicken stock or anchovy bouillon (ground dried anchovies), which still tastes good, but homemade is much better. Maangchi agrees. Another reader had asked whether dried anchovy powder would taste similar to the stock.",
+          "says": "One reader followed the recipe exactly for the first time and found that it tastes much better with homemade stock. Every time before, they had used chicken stock or anchovy bouillon (ground dried anchovies), which still tastes good. Maangchi agrees. Another reader had asked whether dried anchovy powder would taste similar to the stock.",
           "tried": [3],
           "said": [4, 2]
         },
@@ -179,11 +184,11 @@
           "tried": [25]
         },
         {
-          "says": "Two readers like very sour kimchi here. One can’t imagine this dish without it, and another used extra-fermented kimchi and called the result a nuclear flavor explosion. That reader’s store-bought kimchi was once so sour and fizzy that it was too strong for kimchi pancakes, but it was just perfect in this stew with a little extra sugar.",
+          "says": "Two readers like very sour kimchi here. One can’t imagine this dish without it, and another, whose sense of taste had just come back after an illness, used extra-fermented kimchi and called the result a nuclear flavor explosion. That reader’s store-bought kimchi was once so sour and fizzy that it was too strong for kimchi pancakes, but it was just perfect in this stew with a little extra sugar.",
           "tried": [40, 16, 23]
         },
         {
-          "says": "Several readers made it with homemade kimchi from Maangchi’s recipes, and it was delicious. Another, who used store-bought, says that homemade is so much better, and Maangchi says it is the best.",
+          "says": "Readers made it with homemade kimchi from Maangchi’s recipes, and it was delicious. Another, who used store-bought, says that homemade is so much better, and Maangchi says it is the best.",
           "tried": [8, 10],
           "said": [23, 24]
         },

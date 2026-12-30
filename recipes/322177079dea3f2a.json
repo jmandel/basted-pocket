@@ -1,694 +1,289 @@
 {
- "id": "322177079dea3f2a",
- "sourceHash": "f340734b6013",
- "recipes": [
-  {
-   "name": "Masala Lentil Salad with Cumin Roasted Carrots",
-   "yield": "Serves 4",
-   "totalMinutes": 55,
-   "equipment": [
+  "id": "322177079dea3f2a",
+  "sourceHash": "f340734b6013",
+  "recipes": [
     {
-     "item": "rimmed baking sheet",
-     "qty": "1",
-     "grows": true
-    },
-    {
-     "item": "parchment paper"
-    }
-   ],
-   "steps": [
-    {
-     "id": "roast-carrots",
-     "part": "Salad",
-     "title": "Roast the carrots 30 to 40 minutes",
-     "instruction": "Heat the oven to 400°F (200°C) and line a rimmed baking sheet with parchment paper. Put the carrots in a large bowl. Drizzle them with the oil and maple syrup, sprinkle with the cumin, and toss until evenly coated. Transfer the carrots to the lined baking sheet, spreading them in a single layer, and season generously with coarse salt and pepper. Bake until they are fork-tender and browning, about 30 to 40 minutes.",
-     "minutes": {
-      "wait": 30
-     },
-     "ingredients": [
-      {
-       "qty": "1 1/2 pounds",
-       "item": "carrots",
-       "note": "peeled and sliced into 1/2-inch rounds"
-      },
-      {
-       "qty": "2 tablespoons",
-       "item": "extra-virgin olive oil"
-      },
-      {
-       "qty": "1 tablespoon",
-       "item": "maple syrup"
-      },
-      {
-       "qty": "1 1/2 teaspoons",
-       "item": "ground cumin"
-      },
-      {
-       "item": "salt",
-       "note": "coarse, a generous amount"
-      },
-      {
-       "item": "black pepper",
-       "note": "freshly ground, a generous amount"
-      }
-     ],
-     "makes": "roasted carrots",
-     "source": [
-      "1.1",
-      "1.2",
-      "1.3",
-      "1.4",
-      "1.5",
-      "1.6"
-     ]
-    },
-    {
-     "id": "cook-lentils",
-     "part": "Salad",
-     "during": "roast-carrots",
-     "title": "Cook the lentils",
-     "instruction": "Put the dried lentils in a pot and add water to cover them by 3 to 4 inches. Bring to a boil, then lower the heat and simmer until tender, about 20 to 30 minutes. Drain, rinse under cold running water, then let them drain completely.",
-     "minutes": {
-      "wait": 20
-     },
-     "ingredients": [
-      {
-       "or": [
+      "name": "Masala Lentil Salad with Cumin Roasted Carrots",
+      "yield": "Serves 4",
+      "totalMinutes": 55,
+      "equipment": [{"item": "rimmed baking sheet", "qty": "1", "grows": true}, {"item": "parchment paper"}],
+      "steps": [
         {
-         "qty": "1 cup",
-         "item": "beluga lentils",
-         "note": "dried"
+          "id": "roast-carrots",
+          "part": "Salad",
+          "title": "Roast the carrots 30 to 40 minutes",
+          "instruction": "Heat the oven to 400°F (200°C) and line a rimmed baking sheet with parchment paper. Put the carrots in a large bowl. Drizzle them with the oil and maple syrup, sprinkle with the cumin, and toss until evenly coated. Transfer the carrots to the lined baking sheet, spreading them in a single layer, and season generously with coarse salt and pepper. Bake until they are fork-tender and browning, about 30 to 40 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "1 1/2 pounds", "item": "carrots", "note": "peeled and sliced into 1/2-inch rounds"},
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1 tablespoon", "item": "maple syrup"},
+            {"qty": "1 1/2 teaspoons", "item": "ground cumin"},
+            {"item": "salt", "note": "coarse, a generous amount"},
+            {"item": "black pepper", "note": "freshly ground, a generous amount"}
+          ],
+          "makes": "roasted carrots",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5", "1.6"]
         },
         {
-         "qty": "1 cup",
-         "item": "French green lentils",
-         "note": "dried"
+          "id": "cook-lentils",
+          "part": "Salad",
+          "during": "roast-carrots",
+          "title": "Cook the lentils",
+          "instruction": "Put the dried lentils in a pot and add water to cover them by 3 to 4 inches. Bring to a boil, then lower the heat and simmer until tender, about 20 to 30 minutes. Drain, rinse under cold running water, then let them drain completely.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {
+              "or": [
+                {"qty": "1 cup", "item": "beluga lentils", "note": "dried"},
+                {"qty": "1 cup", "item": "French green lentils", "note": "dried"},
+                {"qty": "2 (15-ounce) cans", "item": "canned lentils", "note": "drained and rinsed"}
+              ]
+            },
+            {"item": "water", "note": "for cooking dried lentils"}
+          ],
+          "asides": [{"kind": "or", "text": "If you are using canned lentils, skip this step. They only need draining and rinsing."}],
+          "makes": "cooked lentils",
+          "source": ["2.1", "2.2", "2.3", "2.4"]
         },
         {
-         "qty": "2 (15-ounce) cans",
-         "item": "canned lentils",
-         "note": "drained and rinsed"
+          "id": "cool-and-combine",
+          "part": "Salad",
+          "title": "Cool 10 minutes, then add the greens",
+          "instruction": "Put the carrots and lentils in a large bowl and let them cool for 10 minutes. Add the onion, greens and mint.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "roasted carrots"},
+            {"from": "cooked lentils"},
+            {"qty": "1/2 medium", "item": "red onion", "note": "finely chopped"},
+            {
+              "or": [
+                {"qty": "2 cups", "item": "baby arugula", "note": "firmly packed"},
+                {"qty": "2 cups", "item": "mizuna", "note": "firmly packed"},
+                {"qty": "2 cups", "item": "baby kale", "note": "firmly packed"}
+              ]
+            },
+            {"qty": "1/3 cup", "item": "fresh mint", "note": "leaves, chopped"}
+          ],
+          "makes": "undressed salad",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "whisk-dressing",
+          "part": "Dressing",
+          "title": "Whisk the dressing",
+          "instruction": "Combine everything in a small bowl or measuring cup and whisk until evenly combined. Use less garam masala if you don’t completely love it.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1 clove", "item": "garlic", "note": "pressed or minced"},
+            {"qty": "1 teaspoon", "item": "fresh ginger", "note": "minced or finely grated"},
+            {"qty": "1 teaspoon", "item": "garam masala"},
+            {"qty": "2 tablespoons", "item": "apple cider vinegar"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "freshly ground"}
+          ],
+          "makes": "garam masala dressing",
+          "source": ["4.1"]
+        },
+        {
+          "id": "dress-and-serve",
+          "part": "To serve",
+          "title": "Dress the salad and serve",
+          "instruction": "Pour the dressing over the salad and toss gently until evenly combined. Taste and adjust the seasonings if you like. Drizzle with the pomegranate molasses, if you are using it, and offer the toasted seeds or nuts on the side.",
+          "ingredients": [
+            {"from": "undressed salad"},
+            {"from": "garam masala dressing"},
+            {"qty": "about 1 tablespoon", "item": "pomegranate molasses", "optional": true},
+            {
+              "or": [
+                {"item": "pumpkin seeds", "note": "toasted, for serving"},
+                {"item": "sunflower seeds", "note": "toasted, for serving"},
+                {"item": "pine nuts", "note": "toasted, for serving"}
+              ]
+            }
+          ],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "The page’s author left out the pomegranate molasses, but can see how a sweet-and-sour finish would make the salad even more delicious."
+            }
+          ],
+          "source": ["5.1", "5.2", "5.3", "page.10.3"]
         }
-       ]
-      },
-      {
-       "item": "water",
-       "note": "for cooking dried lentils"
-      }
-     ],
-     "asides": [
-      {
-       "kind": "or",
-       "text": "If you are using canned lentils, skip this step. They only need draining and rinsing."
-      }
-     ],
-     "makes": "cooked lentils",
-     "source": [
-      "2.1",
-      "2.2",
-      "2.3",
-      "2.4"
-     ]
-    },
-    {
-     "id": "cool-and-combine",
-     "part": "Salad",
-     "title": "Cool 10 minutes, then add the greens",
-     "instruction": "Put the carrots and lentils in a large bowl and let them cool for 10 minutes. Add the onion, greens and mint.",
-     "minutes": {
-      "wait": 10
-     },
-     "ingredients": [
-      {
-       "from": "roasted carrots"
-      },
-      {
-       "from": "cooked lentils"
-      },
-      {
-       "qty": "1/2 medium",
-       "item": "red onion",
-       "note": "finely chopped"
-      },
-      {
-       "or": [
+      ],
+      "notes": [
         {
-         "qty": "2 cups",
-         "item": "baby arugula",
-         "note": "firmly packed"
+          "title": "Storing",
+          "text": "The salad keeps well, covered and refrigerated, for up to 3 days. You might want to store the dressing separately, to keep the greens from wilting.",
+          "source": ["page.11", "page.43"]
         },
+        {"title": "Greens", "text": "The page’s author used spring greens because the store was out of arugula.", "source": ["page.10.1"]},
         {
-         "qty": "2 cups",
-         "item": "mizuna",
-         "note": "firmly packed"
-        },
-        {
-         "qty": "2 cups",
-         "item": "baby kale",
-         "note": "firmly packed"
+          "title": "The salad",
+          "text": "The recipe comes from Gena Hamshaw’s vegan cookbook, Power Plates. The salad is hearty enough to serve for dinner. The raw red onion contrasts in both color and flavor, and the pumpkin or sunflower seeds add crunch.",
+          "source": ["intro.1", "intro.2", "page.6", "page.8", "page.11"]
         }
-       ]
-      },
-      {
-       "qty": "1/3 cup",
-       "item": "fresh mint",
-       "note": "leaves, chopped"
-      }
-     ],
-     "makes": "undressed salad",
-     "source": [
-      "3.1",
-      "3.2"
-     ]
-    },
-    {
-     "id": "whisk-dressing",
-     "part": "Dressing",
-     "title": "Whisk the dressing",
-     "instruction": "Combine everything in a small bowl or measuring cup and whisk until evenly combined. Use less garam masala if you don’t completely love it.",
-     "ingredients": [
-      {
-       "qty": "3 tablespoons",
-       "item": "extra-virgin olive oil"
-      },
-      {
-       "qty": "1 clove",
-       "item": "garlic",
-       "note": "pressed or minced"
-      },
-      {
-       "qty": "1 teaspoon",
-       "item": "fresh ginger",
-       "note": "minced or finely grated"
-      },
-      {
-       "qty": "1 teaspoon",
-       "item": "garam masala"
-      },
-      {
-       "qty": "2 tablespoons",
-       "item": "apple cider vinegar"
-      },
-      {
-       "qty": "1/2 teaspoon",
-       "item": "salt"
-      },
-      {
-       "item": "black pepper",
-       "note": "freshly ground"
-      }
-     ],
-     "makes": "garam masala dressing",
-     "source": [
-      "4.1"
-     ]
-    },
-    {
-     "id": "dress-and-serve",
-     "part": "To serve",
-     "title": "Dress the salad and serve",
-     "instruction": "Pour the dressing over the salad and toss gently until evenly combined. Taste and adjust the seasonings if you like. Drizzle with the pomegranate molasses, if you are using it, and offer the toasted seeds or nuts on the side.",
-     "ingredients": [
-      {
-       "from": "undressed salad"
-      },
-      {
-       "from": "garam masala dressing"
-      },
-      {
-       "qty": "about 1 tablespoon",
-       "item": "pomegranate molasses",
-       "optional": true
-      },
-      {
-       "or": [
+      ],
+      "readers": [
         {
-         "item": "pumpkin seeds",
-         "note": "toasted, for serving"
+          "says": "One reader’s smaller carrot pieces went past caramelized. They wished they had tossed the carrots partway through.",
+          "tried": [6],
+          "change": [{"step": "roast-carrots", "replace": ["Bake until they are", "Bake, tossing the carrots partway through, until they are"]}]
+        },
+        {"says": "One reader found there was not enough dressing, and wanted extra to drizzle. It was their only complaint.", "tried": [19]},
+        {
+          "says": "One reader had some cauliflower and beets to use up, and replaced some of the carrots with them. It was as excellent as the original. They also left out the garam masala that time.",
+          "tried": [1],
+          "change": [
+            {
+              "step": "roast-carrots",
+              "item": "carrots",
+              "set": {"note": "peeled and sliced into 1/2-inch rounds; some of them replaced by the cauliflower and beets"}
+            },
+            {"step": "roast-carrots", "add": {"item": "cauliflower", "note": "amount not given"}},
+            {"step": "roast-carrots", "add": {"item": "beets", "note": "amount not given"}},
+            {"step": "roast-carrots", "replace": ["Put the carrots in a large bowl.", "Put the carrots, cauliflower and beets in a large bowl."]},
+            {"step": "roast-carrots", "replace": ["Transfer the carrots to", "Transfer the vegetables to"]}
+          ]
         },
         {
-         "item": "sunflower seeds",
-         "note": "toasted, for serving"
+          "says": "One reader who was out of garam masala used cinnamon, ground coriander and cumin instead. That batch also had cauliflower and beets in it, and it was excellent.",
+          "tried": [1],
+          "change": [
+            {"step": "whisk-dressing", "item": "garam masala", "remove": true},
+            {"step": "whisk-dressing", "add": {"item": "ground cinnamon", "note": "amount not given"}},
+            {"step": "whisk-dressing", "add": {"item": "ground coriander", "note": "amount not given"}},
+            {"step": "whisk-dressing", "add": {"item": "ground cumin", "note": "amount not given"}},
+            {"step": "whisk-dressing", "replace": [" Use less garam masala if you don’t completely love it.", ""]}
+          ]
         },
         {
-         "item": "pine nuts",
-         "note": "toasted, for serving"
-        }
-       ]
-      }
-     ],
-     "asides": [
-      {
-       "kind": "know",
-       "text": "The page’s author left out the pomegranate molasses, but can see how a sweet-and-sour finish would make the salad even more delicious."
-      }
-     ],
-     "source": [
-      "5.1",
-      "5.2",
-      "5.3",
-      "page.10.3"
-     ]
-    }
-   ],
-   "notes": [
-    {
-     "title": "Storing",
-     "text": "The salad keeps well, covered and refrigerated, for up to 3 days. You might want to store the dressing separately, to keep the greens from wilting.",
-     "source": [
-      "page.11",
-      "page.43"
-     ]
-    },
-    {
-     "title": "Greens",
-     "text": "The page’s author used spring greens because the store was out of arugula.",
-     "source": [
-      "page.10.1"
-     ]
-    },
-    {
-     "title": "The salad",
-     "text": "The recipe comes from Gena Hamshaw’s vegan cookbook, Power Plates. The salad is hearty enough to serve for dinner. The raw red onion contrasts in both color and flavor, and the pumpkin or sunflower seeds add crunch.",
-     "source": [
-      "intro.1",
-      "intro.2",
-      "page.6",
-      "page.8",
-      "page.11"
-     ]
-    }
-   ],
-   "readers": [
-    {
-     "says": "One reader’s smaller carrot pieces went well past caramelized. They wished they had tossed the carrots partway through.",
-     "tried": [
-      6
-     ],
-     "change": [
-      {
-       "step": "roast-carrots",
-       "replace": [
-        "Bake until they are",
-        "Bake, tossing the carrots partway through, until they are"
-       ]
-      }
-     ]
-    },
-    {
-     "says": "One reader found there was not enough dressing, and wanted extra to drizzle. It was their only complaint.",
-     "tried": [
-      19
-     ]
-    },
-    {
-     "says": "One reader had some cauliflower and beets to use up, and replaced some of the carrots with them. It was as excellent as the original. They also left out the garam masala that time.",
-     "tried": [
-      1
-     ],
-     "change": [
-      {
-       "step": "roast-carrots",
-       "item": "carrots",
-       "set": {
-        "note": "peeled and sliced into 1/2-inch rounds; use less, to make room for the cauliflower and beets"
-       }
-      },
-      {
-       "step": "roast-carrots",
-       "add": {
-        "item": "cauliflower",
-        "note": "amount not given"
-       }
-      },
-      {
-       "step": "roast-carrots",
-       "add": {
-        "item": "beets",
-        "note": "amount not given"
-       }
-      },
-      {
-       "step": "roast-carrots",
-       "replace": [
-        "Put the carrots in a large bowl.",
-        "Put the carrots, cauliflower and beets in a large bowl."
-       ]
-      },
-      {
-       "step": "roast-carrots",
-       "replace": [
-        "Transfer the carrots to",
-        "Transfer the vegetables to"
-       ]
-      }
-     ]
-    },
-    {
-     "says": "One reader who was out of garam masala used cinnamon, ground coriander and cumin instead. That batch also had cauliflower and beets in it, and it was excellent.",
-     "tried": [
-      1
-     ],
-     "change": [
-      {
-       "step": "whisk-dressing",
-       "item": "garam masala",
-       "remove": true
-      },
-      {
-       "step": "whisk-dressing",
-       "add": {
-        "item": "ground cinnamon",
-        "note": "amount not given"
-       }
-      },
-      {
-       "step": "whisk-dressing",
-       "add": {
-        "item": "ground coriander",
-        "note": "amount not given"
-       }
-      },
-      {
-       "step": "whisk-dressing",
-       "add": {
-        "item": "ground cumin",
-        "note": "amount not given"
-       }
-      },
-      {
-       "step": "whisk-dressing",
-       "replace": [
-        " Use less garam masala if you don’t completely love it.",
-        ""
-       ]
-      }
-     ]
-    },
-    {
-     "says": "One reader used curry powder in place of the garam masala, and loved it.",
-     "tried": [
-      11
-     ],
-     "change": [
-      {
-       "step": "whisk-dressing",
-       "item": "garam masala",
-       "set": {
-        "item": "curry powder"
-       }
-      },
-      {
-       "step": "whisk-dressing",
-       "replace": [
-        " Use less garam masala if you don’t completely love it.",
-        ""
-       ]
-      }
-     ]
-    },
-    {
-     "says": "One reader did not skimp on the garam masala, and was glad to have used the full teaspoon. For another, the dressing was the favorite part.",
-     "tried": [
-      6,
-      19
-     ]
-    },
-    {
-     "says": "Two readers have used spinach. One put it in place of the arugula, and it worked well. The other uses whatever greens are on hand.",
-     "tried": [
-      5,
-      12
-     ],
-     "change": [
-      {
-       "step": "cool-and-combine",
-       "item": "baby arugula",
-       "remove": true
-      },
-      {
-       "step": "cool-and-combine",
-       "add": {
-        "qty": "2 cups",
-        "item": "fresh spinach",
-        "note": "firmly packed"
-       }
-      }
-     ]
-    },
-    {
-     "says": "Two readers have used kale. One chopped it up, and says it holds up well for lunch the next day.",
-     "tried": [
-      12,
-      16
-     ],
-     "change": [
-      {
-       "step": "cool-and-combine",
-       "item": "baby arugula",
-       "remove": true
-      },
-      {
-       "step": "cool-and-combine",
-       "add": {
-        "qty": "2 cups",
-        "item": "kale",
-        "note": "chopped, firmly packed"
-       }
-      }
-     ]
-    },
-    {
-     "says": "One reader sometimes uses chard, when that is what they have.",
-     "tried": [
-      12
-     ],
-     "change": [
-      {
-       "step": "cool-and-combine",
-       "item": "baby arugula",
-       "remove": true
-      },
-      {
-       "step": "cool-and-combine",
-       "add": {
-        "qty": "2 cups",
-        "item": "chard",
-        "note": "firmly packed"
-       }
-      }
-     ]
-    },
-    {
-     "says": "Several readers singled out the mint. One says not to skip it, one added a little extra, and others found it a real winner and liked how it comes together with the spices.",
-     "tried": [
-      3,
-      8,
-      11,
-      13
-     ]
-    },
-    {
-     "says": "One reader skipped the mint, and still couldn’t stop eating the salad.",
-     "tried": [
-      14
-     ],
-     "change": [
-      {
-       "step": "cool-and-combine",
-       "item": "fresh mint",
-       "remove": true
-      },
-      {
-       "step": "cool-and-combine",
-       "replace": [
-        "Add the onion, greens and mint.",
-        "Add the onion and greens."
-       ]
-      }
-     ]
-    },
-    {
-     "says": "Readers liked the crunch of the pumpkin seeds. One who used sunflower seeds says not to skip them.",
-     "tried": [
-      3,
-      8,
-      19
-     ]
-    },
-    {
-     "says": "One reader used an old bottle of pomegranate vinegar from Trader Joe’s in place of both the cider vinegar and the pomegranate molasses, and found the salad delicious.",
-     "tried": [
-      9
-     ],
-     "change": [
-      {
-       "step": "whisk-dressing",
-       "item": "apple cider vinegar",
-       "set": {
-        "item": "pomegranate vinegar"
-       }
-      },
-      {
-       "step": "dress-and-serve",
-       "item": "pomegranate molasses",
-       "remove": true
-      },
-      {
-       "step": "dress-and-serve",
-       "replace": [
-        " Drizzle with the pomegranate molasses, if you are using it, and offer",
-        " Offer"
-       ]
-      },
-      {
-       "step": "dress-and-serve",
-       "replace": [
-        "The page’s author left out the pomegranate molasses, but can see how a sweet-and-sour finish would make the salad even more delicious.",
-        ""
-       ]
-      }
-     ]
-    },
-    {
-     "says": "One reader used pomegranate vinegar the first time they ate the salad and forgot it the second, and it was great both ways. They do not say what it replaced, or how much they used.",
-     "tried": [
-      3
-     ]
-    },
-    {
-     "says": "One reader, who made the salad with pomegranate vinegar, will use fresh lemon juice or zest next time to brighten it up a touch.",
-     "said": [
-      9
-     ]
-    },
-    {
-     "says": "One reader made pomegranate molasses, and thinks it adds a beautiful dimension. They bring the pomegranate juice, sugar and lemon juice to a boil, then simmer for about 45 minutes to reduce.",
-     "tried": [
-      16
-     ],
-     "change": [
-      {
-       "step": "whisk-dressing",
-       "addStep": {
-        "id": "make-pomegranate-molasses",
-        "part": "Dressing",
-        "title": "Make the pomegranate molasses",
-        "instruction": "Bring the pomegranate juice, sugar and lemon juice to a boil, then simmer for about 45 minutes to reduce.",
-        "minutes": {
-         "wait": 45
+          "says": "One reader used curry powder in place of the garam masala, and loved it.",
+          "tried": [11],
+          "change": [
+            {"step": "whisk-dressing", "item": "garam masala", "set": {"item": "curry powder"}},
+            {"step": "whisk-dressing", "replace": [" Use less garam masala if you don’t completely love it.", ""]}
+          ]
         },
-        "ingredients": [
-         {
-          "qty": "2 cups",
-          "item": "pomegranate juice"
-         },
-         {
-          "qty": "1/4 cup",
-          "item": "sugar"
-         },
-         {
-          "qty": "1 tablespoon",
-          "item": "lemon juice"
-         }
-        ],
-        "makes": "homemade pomegranate molasses"
-       }
-      },
-      {
-       "step": "dress-and-serve",
-       "item": "pomegranate molasses",
-       "remove": true
-      },
-      {
-       "step": "dress-and-serve",
-       "add": {
-        "from": "homemade pomegranate molasses",
-        "qty": "about 1 tablespoon"
-       }
-      },
-      {
-       "step": "dress-and-serve",
-       "replace": [
-        "Drizzle with the pomegranate molasses, if you are using it, and offer",
-        "Drizzle with the pomegranate molasses, and offer"
-       ]
-      }
-     ]
-    },
-    {
-     "says": "One reader couldn’t find pomegranate glaze in the store, so they made some from unsweetened juice. They think it was worth the small effort, and added to all the flavors in the salad.",
-     "tried": [
-      10
-     ]
-    },
-    {
-     "says": "One reader liked having a little maple syrup on the carrots, in case the carrots were bitter.",
-     "tried": [
-      19
-     ]
-    },
-    {
-     "says": "One reader finds it delicious with a soft poached egg on top.",
-     "tried": [
-      7
-     ],
-     "change": [
-      {
-       "step": "dress-and-serve",
-       "add": {
-        "item": "eggs",
-        "note": "soft poached, for the top"
-       }
-      },
-      {
-       "step": "dress-and-serve",
-       "replace": [
-        "on the side.",
-        "on the side. Top with a soft poached egg."
-       ]
-      }
-     ]
-    },
-    {
-     "says": "One reader serves it with avocado toast.",
-     "tried": [
-      12
-     ]
-    },
-    {
-     "says": "One reader made the carrots and lentils in the morning, when it was cool, and put the salad together in the evening. Another made the dish in the morning and took it to a picnic that night.",
-     "tried": [
-      8,
-      17
-     ]
-    },
-    {
-     "says": "One reader ate it for dinner, and again for lunch the next day. For another, it is a favorite meal for road trips and the cooler.",
-     "tried": [
-      3,
-      7
-     ]
-    },
-    {
-     "says": "Readers like that nearly everything comes from the pantry. One adds that the vegetables keep very well.",
-     "tried": [
-      2,
-      3
-     ]
-    },
-    {
-     "says": "One reader found the recipe easy to follow and fairly quick.",
-     "tried": [
-      19
-     ]
+        {
+          "says": "One reader did not skimp on the garam masala, and was glad to have used the full teaspoon. For another, the dressing was the favorite part.",
+          "tried": [6, 19]
+        },
+        {
+          "says": "Two readers have used spinach. One put it in place of the arugula, and it worked well. The other uses whatever greens are on hand.",
+          "tried": [5, 12],
+          "change": [
+            {"step": "cool-and-combine", "item": "baby arugula", "remove": true},
+            {"step": "cool-and-combine", "add": {"qty": "2 cups", "item": "fresh spinach", "note": "firmly packed"}}
+          ]
+        },
+        {
+          "says": "Two readers have used kale. One chopped it up, and says it holds up well for lunch the next day.",
+          "tried": [12, 16],
+          "change": [
+            {"step": "cool-and-combine", "item": "baby arugula", "remove": true},
+            {"step": "cool-and-combine", "add": {"qty": "2 cups", "item": "kale", "note": "chopped, firmly packed"}}
+          ]
+        },
+        {
+          "says": "One reader sometimes uses chard, when that is what they have.",
+          "tried": [12],
+          "change": [
+            {"step": "cool-and-combine", "item": "baby arugula", "remove": true},
+            {"step": "cool-and-combine", "add": {"qty": "2 cups", "item": "chard", "note": "firmly packed"}}
+          ]
+        },
+        {
+          "says": "Several readers singled out the mint. One says not to skip it, one added a little extra, and others found it a real winner and liked how it comes together with the spices.",
+          "tried": [3, 8, 11, 13]
+        },
+        {
+          "says": "One reader skipped the mint, and still couldn’t stop eating the salad.",
+          "tried": [14],
+          "change": [
+            {"step": "cool-and-combine", "item": "fresh mint", "remove": true},
+            {"step": "cool-and-combine", "replace": ["Add the onion, greens and mint.", "Add the onion and greens."]}
+          ]
+        },
+        {"says": "Readers liked the crunch of the pumpkin seeds. One who used sunflower seeds says not to skip them.", "tried": [3, 8, 19]},
+        {
+          "says": "One reader used an old bottle of pomegranate vinegar from Trader Joe’s in place of both the cider vinegar and the pomegranate molasses, and found the salad delicious.",
+          "tried": [9],
+          "change": [
+            {"step": "whisk-dressing", "item": "apple cider vinegar", "set": {"item": "pomegranate vinegar"}},
+            {"step": "dress-and-serve", "item": "pomegranate molasses", "remove": true},
+            {"step": "dress-and-serve", "replace": [" Drizzle with the pomegranate molasses, if you are using it, and offer", " Offer"]},
+            {
+              "step": "dress-and-serve",
+              "replace": [
+                "The page’s author left out the pomegranate molasses, but can see how a sweet-and-sour finish would make the salad even more delicious.",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader used pomegranate vinegar the first time they ate the salad and forgot it the second, and it was great both ways. They do not say what it replaced, or how much they used.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader, who made the salad with pomegranate vinegar, will use fresh lemon juice or zest next time to brighten it up a touch.",
+          "said": [9]
+        },
+        {
+          "says": "One reader made pomegranate molasses, and thinks it adds a beautiful dimension. They bring the pomegranate juice, sugar and lemon juice to a boil, then simmer for about 45 minutes to reduce.",
+          "tried": [16],
+          "change": [
+            {
+              "step": "whisk-dressing",
+              "addStep": {
+                "id": "make-pomegranate-molasses",
+                "part": "Dressing",
+                "title": "Make the pomegranate molasses",
+                "instruction": "Bring the pomegranate juice, sugar and lemon juice to a boil, then simmer for about 45 minutes to reduce.",
+                "minutes": {"wait": 45},
+                "ingredients": [
+                  {"qty": "2 cups", "item": "pomegranate juice"},
+                  {"qty": "1/4 cup", "item": "sugar"},
+                  {"qty": "1 tablespoon", "item": "lemon juice"}
+                ],
+                "makes": "homemade pomegranate molasses"
+              }
+            },
+            {"step": "dress-and-serve", "item": "pomegranate molasses", "remove": true},
+            {"step": "dress-and-serve", "add": {"from": "homemade pomegranate molasses", "qty": "about 1 tablespoon"}},
+            {
+              "step": "dress-and-serve",
+              "replace": ["Drizzle with the pomegranate molasses, if you are using it, and offer", "Drizzle with the pomegranate molasses, and offer"]
+            }
+          ]
+        },
+        {
+          "says": "One reader couldn’t find pomegranate glaze in the store, so they made some from unsweetened juice. They think it was worth the small effort, and added to all the flavors in the salad.",
+          "tried": [10]
+        },
+        {"says": "One reader liked having a little maple syrup on the carrots, in case the carrots were bitter.", "tried": [19]},
+        {
+          "says": "One reader finds it delicious with a soft poached egg on top.",
+          "tried": [7],
+          "change": [
+            {"step": "dress-and-serve", "add": {"item": "eggs", "note": "soft poached, for the top"}},
+            {"step": "dress-and-serve", "replace": ["on the side.", "on the side. Top with a soft poached egg."]}
+          ]
+        },
+        {"says": "One reader serves it with avocado toast.", "tried": [12]},
+        {
+          "says": "One reader made the carrots and lentils in the morning, when it was cool, and put the salad together in the evening. Another made the dish in the morning and took it to a picnic that night.",
+          "tried": [8, 17]
+        },
+        {
+          "says": "One reader ate it for dinner, and again for lunch the next day. For another, it is a favorite meal for road trips and the cooler.",
+          "tried": [3, 7]
+        },
+        {"says": "Readers like that nearly everything comes from the pantry. One adds that the vegetables keep very well.", "tried": [2, 3]},
+        {"says": "One reader found the recipe easy to follow and fairly quick.", "tried": [19]}
+      ]
     }
-   ]
-  }
- ],
- "readersSkipped": [
-  4,
-  15,
-  18
- ]
+  ],
+  "readersSkipped": [4, 15, 18]
 }

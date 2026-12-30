@@ -3,11 +3,6 @@
   "sourceHash": "6f69473ec9cb",
   "misfits": [
     {
-      "source": "For each 1 pound (2 cups) of grated squash, toss with 1 teaspoon of salt",
-      "problem": "An amount that depends on another amount, measured after grating. \"qty\" cannot hold a rule, and check rejects one in \"note\".",
-      "did": "Gave the rule in the step and left the salt without an amount."
-    },
-    {
       "source": "2 1/2 cups warm liquid: zucchini juices plus milk",
       "problem": "The milk is however much tops the juices up to a total. A row cannot give a total that is shared with something made earlier.",
       "did": "Listed the milk without an amount and gave the 2 1/2 cups in the step and on the row that uses the warm liquid."
@@ -45,7 +40,7 @@
           "title": "Grate and salt the zucchini",
           "instruction": "Rub the zucchini against the coarse side of a grater. Place the grated flesh in a colander set over a bowl. For each {=1 pound} ({=2 cups}) of grated zucchini, toss with {=1 teaspoon} of salt, mixing thoroughly. Let it drain for 3 or 4 minutes, or until you are ready to go on.",
           "minutes": {"wait": 3},
-          "ingredients": [{"from": "trimmed zucchini"}, {"item": "salt", "note": "for the zucchini"}],
+          "ingredients": [{"from": "trimmed zucchini"}, {"item": "salt", "note": "for the zucchini, 1 teaspoon for each pound, grated"}],
           "makes": "salted zucchini",
           "source": ["3.1", "4.1", "4.2"]
         },

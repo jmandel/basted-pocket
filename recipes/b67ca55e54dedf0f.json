@@ -1,0 +1,311 @@
+{
+  "id": "b67ca55e54dedf0f",
+  "sourceHash": "336742fd9f6b",
+  "corrections": [
+    "The page gives the water temperature as 176 to 185°F (80 to 85°C) in the recipe and as 176 to 194°F (80 to 90°C) in the advice above it. The step uses the recipe’s, and says so.",
+    "The page gives three kneading times: about 5 minutes in the recipe, about 10 minutes in its list of equipment, and at least 5 minutes by hand or about 3 minutes in a stand mixer in its questions. The step uses the recipe’s, and lists the others.",
+    "For rolling with a pasta machine, the page gives a first thickness of ¾ cm or ½ inch, which are not the same. Both are kept.",
+    "The recipe never says what to do with the scraps of dough after setting them aside. The page’s ideas for leftover dough are in the notes."
+  ],
+  "misfits": [
+    {
+      "source": "Place one ball of filling / 1 teaspoon of filling on each round",
+      "problem": "The page is a recipe for the dough alone. It gives no total for the filling, only an amount for each dumpling, and \"qty\" cannot hold a rule.",
+      "did": "Listed \"pierogi filling\" without an amount, and gave the teaspoon in the step."
+    },
+    {
+      "source": "Place the pierogi apart on a tray, sprinkled well with flour. Freeze until solid …",
+      "problem": "Freezing cooked or raw pierogi is a small method with its own steps and warnings, which come after cooking or instead of it.",
+      "did": "Wrote them as two notes."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Pierogi Dough, and How to Make Pierogi",
+      "yield": "100 pierogi",
+      "totalMinutes": 80,
+      "equipment": [
+        {"item": "kitchen scale"},
+        {"item": "stand mixer with a dough hook, or a food processor with a dough blade (optional)"},
+        {"item": "rolling pin, wine bottle or pasta machine"},
+        {"item": "pierogi cutter, pastry cutter, or a cup or glass with thin, sharp edges"},
+        {"item": "large pot"},
+        {"item": "slotted spoon"}
+      ],
+      "before": [
+        {
+          "title": "The filling",
+          "text": "This recipe is for the dough and the shaping. You also need a filling, ready by the time the dough has rested.",
+          "source": ["page.43", "8.2"]
+        },
+        {
+          "title": "Weigh the flour",
+          "text": "Weigh the ingredients if you can. The results are very consistent, and it is easier and quicker. Measuring flour by the cup is very inaccurate. One cup can weigh from 120 to 140 g, depending on how you fill it, so with 4 cups you could add as much as 1/2 cup too much.",
+          "source": ["4.4", "page.13", "page.48", "page.49", "page.50"]
+        },
+        {
+          "title": "How many it makes",
+          "text": "The author gets 100, because hers are rather small and packed with a lot of filling. The number varies greatly, and you may get only half as many. She counts on about 14 for each person.",
+          "source": ["live.29", "live.25", "page.56"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "mix-flour",
+          "part": "Dough",
+          "title": "Mix the flour and salt",
+          "instruction": "Put the flour and salt in a large bowl and mix them together.",
+          "ingredients": [
+            {"qty": "4 cups", "also": ["500 g", "17.5 ounces"], "item": "all-purpose flour", "note": "spooned and leveled"},
+            {"qty": "1 teaspoon", "item": "salt"}
+          ],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "If you measure by the cup, spoon the flour into the measuring cup with a tablespoon rather than scooping with the cup. Level it with the back of a knife. Do not tap the cup or press the flour down."
+            }
+          ],
+          "makes": "salted flour",
+          "source": ["1.1", "page.24", "page.50"]
+        },
+        {
+          "id": "heat-water",
+          "part": "Dough",
+          "title": "Heat the water and butter",
+          "instruction": "In a small saucepan, warm the water with the butter or oil until very hot but not boiling, around 176 to 185°F (80 to 85°C). That is when the water starts to move and steam.",
+          "ingredients": [
+            {"qty": "1 cup plus 2 1/2 tablespoons", "also": ["280 g", "280 ml", "10 ounces"], "item": "water"},
+            {"or": [{"qty": "3 tablespoons", "also": ["1.4 ounces", "40 g"], "item": "butter"}, {"item": "vegetable oil", "note": "amount not given"}]}
+          ],
+          "asides": [
+            {
+              "kind": "careful",
+              "text": "Hot water makes the dough soft and pliable. Water that is too hot makes it a little more chewy and sticky. Cold water makes it harder to roll out and shape. Elsewhere, the page gives the range as 176 to 194°F (80 to 90°C)."
+            },
+            {"kind": "know", "text": "You could make the dough without fat, but it really makes the dough perfect. Butter gives more flavor."}
+          ],
+          "makes": "hot buttery water",
+          "source": ["2.1", "page.16", "page.17", "page.22", "page.23"]
+        },
+        {
+          "id": "knead-dough",
+          "part": "Dough",
+          "title": "Mix and knead the dough",
+          "instruction": "Pour the hot water and butter into the flour and mix with a wooden spoon until roughly combined. Knead with your hands, in a stand mixer with the dough hook, or in a food processor with the dough blade, for about 5 minutes. The dough should be smooth, soft and elastic, and should not stick to your hands. If it is too dry, add some water. If it is too wet, add a little flour. If it already forms a ball and is relatively smooth but still tough, it is not ready, so keep kneading until it is soft and elastic. It will be even softer after it rests.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "salted flour"},
+            {"from": "hot buttery water"},
+            {"item": "water", "note": "if the dough is too dry"},
+            {"item": "all-purpose flour", "note": "if the dough is too wet"}
+          ],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "Good kneading is one of the most important things here. Go by how the dough feels, since it can take longer or shorter. The page also gives a minimum of 5 minutes by hand or about 3 minutes in a stand mixer, and in another place about 10 minutes."
+            }
+          ],
+          "makes": "kneaded dough",
+          "source": ["3.1", "4.1", "4.2", "4.3", "4.4", "4.5", "page.14", "page.33", "page.85"]
+        },
+        {
+          "id": "rest-dough",
+          "part": "Dough",
+          "title": "Rest the dough 30 minutes",
+          "instruction": "Wrap the dough in plastic wrap so it does not dry out, and leave it to rest for about 30 minutes. After that it will be much softer and easy to roll out.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "kneaded dough"}],
+          "asides": [{"kind": "careful", "text": "Dough that has not rested can be too elastic, and shrinks as you try to roll it out."}],
+          "makes": "rested dough",
+          "source": ["5.1", "page.15", "page.87"]
+        },
+        {
+          "id": "roll-dough",
+          "part": "Filling and shaping",
+          "title": "Divide the dough and roll out one piece",
+          "instruction": "Divide the dough into {4} parts. On a lightly floured surface, roll out the first piece thinly, to a thickness of about 1/16 inch (2 mm). If the dough is hard to roll out, set it aside to rest for about 5 to 10 minutes.",
+          "ingredients": [{"from": "rested dough"}, {"item": "all-purpose flour", "note": "for the surface"}],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "The thickness is a matter of taste. The author likes her dough not very thin, but not very thick either, so she can taste it along with lots of filling. She really dislikes it too thick, and says thinly rolled dough literally melts in your mouth. Roll it evenly, or the pierogi will come out in different sizes."
+            },
+            {
+              "kind": "or",
+              "text": "Roll the dough with a pasta machine. It has to be at room temperature, smooth, and well sprinkled with flour, or it will tear. Roll it out slightly with a rolling pin first, to about ½ inch or ¾ cm (the page gives both, and they are not the same). The author then puts it straight through setting 4 of her KitchenAid pasta roller, without working up through the settings, because dough without egg is easier to roll."
+            }
+          ],
+          "makes": "rolled dough",
+          "source": ["6.1", "7.1", "7.2", "7.3", "page.19", "page.34", "page.53", "page.77", "page.83", "live.23", "live.28"]
+        },
+        {
+          "id": "cut-and-fill",
+          "part": "Filling and shaping",
+          "title": "Cut out rounds and add the filling",
+          "instruction": "Cut out rounds with a pierogi cutter, pastry cutter or cup. Place one ball of filling, or {=1 teaspoon}, on each round. Gather up the scraps, cover them with plastic wrap and set them aside.",
+          "ingredients": [{"from": "rolled dough"}, {"item": "pierogi filling", "note": "of your choice, amount not given"}],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "It is easier to cut the rounds with a real pierogi or pastry cutter. The edges of a regular glass are thicker and more blunt, so choose one with thin, sharp edges, though both of the author’s grandmothers use a regular glass."
+            }
+          ],
+          "makes": "filled rounds",
+          "source": ["8.1", "8.2", "9.1", "page.35"]
+        },
+        {
+          "id": "shape-pierogi",
+          "part": "Filling and shaping",
+          "title": "Fold and seal the pierogi",
+          "instruction": "Fold the dough over the filling to make a half-moon. Press the edges together, sealing and crimping them with your fingers. Do not leave any gaps, or the pierogi may open during cooking. Set the pierogi apart on a towel lightly sprinkled with flour. This is important, because they can stick to the board. Cover them loosely with a kitchen cloth so they do not dry out.",
+          "ingredients": [{"from": "filled rounds"}, {"item": "all-purpose flour", "note": "for the towel"}],
+          "asides": [{"kind": "repeat", "text": "Roll out, cut, fill and seal the remaining pieces of dough in the same way."}],
+          "makes": "shaped pierogi",
+          "source": ["10.1", "10.2", "10.3", "11.1", "12.1"]
+        },
+        {
+          "id": "cook-pierogi",
+          "part": "Cooking and serving",
+          "title": "Boil the pierogi in batches",
+          "instruction": "Bring a large pot of salted water to a boil. Add a batch of pierogi, about {=10 to 12} at a time for an 8-inch (21 cm) pot. When they float to the surface, cook them for 1 to 2 minutes more. The time depends on how thick the dough is. Cut one in half to see if the dough is cooked through, and cook them as you like them, chewier or very tender. Take them out with a slotted spoon and drain them well.",
+          "minutes": {"active": 1, "per": "batch"},
+          "ingredients": [{"from": "shaped pierogi"}, {"item": "water", "note": "for boiling"}, {"item": "salt", "note": "for the water"}],
+          "asides": [
+            {"kind": "repeat", "text": "Cook the rest of the pierogi in batches in the same way."},
+            {"kind": "know", "text": "To keep freshly cooked pierogi from sticking together, toss them while hot with butter or oil until coated on all sides."}
+          ],
+          "makes": "cooked pierogi",
+          "source": ["13.1", "14.1", "14.2", "14.3", "15.1", "live.22", "page.66"]
+        },
+        {
+          "id": "serve",
+          "part": "Cooking and serving",
+          "title": "Serve with melted butter",
+          "instruction": "Transfer the pierogi to a plate, pour over some melted butter and serve warm.",
+          "ingredients": [{"from": "cooked pierogi"}, {"item": "butter", "note": "melted, for serving"}],
+          "source": ["15.1", "15.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Toppings",
+          "text": "In place of plain melted butter, top the pierogi with sautéed or caramelized onions, pan-fried bacon or chopped parsley. Sweet pierogi are often served with sweetened heavy cream or sour cream.",
+          "source": ["page.72"]
+        },
+        {
+          "title": "Fillings",
+          "text": "The most popular pierogi are filled with potato and cheese, sauerkraut and mushrooms, or meat. In summer they are filled with fruit, such as strawberries or blueberries. The author’s site also has recipes for cheddar and potato, for spinach, feta, potato and onion, for spicy lentils with sun-dried tomatoes, and for porcini.",
+          "source": ["page.6", "page.90", "page.91", "page.92", "page.93", "page.94", "page.95"]
+        },
+        {
+          "title": "Keeping cooked pierogi",
+          "text": "Brush them lightly with melted butter or oil so they do not stick to each other, and keep them in a tightly closed container in the fridge for about 2 days. The next day, it is best to pan-fry them in butter until golden.",
+          "source": ["page.55", "page.57"]
+        },
+        {
+          "title": "Making some each day",
+          "text": "Freshly cooked pierogi taste best, so the author makes only what will be eaten that day. She wraps the rest of the dough and the filling tightly in plastic wrap, refrigerates them, and makes the rest the next day, or even on the third. If you like, let the cold dough warm up on the counter for about 15 to 30 minutes, which makes it more elastic. It can look a little gray the next day, but she does not mind that.",
+          "source": ["page.56", "page.58", "live.25", "live.26"]
+        },
+        {
+          "title": "Freezing cooked pierogi",
+          "text": "Place them apart on a tray sprinkled well with flour and freeze until solid, then transfer them to containers or plastic bags. Cook them like fresh pierogi, but take them out as soon as they float. There is no need to thaw them.",
+          "source": ["page.59", "page.68", "page.70", "live.27"]
+        },
+        {
+          "title": "Freezing raw pierogi",
+          "text": "Raw pierogi are more likely to crack in the freezer than cooked ones, though the author most often freezes them raw. Arrange them on a tray or wooden board sprinkled well with flour, without letting them touch. The flour is important, as they can easily stick to the tray and tear. When they are frozen, transfer them to containers or plastic bags. Cook them from frozen like fresh ones, but no more than {=7 to 8} at once. Too many will cool the water too much, and they will burst.",
+          "source": ["page.60", "page.68", "page.70"]
+        },
+        {
+          "title": "Tough dough",
+          "text": "If the dough is tough, it is probably not kneaded enough or not rested, or the water was cold. You may also have added too much flour, in which case add more water until the dough is smooth and soft.",
+          "source": ["page.64", "page.81"]
+        },
+        {
+          "title": "Leftover dough",
+          "text": "Cut it into thick strips and use it as pasta, in soup for example. You can also fill it with fruit and sugar.",
+          "source": ["page.79", "live.24"]
+        },
+        {
+          "title": "Egg and sour cream",
+          "text": "Many Polish home cooks argue over whether the dough should have an egg. The author leaves it out because she finds dough with egg a bit tougher, though the difference is not huge if the dough is well kneaded, and because she does not have to worry about raw egg around her small child. Some recipes call for sour cream, but she does not know anyone in Poland who uses it.",
+          "source": ["page.18", "page.25", "page.27", "page.28", "page.29"]
+        },
+        {"title": "Vegan or dairy-free", "text": "Swap the butter for vegetable oil. The dough has no egg.", "source": ["page.23", "page.31"]},
+        {
+          "title": "Pierogi",
+          "text": "Pierogi are Polish dumplings of unleavened dough with a sweet or savory filling, served as a main or side dish. They are boiled, and sometimes pan-fried afterwards. One is a pieróg.",
+          "source": ["page.5", "page.6", "page.9"]
+        },
+        {
+          "title": "With children",
+          "text": "Try making pierogi with your kids. The author thinks rolling the dough, cutting out rounds and shaping the pierogi is fascinating for every child.",
+          "source": ["page.30"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Readers got fewer than 100 pierogi from one batch. Two got about 60. One got between 64 and 70, and another, who makes fairly small ones, got about 75. One who got 60 can’t imagine how small they would have to be to make 100, and will double the recipe next time.",
+          "tried": [1, 9, "live.35", "live.39"]
+        },
+        {
+          "says": "Several readers weighed the ingredients. Two say the dough came out perfect or rolled out beautifully, and another found that weighing worked best. One of them weighed even the salt, and still added small amounts of flour because the dough was a little sticky.",
+          "tried": [4, 7, 9, "live.34", "live.35"]
+        },
+        {"says": "One reader found the dough easy to correct in the way the recipe describes.", "tried": [5]},
+        {
+          "says": "One reader got busy and let the dough rest for more like an hour. It rolled out soft and beautifully.",
+          "tried": [4],
+          "change": [
+            {"step": "rest-dough", "minutes": {"wait": 60}},
+            {"step": "rest-dough", "replace": ["Rest the dough 30 minutes", "Rest the dough 1 hour"]},
+            {"step": "rest-dough", "replace": ["leave it to rest for about 30 minutes", "leave it to rest for about 1 hour"]}
+          ]
+        },
+        {"says": "Several readers rolled the dough with a pasta machine, and found it easy or that it worked well.", "tried": [1, 6, 8, 9]},
+        {
+          "says": "One reader ran the dough through level 1 of a pasta sheet attachment first, then level 4, skipping 2 and 3. It worked great.",
+          "tried": [9],
+          "change": [
+            {
+              "step": "roll-dough",
+              "replace": [
+                "The author then puts it straight through setting 4 of her KitchenAid pasta roller, without working up through the settings, because dough without egg is easier to roll.",
+                "Put it through setting 1 of the pasta roller, then setting 4, skipping 2 and 3."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader was not sure what speed to use for kneading in a KitchenAid, and went with full speed (10). They loved the recipe, but wonder whether it should have been 4 or 8.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader boiled the pierogi for 3 minutes, fried them in some vegetable oil, and served them with sour cream. They think these were the best they have ever eaten.",
+          "tried": [4],
+          "change": [
+            {"step": "cook-pierogi", "minutes": {"active": 3, "per": "batch"}},
+            {"step": "cook-pierogi", "replace": ["When they float to the surface, cook them for 1 to 2 minutes more.", "Boil them for 3 minutes."]},
+            {"step": "serve", "item": "butter", "remove": true},
+            {"step": "serve", "add": {"item": "vegetable oil", "note": "for frying"}},
+            {"step": "serve", "add": {"item": "sour cream", "note": "for serving"}},
+            {"step": "serve", "replace": ["Serve with melted butter", "Fry and serve with sour cream"]},
+            {
+              "step": "serve",
+              "replace": [
+                "Transfer the pierogi to a plate, pour over some melted butter and serve warm.",
+                "Fry the pierogi in the vegetable oil. Transfer them to a plate and serve warm, with sour cream."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Asked about gluten-free flour, the author, Aleksandra, answered that other readers had used Bob’s Red Mill gluten-free flour and said it worked well.",
+          "said": ["live.38"]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [2, "live.36", "live.37", "live.40"]
+}

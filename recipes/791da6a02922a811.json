@@ -1,0 +1,128 @@
+{
+  "id": "791da6a02922a811",
+  "sourceHash": "48984fbb6227",
+  "recipes": [
+    {
+      "name": "Beet and Goat Cheese Terrine",
+      "yield": "Serves 8 as a starter",
+      "totalMinutes": 120,
+      "equipment": [
+        {"item": "long, thin terrine mold or loaf pan, about 20 x 9 cm", "qty": "1", "grows": true},
+        {"item": "mandoline or very sharp knife"},
+        {"item": "plastic wrap"},
+        {"item": "piece of cardboard and a few cans, for weighing the terrine down"},
+        {"item": "gloves, to keep the beets from staining your hands"}
+      ],
+      "before": [{"title": "Start the day before", "text": "The terrine needs to chill overnight before you serve it.", "source": ["5.1"]}],
+      "steps": [
+        {
+          "id": "simmer-beets",
+          "part": "Terrine",
+          "title": "Simmer the beets for 40 to 50 minutes, then cool",
+          "instruction": "Put the beets in a pan, cover them with cold water and add the salt. Cover, bring to a boil and simmer until a knife pierces them easily, 40 to 50 minutes. Leave to cool.",
+          "minutes": {"wait": 40},
+          "ingredients": [
+            {"qty": "8 medium", "also": "about 1 kg", "item": "beets", "note": "raw"},
+            {"item": "water", "note": "cold, to cover"},
+            {"qty": "1 pinch", "item": "salt"}
+          ],
+          "makes": "cooked beets",
+          "source": ["1.2", "1.3"]
+        },
+        {
+          "id": "line-mold",
+          "during": "simmer-beets",
+          "part": "Terrine",
+          "title": "Line the mold",
+          "instruction": "Brush a long, thin terrine mold or loaf pan, about 20 x 9 cm, with a little oil. Line it with a few pieces of plastic wrap, leaving enough to overlap the top.",
+          "ingredients": [{"item": "light olive oil", "note": "a little, for brushing"}],
+          "makes": "lined mold",
+          "source": ["1.1"]
+        },
+        {
+          "id": "mix-cheese",
+          "during": "simmer-beets",
+          "part": "Terrine",
+          "title": "Mix the cheese and chill it",
+          "instruction": "Finely chop the oregano. Beat it into the goat cheese and cream cheese with the thyme, chives, pepper and salt. Cover and chill.",
+          "ingredients": [
+            {"qty": "1/2 small bunch", "item": "fresh oregano", "note": "leaves picked"},
+            {"qty": "300 g", "item": "goat cheese", "note": "soft"},
+            {"qty": "100 g", "item": "cream cheese", "note": "full-fat"},
+            {"qty": "1 tablespoon", "item": "fresh thyme", "note": "leaves, chopped"},
+            {"qty": "2 tablespoons", "item": "chives", "note": "snipped"},
+            {"qty": "1/2 teaspoon", "item": "black pepper", "note": "finely ground"},
+            {"qty": "1/2 teaspoon", "item": "salt"}
+          ],
+          "makes": "goat cheese mixture",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "slice-beets",
+          "part": "Terrine",
+          "title": "Peel and slice the beets",
+          "instruction": "Peel the beets by rubbing off the skin with your thumb, wearing gloves to prevent staining. Carefully cut them into 1.5 mm slices on a mandoline, or with a very sharp knife.",
+          "ingredients": [{"from": "cooked beets"}],
+          "makes": "sliced beets",
+          "source": ["3.1"]
+        },
+        {
+          "id": "layer-terrine",
+          "part": "Terrine",
+          "title": "Layer the terrine",
+          "instruction": "Add a layer of slightly overlapping beet slices to the lined mold. Trim them to fit flush to the sides, or keep them rustic if you like. Add a thin layer of the goat cheese mixture. Repeat until everything is used up, finishing with a layer of beets.",
+          "ingredients": [{"from": "sliced beets"}, {"from": "goat cheese mixture"}, {"from": "lined mold"}],
+          "makes": "layered terrine",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "chill-terrine",
+          "part": "Terrine",
+          "title": "Weigh it down and chill overnight",
+          "instruction": "Cover the terrine with more plastic wrap. Weigh it down with a piece of cardboard and a few cans, and chill overnight.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "layered terrine"}],
+          "makes": "chilled terrine",
+          "source": ["5.1"]
+        },
+        {
+          "id": "candy-walnuts",
+          "part": "Garnish",
+          "title": "Candy the walnuts",
+          "instruction": "Toast the walnuts in a small frying pan for a few minutes, then sprinkle the sugar over them. Stir for a minute, until the sugar melts and coats the nuts. Tip them out onto a baking sheet and leave to cool.",
+          "ingredients": [{"qty": "75 g", "item": "walnut halves"}, {"qty": "1 tablespoon", "item": "golden caster sugar"}],
+          "makes": "candied walnuts",
+          "source": ["6.1", "6.2", "6.3"]
+        },
+        {
+          "id": "fry-herbs",
+          "part": "Garnish",
+          "title": "Fry the herbs until crisp",
+          "instruction": "Heat the oil in a small pan and add the sage and oregano leaves. Fry for a few minutes until crisp, then scoop them out and drain on paper towels. Season with a little salt. You can do this up to 2 hours ahead and leave them at room temperature.",
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "1/2 small bunch", "item": "fresh sage", "note": "leaves picked"},
+            {"qty": "1/2 small bunch", "item": "fresh oregano", "note": "leaves picked"},
+            {"item": "salt", "note": "a little"}
+          ],
+          "makes": "crisp herbs",
+          "source": ["7.1", "7.2", "7.3", "7.4"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Turn out, top and slice",
+          "instruction": "Remove the top layer of plastic wrap and tip the terrine onto a platter or board. Use the rest of the plastic wrap to gently ease the terrine out of the mold, then lift off the wrap. Top with the walnuts and crisp herbs, and cut into slices with a very sharp knife. Serve with toast and a few salad greens, if you like.",
+          "ingredients": [
+            {"from": "chilled terrine"},
+            {"from": "candied walnuts"},
+            {"from": "crisp herbs"},
+            {"item": "toast", "note": "to serve", "optional": true},
+            {"item": "salad greens", "note": "a few, to serve", "optional": true}
+          ],
+          "source": ["8.1", "8.2", "8.3", "8.4"]
+        }
+      ]
+    }
+  ]
+}

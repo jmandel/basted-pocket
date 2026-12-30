@@ -1,0 +1,234 @@
+{
+  "id": "0d255f4ec76e16aa",
+  "sourceHash": "59db5aff80aa",
+  "corrections": [
+    "The egg is not on the ingredient list. The steps use one."
+  ],
+  "misfits": [
+    {
+      "source": "Okonomiyaki sauce (note 4) … You can buy okonomiyaki sauce at Japanese/Asian grocery stores, but I made the sauce myself … or use Bulldog chūnō sauce instead",
+      "problem": "A sauce that is either bought or made. \"or\" cannot hold a \"from\" row, so the choice cannot be one row.",
+      "did": "Made the sauce an optional step, and listed the bought sauces as a separate choice when serving, also optional."
+    },
+    {
+      "source": "1 tsp soy sauce; 1 tsp honey (note 4)",
+      "problem": "Paragraphs of 20 characters or fewer get no number, so two of the sauce ingredients have no sentence to cite.",
+      "did": "Used the amounts from the saved page and cited the lines around them."
+    },
+    {
+      "source": "After 6 minutes into cooking the okonomiyaki in the above step … stir fry the noodles",
+      "problem": "\"during\" cannot say when in the earlier step to start.",
+      "did": "Said it in the instruction and the title."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Hiroshima Okonomiyaki",
+      "yield": "Serves 2",
+      "totalMinutes": 25,
+      "equipment": [
+        {"item": "flat rectangular griddle pan for a stove or barbecue, an electric flat griddle, or two frying pans"},
+        {"item": "large spatula", "note": "or two spatulas"},
+        {"item": "ladle"}
+      ],
+      "before": [
+        {
+          "title": "Griddle or two pans",
+          "text": "The okonomiyaki cooks on one side of the griddle, and the noodles and then the egg on the other. If you do not have a griddle, use two frying pans, one for each side.",
+          "source": ["intro.3", "page.29", "page.31", "page.35"]
+        },
+        {
+          "title": "Nonstick pans",
+          "text": "If your pan has a nonstick coating, do not use a metal spatula or knife, which will scratch it.",
+          "source": ["page.40"]
+        },
+        {
+          "title": "Noodles",
+          "text": "Have the noodles cooked before you start. You can use ready-to-use noodles, or boil fresh or dried ones. If you boil them, stop at al dente or even slightly firmer, because they will cook further in the pan.",
+          "source": ["page.81"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "mix-sauce",
+          "part": "Sauce",
+          "optional": true,
+          "title": "Mix the sauce, if you are making it",
+          "instruction": "Mix together the Worcestershire sauce, ketchup, soy sauce and honey. If you are using the dashi stock powder, dilute it in the water and mix it in.",
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "Worcestershire sauce", "optional": true},
+            {"qty": "3 tablespoons", "item": "ketchup", "optional": true},
+            {"qty": "1 teaspoon", "item": "soy sauce", "optional": true},
+            {"qty": "1 teaspoon", "item": "honey", "optional": true},
+            {"qty": "1/2 teaspoon", "item": "dashi stock powder", "optional": true},
+            {"qty": "1 teaspoon", "item": "water", "note": "to dilute the dashi powder", "optional": true}
+          ],
+          "asides": [
+            {"kind": "or", "text": "Buy okonomiyaki sauce at a Japanese or Asian grocery store, or use Bulldog chūnō sauce instead."},
+            {"kind": "know", "text": "The sauce for traditional Hiroshima okonomiyaki is spicier than the one used for Osaka-style okonomiyaki."}
+          ],
+          "makes": "homemade okonomiyaki sauce",
+          "source": ["page.17", "page.19", "page.82", "page.83", "page.84", "page.85"]
+        },
+        {
+          "id": "mix-batter",
+          "part": "Okonomiyaki",
+          "title": "Heat the pan and mix the batter",
+          "instruction": "Heat a flat griddle or frying pan to 338°F (170°C). Put the flour and water in a bowl and mix well until free of lumps.",
+          "ingredients": [
+            {"qty": "40 g", "also": "1.4 ounces", "item": "flour"},
+            {"qty": "80 ml", "also": "2.7 ounces", "item": "water"}
+          ],
+          "makes": "batter",
+          "source": ["1.1", "2.1"]
+        },
+        {
+          "id": "spread-batter",
+          "part": "Okonomiyaki",
+          "title": "Spread a thin circle of batter",
+          "instruction": "Oil the pan thinly. Pour about three-quarters of the batter onto the pan, or onto one side of a griddle. Spread it thinly into a circle about 8 inches (20 cm) across. To do this, use the back of the ladle. Start from the center of the batter, move the ladle in a circular motion, and gradually work outward until the circle is the size you want.",
+          "ingredients": [
+            {"item": "oil", "note": "for the pan"},
+            {"from": "batter", "qty": "three-quarters"}
+          ],
+          "makes": "circle of batter",
+          "source": ["3.1", "page.86"]
+        },
+        {
+          "id": "pile-toppings",
+          "part": "Okonomiyaki",
+          "title": "Pile on the toppings in order",
+          "instruction": "Turn the heat up to 392°F (200°C). Spread the bonito flakes over the batter, then the tororo kombu, if you are using it. Put the cabbage on top, staying within the circle of batter, and then the bean sprouts. The pile will be very high, about 3 1/8 inches (8 cm) tall. Sprinkle a pinch of salt over it. Press the vegetables down slightly to flatten the top of the pile. Add the tenkasu and scallions, then spread the pork slices over them. Try to cover the toppings with the pork, so that they do not scatter when you turn the pile over. Sprinkle a pinch of salt and pepper over the pork.",
+          "ingredients": [
+            {"from": "circle of batter"},
+            {"qty": "1 tablespoon", "item": "bonito flakes"},
+            {"or": [
+              {"qty": "5 g", "also": "0.2 ounce", "item": "tororo kombu", "note": "shaved dried kelp"},
+              {"item": "shio-konbu", "note": "salted kelp strips; amount not given"}
+            ], "optional": true},
+            {"qty": "120 g", "also": "4.2 ounces", "item": "cabbage", "note": "shredded"},
+            {"qty": "80 g", "also": "2.8 ounces", "item": "bean sprouts"},
+            {"qty": "1 pinch", "item": "salt", "note": "for the vegetables"},
+            {"qty": "2 tablespoons", "item": "tenkasu", "note": "fried batter bits"},
+            {"qty": "1 tablespoon", "item": "scallions", "note": "finely chopped"},
+            {"qty": "50 g", "also": "1.8 ounces", "item": "pork belly", "note": "thinly sliced"},
+            {"qty": "1 pinch", "item": "salt", "note": "for the pork"},
+            {"qty": "1 pinch", "item": "black pepper"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "If you use neither tororo kombu nor shio kombu, increase the bonito flakes to {2 tablespoons}."}
+          ],
+          "makes": "okonomiyaki pile",
+          "source": ["4.1", "4.2", "5.1", "5.2", "5.3", "6.1", "6.2", "6.3", "page.11", "page.77", "page.78", "page.87"]
+        },
+        {
+          "id": "cook-first-side",
+          "part": "Okonomiyaki",
+          "title": "Cook the first side about 5 minutes",
+          "instruction": "Cook until the edge of the batter starts curving up, about 5 minutes. Do not try to move the pile until it reaches this point. Spread the remaining batter over the top of the pile. This batter is there to glue the toppings together as much as possible, so try to spread it evenly, drawing lines with it.",
+          "minutes": {"active": 5},
+          "ingredients": [{"from": "okonomiyaki pile"}, {"from": "batter", "qty": "the rest"}],
+          "makes": "glued okonomiyaki",
+          "source": ["7.1", "7.2", "8.1", "8.2", "8.3"]
+        },
+        {
+          "id": "flip",
+          "part": "Okonomiyaki",
+          "title": "Turn the okonomiyaki over",
+          "instruction": "Slide a large spatula under the batter, gently lift the entire okonomiyaki and turn it over. The faster you flip it, the less mess you make. On a griddle, try to land it in the same area on one side, not in the middle. Some vegetables may spill, or the thin layer of cooked batter, now on top, may land off center, but don’t worry. Collect the scattered vegetables and push them to the edge of the pile. If the cooked batter is off center, simply push it back. Tidy everything into a round, with the ingredients now piled in reverse order, the pork at the bottom and the thin batter at the top.",
+          "ingredients": [{"from": "glued okonomiyaki"}],
+          "asides": [
+            {"kind": "or", "text": "If you think your spatula is not large enough, use two. The only issue is that it is harder to turn the okonomiyaki over quickly."},
+            {"kind": "know", "text": "Turning such a tall pile is a bit of a challenge. You might end up spilling cabbage everywhere, but that’s part of the fun."}
+          ],
+          "makes": "flipped okonomiyaki",
+          "source": ["9.1", "9.2", "10.1", "10.2", "page.41", "page.88", "page.89"]
+        },
+        {
+          "id": "cook-second-side",
+          "part": "Okonomiyaki",
+          "title": "Cook the second side 8 to 10 minutes",
+          "instruction": "Cook until the cabbage is wilted and soft, 8 to 10 minutes. The cabbage steams, with the cooked batter as a lid. Start on the noodles after 6 minutes.",
+          "minutes": {"wait": 8},
+          "ingredients": [{"from": "flipped okonomiyaki"}],
+          "asides": [
+            {"kind": "or", "text": "If your cabbage is not very moist, you can inject a bit of water into it to make it wilt faster."}
+          ],
+          "makes": "cooked okonomiyaki",
+          "source": ["11.1", "12.1", "page.36"]
+        },
+        {
+          "id": "fry-noodles",
+          "during": "cook-second-side",
+          "part": "Okonomiyaki",
+          "title": "Fry the noodles, starting after 6 minutes",
+          "instruction": "When the okonomiyaki has cooked on its second side for 6 minutes, add a small amount of oil to the unused area of the griddle, or to a second frying pan heated to 392°F (200°C). Stir-fry the noodles in it for a couple of minutes, untangling the strands. If they are too sticky and hard to untangle, add some water. Shape the noodles into a circle the same size across as the okonomiyaki.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"item": "oil", "note": "a small amount"},
+            {"qty": "100 to 120 g", "also": "3.5 to 4.2 ounces", "item": "yellow noodles", "note": "cooked; egg or yakisoba noodles"},
+            {"item": "water", "note": "if the noodles stick together"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The idea is to have the noodles ready when the okonomiyaki is. If they are ready first, move them to a corner of the griddle where the heat is low. In a frying pan, lower the heat to just keep them warm."}
+          ],
+          "makes": "fried noodles",
+          "source": ["12.1", "13.1", "page.15", "page.90", "page.91"]
+        },
+        {
+          "id": "stack-on-noodles",
+          "part": "Okonomiyaki",
+          "title": "Set the okonomiyaki on the noodles",
+          "instruction": "Lift the entire okonomiyaki with the spatula and place it on top of the noodles. Reduce the temperature of the pan to 338°F (170°C). Clean the area where the okonomiyaki was and oil it thinly.",
+          "ingredients": [{"from": "cooked okonomiyaki"}, {"from": "fried noodles"}, {"item": "oil", "note": "for the pan"}],
+          "makes": "okonomiyaki on noodles",
+          "source": ["13.1", "14.1", "14.2"]
+        },
+        {
+          "id": "add-egg",
+          "part": "Okonomiyaki",
+          "title": "Add the egg and turn over",
+          "instruction": "Crack the egg onto the area you just oiled. Quickly break the yolk and spread the egg into a circle the same size as the okonomiyaki. While the egg is still half raw, lift the entire okonomiyaki, with its noodles, and place it on the egg. Cook the egg for 10 to 20 seconds. Slide the spatula underneath the egg, lift the okonomiyaki gently and turn it over quickly, so that the egg is on top.",
+          "minutes": {"active": 1},
+          "ingredients": [{"qty": "1", "item": "egg"}, {"from": "okonomiyaki on noodles"}],
+          "makes": "finished okonomiyaki",
+          "source": ["15.1", "15.2", "16.1", "17.1", "17.2", "page.32"]
+        },
+        {
+          "id": "sauce-and-serve",
+          "part": "To serve",
+          "title": "Add the sauce and serve",
+          "instruction": "Spread a generous amount of sauce over the egg, then sprinkle with aonori. Cut the okonomiyaki in half with a spatula. Eat it off the pan to keep it hot, which is the traditional way, or transfer it to plates.",
+          "ingredients": [
+            {"from": "finished okonomiyaki"},
+            {"from": "homemade okonomiyaki sauce", "optional": true},
+            {"or": [
+              {"item": "okonomiyaki sauce", "note": "bought, if you did not make it"},
+              {"item": "chūnō sauce", "note": "Bulldog, if you did not make the sauce"}
+            ], "optional": true},
+            {"item": "aonori", "note": "dried seaweed flakes"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "Mayonnaise is not traditional in Hiroshima, and many okonomiyaki shops there do not offer it. But if you want some, feel free to put it on top."},
+            {"kind": "know", "text": "Traditionally, you eat it off the hot plate with a small spatula, cutting off one bite-size piece at a time. If you have a portable grill plate, the author strongly recommends eating from it, so that it is hot until the last piece. Without a small spatula, cut the okonomiyaki into pieces with a large one and eat it with chopsticks, or use a knife and fork."}
+          ],
+          "source": ["18.1", "19.1", "page.18", "page.19", "page.20", "page.38", "page.39"]
+        }
+      ],
+      "notes": [
+        {"title": "Servings", "text": "This makes one large okonomiyaki, enough for two people to share unless you are a big eater.", "source": ["page.39"]},
+        {"title": "Hiroshima style", "text": "Osaka-style okonomiyaki has similar basic ingredients. The Hiroshima version is built in layers in a certain order, with a much thinner batter, and contains noodles.", "source": ["page.2", "page.3"]},
+        {"title": "Tenkasu", "text": "Tenkasu are the bits of batter left in the oil when you fry tempura. You can collect and freeze them, make some by dropping tempura batter into hot oil with chopsticks or a fork, or buy a pack at a Japanese grocery store or online. Leftovers can be frozen. Here they stand in for ika-ten, deep-fried battered dried squid, which is typical of Hiroshima okonomiyaki but which the author cannot get in Sydney.", "source": ["page.6", "page.7", "page.8", "page.79", "page.80"]},
+        {"title": "Tororo kombu", "text": "Look for it at Japanese grocery stores or online. It is not easy to find, so it is optional. Shio kombu is more readily available.", "source": ["page.76", "page.77"]},
+        {"title": "What to serve with it", "text": "The author suggests salt chicken rolls, because there is not a lot of meat here, with simple kimchi or another pickled dish, a watercress salad with wasabi dressing or another fresh salad, and miso soup. There are enough carbohydrates that you don’t need rice.", "source": ["page.95", "page.96", "page.98", "page.99", "page.100", "page.101"]}
+      ],
+      "readers": [
+        {
+          "says": "One reader’s family, from Yamaguchi Prefecture, very close to Hiroshima, sometimes likes to use oysters or squid in place of the pork belly. They call this probably the most authentic Hiroshima okonomiyaki they have seen.",
+          "tried": [1]
+        },
+        {"says": "One reader found the flipping an experience but not too bad, and the taste very much worth it. They made their own tempura bits because of what is available where they live.", "tried": [2]}
+      ]
+    }
+  ]
+}

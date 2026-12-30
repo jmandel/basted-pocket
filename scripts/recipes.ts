@@ -54,13 +54,16 @@ async function source(id: string, live: boolean) {
     writeFileSync(`recipes/sources/${id}.json`, JSON.stringify(saved, null, 1) + '\n');
   }
   const entry = buildEntry(link, 0);
+  // Under a comment, the next short line is usually who wrote it.
+  const liveLines = (loadLive(id)?.text ?? '').split('\n').map(t => t.trim());
+  const withNext = (t: string) => { const next = liveLines[liveLines.indexOf(t) + 1]; return next && next.length <= 40 && next.split(/\s+/).length < 4 ? `${t} [next line: ${next}]` : t; };
   console.log(JSON.stringify({
     id, url: link.original_url, title: entry.title, description: entry.description, tags: link.user_tags,
     sourceHash: hashRecipes(recipes), recipes,
     // The numbered sentences hold all of this when the recipe was saved or the page was read live, so it is not printed twice.
     ...(recipes.length ? {} : { savedText: readableText(data?.main_html_content ?? '').join('\n').slice(0, 60000) || plainText(data?.main_text_content) }),
     ...(loadLive(id) && { liveRead: loadLive(id)!.readOn, liveRecipes: recipes.length ? undefined : loadLive(id)!.recipes }),
-    sentences: Object.fromEntries([...sourceSentences(id, recipes)].filter(([n]) => !/^(?:(page|live)\.\d+\.\d+|line\.\d+)$/.test(n))),
+    sentences: Object.fromEntries([...sourceSentences(id, recipes)].filter(([n]) => !/^(?:(page|live)\.\d+\.\d+|line\.\d+)$/.test(n)).map(([n, t]) => [n, n.startsWith('live.') ? withNext(t) : t])),
     readerNotes: Object.fromEntries(entry.notes.map((n, i) => [i + 1, `${n.author ?? 'no name'}: ${n.text}`])),
   }, null, 1));
 }
@@ -473,7 +476,7 @@ function check(overlay: Overlay, id: string): Result {
   for (const { b } of overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => ({ b }))))) {
     if (!ownNames(b.item).some(n => everything.includes(n))) look.push(`is "${b.item}" what the source means? It never uses that name`);
   }
-  const pageNumbers = numbers([...original.values()].join(' ') + ' ' + scraped.flatMap(r => [r.yield, r.totalMinutes, ...r.lines!.map(l => l.item)]).join(' '));
+  const pageNumbers = numbers([...original.values(), ...(live?.recipes ?? []).flatMap(r => [r.yield, r.totalMinutes])].join(' ') + ' ' + scraped.flatMap(r => [r.yield, r.totalMinutes, ...r.lines!.map(l => l.item)]).join(' '));
   for (const c of overlay.corrections ?? []) for (const n of numbers(c.replace(/\d{4}-\d{2}-\d{2}/g, ''))) if (!pageNumbers.has(n)) look.push(`a correction says ${Number(n)}, which is nowhere in the source: "${c.slice(0, 120)}"`);
   const pointer = [...original.values()].concat(scraped.flatMap(r => r.lines!.map(l => l.item))).find(t => /\bsee (?:the )?(?:tips?|notes?)\b/i.test(t));
   if (pointer && ![...carried].some(n => n.startsWith('live.')) && !/\b(?:tip|note)s?\b/i.test([...(overlay.corrections ?? []), ...(overlay.recipes.flatMap(r => [...(r.notes ?? []), ...(r.before ?? [])]).map(n => n.text))].join(' '))) look.push(`the source points to a tip or note ("${pointer.slice(0, 90)}"); if it was not saved, say so in corrections`);

@@ -1,0 +1,113 @@
+{
+  "id": "64a990d04aee322b",
+  "sourceHash": "03cbb810e246",
+  "recipes": [
+    {
+      "name": "Chinese Tea Eggs",
+      "yield": "Serves 12",
+      "totalMinutes": 1455,
+      "equipment": [{"item": "medium pot with a lid"}],
+      "before": [{"title": "Plan ahead", "text": "The eggs come out of the refrigerator a couple of hours before you cook them, and they soak for 24 hours before they are ready.", "source": ["1.1", "5.1"]}],
+      "steps": [
+        {
+          "id": "warm-eggs",
+          "title": "Leave the eggs out for a couple of hours",
+          "instruction": "Take the eggs out of the refrigerator and leave them for a couple of hours to come to room temperature.",
+          "minutes": {"wait": 120},
+          "ingredients": [{"qty": "12", "item": "eggs"}],
+          "makes": "room-temperature eggs",
+          "source": ["1.1"]
+        },
+        {
+          "id": "simmer-sauce-base",
+          "during": "warm-eggs",
+          "title": "Simmer the sauce base 10 minutes",
+          "instruction": "Combine everything for the sauce base in a medium pot, with enough water to submerge all the eggs later. Bring to a boil, then turn the heat down to a simmer. Cover and simmer for 10 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "2 slices", "item": "fresh ginger"},
+            {"qty": "3", "item": "whole star anise"},
+            {"qty": "1", "item": "cinnamon stick"},
+            {"qty": "2", "item": "dried bay leaves"},
+            {"qty": "2 tablespoons", "item": "black tea", "note": "leaves"},
+            {"qty": "1 teaspoon", "item": "Sichuan peppercorns"},
+            {"qty": "3 tablespoons", "item": "light soy sauce"},
+            {"qty": "4 teaspoons", "item": "dark soy sauce"},
+            {"qty": "1 teaspoon", "item": "sugar"},
+            {"qty": "2 teaspoons", "item": "salt"},
+            {"qty": "2 tablespoons", "item": "Shaoxing wine"},
+            {"qty": "4 to 5 cups", "item": "water", "note": "enough to submerge all the eggs"}
+          ],
+          "makes": "hot sauce base",
+          "source": ["2.1", "2.2", "2.3", "page.17"]
+        },
+        {
+          "id": "cool-sauce-base",
+          "during": "warm-eggs",
+          "title": "Cool the sauce base completely",
+          "instruction": "Turn off the heat, take off the lid and set the pot aside. Let the sauce base cool completely.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "hot sauce base"}],
+          "makes": "cooled sauce base",
+          "source": ["2.4"]
+        },
+        {
+          "id": "boil-eggs",
+          "title": "Boil the eggs 7 minutes",
+          "instruction": "Bring another pot of water to a boil. With a large spoon, lower the eggs into the boiling water gently and quickly, without dropping them, or they may crack on the bottom of the pot. Cook them in the boiling water for 7 minutes. It is a good idea to set a timer.",
+          "minutes": {"wait": 7},
+          "ingredients": [{"item": "water", "note": "for boiling the eggs"}, {"from": "room-temperature eggs"}],
+          "makes": "soft-yolked eggs",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "chill-eggs",
+          "title": "Cool the eggs in an ice bath",
+          "instruction": "As soon as the timer goes off, turn off the heat, quickly scoop out the eggs and transfer them to an ice bath. This stops them from cooking any further. Leave them there until they are completely cool to the touch.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "soft-yolked eggs"}, {"item": "ice", "note": "for the ice bath"}, {"item": "water", "note": "for the ice bath"}],
+          "makes": "cooled eggs",
+          "source": ["3.5", "3.6", "3.7"]
+        },
+        {
+          "id": "crack-shells",
+          "title": "Lightly crack the shells",
+          "instruction": "Lightly crack the shells of the eggs, making enough cracks to let the flavor of the sauce base seep into the egg. The author likes to tap them with a small spoon. Be careful, because the yolks are still very soft, and an egg that is tapped or cracked too hard might break open.",
+          "ingredients": [{"from": "cooled eggs"}],
+          "makes": "cracked eggs",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "soak-eggs",
+          "title": "Soak the eggs in the refrigerator 24 hours",
+          "instruction": "Put the cracked eggs in the sauce base, making sure they are all completely submerged. Soak them in the refrigerator for 24 hours, and then they are ready. You can also soak them longer for a stronger flavor.",
+          "minutes": {"wait": 1440, "atLeast": true},
+          "ingredients": [{"from": "cracked eggs"}, {"from": "cooled sauce base"}],
+          "source": ["5.1", "5.2", "5.3"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "The eggs last for 3 to 4 days in the refrigerator.", "source": ["5.4"]},
+        {
+          "title": "Soft or hard yolks",
+          "text": "Most tea eggs in China are cooked for quite a long time, to really give them flavor, so the yolk is very cooked and crumbly, sometimes with a green tinge on the outside. Some people enjoy that, and others don’t. This version borrows the method for Japanese ramen eggs, so the eggs are flavorful but soft in the middle. For very traditional tea eggs, cook them longer in the brine. The egg will be tastier, but the yolk will be very hard. The Woks of Life has an earlier tea egg recipe that does it that way.",
+          "source": ["page.8", "page.9", "page.10", "page.11", "page.12", "page.13"]
+        },
+        {
+          "title": "Less water than before",
+          "text": "An earlier version of this recipe used {7 cups} of water in the soaking liquid. The author cut it to {4 to 5 cups} for a more concentrated flavor.",
+          "source": ["page.19"]
+        },
+        {"title": "Tea eggs", "text": "Tea eggs are a savory snack sold by street vendors across China, often in the morning. The cracks in the shell let in the briny tea and spice mixture, which gives the egg a marbled pattern as well as its flavor.", "source": ["page.1", "page.2"]}
+      ],
+      "readers": [
+        {"says": "One reader was too cautious with cracking the shells, and only 2 of their 6 eggs took on much color.", "tried": [2]},
+        {
+          "says": "One reader made these exactly by the recipe and kept them in the fridge for 3 to 4 days. The yolks were dark green almost all the way through. They asked whether the eggs were safe to eat, and nobody answered.",
+          "tried": [1]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [3, 4, 5]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "0d2cd7a521c65592",
+  "sourceHash": "50d8b6365ee9",
+  "misfits": [
+    {
+      "source": "¼ cup toasted white sesame seeds (or sesame paste or tahini)",
+      "problem": "The guide does not say whether an amount in front of a parenthesized choice covers every option, or whether the options in parentheses are fallbacks with no amount of their own.",
+      "did": "Read the 1/4 cup as covering all three, and the 2 tablespoons of \"soy sauce (or shoyu)\" as covering both."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Shira-ae (Smashed Tofu Salad with Green Beans)",
+      "yield": "Serves 4",
+      "totalMinutes": 20,
+      "equipment": [{"item": "mortar and pestle or spice grinder", "note": "not needed with sesame paste or tahini"}],
+      "before": [
+        {
+          "title": "Which tofu",
+          "text": "The type of tofu matters. Soft (not silken) or medium-firm tofu gives the creamiest results. If you can only get firm or extra-firm, boil it in water for 3 minutes, which softens it and gives it a bouncier texture.",
+          "source": ["intro.4"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "blanch-beans",
+          "title": "Blanch the green beans",
+          "instruction": "Bring a pot of salted water to a boil. Add the green beans and blanch them until just tender and bright green, 3 to 4 minutes. Drain them, refresh them under cold water, and drain again. When they are cool, pat them dry.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"item": "water", "note": "for blanching the beans"},
+            {"item": "salt", "note": "for the blanching water"},
+            {"qty": "1 pound", "item": "green beans", "note": "trimmed and cut into 1-inch pieces"}
+          ],
+          "makes": "blanched beans",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "grind-sesame",
+          "title": "Grind the sesame seeds",
+          "instruction": "If you are using sesame seeds, put them in a mortar or spice grinder and grind until powdery. If you are using sesame paste or tahini, skip this step.",
+          "ingredients": [
+            {"or": [
+              {"qty": "1/4 cup", "item": "white sesame seeds", "note": "toasted"},
+              {"qty": "1/4 cup", "item": "Chinese sesame paste"},
+              {"qty": "1/4 cup", "item": "tahini"}
+            ]}
+          ],
+          "asides": [{"kind": "know", "text": "Traditionally the toasted seeds are pounded in a Japanese-style mortar and pestle, but any mortar and pestle will do. Sesame paste or tahini is a shortcut."}],
+          "makes": "ground sesame, sesame paste or tahini",
+          "source": ["2.1", "2.2", "intro.3"]
+        },
+        {
+          "id": "mash-tofu",
+          "title": "Mash the tofu into the sesame sauce",
+          "instruction": "Put the ground sesame seeds, sesame paste or tahini in a large bowl. Add the miso, the soy sauce or shoyu, and the mirin, and stir, mashing the miso to combine it with everything else. Make sure the tofu is well drained and patted dry, so it doesn’t make a wet mash. Break it up, add it to the sesame mixture, and mash until the tofu is creamy.",
+          "ingredients": [
+            {"from": "ground sesame, sesame paste or tahini"},
+            {"qty": "2 tablespoons", "item": "white miso", "note": "shiro miso"},
+            {"or": [{"qty": "2 tablespoons", "item": "soy sauce"}, {"qty": "2 tablespoons", "item": "shoyu"}]},
+            {"qty": "2 tablespoons", "item": "mirin"},
+            {"or": [
+              {"qty": "1 (14- to 16-ounce) block", "item": "soft tofu", "note": "not silken, drained and patted dry"},
+              {"qty": "1 (14- to 16-ounce) block", "item": "medium-firm tofu", "note": "drained and patted dry"}
+            ]}
+          ],
+          "asides": [{"kind": "or", "text": "If you can only get firm or extra-firm tofu, first boil it in water for 3 minutes to soften it, then drain it well and pat it dry."}],
+          "makes": "creamy tofu",
+          "source": ["3.1", "3.2", "intro.2", "intro.4", "intro.5"]
+        },
+        {
+          "id": "dress-beans",
+          "title": "Toss the beans with the tofu",
+          "instruction": "Add the beans to the tofu and toss to coat. Top with sesame seeds. Eat it immediately, or chill it first.",
+          "ingredients": [{"from": "blanched beans"}, {"from": "creamy tofu"}, {"item": "white sesame seeds", "note": "toasted, for topping"}],
+          "makes": "shira-ae",
+          "source": ["4.1", "4.2", "5.1"]
+        },
+        {
+          "id": "chill-salad",
+          "optional": true,
+          "title": "Chill for 30 minutes, if you like",
+          "instruction": "Chill the salad for 30 minutes, and stir it before serving. It is best served cold.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "shira-ae", "optional": true}],
+          "source": ["5.1", "intro.6"]
+        }
+      ],
+      "notes": [
+        {"title": "Make ahead", "text": "You can make this 24 hours ahead and store it in the fridge.", "source": ["intro.6"]},
+        {"title": "Shira-ae", "text": "Shira-ae is a Japanese side dish of creamy mashed tofu with an umami-rich sesame sauce. The tofu is heavily seasoned, then crushed into a creamy, chunky coating that clings to the beans.", "source": ["intro.1", "intro.2"]}
+      ]
+    }
+  ]
+}
