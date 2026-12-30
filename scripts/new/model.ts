@@ -210,8 +210,18 @@ export const citedNotes = (f: Finding) => [...(f.tried ?? []), ...(f.said ?? [])
 export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recipe; failed: Change[] } {
   const copy: Recipe = JSON.parse(JSON.stringify(recipe));
   const failed: Change[] = [];
+  const swapped = new Set<string>();
   for (const c of changes) {
-    if (c.recipe) { Object.assign(copy, c.recipe); continue; }
+    if (c.recipe) {
+      const { equipment, ...rest } = c.recipe;
+      Object.assign(copy, rest);
+      // Only what this change adds and takes away, so two ticked changes can each swap a pan.
+      if (equipment) {
+        const has = (list: Tool[] | undefined, t: Tool) => !!list?.some(x => x.item === t.item && x.qty === t.qty);
+        copy.equipment = [...(copy.equipment ?? []).filter(t => has(equipment, t) || !has(recipe.equipment, t)), ...equipment.filter(t => !has(recipe.equipment, t) && !has(copy.equipment, t))];
+      }
+      continue;
+    }
     const step = copy.steps.find(s => s.id === c.step);
     const named = (i: StepIngredient) => (isMade(i) ? i.from === c.item : eachBought(i).some(b => b.item === c.item));
     const at = step?.ingredients?.findIndex(named) ?? -1;
@@ -226,13 +236,15 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
     }
     else if (c.replace) {
       const [from, to] = c.replace;
-      const field = step.instruction.includes(from) ? 'instruction' : step.title?.includes(from) ? 'title' : undefined;
-      if (field) step[field] = step[field]!.replace(from, to);
-      const aside = field ? undefined : step.asides?.find(x => x.text.includes(from));
-      if (aside) aside.text = aside.text.replace(from, to);
+      let found = false;
+      const swap = (text: string) => { if (text.includes(from)) found = true; return text.replace(from, to); };
+      step.instruction = swap(step.instruction);
+      if (step.title) step.title = swap(step.title);
       // Replacing all of an aside with nothing takes it away.
-      if (aside && !aside.text.trim()) step.asides = step.asides!.filter(x => x !== aside);
-      if (!field && !aside) failed.push(c);
+      step.asides &&= step.asides.map(x => ({ ...x, text: swap(x.text) })).filter(x => x.text.trim());
+      const key = `${c.step} ${from}`;
+      if (!found && !swapped.has(key)) failed.push(c);
+      swapped.add(key);
     } else if (c.add) (step.ingredients ??= []).push(c.add);
     else if (at < 0) failed.push(c);
     else if (c.remove) step.ingredients!.splice(at, 1);

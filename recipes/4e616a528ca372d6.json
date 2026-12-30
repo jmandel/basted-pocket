@@ -4,13 +4,6 @@
   "corrections": [
     "The ingredient list asks for more neutral oil for drizzling, but no step says when to drizzle it."
   ],
-  "misfits": [
-    {
-      "source": "2 pounds squash … (about 5 loose cups) … 1 pound turnips … (about 3 1/2 loose cups)",
-      "problem": "The site cannot read \"loose cups\" in \"also\", and check says \"about 5 cups\" is not in the source.",
-      "did": "Wrote the cups in words in the note, where they do not scale."
-    }
-  ],
   "recipes": [
     {
       "name": "Sheet-Pan Gochujang Chicken and Roasted Vegetables",
@@ -42,8 +35,8 @@
           "instruction": "Add the squash, turnips and scallion whites to the glaze and toss to coat, or seal the bag and shake it. Season lightly with salt. Transfer the vegetables to a rimmed baking sheet, and keep whatever is left of the glaze in the bowl or bag. Keep the scallion greens for the pickle.",
           "ingredients": [
             {"from": "gochujang glaze"},
-            {"qty": "2 pounds", "item": "winter squash", "note": "such as butternut, acorn or delicata, unpeeled, seeded and cut into 2-inch pieces (about five loose cups)"},
-            {"qty": "1 pound", "item": "turnips", "note": "trimmed and cut into 2-inch pieces (about three and a half loose cups)"},
+            {"qty": "2 pounds", "also": "about 5 loose cups", "item": "winter squash", "note": "such as butternut, acorn or delicata, unpeeled, seeded and cut into 2-inch pieces"},
+            {"qty": "1 pound", "also": "about 3 1/2 loose cups", "item": "turnips", "note": "trimmed and cut into 2-inch pieces"},
             {"qty": "10", "item": "scallions", "note": "ends trimmed, green and white parts separated but not chopped"},
             {"item": "kosher salt", "note": "to season lightly"}
           ],
@@ -134,17 +127,19 @@
           ]
         },
         {
-          "says": "Several readers marinated the chicken in the glaze before cooking it: one for half an hour, two for about 1 hour, and one for about 1 1/2 hours. One of them then patted the skin dry, and it crisped nicely. Another marinated the vegetables too, separately. Others suggest marinating too, one of them for at least an hour in a zip-top bag.",
+          "says": "Several readers marinated the chicken in the glaze before cooking it: one for half an hour, two for about 1 hour, and one for about 1 1/2 hours. One of them then patted the skin dry, and it crisped nicely. Another marinated the vegetables too, separately. Three of them had also made more of the glaze. Others suggest marinating too, one of them for at least an hour in a zip-top bag.",
           "tried": [10, 12, 14, 21],
           "said": [1, 13, 18, 23],
           "change": [
+            {"step": "mix-glaze", "replace": ["Heat the oven to 425°F. In a medium bowl", "In a medium bowl"]},
+            {"step": "mix-glaze", "replace": ["Heat the oven and mix the glaze", "Mix the glaze"]},
             {
               "step": "mix-glaze",
               "addStep": {
                 "id": "marinate-chicken",
                 "part": "Chicken and vegetables",
                 "title": "Marinate the chicken for 1 hour",
-                "instruction": "Toss the chicken in the glaze and let it marinate for about 1 hour. Lift it out, leaving the rest of the glaze for the vegetables, and pat the skin dry.",
+                "instruction": "Toss the chicken in the glaze and let it marinate for about 1 hour. Heat the oven to 425°F. Lift the chicken out, leaving the rest of the glaze for the vegetables, and pat the skin dry.",
                 "minutes": {"wait": 60},
                 "ingredients": [
                   {"from": "gochujang glaze"},
@@ -176,7 +171,7 @@
           "said": [18]
         },
         {
-          "says": "Several readers used boneless chicken thighs, some of them skinless too. Two think they work better, one because they stay intact while the little bits meld into the vegetables. They cooked faster: 20 minutes for one reader, 20 to 30 for another.",
+          "says": "Several readers used boneless chicken thighs, some of them skinless too. Two think they work better, one because they stay intact while the little bits meld into the vegetables. They cooked faster: 20 minutes for one reader, 20 to 30 for another, who had also microwaved the squash before cutting it up.",
           "tried": [2, 9, 14, 19, 26],
           "change": [
             {"step": "glaze-chicken", "item": "chicken thighs", "remove": true},
@@ -200,12 +195,20 @@
           ]
         },
         {
-          "says": "A single baking sheet is too crowded, say several readers. Two used two, and one of those found both completely full. One suggests two for more even browning, and one says a single crowded pan cannot brown the way the picture shows. Another used one crowded sheet, which let the vegetables cook while browning only on top.",
-          "tried": [15, 21, 22],
+          "says": "A single baking sheet is too crowded, say several readers. Two used two, and one of those found both completely full. One suggests two for more even browning, and one says a single pan is far too crowded to brown the way the picture shows.",
+          "tried": [21, 22],
           "said": [23, 27],
           "change": [
             {"step": "glaze-vegetables", "replace": ["to a rimmed baking sheet", "to two rimmed baking sheets"]},
-            {"step": "glaze-chicken", "replace": ["on the baking sheet", "on the baking sheets"]}
+            {"step": "glaze-chicken", "replace": ["on the baking sheet", "on the baking sheets"]},
+            {
+              "recipe": {
+                "equipment": [
+                  {"item": "rimmed baking sheet", "qty": "2", "grows": true},
+                  {"item": "mandoline", "note": "or a sharp knife, for the radishes"}
+                ]
+              }
+            }
           ]
         },
         {
@@ -216,14 +219,14 @@
         {
           "says": "Readers disagree about the squash skin. Several left it on, one with acorn squash and one with delicata, and the one with acorn had been skeptical but found it fabulous. One who cut themselves peeling an acorn squash, and needed 2 stitches, recommends leaving the skin on. Another says delicata does not need peeling. Against that, two readers say to peel the squash, and a third says to peel butternut.",
           "tried": [14, 17, 19, 29],
-          "said": [28, 23],
-          "against": [16, 24]
+          "said": [28],
+          "against": [16, 23, 24]
         },
         {
           "says": "To peel squash easily, prick it with a fork and microwave it for a minute or so, one reader says. Moisture builds up under the peel, and it comes right off. It is easier with butternut than with acorn and all its ridges.",
           "said": [20],
           "change": [
-            {"step": "glaze-vegetables", "item": "winter squash", "set": {"note": "such as butternut, acorn or delicata, pricked with a fork, microwaved for a minute or so, peeled, seeded and cut into 2-inch pieces (about five loose cups)"}}
+            {"step": "glaze-vegetables", "item": "winter squash", "set": {"note": "such as butternut, acorn or delicata, pricked with a fork, microwaved for a minute or so, peeled, seeded and cut into 2-inch pieces"}}
           ]
         },
         {
@@ -234,11 +237,11 @@
           "says": "One reader cut the squash into 1/2-inch cubes, which cooked a bit too fast. They think 1-inch cubes would be perfect.",
           "tried": [22],
           "change": [
-            {"step": "glaze-vegetables", "item": "winter squash", "set": {"note": "such as butternut, acorn or delicata, unpeeled, seeded and cut into 1-inch cubes"}}
+            {"step": "glaze-vegetables", "item": "winter squash", "set": {"also": null, "note": "such as butternut, acorn or delicata, unpeeled, seeded and cut into 1-inch cubes"}}
           ]
         },
         {
-          "says": "The chicken and vegetables were done in only 20 minutes for one reader, on convection at 400°F. They used cauliflower and 20 ounces of ready-cut butternut squash, in much smaller cubes than the recipe calls for.",
+          "says": "The chicken and vegetables were done in only 20 minutes for one reader, on convection at 400°F. They used cauliflower and 20 ounces of ready-cut butternut squash, in much smaller cubes than the recipe calls for. Everything was crowded onto one baking sheet, which let the vegetables cook while browning only on top.",
           "tried": [15]
         },
         {
@@ -251,18 +254,17 @@
           "change": [
             {"step": "glaze-vegetables", "item": "winter squash", "remove": true},
             {"step": "glaze-vegetables", "item": "turnips", "remove": true},
-            {"step": "glaze-vegetables", "add": {"item": "carrots", "note": "amount not given"}},
-            {"step": "glaze-vegetables", "add": {"item": "potatoes", "note": "amount not given"}},
-            {"step": "glaze-vegetables", "add": {"item": "sweet potatoes", "note": "amount not given"}},
+            {"step": "glaze-vegetables", "add": {"item": "carrots", "note": "cut into 2-inch pieces, amount not given"}},
+            {"step": "glaze-vegetables", "add": {"item": "potatoes", "note": "cut into 2-inch pieces, amount not given"}},
+            {"step": "glaze-vegetables", "add": {"item": "sweet potatoes", "note": "cut into 2-inch pieces, amount not given"}},
             {"step": "glaze-vegetables", "replace": ["Add the squash, turnips and scallion whites", "Add the carrots, potatoes, sweet potatoes and scallion whites"]}
           ]
         },
         {
-          "says": "One reader used purple sweet potato with the turnips, and called the dish great.",
+          "says": "One reader used purple sweet potato instead of squash, with the turnips, and called the dish great.",
           "tried": [11],
           "change": [
-            {"step": "glaze-vegetables", "item": "winter squash", "remove": true},
-            {"step": "glaze-vegetables", "add": {"item": "sweet potatoes", "note": "purple, amount not given"}},
+            {"step": "glaze-vegetables", "item": "winter squash", "set": {"item": "sweet potatoes", "also": null, "note": "purple, cut into 2-inch pieces"}},
             {"step": "glaze-vegetables", "replace": ["Add the squash, turnips", "Add the sweet potatoes, turnips"]}
           ]
         },
@@ -270,7 +272,7 @@
           "says": "One reader used parsnips instead of turnips, because they had them, and everyone ate every bit.",
           "tried": [26],
           "change": [
-            {"step": "glaze-vegetables", "item": "turnips", "set": {"item": "parsnips", "note": "cut into 2-inch pieces"}},
+            {"step": "glaze-vegetables", "item": "turnips", "set": {"item": "parsnips", "also": null, "note": "trimmed and cut into 2-inch pieces"}},
             {"step": "glaze-vegetables", "replace": ["squash, turnips and", "squash, parsnips and"]}
           ]
         },
@@ -278,7 +280,7 @@
           "says": "One reader says to use Yukon Gold potatoes in place of the turnips.",
           "said": [23],
           "change": [
-            {"step": "glaze-vegetables", "item": "turnips", "set": {"item": "Yukon Gold potatoes", "note": "cut into 2-inch pieces"}},
+            {"step": "glaze-vegetables", "item": "turnips", "set": {"item": "Yukon Gold potatoes", "also": null, "note": "cut into 2-inch pieces"}},
             {"step": "glaze-vegetables", "replace": ["squash, turnips and", "squash, potatoes and"]}
           ]
         },
@@ -312,8 +314,8 @@
           ]
         },
         {
-          "says": "For a vegetarian version, one reader suggests drying the tofu and cutting it into bite-size pieces, then roasting it at 400°F with a dash of salt, pepper, garlic and olive oil until firm, 20 to 30 minutes. Toss it with the roasted vegetables and drizzle with the glaze. Another would happily use tofu too.",
-          "said": [18, 1]
+          "says": "For a vegetarian version, one reader suggests drying the tofu and cutting it into bite-size pieces, then roasting it at 400°F with a dash of salt, pepper, garlic and olive oil until firm, 20 to 30 minutes. Toss it with the roasted vegetables and drizzle with the glaze. Another would happily use tofu in place of the chicken, and one more plans to make this with whatever meat, tofu or vegetables they have.",
+          "said": [18, 1, 9]
         },
         {
           "says": "The brand of gochujang can make a very different dish, says one reader, who recommends looking into it. They used Mother-in-Law’s with garlic, which was not overly hot and had a nice balance of sweet and savory.",
@@ -354,7 +356,7 @@
           ]
         },
         {
-          "says": "One reader stirred 1 cup of chopped parsley into the radishes and scallions to make them more zesty and herby, and thinks it is an important improvement.",
+          "says": "One reader stirred 1 cup of chopped parsley into the radishes and scallions to make them more zesty and herby, and thinks it is an important improvement. They also doubled what they call the herb sauce, which may mean this topping.",
           "tried": [2],
           "change": [
             {"step": "pickle-radishes", "add": {"qty": "1 cup", "item": "fresh parsley", "note": "chopped"}},

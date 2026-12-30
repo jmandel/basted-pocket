@@ -76,6 +76,7 @@
           "says": "One reader used a broiler pan. They cooked the chicken for about 25 minutes on one side, flipped it, and broiled it for about 5 minutes more. It was a hit.",
           "tried": [13],
           "change": [
+            {"recipe": {"equipment": [{"item": "broiler pan", "qty": "1", "grows": true}, {"item": "instant-read thermometer"}]}},
             {"step": "roast-chicken", "replace": ["in a roasting pan", "in a broiler pan"]},
             {
               "step": "roast-chicken",
@@ -91,12 +92,14 @@
           "says": "One reader used foil for easy, effortless cleanup, a tip from another reviewer. Two others also suggest lining the pan with foil, and one of those says a nonstick surface would do instead.",
           "tried": [10],
           "said": [19, 23],
-          "change": [{"step": "roast-chicken", "replace": ["in a roasting pan", "in a roasting pan lined with foil"]}]
+          "change": [{"recipe": {"equipment": [{"item": "roasting pan", "qty": "1", "grows": true}, {"item": "instant-read thermometer"}, {"item": "foil"}]}},
+            {"step": "roast-chicken", "replace": ["in a roasting pan", "in a roasting pan lined with foil"]}]
         },
         {
           "says": "One reader, whose favorite this is, says to line the pan with parchment.",
           "said": [12],
-          "change": [{"step": "roast-chicken", "replace": ["in a roasting pan", "in a roasting pan lined with parchment"]}]
+          "change": [{"recipe": {"equipment": [{"item": "roasting pan", "qty": "1", "grows": true}, {"item": "instant-read thermometer"}, {"item": "parchment paper"}]}},
+            {"step": "roast-chicken", "replace": ["in a roasting pan", "in a roasting pan lined with parchment"]}]
         },
         {
           "says": "Three readers would use less butter. One found the amount excessive and used half. Another, who has made the chicken three times, suggests trying half. The third thinks there is too much for this recipe.",

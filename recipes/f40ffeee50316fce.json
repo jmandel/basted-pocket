@@ -1,0 +1,288 @@
+{
+  "id": "f40ffeee50316fce",
+  "sourceHash": "dd6e9aa771dc",
+  "recipes": [
+    {
+      "name": "Braised White Beans and Greens With Parmesan",
+      "yield": "Serves 4",
+      "totalMinutes": 30,
+      "equipment": [{"item": "12-inch skillet or Dutch oven", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "soften-vegetables",
+          "title": "Soften the fennel and onion",
+          "instruction": "In a 12-inch skillet or Dutch oven, heat the olive oil over medium heat. Add the fennel, the onion and the rosemary or thyme. Cook, stirring occasionally, until tender, 4 to 6 minutes. Add the garlic and chile flakes and cook until fragrant, about 1 minute.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "olive oil"},
+            {"qty": "1 small", "item": "fennel bulb", "note": "trimmed, cored and diced small"},
+            {"qty": "1 small", "item": "yellow onion", "note": "diced small"},
+            {"or": [
+              {"qty": "2 teaspoons", "item": "fresh rosemary", "note": "minced"},
+              {"qty": "2 teaspoons", "item": "fresh thyme", "note": "minced"}
+            ]},
+            {"qty": "5 cloves", "item": "garlic", "note": "minced"},
+            {"qty": "1/4 teaspoon", "item": "chile flakes"}
+          ],
+          "makes": "softened vegetables",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "wilt-greens",
+          "title": "Wilt the greens",
+          "instruction": "Begin adding the greens a handful at a time, cooking and stirring until the leaves wilt.",
+          "ingredients": [
+            {"from": "softened vegetables"},
+            {"or": [
+              {"qty": "1 large bunch", "also": ["2 small bunches", "10 to 12 ounces"], "item": "escarole", "note": "stems removed"},
+              {"qty": "1 large bunch", "also": ["2 small bunches", "10 to 12 ounces"], "item": "kale", "note": "stems removed"},
+              {"qty": "1 large bunch", "also": ["2 small bunches", "10 to 12 ounces"], "item": "Swiss chard", "note": "stems removed"}
+            ]}
+          ],
+          "makes": "wilted greens",
+          "source": ["2.1"]
+        },
+        {
+          "id": "simmer-beans",
+          "title": "Simmer the beans in the broth",
+          "instruction": "Add the beans, broth and black pepper, and stir to combine. Bring to a boil, then turn the heat to low. Simmer, mashing some of the beans with a wooden spoon, until the liquid has reduced and thickened, 6 to 8 minutes.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"from": "wilted greens"},
+            {"qty": "2 (15-ounce) cans", "item": "canned cannellini beans", "note": "rinsed"},
+            {"or": [
+              {"qty": "2 cups", "item": "vegetable broth", "note": "low-sodium"},
+              {"qty": "2 cups", "item": "chicken broth", "note": "low-sodium"}
+            ]},
+            {"qty": "1/4 teaspoon", "item": "black pepper"}
+          ],
+          "makes": "braised beans and greens",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "finish",
+          "title": "Stir in the lemon and cheese, and serve",
+          "instruction": "Take the pan off the heat. Stir in the lemon juice, then the mozzarella, if you are using it, and the Parmesan or Pecorino Romano. Taste, and season with salt and pepper. Divide among shallow bowls and top with more Parmesan or Pecorino Romano. Serve with the toasted bread, to mop up the garlicky broth, and a dish of chile flakes on the side.",
+          "ingredients": [
+            {"from": "braised beans and greens"},
+            {"qty": "1 tablespoon", "item": "lemon juice"},
+            {"qty": "1/2 cup", "item": "mozzarella", "note": "shredded", "optional": true},
+            {"or": [
+              {"qty": "3 tablespoons", "item": "Parmesan", "note": "grated"},
+              {"qty": "3 tablespoons", "item": "pecorino Romano", "note": "grated"}
+            ]},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"},
+            {"or": [{"item": "Parmesan", "note": "more, grated"}, {"item": "pecorino Romano", "note": "more, grated"}], "note": "for serving"},
+            {"item": "country bread", "note": "toasted, for serving"},
+            {"item": "chile flakes", "note": "more, to taste, for serving"}
+          ],
+          "source": ["4.1", "4.2", "4.3", "4.4", "intro.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Main or side",
+          "text": "This makes a satisfying vegetarian main course, or a hearty side dish for roast chicken or sausages.",
+          "source": ["intro.1"]
+        },
+        {
+          "title": "Which greens",
+          "text": "The recipe is inspired by an Italian dish of white beans and sautéed puntarelle, a kind of chicory. Swiss chard is much milder than puntarelle, and easier to find in the U.S. Kale or escarole also works well, if that is what you have.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        },
+        {"title": "Which cheese", "text": "Pecorino Romano gives the broth a more pungent flavor, but Parmesan works in its place.", "source": ["intro.4"]}
+      ],
+      "readers": [
+        {
+          "says": "One reader found the dish bland and one-dimensional. Another, who did not change a thing, found it full of flavor.",
+          "tried": [8, 27]
+        },
+        {
+          "says": "It does not make 4 servings, says one reader, whose household got two generous adult servings. They will double it next time, and so will another reader.",
+          "tried": [22],
+          "said": [30],
+          "change": [{"recipe": {"yield": "Serves 2"}}]
+        },
+        {"says": "One reader says that half of the recipe served 5, with a baguette and a leaf salad.", "tried": [9]},
+        {
+          "says": "Do not throw away the chard stems, several readers say. Trim and dice or chop them, and cook them with the fennel and onion. One says to fold each leaf in half lengthwise and cut along the stalk to free it.",
+          "said": [13, 16, 28],
+          "change": [
+            {"step": "soften-vegetables", "add": {"item": "Swiss chard stems", "note": "from the greens, trimmed and diced"}},
+            {"step": "soften-vegetables", "replace": ["Add the fennel, the onion and the rosemary or thyme.", "Add the chard stems, the fennel, the onion and the rosemary or thyme."]}
+          ]
+        },
+        {"says": "If you have no use for the stems right away, one reader says, keep them upright in the fridge in a jar of clean water, loosely covered with a plastic bag.", "said": [13]},
+        {"says": "One reader put the chard stalks and fennel fronds in the pot when making vegetable broth, along with a Parmesan rind and some dried mushrooms.", "tried": [11]},
+        {
+          "says": "Readers have made this with many other greens: collard greens, beet greens, cabbage, which one called super yummy, canned callaloo, and a bought mix of spinach, kale and chard.",
+          "tried": [1, 3, 9, 14]
+        },
+        {"says": "Dandelion greens work, one reader says, because the cooking and the lemon tame the bitterness.", "tried": [15]},
+        {
+          "says": "One reader says not to be afraid of other greens, such as dandelion, turnip, beet and collard greens, arugula, and in spring foraged ones such as lamb’s quarters, purslane, sorrel and chickweed. The dish descends from la cucina povera, they explain, the “poor cooking” that wastes nothing and makes use of what you have.",
+          "said": [20]
+        },
+        {
+          "says": "One reader used both kale and spinach, and their husband loved the contrast between the substantial green and the tender one.",
+          "tried": [26],
+          "change": [
+            {"step": "wilt-greens", "item": "kale", "remove": true},
+            {"step": "wilt-greens", "add": {"item": "kale", "note": "stems removed; amount not given"}},
+            {"step": "wilt-greens", "add": {"item": "fresh spinach", "note": "amount not given"}}
+          ]
+        },
+        {
+          "says": "One reader, who has been making this dish for 30 years, likes to add a little arugula for flavor.",
+          "tried": [21],
+          "change": [{"step": "wilt-greens", "add": {"item": "arugula", "note": "a little"}}]
+        },
+        {"says": "For crisper greens, cut their cooking time, one reader says.", "said": [13]},
+        {
+          "says": "One reader used a leek in place of the fennel, and it turned out great. Another suggests either leeks or celery, but would go with leeks here for a milder flavor. They think celery is a better substitute for raw fennel.",
+          "tried": [3],
+          "said": [18],
+          "change": [
+            {"step": "soften-vegetables", "item": "fennel bulb", "set": {"item": "leek", "qty": "1", "note": null}},
+            {"step": "soften-vegetables", "replace": ["Add the fennel, the onion", "Add the leek, the onion"]},
+            {"step": "soften-vegetables", "replace": ["Soften the fennel and onion", "Soften the leek and onion"]}
+          ]
+        },
+        {
+          "says": "One reader used the celery in their fridge in place of the fennel, and calls it a great substitute.",
+          "tried": [15],
+          "change": [
+            {"step": "soften-vegetables", "item": "fennel bulb", "set": {"item": "celery", "qty": null, "note": "diced small; amount not given"}},
+            {"step": "soften-vegetables", "replace": ["Add the fennel, the onion", "Add the celery, the onion"]},
+            {"step": "soften-vegetables", "replace": ["Soften the fennel and onion", "Soften the celery and onion"]}
+          ]
+        },
+        {
+          "says": "One reader had no fennel, so grated in a large carrot and sprinkled in some fennel seeds. They thought it was amazing.",
+          "tried": [5],
+          "change": [
+            {"step": "soften-vegetables", "item": "fennel bulb", "set": {"item": "carrot", "qty": "1 large", "note": "grated"}},
+            {"step": "soften-vegetables", "add": {"item": "fennel seeds", "note": "a sprinkle"}},
+            {"step": "soften-vegetables", "replace": ["Add the fennel, the onion", "Add the carrot, the fennel seeds, the onion"]},
+            {"step": "soften-vegetables", "replace": ["Soften the fennel and onion", "Soften the carrot and onion"]}
+          ]
+        },
+        {"says": "One reader used bok choy rather than fennel, with collard greens, and added corn. They conclude that you can do a lot of substitutions with this recipe.", "tried": [1]},
+        {"says": "You could replace the fennel altogether with the chard stems, one reader suggests.", "said": [28]},
+        {"says": "The fennel was a real flavor enhancer for one reader, who points out that cooking changes its flavor from when it is raw.", "tried": [26]},
+        {
+          "says": "Add lemon zest as well as the juice, for extra flavor, one reader says.",
+          "said": [24],
+          "change": [
+            {"step": "finish", "add": {"item": "lemon zest", "note": "amount not given"}},
+            {"step": "finish", "replace": ["Stir in the lemon juice, then", "Stir in the lemon juice and zest, then"]}
+          ]
+        },
+        {
+          "says": "Readers who had no lemons still liked the dish. One left out the juice, one added some preserved lemon, which gave it great flavor, and one finished it with white balsamic vinegar.",
+          "tried": [12, 26, 29]
+        },
+        {"says": "The lemon juice tied it all together, one reader found. Another says to add more lemon, and lots of it.", "tried": [19], "said": [2]},
+        {
+          "says": "If possible, use pecorino rather than Parmesan, one reader says. This is the type of dish where you want it.",
+          "tried": [6],
+          "change": [
+            {"step": "finish", "item": "Parmesan", "remove": true},
+            {"step": "finish", "item": "Parmesan", "remove": true},
+            {"step": "finish", "add": {"qty": "3 tablespoons", "item": "pecorino Romano", "note": "grated"}},
+            {"step": "finish", "add": {"item": "pecorino Romano", "note": "more, grated, for serving"}},
+            {"step": "finish", "replace": ["and the Parmesan or Pecorino Romano.", "and the Pecorino Romano."]},
+            {"step": "finish", "replace": ["top with more Parmesan or Pecorino Romano.", "top with more Pecorino Romano."]}
+          ]
+        },
+        {
+          "says": "One reader made it without any cheese, and it was still plenty substantial and salty.",
+          "tried": [4],
+          "change": [
+            {"step": "finish", "item": "mozzarella", "remove": true},
+            {"step": "finish", "item": "Parmesan", "remove": true},
+            {"step": "finish", "item": "Parmesan", "remove": true},
+            {"step": "finish", "replace": ["Stir in the lemon and cheese, and serve", "Stir in the lemon and serve"]},
+            {"step": "finish", "replace": ["Stir in the lemon juice, then the mozzarella, if you are using it, and the Parmesan or Pecorino Romano.", "Stir in the lemon juice."]},
+            {"step": "finish", "replace": ["Divide among shallow bowls and top with more Parmesan or Pecorino Romano.", "Divide among shallow bowls."]}
+          ]
+        },
+        {
+          "says": "Several readers left out the mozzarella, and liked the dish.",
+          "tried": [7, 22, 30],
+          "change": [
+            {"step": "finish", "item": "mozzarella", "remove": true},
+            {"step": "finish", "replace": ["then the mozzarella, if you are using it, and the Parmesan", "then the Parmesan"]}
+          ]
+        },
+        {
+          "says": "One reader has added a Parmesan rind. Another says to put a cheese rind in the pot, if you have one, once everything is at a simmer.",
+          "tried": [12],
+          "said": [13],
+          "change": [
+            {"step": "simmer-beans", "add": {"qty": "1", "item": "Parmesan rind"}},
+            {"step": "simmer-beans", "replace": ["then turn the heat to low.", "then turn the heat to low. Once everything is at a simmer, add the Parmesan rind."]}
+          ]
+        },
+        {"says": "Gruyère is good grated on top, says one reader who has made this many times.", "tried": [14]},
+        {
+          "says": "One reader uses two or three times the chile flakes, the Korean kind, and adds fennel seeds.",
+          "tried": [14],
+          "change": [
+            {"step": "soften-vegetables", "item": "chile flakes", "set": {"item": "Korean chile flakes", "qty": "1/2 to 3/4 teaspoon"}},
+            {"step": "soften-vegetables", "add": {"item": "fennel seeds", "note": "amount not given"}},
+            {"step": "soften-vegetables", "replace": ["Add the garlic and chile flakes", "Add the garlic, chile flakes and fennel seeds"]}
+          ]
+        },
+        {"says": "Homemade chicken stock was a bonus, one reader says.", "tried": [15]},
+        {"says": "One reader added a bit of smoked salt toward the end, which balanced things nicely.", "tried": [11]},
+        {
+          "says": "Dried herbs worked for two readers. One found dried thyme excellent, and the other used dried rosemary.",
+          "tried": [15, 29]
+        },
+        {
+          "says": "One reader made it vegan, and their girlfriend put it in the top 5 things they have ever made for her. They used red onion, dried rosemary and great northern beans, and white balsamic vinegar in place of the lemon juice.",
+          "tried": [29]
+        },
+        {
+          "says": "Mash about half a can of the rinsed beans before you add them, one reader says. It is easier that way, though it dirties another dish.",
+          "said": [13],
+          "change": [
+            {"step": "simmer-beans", "replace": ["Add the beans, broth and black pepper, and stir to combine.", "In a separate dish, mash about half a can of the beans. Add the mashed beans, the rest of the beans, the broth and the black pepper, and stir to combine."]},
+            {"step": "simmer-beans", "replace": ["Simmer, mashing some of the beans with a wooden spoon, until", "Simmer until"]}
+          ]
+        },
+        {"says": "One reader cooked their own cannellini beans, rather than using canned, and they kept their shape well.", "tried": [26]},
+        {
+          "says": "One reader made half of the recipe with slightly overcooked Black Calypso beans and about 8 ounces of chopped curly kale, stem bits included. It was not as pretty, but very tasty. When they next use beans that are not white, they may try chopped Fresno chiles in place of the chile flakes, for looks.",
+          "tried": [7]
+        },
+        {
+          "says": "One reader added some bacon, and went easy on the seasoning and cheese. Another sautéed a little pancetta and sprinkled it on top. A third thinks the dish is screaming out for pancetta, bacon or sausage.",
+          "tried": [19, 30],
+          "said": [28]
+        },
+        {"says": "One reader served it in a low bowl with roasted salmon on top and crusty rolls. It was delicious.", "tried": [11]},
+        {"says": "One reader also added some chopped fennel fronds, a shallot and some green onions.", "tried": [30]},
+        {
+          "says": "One reader has an idea for the bread. Rub it with olive oil and garlic, toast it, top it with cheese and put it under the broiler, then float the cheesy toast in the bowl.",
+          "said": [30]
+        },
+        {
+          "says": "One reader’s grandparents made a very similar dish when they wanted “Italian” beans. When they wanted “Spanish” beans, they added tomato, bay leaf and cumin. They give the name of the dish as alubias con acelgas.",
+          "said": [3]
+        },
+        {
+          "says": "One reader purees any leftovers, which makes a great dip.",
+          "tried": [21]
+        },
+        {
+          "says": "One reader, who lives alone, has plans for the leftovers: add more broth and turn them into soup, drain some in a sieve overnight in the fridge and smash them into a ciabatta bun, or reheat them and serve with a poached egg and baguette toast.",
+          "said": [17]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [10, 23, 25]
+}

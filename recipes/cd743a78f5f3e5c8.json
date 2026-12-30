@@ -112,8 +112,8 @@
           ]
         },
         {
-          "says": "One reader used the zest of 2 lemons in place of the orange zest, and sprinkled some lemon zest on the blueberries too. They call it insanely delicious.",
-          "tried": [22],
+          "says": "One reader used the zest of 2 lemons in place of the orange zest, and sprinkled some lemon zest on the blueberries too. They call it insanely delicious. Another also used lemon zest in place of orange, and their guests loved the cake.",
+          "tried": [22, 33],
           "change": [
             {"step": "whisk-eggs", "item": "orange zest", "set": {"item": "lemon zest", "note": "from {2} lemons, finely grated"}},
             {"step": "whisk-eggs", "replace": ["sugar and orange zest", "sugar and lemon zest"]},
@@ -125,6 +125,7 @@
           "says": "One reader put a layer of white peaches under the blueberries, in an 8-inch springform pan. They used Meyer lemon zest instead of orange, a mix of lemon and orange juice, and 1/4 teaspoon of fiori di Sicilia, and found it delicious.",
           "tried": [8],
           "change": [
+            {"recipe": {"equipment": [{"item": "8-inch springform pan", "qty": "1", "grows": true}, {"item": "parchment paper"}, {"item": "cooling rack"}]}},
             {"step": "prepare-pan", "add": {"item": "white peaches", "note": "amount not given"}},
             {"step": "prepare-pan", "replace": ["a 9-inch square cake pan", "an 8-inch springform pan"]},
             {"step": "prepare-pan", "replace": ["cover it evenly with the blueberries", "cover it with a layer of peaches, then evenly with the blueberries"]},
@@ -207,9 +208,10 @@
           "tried": [4, 33]
         },
         {
-          "says": "Two readers baked the cake in a cast-iron skillet. One used no parchment, and it came out perfect. The other used a large one, which let the blueberries spread out very evenly, and says it presents well. That cake was a gluten-free, vegan version.",
+          "says": "Two readers baked the cake in a cast-iron skillet. One used no parchment, and it came out perfect. Their glass pan was too small, and they did not want the fruit to be runny. The other used a large one, which let the blueberries spread out very evenly, and says it presents well. That cake was a gluten-free, vegan version.",
           "tried": [33, 31],
           "change": [
+            {"recipe": {"equipment": [{"item": "cast-iron skillet", "qty": "1", "grows": true}, {"item": "cooling rack"}]}},
             {"step": "prepare-pan", "replace": ["Grease a 9-inch square cake pan, line the base and sides with parchment paper, and grease the parchment.", "Grease a cast-iron skillet."]},
             {"step": "prepare-pan", "item": "vegetable oil", "set": {"note": "for greasing the skillet"}},
             {"step": "turn-out-cake", "replace": ["Carefully invert it onto a serving plate, and slowly peel off the parchment paper.", "Carefully invert it onto a serving plate."]}
@@ -218,7 +220,8 @@
         {
           "says": "One reader could not find their 9-inch pan. They used an 8-inch square one, 2 inches deep, and it was perfect.",
           "tried": [30],
-          "change": [{"step": "prepare-pan", "replace": ["a 9-inch square cake pan", "an 8-inch square cake pan, 2 inches deep"]}]
+          "change": [{"recipe": {"equipment": [{"item": "8-inch square cake pan, 2 inches deep", "qty": "1", "grows": true}, {"item": "parchment paper"}, {"item": "cooling rack"}]}},
+            {"step": "prepare-pan", "replace": ["a 9-inch square cake pan", "an 8-inch square cake pan, 2 inches deep"]}]
         },
         {
           "says": "One reader made a gluten-free, vegan version with Cup4Cup gluten-free flour, and extra oil in place of the eggs, though they think the extra oil may not be necessary. It turned out perfectly.",

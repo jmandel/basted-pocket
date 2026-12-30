@@ -25,7 +25,7 @@ You did not write these. Trust nothing.
 
 1. Read the source as the writer did, then our version as a cook would.
 2. Compare every step with the sentences it cites, every amount with its line, and every finding with the comments it cites, by name.
-3. Look for what `check` cannot see: a lost cue, reason or warning; a changed meaning; an added claim; an amount or food in the wrong step or form; a step that cannot be followed alone; an option of a choice left out; advice around the recipe that nobody used; a comment wrongly skipped, miscounted or overstated; a change that does less or more than its finding says.
+3. Look for what `check` cannot see: a lost cue, reason or warning; a changed meaning; an added claim; an amount or food in the wrong step or form; a step that cannot be followed alone; an option of a choice left out; advice around the recipe that nobody used; a taste, smell, texture or comparison left out; a summary in `before` or `notes` that does not agree with the steps; a comment wrongly skipped, miscounted or overstated; a change that does less or more than its finding says.
 4. Run `bun scripts/recipes.ts findings <id>`, which prints each reader finding above the full comments it cites. For each one ask: does every person cited say this, as strongly as this? Did they change anything else that could explain it? Is it one person's result told as a fact? Does the change do exactly this, in every step it touches? Then look through the skipped comments.
 5. Fix it in the file. Run `check <id>` and answer its questions.
 

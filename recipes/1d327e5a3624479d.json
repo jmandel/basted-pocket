@@ -174,7 +174,12 @@
             {"step": "dress-tomatoes", "replace": ["spread the tomatoes in an even layer.", "spread the tomatoes in an even layer on their side."]},
             {"step": "season-beans", "replace": ["Put the beans on a second baking sheet", "Put the beans on the other side of the same baking sheet"]},
             {"step": "roast", "replace": ["Put both baking sheets in the oven", "Put the baking sheet in the oven"]},
-            {"step": "scrape-pan", "replace": ["onto the baking sheet that held the tomatoes", "onto the baking sheet"]}
+            {"step": "scrape-pan", "replace": ["onto the baking sheet that held the tomatoes", "onto the baking sheet"]},
+            {"recipe": {"equipment": [
+              {"item": "large pot", "qty": "1"},
+              {"item": "large baking sheet", "qty": "1", "grows": true},
+              {"item": "flexible spatula"}
+            ]}}
           ]
         },
         {
@@ -194,7 +199,12 @@
             {"step": "scrape-pan", "replace": ["Scrape the browned bits into the pot", "Add the beans to the skillet"]},
             {"step": "scrape-pan", "replace": ["Transfer the beans and tomatoes to the pot. Pour {1/4 cup} of the pasta water onto the baking sheet that held the tomatoes, scrape the browned bits from the bottom with a flexible spatula, and transfer it all to the pot. Repeat with another {1/4 cup} of the pasta water.", "Transfer the skillet of tomatoes to the stovetop and add the beans."]},
             {"step": "scrape-pan", "item": "pasta water", "remove": true},
-            {"step": "toss", "replace": ["Add the pasta and the olive oil to the pot and stir", "Scoop the pasta directly into the skillet, with the water still clinging to it. Add the olive oil and stir"]}
+            {"step": "toss", "replace": ["Add the pasta and the olive oil to the pot and stir", "Scoop the pasta directly into the skillet, with the water still clinging to it. Add the olive oil and stir"]},
+            {"recipe": {"equipment": [
+              {"item": "large pot", "qty": "1"},
+              {"item": "large ovenproof skillet", "qty": "1", "grows": true},
+              {"item": "baking sheet", "qty": "1", "grows": true, "note": "a quarter sheet is perfect"}
+            ]}}
           ]
         },
         {"says": "One reader who cooked it as written thought it was delicious, but it reached the table lukewarm and left a kitchen full of dirty dishes.", "tried": [18]},
@@ -211,7 +221,7 @@
         },
         {"says": "One reader cooks the pasta in a stainless steel steamer set inside a Dutch oven. It helps with the straining and leaves plenty of pasta water.", "tried": [26]},
         {
-          "says": "Two readers left out the last addition of olive oil, one of them by accident. That one didn’t miss it, and the other found the dish delicious.",
+          "says": "One reader forgot the last addition of olive oil and didn’t miss it. Another used only the first portion of oil, with some extra garlic and no sugar, and found the dish delicious.",
           "tried": [8, 9],
           "change": [
             {"step": "toss", "item": "extra-virgin olive oil", "remove": true},
@@ -265,7 +275,11 @@
         },
         {
           "says": "One reader used Kashmiri chile in place of the red pepper flakes, and liked the added layer of red pepper flavor, with some heat.",
-          "tried": [4]
+          "tried": [4],
+          "change": [
+            {"step": "dress-tomatoes", "item": "red pepper flakes", "set": {"item": "Kashmiri chile"}},
+            {"step": "dress-tomatoes", "replace": ["red pepper flakes", "Kashmiri chile"]}
+          ]
         },
         {"says": "Two readers used onion because they had no shallot, or in place of it. One used a little red onion.", "tried": [7, 10]},
         {"says": "One reader used a small shallot and some extra garlic.", "tried": [8]},
@@ -281,7 +295,17 @@
             {"step": "dress-tomatoes", "replace": ["garlic, rosemary, red pepper flakes", "garlic, red pepper flakes"]}
           ]
         },
-        {"says": "One reader used chickpeas instead of cannellini beans, and it turned out wonderful.", "tried": [10]},
+        {
+          "says": "One reader used chickpeas instead of cannellini beans, and it turned out wonderful.",
+          "tried": [10],
+          "change": [
+            {"step": "season-beans", "item": "canned white beans", "remove": true},
+            {"step": "season-beans", "add": {"or": [
+              {"qty": "1 (15-ounce) can", "item": "canned chickpeas", "note": "rinsed"},
+              {"qty": "1 1/3 cups", "item": "chickpeas", "note": "cooked", "unclear": true}
+            ]}}
+          ]
+        },
         {"says": "One reader tossed the tomatoes and beans with farro instead of pasta, and topped it with plenty of shaved Parmesan. It was delicious.", "tried": [2]},
         {"says": "Asked whether good canned tomatoes would work if well drained, one reader says of course, or even undrained, because there is a lot of pasta to soak up the liquid.", "said": [11]},
         {"says": "One reader might add pancetta next time, and thinks they would roast it with the beans.", "said": [7]}

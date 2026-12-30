@@ -180,11 +180,17 @@
       "readers": [
         {
           "says": "Expect it to take longer than 50 minutes, several readers say. One took a full 2 hours, another says to set aside about 2 hours, one doesn’t see how it could be done in 50 minutes even by an organized cook, and one always finds this author’s recipes take more time than expected. One did manage it alone in more or less the time given, but was working nonstop.",
-          "tried": [5, 6, 7, 14, 15]
+          "tried": [5, 6, 7, 15],
+          "against": [14]
         },
         {
-          "says": "It is a recipe for a day when you have time, such as a winter weekend or a holiday, several readers say, and most of them think it is worth the effort. One suggests two people, with one on dumplings and one on meatballs, and another also finds a second pair of hands a help.",
-          "tried": [8, 11, 13, 14, 15, 22]
+          "says": "Several readers say to make this when you have time to spend on it. One suggests a winter weekend or a holiday when you are not rushed, another a night with about 2 hours to give it, and a third calls it perhaps a bit laborious for a busy weeknight.",
+          "tried": [8, 15, 22]
+        },
+        {"says": "Several readers found the soup worth the extra time and effort, one of them after a full 2 hours.", "tried": [7, 8, 11, 25]},
+        {
+          "says": "Two readers say a second person helps. One of them, who cooked alone, thinks it would be fun with two, with one on dumplings and one on meatballs.",
+          "tried": [13, 14]
         },
         {
           "says": "Several readers mention how many pots and dishes this dirties. For one, who found the soup only so-so, it was not worth the trouble.",
@@ -196,7 +202,7 @@
         },
         {
           "says": "Spend a little time up front measuring the spices and slicing the greens, one reader says, so that you aren’t frantically consulting the recipe.",
-          "tried": [28]
+          "said": [28]
         },
         {
           "says": "One reader browns the meatballs in the soup pot, then lets the soup base deglaze it.",
@@ -204,7 +210,11 @@
           "change": [
             {"step": "brown-meatballs", "replace": ["Heat the oil in a large nonstick pan over medium-high heat.", "Heat the oil in a deep, medium saucepan that has a lid, over medium-high heat."]},
             {"step": "brown-paste", "replace": ["Put the oil in a deep, medium saucepan that has a lid, and place it over medium-high heat.", "Put the oil in the saucepan you browned the meatballs in, and place it over medium-high heat."]},
-            {"step": "brown-paste", "replace": ["until softened and browned.", "until softened and browned, letting it deglaze the pan."]}
+            {"step": "brown-paste", "replace": ["until softened and browned.", "until softened and browned, letting it deglaze the pan."]},
+            {"recipe": {"equipment": [
+              {"item": "food processor"},
+              {"item": "deep, medium saucepan with a lid", "qty": "1"}
+            ]}}
           ]
         },
         {
@@ -218,7 +228,7 @@
           "said": [20]
         },
         {
-          "says": "Two readers’ dumplings fell apart. One had used a cookie scoop, which made only about 9, and multigrain bread. They don’t know if the dumplings were too big, not compact enough, or if it was the bread. The soup was still incredibly delicious.",
+          "says": "Two readers’ dumplings fell apart. One, whose dumplings mostly fell apart even with extra simmering, had used a cookie scoop, which made only about 9, and multigrain bread. They don’t know if the dumplings were too big, not compact enough, or if it was the bread. The soup was still incredibly delicious.",
           "tried": [23, 24]
         },
         {"says": "One reader’s dumplings turned out really dense and did not grow at all. They had used panko, and otherwise followed the recipe exactly.", "tried": [4]},
@@ -255,12 +265,17 @@
           ]
         },
         {
-          "says": "One reader cooked the meatballs in an air fryer until browned.",
+          "says": "One reader cooked the meatballs in an air fryer until toasted and browned.",
           "tried": [3],
           "change": [
-            {"step": "brown-meatballs", "replace": ["Heat the oil in a large nonstick pan over medium-high heat. Once it is very hot, add the meatballs and cook, turning them as necessary, for 3 to 4 minutes, until nicely browned but not cooked through.", "Cook the meatballs in an air fryer until browned."]},
+            {"step": "brown-meatballs", "replace": ["Heat the oil in a large nonstick pan over medium-high heat. Once it is very hot, add the meatballs and cook, turning them as necessary, for 3 to 4 minutes, until nicely browned but not cooked through.", "Cook the meatballs in an air fryer until toasted and browned but not cooked through."]},
             {"step": "brown-meatballs", "item": "olive oil", "remove": true},
-            {"step": "brown-meatballs", "minutes": {"wait": "until ready"}}
+            {"step": "brown-meatballs", "minutes": {"wait": "until ready"}},
+            {"recipe": {"equipment": [
+              {"item": "air fryer"},
+              {"item": "food processor"},
+              {"item": "deep, medium saucepan with a lid", "qty": "1"}
+            ]}}
           ]
         },
         {
@@ -285,8 +300,8 @@
         },
         {"says": "One reader didn’t weigh the collards and used a whole bunch, and says extra greens never hurt.", "tried": [10]},
         {
-          "says": "Jalapeños vary greatly in heat, one reader says, so taste a bit of the pepper and its seeds before deciding how to use it.",
-          "said": [9]
+          "says": "Jalapeños vary greatly in heat, so one reader always follows Jacques Pépin’s advice and tastes the pepper before deciding how to use it. He cuts it open and touches a piece with seeds to the tip of his tongue.",
+          "tried": [9]
         },
         {
           "says": "One reader suggests leaving the seeds in the jalapeños, because the heat goes well with all the lemon at the end.",

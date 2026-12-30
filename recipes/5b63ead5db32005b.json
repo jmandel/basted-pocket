@@ -92,7 +92,7 @@
       "notes": [
         {
           "title": "White miso",
-          "text": "Shiro miso, or white miso, is a fermented mash of soybeans and rice with an incredibly rich, sweet flavor that packs a punch. It goes particularly well with ginger and garlic. As it bakes, the miso crust caramelizes and gives the mild cod an addictive flavor.",
+          "text": "Shiro miso, or white miso, is a fermented mash of soybeans and rice with an incredibly rich, sweet flavor that packs a punch. It goes particularly well with ginger and garlic, and here those three are combined with butter and panko for a crisp coating. As it bakes, the miso crust caramelizes and gives the mild cod an addictive flavor.",
           "source": ["intro.1", "intro.2", "intro.3"]
         }
       ],
@@ -142,7 +142,7 @@
           "says": "How salty white miso is depends on the maker, one reader says, so check labels for a low-sodium one, or use less. Another says that shiro miso is less salty and sweeter than red or barley miso, though not everything labeled “white miso” in the US is shiro.",
           "said": [22, 24]
         },
-        {"says": "Two readers used more ginger and garlic. One, who recommends it, felt the dish needed a little more oomph, and the other thought it brought some additional flavor.", "tried": [3, 4]},
+        {"says": "One reader probably added a bit more ginger and garlic than the recipe says, and thought it brought some additional flavor. Another recommends more of both, because the dish needed a little more oomph.", "tried": [4], "said": [3]},
         {"says": "One reader found the dish bland, even with more garlic and ginger and the full amount of miso. They also used salted coconut rice in place of the plain rice, and added some of the miso crumbs to the broccoli.", "tried": [6]},
         {
           "says": "One reader baked the cod at 400°F for about 10 minutes, and called the dish excellent, with a very crunchy topping.",
@@ -180,14 +180,15 @@
           "change": [{"step": "roast-cod", "replace": ["about 12 to 14 minutes.", "about 12 to 14 minutes. Then broil the top for about 60 seconds."]}]
         },
         {
-          "says": "One reader mixed all of the miso with the garlic, ginger, butter and a few chile flakes, and coated the fish with oil, salt, pepper and that mixture. They then coated the fillets in the panko just before baking. The fish was very flavorful and the crust crispy.",
+          "says": "One reader mixed all of the miso with the garlic, ginger, butter and a few chile flakes, and coated the fish with oil, salt, pepper and that mixture. Before baking, they coated the fillets in the panko. The fish was very flavorful and the crust crispy.",
           "tried": [18],
           "change": [
             {"step": "make-topping", "item": "white miso", "set": {"qty": "7 teaspoons"}},
             {"step": "make-topping", "add": {"item": "chile flakes", "note": "a few"}},
             {"step": "make-topping", "item": "panko", "remove": true},
             {"step": "make-topping", "replace": ["Mix the miso-butter bread crumbs", "Mix the miso butter"]},
-            {"step": "make-topping", "replace": ["garlic, miso and oil. Mix well, then fold in the panko.", "garlic, miso, chile flakes and oil. Mix well."]},
+            {"step": "make-topping", "replace": ["garlic, miso and oil. Mix well, then fold in the panko.", "garlic, miso and chile flakes. Mix well."]},
+            {"step": "make-topping", "item": "canola oil", "remove": true},
             {"step": "make-topping", "makes": "miso butter"},
             {"step": "top-cod", "item": "white miso", "remove": true},
             {"step": "top-cod", "item": "miso-butter bread crumbs", "remove": true},
@@ -198,13 +199,13 @@
               "step": "top-cod",
               "replace": [
                 "Using the back of a spoon or a butter knife, spread {=1 teaspoon} of miso over each fillet. Divide the miso-butter bread crumbs equally among the fillets, sprinkling them in an even layer on top. Press gently, but do not pack them down.",
-                "Coat the fillets with the miso butter. Just before baking, coat them in the panko."
+                "Coat the fillets with the miso butter. Before baking, coat them in the panko."
               ]
             }
           ]
         },
         {
-          "says": "One reader thinks the fish is just as good or better without the bread crumbs. They spread a paste of the miso, butter, ginger and garlic on top, marinate it for an hour or so if there is time, bake it uncovered at 350°F, then blast it under the broiler to crunch up the paste. Another agrees that skipping the crumbs would be good, but says you would need to marinate the fish to really flavor it.",
+          "says": "One reader says the fish is just as good without the bread crumbs, and better in their opinion. They spread a paste of the miso, butter, ginger and garlic on top, marinate it for an hour or so if there is time, bake it uncovered at 350°F, then blast it under the broiler to crunch up the paste. Another agrees that skipping the crumbs would be good, but says you would need to marinate the fish to really flavor it.",
           "tried": [20],
           "said": [4],
           "change": [
@@ -212,7 +213,8 @@
             {"step": "make-topping", "item": "white miso", "set": {"qty": "7 teaspoons"}},
             {"step": "make-topping", "item": "panko", "remove": true},
             {"step": "make-topping", "replace": ["Mix the miso-butter bread crumbs", "Mix the miso paste"]},
-            {"step": "make-topping", "replace": ["Mix well, then fold in the panko.", "Mix well into a paste."]},
+            {"step": "make-topping", "item": "canola oil", "remove": true},
+            {"step": "make-topping", "replace": ["garlic, miso and oil. Mix well, then fold in the panko.", "garlic and miso. Mix well into a paste."]},
             {"step": "make-topping", "makes": "miso-butter paste"},
             {"step": "top-cod", "item": "white miso", "remove": true},
             {"step": "top-cod", "item": "miso-butter bread crumbs", "remove": true},

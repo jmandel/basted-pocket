@@ -1,0 +1,217 @@
+{
+  "id": "760d275229f20f8e",
+  "sourceHash": "fa811527f106",
+  "recipes": [
+    {
+      "name": "Roasted Vegetables With Creamy Coconut Dressing",
+      "yield": "Serves 4",
+      "totalMinutes": 65,
+      "buy": [
+        {"qty": "1 pound", "item": "fennel", "note": "bulbs with their fronds, tops trimmed and fronds saved", "gives": ["fennel", "fennel fronds"]},
+        {"qty": "1", "item": "lime", "note": "zested, then juiced", "gives": ["lime zest", "lime juice"]}
+      ],
+      "equipment": [{"item": "half-sheet pan", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "roast-vegetables",
+          "title": "Roast the vegetables for 40 minutes",
+          "instruction": "Heat the oven to 400°F. Make sure the cut pieces of carrot, beet and fennel are dry. On a half-sheet pan, drizzle them with the oil and toss to coat evenly. Season lightly with salt and pepper, and spread the pieces out evenly on the pan. Keeping them dry and spread out is what gives them a nice golden brown caramelization. Roast until the vegetables are tender and golden brown, about 40 minutes.",
+          "minutes": {"wait": 40},
+          "ingredients": [
+            {"qty": "1 1/2 pounds", "item": "carrots", "note": "trimmed, scrubbed and cut into 3-inch pieces, halved lengthwise if thick"},
+            {"qty": "1 pound", "item": "yellow beets", "note": "trimmed, scrubbed and quartered, or cut into eighths if large"},
+            {"qty": "1 pound", "item": "fennel", "note": "bulbs, tops and fronds trimmed and fronds saved, cut into eighths"},
+            {"qty": "1/4 cup", "item": "neutral oil", "note": "such as grapeseed"},
+            {"item": "salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"}
+          ],
+          "makes": "roasted vegetables",
+          "source": ["1.1", "intro.3", "2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "make-dressing",
+          "during": "roast-vegetables",
+          "title": "Whisk the coconut dressing",
+          "instruction": "In a small bowl, whisk together the coconut cream, ginger, honey, vinegar, fish sauce or soy sauce, and mustard. Zest the lime right into the bowl. Squeeze in the lime juice, and season lightly with salt and pepper. Taste the dressing, and add more lime juice, salt or pepper if it needs it.",
+          "ingredients": [
+            {"qty": "1/3 cup", "item": "coconut cream", "note": "unsweetened"},
+            {"qty": "1 (1-inch) piece", "item": "fresh ginger", "note": "scrubbed and finely grated"},
+            {"qty": "1 tablespoon", "item": "honey"},
+            {"qty": "2 teaspoons", "item": "rice vinegar"},
+            {"or": [{"qty": "2 teaspoons", "item": "fish sauce"}, {"qty": "2 teaspoons", "item": "soy sauce"}]},
+            {"qty": "1 teaspoon", "item": "Dijon mustard"},
+            {"item": "lime zest", "note": "from the whole lime"},
+            {"qty": "1 tablespoon", "item": "lime juice", "note": "plus more to taste"},
+            {"item": "salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"}
+          ],
+          "makes": "coconut dressing",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "dress-and-serve",
+          "title": "Dress the vegetables and serve",
+          "instruction": "Drizzle the dressing over the roasted vegetables while they are still hot, and toss to coat evenly. Top with the fennel fronds, which add a nice licorice flavor that ever so slightly tingles your palate. Serve warm or at room temperature.",
+          "ingredients": [
+            {"from": "roasted vegetables"},
+            {"from": "coconut dressing"},
+            {"item": "fennel fronds", "note": "saved from the bulbs, chopped"}
+          ],
+          "source": ["4.1", "4.2", "intro.4", "intro.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is a warm vegetable salad with a creamy, tangy dressing. The coconut cream makes the vinaigrette rich, the ginger brings a bite, and the rice vinegar and lime make you pucker slightly.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Many readers doubled the dressing. One likes a little sauce with each bite, and says the vegetables absorb a lot of it as the recipe is written. Another did it because one can of coconut cream held twice what the recipe needs, and had dressing left for more vegetables. One who doubled it, with yogurt in place of the coconut cream, says it was not necessary.",
+          "tried": [1, 2, 6, 7, 26],
+          "against": [13],
+          "change": [
+            {"step": "make-dressing", "item": "coconut cream", "set": {"qty": "2/3 cup"}},
+            {"step": "make-dressing", "item": "fresh ginger", "set": {"qty": "2 (1-inch) pieces"}},
+            {"step": "make-dressing", "item": "honey", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-dressing", "item": "rice vinegar", "set": {"qty": "4 teaspoons"}},
+            {"step": "make-dressing", "item": "fish sauce", "remove": true},
+            {"step": "make-dressing", "add": {"or": [{"qty": "4 teaspoons", "item": "fish sauce"}, {"qty": "4 teaspoons", "item": "soy sauce"}]}},
+            {"step": "make-dressing", "item": "Dijon mustard", "set": {"qty": "2 teaspoons"}},
+            {"step": "make-dressing", "item": "lime zest", "set": {"note": "from 2 limes"}},
+            {"step": "make-dressing", "item": "lime juice", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-dressing", "replace": ["Zest the lime right into the bowl.", "Zest 2 limes right into the bowl."]}
+          ]
+        },
+        {
+          "says": "Coconut cream is not the same as cream of coconut, one reader points out. Coconut cream is a richer version of coconut milk and is not sweetened. Cream of coconut is nearly half sugar, and is used for piña coladas.",
+          "said": [22]
+        },
+        {
+          "says": "If you only have coconut milk, one reader says, refrigerate a can of the full-fat kind for a few hours, then spoon the cream off the top and leave the water at the bottom. It makes about 1/2 cup of coconut cream.",
+          "said": [18],
+          "change": [
+            {
+              "step": "make-dressing",
+              "replace": ["In a small bowl, whisk together the coconut cream,", "Refrigerate a can of full-fat coconut milk for a few hours, then spoon the coconut cream off the top and leave the water at the bottom. In a small bowl, whisk together the coconut cream,"]
+            },
+            {"step": "make-dressing", "item": "coconut cream", "set": {"note": "spooned from 1 chilled can of full-fat coconut milk"}}
+          ]
+        },
+        {
+          "says": "For one reader the dressing was unbalanced, and too tart even with more honey. They had used coconut milk, and think that could be why. Another time they would reduce the lime zest, lime juice and vinegar, then add to taste. Two others also think the milk could be the reason: one says it does not have enough fat to soften the tartness, and the other that the cream is much thicker and sweeter.",
+          "tried": [12],
+          "said": [11, 29]
+        },
+        {
+          "says": "One reader had no coconut cream, and used a mix of coconut milk and coconut oil. It might have changed the consistency, but it tasted just fine.",
+          "tried": [28],
+          "change": [
+            {"step": "make-dressing", "item": "coconut cream", "remove": true},
+            {"step": "make-dressing", "add": {"item": "coconut milk", "note": "amount not given"}},
+            {"step": "make-dressing", "add": {"item": "coconut oil", "note": "amount not given"}},
+            {"step": "make-dressing", "replace": ["whisk together the coconut cream,", "whisk together the coconut milk, coconut oil,"]}
+          ]
+        },
+        {
+          "says": "Two readers used Greek yogurt in place of the coconut cream, one 2 percent and one nonfat and plain. One did it for health reasons, and thought the dish was wonderful. The other says it is a different dish, but the rest of the dressing is still wonderful.",
+          "tried": [13, 25],
+          "change": [
+            {"step": "make-dressing", "item": "coconut cream", "set": {"item": "Greek yogurt", "note": "plain, 2 percent or nonfat"}},
+            {"step": "make-dressing", "replace": ["Whisk the coconut dressing", "Whisk the yogurt dressing"]},
+            {"step": "make-dressing", "replace": ["whisk together the coconut cream,", "whisk together the yogurt,"]}
+          ]
+        },
+        {"says": "One reader could not taste the coconut.", "tried": [31]},
+        {
+          "says": "One reader felt a dressing this sweet, sour and salty needed more spice than black pepper, and added a large pinch of red-pepper flakes.",
+          "tried": [8],
+          "change": [
+            {"step": "make-dressing", "add": {"qty": "1 large pinch", "item": "red-pepper flakes"}},
+            {"step": "make-dressing", "replace": ["season lightly with salt and pepper.", "season lightly with salt, pepper and the red-pepper flakes."]}
+          ]
+        },
+        {
+          "says": "One reader forgot the mustard, and it was still great.",
+          "tried": [3],
+          "change": [
+            {"step": "make-dressing", "item": "Dijon mustard", "remove": true},
+            {"step": "make-dressing", "replace": ["honey, vinegar, fish sauce or soy sauce, and mustard.", "honey, vinegar, and fish sauce or soy sauce."]}
+          ]
+        },
+        {
+          "says": "The vegetables did not all finish together for two readers. For one, the fennel was very tough even cut into eighths, and was not done at the same time as the carrots and beets. They would roast it on its own for 10 to 15 minutes first. For the other, the fennel and beets were done in 40 minutes, and the carrots needed another 10.",
+          "tried": [10, 28]
+        },
+        {
+          "says": "One reader thinks the fennel is cut too large. They cut theirs into pieces of about 1 inch, which take 12 to 15 minutes at 200°C with the fan on, on a pan that is not crowded. They give the same time for bell peppers, carrots, onions and parsnips.",
+          "tried": [9]
+        },
+        {
+          "says": "If you use less dense vegetables, such as mushrooms, one reader suggests giving the carrots and other dense roots a head start.",
+          "said": [20]
+        },
+        {
+          "says": "One reader says 3 tablespoons of oil would be plenty.",
+          "tried": [13],
+          "change": [{"step": "roast-vegetables", "item": "neutral oil", "set": {"qty": "3 tablespoons"}}]
+        },
+        {
+          "says": "Two readers used leeks in place of the fennel. It worked great for one, and friends asked the other for the recipe. A third suggests leeks too, for a unique flavor, and says they swap celery and fennel for each other all the time in mirepoix.",
+          "tried": [4, 26],
+          "said": [15],
+          "change": [
+            {"step": "roast-vegetables", "item": "fennel", "set": {"item": "leeks", "note": null}},
+            {"step": "roast-vegetables", "replace": ["carrot, beet and fennel", "carrot, beet and leek"]},
+            {"step": "dress-and-serve", "item": "fennel fronds", "remove": true},
+            {"step": "dress-and-serve", "replace": [" Top with the fennel fronds, which add a nice licorice flavor that ever so slightly tingles your palate.", ""]}
+          ]
+        },
+        {
+          "says": "One reader used parsnips in place of the fennel, to make the dish sweeter.",
+          "tried": [13],
+          "change": [
+            {"step": "roast-vegetables", "item": "fennel", "set": {"item": "parsnips", "note": null}},
+            {"step": "roast-vegetables", "replace": ["carrot, beet and fennel", "carrot, beet and parsnip"]},
+            {"step": "dress-and-serve", "item": "fennel fronds", "remove": true},
+            {"step": "dress-and-serve", "replace": [" Top with the fennel fronds, which add a nice licorice flavor that ever so slightly tingles your palate.", ""]}
+          ]
+        },
+        {
+          "says": "Readers used whatever vegetables they had or liked. One made it with carrots, parsnips and fennel, one with potatoes, carrots, sweet potatoes and broccoli, and one with beets, cauliflower, small potatoes, a sweet potato, carrots and chickpeas. One, who had no beets, added parsnips, which bring some of the sweetness of the coconut. Others added a small sweet potato, or a small Delica squash.",
+          "tried": [1, 2, 14, 19, 25, 26]
+        },
+        {
+          "says": "Any sturdy vegetable is delicious roasted, one reader says, including cabbage, mushrooms, sweet peppers and onions. Another suggests eggplant, or vegetables that go in a Thai curry.",
+          "said": [15, 20]
+        },
+        {
+          "says": "One reader put some leeks on top of the vegetables for about the last 5 minutes of roasting.",
+          "tried": [30],
+          "change": [
+            {"step": "roast-vegetables", "add": {"item": "leeks", "note": "some, amount not given"}},
+            {"step": "roast-vegetables", "replace": ["golden brown, about 40 minutes.", "golden brown, about 40 minutes. For the last 5 minutes or so, put the leeks on top of the vegetables to roast."]}
+          ]
+        },
+        {
+          "says": "One reader sprinkled chopped carrot greens over the top along with the fennel fronds, and calls them a lovely, earthy addition.",
+          "tried": [3],
+          "change": [
+            {"step": "dress-and-serve", "add": {"item": "carrot greens", "note": "chopped, amount not given"}},
+            {"step": "dress-and-serve", "replace": ["Top with the fennel fronds, which add", "Top with the chopped carrot greens and the fennel fronds, which add"]}
+          ]
+        },
+        {"says": "One reader saved the beet greens, sautéed them in neutral oil with salt and pepper, and put the roasted vegetables and dressing on top. The leftovers made a very satisfying lunch the next day.", "tried": [30]},
+        {
+          "says": "Readers served it on jasmine rice, with naan, and on coconut rice, which one made with the leftover coconut cream. Another had honey and ginger coconut rice with it, and pork tenderloin rubbed with five-spice.",
+          "tried": [1, 2, 5, 19]
+        },
+        {"says": "One reader doubled the dressing to serve sautéed shrimp with the vegetables. They tossed half with the vegetables, and reduced the rest a little in the oil they had cooked the shrimp in with garlic and ginger. They dressed the whole dish with some of that.", "tried": [7]},
+        {"says": "At one reader’s book club, they soaked up the extra dressing with popcorn, which was even better.", "tried": [23]}
+      ]
+    }
+  ],
+  "readersSkipped": [16, 17, 21, 24, 27]
+}

@@ -112,13 +112,15 @@
           "says": "One reader used a splatter guard, and it helped. Another suggests a spatter cover.",
           "tried": [1],
           "said": [23],
-          "change": [{"step": "crisp-skin", "replace": ["Place the chicken in the pan skin side down and cook,", "Place the chicken in the pan skin side down, put a splatter guard over the pan and cook,"]}]
+          "change": [{"recipe": {"equipment": [{"item": "large skillet", "qty": "1", "grows": true}, {"item": "splatter guard"}]}},
+            {"step": "crisp-skin", "replace": ["Place the chicken in the pan skin side down and cook,", "Place the chicken in the pan skin side down, put a splatter guard over the pan and cook,"]}]
         },
         {"says": "One reader highly recommends a Frywall, a collar that fits around the skillet and catches the splatter. It goes in the dishwasher.", "said": [6]},
         {
           "says": "One reader has never found splattering to be a problem with this method in a Dutch oven, because of its high walls.",
           "tried": [20],
           "change": [
+            {"recipe": {"equipment": [{"item": "Dutch oven", "qty": "1", "grows": true}]}},
             {"step": "crisp-skin", "replace": ["Heat a large skillet", "Heat a Dutch oven"]},
             {"step": "make-sauce", "replace": ["to the skillet", "to the Dutch oven"]}
           ]
@@ -145,6 +147,7 @@
           "tried": [17],
           "said": [28],
           "change": [
+            {"recipe": {"equipment": [{"item": "large nonstick skillet with a lid", "qty": "1", "grows": true}]}},
             {"step": "crisp-skin", "item": "peanut oil", "remove": true},
             {
               "step": "crisp-skin",

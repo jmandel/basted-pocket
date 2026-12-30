@@ -12,8 +12,9 @@ Finished means it passes `check`, and an agent that did not write it has compare
 | 1 | the 16 tried-and-true, and 3 read live | 3 of 19: no wrong amount, temperature or time and no lost warning. Advice was counted as experience in two recipes, and an added food lacked an amount in two, so `check` now asks about both, and every finished file was gone over for them. | |
 | 2 | 26 pages from the Guardian, Serious Eats and Epicurious, about 45 recipes | 3 of 26: clean, with four small faults, all fixed. | 57 saved pages had been cut off at 50,000 characters. Those that could be read again now give `live.N` paragraphs. |
 | 3 | 27 from Epicurious, King Arthur, Food52, 101 Cookbooks, Bon Appétit, Maangchi and Ottolenghi | 3 of 27: no wrong amount, temperature or time and no lost warning. Findings cited one line of a comment that ran over several, so a finding can now cite all of a person's lines, and seven files were redone. | Three Maangchi pages whose saved copies had lost amounts were completed from the live pages. |
-| 4 | 31 from smaller sites | | Rows can link to another saved recipe that makes them. |
+| 4 | 31 from smaller sites | 3 of 31: every amount, temperature and time right. One summary put the egg on the wrong side of the griddle, against our own steps, and two files had dropped the author’s taste and texture comparisons. Both are now rules, and the 84 finished files with text around the recipe were gone over for them. | Rows can link to another saved recipe that makes them. |
 | 5 | the first 25 from New York Times Cooking | | |
+| 6 | the next 25 from New York Times Cooking | | |
 
 ## Decisions, for later review
 

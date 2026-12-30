@@ -1,0 +1,287 @@
+{
+  "id": "74fa02b86d64428f",
+  "sourceHash": "f6be0cb9b3e4",
+  "recipes": [
+    {
+      "name": "Spicy Miso Lentil Soup",
+      "yield": "Serves 4",
+      "totalMinutes": 35,
+      "equipment": [
+        {"item": "medium or large pot with a lid", "qty": "1"},
+        {"item": "blender"},
+        {"item": "large skillet", "qty": "1"}
+      ],
+      "steps": [
+        {
+          "id": "simmer-lentils",
+          "title": "Simmer the lentils and rice",
+          "instruction": "In a medium or large pot, bring the water, lentils, rice and salt to a boil over high heat. Reduce the heat, cover and simmer, stirring occasionally, until the lentils are tender but not mushy and the rice is falling apart, 15 to 20 minutes.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"qty": "6 cups", "item": "water"},
+            {"or": [{"qty": "1 cup", "item": "green lentils"}, {"qty": "1 cup", "item": "brown lentils"}]},
+            {"qty": "3/4 cup", "item": "long-grain white rice"},
+            {"qty": "1 pinch", "item": "salt"}
+          ],
+          "makes": "simmered lentils and rice",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "blend-greens",
+          "during": "simmer-lentils",
+          "title": "Blend the spicy greens",
+          "instruction": "In a blender, combine the water, spinach, miso, ginger, {1} of the chiles and the juice from the lime half. Blend until smooth, then taste. The soup will thin this mixture, so it should be slightly too spicy. If it is not, blend in more chile until it is. This spicy, bright-green mixture is the key to the soup. Set it aside.",
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "water"},
+            {"qty": "1 (5-ounce) package", "also": "about 6 cups", "item": "baby spinach", "note": "fresh, not packed if measured in cups"},
+            {"qty": "2 1/2 tablespoons", "item": "white miso"},
+            {"qty": "1 (1-inch) piece", "item": "fresh ginger", "note": "unpeeled, thinly sliced"},
+            {"or": [
+              {"qty": "1 or 2", "item": "serrano chiles", "note": "destemmed and halved"},
+              {"qty": "1 or 2", "item": "jalapeño chiles", "note": "destemmed and halved"}
+            ]},
+            {"qty": "1/2", "item": "lime", "note": "juiced"}
+          ],
+          "makes": "blended greens",
+          "source": ["2.1", "2.2", "2.3", "2.4", "intro.2"]
+        },
+        {
+          "id": "brown-mushrooms",
+          "during": "simmer-lentils",
+          "title": "Brown the mushrooms",
+          "instruction": "In a large skillet, stir together the oil, mushrooms and salt over medium heat. Cook, stirring occasionally, until the mushrooms are browned, 7 to 9 minutes. Turn off the heat and let them sit until the soup is ready.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "toasted sesame oil"},
+            {"qty": "4 ounces", "item": "fresh shiitake mushrooms", "note": "destemmed and thinly sliced"},
+            {"qty": "1 pinch", "item": "salt"}
+          ],
+          "makes": "browned mushrooms",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "finish-soup",
+          "title": "Stir in the greens and serve",
+          "instruction": "When the lentils are ready, turn off the heat. Stir in the blended greens. Adding them right at the end keeps their color and flavor vibrant. The soup will thicken as it sits. Season to taste with salt. Serve topped with the mushrooms, a squeeze of lime and a few drops of sesame oil.",
+          "ingredients": [
+            {"from": "simmered lentils and rice"},
+            {"from": "blended greens"},
+            {"item": "salt", "note": "to taste"},
+            {"from": "browned mushrooms"},
+            {"qty": "1/2", "item": "lime", "note": "for squeezing"},
+            {"item": "toasted sesame oil", "note": "a few drops more, for serving"}
+          ],
+          "source": ["4.1", "4.2", "4.3", "4.4", "intro.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This soup is comforting, fresh and nasal-clearing all at once, as good for sick days as for crisp days of spring.",
+          "source": ["intro.1"]
+        },
+        {
+          "title": "Other toppings",
+          "text": "The browned shiitakes add pops of savory nuttiness and make the soup especially satisfying. You could also top it with stir-fried or roasted vegetables, such as asparagus and winter squash.",
+          "source": ["intro.4", "intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers who made it did not care for the flavor. Two did not like the taste of the spinach, which one of them calls an earthy, verdant tang. Reheating the soup the next day did not cut the raw spinach taste for that reader. Another found the flavors confusing, though the soup was healthy and easy. A fourth thought the mix of lentils and “mirin” was a little strange. Mirin is not in the recipe, and another reader asks whether they meant miso.",
+          "tried": [4, 5, 8, 27],
+          "said": [17]
+        },
+        {
+          "says": "One reader who found the flavor of the spinach off-putting has an idea for next time. They would leave it out of the blender, blend about a cup of the soup with the lime, ginger, serrano, miso and so on instead, and have a spinach salad on the side.",
+          "said": [4]
+        },
+        {
+          "says": "One reader thought the soup made as written was “meh.” Adding 2 more cups of water and Better Than Bouillon vegetable stock improved it tremendously.",
+          "tried": [3],
+          "change": [
+            {"step": "finish-soup", "add": {"qty": "2 cups", "item": "water"}},
+            {"step": "finish-soup", "add": {"item": "vegetable bouillon", "note": "amount not given"}},
+            {"step": "finish-soup", "replace": ["Season to taste with salt.", "Stir in the water and bouillon, then season to taste with salt."]}
+          ]
+        },
+        {
+          "says": "One reader followed the amounts exactly and found the soup way too watery. Another disliked the texture, with gloppy overcooked rice and watery vegetables. A third says 6 cups of water seems like too much if you plan to eat within 10 minutes, without waiting for the soup to thicken.",
+          "tried": [7, 12],
+          "said": [10]
+        },
+        {
+          "says": "One reader’s soup got quite thick, and they would add more liquid next time. They had used brown rice, and twice the spinach.",
+          "tried": [25]
+        },
+        {
+          "says": "It needs a bit more umami, one reader says. They suggest adding kombu to the rice and lentils, or trying a splash of mirin or coconut oil.",
+          "tried": [13],
+          "change": [
+            {"step": "simmer-lentils", "add": {"item": "kombu", "note": "amount not given"}},
+            {"step": "simmer-lentils", "replace": ["bring the water, lentils, rice and salt", "bring the water, lentils, rice, kombu and salt"]}
+          ]
+        },
+        {
+          "says": "One reader says to double the miso for sure, and to expect to season heavily.",
+          "said": [10],
+          "change": [{"step": "blend-greens", "item": "white miso", "set": {"qty": "5 tablespoons"}}]
+        },
+        {
+          "says": "One reader used 1/3 cup of miso and added 3 tablespoons of soy sauce. They also doubled the spinach and ginger, and used brown rice and 5 jalapeños. They recommend mixing in 1 tablespoon of sesame oil, for extra depth and umami.",
+          "tried": [25],
+          "change": [
+            {"step": "simmer-lentils", "item": "long-grain white rice", "set": {"item": "brown rice"}},
+            {"step": "blend-greens", "item": "white miso", "set": {"qty": "1/3 cup"}},
+            {"step": "blend-greens", "item": "baby spinach", "set": {"qty": "2 (5-ounce) packages", "also": "about 12 cups"}},
+            {"step": "blend-greens", "item": "fresh ginger", "set": {"qty": "2 (1-inch) pieces"}},
+            {"step": "blend-greens", "item": "serrano chiles", "remove": true},
+            {"step": "blend-greens", "add": {"qty": "5", "item": "jalapeño chiles", "note": "destemmed and halved"}},
+            {"step": "blend-greens", "replace": ["{1} of the chiles", "the jalapeños"]},
+            {"step": "blend-greens", "replace": [" If it is not, blend in more chile until it is.", ""]},
+            {"step": "finish-soup", "add": {"qty": "3 tablespoons", "item": "soy sauce"}},
+            {"step": "finish-soup", "add": {"qty": "1 tablespoon", "item": "toasted sesame oil", "note": "to mix in"}},
+            {"step": "finish-soup", "replace": ["Stir in the blended greens.", "Stir in the blended greens, the soy sauce and the tablespoon of sesame oil."]}
+          ]
+        },
+        {
+          "says": "How spicy it is depends on the chiles. One and a half serranos were not spicy enough for one reader. Another’s soup was mild even with 5 jalapeños, which they think were not spicy at all, and they would use a hotter pepper such as habanero.",
+          "tried": [7, 25]
+        },
+        {
+          "says": "One reader used two jalapeños, not completely seeding half of them, and it turned out amazing. Another doubled the jalapeños, unseeded. A third plans to add two whole ones next time.",
+          "tried": [9, 23],
+          "said": [1],
+          "change": [
+            {"step": "blend-greens", "item": "serrano chiles", "remove": true},
+            {"step": "blend-greens", "add": {"qty": "2", "item": "jalapeño chiles", "note": "destemmed and halved"}},
+            {"step": "blend-greens", "replace": ["{1} of the chiles", "the jalapeños"]}
+          ]
+        },
+        {
+          "says": "Three readers doubled the ginger. Another would add more next time.",
+          "tried": [1, 9, 25],
+          "said": [24],
+          "change": [{"step": "blend-greens", "item": "fresh ginger", "set": {"qty": "2 (1-inch) pieces"}}]
+        },
+        {
+          "says": "Two readers added garlic, one of them two cloves. Three others would add some, or think a little would help.",
+          "tried": [9, 18],
+          "said": [3, 24, 30],
+          "change": [
+            {"step": "blend-greens", "add": {"qty": "2 cloves", "item": "garlic"}},
+            {"step": "blend-greens", "replace": ["miso, ginger, {1}", "miso, ginger, garlic, {1}"]}
+          ]
+        },
+        {
+          "says": "A little bit more lime would add to the pungency, one reader thinks. Another may add more lime and some cilantro.",
+          "said": [27, 30]
+        },
+        {
+          "says": "One reader made several changes at once, and found the result delicious. They used farro for the rice, doubled the ginger and the jalapeños, left unseeded, added 2 cloves of garlic and 1 cup of coconut milk, and topped the soup with crumbled feta.",
+          "tried": [9],
+          "change": [
+            {"step": "simmer-lentils", "item": "long-grain white rice", "set": {"item": "farro"}},
+            {"step": "simmer-lentils", "replace": ["Simmer the lentils and rice", "Simmer the lentils and farro"]},
+            {"step": "simmer-lentils", "replace": ["bring the water, lentils, rice and salt", "bring the water, lentils, farro and salt"]},
+            {"step": "simmer-lentils", "replace": ["tender but not mushy and the rice is falling apart", "tender but not mushy"]},
+            {"step": "simmer-lentils", "makes": "simmered lentils and farro"},
+            {"step": "blend-greens", "item": "fresh ginger", "set": {"qty": "2 (1-inch) pieces"}},
+            {"step": "blend-greens", "item": "serrano chiles", "remove": true},
+            {"step": "blend-greens", "add": {"qty": "2 to 4", "item": "jalapeño chiles", "note": "destemmed and halved, unseeded"}},
+            {"step": "blend-greens", "add": {"qty": "2 cloves", "item": "garlic"}},
+            {"step": "blend-greens", "replace": ["miso, ginger, {1} of the chiles", "miso, ginger, garlic, {2} of the chiles"]},
+            {"step": "finish-soup", "item": "simmered lentils and rice", "remove": true},
+            {"step": "finish-soup", "add": {"from": "simmered lentils and farro"}},
+            {"step": "finish-soup", "add": {"qty": "1 cup", "item": "coconut milk"}},
+            {"step": "finish-soup", "add": {"item": "feta", "note": "crumbled, for serving"}},
+            {"step": "finish-soup", "replace": ["Stir in the blended greens.", "Stir in the blended greens and the coconut milk."]},
+            {"step": "finish-soup", "replace": ["topped with the mushrooms,", "topped with the mushrooms, feta,"]}
+          ]
+        },
+        {
+          "says": "A teaspoon of cumin as a finisher helped immensely, one reader found.",
+          "tried": [15],
+          "change": [
+            {"step": "finish-soup", "add": {"qty": "1 teaspoon", "item": "ground cumin"}},
+            {"step": "finish-soup", "replace": ["Season to taste with salt.", "Season with the cumin, and with salt to taste."]}
+          ]
+        },
+        {
+          "says": "Crumbled feta on top is really good, says Margaux Laskey, an editor at New York Times Cooking, and two readers also topped their soup with feta.",
+          "tried": [9, 11, 22],
+          "change": [
+            {"step": "finish-soup", "add": {"item": "feta", "note": "crumbled, for serving"}},
+            {"step": "finish-soup", "replace": ["topped with the mushrooms,", "topped with the mushrooms, feta,"]}
+          ]
+        },
+        {
+          "says": "One reader tried garnishes of yogurt with chopped fresh mint, and lime with mint, before landing on a spoonful of crème fraîche and a sprinkling of good feta. That perked up the flavors nicely, but it was a departure from the miso.",
+          "tried": [11],
+          "change": [
+            {"step": "finish-soup", "add": {"item": "crème fraîche", "note": "a spoonful, for serving"}},
+            {"step": "finish-soup", "add": {"item": "feta", "note": "crumbled, for serving"}},
+            {"step": "finish-soup", "replace": ["topped with the mushrooms,", "topped with the mushrooms, a spoonful of crème fraîche, a sprinkling of feta,"]}
+          ]
+        },
+        {
+          "says": "One reader does not think the mushrooms add to the soup, and would leave them out next time.",
+          "tried": [3],
+          "change": [
+            {"step": "brown-mushrooms", "removeStep": true},
+            {"step": "finish-soup", "item": "browned mushrooms", "remove": true},
+            {"step": "finish-soup", "replace": ["topped with the mushrooms, a squeeze", "topped with a squeeze"]}
+          ]
+        },
+        {"says": "One reader added silken tofu, along with double the ginger, and found the soup really delicious.", "tried": [1], "change": [
+          {"step": "finish-soup", "add": {"item": "silken tofu", "note": "amount not given"}},
+          {"step": "finish-soup", "replace": ["Stir in the blended greens.", "Stir in the blended greens and add the tofu."]}
+        ]},
+        {
+          "says": "Readers used brown rice of several kinds. Brown basmati and the lentils cooked nicely within 20 minutes on a gas stove for one, and short-grain brown rice with green lentils turned out amazing for another. One let the brown rice cook for a bit before adding the lentils.",
+          "tried": [18, 23, 25, 30],
+          "change": [{"step": "simmer-lentils", "item": "long-grain white rice", "set": {"item": "brown rice"}}]
+        },
+        {
+          "says": "The spinach is one full 5-ounce package, the ordinary size in the US, readers explain, and those are ounces of weight, not fluid ounces. If you cannot buy that size, one of them says to forget the weight and measure 6 cups of leaves.",
+          "said": [16, 20]
+        },
+        {
+          "says": "One reader used one bunch of fresh spinach without its stems, and it worked perfectly.",
+          "tried": [30],
+          "change": [{"step": "blend-greens", "item": "baby spinach", "set": {"item": "fresh spinach", "qty": "1 bunch", "also": null, "note": "stems removed"}}]
+        },
+        {
+          "says": "One reader thinks a 10-ounce package of frozen spinach could replace the fresh. They say it may change the flavor, because frozen can taste slightly more intense and earthy.",
+          "said": [28],
+          "change": [{"step": "blend-greens", "item": "baby spinach", "set": {"item": "frozen spinach", "qty": "1 (10-ounce) package", "also": null, "note": null}}]
+        },
+        {
+          "says": "One reader found the amount of greens completely insufficient, and used nearly twice as much, half fresh spinach and half blanched fresh nettles from the garden. Another used twice the spinach.",
+          "tried": [24, 25],
+          "change": [{"step": "blend-greens", "item": "baby spinach", "set": {"qty": "2 (5-ounce) packages", "also": "about 12 cups"}}]
+        },
+        {
+          "says": "One reader used a 7-ounce bag of arugula instead of the spinach. Its bitterness was nice alongside the tart lime.",
+          "tried": [18],
+          "change": [
+            {"step": "blend-greens", "item": "baby spinach", "set": {"item": "arugula", "qty": "1 (7-ounce) bag", "also": null, "note": null}},
+            {"step": "blend-greens", "replace": ["the water, spinach, miso", "the water, arugula, miso"]}
+          ]
+        },
+        {
+          "says": "The soup turned a rather unappealing shade for one reader as the blended greens sat in it. They saved some of the greens to add as they eat it, which they think may help the color.",
+          "tried": [27]
+        },
+        {
+          "says": "The soup benefits from sitting overnight, one reader found, though the umami does not become more pronounced. Another warns against letting it boil when you reheat it.",
+          "tried": [11],
+          "said": [13]
+        },
+        {"says": "Readers found the soup filling.", "tried": [24, 30]},
+        {"says": "One reader made it for his wife when she had a cold. It was really energizing, and cleared her nose perfectly.", "tried": [2]}
+      ]
+    }
+  ],
+  "readersSkipped": [6, 14, 19, 21, 26, 29]
+}

@@ -1,13 +1,6 @@
 {
   "id": "7486df6d159e0272",
   "sourceHash": "e7d142c0c3c6",
-  "misfits": [
-    {
-      "source": "you could substitute with cinnamon, nutmeg, cloves or a little of each",
-      "problem": "Four options with no amounts, one of them a mixture of the others. An \"or\" row would say \"amount not given\" three times and still lose \"a little of each\".",
-      "did": "Put the substitutes in an \"or\" aside at the step that uses the allspice."
-    }
-  ],
   "recipes": [
     {
       "name": "Herby Pearl Couscous and Sugar Snap Pea Salad",
@@ -51,14 +44,21 @@
             {"item": "lemon zest", "note": "from {1} lemon"},
             {"qty": "1/2 cup", "item": "fresh mint", "note": "chopped"},
             {"qty": "1/2 cup", "item": "fresh parsley", "note": "chopped"},
-            {"qty": "1 teaspoon", "item": "ground allspice"},
+            {
+              "or": [
+                {"qty": "1 teaspoon", "item": "ground allspice"},
+                {"item": "ground cinnamon", "note": "amount not given"},
+                {"item": "ground nutmeg", "note": "amount not given"},
+                {"item": "ground cloves", "note": "amount not given"},
+                [{"item": "ground cinnamon", "note": "a little"}, {"item": "ground nutmeg", "note": "a little"}, {"item": "ground cloves", "note": "a little"}]
+              ]
+            },
             {"qty": "1 teaspoon", "item": "dried mint"},
             {"qty": "1/3 cup", "item": "extra-virgin olive oil"},
             {"item": "salt", "note": "a generous seasoning"},
             {"item": "black pepper", "note": "a generous seasoning"}
           ],
           "asides": [
-            {"kind": "or", "text": "In place of the allspice, you could use cinnamon, nutmeg, cloves or a little of each."},
             {"kind": "know", "text": "The snap peas need just a rough chop, enough to release the inner peas."}
           ],
           "makes": "dressed salad",
@@ -94,15 +94,17 @@
         {
           "says": "Two readers used half the allspice, 1/2 teaspoon. One found the salad really tasty. The other thought that even this amount tasted odd and detracted from it.",
           "tried": [6, 8],
-          "change": [{"step": "toss-salad", "item": "ground allspice", "set": {"qty": "1/2 teaspoon"}}]
+          "change": [
+            {"step": "toss-salad", "item": "ground allspice", "remove": true},
+            {"step": "toss-salad", "add": {"qty": "1/2 teaspoon", "item": "ground allspice"}}
+          ]
         },
         {"says": "One reader used slightly less allspice, and found the salad very tasty and fresh.", "tried": [17]},
         {
-          "says": "Two readers made the salad without allspice and were happy with it. One of them does not think it was missed.",
+          "says": "Two readers made the salad without allspice and were happy with it. One, who added a bit of goat cheese, does not think it was missed. The other added shiso and a little dill.",
           "tried": [2, 28],
           "change": [
-            {"step": "toss-salad", "item": "ground allspice", "remove": true},
-            {"step": "toss-salad", "replace": ["In place of the allspice, you could use cinnamon, nutmeg, cloves or a little of each.", ""]}
+            {"step": "toss-salad", "item": "ground allspice", "remove": true}
           ]
         },
         {
@@ -110,8 +112,8 @@
           "tried": [15],
           "said": [10],
           "change": [
-            {"step": "toss-salad", "item": "ground allspice", "set": {"item": "sumac"}},
-            {"step": "toss-salad", "replace": ["In place of the allspice, you could use cinnamon, nutmeg, cloves or a little of each.", ""]}
+            {"step": "toss-salad", "item": "ground allspice", "remove": true},
+            {"step": "toss-salad", "add": {"qty": "1 teaspoon", "item": "sumac"}}
           ]
         },
         {"says": "One reader ran out of allspice, and cracked in some fresh black pepper and salt instead.", "tried": [10]},
@@ -183,7 +185,7 @@
             {"step": "soak-onion", "replace": ["the garlic, red onion and lemon juice.", "the garlic, red onion, lemon juice and vinegar."]}
           ]
         },
-        {"says": "One reader used the juice of two lemons without measuring, and thinks they overdid it, though the result was nice. Another might add more lemon next time.", "tried": [13], "said": [12]},
+        {"says": "One reader, nervous about so much allspice, found the result nice, but says that could be because they overdid the lemon juice. They used two lemons and did not measure. Another found the salad yummy as it is, but might add more lemon next time.", "tried": [13], "said": [12]},
         {"says": "For slightly less acidity, one reader thinks you could try orange or tangerine.", "said": [20]},
         {"says": "One reader found that the salad needed a fair amount of salt.", "tried": [12]},
         {
@@ -209,7 +211,10 @@
         {
           "says": "On the second day, one reader wanted more oomph and added Aleppo pepper, and the salad was even better.",
           "tried": [8],
-          "change": [{"step": "season-serve", "add": {"item": "Aleppo pepper", "note": "amount not given", "optional": true}}]
+          "change": [
+            {"step": "season-serve", "add": {"item": "Aleppo pepper", "note": "amount not given"}},
+            {"step": "season-serve", "replace": ["lemon juice as needed.", "lemon juice as needed. Add Aleppo pepper for more oomph."]}
+          ]
         },
         {"says": "Readers who had not made it yet had more ideas: thinly sliced white salad turnips with their greens, radishes, garlic scapes in season, or, as in a very similar restaurant dish, farro with hazelnuts on top.", "said": [16, 21]},
         {

@@ -138,13 +138,13 @@
           "says": "If the dough falls apart, one reader says to make sure you process the seeds, sugar and salt until you get nice clumps, because the oil from the seeds binds everything together. They measured by weight, and the cookies came out exactly as in the picture. Another, who may have processed the seeds too long, had no trouble with crumbling.",
           "tried": [17, 15]
         },
-        {"says": "One reader’s dough came out too soft to roll into a log. They asked what went wrong, and nobody answered.", "tried": [7]},
+        {"says": "One reader’s dough came out too soft to roll into a log. They asked what went wrong, but no answer was saved.", "tried": [7]},
         {
           "says": "One reader used 120 grams of flour, as King Arthur recommends, and the cookies were tender and delicious but quite soft and fatty. If you use King Arthur flour, they recommend keeping strictly to the recipe’s weights.",
           "tried": [27]
         },
         {
-          "says": "To keep the log round, chill it in a tube, readers suggest. One puts the dough in a cylindrical container such as a Pringles tube and stands it upright for a couple of hours, then takes the dough out and lets it go on resting upright. It can be hard to get out if it stays in too long, especially if it was a tight fit. Another suggests the tube from a roll of paper towels, a third plans to use a container next time, and a fourth, who had no tube, got a log a little flat on one side.",
+          "says": "To keep the log round, chill it in a tube, readers suggest. One puts the dough in a cylindrical container such as a Pringles tube and stands it upright for a couple of hours, then takes the dough out and lets it go on resting upright. It can be hard to get out if it stays in too long, especially if it was a tight fit. Another suggests the tube from a roll of paper towels, as in Thomas Joseph’s video “How to Bake Perfectly Round Cookies,” a third plans to use a container next time, and a fourth, who had no tube, got a log a little flat on one side.",
           "tried": [26, 15],
           "said": [16, 6]
         },
@@ -152,12 +152,13 @@
         {
           "says": "One reader found it easier to press the cookies into a small dish of white sesame seeds than to sprinkle them. For the half-and-half design in the photo, they push the seeds into a straight line and line up the cookie with it.",
           "tried": [9],
-          "change": [{"step": "slice-cookies", "replace": ["Sprinkle the tops with the white sesame seeds.", "Press the tops into a small dish of the white sesame seeds."]}]
+          "change": [{"step": "slice-cookies", "replace": ["Sprinkle the tops with the white sesame seeds.", "Press the tops into a small dish of the white sesame seeds."]}, {"step": "slice-cookies", "item": "white sesame seeds", "set": {"note": "for pressing onto the tops"}}]
         },
         {
           "says": "One reader brushes half of each cookie lightly with egg white, then dips that half into the white sesame seeds. Pushing the seeds gently against a thin knife blade gives them a neat edge. The cookies spread a bit in the oven and blur it slightly, so the reader wonders about chilling them first.",
           "tried": [30],
           "change": [
+            {"step": "slice-cookies", "item": "white sesame seeds", "set": {"note": "for dipping"}},
             {"step": "slice-cookies", "add": {"item": "egg white", "note": "for brushing, amount not given"}},
             {"step": "slice-cookies", "replace": ["Sprinkle the tops with the white sesame seeds.", "Lightly brush half of the top of each cookie with egg white. Put the white sesame seeds in a small bowl and dip that half into them."]}
           ]
@@ -166,7 +167,7 @@
         {
           "says": "One reader covers the whole surface of the cookies with sesame seeds, for better looks and more crunch.",
           "tried": [2],
-          "change": [{"step": "slice-cookies", "replace": ["Sprinkle the tops with the white sesame seeds.", "Cover the whole surface of the cookies with the white sesame seeds."]}]
+          "change": [{"step": "slice-cookies", "replace": ["Sprinkle the tops with the white sesame seeds.", "Cover the whole surface of the cookies with the white sesame seeds."]}, {"step": "slice-cookies", "item": "white sesame seeds", "set": {"note": "to cover the cookies"}}]
         },
         {"says": "One reader might add raw sugar to the sesame seeds on top, to balance the salt.", "said": [1]},
         {
@@ -181,6 +182,8 @@
             {"step": "grind-seeds", "add": {"qty": "about 6 tablespoons", "item": "black sesame paste"}},
             {"step": "grind-seeds", "replace": ["Grind the sesame seeds", "Mix the sesame paste"]},
             {"step": "grind-seeds", "replace": ["In a food processor, process the black sesame seeds, sugar and salt until the mixture forms a mass around the blade, about 3 minutes. The seeds should release their fat, and the mixture should go from the texture of wet sand to the verge of becoming pasty.", "In a food processor, process the black sesame paste, sugar and salt."]},
+            {"step": "grind-seeds", "minutes": null},
+            {"step": "mix-dough", "replace": ["evenly mixed with the seeds", "evenly mixed with the paste"]},
             {"step": "mix-dough", "add": {"qty": "3 tablespoons", "item": "all-purpose flour", "note": "extra, because the paste is oily"}}
           ]
         },
@@ -197,7 +200,7 @@
         {"says": "One reader would not call this shortbread, because the black sesame overpowers the butter, though they loved it. Another found the texture more delicate than usual shortbread.", "tried": [10, 30]},
         {"says": "One reader ran short of sesame seeds and made up the rest with poppy seeds. The cookies came out beautifully.", "tried": [8]},
         {
-          "says": "One reader used toasted white sesame seeds, a scant 120 grams of King Arthur flour, and a teaspoon of toasted sesame oil because the dough seemed to need it. They skipped the chilling, rolled the dough into small balls, dipped them in seeds and pressed them into discs on parchment. The cookies baked for only 15 minutes, and more would have burned them. Let them set a bit before lifting, because the first one crumbled.",
+          "says": "One reader used white sesame seeds toasted in the oven, only 120 grams of King Arthur flour, and a teaspoon of toasted sesame oil because the dough seemed to need it. They skipped the chilling, rolled the dough into small balls, dipped them in seeds and pressed them into discs on parchment. The cookies baked for only 15 minutes, and more would have burned them. The first one crumbled when it was lifted off too soon, so they let the rest set a bit on the parchment. The cookies were delicious.",
           "tried": [25]
         },
         {
@@ -210,7 +213,7 @@
           "change": [{"step": "mix-dough", "item": "all-purpose flour", "set": {"item": "brown rice flour"}}]
         },
         {
-          "says": "One reader made these gluten-free with Bob’s 1-to-1 flour. The people at their book club, who all eat gluten, raved about them.",
+          "says": "One reader made these gluten-free with Bob’s 1-to-1 flour. Everyone at their book club raved about them, and nobody else there is gluten-free.",
           "tried": [29],
           "change": [{"step": "mix-dough", "item": "all-purpose flour", "set": {"item": "gluten-free flour", "note": "Bob’s 1-to-1"}}]
         },

@@ -86,7 +86,7 @@
       ],
       "readers": [
         {
-          "says": "Two readers made this with gluten-free flour, and both thought it came out well. One used King Arthur’s 1-to-1 blend, in the blue bag, and says the texture did not suffer. The other says it was still pretty great, consistency-wise.",
+          "says": "Two readers made this with gluten-free flour, and both thought it came out well. One used King Arthur’s 1-to-1 blend, the blue one, and says the texture did not suffer. The other says it was still pretty great, consistency-wise.",
           "tried": [1, 2],
           "change": [{"step": "whisk-dry", "item": "all-purpose flour", "set": {"item": "gluten-free flour blend", "also": null, "note": "1-to-1"}}]
         },
@@ -103,8 +103,8 @@
           "tried": [3]
         },
         {
-          "says": "One reader who loves cardamom added an extra teaspoon of it.",
-          "tried": [15],
+          "says": "One reader who loves cardamom added an extra teaspoon of it, and calls the recipe stellar.",
+          "tried": [11, 15],
           "change": [{"step": "whisk-dry", "item": "ground cardamom", "set": {"qty": "2 teaspoons"}}]
         },
         {"says": "One reader might double the cardamom or use even more, and says you could easily add some other spices too.", "said": [4]},
@@ -130,8 +130,8 @@
         },
         {"says": "Two readers wonder whether the cake needs all of the sugar. One might cut it a bit.", "said": [4, 5]},
         {
-          "says": "Several readers found the cake very moist, and one says they would never call it oily, as a couple of others did. One who found it delicious will still use a bit less olive oil next time. Another reader, who does not say they made it, cringes at 1 cup of oil for 1 1/3 cups of flour.",
-          "tried": [4, 5, 18, 21],
+          "says": "Several readers found the cake moist or very moist, and one of them would never call it oily, as a couple of others did. One who found it delicious will still use a bit less olive oil next time. Another reader, who does not say they made it, cringes at 1 cup of oil for 1 1/3 cups of flour.",
+          "tried": [4, 5, 7, 18, 21],
           "said": [9, 17]
         },
         {"says": "To cut the oil, one reader suggests replacing some of it with yogurt or buttermilk. They say plain applesauce can often stand in for some of the oil, but are not sure it would work in this cake.", "said": [27]},
@@ -147,7 +147,8 @@
             {"step": "prepare-pan", "makes": "greased pan"},
             {"step": "bake-cake", "item": "lined pan", "remove": true},
             {"step": "bake-cake", "add": {"from": "greased pan"}},
-            {"step": "bake-cake", "replace": ["into the lined pan", "into the greased pan"]}
+            {"step": "bake-cake", "replace": ["into the lined pan", "into the greased pan"]},
+            {"recipe": {"equipment": [{"item": "10-inch cast-iron pan", "qty": "1", "grows": true}, {"item": "blender"}, {"item": "wire rack"}]}}
           ]
         },
         {
@@ -193,5 +194,5 @@
       ]
     }
   ],
-  "readersSkipped": [8, 10, 11, 13, 14, 20, 23, 24, 26, 29, 31]
+  "readersSkipped": [8, 10, 13, 14, 20, 23, 24, 26, 29, 31]
 }

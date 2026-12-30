@@ -1,13 +1,6 @@
 {
   "id": "da1c176cddcf2f5c",
   "sourceHash": "a779140eb5a2",
-  "misfits": [
-    {
-      "source": "(A flaky white fish, like cod or halibut, or even salmon would work well here.)",
-      "problem": "Salmon is offered only in the introduction, with no amount. An \"or\" row would have to say \"amount not given\" beside 4 fillets of white fish.",
-      "did": "Put salmon in an \"or\" aside at the step that seasons the fish."
-    }
-  ],
   "recipes": [
     {
       "name": "Roasted Fish and Leeks Vinaigrette",
@@ -51,12 +44,11 @@
           "title": "Dry and season the fish",
           "instruction": "Pat the fish fillets dry, drizzle them with oil, and season with the salt and pepper.",
           "ingredients": [
-            {"qty": "4 (6-ounce) fillets", "item": "flaky white fish", "note": "skinless, such as cod or halibut"},
+            {"or": [{"qty": "4 (6-ounce) fillets", "item": "flaky white fish", "note": "skinless, such as cod or halibut"}, {"item": "salmon", "note": "would work well too, amount not given"}]},
             {"item": "extra-virgin olive oil", "note": "more, for drizzling"},
             {"qty": "1/2 teaspoon", "item": "kosher salt"},
             {"qty": "1/4 teaspoon", "item": "black pepper", "note": "freshly ground"}
           ],
-          "asides": [{"kind": "or", "text": "Even salmon would work well here in place of a flaky white fish."}],
           "makes": "seasoned fish",
           "source": ["4.1", "intro.4"]
         },
@@ -114,17 +106,22 @@
             {"step": "make-vinaigrette", "item": "red wine vinegar", "set": {"qty": "2 tablespoons"}},
             {"step": "make-vinaigrette", "item": "fresh parsley", "set": {"qty": "2 tablespoons"}},
             {"step": "make-vinaigrette", "item": "whole-grain mustard", "set": {"qty": "2 teaspoons"}},
-            {"step": "make-vinaigrette", "item": "kosher salt", "set": {"qty": "1/2 teaspoon"}}
+            {"step": "make-vinaigrette", "item": "kosher salt", "set": {"qty": "1/2 teaspoon"}},
+            {"step": "make-vinaigrette", "item": "black pepper", "set": {"note": "a few grinds, doubled"}}
           ]
         },
         {
-          "says": "The leeks never got crisp for two readers, one of whom wondered if it was their oven. Another cooked them for longer, and some were crispy and some not.",
+          "says": "The leeks never got crisp for two readers. One wondered if it was their oven, and the other had made a third of the recipe and added some chopped potatoes. Another cooked them for longer, and some were crispy and some not.",
           "tried": [4, 17, 19]
         },
         {
           "says": "To help the leeks crisp, one reader plans to prepare them earlier next time, so that they have time to dry before roasting.",
           "said": [5],
-          "change": [{"step": "wash-leeks", "replace": ["paper towel.", "paper towel. Do this ahead, so that the leeks have time to dry before roasting."]}]
+          "change": [
+            {"step": "wash-leeks", "replace": ["Heat the oven and wash the leeks", "Wash the leeks ahead of time"]},
+            {"step": "wash-leeks", "replace": ["Heat the oven to 400°F. Put the sliced leeks", "Do this ahead, so that the leeks have time to dry before roasting. Put the sliced leeks"]},
+            {"step": "roast-leeks", "replace": ["Put the leeks on a sheet pan", "Heat the oven to 400°F. Put the leeks on a sheet pan"]}
+          ]
         },
         {"says": "One reader’s brother found the leeks more crispy than not, and would cut them thicker. The reader disagrees.", "said": [19]},
         {
@@ -149,8 +146,8 @@
           ]
         },
         {
-          "says": "Two readers found it tasteless and not worth the effort. One said the vinaigrette did not redeem the halibut, and the other, who used cod, called it just a standard vinaigrette. Another called the flavors subtle but the vinaigrette tasty. To another, this is bistro food with strong salty, sour and herbal flavors.",
-          "tried": [8, 15, 20],
+          "says": "Two readers found it tasteless and not worth the effort. One said the vinaigrette did not redeem the halibut, and the other, who used cod, called it just a standard vinaigrette. A third, who also used halibut, would not spend the time and effort again, though they found the dressing delicious. Another called the flavors subtle but the vinaigrette tasty. To another, this is bistro food with strong salty, sour and herbal flavors.",
+          "tried": [8, 15, 17, 20],
           "against": [13]
         },
         {"says": "One reader found the sauce overly tart, and a little sugar did not help. They had used regular Dijon mustard because they had no whole-grain.", "tried": [4]},
@@ -199,10 +196,11 @@
             {"step": "roast-leeks", "replace": ["Put the leeks on a sheet pan with the capers,", "Put the leeks on a sheet pan with the green pepper, asparagus, capers,"]}
           ]
         },
+        {"says": "One reader halved new potatoes, boiled them briefly, dressed them in olive oil, salt and pepper, and baked them with the fish, which was salmon. Another chopped up a couple of baby gold potatoes and added them to the dish.", "tried": [4, 11]},
         {"says": "One reader pan-roasted everything, and it still came out great.", "tried": [8]},
         {"says": "With the leeks bought already chopped, or prepared ahead of time, the rest of the dish comes together quickly, one reader says. They find it easy, but elegant enough for a weeknight dinner party.", "tried": [6]},
         {
-          "says": "It definitely needs a side dish, one reader says. Others served it with white rice; roasted potatoes and a green salad; French bread and stewed kale; braised greens and new potatoes; new potatoes and a blue cheese coleslaw; or a lemony potato salad. The one who made the potato salad would choose something to soak up the leeks and sauce next time: rice, parsley and butter egg noodles, or mashed potatoes.",
+          "says": "It definitely needs a side dish, one reader says. Others served it with white rice; roasted potatoes and a green salad; French bread and stewed kale; braised greens, new potatoes and a crisp Sauvignon Blanc; a blue cheese coleslaw; or a lemony potato salad. The one who made the potato salad would choose something to soak up the leeks and sauce next time: rice, parsley and butter egg noodles, or mashed potatoes.",
           "tried": [2, 6, 8, 11, 12, 13, 16]
         }
       ]

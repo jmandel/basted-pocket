@@ -1,6 +1,18 @@
 {
   "id": "3856781f9fd0b8b1",
   "sourceHash": "c4f7ea52c121",
+  "misfits": [
+    {
+      "source": "If using a good nonstick pan don’t stir the rice and you’ll get some good crispy rice near the bottom.",
+      "problem": "A reader change can alter steps but not the equipment list, which still says Dutch oven.",
+      "did": "Changed the pan in the first step’s instruction only."
+    },
+    {
+      "source": "1 lime, quartered … Squeeze 2 lime quarters over the spinach … Squeeze the remaining lime quarters over the salmon",
+      "problem": "\"Quarter\" is not a unit, so two quarters of a lime cannot be an amount.",
+      "did": "Gave each step 1/2 lime, cut into quarters, which could be read as cutting the half into four."
+    }
+  ],
   "recipes": [
     {
       "name": "One-Pot Miso-Turmeric Salmon and Coconut Rice",
@@ -74,9 +86,18 @@
       ],
       "readers": [
         {
-          "says": "Readers do not agree about whether the rice needs a head start. One says the recipe should make it clear that the spinach and salmon go in as soon as the rice has come to a boil and been stirred, and thinks the recipe is fantastic. Another points out that the rice has already been cooking while it comes to a boil, for about 5 minutes longer than the fish in all, and worries more that the fish will overcook. Others doubt it: one says 16 minutes is not enough to cook rice. Another finds that rice needs at least 20 to 25 minutes, then 5 to 10 minutes off the heat, so would add the salmon after about 10 to 15 minutes.",
+          "says": "Readers do not agree about whether the rice needs a head start. One says the recipe should make it clear that the spinach and salmon go in as soon as the rice has come to a boil and been stirred, and thinks the recipe is fantastic. Another points out that the rice has already been cooking while it comes to a boil, for about 5 minutes longer than the fish in all, and worries more that the fish will overcook. Others doubt it: one says 16 minutes is not enough to cook rice. Another finds that even soaked rice needs at least 20 to 25 minutes, then 5 to 10 minutes off the heat, so would add the salmon after about 10 to 15 minutes.",
           "tried": [23],
           "said": [17, 18, 25]
+        },
+        {
+          "says": "One reader highly recommends soaking the rice for at least an hour before you cook it, which softens it so that it cooks more quickly.",
+          "said": [17],
+          "change": [
+            {"step": "start-rice", "replace": ["In a large Dutch oven or other large heavy pot with a tight-fitting lid, combine", "Soak the rice for at least 1 hour. In a large Dutch oven or other large heavy pot with a tight-fitting lid, combine"]},
+            {"step": "start-rice", "replace": ["Bring the coconut rice to a boil", "Soak the rice for at least 1 hour, then bring it to a boil"]},
+            {"step": "start-rice", "minutes": {"wait": 60, "atLeast": true}}
+          ]
         },
         {
           "says": "One reader cooked the rice for 10 minutes before adding the spinach and salmon, then cooked everything for another 12 to 15 minutes. They do not like overdone salmon, and this worked well, though the spinach turned kind of brown and lifeless.",

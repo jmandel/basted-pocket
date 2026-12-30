@@ -4,13 +4,6 @@
   "corrections": [
     "The recipe points to tips about the chicken and the barley that were not saved. The original page has them."
   ],
-  "misfits": [
-    {
-      "source": "Add the onion, carrots and a few pinches of salt to the saucepan.",
-      "problem": "The site cannot read \"a few pinches\" as an amount.",
-      "did": "Wrote \"a few pinches\" in the note."
-    }
-  ],
   "recipes": [
     {
       "name": "Chicken, Vegetable and Barley Soup",
@@ -77,7 +70,7 @@
           "ingredients": [
             {"from": "pot of chicken and ginger"},
             {"from": "cut onion and carrots"},
-            {"item": "salt", "note": "a few pinches"}
+            {"qty": "a few pinches", "item": "salt"}
           ],
           "makes": "pot of chicken and vegetables",
           "source": ["3.1", "3.2", "3.3"]
@@ -143,7 +136,7 @@
       ],
       "readers": [
         {
-          "says": "Readers disagree about how much flavor the broth has. One found the soup pretty bland, and another found the broth subtle and leaned on the condiments. Two more expect slightly flavored water, or not much taste without a lot of salt, from so few drumsticks or so short a cooking time. One doubts that 4 drumsticks can make a rich broth with 8 cups of water. Against that, one called the broth delicious, light and flavorful, and had added a couple of chicken feet. Another, who followed the recipe exactly with 5 drumsticks, called the soup amazing with soy sauce and lemon.",
+          "says": "Readers disagree about how much flavor the broth has. One found the soup pretty bland, and another found the broth subtle and leaned on the condiments. Two more expect slightly flavored water, or not much taste without a lot of salt, from so few drumsticks or so short a cooking time. One of those two says it would take at least a couple of rotisserie chicken carcasses. Another doubts that 4 drumsticks can make a rich broth with 8 cups of water. Against that, one called the broth delicious, light and flavorful, and had used thighs and a couple of chicken feet. Another, who followed the recipe exactly with 5 drumsticks, called the soup amazing with soy sauce and lemon.",
           "tried": [12, 24],
           "said": [18, 26, 28],
           "against": [11, 19]
@@ -154,6 +147,7 @@
           "said": [3],
           "change": [
             {"step": "boil-water", "item": "water", "set": {"item": "chicken broth"}},
+            {"step": "boil-water", "replace": ["Bring the water to a boil in", "Bring the broth to a boil in"]},
             {"step": "boil-water", "replace": ["Bring the water to a boil", "Bring the broth to a boil"]},
             {"step": "boil-water", "makes": "boiling broth"},
             {"step": "boil-chicken", "item": "boiling water", "remove": true},
@@ -169,6 +163,12 @@
             {"step": "boil-water", "item": "water", "set": {"qty": "4 cups"}},
             {"step": "boil-water", "add": {"qty": "4 cups", "item": "chicken bone broth"}},
             {"step": "boil-water", "replace": ["Bring the water to a boil in", "Bring the water and broth to a boil in"]},
+            {"step": "boil-water", "replace": ["Bring the water to a boil", "Bring the water and broth to a boil"]},
+            {"step": "boil-water", "makes": "boiling water and broth"},
+            {"step": "boil-chicken", "item": "boiling water", "remove": true},
+            {"step": "boil-chicken", "add": {"from": "boiling water and broth"}},
+            {"step": "boil-chicken", "replace": ["to the boiling water", "to the boiling water and broth"]},
+            {"step": "simmer-carrots", "replace": ["When the water returns", "When the liquid returns"]},
             {"step": "cut-vegetables", "item": "fresh ginger", "set": {"note": "scrubbed or peeled; the reader will use more, amount not given"}}
           ]
         },
@@ -178,7 +178,8 @@
           "said": [5],
           "change": [
             {"step": "boil-water", "add": {"item": "chicken base", "note": "amount not given"}},
-            {"step": "boil-water", "replace": ["Bring the water to a boil in", "Bring the water and chicken base to a boil in"]}
+            {"step": "boil-water", "replace": ["Bring the water to a boil in", "Bring the water and chicken base to a boil in"]},
+            {"step": "boil-water", "replace": ["Bring the water to a boil", "Bring the water and chicken base to a boil"]}
           ]
         },
         {
@@ -192,7 +193,7 @@
           "said": [16, 17]
         },
         {
-          "says": "One reader suggests cooking the barley separately, to your taste, and adding it when you serve. Another remembers their grandmother cooking pasta on the side for her chicken soup, so that the leftovers did not turn mushy and starchy.",
+          "says": "One reader suggests cooking the barley separately, to your taste, and adding it when you serve. Another remembers their grandmother cooking pasta on the side for her chicken soup, so that the starch in the leftover soup did not turn mushy.",
           "said": [3, 27],
           "change": [
             {"step": "simmer-barley", "item": "pearled barley", "remove": true},
@@ -203,6 +204,7 @@
               "step": "simmer-barley",
               "addStep": {
                 "id": "cook-barley",
+                "during": "simmer-barley",
                 "title": "Cook the barley separately",
                 "instruction": "Cook the barley in a separate pot until it is done to your taste.",
                 "minutes": {"wait": "until ready"},
@@ -211,7 +213,8 @@
               }
             },
             {"step": "serve", "add": {"from": "cooked barley"}},
-            {"step": "serve", "replace": ["Divide the soup among bowls, discarding the ginger.", "Divide the soup among bowls, discarding the ginger, and add the cooked barley."]}
+            {"step": "serve", "replace": ["Divide the soup among bowls, discarding the ginger.", "Divide the soup among bowls, discarding the ginger, and add the cooked barley."]},
+            {"recipe": {"equipment": [{"item": "large saucepan", "qty": "1"}, {"item": "saucepan", "qty": "1", "note": "for the barley"}]}}
           ]
         },
         {
@@ -247,7 +250,7 @@
           "said": [21]
         },
         {
-          "says": "You cannot make a chicken soup in half an hour, one reader argues, because it takes 6 hours to draw everything out of the bones. Another agrees, and would cook bones or a carcass down slowly and freeze the broth.",
+          "says": "You cannot make a chicken soup in half an hour, one reader argues, because it takes 6 hours to draw the nutrients and collagen out of the bones. They add that drumsticks have no collagen at all. Another agrees, and would cook bones or a carcass down slowly and freeze the broth.",
           "said": [26, 29]
         },
         {

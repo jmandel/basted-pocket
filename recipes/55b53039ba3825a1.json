@@ -1,0 +1,260 @@
+{
+  "id": "55b53039ba3825a1",
+  "sourceHash": "ea1e5a3fadbb",
+  "recipes": [
+    {
+      "name": "Microwave Sticky Toffee Pudding",
+      "yield": "Serves 1 to 2",
+      "totalMinutes": 10,
+      "equipment": [
+        {"item": "microwave"},
+        {"item": "microwave-safe bowl or ramekin", "qty": "1", "grows": true, "note": "holding at least 12 fluid ounces (1 1/2 cups)"},
+        {"item": "small bowl or mug", "qty": "1", "note": "for the sauce"}
+      ],
+      "steps": [
+        {
+          "id": "make-sauce",
+          "part": "Caramel sauce",
+          "title": "Make the caramel sauce",
+          "instruction": "In a small bowl or mug, melt the butter in the microwave, about 30 seconds. Add the brown sugar, cream and salt. Microwave in 30-second bursts, stirring between each, until the sugar is melted and the mixture comes together into a sauce, 30 seconds to 1 minute. Set aside. The sauce will thicken as it sits.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "unsalted butter"},
+            {"qty": "2 tablespoons", "item": "dark brown sugar"},
+            {"qty": "1 tablespoon", "item": "heavy cream"},
+            {"qty": "1 pinch", "item": "salt"}
+          ],
+          "makes": "caramel sauce",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "mash-dates",
+          "part": "Cake",
+          "title": "Heat and mash the dates",
+          "instruction": "In a microwave-safe bowl or ramekin that holds at least 12 fluid ounces (1 1/2 cups), combine the dates, butter, cream and baking soda. Microwave until the butter has melted, 30 seconds to 1 minute. Mash the dates with a fork until broken down.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "2", "item": "Medjool dates", "note": "pitted and chopped"},
+            {"qty": "1 tablespoon", "item": "unsalted butter"},
+            {"qty": "2 tablespoons", "item": "heavy cream"},
+            {"qty": "1/4 teaspoon", "item": "baking soda"}
+          ],
+          "makes": "mashed date mixture",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "cook-cake",
+          "part": "Cake",
+          "title": "Mix and microwave the cake",
+          "instruction": "Add the flour, brown sugar, cinnamon and salt to the date mixture, and stir just until combined. Spread the batter into an even layer. Microwave until the top is just set, 45 seconds to 1 minute.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "mashed date mixture"},
+            {"qty": "1/4 cup", "also": "28 g", "item": "all-purpose flour"},
+            {"qty": "1 tablespoon", "item": "dark brown sugar"},
+            {"qty": "1/8 teaspoon", "item": "ground cinnamon"},
+            {"qty": "1 pinch", "item": "salt"}
+          ],
+          "makes": "warm cake",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Top the cake and eat it warm",
+          "instruction": "Dollop the cake with sour cream, vanilla ice cream or whipped cream. The cold topping is a welcome contrast to the warm cake, and helps temper the sweetness. Drizzle with the caramel sauce. If you like, add a few toasted pecans for a nice crunch. Eat warm.",
+          "ingredients": [
+            {"from": "warm cake"},
+            {"or": [{"item": "sour cream"}, {"item": "vanilla ice cream"}, {"item": "whipped cream"}], "note": "for serving"},
+            {"from": "caramel sauce"},
+            {"item": "pecans", "note": "a few, toasted", "optional": true}
+          ],
+          "source": ["3.4", "3.5", "intro.3", "intro.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This speedy take on sticky toffee pudding is a bowl of soft, date-flecked cake draped in a brown sugary sauce. It takes just 10 minutes, is made for one or two people, and needs only the microwave, not the oven.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers found it very sweet. For one the full amount of sauce was overwhelming and way too sweet. Another called it sickeningly sweet, and another says that five were made and none of them ever want it again. One who enjoyed it found it quite sweet, and liked it with crème fraîche. Another found it perfectly sweet.",
+          "tried": [2, 15, 25, 26],
+          "against": [23]
+        },
+        {
+          "says": "One reader made half the sauce the second and third times, and found it near perfect.",
+          "tried": [2],
+          "change": [
+            {"step": "make-sauce", "item": "unsalted butter", "set": {"qty": "1/2 tablespoon"}},
+            {"step": "make-sauce", "item": "dark brown sugar", "set": {"qty": "1 tablespoon"}},
+            {"step": "make-sauce", "item": "heavy cream", "set": {"qty": "1/2 tablespoon"}}
+          ]
+        },
+        {
+          "says": "To make the cake richer, the same reader used 3 dates the third time, still with half the sauce. The extra date dried the batter out a bit, so they added 1/2 tablespoon more cream to the cake. They call this the winning combination.",
+          "tried": [2],
+          "change": [
+            {"step": "make-sauce", "item": "unsalted butter", "set": {"qty": "1/2 tablespoon"}},
+            {"step": "make-sauce", "item": "dark brown sugar", "set": {"qty": "1 tablespoon"}},
+            {"step": "make-sauce", "item": "heavy cream", "set": {"qty": "1/2 tablespoon"}},
+            {"step": "mash-dates", "item": "Medjool dates", "set": {"qty": "3"}},
+            {"step": "mash-dates", "item": "heavy cream", "set": {"qty": "2 1/2 tablespoons"}}
+          ]
+        },
+        {
+          "says": "One reader who found it far too sweet would make half the sauce and use half the sugar in the cake if they tried it again.",
+          "said": [25],
+          "change": [
+            {"step": "make-sauce", "item": "unsalted butter", "set": {"qty": "1/2 tablespoon"}},
+            {"step": "make-sauce", "item": "dark brown sugar", "set": {"qty": "1 tablespoon"}},
+            {"step": "make-sauce", "item": "heavy cream", "set": {"qty": "1/2 tablespoon"}},
+            {"step": "cook-cake", "item": "dark brown sugar", "set": {"qty": "1/2 tablespoon"}}
+          ]
+        },
+        {
+          "says": "One reader made half the recipe, with 2% milk because they had no cream, and half the sugar. It was an excellent single serving, especially the sauce. They would try it with cream next time.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader needed to microwave the cake for about 15 seconds longer.",
+          "tried": [2],
+          "change": [{"step": "cook-cake", "replace": ["45 seconds to 1 minute", "1 minute to 1 minute 15 seconds"]}]
+        },
+        {
+          "says": "One reader found it inedible, with far too much baking soda.",
+          "tried": [8]
+        },
+        {
+          "says": "One reader would leave out the cinnamon next time, as a matter of personal preference.",
+          "said": [7],
+          "change": [
+            {"step": "cook-cake", "item": "ground cinnamon", "remove": true},
+            {"step": "cook-cake", "replace": ["Add the flour, brown sugar, cinnamon and salt", "Add the flour, brown sugar and salt"]}
+          ]
+        },
+        {
+          "says": "Three readers shared it between two people, and one of them found it just the right size, though another could have eaten it all. One more says it does not serve 2, just 1.",
+          "tried": [7, 17, 26],
+          "against": [10]
+        },
+        {
+          "says": "One reader’s brown sugar was rock hard. They say to stir it into the hot date, cream and butter mixture before adding the flour and cinnamon, and it will crumble and melt in pretty well.",
+          "tried": [19],
+          "change": [
+            {"step": "mash-dates", "add": {"qty": "1 tablespoon", "item": "dark brown sugar"}},
+            {"step": "mash-dates", "replace": ["Mash the dates with a fork until broken down.", "Mash the dates with a fork until broken down. While the mixture is hot, stir in the brown sugar so that it crumbles and melts."]},
+            {"step": "cook-cake", "item": "dark brown sugar", "remove": true},
+            {"step": "cook-cake", "replace": ["Add the flour, brown sugar, cinnamon and salt", "Add the flour, cinnamon and salt"]}
+          ]
+        },
+        {"says": "One reader made two batches in 14-ounce mugs. The sauce thickened just right while they followed the rest of the recipe.", "tried": [19]},
+        {
+          "says": "One reader had no Medjool dates, and used 4 of the smaller Deglet Noor ones.",
+          "tried": [23],
+          "change": [{"step": "mash-dates", "item": "Medjool dates", "set": {"qty": "4", "item": "Deglet Noor dates"}}]
+        },
+        {
+          "says": "One reader’s dates were old and dry, and mashing did not do much to them. Next time they will likely add date syrup, to make sure the batter is sweet.",
+          "tried": [24]
+        },
+        {
+          "says": "Two readers used mashed banana instead of the dates. With half a banana it came out perfect, says one, who calls it caramel banana cake. The other used a banana that had been frozen, and found it still good but not authentic. A third suggests banana to someone with an allergy to dates, and has an excellent sticky toffee pudding recipe made with it.",
+          "tried": [16, 30],
+          "said": [22],
+          "change": [
+            {"step": "mash-dates", "item": "Medjool dates", "set": {"qty": "1/2", "item": "banana", "note": "mashed"}},
+            {"step": "mash-dates", "replace": ["Heat and mash the dates", "Heat the banana mixture"]},
+            {"step": "mash-dates", "replace": ["combine the dates, butter,", "combine the banana, butter,"]},
+            {"step": "mash-dates", "replace": [" Mash the dates with a fork until broken down.", ""]},
+            {"step": "mash-dates", "makes": "banana mixture"},
+            {"step": "cook-cake", "item": "mashed date mixture", "remove": true},
+            {"step": "cook-cake", "add": {"from": "banana mixture"}},
+            {"step": "cook-cake", "replace": ["to the date mixture", "to the banana mixture"]}
+          ]
+        },
+        {
+          "says": "One reader says the dates are essential, because the brown sugar heightens their natural caramel flavor. You could use prunes instead, they say, but that is not sticky toffee pudding.",
+          "said": [18]
+        },
+        {
+          "says": "Two readers used Bob’s Red Mill 1:1 gluten-free flour, with good results. One used a little less flour and a little more liquid. The other says to expect to add another splash of cream, and maybe some more sugar. They think the batter should pour slowly, like a traditional cake batter.",
+          "tried": [24, 29],
+          "change": [
+            {"step": "cook-cake", "item": "all-purpose flour", "set": {"item": "gluten-free flour", "note": "1:1 blend"}},
+            {"step": "cook-cake", "add": {"item": "heavy cream", "note": "a splash more, if needed"}},
+            {"step": "cook-cake", "replace": ["and stir just until combined.", "and stir just until combined. If the batter is too thick to pour slowly, like a traditional cake batter, add another splash of cream."]}
+          ]
+        },
+        {
+          "says": "One reader had no all-purpose flour, and used the same amount of almond flour. They thought it was amazing.",
+          "tried": [12],
+          "change": [{"step": "cook-cake", "item": "all-purpose flour", "set": {"item": "almond flour", "also": null}}]
+        },
+        {
+          "says": "One reader used an unsweetened oat creamer in place of the cream, along with gluten-free flour and jaggery, and found it perfectly delicious.",
+          "tried": [29],
+          "change": [
+            {"step": "make-sauce", "item": "heavy cream", "set": {"item": "oat creamer", "note": "unsweetened"}},
+            {"step": "mash-dates", "item": "heavy cream", "set": {"item": "oat creamer", "note": "unsweetened"}}
+          ]
+        },
+        {
+          "says": "One reader used coconut sugar, and the sauce turned out just fine.",
+          "tried": [24],
+          "change": [
+            {"step": "make-sauce", "item": "dark brown sugar", "set": {"item": "coconut sugar"}},
+            {"step": "make-sauce", "replace": ["Add the brown sugar,", "Add the coconut sugar,"]},
+            {"step": "cook-cake", "item": "dark brown sugar", "set": {"item": "coconut sugar"}},
+            {"step": "cook-cake", "replace": ["Add the flour, brown sugar,", "Add the flour, coconut sugar,"]}
+          ]
+        },
+        {
+          "says": "One reader used fresh date palm jaggery from India instead of the brown sugar.",
+          "tried": [29],
+          "change": [
+            {"step": "make-sauce", "item": "dark brown sugar", "set": {"item": "jaggery", "note": "date palm"}},
+            {"step": "make-sauce", "replace": ["Add the brown sugar,", "Add the jaggery,"]},
+            {"step": "cook-cake", "item": "dark brown sugar", "set": {"item": "jaggery", "note": "date palm"}},
+            {"step": "cook-cake", "replace": ["Add the flour, brown sugar,", "Add the flour, jaggery,"]}
+          ]
+        },
+        {
+          "says": "Two readers topped it with crème fraîche. One found it a perfect creamy, tangy counterpoint to the sweet sauce.",
+          "tried": [21, 26],
+          "change": [
+            {"step": "serve", "item": "sour cream", "remove": true},
+            {"step": "serve", "add": {"item": "crème fraîche", "note": "for serving"}},
+            {"step": "serve", "replace": ["with sour cream, vanilla ice cream or whipped cream", "with crème fraîche"]}
+          ]
+        },
+        {
+          "says": "Two readers had it with plain yogurt. One did so to cut the sweetness a little. The other had nothing else, and says it really deserves vanilla ice cream.",
+          "tried": [23, 29],
+          "change": [
+            {"step": "serve", "item": "sour cream", "remove": true},
+            {"step": "serve", "add": {"item": "plain yogurt", "note": "for serving"}},
+            {"step": "serve", "replace": ["with sour cream, vanilla ice cream or whipped cream", "with plain yogurt"]}
+          ]
+        },
+        {"says": "One reader let the cake cool just a touch, then topped it with honeycomb ice cream.", "tried": [12]},
+        {
+          "says": "One reader whipped the rest of a small carton of heavy cream with a splash of vanilla, and dolloped it on top.",
+          "tried": [19]
+        },
+        {
+          "says": "For leftover heavy cream, one reader suggests a splash in scrambled eggs or at the end of potato leek soup, or using it in mashed potatoes, mac and cheese, chicken pot pie, penne alla vodka, ice cream or chocolate ganache.",
+          "said": [20]
+        },
+        {
+          "says": "One reader liked it, but got a stomachache soon after, and says to watch out if, like them, you do not eat much dairy. They wonder what adding some oats would do.",
+          "tried": [13]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [3, 4, 5, 6, 9, 11, 14, 27, 28]
+}

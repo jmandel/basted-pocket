@@ -53,23 +53,23 @@
             {"qty": "1 tablespoon", "item": "lime juice"},
             {"or": [
               {"qty": "1/4 teaspoon", "item": "crushed red pepper"},
-              {"item": "bird’s-eye chile", "note": "thinly sliced, for a jolt of heat, amount not given"}
+              {"item": "bird’s eye chile", "note": "thinly sliced, for a jolt of heat, amount not given"}
             ]},
             {"qty": "1 tablespoon", "item": "unsalted butter"},
             {"item": "salt", "note": "to season"},
             {"item": "black pepper", "note": "to season"},
             {"qty": "1/2 cup", "item": "cilantro", "note": "coarsely chopped"}
           ],
-          "makes": "pork and cabbage",
+          "makes": "cabbage stir-fry",
           "source": ["4.1", "4.2", "4.3", "intro.4"]
         },
         {
           "id": "serve",
           "title": "Serve over rice",
-          "instruction": "Divide the rice among bowls and spoon the pork and cabbage over it. Top with more cilantro, and serve with lime wedges for squeezing over.",
+          "instruction": "Divide the rice among bowls and spoon the stir-fry over it. Top with more cilantro, and serve with lime wedges for squeezing over.",
           "ingredients": [
             {"item": "rice", "note": "cooked, such as short-grain white or brown, for serving"},
-            {"from": "pork and cabbage"},
+            {"from": "cabbage stir-fry"},
             {"item": "cilantro", "note": "more, for garnish"},
             {"item": "lime", "note": "cut into wedges, for serving"}
           ],
@@ -99,10 +99,11 @@
         },
         {"says": "One reader used Squid Brand fish sauce, from H Mart.", "tried": [21]},
         {
-          "says": "One reader thinks the dish needs a great deal more seasoning. They suggest doubling the fish sauce, and maybe adding a healthy dose of hoisin.",
+          "says": "One reader thinks the dish needs a great deal more seasoning. They suggest doubling the fish sauce.",
           "said": [4],
           "change": [{"step": "combine", "item": "fish sauce", "set": {"qty": "2 tablespoons"}}]
         },
+        {"says": "The same reader suggests maybe adding a healthy dose of hoisin as well.", "said": [4]},
         {
           "says": "Do not be shy with the lime juice and fish sauce, one reader says. They really sing here, and blend nicely with the buttery cabbage.",
           "tried": [24]
@@ -110,7 +111,7 @@
         {
           "says": "One reader used the juice of a whole lime.",
           "tried": [21],
-          "change": [{"step": "combine", "item": "lime juice", "set": {"qty": "1 whole lime"}}]
+          "change": [{"step": "combine", "item": "lime juice", "set": {"qty": "1", "item": "lime", "note": "juiced"}}]
         },
         {
           "says": "One reader had no fish sauce, and used a bit of soy sauce and Worcestershire sauce.",
@@ -148,8 +149,9 @@
           ]
         },
         {
-          "says": "Several readers cooked this in a wok or a Dutch oven, and one found a large frying pan too full to stir comfortably. The one who used a wok got a good char on the cabbage, which added another layer of flavor, and it kept the pan from being crowded. Another used a large enameled Dutch oven for the best sear.",
-          "tried": [5, 16, 21, 26],
+          "says": "Several readers cooked this in a wok or a Dutch oven. Another will do that next time, because a large frying pan was a little too full to stir comfortably. The one who used a wok got a good char on the cabbage, which added another layer of flavor, and it kept the pan from being crowded. One used a large enameled Dutch oven to get the most sear and flavor.",
+          "tried": [5, 21, 26],
+          "said": [16],
           "change": [{"step": "cook-pork", "replace": ["In a 12-inch nonstick skillet,", "In a wok or a large Dutch oven,"]}]
         },
         {

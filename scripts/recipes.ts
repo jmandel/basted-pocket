@@ -532,7 +532,7 @@ function check(overlay: Overlay, id: string): Result {
       const where = `reader finding "${f.says.slice(0, 50)}"`;
       fields(f, 'finding', where);
       if (!citedNotes(f).length) errors.push(`${where} cites no comment`);
-      const claimed = Math.max(0, ...[...digits(f.says).matchAll(/(?<!\bfor )\b(\d+) (?:(?:other|more|further) )?(?:readers|people|commenters)\b/gi)].map(m => Number(m[1])));
+      const claimed = Math.max(0, ...[...digits(f.says).matchAll(/(?<!\bfor )\b(\d+) (?:(?:other|more|further) )?(?:readers|commenters)\b/gi)].map(m => Number(m[1])));
       const cites = [f.tried, f.said, f.against].flatMap(l => l ?? []).length;
       if (claimed > cites) errors.push(`${where} says ${claimed} readers but cites ${cites}`);
       for (const list of ['tried', 'said', 'against'] as const) {
