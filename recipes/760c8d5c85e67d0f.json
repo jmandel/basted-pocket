@@ -1,0 +1,318 @@
+{
+  "id": "760c8d5c85e67d0f",
+  "sourceHash": "37527df9064b",
+  "recipes": [
+    {
+      "name": "Lemony Chicken-Feta Meatball Soup With Spinach",
+      "yield": "Serves 4",
+      "totalMinutes": 30,
+      "equipment": [{"item": "large Dutch oven or wide pot", "qty": "1"}],
+      "buy": [{"qty": "2", "item": "lemons", "note": "{1} juiced and {1} cut into wedges for serving", "gives": ["lemon juice", "lemon"]}],
+      "steps": [
+        {
+          "id": "shape-meatballs",
+          "title": "Mix and shape the meatballs",
+          "instruction": "Set aside about {2 tablespoons} of the dill for garnish. In a medium bowl, gently combine the rest of the dill with everything else, without squeezing too hard or overworking the meat. Lightly wet your palms and shape the mixture into small balls about 1 1/2 inches across, a little smaller than a golf ball. You will have approximately {25} balls.",
+          "ingredients": [
+            {"or": [
+              {"qty": "1 pound", "item": "ground chicken", "note": "preferably dark meat"},
+              {"qty": "1 pound", "item": "ground turkey", "note": "preferably dark meat"}
+            ]},
+            {"qty": "1/2 cup", "item": "feta", "note": "crumbled"},
+            {"qty": "1/4 cup", "item": "old-fashioned rolled oats"},
+            {"qty": "1/2 small", "item": "red onion", "note": "grated, then squeezed with a paper towel to remove excess liquid"},
+            {"qty": "1/3 cup", "item": "fresh dill", "note": "packed leaves and fine stems, finely chopped"},
+            {"qty": "1 tablespoon", "item": "ground cumin"},
+            {"qty": "1/2 teaspoon", "item": "ground turmeric"},
+            {"qty": "1 teaspoon", "item": "kosher salt"}
+          ],
+          "asides": [{"kind": "know", "text": "Rolled oats may look suspicious here, but used in place of breadcrumbs they help make a light and tender meatball."}],
+          "makes": ["raw meatballs", "reserved dill"],
+          "source": ["1.1", "1.2", "1.3", "1.4", "intro.1"]
+        },
+        {
+          "id": "cook-onion",
+          "title": "Soften the onion with the spices",
+          "instruction": "Heat the oil in a large Dutch oven or wide pot over medium heat until shimmering. Add the onion, season it with salt, and cook, stirring occasionally, until it begins to soften, about 2 minutes. Add the turmeric and red-pepper flakes, and stir until fragrant, about 30 seconds.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "1/2 small", "item": "red onion", "note": "diced"},
+            {"item": "kosher salt", "note": "for seasoning"},
+            {"qty": "1 tablespoon", "item": "ground turmeric"},
+            {"qty": "1/2 teaspoon", "item": "red-pepper flakes"}
+          ],
+          "makes": "spiced onion",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "brown-meatballs",
+          "title": "Brown the meatballs",
+          "instruction": "Push the onion to the sides of the pot as best you can, then add the meatballs. They will be close together, and that’s OK. Cook until browned on two sides, 5 to 7 minutes total.",
+          "minutes": {"active": 5},
+          "ingredients": [{"from": "spiced onion"}, {"from": "raw meatballs"}],
+          "makes": "browned meatballs",
+          "source": ["2.4", "2.5", "2.6"]
+        },
+        {
+          "id": "simmer-soup",
+          "title": "Simmer the soup",
+          "instruction": "Pour in the broth or water and the oats, then gently tilt the pot to the right and left to distribute them without disturbing the meatballs. Bring to a gentle boil, then immediately reduce the heat to keep an active simmer. Season with salt. Cook until the oats have softened and the meatballs are cooked through, about 4 minutes more. Stir gently now and then to make sure nothing is sticking to the bottom. The oats thicken the broth and give it a pleasant texture.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"from": "browned meatballs"},
+            {"or": [{"qty": "4 cups", "item": "chicken broth", "note": "low-sodium"}, {"qty": "4 cups", "item": "water"}]},
+            {"qty": "1/2 cup", "item": "old-fashioned rolled oats"},
+            {"item": "kosher salt", "note": "for seasoning"}
+          ],
+          "makes": "meatball soup",
+          "source": ["3.1", "3.2", "3.3", "3.4", "intro.2"]
+        },
+        {
+          "id": "finish",
+          "title": "Add the spinach and lemon, and serve",
+          "instruction": "Stir in the spinach and the juice of {1} lemon until the spinach is wilted, about 2 minutes more. Adjust the seasoning to taste. Spoon into bowls, and top with pepper and the reserved dill. Serve with the lemon wedges and more red-pepper flakes.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"from": "meatball soup"},
+            {"qty": "4 cups", "also": "about 5 ounces", "item": "baby spinach", "note": "packed"},
+            {"item": "lemon juice", "note": "from 1 lemon"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "for topping"},
+            {"from": "reserved dill"},
+            {"qty": "1", "item": "lemon", "note": "cut into wedges, for serving"},
+            {"item": "red-pepper flakes", "note": "more, for serving"}
+          ],
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "The meatballs swim in a lemony, spinach-filled broth that is comforting and light, perfect for lunch or dinner.", "source": ["intro.3"]},
+        {"title": "Leftovers", "text": "Serve any leftovers with a fresh squeeze of lemon juice to brighten the soup.", "source": ["intro.4"]}
+      ],
+      "readers": [
+        {
+          "says": "Two readers baked the meatballs on parchment at 400°F for 15 minutes instead of browning them in the pot. One says they brown evenly without breaking up, and then finished them in the broth. Another reader, who has made the soup a few times, tried baking them and will not again, because it made them tough. Cooked in the pot, they were moist and soft.",
+          "tried": [19, 20],
+          "against": [26],
+          "change": [
+            {
+              "step": "shape-meatballs",
+              "replace": [
+                "You will have approximately {25} balls.",
+                "You will have approximately {25} balls. Bake them on a parchment-lined baking sheet at 400°F for 15 minutes."
+              ]
+            },
+            {"step": "shape-meatballs", "replace": ["Mix and shape the meatballs", "Shape and bake the meatballs"]},
+            {"step": "shape-meatballs", "minutes": {"wait": 15}},
+            {"step": "shape-meatballs", "makes": ["baked meatballs", "reserved dill"]},
+            {"step": "brown-meatballs", "removeStep": true},
+            {"step": "simmer-soup", "item": "browned meatballs", "remove": true},
+            {"step": "simmer-soup", "add": {"from": "spiced onion"}},
+            {"step": "simmer-soup", "add": {"from": "baked meatballs"}},
+            {"step": "simmer-soup", "replace": ["Pour in the broth or water and the oats", "Add the baked meatballs to the onion. Pour in the broth or water and the oats"]},
+            {
+              "recipe": {
+                "equipment": [
+                  {"item": "large Dutch oven or wide pot", "qty": "1"},
+                  {"item": "baking sheet", "qty": "1", "grows": true, "note": "lined with parchment"}
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "says": "One reader argues against baking the meatballs: browning them beside the onions leaves chickeny goodness, fat and fond in the pot, which go into the broth. Another, who cooked theirs in the pot, found so much flavor in the brown bits.",
+          "tried": [16],
+          "said": [28]
+        },
+        {
+          "says": "One reader cooked the onion, spices and meatballs in a nonstick skillet, a tip from another cook. They added 1 cup of broth and simmered it all there for 4 minutes, then moved everything to the main pot of broth and oats. It made cleanup a breeze.",
+          "tried": [6],
+          "change": [
+            {"step": "cook-onion", "replace": ["in a large Dutch oven or wide pot", "in a nonstick skillet"]},
+            {"step": "brown-meatballs", "replace": ["to the sides of the pot", "to the sides of the skillet"]},
+            {
+              "step": "simmer-soup",
+              "replace": [
+                "Pour in the broth or water and the oats, then gently tilt the pot to the right and left to distribute them without disturbing the meatballs.",
+                "Add {1 cup} of the broth or water to the skillet and simmer for 4 minutes. In a large pot, combine the rest of the broth or water with the oats, then transfer everything from the skillet to the pot."
+              ]
+            },
+            {"recipe": {"equipment": [{"item": "nonstick skillet", "qty": "1"}, {"item": "large Dutch oven or wide pot", "qty": "1"}]}}
+          ]
+        },
+        {
+          "says": "The pot needs a wide base. Two dozen meatballs did not fit in one reader’s soup pot, so they sautéed half separately and added them back. Another had 18 meatballs, and all of them fit in a Dutch oven.",
+          "tried": [1, 30]
+        },
+        {"says": "One reader ended up with 18 meatballs and will make them a tad smaller next time. They will also make sure all the feta is well crumbled, because they had ignored some of the bigger pieces.", "tried": [3]},
+        {
+          "says": "Grating a red onion was not easy for one reader, who minced it instead, and that was fine. Another did not grate it either. They minced it finely, then smashed some of it with the side of the knife.",
+          "tried": [3, 22],
+          "change": [{"step": "shape-meatballs", "item": "red onion", "set": {"note": "finely minced"}}]
+        },
+        {"says": "Watch the heat when you sauté the onion, says one reader, whose onion burned a bit.", "tried": [22]},
+        {
+          "says": "Several readers put orzo in the soup in place of the oats, and kept the oats in the meatballs. One used 1/2 cup, for a more brothy finish, and says it is awesome.",
+          "tried": [20, 25, 26, 27],
+          "change": [
+            {"step": "simmer-soup", "item": "old-fashioned rolled oats", "set": {"item": "orzo"}},
+            {"step": "simmer-soup", "replace": ["the oats, then gently", "the orzo, then gently"]},
+            {"step": "simmer-soup", "replace": ["until the oats have softened", "until the orzo has softened"]},
+            {"step": "simmer-soup", "replace": [" The oats thicken the broth and give it a pleasant texture.", ""]}
+          ]
+        },
+        {
+          "says": "One household uses 1 cup of orzo in the soup in place of the oats, with 6 cups of stock, and does not add salt while it simmers. They describe silken-coated orzo sliding down your gullet.",
+          "tried": [17],
+          "change": [
+            {"step": "simmer-soup", "item": "old-fashioned rolled oats", "set": {"item": "orzo", "qty": "1 cup"}},
+            {"step": "simmer-soup", "item": "chicken broth", "remove": true},
+            {"step": "simmer-soup", "add": {"qty": "6 cups", "item": "chicken broth", "note": "low-sodium"}},
+            {"step": "simmer-soup", "item": "kosher salt", "remove": true},
+            {"step": "simmer-soup", "replace": ["the broth or water and the oats", "the broth and the orzo"]},
+            {"step": "simmer-soup", "replace": [" Season with salt.", ""]},
+            {"step": "simmer-soup", "replace": ["until the oats have softened", "until the orzo has softened"]},
+            {"step": "simmer-soup", "replace": [" The oats thicken the broth and give it a pleasant texture.", ""]}
+          ]
+        },
+        {
+          "says": "One reader used chickpea orzo (the Banza brand) in the soup and cooked it for about 6 minutes. They kept the oats in the meatballs.",
+          "tried": [3, 8],
+          "change": [
+            {"step": "simmer-soup", "item": "old-fashioned rolled oats", "set": {"item": "chickpea orzo"}},
+            {"step": "simmer-soup", "replace": ["the oats, then gently", "the orzo, then gently"]},
+            {"step": "simmer-soup", "replace": ["until the oats have softened", "until the orzo has softened"]},
+            {"step": "simmer-soup", "replace": ["about 4 minutes more", "about 6 minutes more"]},
+            {"step": "simmer-soup", "replace": [" The oats thicken the broth and give it a pleasant texture.", ""]},
+            {"step": "simmer-soup", "minutes": {"active": 6}}
+          ]
+        },
+        {
+          "says": "One reader put medium pasta shells in the broth instead of the oats, because their teenagers won’t go for a soup that is too brothy. They had not eaten it yet when they wrote.",
+          "tried": [4],
+          "change": [
+            {"step": "simmer-soup", "item": "old-fashioned rolled oats", "set": {"item": "medium shell pasta", "qty": null, "note": "amount not given"}},
+            {"step": "simmer-soup", "replace": ["the oats, then gently", "the pasta, then gently"]},
+            {"step": "simmer-soup", "replace": ["until the oats have softened", "until the pasta has softened"]},
+            {"step": "simmer-soup", "replace": [" The oats thicken the broth and give it a pleasant texture.", ""]}
+          ]
+        },
+        {
+          "says": "One reader used cooked quinoa in the soup instead of the oats, because they needed to use it up. It was perfect.",
+          "tried": [1],
+          "change": [
+            {"step": "simmer-soup", "item": "old-fashioned rolled oats", "set": {"item": "quinoa", "qty": null, "note": "cooked, amount not given"}},
+            {"step": "simmer-soup", "replace": ["the oats, then gently", "the quinoa, then gently"]},
+            {"step": "simmer-soup", "replace": ["until the oats have softened and the meatballs are cooked through", "until the meatballs are cooked through"]},
+            {"step": "simmer-soup", "replace": [" The oats thicken the broth and give it a pleasant texture.", ""]}
+          ]
+        },
+        {
+          "says": "One reader put bulgur in the soup instead of the oats, for thickness and a bit of extra heartiness. They call it a lovely addition, and say the oats worked surprisingly well in the meatballs.",
+          "tried": [10],
+          "change": [
+            {"step": "simmer-soup", "item": "old-fashioned rolled oats", "set": {"item": "bulgur"}},
+            {"step": "simmer-soup", "replace": ["the oats, then gently", "the bulgur, then gently"]},
+            {"step": "simmer-soup", "replace": ["until the oats have softened", "until the bulgur has softened"]},
+            {"step": "simmer-soup", "replace": [" The oats thicken the broth and give it a pleasant texture.", ""]}
+          ]
+        },
+        {"says": "One household has made it with the oats and with rice in their place, and prefers the oats. They call them unusual, but say the texture really works here.", "tried": [11]},
+        {
+          "says": "The oats in the broth divide readers. One, who was skeptical and doesn’t eat gluten, found the soup thick and yummy with them. Another says the oats disappear and make the broth a tiny bit thicker, though still brothy. A third did not like them at all, and says they felt slimy.",
+          "tried": [9, 16],
+          "against": [31]
+        },
+        {"says": "One reader skipped the oats. They also added celery with the onion and a splash of Marsala while the soup simmered, and call it so good.", "tried": [15]},
+        {"says": "One reader put all the oats in the meatballs by mistake, and they were still so good. Another took the advice of others and went light on the oats in the meatballs, but used all of them in the broth, and calls it the best soup they have ever had.", "tried": [9, 21]},
+        {
+          "says": "Two readers used 6 cups of broth. One of them also swapped the oats for 1 cup of orzo.",
+          "tried": [16, 17],
+          "change": [
+            {"step": "simmer-soup", "item": "chicken broth", "remove": true},
+            {"step": "simmer-soup", "add": {"or": [{"qty": "6 cups", "item": "chicken broth", "note": "low-sodium"}, {"qty": "6 cups", "item": "water"}]}}
+          ]
+        },
+        {
+          "says": "Two readers found the soup too salty. One, who used bouillon paste, found it way too salty and says to go for homemade broth. The other found it a bit salty, perhaps because of the feta and their vegetable broth, and will put less salt in the meat next time.",
+          "tried": [7, 22]
+        },
+        {"says": "The Better Than Bouillon chicken broth one reader used worked nicely.", "tried": [5]},
+        {
+          "says": "Two readers found the turmeric excessive or way too powerful, and could hardly taste anything else. One of them almost wants to leave it out next time.",
+          "tried": [7, 27]
+        },
+        {"says": "One reader, a newcomer who followed the recipe exactly, also found the soup too fatty and with a lot of dill. They would use ground turkey, and make sure it is lean.", "tried": [7]},
+        {"says": "One reader, who had not made the soup, would use a different herb, because they and their wife are not fans of dill.", "said": [18]},
+        {"says": "Readers who used turkey liked it. One had no idea ground turkey could be made into something so delicious, and one, who used dark meat, found the soup very flavorful and filling.", "tried": [1, 30]},
+        {
+          "says": "One reader made the meatballs with mild chicken sausage they had on hand, and left out the spices and grated onion. It was super delicious.",
+          "tried": [14],
+          "change": [
+            {"step": "shape-meatballs", "item": "ground chicken", "remove": true},
+            {"step": "shape-meatballs", "add": {"qty": "1 pound", "item": "chicken sausage", "note": "mild"}},
+            {"step": "shape-meatballs", "item": "red onion", "remove": true},
+            {"step": "shape-meatballs", "item": "ground cumin", "remove": true},
+            {"step": "shape-meatballs", "item": "ground turmeric", "remove": true}
+          ]
+        },
+        {
+          "says": "Three readers used kale instead of spinach. One says it gets less slimy and reheats really well, and one would do it again. The third likes baby kale here.",
+          "tried": [11, 16, 27],
+          "change": [
+            {"step": "finish", "item": "baby spinach", "set": {"item": "kale", "also": null}},
+            {"step": "finish", "replace": ["Add the spinach and lemon", "Add the kale and lemon"]},
+            {"step": "finish", "replace": ["Stir in the spinach", "Stir in the kale"]},
+            {"step": "finish", "replace": ["until the spinach is wilted", "until the kale is wilted"]}
+          ]
+        },
+        {
+          "says": "Three readers cooked celery with the onion. One slices it thin, for extra crunch, and one uses as much celery as onion.",
+          "tried": [15, 17, 20],
+          "change": [
+            {"step": "cook-onion", "add": {"item": "celery", "note": "amount not given"}},
+            {"step": "cook-onion", "replace": ["Add the onion, season it with salt, and cook, stirring occasionally, until it begins", "Add the onion and celery, season them with salt, and cook, stirring occasionally, until the onion begins"]}
+          ]
+        },
+        {"says": "If you feel like adding celery, one reader suggests fennel instead.", "said": [12]},
+        {"says": "One household tends to use more red pepper than the recipe says.", "tried": [17]},
+        {
+          "says": "Don’t skip the lemon, one reader says, because it really makes the soup special. One used an extra half lemon, and one got about 1/4 cup of juice from a large lemon, for a wonderful lemon flavor. Another calls the feta and lemon a winning combination.",
+          "tried": [3, 5, 16, 23]
+        },
+        {
+          "says": "One reader added a splash of Marsala while the soup simmered, along with celery, and left out the oats. Another suggests adding some white wine.",
+          "tried": [15],
+          "said": [29],
+          "change": [
+            {"step": "simmer-soup", "add": {"item": "Marsala", "note": "a splash"}},
+            {"step": "simmer-soup", "replace": ["Season with salt.", "Season with salt and add the Marsala."]}
+          ]
+        },
+        {
+          "says": "One reader stirred a spoonful of whole-milk Greek yogurt into each bowl, which smoothed the soup out perfectly.",
+          "tried": [24],
+          "change": [
+            {"step": "finish", "add": {"item": "Greek yogurt", "note": "whole-milk, a spoonful for each bowl"}},
+            {"step": "finish", "replace": ["and top with pepper", "add a spoonful of yogurt to each, and top with pepper"]}
+          ]
+        },
+        {
+          "says": "One reader finished the soup with extra crumbled feta on top.",
+          "tried": [6],
+          "change": [
+            {"step": "finish", "add": {"item": "feta", "note": "crumbled, extra, for topping"}},
+            {"step": "finish", "replace": ["pepper and the reserved dill", "pepper, the reserved dill and extra feta"]}
+          ]
+        },
+        {"says": "One reader’s partner added plain cooked egg noodles to his bowl, and loved the soup even more.", "tried": [22]},
+        {"says": "Readers served it with crusty bread, or with homemade sourdough rye and a salad.", "tried": [20, 23], "said": [29]},
+        {"says": "One reader plans to use the meatball mixture for grilled chicken patties, and thinks a tzatziki sauce would go well with them.", "said": [24]},
+        {"says": "Families liked it: one reader’s toddlers love it, and it was a hit with another’s extremely picky 11-year-old.", "tried": [11, 23]}
+      ]
+    }
+  ],
+  "readersSkipped": [2, 13]
+}

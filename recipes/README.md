@@ -84,6 +84,7 @@ bun run generate                     # build the site; recipe pages are in dist/
 ### Either/or
 
 - Use `or` when the source offers **different foods**. Write out every option in full, in the source's order; none of them is the main one. The page names the row after what the options have in common, and shows the amount once if they agree.
+- **One amount for several foods together** is `"mix"` beside `or`: `"all"` for "1 cup mixed parsley, dill and mint", `"any"` for "herb sprigs, in any combination" or "parsley or basil, or a mix". Each option has the whole amount, and the page shows it once.
 - If one option takes two foods together, make that option a list: garlic paste, or garlic *and* ginger is `"or": [{...paste}, [{...garlic}, {...ginger}]]`.
 - The **same food** in another state is a `note` when the catalog has one food for it, and an `or` when it has two (fresh and frozen peas). When each state has its own amount, such as 1 cup of rice or 3 cups cooked, use `or` with the state in each option's `note`. In another size or count it is `also`.
 - **Alternatives in one ingredient line share its amount:** "1/4 cup sesame seeds (or tahini)" is 1/4 cup of either. **A fallback named somewhere else, with no amount of its own,** gets none: put "amount not given" in its `note`, never the main one's amount.

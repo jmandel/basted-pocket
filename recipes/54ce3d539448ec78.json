@@ -1,0 +1,403 @@
+{
+  "id": "54ce3d539448ec78",
+  "sourceHash": "0587680cb53e",
+  "corrections": [
+    "The first step says to heat “the oil”, but the next one uses the “remaining tablespoon”. We put 2 of the 3 tablespoons in the first step."
+  ],
+  "misfits": [
+    {
+      "source": "10-15 frozen cylindrical rice cakes (optional), or rice noodles, or pasta, or steamed rice",
+      "problem": "Only the rice cakes have an amount, and it cannot be meant for the other options, though the guide says that alternatives in one line share it.",
+      "did": "Gave the other options the note \"amount not given\"."
+    },
+    {
+      "source": "1 bunch kale or any hearty cooking greens",
+      "problem": "The guide says \"or other\" is not a choice, but not what to do with \"or any\" and a whole class of food.",
+      "did": "Listed kale, with the rest in the note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Mapo Ragù",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 60,
+      "equipment": [
+        {"item": "wok", "qty": "1"},
+        {"item": "large pot", "qty": "1", "note": "only for boiling rice cakes"}
+      ],
+      "steps": [
+        {
+          "id": "brown-onions",
+          "title": "Slowly brown the onions",
+          "instruction": "Heat the oil in a wok over medium-high heat. When it shimmers, add the onions and salt. Cook, stirring occasionally, until the onions have released their moisture and are starting to brown, about 10 minutes. Then turn the heat down to low and keep cooking, stirring every few minutes, until they have turned golden brown and sweet, another 20 minutes or so.",
+          "minutes": {"active": 30},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "neutral oil", "note": "like canola"},
+            {"qty": "2 large", "item": "onions", "note": "peeled and sliced"},
+            {"qty": "1 pinch", "item": "kosher salt", "note": "or to taste"}
+          ],
+          "makes": "browned onions",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "cook-pork",
+          "title": "Cook the pork",
+          "instruction": "Tip the onions into a bowl, and return the wok to high heat. Add the oil, then the pork. Cook, breaking the meat up with a spoon, until it is just cooked but not yet browning, about 10 minutes. Add the cooked meat to the onions, leaving the fat in the wok.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"from": "browned onions"},
+            {"qty": "1 tablespoon", "item": "neutral oil", "note": "like canola"},
+            {"qty": "1 pound", "item": "ground pork"}
+          ],
+          "makes": ["cooked meat and onions", "wok with the fat"],
+          "source": ["2.1", "2.2", "2.3", "4.1"]
+        },
+        {
+          "id": "boil-water",
+          "optional": true,
+          "title": "Boil salted water, if you are using rice cakes",
+          "instruction": "If you are using the rice cakes, put a large pot of salted water over high heat and bring it to a boil.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"item": "water", "note": "for the pot", "optional": true},
+            {"item": "kosher salt", "note": "for the pot", "optional": true}
+          ],
+          "makes": "boiling salted water",
+          "source": ["3.1"]
+        },
+        {
+          "id": "make-sauce",
+          "during": "boil-water",
+          "title": "Make the sauce",
+          "instruction": "Return the wok to the stove over medium heat, and cook the garlic and ginger in the fat left from the pork, adding an extra splash of neutral oil if necessary. When they soften, add the gochujang, soy sauce, brown sugar and, if you are using them, the Sichuan peppercorns. Add enough water to loosen the gochujang and make a sauce. Return the meat and onions to the wok and stir to combine. Taste, and adjust the seasonings.",
+          "ingredients": [
+            {"from": "wok with the fat"},
+            {"qty": "4 cloves", "item": "garlic", "note": "peeled and chopped"},
+            {"qty": "1 inch", "item": "fresh ginger", "note": "peeled and chopped"},
+            {"item": "neutral oil", "note": "an extra splash, only if needed"},
+            {"qty": "3 tablespoons", "item": "gochujang", "note": "Korean chile-bean paste"},
+            {"qty": "1 tablespoon", "item": "low-sodium soy sauce"},
+            {"qty": "1 tablespoon", "item": "brown sugar"},
+            {"qty": "2 teaspoons", "item": "Sichuan peppercorns", "optional": true},
+            {"qty": "1/2 to 1 cup", "item": "water"},
+            {"from": "cooked meat and onions"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "If you don’t like spicy food, use miso instead of the gochujang, and don’t use the Sichuan peppercorns, which add a numbing, tingly pop to the fire."},
+            {"kind": "or", "text": "If you like really spicy food, add dried chiles or hot pepper flakes along with the gochujang."}
+          ],
+          "makes": "sauce",
+          "source": ["4.1", "4.2", "4.3", "4.4", "intro.3", "intro.4"]
+        },
+        {
+          "id": "cook-greens",
+          "title": "Cook the greens in the sauce",
+          "instruction": "Bring the sauce to a simmer. Add the chopped greens, stir to combine, and cook until they have started to soften, about 5 minutes.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "sauce"},
+            {"qty": "1 bunch", "item": "kale", "note": "or any hearty cooking greens, roughly chopped"}
+          ],
+          "makes": "ragù",
+          "source": ["5.1"]
+        },
+        {
+          "id": "finish",
+          "title": "Add the rice cakes, or serve over rice, noodles or pasta",
+          "instruction": "If you are using rice cakes, put them in the boiling water for 3 to 5 minutes to soften, then drain them and add them to the sauce. If not, serve the ragù with rice noodles, pasta or steamed rice. To make it even more luxe, stir the silken tofu into the sauce at the end. Garnish with the scallions.",
+          "ingredients": [
+            {"or": [
+              {"qty": "10 to 15", "item": "Korean rice cakes", "note": "frozen, cylindrical", "optional": true},
+              {"item": "rice noodles", "note": "for serving, amount not given"},
+              {"item": "pasta", "note": "for serving, amount not given"},
+              {"item": "rice", "note": "steamed, for serving, amount not given"}
+            ]},
+            {"from": "boiling salted water", "optional": true},
+            {"from": "ragù"},
+            {"qty": "6 ounces", "item": "silken tofu", "optional": true},
+            {"qty": "4", "item": "scallions", "note": "thinly sliced"}
+          ],
+          "source": ["6.1", "6.2", "6.3", "intro.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Where it comes from",
+          "text": "This is a simple, everyday take on a dish developed many years ago at Momofuku Ssam Bar in Manhattan by the chefs David Chang and Tien Ho and their band of collaborators. It is almost literally a mashup: kind of Korean, kind of Chinese, kind of Italian. Stirring in silken tofu follows Chang’s crew.",
+          "source": ["intro.1", "intro.2", "intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers leave out the brown sugar. One says that the browned onions are plenty sweet, and another that the dish has a natural sweetness. A reader who found the dish a bit too sweet would leave it out next time, because the onions and gochujang are sweet enough on their own.",
+          "tried": [7, 9, 14, 16],
+          "said": [17],
+          "change": [
+            {"step": "make-sauce", "item": "brown sugar", "remove": true},
+            {"step": "make-sauce", "replace": ["add the gochujang, soy sauce, brown sugar and,", "add the gochujang, soy sauce and,"]}
+          ]
+        },
+        {
+          "says": "One reader finds the browned onions and gochujang sweet enough, and uses miso in place of the brown sugar.",
+          "tried": [5],
+          "change": [
+            {"step": "make-sauce", "item": "brown sugar", "set": {"item": "miso"}},
+            {"step": "make-sauce", "replace": ["soy sauce, brown sugar and,", "soy sauce, miso and,"]}
+          ]
+        },
+        {
+          "says": "For a better balance of sweet, salty and spicy, one reader would leave out the brown sugar next time and add an extra tablespoon of low-sodium soy sauce.",
+          "said": [17],
+          "change": [
+            {"step": "make-sauce", "item": "brown sugar", "remove": true},
+            {"step": "make-sauce", "item": "low-sodium soy sauce", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-sauce", "replace": ["add the gochujang, soy sauce, brown sugar and,", "add the gochujang, soy sauce and,"]}
+          ]
+        },
+        {
+          "says": "One reader found gochujang too sweet, especially the grocery store brand. They would use less of it, and replace it with some sambal oelek, sriracha, red-pepper flakes or red chiles.",
+          "said": [21]
+        },
+        {
+          "says": "One reader has used sambal oelek in place of the gochujang, and it was equally delicious.",
+          "tried": [30],
+          "change": [
+            {"step": "make-sauce", "item": "gochujang", "set": {"item": "sambal oelek", "note": null}},
+            {"step": "make-sauce", "replace": ["add the gochujang,", "add the sambal oelek,"]},
+            {"step": "make-sauce", "replace": ["loosen the gochujang", "loosen the sambal oelek"]},
+            {"step": "make-sauce", "replace": ["If you don’t like spicy food, use miso instead of the gochujang, and don’t use the Sichuan peppercorns, which add a numbing, tingly pop to the fire.", ""]},
+            {"step": "make-sauce", "replace": ["along with the gochujang", "along with the sambal oelek"]}
+          ]
+        },
+        {
+          "says": "One reader had no gochujang, and used some ssamjang with a bunch of Cholula hot sauce. The dish was pleasant and not sweet at all, but they think it would probably have been better with gochujang.",
+          "tried": [6]
+        },
+        {
+          "says": "Double the gochujang, one reader says. They find Mother-in-Law’s “tangy” kind pretty tame. Their 11-year-old daughters had seconds.",
+          "said": [27],
+          "change": [{"step": "make-sauce", "item": "gochujang", "set": {"qty": "6 tablespoons"}}]
+        },
+        {
+          "says": "One reader followed the recipe exactly and added 6 dried Thai chiles, halved, for more heat. It was absolutely delicious.",
+          "tried": [22],
+          "change": [
+            {"step": "make-sauce", "add": {"qty": "6", "item": "dried chiles", "note": "Thai, halved"}},
+            {"step": "make-sauce", "replace": ["add the gochujang, soy sauce", "add the gochujang, dried chiles, soy sauce"]},
+            {"step": "make-sauce", "replace": ["If you like really spicy food, add dried chiles or hot pepper flakes along with the gochujang.", ""]}
+          ]
+        },
+        {
+          "says": "One reader tossed a couple of Thai red chiles into the oil just before the ginger and garlic.",
+          "tried": [16],
+          "change": [
+            {"step": "make-sauce", "add": {"qty": "2", "item": "Thai chiles", "note": "red"}},
+            {"step": "make-sauce", "replace": ["over medium heat, and cook the garlic and ginger in the fat left from the pork, adding an extra splash of neutral oil if necessary.", "over medium heat, with the fat left from the pork and an extra splash of neutral oil if necessary. Add the Thai chiles, then right away the garlic and ginger, and cook them in the fat."]}
+          ]
+        },
+        {
+          "says": "Readers disagree about the Sichuan peppercorns. One says that they are definitely worth seeking out, and another says not to treat them as optional, but to put in extra. One has always left them out, and another learned from this dish that they don’t like the flavor.",
+          "tried": [14, 7, 6],
+          "said": [27]
+        },
+        {
+          "says": "Two readers toast and grind the Sichuan peppercorns. One does it with a mortar and pestle before starting to cook, and the other sifts them afterward.",
+          "tried": [2, 29],
+          "change": [{"step": "make-sauce", "item": "Sichuan peppercorns", "set": {"note": "toasted, then ground"}}]
+        },
+        {
+          "says": "One reader says to fry the Sichuan peppercorns a little before the ginger and garlic go in.",
+          "said": [27],
+          "change": [
+            {"step": "make-sauce", "replace": ["and cook the garlic and ginger in the fat left from the pork, adding an extra splash of neutral oil if necessary.", "with the fat left from the pork, adding an extra splash of neutral oil if necessary. Fry the Sichuan peppercorns a little, if you are using them, then add the garlic and ginger and cook them in the fat."]},
+            {"step": "make-sauce", "replace": ["add the gochujang, soy sauce, brown sugar and, if you are using them, the Sichuan peppercorns.", "add the gochujang, soy sauce and brown sugar."]}
+          ]
+        },
+        {
+          "says": "One reader had no Sichuan peppercorns, and used 1/2 teaspoon of pepper flakes in their place.",
+          "tried": [9],
+          "change": [
+            {"step": "make-sauce", "item": "Sichuan peppercorns", "remove": true},
+            {"step": "make-sauce", "add": {"qty": "1/2 teaspoon", "item": "red-pepper flakes"}},
+            {"step": "make-sauce", "replace": ["brown sugar and, if you are using them, the Sichuan peppercorns.", "brown sugar and red-pepper flakes."]},
+            {"step": "make-sauce", "replace": [", and don’t use the Sichuan peppercorns, which add a numbing, tingly pop to the fire.", "."]}
+          ]
+        },
+        {
+          "says": "A reader asked whether to use the regular round rice cakes that supermarkets sell under the names of cereal makers. Sam Sifton, who wrote the recipe, answered that the ones you want are the kind sold in Korean markets, made of glutinous rice mashed until sticky and formed into various shapes. He likes the cylindrical ones best here, and points to maangchi.com for more about them.",
+          "said": [18]
+        },
+        {
+          "says": "One reader always pan-fries the rice cakes in a little oil and does not boil them, so that they are crispy outside and chewy inside.",
+          "tried": [3],
+          "change": [
+            {"step": "boil-water", "removeStep": true},
+            {"step": "finish", "item": "boiling salted water", "remove": true},
+            {"step": "finish", "add": {"item": "neutral oil", "note": "a little, for frying the rice cakes"}},
+            {"step": "finish", "replace": ["put them in the boiling water for 3 to 5 minutes to soften, then drain them and add them to the sauce.", "pan-fry them in a little oil until they are crispy on the outside and chewy on the inside, then add them to the sauce."]}
+          ]
+        },
+        {
+          "says": "Another reader prefers to fry the rice cakes briefly in the pork fat. Boiling, they say, tends to make them mushy, not crisp and tender.",
+          "tried": [10]
+        },
+        {
+          "says": "The rice cakes did not suit everyone. One reader compared the texture to gummi bears, and served the dish over white rice. Another thinks they need a starchy sauce that clings to them, or thin strips of vegetables to pick up along with them, and that disk-shaped ones might work better, like a little shovel for the ragù.",
+          "tried": [9, 12]
+        },
+        {"says": "One reader added about 12 to 15 ounces of rice cakes, and could have used even more.", "tried": [6]},
+        {
+          "says": "Two readers used ground turkey in place of the pork, and both recommend it.",
+          "tried": [5, 20],
+          "change": [
+            {"step": "cook-pork", "item": "ground pork", "set": {"item": "ground turkey"}},
+            {"step": "cook-pork", "replace": ["Cook the pork", "Cook the turkey"]},
+            {"step": "cook-pork", "replace": ["then the pork", "then the turkey"]},
+            {"step": "make-sauce", "replace": ["the fat left from the pork", "the fat left from the turkey"]}
+          ]
+        },
+        {
+          "says": "One reader has also used ground chicken, and recommends it. Another suggests chicken or tofu if you are squeamish about pork.",
+          "tried": [5],
+          "said": [16],
+          "change": [
+            {"step": "cook-pork", "item": "ground pork", "set": {"item": "ground chicken"}},
+            {"step": "cook-pork", "replace": ["Cook the pork", "Cook the chicken"]},
+            {"step": "cook-pork", "replace": ["then the pork", "then the chicken"]},
+            {"step": "make-sauce", "replace": ["the fat left from the pork", "the fat left from the chicken"]}
+          ]
+        },
+        {
+          "says": "Three readers used plant-based meat in place of the pork: Beyond Burger, Impossible savory sausage, and a veggie ground beef. All of them found the dish delicious.",
+          "tried": [14, 8, 7],
+          "change": [
+            {"step": "cook-pork", "item": "ground pork", "set": {"item": "vegan meat"}},
+            {"step": "cook-pork", "replace": ["Cook the pork", "Cook the vegan meat"]},
+            {"step": "cook-pork", "replace": ["then the pork", "then the vegan meat"]},
+            {"step": "make-sauce", "replace": ["the fat left from the pork", "the fat left in the wok"]}
+          ]
+        },
+        {
+          "says": "Two readers have made it with tofu in place of the meat. One of them, a vegan who cooks without oil or added salt, has also used jackfruit, black beans, lots of vegetables and a crumbled homemade bean burger. That reader makes it with a bag of mixed frozen vegetables and serves it over brown rice.",
+          "tried": [7, 24]
+        },
+        {
+          "says": "Readers added the silken tofu at the end. One of them could not detect it, in taste or in texture, but will probably keep adding it for its nutritional value.",
+          "tried": [14, 7]
+        },
+        {
+          "says": "If silken tofu is hard to find, one reader says to cut a block of regular tofu into 1/2-inch cubes and keep them in a pan of warm water at the side of the stove. Drain them, and gently stir them into the ragù for a couple of minutes at the end. Another reader says to definitely throw in some tofu.",
+          "said": [25, 27],
+          "change": [
+            {"step": "finish", "item": "silken tofu", "remove": true},
+            {"step": "finish", "add": {"qty": "1 block", "item": "tofu", "unclear": true, "note": "regular, cut into 1/2-inch cubes and kept in warm water"}},
+            {"step": "finish", "replace": ["To make it even more luxe, stir the silken tofu into the sauce at the end.", "Drain the tofu and gently stir it into the ragù for a couple of minutes at the end."]}
+          ]
+        },
+        {
+          "says": "It definitely needs some jazzing up, one reader finds. They always add some fish sauce for more depth, use more of all the aromatics, and plan to add mushrooms next time.",
+          "tried": [11],
+          "change": [
+            {"step": "make-sauce", "add": {"item": "fish sauce", "note": "amount not given"}},
+            {"step": "make-sauce", "item": "garlic", "set": {"note": "peeled and chopped, more than this"}},
+            {"step": "make-sauce", "item": "fresh ginger", "set": {"note": "peeled and chopped, more than this"}},
+            {"step": "make-sauce", "replace": ["add the gochujang, soy sauce", "add the gochujang, fish sauce, soy sauce"]}
+          ]
+        },
+        {
+          "says": "One reader sometimes adds a splash of toasted sesame oil and some broad bean paste with chile oil to the sauce. They feel it amps up the umami quite a bit, especially since they never use the peppercorns.",
+          "tried": [7],
+          "change": [
+            {"step": "make-sauce", "add": {"item": "toasted sesame oil", "note": "a splash"}},
+            {"step": "make-sauce", "add": {"item": "broad bean paste with chile oil", "note": "amount not given"}},
+            {"step": "make-sauce", "replace": ["Add enough water to loosen", "Add the sesame oil and the broad bean paste, then enough water to loosen"]}
+          ]
+        },
+        {
+          "says": "One reader never has fresh ginger when they need it, so they finely chop crystallized ginger and add that. They like the flavor, and need no extra sugar.",
+          "tried": [4],
+          "change": [
+            {"step": "make-sauce", "item": "fresh ginger", "set": {"item": "crystallized ginger", "qty": null, "note": "finely chopped, amount not given"}},
+            {"step": "make-sauce", "item": "brown sugar", "remove": true},
+            {"step": "make-sauce", "replace": ["add the gochujang, soy sauce, brown sugar and,", "add the gochujang, soy sauce and,"]}
+          ]
+        },
+        {"says": "One reader pulverized the ginger and garlic with a mortar and pestle.", "tried": [16]},
+        {
+          "says": "Use the entire bunch of kale, one reader says, because it will shrink to the right size.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader put the lid on the pan once the kale was in, to help it soften.",
+          "tried": [22],
+          "change": [{"step": "cook-greens", "replace": ["stir to combine, and cook until", "stir to combine, then put on the lid and cook until"]}]
+        },
+        {
+          "says": "One reader used mustard greens in place of the kale. They found them much more flavorful, and would do it again.",
+          "tried": [21],
+          "change": [{"step": "cook-greens", "item": "kale", "set": {"item": "mustard greens", "note": "roughly chopped"}}]
+        },
+        {
+          "says": "For spring, one reader added sliced asparagus along with the ginger and garlic, and a few large handfuls of fresh baby spinach toward the end. They would absolutely do that again.",
+          "tried": [1],
+          "change": [
+            {"step": "make-sauce", "add": {"item": "asparagus", "note": "sliced, amount not given"}},
+            {"step": "make-sauce", "replace": ["cook the garlic and ginger in the fat", "cook the garlic, ginger and asparagus in the fat"]},
+            {"step": "make-sauce", "replace": ["When they soften,", "When the garlic and ginger soften,"]},
+            {"step": "cook-greens", "add": {"item": "baby spinach", "note": "a few large handfuls"}},
+            {"step": "cook-greens", "replace": ["started to soften, about 5 minutes.", "started to soften, about 5 minutes. Toss in the spinach toward the end."]}
+          ]
+        },
+        {
+          "says": "One reader had a red pepper to use up, and added it after the garlic and ginger.",
+          "tried": [21],
+          "change": [
+            {"step": "make-sauce", "add": {"qty": "1", "item": "red bell pepper"}},
+            {"step": "make-sauce", "replace": ["When they soften, add the gochujang", "When they soften, add the red pepper, then the gochujang"]}
+          ]
+        },
+        {
+          "says": "One reader learned a very similar dish in the Philippines, made with thinly julienned green beans and shredded cabbage in place of the greens. It was served over steamed rice, or at times rolled in rice wrappers and deep fried.",
+          "tried": [19]
+        },
+        {
+          "says": "For a quicker version, or for hungry children who don’t like spice, one reader sautés the onions for just a few minutes, adds the ginger and garlic for another minute, then the pork, and fries it until browned. They add diced tomato, such as half a punnet of cherry tomatoes, with the gochujang, the soy sauce and a bit of sugar. Peanuts and scallions go in at the very end.",
+          "tried": [26]
+        },
+        {
+          "says": "One reader garnished it with crushed salted peanuts.",
+          "tried": [28],
+          "change": [
+            {"step": "finish", "add": {"item": "peanuts", "note": "salted, crushed, for garnish"}},
+            {"step": "finish", "replace": ["Garnish with the scallions.", "Garnish with the scallions and peanuts."]}
+          ]
+        },
+        {
+          "says": "Leave a tiny bit of pork in the wok when you make the sauce, one reader says, to get some crispy bits.",
+          "said": [30],
+          "change": [{"step": "cook-pork", "replace": ["Add the cooked meat to the onions, leaving the fat in the wok.", "Add the cooked meat to the onions, leaving the fat and a tiny bit of the meat in the wok, to get some crispy bits."]}]
+        },
+        {
+          "says": "To save time, one reader says to chop the onions and get them into the pan first. They cook for almost 30 minutes, which leaves plenty of time for the rest of the prep.",
+          "said": [22]
+        },
+        {
+          "says": "One reader makes it ahead up to the point where the meat and onions are back in the sauce, before the greens go in, for convenience at mealtime. Another says that it freezes really well and is great for meal prep.",
+          "tried": [30, 5]
+        },
+        {"says": "One reader dices the onions and does not slice them.", "tried": [7], "change": [{"step": "brown-onions", "item": "onions", "set": {"note": "peeled and diced"}}]},
+        {"says": "One reader reduced the oil a bit, with plant-based meat, and the dish was super delicious.", "tried": [14]},
+        {
+          "says": "For a gluten-free version, one reader with celiac disease used gluten-free tamari as the soy sauce.",
+          "tried": [8],
+          "change": [
+            {"step": "make-sauce", "item": "low-sodium soy sauce", "set": {"item": "tamari", "note": "gluten-free"}},
+            {"step": "make-sauce", "replace": ["soy sauce, brown sugar", "tamari, brown sugar"]}
+          ]
+        },
+        {"says": "One reader typically serves it over a sweet potato, not rice.", "tried": [5]}
+      ]
+    }
+  ],
+  "readersSkipped": [13, 15, 23]
+}

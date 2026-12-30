@@ -191,7 +191,7 @@ const FIELDS = {
   finding: ['says', 'tried', 'said', 'against', 'change'], change: ['step', 'recipe', 'minutes', 'addStep', 'removeStep', 'makes', 'replace', 'item', 'set', 'remove', 'add'],
   step: ['id', 'part', 'title', 'optional', 'instruction', 'during', 'minutes', 'ingredients', 'asides', 'makes', 'source'],
   advice: ['title', 'text', 'source'], aside: ['kind', 'text'],
-  misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait', 'atLeast', 'per'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional', 'unclear', 'recipe'], choice: ['or', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note', 'optional'],
+  misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait', 'atLeast', 'per'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional', 'unclear', 'recipe'], choice: ['or', 'mix', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note', 'optional'],
 };
 
 /** `look` holds questions for the rereader. They do not fail a file. */
@@ -277,6 +277,8 @@ function check(overlay: Overlay, id: string): Result {
         if (isChoice(i)) {
           fields(i, 'choice', where);
           amountsOf(i, where);
+          if (i.mix && !['all', 'any'].includes(i.mix)) errors.push(`${where} has a mix of an unknown kind "${i.mix}"`);
+          if (i.mix && new Set(eachBought(i).map(b => b.qty)).size > 1) errors.push(`${where}: the options of a mix share one amount`);
           if (i.or.length < 2) errors.push(`${where} has a choice with only one option`);
           const options = i.or.map(o => [o].flat().map(b => `${findFood(b.item) ?? b.item} ${b.qty ? b.note ?? '' : ''}`).join('+'));
           if (new Set(options).size < options.length) errors.push(`${where} offers the same food twice; put the difference in a note`);
@@ -542,6 +544,8 @@ function check(overlay: Overlay, id: string): Result {
       }
       if (f.change?.some(c => c.replace && [...measured(c.replace[1])].some(m => /minute|hour/.test(m.n) && !measured(c.replace![0]).some(x => x.n === m.n))) && !f.change.some(c => c.minutes || c.recipe)) look.push(`${where} changes a time in the words but not "minutes"`);
       for (const c of f.change ?? []) fields(c, 'change', where);
+      const tool = f.change?.some(c => c.recipe?.equipment) ? undefined : f.change?.filter(c => c.replace).map(c => c.replace!).flatMap(([a, b]) => [...b.toLowerCase().matchAll(/\b(?:skillet|wok|dutch oven|sheet pan|baking sheet|blender|food processor|slow cooker|instant pot|pressure cooker|air fryer|rice cooker|stand mixer|grill)\b/g)].map(m => m[0]).filter(t => !a.toLowerCase().includes(t))).find(t => !JSON.stringify([r.equipment, r.steps]).toLowerCase().includes(t));
+      if (tool) look.push(`${where} brings in a ${tool} without changing "equipment"`);
       const quoted = (n: number | string) => (typeof n === 'number' ? comments[n - 1]?.text : original.get(n)) ?? '';
       for (const n of (f.tried ?? []).flat()) if (typeof n === 'number' && !/\b(?:I|we|my|our|I['’]\w+|we['’]\w+|made|used|added|was|were|turned|came|did|didn['’]?t|subbed|substituted|swapped|doubled|cooked|baked|tried|skipped|loved|served|tasted|took|had|got|threw|went|put|cut|left|omitted|replaced|roasted|worked|needed|followed)\b/i.test(quoted(n))) look.push(`comment ${n} is counted as having tried it; does it say so, or only tell others what to do? "${quoted(n).slice(0, 120)}"`);
       // An amount in a change has to be the reader's own, or come from the row it changes.

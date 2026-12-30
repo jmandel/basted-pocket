@@ -81,14 +81,14 @@
       ],
       "readers": [
         {
-          "says": "Readers differ on whether it is bland. Several made it with little or no change and enjoyed it. One of them says it is not bland at all, one thought it looked too simple and bland, then found it absolutely perfect as written, and another says that following it exactly really brought out the flavors of the mushrooms, leeks and salmon. A further reader says that doctoring it is fine but not necessary, because the style is about the natural flavors of simple, fresh foods. Two disagree: one found it a waste for the only seasoning to be salt, and one thinks it would be too bland as is. Both added to it.",
-          "tried": [17, 20, 22, 23, 27, 28, 29],
+          "says": "Readers differ on whether it is bland. Several made it with little or no change and enjoyed it. One of them says it is not bland at all, one thought it looked too simple and bland, then found it absolutely perfect as written, and another says that following it exactly really brought out the flavors of the mushrooms, leeks and salmon. A further reader says that doctoring it is fine but not necessary, because the style is about the natural flavors of simple, fresh foods. Two disagree: one found it a waste for the only seasoning to be salt, and one thinks it would be too bland as is. Both added to it. One more, who used dashi for the broth, says it doesn’t need much else if you like salmon, mushrooms and leeks.",
+          "tried": [17, 20, 22, 23, 27, 28, 29, 30],
           "said": [16]
         },
         {
           "says": "Two readers roasted the salmon at 300°F. One says it worked out well, and the other broiled it at the end. Another reader, whose salmon was overcooked, says to try 300°F, and one more says a lower temperature, or sous vide, gives a better texture.",
-          "tried": [9, 12, 21],
-          "said": [26],
+          "tried": [12, 21],
+          "said": [9, 26],
           "change": [{"step": "roast-salmon", "replace": ["325°F", "300°F"]}]
         },
         {
@@ -122,8 +122,8 @@
           "tried": [13]
         },
         {
-          "says": "Start cooking the mushrooms and leeks, and then the broth, 10 minutes before the salmon goes into the oven, one reader says.",
-          "said": [18]
+          "says": "Start cooking the mushrooms and leeks, and then the broth, 10 minutes before the salmon goes into the oven, one reader says. Another says not to start the salmon until the leeks and mushrooms are going.",
+          "said": [12, 18]
         },
         {
           "says": "Several readers used dashi in place of the chicken broth, one of them brewed from packets.",
@@ -134,7 +134,7 @@
           ]
         },
         {
-          "says": "One reader does not understand using chicken broth rather than fish broth or a simple dashi, and used homemade fish-bone broth with some bonito flakes.",
+          "says": "One reader does not understand using chicken broth rather than fish broth or a simple dashi, and used homemade fish-bone broth with some bonito flakes. They call the recipe a good start that needs modification.",
           "tried": [26],
           "change": [
             {"step": "simmer-broth", "item": "chicken broth", "set": {"item": "fish broth", "note": "homemade"}},
@@ -143,11 +143,28 @@
           ]
         },
         {
-          "says": "One reader added a tablespoon of miso paste to the broth. Another used miso paste with vegetable broth, and a third added a bit of white miso to the mushrooms and leeks, for a more robust flavor.",
-          "tried": [10, 13, 26],
+          "says": "One reader added a tablespoon of miso paste to the broth.",
+          "tried": [13],
           "change": [
             {"step": "simmer-broth", "add": {"qty": "1 tablespoon", "item": "miso"}},
             {"step": "simmer-broth", "replace": ["Add the chicken broth", "Add the chicken broth and miso"]}
+          ]
+        },
+        {
+          "says": "One reader used vegetable broth and miso paste for the broth.",
+          "tried": [10],
+          "change": [
+            {"step": "simmer-broth", "item": "chicken broth", "set": {"item": "vegetable broth"}},
+            {"step": "simmer-broth", "add": {"item": "miso", "note": "amount not given"}},
+            {"step": "simmer-broth", "replace": ["Add the chicken broth", "Add the vegetable broth and miso"]}
+          ]
+        },
+        {
+          "says": "One reader added a bit of white miso to the mushrooms and leeks, for a more robust flavor.",
+          "tried": [26],
+          "change": [
+            {"step": "cook-vegetables", "add": {"item": "white miso", "note": "a bit"}},
+            {"step": "cook-vegetables", "replace": ["keep them from burning.", "keep them from burning. Stir in the white miso."]}
           ]
         },
         {
@@ -176,12 +193,13 @@
                 "Add the chicken broth to the leeks and mushrooms.",
                 "Boil the chicken stock, then take it off the heat. Steep the tea in it for 1 minute, and discard the tea. Add the stock to the leeks and mushrooms, with the ginger, hondashi, mirin and sake."
               ]
-            }
+            },
+            {"step": "simmer-broth", "minutes": {"active": 1, "wait": 20}}
           ]
         },
         {
-          "says": "Several readers put ginger in the broth. Two of them grated it, and one used much more ginger and left it off the top. Two others think ginger in the broth would be good.",
-          "tried": [5, 12, 14, 15, 19],
+          "says": "Several readers put ginger in the broth. Two of them grated it, one cut 2 inches of it into matchsticks, and one used much more ginger and left it off the top. Another added a chunk of minced ginger, without saying where. Two others think ginger in the broth would be good.",
+          "tried": [3, 5, 12, 14, 15, 19, 25],
           "said": [17, 30],
           "change": [
             {"step": "simmer-broth", "add": {"item": "fresh ginger", "note": "amount not given"}},
@@ -205,7 +223,7 @@
           "says": "One reader used fish sauce and black rice vinegar, along with mirin and a little garlic.",
           "tried": [4]
         },
-        {"says": "Two readers added some heat. One added 1/4 teaspoon of chili sauce to the broth, which made the salt a non-issue for them. The other added chile flakes, with half a shallot.", "tried": [19, 22]},
+        {"says": "Two readers added some heat. One added 1/4 teaspoon of chili sauce (ginger, garlic, canola oil, red pepper flakes and sesame seeds) to the broth, which made the salt a non-issue for them. The other added chile flakes, with half a shallot.", "tried": [19, 22]},
         {"says": "One reader added a teaspoon of garam masala, and says it is definitely not needed.", "tried": [1]},
         {
           "says": "One reader cooked some bok choy with the leeks and mushrooms, one adds baby bok choy, and a third plans to add some next time for the greens.",

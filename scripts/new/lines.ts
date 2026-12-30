@@ -56,12 +56,12 @@ export function view(i: Bought | Choice): View {
   if (!isChoice(i)) return { food: i.item, names: counted(i), amount: quantity([i]), also: others(i.also, i.fixed, i.qty), note: join([i.note, i.optional && 'optional', i.unclear && unclear(i)]), recipe: i.recipe };
   const options = i.or.map(o => [o].flat());
   const [first] = eachBought(i);
-  const note = join([i.note, i.optional && 'optional']);
+  const note = join([i.mix && (i.mix === 'all' ? 'mixed' : 'one or a mix'), i.note, i.optional && 'optional']);
   if (options.every(o => o.length === 1 && same(o[0]!) === same(first!))) {
     const shares = options.every(o => o[0]!.note === first!.note);
     return {
       // A note that belongs to one option stays with it: "nondairy milk (unsweetened) or water".
-      food: options.map(o => o[0]!.item + (shares ? '' : o[0]!.note ? ` (${o[0]!.note})` : '')).join(' or '),
+      food: options.map(o => o[0]!.item + (shares ? '' : o[0]!.note ? ` (${o[0]!.note})` : '')).reduce((all, x, n, { length }) => all + (n < length - 1 ? ', ' : i.mix === 'all' ? ' and ' : ' or ') + x),
       amount: quantity(options.flat()),
       also: others(first!.also, first!.fixed) ?? others(i.also),
       note: join([shares && first!.note, note]),

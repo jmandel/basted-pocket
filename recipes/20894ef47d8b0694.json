@@ -1,0 +1,387 @@
+{
+  "id": "20894ef47d8b0694",
+  "sourceHash": "efe85e2150e5",
+  "corrections": [
+    "The page gives a total of 1 hour, but the chicken marinates overnight, or for at least a few hours."
+  ],
+  "misfits": [
+    {
+      "source": "3 pounds bone-in, skin-on chicken thighs and legs",
+      "problem": "One weight covers a mix of two cuts, with no split between them. Two rows would need amounts the page does not give, and \"or\" would say to pick one.",
+      "did": "Used \"chicken legs\", which thighs are part of, and named both cuts in the note."
+    },
+    {
+      "source": "1 12-ounce beer",
+      "problem": "The page does not say whether it is a bottle or a can, and a count needs a container.",
+      "did": "Wrote 12 ounces, with \"1 beer\" in the note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Spicy Big Tray Chicken",
+      "yield": "At least 4 servings",
+      "totalMinutes": 60,
+      "equipment": [
+        {"item": "cleaver"},
+        {"item": "wok, or a tall, narrow pot", "qty": "1"},
+        {"item": "spider or slotted spoon"}
+      ],
+      "before": [
+        {
+          "title": "A project",
+          "text": "This is not precisely a simple recipe, but it is an excellent project, and it can absolutely be prepared at home.",
+          "source": ["intro.4", "intro.5", "intro.6"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "marinate-chicken",
+          "title": "Chop the chicken and marinate it overnight",
+          "instruction": "With a cleaver, chop the chicken into 2-inch pieces. If you can, use the scraps to make stock. Toss the chicken with the salt and pepper, then cover it with the beer. Marinate in the refrigerator overnight, or for at least a few hours.",
+          "minutes": {"wait": "overnight"},
+          "ingredients": [
+            {"qty": "3 pounds", "item": "chicken legs", "note": "thighs and legs, bone-in and skin-on"},
+            {"qty": "2 teaspoons", "item": "salt"},
+            {"qty": "2 teaspoons", "item": "black pepper"},
+            {"qty": "12 ounces", "item": "beer", "note": "1 beer, such as Modelo Negra"}
+          ],
+          "makes": "marinated chicken",
+          "source": ["1.1", "1.2", "1.3", "intro.9"]
+        },
+        {
+          "id": "cook-potatoes",
+          "during": "marinate-chicken",
+          "title": "Cook the potatoes",
+          "instruction": "Cook the potatoes in salted water until they are nearly done. Drain them, and cut them into bite-size pieces if necessary.",
+          "ingredients": [
+            {"qty": "1 pound", "item": "new potatoes"},
+            {"item": "salt", "note": "for the potato water"}
+          ],
+          "makes": "nearly done potatoes",
+          "source": ["1.4"]
+        },
+        {
+          "id": "fry-chicken",
+          "title": "Fry the chicken once and let it cool",
+          "instruction": "Pour at least 2 inches of oil into a wok or a tall, narrow pot. The more oil you use, the more chicken you can cook at one time. Heat the oil over high heat. When it is hot, fry the chicken, in batches if necessary, stirring frequently, until slightly brown. Depending on your heat, this could take 1 to 5 minutes. Take the chicken out with a spider or slotted spoon and let it rest until cool.",
+          "minutes": {"active": 1, "per": "batch"},
+          "ingredients": [
+            {"qty": "1 to 2 quarts", "item": "vegetable oil", "fixed": true},
+            {"from": "marinated chicken"}
+          ],
+          "makes": ["once-fried chicken", "hot oil"],
+          "source": ["2.1", "2.2", "3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "fry-again",
+          "title": "Fry the chicken again",
+          "instruction": "Fry the cooled chicken again until nicely browned and crisp, up to 5 minutes, depending on your heat. Take it out. If you have the time, refrigerate the chicken before you go on.",
+          "ingredients": [{"from": "once-fried chicken"}, {"from": "hot oil"}],
+          "makes": ["twice-fried chicken", "frying oil"],
+          "source": ["3.3", "3.4"]
+        },
+        {
+          "id": "fry-spices",
+          "title": "Fry the garlic, spices and bean sauce",
+          "instruction": "Pour off all but about {2 tablespoons} of the oil, and keep the rest for frying or other uses. Turn the heat to high. Add the garlic and cook for a few seconds, then add another tablespoon of oil. Add the cumin seeds, fennel seeds, Sichuan peppercorns, star anise and dried chiles, and stir to combine. Add the hot bean sauce and stir. Return the chicken to the pan.",
+          "ingredients": [
+            {"from": "frying oil", "qty": "about 2 tablespoons"},
+            {"qty": "2 tablespoons", "item": "garlic", "note": "sliced"},
+            {"qty": "1 tablespoon", "item": "vegetable oil", "note": "more"},
+            {"qty": "2 teaspoons", "item": "cumin seeds"},
+            {"qty": "2 teaspoons", "item": "fennel seeds"},
+            {"qty": "1 teaspoon", "item": "Sichuan peppercorns", "note": "roughly chopped"},
+            {"qty": "1", "item": "whole star anise", "note": "left whole"},
+            {"qty": "2", "item": "dried chiles", "note": "minced"},
+            {"qty": "1 1/2 tablespoons", "item": "Sichuan hot bean sauce"},
+            {"from": "twice-fried chicken"}
+          ],
+          "makes": "spiced chicken",
+          "source": ["4.1", "4.2", "5.1", "5.2"]
+        },
+        {
+          "id": "make-sauce",
+          "title": "Make the sauce",
+          "instruction": "Stir in the rice wine and the stock or water to create a sauce. Add the black pepper, sugar and soy sauce, and bring to a vigorous boil.",
+          "ingredients": [
+            {"from": "spiced chicken"},
+            {"qty": "2 tablespoons", "item": "dark rice wine", "note": "preferably Fujian Cooking Wine"},
+            {"or": [{"qty": "2 cups", "item": "chicken stock"}, {"qty": "2 cups", "item": "water"}]},
+            {"qty": "1 tablespoon", "item": "black pepper"},
+            {"qty": "2 tablespoons", "item": "sugar"},
+            {"qty": "1/4 cup", "item": "soy sauce"}
+          ],
+          "makes": "chicken in sauce",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "boil-potatoes",
+          "title": "Boil the chicken and sauce with the potatoes",
+          "instruction": "Add the potatoes and keep boiling for another 10 to 15 minutes, adding more stock or water as needed to keep the mixture soupy. You want to end up with {1 to 2 cups} of sauce and tender potatoes. Taste, and adjust the seasoning. If the taste is not strong, add more black pepper.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"from": "chicken in sauce"},
+            {"from": "nearly done potatoes"},
+            {"or": [{"qty": "1 to 2 cups", "item": "chicken stock"}, {"qty": "1 to 2 cups", "item": "water"}], "note": "as needed"},
+            {"item": "salt", "note": "more, to taste"},
+            {"item": "black pepper", "note": "more, to taste"}
+          ],
+          "makes": "big tray chicken",
+          "source": ["7.1", "7.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Ladle the chicken, potatoes and broth into bowls. Garnish with cilantro, and serve with noodles or rice.",
+          "ingredients": [
+            {"from": "big tray chicken"},
+            {"item": "cilantro", "note": "for garnish"},
+            {"or": [{"item": "noodles"}, {"item": "rice"}], "note": "for serving"}
+          ],
+          "source": ["8.1", "8.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "It is a mound of chicken nearly afloat in a bath of dark, spicy sauce that contains star anise, Sichuan peppercorns, chile, garlic, cilantro and potatoes.",
+          "source": ["intro.3"]
+        },
+        {
+          "title": "The restaurant",
+          "text": "The dish comes from Spicy Village, in Manhattan’s Chinatown, where it arrives on an aluminum tray and you eat it on a foam plate, with a plastic fork or chopsticks. The sauce there has a few mystery ingredients. If you live in New York or visit, eat it there whenever you can.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.4"]
+        },
+        {
+          "title": "MSG and beer",
+          "text": "You can improve on the restaurant’s ingredients. It uses both MSG and Budweiser. This recipe uses Modelo Negra for the beer and leaves out the MSG, but you certainly do not need to.",
+          "source": ["intro.7", "intro.8", "intro.9"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers found the frying too much work or too messy for a home kitchen. One of them used a wok, which they had thought would contain the splatters. Another found it an exceptional amount of work for chicken that was not a great payoff, though they loved the sauce, and one thinks the dish probably works in a restaurant but is too much work at home.",
+          "tried": [1, 9, 12, 25]
+        },
+        {
+          "says": "Do not skip frying the chicken twice, says one reader who has made this at least a dozen times. The chicken ends up in the sauce, so you want the skin crispy gone soggy, and not rubbery. Another is not certain that anything was gained by frying it twice and then refrigerating it.",
+          "tried": [8],
+          "against": [25]
+        },
+        {
+          "says": "One reader says to fry the chicken in a deep stock pot or a Dutch oven, which keeps the oil off the cooktop and countertops.",
+          "said": [19],
+          "change": [{"step": "fry-chicken", "replace": ["into a wok or a tall, narrow pot.", "into a deep stock pot or a Dutch oven."]}]
+        },
+        {
+          "says": "Several readers roasted or baked the chicken instead of frying it, and liked the result. One roasted uncut thighs at 450°F for 15 minutes on each side, until brown and crispy. One brushed the pieces with vegetable oil, sprinkled them with salt and baked them on a preheated crisper pan at 240°C (460°F) for 25 minutes. One baked them with a bit of olive oil at 250°C for 40 minutes. Others gave no time, one of them with the oven at 450°F.",
+          "tried": [6, 18, 21, 22, 23, 28],
+          "said": [14]
+        },
+        {
+          "says": "One reader roasted the thighs whole in a 450°F oven, 15 minutes on each side. They came out brown and crispy, and the reader went on from there with the recipe.",
+          "tried": [23],
+          "change": [
+            {"recipe": {"equipment": [{"item": "wok", "qty": "1"}]}},
+            {"step": "marinate-chicken", "item": "chicken legs", "set": {"item": "chicken thighs", "note": "bone-in and skin-on"}},
+            {"step": "marinate-chicken", "replace": ["Chop the chicken and marinate it overnight", "Marinate the chicken overnight"]},
+            {"step": "marinate-chicken", "replace": ["With a cleaver, chop the chicken into 2-inch pieces. If you can, use the scraps to make stock. Toss the chicken", "Leave the thighs whole. Toss them"]},
+            {"step": "marinate-chicken", "replace": ["then cover it with the beer", "then cover them with the beer"]},
+            {"step": "fry-chicken", "replace": ["Fry the chicken once and let it cool", "Roast the chicken"]},
+            {"step": "fry-chicken", "replace": ["Pour at least 2 inches of oil into a wok or a tall, narrow pot. The more oil you use, the more chicken you can cook at one time. Heat the oil over high heat. When it is hot, fry the chicken, in batches if necessary, stirring frequently, until slightly brown. Depending on your heat, this could take 1 to 5 minutes. Take the chicken out with a spider or slotted spoon and let it rest until cool.", "Heat the oven to 450°F. Roast the thighs until brown and crispy, 15 minutes on each side."]},
+            {"step": "fry-chicken", "item": "vegetable oil", "remove": true},
+            {"step": "fry-chicken", "minutes": {"wait": 15, "per": "side"}},
+            {"step": "fry-chicken", "makes": "roasted chicken"},
+            {"step": "fry-again", "removeStep": true},
+            {"step": "fry-spices", "item": "frying oil", "remove": true},
+            {"step": "fry-spices", "item": "twice-fried chicken", "remove": true},
+            {"step": "fry-spices", "add": {"qty": "about 2 tablespoons", "item": "vegetable oil"}},
+            {"step": "fry-spices", "add": {"from": "roasted chicken"}},
+            {"step": "fry-spices", "replace": ["Pour off all but about {2 tablespoons} of the oil, and keep the rest for frying or other uses. Turn the heat to high.", "Heat about {2 tablespoons} of oil in a wok over high heat."]}
+          ]
+        },
+        {
+          "says": "One reader used the fat that came out of the baked chicken in place of the frying oil, to start the sauce. It turned out well.",
+          "tried": [18]
+        },
+        {
+          "says": "One reader used wings and drumettes, cooked with the air fryer setting on their range at 400 for about 30 minutes, following other readers’ suggestions. There was less oil and no bone shards, and it was fabulous. Another also says to use an air fryer, because it is efficient, easier and neater.",
+          "tried": [4],
+          "said": [15]
+        },
+        {
+          "says": "One reader calls chicken wings a great alternative to using a cleaver.",
+          "tried": [8]
+        },
+        {
+          "says": "Several readers were put off by the bones or by chopping through them. One did not enjoy eating the chicken with the bone in, and will stir-fry boneless, skinless thighs next time. One found hacking the legs the most complicated part, and will bone out the thighs. A third would try boneless, skin-on thighs, because the chicken as written was a lot of work without a great payoff.",
+          "tried": [12, 30],
+          "said": [1]
+        },
+        {
+          "says": "One reader used boneless chicken thighs and less oil, and found the dish delicious and flavorful.",
+          "tried": [29]
+        },
+        {
+          "says": "Two readers chopped up whole chickens instead of using only thighs and legs, and loved the dish. One did it because they live with people who do not like dark meat.",
+          "tried": [2, 3]
+        },
+        {
+          "says": "One reader cut up a rotisserie chicken from the refrigerator and started at the garlic and spices. They call the recipe fabulous.",
+          "tried": [20],
+          "change": [
+            {"recipe": {"equipment": [{"item": "wok", "qty": "1"}]}},
+            {"step": "marinate-chicken", "removeStep": true},
+            {"step": "fry-chicken", "removeStep": true},
+            {"step": "fry-again", "removeStep": true},
+            {"step": "fry-spices", "item": "frying oil", "remove": true},
+            {"step": "fry-spices", "item": "twice-fried chicken", "remove": true},
+            {"step": "fry-spices", "add": {"qty": "about 2 tablespoons", "item": "vegetable oil"}},
+            {"step": "fry-spices", "add": {"qty": "1", "item": "rotisserie chicken", "note": "cut up"}},
+            {"step": "fry-spices", "replace": ["Pour off all but about {2 tablespoons} of the oil, and keep the rest for frying or other uses. Turn the heat to high.", "Heat about {2 tablespoons} of oil in a wok over high heat."]},
+            {"step": "fry-spices", "replace": ["Return the chicken to the pan.", "Add the rotisserie chicken to the pan."]}
+          ]
+        },
+        {
+          "says": "One reader liked the chicken very much after the second frying, and will try it that way without the sauce too. They also thought the pepper and beer marinade was great.",
+          "tried": [30]
+        },
+        {
+          "says": "To keep the frying oil, one reader filtered it, once cool, through a paper towel in a sieve set over a funnel, back into its jar. They expect a few more batches from it, kept away from air and light, though it tastes more and more of chicken fat.",
+          "tried": [17]
+        },
+        {
+          "says": "One reader says that cooling cooked food on the counter leaves it in the danger zone, between 40°F and 140°F, where bacteria grow. They say to put it in the refrigerator in a shallow pan, not piled up or too close together, unwrapped at first so that it does not go soggy.",
+          "said": [26]
+        },
+        {
+          "says": "For someone with a gluten allergy, one reader used sparkling apple soda in place of the beer. They also had no Chinese rice wine, used ground spices, and roasted the chicken and potatoes, and it turned out amazing.",
+          "tried": [28],
+          "change": [
+            {"step": "marinate-chicken", "item": "beer", "set": {"item": "sparkling apple soda", "note": null}},
+            {"step": "marinate-chicken", "replace": ["cover it with the beer", "cover it with the apple soda"]}
+          ]
+        },
+        {
+          "says": "One reader used ground cumin, fennel and Sichuan pepper, because their children are not fond of whole spices.",
+          "tried": [28],
+          "change": [
+            {"step": "fry-spices", "item": "cumin seeds", "set": {"item": "ground cumin", "qty": null, "note": "amount not given"}},
+            {"step": "fry-spices", "item": "fennel seeds", "set": {"item": "ground fennel", "qty": null, "note": "amount not given"}},
+            {"step": "fry-spices", "item": "Sichuan peppercorns", "set": {"qty": null, "note": "ground, amount not given"}},
+            {"step": "fry-spices", "replace": ["Add the cumin seeds, fennel seeds, Sichuan peppercorns, star anise", "Add the ground cumin, fennel and Sichuan pepper, the star anise"]}
+          ]
+        },
+        {
+          "says": "One reader suggests an equal mix of miso and sriracha in place of the hot bean sauce.",
+          "said": [14],
+          "change": [
+            {"step": "fry-spices", "item": "Sichuan hot bean sauce", "remove": true},
+            {"step": "fry-spices", "add": {"qty": "3/4 tablespoon", "item": "miso"}},
+            {"step": "fry-spices", "add": {"qty": "3/4 tablespoon", "item": "sriracha"}},
+            {"step": "fry-spices", "replace": ["Fry the garlic, spices and bean sauce", "Fry the garlic, spices, miso and sriracha"]},
+            {"step": "fry-spices", "replace": ["Add the hot bean sauce and stir.", "Add the miso and sriracha and stir."]}
+          ]
+        },
+        {
+          "says": "One reader used gochujang instead of the hot bean sauce.",
+          "tried": [22],
+          "change": [
+            {"step": "fry-spices", "item": "Sichuan hot bean sauce", "set": {"item": "gochujang"}},
+            {"step": "fry-spices", "replace": ["Fry the garlic, spices and bean sauce", "Fry the garlic, spices and gochujang"]},
+            {"step": "fry-spices", "replace": ["Add the hot bean sauce and stir.", "Add the gochujang and stir."]}
+          ]
+        },
+        {
+          "says": "One reader did not have the hot bean sauce, and used small dried red chiles from the Mexican spice rack. It is currently their very favorite chicken recipe.",
+          "tried": [20]
+        },
+        {
+          "says": "One reader used a large fresh red chile, which they had, instead of dried ones.",
+          "tried": [22],
+          "change": [
+            {"step": "fry-spices", "item": "dried chiles", "set": {"item": "fresh red chile", "qty": "1 large", "note": null}},
+            {"step": "fry-spices", "replace": ["star anise and dried chiles", "star anise and fresh chile"]}
+          ]
+        },
+        {
+          "says": "One reader used only 1 teaspoon of sugar. They had also roasted the chicken, and it came out excellent.",
+          "tried": [6],
+          "change": [{"step": "make-sauce", "item": "sugar", "set": {"qty": "1 teaspoon"}}]
+        },
+        {
+          "says": "One reader used 1/2 tablespoon of sugar, and used brown sugar.",
+          "tried": [22],
+          "change": [
+            {"step": "make-sauce", "item": "sugar", "set": {"item": "brown sugar", "qty": "1/2 tablespoon"}},
+            {"step": "make-sauce", "replace": ["black pepper, sugar and soy sauce", "black pepper, brown sugar and soy sauce"]}
+          ]
+        },
+        {"says": "One reader used water, not stock, and the sauce was fabulous.", "tried": [30]},
+        {"says": "One reader always adds MSG, but does not say how much.", "tried": [8]},
+        {
+          "says": "One reader may add more broth next time, so that there is more flavor for the rice to sop up.",
+          "said": [3]
+        },
+        {
+          "says": "One reader will add more potatoes next time. They boiled another pound, and enjoyed the flavorful leftovers the next day.",
+          "tried": [29]
+        },
+        {
+          "says": "One reader steamed baby potatoes in their skins until almost done, then halved them and added them to the sauce.",
+          "tried": [22],
+          "change": [
+            {"step": "cook-potatoes", "item": "new potatoes", "set": {"item": "baby potatoes", "note": "unpeeled"}},
+            {"step": "cook-potatoes", "item": "salt", "remove": true},
+            {"step": "cook-potatoes", "replace": ["Cook the potatoes in salted water until they are nearly done. Drain them, and cut them into bite-size pieces if necessary.", "Steam the potatoes in their skins until they are almost done, then halve them."]}
+          ]
+        },
+        {"says": "One reader might try winter squash instead of potatoes next time.", "said": [4]},
+        {
+          "says": "One reader added a sliced shallot with the garlic, and baby spinach at the end.",
+          "tried": [12],
+          "change": [
+            {"step": "fry-spices", "add": {"qty": "1", "item": "shallot", "note": "sliced"}},
+            {"step": "fry-spices", "replace": ["Add the garlic and cook", "Add the garlic and shallot and cook"]},
+            {"step": "boil-potatoes", "add": {"item": "baby spinach", "note": "amount not given"}},
+            {"step": "boil-potatoes", "replace": ["add more black pepper.", "add more black pepper. Add the spinach at the end."]}
+          ]
+        },
+        {"says": "One reader also added some sautéed green beans.", "tried": [18]},
+        {
+          "says": "Noodles are one of the best parts of this dish, one reader says. It is usually served over long, wide ones, like tagliatelle but 2 or 3 times as wide, and you can usually find these or something similar in the refrigerated section of a Chinese market. Another says Spicy Village serves it with your choice of noodles, and one who had it with hand-pulled noodles says they went well.",
+          "tried": [4],
+          "said": [14, 24]
+        },
+        {
+          "says": "One reader soaks wide rice noodles in cold water and throws them in the sauce toward the end of cooking. It turns into more of a noodle dish, but it is delicious.",
+          "tried": [8],
+          "change": [
+            {"step": "boil-potatoes", "add": {"item": "rice noodles", "note": "wide, soaked in cold water, amount not given"}},
+            {"step": "boil-potatoes", "replace": ["keep the mixture soupy.", "keep the mixture soupy. Toward the end, add the soaked noodles."]},
+            {"step": "serve", "item": "noodles", "remove": true},
+            {"step": "serve", "replace": ["Ladle the chicken, potatoes and broth into bowls. Garnish with cilantro, and serve with noodles or rice.", "Ladle the chicken, potatoes, noodles and broth into bowls. Garnish with cilantro."]}
+          ]
+        },
+        {
+          "says": "A paella pan is good for this, two readers say. One says to finish the dish in it after the chicken is fried, and serve from it too. The other says the dish looks great served in one.",
+          "tried": [20],
+          "said": [19]
+        },
+        {
+          "says": "The dish is known as da pan ji, or big plate chicken. Readers tell its history differently. One says it is a Uyghur dish from Xinjiang that is popular in Sichuan. Another says that the Hui created it outside Xian in the late 1990s, that the Uyghur quickly adopted it, and that it is extremely symbolic for Muslims in China.",
+          "said": [10, 24]
+        },
+        {
+          "says": "One reader says this is an excellent simplified version of the glorious, mouth-tingling dish at Spicy Village.",
+          "said": [27]
+        },
+        {
+          "says": "The flavors were not consistent through the dish, one reader found.",
+          "tried": [9]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [5, 7, 11, 13, 16]
+}

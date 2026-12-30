@@ -23,6 +23,8 @@ export interface Bought {
 /** Either/or. Every option is complete and none is the main one; a list is a set used together. */
 export interface Choice {
   or: Array<Bought | Bought[]>;
+  /** The amount is for the options together: "all" of them mixed, or "any", one or a mix. */
+  mix?: 'all' | 'any';
   also?: string | string[];
   note?: string;
   optional?: boolean;
@@ -206,6 +208,12 @@ export interface Change {
 /** Every comment a finding rests on. */
 export const citedNotes = (f: Finding) => [...(f.tried ?? []), ...(f.said ?? []), ...(f.against ?? [])].flat();
 
+/** Only what a change adds to a list and takes away from it, so two ticked changes can each swap a pan or a lemon. */
+function merged<T>(before: T[] = [], now: T[] = [], next: T[]): T[] {
+  const has = (list: T[], x: T) => list.some(y => JSON.stringify(y) === JSON.stringify(x));
+  return [...now.filter(x => has(next, x) || !has(before, x)), ...next.filter(x => !has(before, x) && !has(now, x))];
+}
+
 /** The recipe with the changes made, and any that no longer fit because another change got there first. */
 export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recipe; failed: Change[] } {
   const copy: Recipe = JSON.parse(JSON.stringify(recipe));
@@ -213,13 +221,10 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
   const swapped = new Set<string>();
   for (const c of changes) {
     if (c.recipe) {
-      const { equipment, ...rest } = c.recipe;
+      const { equipment, buy, ...rest } = c.recipe;
       Object.assign(copy, rest);
-      // Only what this change adds and takes away, so two ticked changes can each swap a pan.
-      if (equipment) {
-        const has = (list: Tool[] | undefined, t: Tool) => !!list?.some(x => x.item === t.item && x.qty === t.qty);
-        copy.equipment = [...(copy.equipment ?? []).filter(t => has(equipment, t) || !has(recipe.equipment, t)), ...equipment.filter(t => !has(recipe.equipment, t) && !has(copy.equipment, t))];
-      }
+      if (equipment) copy.equipment = merged(recipe.equipment, copy.equipment, equipment);
+      if (buy) copy.buy = merged(recipe.buy, copy.buy, buy);
       continue;
     }
     if (c.addStep && c.step === 'start') { copy.steps.unshift(c.addStep); continue; }
