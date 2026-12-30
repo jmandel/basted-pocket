@@ -1,0 +1,210 @@
+{
+  "id": "bfb9e166a52bfdb1",
+  "sourceHash": "6ac77542647c",
+  "corrections": [
+    "The introduction says this can be made in less than an hour, but the recipe gives a total of 1 hour 5 minutes, which is used here."
+  ],
+  "misfits": [
+    {
+      "source": "1 pound peeled shrimp (save the shells for the stock) … add … fish bones and shrimp shells",
+      "problem": "The shells go into the broth long before the shrimp do, so the peeling has to come first, but the source never makes it a step.",
+      "did": "Added a first step for peeling the shrimp. It names sentence 1.3, the only one that mentions the shells."
+    },
+    {
+      "source": "Fresh herb sprigs: thyme, parsley, fennel fronds and basil (in any combination)",
+      "problem": "This is \"any of these, or all\", and \"or\" means one of them. There is no amount.",
+      "did": "Used \"or\" with the note \"fresh sprigs, in any combination\"."
+    },
+    {
+      "source": "3-4 pounds fish heads (bones, trimmings, shrimp shells)",
+      "problem": "One amount covers a mix of things, one of which is left over from another ingredient. The catalog treats fish heads, bones and trimmings as one food.",
+      "did": "Used \"fish heads\", with the rest in the note."
+    },
+    {
+      "source": "½ cup (118 ml) … 1 cup (150 g) chopped onion … 1 cup (89 g) chopped leek … 2 ½ quarts (2.5 l) water",
+      "problem": "The page gives metric amounts, but the saved copy breaks off after the ninth ingredient and the recipe data leaves them out. check accepts \"also\" only when the recipe data has it.",
+      "did": "Left the metric amounts out."
+    },
+    {
+      "source": "Tips and make-ahead; What is bouillabaisse made of?",
+      "problem": "This advice is on the page but outside the recipe, so it has no sentence numbers, and a note must name a sentence.",
+      "did": "Left \"source\" off those notes, which check reports as an error."
+    },
+    {
+      "source": "Taste the soup and add more salt and freshly ground pepper if needed",
+      "problem": "The salt and pepper may not be needed at all, and the list has no pepper.",
+      "did": "Listed both rows, \"if needed\"."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Julia Child’s Classic French Bouillabaisse",
+      "yield": "Serves 6",
+      "totalMinutes": 65,
+      "steps": [
+        {
+          "id": "peel-shrimp",
+          "part": "Broth",
+          "title": "Peel the shrimp and save the shells",
+          "instruction": "Peel the shrimp. Save the shells for the broth and set the shrimp aside for later.",
+          "ingredients": [{"qty": "1 pound", "item": "shrimp", "note": "peeled, shells saved"}],
+          "makes": ["shrimp shells", "peeled shrimp"],
+          "source": ["1.3"]
+        },
+        {
+          "id": "soften-onion",
+          "part": "Broth",
+          "title": "Soften the onion, leek and garlic",
+          "instruction": "Heat the oil in a tall pot over medium heat. The author uses a stockpot that holds {=8 quarts}. Add the onion and leek and cook gently until softened. Stir in the garlic and cook until fragrant, about a minute.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "1/2 cup", "item": "extra-virgin olive oil"},
+            {"qty": "1 cup", "item": "onion", "note": "chopped"},
+            {"qty": "1 cup", "item": "leek", "note": "chopped"},
+            {"qty": "4 cloves", "item": "garlic", "note": "smashed"}
+          ],
+          "makes": "softened onion and leek",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "simmer-broth",
+          "part": "Broth",
+          "title": "Simmer the broth 30 minutes",
+          "instruction": "Add the tomatoes, water, herbs, orange peel, saffron, salt, fish bones and shrimp shells to the pot. Bring to a simmer, then reduce the heat so that the broth bubbles slowly without boiling. Cook for 30 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"from": "softened onion and leek"},
+            {"or": [{"qty": "2 or 3 large", "item": "ripe tomatoes", "note": "chopped"}, {"qty": "2 cups", "item": "canned chopped tomatoes"}]},
+            {"qty": "2 1/2 quarts", "item": "water"},
+            {"or": [{"item": "fresh thyme"}, {"item": "fresh parsley"}, {"item": "fennel fronds"}, {"item": "fresh basil"}], "note": "fresh sprigs, in any combination"},
+            {"qty": "1 strip", "item": "orange peel", "note": "fresh, 2 inches wide", "optional": true},
+            {"qty": "1/2 teaspoon", "item": "saffron", "note": "crumbled"},
+            {"qty": "1 tablespoon", "item": "sea salt"},
+            {"qty": "3 to 4 pounds", "item": "fish heads", "note": "with bones, trimmings and the shrimp shells"},
+            {"from": "shrimp shells"}
+          ],
+          "makes": "unstrained broth",
+          "source": ["1.3", "1.4", "2.1"]
+        },
+        {
+          "id": "make-rouille",
+          "during": "simmer-broth",
+          "part": "Rouille",
+          "title": "Make the rouille",
+          "instruction": "Purée everything except the oil in a food processor until smooth. With the machine running, slowly add the oil to form a paste.",
+          "ingredients": [
+            {"qty": "2", "item": "roasted red peppers", "note": "peeled; from a jar is fine"},
+            {"qty": "1/2 teaspoon", "item": "cayenne", "note": "ground, or more to taste"},
+            {"qty": "1 tablespoon", "item": "lemon juice", "note": "fresh"},
+            {"qty": "1 clove", "item": "garlic", "note": "peeled"},
+            {"or": [{"qty": "1/4 cup", "item": "fresh breadcrumbs"}, {"qty": "1/4 cup", "item": "ground almonds"}]},
+            {"qty": "1/4 cup", "item": "fresh parsley", "note": "leaves"},
+            {"qty": "about 1/2 teaspoon", "item": "fine sea salt", "note": "or to taste"},
+            {"qty": "1/3 cup", "item": "extra-virgin olive oil"}
+          ],
+          "makes": "rouille",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "strain-broth",
+          "part": "Soup",
+          "title": "Strain the broth",
+          "instruction": "Strain the broth into a large bowl or another pot and discard the solids. Pour the broth back into the stockpot and bring it to a boil.",
+          "ingredients": [{"from": "unstrained broth"}],
+          "makes": "boiling broth",
+          "source": ["2.1", "3.1"]
+        },
+        {
+          "id": "cook-seafood",
+          "part": "Soup",
+          "title": "Cook the seafood",
+          "instruction": "Add the shrimp and cook until they turn pink, a minute or two. Add the rest of the fish and shellfish, cover and simmer until the mussels or clams open. This will take just a few minutes.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "boiling broth"},
+            {"from": "peeled shrimp"},
+            {"qty": "1 pound", "item": "flaky white fish", "note": "such as cod or halibut, cut into large chunks"},
+            {"or": [{"qty": "1 pound", "item": "mussels", "note": "scrubbed and debearded"}, {"qty": "1 pound", "item": "clams", "note": "scrubbed"}]}
+          ],
+          "makes": "seafood soup",
+          "source": ["3.2", "3.3"]
+        },
+        {
+          "id": "season-soup",
+          "part": "Soup",
+          "title": "Taste and season",
+          "instruction": "Taste the soup and add more salt and some pepper if it needs them.",
+          "ingredients": [
+            {"from": "seafood soup"},
+            {"item": "sea salt", "note": "if needed"},
+            {"item": "black pepper", "note": "freshly ground, if needed"}
+          ],
+          "makes": "bouillabaisse",
+          "source": ["4.1"]
+        },
+        {
+          "id": "toast-bread",
+          "part": "To serve",
+          "title": "Toast the bread",
+          "instruction": "Toast the bread and brush it with olive oil.",
+          "ingredients": [
+            {"item": "crusty bread", "note": "sliced, for serving"},
+            {"item": "olive oil", "note": "for brushing the bread"}
+          ],
+          "makes": "toasted bread",
+          "source": ["6.1"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve",
+          "instruction": "Serve the soup with the toasted bread and the rouille, which you can smear on the bread.",
+          "ingredients": [{"from": "bouillabaisse"}, {"from": "toasted bread"}, {"from": "rouille"}],
+          "source": ["7.1"]
+        }
+      ],
+      "notes": [
+        {"text": "For the flaky white fish, use any one of these or a combination: cod, red snapper, sea bass, haddock, porgy, mullet or grouper."},
+        {"text": "Fish counters sell seafood shells and trimmings for the broth for a few dollars a pound."},
+        {"text": "You can make the broth up to a day ahead. Keep it in the refrigerator, bring it to a simmer, then carry on from “Cook the seafood”."},
+        {"text": "For a heartier soup, ladle it over cooked broken vermicelli, orzo or another small pasta shape."},
+        {"text": "It is a meal on its own with plenty of crusty baguette slices to soak up the broth. A crunchy fennel salad also goes well with it."}
+      ],
+      "readers": [
+        {
+          "says": "One reader, who has long known this recipe from the cookbook, says the egg yolk seems to have been left out of the rouille.",
+          "notes": [3]
+        },
+        {
+          "says": "One reader used lemon peel in place of the orange peel and found the soup outstanding.",
+          "notes": [7],
+          "change": [
+            {"step": "simmer-broth", "item": "orange peel", "set": {"item": "lemon peel"}},
+            {"step": "simmer-broth", "replace": ["orange peel", "lemon peel"]}
+          ]
+        },
+        {
+          "says": "One reader has made this for decades with different fish each time, and it has always been a success.",
+          "notes": [4]
+        },
+        {
+          "says": "One reader reduced the recipe from 6 servings to 3 and was happy with it.",
+          "notes": [9]
+        },
+        {
+          "says": "One reader found mussels sold only in 2-pound bags. Many were open when they began washing them, but had closed again after a night in the fridge. They warmed the leftover soup with those mussels the next day, and it was perfect again.",
+          "notes": [9]
+        },
+        {
+          "says": "One reader who avoids gluten has not found gluten-free bread that works with it. It just falls apart.",
+          "notes": [1]
+        },
+        {
+          "says": "One reader served it with bread fresh from the oven, with butter and crushed garlic.",
+          "notes": [8]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [2, 5, 6]
+}

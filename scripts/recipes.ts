@@ -86,11 +86,12 @@ function problems(id: string): string[] {
 }
 
 const AMOUNT = /\d+\s*[½¼¾⅓⅔⅛⅜⅝⅞]|[½¼¾⅓⅔⅛⅜⅝⅞]|\d+\s+\d+\/\d+|\d+\/\d+|\d*\.\d+|\d+/g;
-const UNIT = /^[\s-]*(teaspoons?|tsp|tablespoons?|tbsp|tbs|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kg|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|cm|mm|[°º]\s?[CF]?|[CF]|degrees|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
+const UNIT = /^[\s-]*(teaspoons?|tsp|tablespoons?|tbsp|tbs|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kg|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|["”″]|cm|mm|[°º]\s?[CF]?|[CF]|degrees|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
 const NUMBER_WORDS: Record<string, number> = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, 'forty-five': 45 };
 
 /** "two and a half hours" and "an hour" as digits, so times written in words are compared too. */
 const digits = (s: string) => s
+  .replace(/⁄/g, '/')
   .replace(/\b(forty-five|one|two|three|four|five|six|seven|eight|nine|ten|twelve|fifteen|twenty|thirty|forty)\b/gi, w => String(NUMBER_WORDS[w.toLowerCase()]))
   .replace(/(\d+) and a half\b/gi, '$1 1/2')
   .replace(/\bhalf an hour\b/gi, '30 minutes')
@@ -105,6 +106,7 @@ function unitName(text: string): string {
   if (/^[°º]?\s?C$/i.test(text)) return '°C';
   if (/^(?:[°º]\s?F?|F|degrees)$/i.test(text)) return '°F';
   if (/^fl/i.test(text)) return 'fluid ounce';
+  if (/^["”″]$/.test(text)) return 'inch';
   const one = text.toLowerCase().replace(/s$/, '');
   return findUnit(text)?.one ?? findUnit(one)?.one ?? TIMES[one] ?? one;
 }
@@ -332,7 +334,7 @@ function check(overlay: Overlay, id: string): Result {
       }
     }
   }
-  if (scraped.length) for (const [n, text] of original) if (!carried.has(n) && !n.startsWith('intro.')) errors.push(`no step carries sentence ${n}: "${text}"`);
+  if (scraped.length) for (const [n, text] of original) if (!carried.has(n) && !/^(intro|page)\./.test(n)) errors.push(`no step carries sentence ${n}: "${text}"`);
 
   // Amounts, temperatures and times in the source's steps have to survive, and nothing may be made
   // up. Both compare a number together with its unit; sums and remainders of a split food are fine.
@@ -367,7 +369,7 @@ function check(overlay: Overlay, id: string): Result {
     }
   }
   for (const [n, sentenceText] of original) {
-    if (n.startsWith('intro.') || !carried.has(n)) continue;
+    if (/^(intro|page)\./.test(n) || !carried.has(n)) continue;
     const by = units(parts.filter(x => x.source?.includes(n)).map(({ source, ...x }) => x));
     for (const m of measured(stepText(sentenceText))) if (!by.has(m.n)) errors.push(`sentence ${n} says ${m.text}, but the step that cites it does not`);
   }

@@ -218,7 +218,10 @@ export function sourceSentences(id: string, scraped: Recipe[]): Map<string, stri
   let intro = '';
   walk(loadScraped(id)?.json_ld_objects, o => { if (!intro && isType(o, 'Recipe')) intro = plainText(o.description); });
   const first = sentences([{ name: '', steps: [{ instruction: intro }] }]);
-  return new Map([...steps, ...[...first].map(([n, s]) => [n.replace(/^1\./, 'intro.'), s] as const)]);
+  // Tips, questions and storage advice around a recipe card: "page.12" is the twelfth paragraph saved from the page.
+  const saved = loadScraped(id);
+  const page = scraped.length && saved?.main_html_content ? readableText(saved.main_html_content).filter(t => t.length > 40).slice(0, 150) : [];
+  return new Map([...steps, ...[...first].map(([n, s]) => [n.replace(/^1\./, 'intro.'), s] as const), ...page.map((t, k) => [`page.${k + 1}`, t] as const)]);
 }
 
 export const hashRecipes = (recipes: Recipe[]) =>

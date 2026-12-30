@@ -76,7 +76,150 @@
           "ingredients": [{"qty": "1/3 cup", "also": "80 g", "item": "sour cream", "note": "plus extra to serve"}, {"from": "roast salmon"}, {"from": "tomato topping"}],
           "source": ["5.1", "5.2"]
         }
+      ],
+      "readers": [
+        {
+          "says": "One reader found 12 minutes at 475°F too hot and says it overcooks the salmon; 400°F for 10 minutes worked perfectly for them. Another cut the time slightly. A third cooked it for 12 minutes at 475°F as written and found it delicious.",
+          "notes": [11, 9],
+          "against": [22],
+          "change": [
+            {"step": "heat-oven", "replace": ["475°F", "400°F"]},
+            {"step": "roast-salmon", "replace": ["about 12 minutes", "about 10 minutes"]}
+          ]
+        },
+        {
+          "says": "Ground black lime works as well as whole. One reader has made this several times with both and finds no significant difference, and prefers the ground because their spice grinder leaves some larger pieces of the whole limes.",
+          "notes": [6]
+        },
+        {
+          "says": "One reader says 2 tablespoons of ground black lime is a safe amount for this recipe, and that you can add more if you are not getting the citrus kick you want.",
+          "notes": [30],
+          "change": [{"step": "make-lime-oil", "item": "black lime powder", "set": {"qty": "2 tablespoons"}}]
+        },
+        {
+          "says": "To break up whole dried limes without a spice grinder, one reader puts them on a cutting board, bashes them with a heavy pan, then blends the pieces with the rest of the spice mix in a blender.",
+          "notes": [28],
+          "change": [
+            {
+              "step": "make-lime-oil",
+              "replace": [
+                "Put everything except the oil in a spice grinder and grind to a fine powder.",
+                "Put the dried black limes on a cutting board and bash them with a heavy pan. Put the pieces in a blender with everything else except the oil and blend to a fine powder."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Where to find black limes: one reader bought them ground at Oaktown Spice in Albany, California, and one went to a Middle Eastern market. Another says Iranian and Indian grocers have the powder, and another that Amazon delivers dried ones within a day or two. Two point to Burlap & Barrel, which sells it ground online; one of those is a cousin of the founder.",
+          "notes": [1, 24, 25, 23, 20, 26]
+        },
+        {
+          "says": "About 3 large dried black limes weigh 1/2 ounce (15 g), according to one of Ottolenghi’s cookbooks that a reader looked in.",
+          "notes": [19],
+          "change": [{"step": "make-lime-oil", "item": "dried black limes", "set": {"also": "about 15 g"}}]
+        },
+        {
+          "says": "In place of the black lime, one reader would use hot lime pickle from an Indian food store, such as Swad or Atak brand. It has all of the spices listed, plus mustard seed. They do not say they have tried it here.",
+          "notes": [17]
+        },
+        {
+          "says": "One reader makes this with four individual pieces of salmon in place of one large fillet, so that each person gets their own. The pieces take less time to cook; the reader does not say how much.",
+          "notes": [6],
+          "change": [
+            {"step": "roast-salmon", "item": "salmon fillet", "set": {"note": "cut into individual pieces, skin on or off"}},
+            {"step": "roast-salmon", "replace": ["Place the salmon in a large roasting pan, skin side down if it has skin, and cover it with", "Place the pieces of salmon in a large roasting pan, skin side down if they have skin, and cover them with"]},
+            {"step": "roast-salmon", "replace": ["about 12 minutes", "which takes less than the 12 minutes a whole fillet needs"]}
+          ]
+        },
+        {
+          "says": "One reader added steam to the oven and the salmon came out really melting.",
+          "notes": [2]
+        },
+        {
+          "says": "One reader made it with boneless, skinless chicken thighs in place of the salmon and liked it. They do not say how long the chicken took.",
+          "notes": [1]
+        },
+        {
+          "says": "The dish is salty for some. One reader thinks half the salt would still be outstanding, and another suggests less salt and less oil in the black lime oil. Neither had tried it.",
+          "notes": [14, 22],
+          "change": [
+            {"step": "make-lime-oil", "item": "fine sea salt", "set": {"qty": "1/2 teaspoon"}},
+            {"step": "make-tomato-topping", "item": "fine sea salt", "set": {"qty": "1/8 teaspoon"}}
+          ]
+        },
+        {
+          "says": "One reader found it too sweet, and edible only with the salmon, sour cream and tomato all in one bite.",
+          "notes": [3]
+        },
+        {
+          "says": "Greek yogurt works in place of the sour cream, one reader found.",
+          "notes": [7],
+          "change": [
+            {"step": "serve", "item": "sour cream", "set": {"item": "Greek yogurt", "also": null}},
+            {"step": "serve", "replace": ["Dollop the sour cream", "Dollop the Greek yogurt"]},
+            {"step": "serve", "replace": ["extra sour cream", "extra Greek yogurt"]}
+          ]
+        },
+        {
+          "says": "Crème fraîche works in place of the sour cream. One reader says it melted deliciously over the salmon.",
+          "notes": [9],
+          "change": [
+            {"step": "serve", "item": "sour cream", "set": {"item": "crème fraîche", "also": null}},
+            {"step": "serve", "replace": ["Dollop the sour cream", "Dollop the crème fraîche"]},
+            {"step": "serve", "replace": ["extra sour cream", "extra crème fraîche"]}
+          ]
+        },
+        {
+          "says": "One reader used vegan sour cream and found the dish delicious.",
+          "notes": [1],
+          "change": [{"step": "serve", "item": "sour cream", "set": {"note": "vegan, plus extra to serve", "also": null}}]
+        },
+        {
+          "says": "One reader found the sour cream unnecessary.",
+          "notes": [13],
+          "change": [
+            {"step": "serve", "item": "sour cream", "remove": true},
+            {"step": "serve", "replace": ["Dollop the sour cream over it, followed by half of the tomato topping.", "Spoon half of the tomato topping over it."]},
+            {"step": "serve", "replace": ["Serve with extra sour cream and the rest", "Serve with the rest"]}
+          ]
+        },
+        {
+          "says": "One reader cooked the grated tomatoes for a few minutes, to have them saucier and hot.",
+          "notes": [13],
+          "change": [
+            {
+              "step": "make-tomato-topping",
+              "replace": ["Put the pulp in the bowl and season it", "Cook the pulp for a few minutes to make it saucier and hot. Put it in the bowl and season it"]
+            }
+          ]
+        },
+        {
+          "says": "One reader made the tomatoes a day ahead: halved them on a little olive oil with a pinch of salt, cayenne and sugar, baked them for 1 hour at 180°C, peeled them while warm, when it is very easy, and left them in the fridge overnight. They called it a treat.",
+          "notes": [2]
+        },
+        {
+          "says": "With no fresh tomatoes, one reader used canned diced ones.",
+          "notes": [1]
+        },
+        {
+          "says": "The black layer in the photo is the black lime coating, not salmon skin, several readers point out. One had thought the salmon was shown skin side up, which would mean scraping off the toppings to eat it.",
+          "notes": [8, 18, 21, 25, 27, 29],
+          "against": [16]
+        },
+        {
+          "says": "One reader served it with roasted zucchini spears, and another planned to have it with warm Middle Eastern flatbread.",
+          "notes": [22, 25]
+        },
+        {
+          "says": "For wine, readers suggest a riesling, or a white with some salty or mineral character to bring out those notes in the black limes: a Sauvignon Blanc like Sancerre, Chablis, Albariño or Etna Bianco.",
+          "notes": [4, 5]
+        },
+        {
+          "says": "One reader says black lime powder is also wonderful in kebab marinades.",
+          "notes": [23]
+        }
       ]
     }
-  ]
+  ],
+  "readersSkipped": [10, 12, 15]
 }

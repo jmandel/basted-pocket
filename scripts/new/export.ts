@@ -132,8 +132,9 @@ ${[...tags].sort((a, b) => b[1] - a[1]).map(([t, n]) => `${t} (${n})`).join(', '
 
 ## Links to give a person
 
+- Browse by ingredient: ${SITE}ingredients.html
 - A recipe page: ${SITE}{id}.html
-- A filtered list: ${SITE}?q=salmon&tag=dinner&time=30 (\`q\` matches titles, tags and ingredients; repeat \`tag\` to require several; \`time\` is 30, 60 or 120 minutes; \`sort\` is \`quick\` or \`az\`)
+- A filtered list: ${SITE}?q=salmon&tag=dinner&time=30 (\`q\` matches titles, tags and ingredients; repeat \`tag\` to require several; \`food=salmon&food=fresh-dill\` takes keys from foods.json; \`time\` is 30, 60 or 120 minutes; \`sort\` is \`quick\` or \`az\`)
 
 ## Making a shopping list
 

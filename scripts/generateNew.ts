@@ -1,13 +1,16 @@
 #!/usr/bin/env bun
 /** Builds the redesigned site into dist/new. */
-import { copyFileSync, mkdirSync, writeFileSync } from 'fs';
+import { createHash } from 'crypto';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'fs';
 import sharp from 'sharp';
+import type { PageData } from './new/app/client.tsx';
+import { byAisle } from './new/app/Ingredients.tsx';
 import type { RecipeData } from './new/app/Recipe.tsx';
-import type { Card } from './new/app/search.ts';
-import { drawHome, drawRecipe } from './new/app/server.tsx';
+import type { Card, FoodRow } from './new/app/search.ts';
+import { draw } from './new/app/server.tsx';
 import { eachBought, loadEntries, shoppingList, type Entry, type Recipe } from './new/data.ts';
 import { writeExports } from './new/export.ts';
-import { findFood, FOODS, lineage } from './new/foods.ts';
+import { findFood, FOODS, foodsIn, lineage } from './new/foods.ts';
 import { view } from './new/lines.ts';
 
 const OUT = 'dist/new';
@@ -16,20 +19,33 @@ const FONT = 'atkinson-hyperlegible-next-latin-wght-normal.woff2';
 
 const esc = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 
-function document(o: { title: string; className: string; head: string; html: string; data: unknown }): string {
+/** Files in assets/ carry a hash of their content, so browsers can keep them for good. */
+function asset(name: string, content: string | Uint8Array): string {
+  const [stem, ext] = name.split(/\.(?=[^.]+$)/);
+  const path = `assets/${stem}.${createHash('sha256').update(content).digest('hex').slice(0, 8)}.${ext}`;
+  writeFileSync(`${OUT}/${path}`, content);
+  return path;
+}
+
+interface Assets { css: string; font: string; client: string; library: string; lines: string }
+
+/** Styles are part of each page, so text can be drawn as soon as the page itself has arrived. */
+function page(a: Assets, o: { title: string; className: string; head?: string; data: PageData }): string {
   return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(o.title)}</title>
-<link rel="preload" href="assets/${FONT}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css">
-${o.head}</head>
+<style>${a.css}</style>
+<link rel="modulepreload" href="${a.client}" fetchpriority="high">
+<script>/2g|3g/.test(navigator.connection?.effectiveType)||document.head.append(Object.assign(document.createElement('link'),{rel:'preload',as:'font',type:'font/woff2',crossOrigin:'',href:'${a.font}'}))</script>
+${o.head ?? ''}<script type="speculationrules">{"prefetch":[{"where":{"selector_matches":".card h2 a, .top a"},"eagerness":"moderate"}]}</script>
+</head>
 <body class="${o.className}">
-<div id="app">${o.html}</div>
+<div id="app" data-library="${a.library}" data-lines="${a.lines}">${draw(o.data)}</div>
 <script type="application/json" id="data">${JSON.stringify(o.data).replace(/</g, '\\u003c')}</script>
-<script type="module" src="assets/client.js"></script>
+<script type="module" src="${a.client}"></script>
 </body>
 </html>
 `;
@@ -47,18 +63,23 @@ function searchLines(r: Recipe): Array<string | [string, string]> {
   });
 }
 
+/** Catalog keys of what a recipe uses. */
+const ownFoods = (e: Entry): string[] => [...new Set(e.recipes.flatMap(r => (r.lines ? r.lines.flatMap(l => foodsIn(l.item)) : shoppingList(r).flatMap(eachBought).map(b => findFood(b.item) ?? ''))).filter(Boolean))];
+/** The same, with the broader foods above them. */
+const foodsOf = (e: Entry): string[] => [...new Set(ownFoods(e).flatMap(lineage))];
+
 const card = (e: Entry): Card => ({
   id: e.id, href: e.saved ? `${e.id}.html` : e.url, title: e.title, source: e.source, tags: e.tags, minutes: e.totalMinutes,
-  image: !!e.image, saved: e.saved, about: e.description.slice(0, 180) || undefined, lines: e.recipes.flatMap(searchLines),
+  image: !!e.image, saved: e.saved, about: e.description.slice(0, 180) || undefined, lines: e.recipes.flatMap(searchLines), foods: foodsOf(e),
 });
 
-function recipeData(e: Entry): RecipeData {
+function recipeData(e: Entry, uses: Map<string, number>): RecipeData {
   const structured = e.structured ? e.recipes : [];
   const rows = structured.flatMap(r => [
     ...r.steps.flatMap(s => s.ingredients ?? []),
     ...(r.readers ?? []).flatMap(f => f.change ?? []).flatMap(c => [...(c.add ? [c.add] : []), ...(c.set?.item ? [{ item: String(c.set.item) }] : [])]),
   ]);
-  const foods = new Set(rows.flatMap(i => ('from' in i ? [] : eachBought(i))).flatMap(b => lineage(findFood(b.item) ?? '')));
+  const foods = new Set(rows.flatMap(i => ('from' in i ? [] : eachBought(i))).flatMap(b => { const key = findFood(b.item) ?? ''; return [...lineage(key), ...(FOODS[key]?.choose ?? [])]; }));
   const cited = new Set(structured.flatMap(r => [...r.steps, ...(r.notes ?? [])]).flatMap(x => x.source ?? []));
   return {
     id: e.id, title: e.title, url: e.url, source: e.source, author: e.author, description: e.description || undefined, tags: e.tags, image: !!e.image,
@@ -66,55 +87,83 @@ function recipeData(e: Entry): RecipeData {
     original: Object.fromEntries([...e.original].filter(([n]) => cited.has(n))),
     corrections: e.corrections, basis: e.basis,
     sourceLines: e.structured ? e.scraped.map(r => ({ name: r.name, lines: (r.lines ?? []).map(l => l.item) })) : [],
-    notes: e.notes, text: e.recipes.length ? [] : e.text,
+    notes: e.notes.length,
+    // The rarer foods say more about a recipe than onions do.
+    more: ownFoods(e).filter(k => !FOODS[k]!.staple && uses.get(k)! > 1).sort((a, b) => uses.get(a)! - uses.get(b)!).slice(0, 8).map(k => ({ key: k, name: FOODS[k]!.name, count: uses.get(k)! })),
+    text: e.recipes.length ? [] : e.text,
     edit: `${REPO}/blob/main/links.md?plain=1#L${e.linksLine}`,
     foods: Object.fromEntries([...foods].map(k => [k, FOODS[k]!])),
   };
 }
 
-async function images(entries: Entry[]): Promise<number> {
+/** Small AVIF photos at three widths. Encoding is slow, so finished photos are kept between builds. */
+const PHOTO = { quality: 48, effort: 2 };
+async function images(entries: Entry[]): Promise<void> {
   const queue = entries.filter(e => e.image);
-  let failed = 0;
   const worker = async () => {
     for (let e = queue.pop(); e; e = queue.pop()) {
+      const kept = `node_modules/.cache/pocket-photos/${createHash('sha256').update(readFileSync(e.image!)).digest('hex').slice(0, 16)}-q${PHOTO.quality}e${PHOTO.effort}`;
       try {
         const photo = sharp(e.image).rotate();
-        await Promise.all([
-          photo.clone().resize(640, 427, { fit: 'cover' }).webp({ quality: 70 }).toFile(`${OUT}/img/${e.id}-card.webp`),
-          photo.clone().resize({ width: 1200, withoutEnlargement: true }).webp({ quality: 74 }).toFile(`${OUT}/img/${e.id}-full.webp`),
-        ]);
+        for (const width of [400, 600, 800]) {
+          if (!existsSync(`${kept}-${width}.avif`)) {
+            mkdirSync('node_modules/.cache/pocket-photos', { recursive: true });
+            await photo.clone().resize(width, Math.round((width * 2) / 3), { fit: 'cover' }).avif(PHOTO).toFile(`${kept}-${width}.avif`);
+          }
+          copyFileSync(`${kept}-${width}.avif`, `${OUT}/img/${e.id}-${width}.avif`);
+        }
       } catch (error) {
-        failed++;
         console.warn(`No photo for ${e.title}: ${error instanceof Error ? error.message : error}`);
         e.image = undefined;
       }
     }
   };
   await Promise.all(Array.from({ length: 8 }, worker));
-  return failed;
 }
 
 // Links whose page could not be saved have nothing to choose by, so they come last.
 // Links whose page could not be saved have nothing to choose by, so they come last.
 const entries = loadEntries().sort((a, b) => Number(b.saved) - Number(a.saved));
+rmSync(`${OUT}/assets`, { recursive: true, force: true });
 for (const dir of ['assets', 'img']) mkdirSync(`${OUT}/${dir}`, { recursive: true });
 await images(entries);
-const built = await Bun.build({ entrypoints: ['scripts/new/app/client.tsx'], outdir: `${OUT}/assets`, minify: true, define: { 'process.env.NODE_ENV': '"production"' } });
+const built = await Bun.build({ entrypoints: ['scripts/new/app/client.tsx'], minify: true, define: { 'process.env.NODE_ENV': '"production"' } });
 if (!built.success) throw new AggregateError(built.logs, 'Could not build the page scripts');
-copyFileSync(`node_modules/@fontsource-variable/atkinson-hyperlegible-next/files/${FONT}`, `${OUT}/assets/${FONT}`);
-const face = `@font-face{font-family:'Atkinson Hyperlegible Next Variable';font-weight:200 800;font-display:swap;src:url(${FONT}) format('woff2')}\n`;
-writeFileSync(`${OUT}/assets/style.css`, face + (await Bun.file('scripts/new/style.css').text()));
 
 const cards = entries.map(card);
-writeFileSync(`${OUT}/index.html`, document({
-  title: 'Basted Pocket', className: 'home', html: drawHome(cards), data: { cards },
+const uses = new Map<string, number>();
+for (const c of cards) for (const k of c.foods) uses.set(k, (uses.get(k) ?? 0) + 1);
+const foods: FoodRow[] = [...uses.keys()].map(key => ({ key, name: FOODS[key]!.plural ?? FOODS[key]!.name, aisle: FOODS[key]!.aisle, staple: FOODS[key]!.staple, under: lineage(key).slice(1).find(k => uses.has(k)), aka: FOODS[key]!.aka?.join(' ') }));
+const place = new Map(foods.map((f, n) => [f.key, n]));
+const tagCounts = new Map<string, number>();
+for (const c of cards) for (const t of c.tags) tagCounts.set(t, (tagCounts.get(t) ?? 0) + 1);
+
+const font = asset('font.woff2', readFileSync(`node_modules/@fontsource-variable/atkinson-hyperlegible-next/files/${FONT}`));
+// "optional" uses the font only if it is there at once, so text never waits for it or jumps when it arrives.
+// Pages fetch it early unless the connection is slow, where it would hold up everything else.
+const face = `@font-face{font-family:'Atkinson Hyperlegible Next Variable';font-weight:200 800;font-display:optional;src:url(${font}) format('woff2')}`;
+const css = (await Bun.build({ entrypoints: ['scripts/new/style.css'], minify: true })).outputs[0]!;
+const assets: Assets = {
+  font, css: face + (await css.text()).trim(), client: asset('client.js', await built.outputs[0]!.text()),
+  // Names and tags first, so the list is useful before the much larger ingredient lines arrive.
+  library: asset('library.json', JSON.stringify({ cards: cards.map(({ lines, foods: keys, ...c }) => ({ ...c, foods: keys.map(k => place.get(k)) })), foods })),
+  lines: asset('lines.json', JSON.stringify(cards.map(c => c.lines))),
+};
+copyFileSync('scripts/new/app/sw.js', `${OUT}/sw.js`);
+
+writeFileSync(`${OUT}/index.html`, page(assets, {
+  title: 'Basted Pocket', className: 'home',
+  data: { home: { cards: cards.slice(0, 24).map(c => ({ ...c, lines: [], foods: [] })), total: cards.length, tags: [...tagCounts].sort((a, b) => b[1] - a[1]) } },
   head: '<link rel="alternate" type="application/json" href="index.json">\n<link rel="alternate" type="text/plain" title="For AI agents" href="llms.txt">\n',
+}));
+writeFileSync(`${OUT}/ingredients.html`, page(assets, {
+  title: 'Ingredients - Basted Pocket', className: 'ingredients',
+  data: { ingredients: { aisles: byAisle(foods.filter(f => !f.under), uses, () => 12).map(a => ({ ...a, rows: a.rows.map(({ aka, ...r }) => r) })), total: foods.length } },
 }));
 const pages = entries.filter(e => e.saved);
 for (const e of pages) {
-  const recipe = recipeData(e);
-  writeFileSync(`${OUT}/${e.id}.html`, document({
-    title: `${e.title} - Basted Pocket`, className: 'recipe-page', html: drawRecipe(recipe), data: { recipe },
+  writeFileSync(`${OUT}/${e.id}.html`, page(assets, {
+    title: `${e.title} - Basted Pocket`, className: 'recipe-page', data: { recipe: recipeData(e, uses) },
     head: `<link rel="alternate" type="application/json" href="${e.id}.json">\n<link rel="alternate" type="text/markdown" href="${e.id}.md">\n`,
   }));
 }

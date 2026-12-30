@@ -32,7 +32,10 @@ export interface RecipeData {
   basis?: string;
   /** The source's own ingredient lines, for recipes we rewrote. */
   sourceLines: Array<{ name: string; lines: string[] }>;
-  notes: Note[];
+  /** How many reader notes there are. They are fetched when someone opens them. */
+  notes: number;
+  /** Foods worth finding more recipes with, and how many there are. */
+  more: Array<{ key: string; name: string; count: number }>;
   text: string[];
   edit: string;
   foods: Record<string, Food>;
@@ -70,7 +73,7 @@ export function RecipePage({ data: d }: { data: RecipeData }) {
       <Header label="Search recipes" />
       <main className="wrap page">
         <div className={d.image ? 'lead' : 'lead bare'}>
-          {d.image && <img src={`img/${d.id}-full.webp`} alt="" width={1200} height={800} />}
+          {d.image && <img src={`img/${d.id}-800.avif`} srcSet={`img/${d.id}-400.avif 400w, img/${d.id}-600.avif 600w, img/${d.id}-800.avif 800w`} sizes="(max-width: 48rem) 100vw, 34rem" alt="" width={800} height={533} />}
           <div>
             <h1>{d.title}</h1>
             <p className="meta">
@@ -89,15 +92,24 @@ export function RecipePage({ data: d }: { data: RecipeData }) {
         {recipes.map((r, n) => <RecipeSection key={n} n={n} data={d} base={d.recipes[n]!} {...r} only={only} useCooking={useCooking} />)}
         <Origin data={d} />
         {!d.recipes.length && d.text.length > 0 && <section className="saved"><h2>Text saved from the page</h2>{d.text.map((t, k) => <p key={k}>{t}</p>)}</section>}
-        {d.notes.length > 0 && (
-          <details>
-            <summary>{d.notes.length} reader {d.notes.length === 1 ? 'note' : 'notes'}</summary>
-            <ol className="notes">{d.notes.map((c, k) => <li key={k} id={`note${k + 1}`}>{c.author && <><b>{c.author}</b><br /></>}{c.text}</li>)}</ol>
-          </details>
-        )}
+        {d.notes > 0 && <ReaderNotes id={d.id} count={d.notes} />}
+        {d.more.length > 0 && <p className="with">More recipes with {d.more.map((m, k) => <Fragment key={m.key}>{k > 0 && ', '}<a href={`./?food=${m.key}`}>{m.name}</a> ({m.count})</Fragment>)}</p>}
         <p className="foot"><a href={d.edit}>Edit tags</a></p>
       </main>
     </>
+  );
+}
+
+function ReaderNotes({ id, count }: { id: string; count: number }) {
+  const [notes, setNotes] = useState<Note[] | 'failed'>();
+  const load = () => { if (!Array.isArray(notes)) fetch(`${id}.json`).then(r => r.json()).then(r => setNotes(r.readerNotes)).catch(() => setNotes('failed')); };
+  return (
+    <details onToggle={e => { if (e.currentTarget.open) load(); }}>
+      <summary>{count} reader {count === 1 ? 'note' : 'notes'}</summary>
+      {notes === 'failed' ? <p>The notes could not be loaded. Close this and open it again to retry.</p>
+        : !notes ? <p>Loading notes</p>
+          : <ol className="notes">{notes.map((c, k) => <li key={k}>{c.author && <><b>{c.author}</b><br /></>}{c.text}</li>)}</ol>}
+    </details>
   );
 }
 

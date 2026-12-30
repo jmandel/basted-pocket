@@ -1,0 +1,249 @@
+{
+  "id": "870e84c8a8c4a88c",
+  "sourceHash": "faae4394c137",
+  "misfits": [
+    {
+      "source": "Special equipment; Ingredients you'll need; FAQ's & troubleshooting; How to store & reheat; Ways to use the bread; Flavour variations",
+      "problem": "More than half of the page’s advice is outside the recipe card and has no sentence numbers. Steps that carry it cannot name it, the original wording does not show it, and a note must name a sentence.",
+      "did": "Put advice about a job in that job’s step. Left \"source\" off the notes, which check reports as an error."
+    },
+    {
+      "source": "Pullman loaf pan: 21.3 x 12.2 x 11.4 cm // 8.4 x 4.8 x 4.5 inches",
+      "problem": "The recipe needs one particular pan, and there is no place for equipment, so a cook finds out only on reaching the shaping step or the notes.",
+      "did": "Named the pan and its size in the shaping step and explained it in the notes."
+    },
+    {
+      "source": "Transfer the dough to a lightly greased bowl",
+      "problem": "The source does not say what to grease the bowl with. A row needs a food.",
+      "did": "Left it in the sentence, without a row."
+    },
+    {
+      "source": "255 g bread flour or all-purpose flour (plus more if needed)",
+      "problem": "\"Plus more if needed\" belongs to the whole choice of flours, and the step that uses it comes two steps after the row.",
+      "did": "Put it in the note of the choice."
+    },
+    {
+      "source": "place in a warm location to rise again",
+      "problem": "A second long rise with no time given, only a sign that comes two sentences later in the baking step. \"minutes\" is empty, so the step looks short.",
+      "did": "Put the sign in the title of the rising step and listed sentence 20.1 with both steps."
+    },
+    {
+      "source": "divide into 3 equal portions … Repeat with the remaining dough",
+      "problem": "Doubling this makes a second loaf, so the count of portions grows, but halving it would leave one and a half. A mark can only say that a number scales or does not.",
+      "did": "Marked it as scaling."
+    },
+    {
+      "source": "2, 7 and 3 (reader notes): oil for butter; 8 croissants baked for 8 minutes; a 13 x 4 x 4 inch pan needs a doubled recipe",
+      "problem": "A change edits words and rows. It cannot scale the recipe, and it needs an amount or a method these readers did not give.",
+      "did": "Reported them without a change."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Matcha Shokupan (Japanese Milk Bread)",
+      "yield": "Serves 12",
+      "totalMinutes": 145,
+      "steps": [
+        {
+          "id": "make-tangzhong",
+          "part": "Tangzhong",
+          "title": "Cook the tangzhong, a thick matcha paste",
+          "instruction": "Combine the milk, water, flour and matcha in a small saucepan. Cooking the matcha into this paste helps it spread evenly through the bread, with no lumps. Stir with a spatula or whisk over medium-low heat until it becomes a thick paste. Beware, it thickens quickly. Remove from the heat and transfer the tangzhong to the bowl of a stand mixer to cool.",
+          "ingredients": [
+            {"qty": "20 ml", "item": "whole milk", "note": "or any milk you like"},
+            {"qty": "20 ml", "item": "water"},
+            {"or": [{"qty": "15 g", "item": "bread flour"}, {"qty": "15 g", "item": "all-purpose flour"}]},
+            {"qty": "5 g", "item": "matcha", "note": "the best quality you can find, for flavor and to keep its green color"}
+          ],
+          "makes": "tangzhong",
+          "source": ["1.1", "2.1", "2.2", "3.1"]
+        },
+        {
+          "id": "add-dry",
+          "part": "Dough",
+          "title": "Add the flour, salt and egg to the mixer bowl",
+          "instruction": "Fit the stand mixer with a dough hook. Add the flour, salt and egg to the tangzhong in the bowl.",
+          "ingredients": [
+            {"from": "tangzhong"},
+            {"or": [{"qty": "255 g", "item": "bread flour"}, {"qty": "255 g", "item": "all-purpose flour"}], "note": "plus more if needed"},
+            {"qty": "2 g", "item": "sea salt"},
+            {"qty": "1 large", "also": "about 55 g", "item": "egg"}
+          ],
+          "makes": "flour mixture",
+          "source": ["4.1"]
+        },
+        {
+          "id": "activate-yeast",
+          "part": "Dough",
+          "title": "Activate the yeast",
+          "instruction": "In a small bowl, combine the warmed milk, sugar and yeast. Stir to activate the yeast, then set aside for a few minutes, until bubbly.",
+          "ingredients": [
+            {"qty": "113 ml", "item": "whole milk", "note": "warmed; or any milk you like"},
+            {"qty": "30 g", "item": "granulated sugar"},
+            {"qty": "6 g", "item": "active dry yeast"}
+          ],
+          "makes": "yeast mixture",
+          "source": ["5.1", "5.2", "6.1"]
+        },
+        {
+          "id": "mix-dough",
+          "part": "Dough",
+          "title": "Knead until the dough comes together",
+          "instruction": "Add the bubbly yeast mixture to the mixer bowl. Turn on the mixer and knead until the dough comes together and is smooth. It may look dry at first, but it will come together. If it is sticky instead, your egg may have been on the large side. Add a little more flour, until the dough does not feel too sticky.",
+          "ingredients": [{"from": "flour mixture"}, {"from": "yeast mixture"}],
+          "makes": "smooth dough",
+          "source": ["6.1", "7.1", "7.2", "7.3", "8.1"]
+        },
+        {
+          "id": "knead-butter",
+          "part": "Dough",
+          "title": "Knead in the butter, about 15 minutes",
+          "instruction": "With the mixer running, add the butter in small pieces. Wait until each piece is fully worked into the dough before adding the next. Keep kneading until the dough is smooth and elastic, about 15 minutes in the mixer. All-purpose flour works fine too, but be sure to knead it well enough.",
+          "minutes": {"active": 15},
+          "ingredients": [
+            {"from": "smooth dough"},
+            {"qty": "20 g", "item": "unsalted butter", "note": "cut into small pieces, at room temperature"}
+          ],
+          "makes": "kneaded dough",
+          "source": ["8.1", "9.1", "10.1"]
+        },
+        {
+          "id": "first-rise",
+          "part": "Dough",
+          "title": "Let the dough double, 60 to 90 minutes",
+          "instruction": "Transfer the dough to a lightly greased bowl and cover it with plastic wrap or a cloth. Leave it in a warm place until doubled in size, about 60 to 90 minutes, depending on how warm your kitchen is.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "kneaded dough"}],
+          "makes": "risen dough",
+          "source": ["11.1", "11.2"]
+        },
+        {
+          "id": "divide-dough",
+          "part": "Loaf",
+          "title": "Divide the dough into {3}",
+          "instruction": "Deflate the dough and divide it into {3} equal portions.",
+          "ingredients": [{"from": "risen dough"}],
+          "makes": "dough portions",
+          "source": ["12.1"]
+        },
+        {
+          "id": "shape-loaf",
+          "part": "Loaf",
+          "title": "Roll and coil each portion twice",
+          "instruction": "Work with one portion at a time. Flatten it and roll it out with a rolling pin into a rectangle about 3 inches wide and 6 to 7 inches long. Coil it up like a snail and pinch the seams closed. Flatten the coil again and roll it out the other way, about 2.5 inches wide and 6 to 7 inches long. Coil it up again and pinch the seams closed. Place it seam side down in a Pullman loaf pan, 8.4 by 4.8 by 4.5 inches (21.3 by 12.2 by 11.4 cm). Repeat with the remaining portions.",
+          "ingredients": [{"from": "dough portions"}],
+          "makes": "shaped loaf",
+          "source": ["13.1", "14.1", "15.1", "16.1", "17.1", "17.2"]
+        },
+        {
+          "id": "second-rise",
+          "part": "Loaf",
+          "title": "Let the loaf rise almost to the top of the pan",
+          "instruction": "Slide the lid onto the loaf pan and leave it in a warm place to rise again. It is ready for the oven when it has almost reached the top of the pan. To check, make a small dent in the dough. If the dent bounces back quickly, the dough needs a little more time. If it fills back in slowly, it is ready. If it stays, the dough may have risen too long, so get it into the oven right away.",
+          "ingredients": [{"from": "shaped loaf"}],
+          "makes": "risen loaf",
+          "source": ["18.1", "20.1"]
+        },
+        {
+          "id": "heat-oven",
+          "during": "second-rise",
+          "part": "Loaf",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 350°F (177°C).",
+          "source": ["19.1"]
+        },
+        {
+          "id": "bake-loaf",
+          "part": "Loaf",
+          "title": "Bake 30 to 35 minutes",
+          "instruction": "Bake at 350°F (177°C) for 30 to 35 minutes, or until the inside of the loaf reaches 200°F (93°C). The crust will turn brown, but the inside will stay green.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "risen loaf"}],
+          "makes": "baked bread",
+          "source": ["20.1"]
+        },
+        {
+          "id": "cool-bread",
+          "part": "Loaf",
+          "title": "Cool completely before slicing",
+          "instruction": "Let the bread cool completely before you slice it. Cooling sets the structure of the loaf.",
+          "ingredients": [{"from": "baked bread"}],
+          "source": ["21.1"]
+        }
+      ],
+      "notes": [
+        {"text": "A Pullman loaf pan is a loaf pan with a lid. The lid keeps the dough from expanding outward, which gives the bread its even, square sides. A regular loaf pan works too, but the loaf will rise into a rounded shape."},
+        {"text": "You can divide the dough into {2} portions instead of {3}. The author likes {3} because they help give the loaf structure as it rises."},
+        {"text": "Keep the bread in an airtight container at room temperature for up to 3 days, since it contains no preservatives, or in the fridge for up to 1 week. You can also slice it and freeze it in a freezer-safe container for up to 3 months."},
+        {"text": "For the best texture, reheat the bread in the microwave for 10 to 20 seconds, until fluffy and soft. You can also toast it in a toaster oven."},
+        {"text": "Use it for sandwiches, but it is quite a delicate bread, so heavier toppings may not suit it unless you slice it thicker. It is also good toasted with some butter or matcha milk jam, made into matcha French toast, or with the crusts trimmed off for a fruit sando."},
+        {"text": "Leave out the matcha for a plain Japanese milk bread, or try hojicha powder for a roasted tea version."}
+      ],
+      "readers": [
+        {
+          "says": "One reader, who bakes this often and finds it very forgiving, says the tangzhong needs only 1 to 2 minutes on the stove. They cool it in the fridge for 4 to 5 minutes.",
+          "notes": [1],
+          "change": [
+            {"step": "make-tangzhong", "replace": ["until it becomes a thick paste.", "until it becomes a thick paste, 1 to 2 minutes."]},
+            {"step": "make-tangzhong", "replace": ["to the bowl of a stand mixer to cool.", "to the bowl of a stand mixer and cool it in the fridge for 4 to 5 minutes."]}
+          ]
+        },
+        {
+          "says": "One reader could barely taste the matcha and plans to double it, but had not tried that yet. Another found the matcha flavor really nice as written.",
+          "notes": [2],
+          "against": [3],
+          "change": [{"step": "make-tangzhong", "item": "matcha", "set": {"qty": "10 g"}}]
+        },
+        {
+          "says": "One reader’s bread was not nearly as vibrant a green as the one in the author’s photos.",
+          "notes": [2]
+        },
+        {
+          "says": "One reader used coconut milk because they had no whole milk, and it turned out really good. Another says the recipe is easy to adapt for people who can’t have dairy.",
+          "notes": [7, 1],
+          "change": [
+            {"step": "make-tangzhong", "item": "whole milk", "set": {"item": "coconut milk", "note": null}},
+            {"step": "activate-yeast", "item": "whole milk", "set": {"item": "coconut milk", "note": "warmed"}}
+          ]
+        },
+        {
+          "says": "One reader used oil in place of the butter and says grapeseed oil works well. They did not say how much.",
+          "notes": [2]
+        },
+        {
+          "says": "One reader had no Pullman pan and set the coils in a regular loaf pan.",
+          "notes": [2],
+          "change": [
+            {"step": "shape-loaf", "replace": ["in a Pullman loaf pan, 8.4 by 4.8 by 4.5 inches (21.3 by 12.2 by 11.4 cm).", "in a regular loaf pan."]},
+            {"step": "second-rise", "replace": ["Slide the lid onto the loaf pan and leave it", "Leave the loaf pan"]}
+          ]
+        },
+        {
+          "says": "One reader increased all the ingredients for a 13 by 4 by 4 inch pan, but ended up having to bake in smaller disposable tins. They recommend doubling the recipe for that pan, though they had not tried it.",
+          "notes": [3]
+        },
+        {
+          "says": "One reader shaped the dough into 8 croissants instead of a loaf and baked them at 350°F for 8 minutes. They turned out really good.",
+          "notes": [7]
+        },
+        {
+          "says": "One reader kneaded the dough by hand. It took quite a long time, but the bread came out pillowy and soft.",
+          "notes": [3]
+        },
+        {
+          "says": "One reader has made several versions, including a chocolate one and a hojicha one, and found the texture amazing. Another wants to add chocolate chips but had not tried it.",
+          "notes": [4, 3]
+        },
+        {
+          "says": "One reader wants to try an egg wash for a shiny top and a tablespoon of almond extract. They had not tried either.",
+          "notes": [2]
+        },
+        {
+          "says": "One reader spread the slices with lilikoi (passion fruit) butter.",
+          "notes": [8]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [5, 6]
+}

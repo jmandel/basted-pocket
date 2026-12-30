@@ -14,7 +14,12 @@ export interface Card {
   about?: string;
   /** Ingredient lines, each alone or with other names to search by. */
   lines: Array<string | [string, string]>;
+  /** Foods it uses, by catalog key, with the broader foods above them. */
+  foods: string[];
 }
+
+/** A food in the ingredients view. */
+export interface FoodRow { key: string; name: string; aisle: string; staple?: boolean; aka?: string; /** The broader food it is listed under. */ under?: string }
 
 const fold = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC');
 const words = (s: string) => fold(s).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
@@ -57,7 +62,7 @@ export interface Found { card: Card; uses: string[] }
 export function find(cards: Card[], f: Filters): { found: Found[]; untimed: number } {
   const terms = words(f.q).map(stem);
   const matching = cards.flatMap((card, order) => {
-    const hit = f.tags.every(t => card.tags.includes(t)) ? match(card, terms) : undefined;
+    const hit = f.tags.every(t => card.tags.includes(t)) && f.foods.every(k => card.foods.includes(k)) ? match(card, terms) : undefined;
     return hit ? [{ card, order, ...hit }] : [];
   });
   const found = matching.filter(({ card }) => !f.time || (card.minutes === undefined ? f.untimed : card.minutes <= f.time));
@@ -66,4 +71,10 @@ export function find(cards: Card[], f: Filters): { found: Found[]; untimed: numb
       : f.sort === 'az' ? a.card.title.localeCompare(b.card.title)
         : b.score - a.score || a.order - b.order);
   return { found, untimed: f.time && !f.untimed ? matching.filter(m => m.card.minutes === undefined).length : 0 };
+}
+
+/** Foods whose name or other names have every word typed. */
+export function findFoods(foods: FoodRow[], q: string): FoodRow[] {
+  const terms = words(q).map(stem);
+  return terms.length ? foods.filter(f => { const names = words(`${f.name} ${f.aka ?? ''}`); return terms.every(t => starts(names, t)); }) : foods;
 }

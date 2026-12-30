@@ -4,14 +4,16 @@ import { useState } from 'react';
 import { useBeforePaint } from './Home.tsx';
 
 /** Without onChange, the search opens the list with what was typed. */
-export function Header({ label, value, onChange }: { label: string; value?: string; onChange?: (value: string) => void }) {
+export function Header({ label, here, value, onChange }: { label: string; here?: 'recipes' | 'ingredients'; value?: string; onChange?: (value: string) => void }) {
   // Going back to the list keeps the filters it had.
   const [list, setList] = useState('');
-  useBeforePaint(() => { if (!onChange) setList(sessionStorage.getItem('list') ?? ''); }, []);
+  useBeforePaint(() => { if (here !== 'recipes') setList(sessionStorage.getItem('list') ?? ''); }, []);
+  const recipes = list ? `./?${list}` : './';
   return (
     <header className="top">
       <div className="wrap">
-        <a className="brand" href={list ? `./?${list}` : './'}>👨‍🍳 Basted Pocket</a>
+        <a className="brand" href={recipes}>👨‍🍳 Basted Pocket</a>
+        <nav><a href={recipes} aria-current={here === 'recipes' ? 'page' : undefined}>Recipes</a><a href="ingredients.html" aria-current={here === 'ingredients' ? 'page' : undefined}>Ingredients</a></nav>
         <form className="search" action="./" role="search" onSubmit={onChange && (e => { e.preventDefault(); (document.activeElement as HTMLElement | null)?.blur(); })}>
           <input name="q" type="search" placeholder={label} aria-label={label} autoComplete="off" enterKeyHint="search" {...(onChange ? { value, onChange: e => onChange(e.target.value) } : {})} />
         </form>

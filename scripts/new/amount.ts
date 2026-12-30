@@ -15,7 +15,7 @@ export const UNITS: Unit[] = [
   ...[
     'pinch/pinches', 'dash/dashes', 'splash/splashes', 'drop', 'handful', 'clove', 'bulb', 'head', 'stalk', 'sprig', 'bunch/bunches', 'leaf/leaves', 'ear',
     'slice', 'wedge', 'strip', 'piece', 'fillet', 'block', 'stick', 'sheet', 'round', 'loaf/loaves', 'link', 'rib', 'cube', 'scoop',
-    'can', 'jar', 'bottle', 'tube', 'box/boxes', 'bag', 'package', 'packet', 'envelope', 'container', 'carton', 'tub', 'tea bag', 'dozen/dozen',
+    'batch/batches', 'can', 'jar', 'bottle', 'tube', 'box/boxes', 'bag', 'package', 'packet', 'envelope', 'container', 'carton', 'tub', 'tea bag', 'dozen/dozen',
     'inch/inches',
   ].map(w => { const [one, many] = w.split('/'); return u(one!, many ?? `${one}s`); }),
   u('cm', 'cm', { decimal: true }), u('mm', 'mm', { decimal: true }),

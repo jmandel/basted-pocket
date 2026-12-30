@@ -1,0 +1,211 @@
+{
+  "id": "cc368e4c09829408",
+  "sourceHash": "4b62f04bdbcd",
+  "corrections": [
+    "The source tells you to fill craters in the top layer with some of the filling after all of it has been used. Here you do that just before the last of the filling goes on."
+  ],
+  "misfits": [
+    {
+      "source": "1 batch Pastry Cream (Crème Pâtissière), prepared and fully cooled",
+      "problem": "This is another King Arthur recipe, not a food with an amount. The site cannot read \"batch\", nothing links to the other recipe, and its time is not in the total.",
+      "did": "Kept \"1 batch\", which check reports as an error, and said in \"notes\" that it is a separate recipe to make ahead."
+    },
+    {
+      "source": "King Arthur Pure Vanilla Plus or King Arthur Pure Vanilla Extract; King Arthur Pure Vanilla Plus or vanilla bean paste",
+      "problem": "Vanilla Plus is one brand’s own product and stands for extract in one place and paste in the other. The guide does not say what to do with a product only one company sells.",
+      "did": "Listed it as its own food, which the catalog lacks."
+    },
+    {
+      "source": "Lightly grease two 9\" round pans; 9\" springform pan; half-sheet of parchment; stand mixer; small offset spatula",
+      "problem": "There is no place for equipment, and the grease has no name to put in a row.",
+      "did": "Named each in the step that uses it, and gave the grease no row."
+    },
+    {
+      "source": "Divide the batter equally between the two prepared pans (about 230g per pan)",
+      "problem": "Doubling this cake means two cakes and more pans, not more batter in each pan. The number of pans would grow and the weight in each would not, and the page cannot say how many cakes there are.",
+      "did": "Marked the weight as not scaling and left the pans in words."
+    },
+    {
+      "source": "Remove the chilled pastry cream (for the filling) from the refrigerator",
+      "problem": "The first job for the filling comes before the choux, so that the cream has time to warm. Each part therefore appears twice.",
+      "did": "Kept the source’s order and labeled the step \"Filling\"."
+    },
+    {
+      "source": "Bake the layers for 25 to 30 minutes … cool in the pans for 10 minutes, then … cool completely",
+      "problem": "\"minutes\" adds baking and cooling together, and cooling completely has no time, so the wait looks shorter than it is.",
+      "did": "Counted 35 minutes and put the cooling in the title."
+    },
+    {
+      "source": "Look at the bottom of the remaining layer of choux: If there are any large craters, fill it with some of the filling (18.1), after Dollop the remaining filling (17.1)",
+      "problem": "Read straight through, there would be no filling left. Moving the check earlier puts the original sentences out of order in the step.",
+      "did": "Moved it before the last of the filling, listed the sentences in the order of our words, and explained it in \"corrections\"."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Karpatka (Polish Mountain Cake)",
+      "yield": "Makes one 9-inch round cake",
+      "totalMinutes": 360,
+      "steps": [
+        {
+          "id": "heat-oven",
+          "part": "Choux layers",
+          "title": "Heat the oven and line the pans",
+          "instruction": "Put the rack in the center of the oven and heat the oven to 400°F. Lightly grease two 9-inch round pans and line them with rounds of parchment.",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "soften-pastry-cream",
+          "part": "Filling",
+          "title": "Take the pastry cream out to warm up",
+          "instruction": "Take the chilled pastry cream out of the refrigerator and stir it with a spatula to smooth it out and let it warm up slightly. Pastry cream is easier to whip into the butter at room temperature than cold.",
+          "ingredients": [{"qty": "1 batch", "item": "pastry cream", "note": "prepared and fully cooled"}],
+          "makes": "room-temperature pastry cream",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "cook-choux-dough",
+          "part": "Choux layers",
+          "title": "Cook the choux dough",
+          "instruction": "Combine the milk, butter and salt in a medium saucepan. Set it over medium-high heat to melt the butter and bring the mixture to a boil. Remove the pan from the heat and add the flour all at once, stirring vigorously with a sturdy spoon or stiff spatula. Return the pan briefly to medium heat and stir until the mixture smooths out and starts to steam, which should take less than a minute. It will be very thick and shiny at this stage.",
+          "ingredients": [
+            {"qty": "3/4 cup", "also": "170 g", "item": "milk", "note": "preferably whole"},
+            {"qty": "6 tablespoons", "also": "85 g", "item": "unsalted butter"},
+            {"qty": "1/4 teaspoon", "item": "table salt"},
+            {"qty": "3/4 cup plus 3 tablespoons", "also": "113 g", "item": "all-purpose flour", "note": "unbleached"}
+          ],
+          "makes": "hot choux dough",
+          "source": ["3.1", "3.2", "4.1", "5.1", "5.2"]
+        },
+        {
+          "id": "beat-in-eggs",
+          "part": "Choux layers",
+          "title": "Beat in the eggs and vanilla",
+          "instruction": "Transfer the dough to a large bowl, or to the bowl of a stand mixer fitted with the flat beater. Mix at medium speed for 2 to 3 minutes to cool it slightly. Still on medium speed, beat in the eggs one at a time, waiting until each is fully incorporated before adding the next. Add the vanilla and beat for 1 minute more, until smooth.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "hot choux dough"},
+            {"qty": "3 large", "item": "eggs"},
+            {"or": [{"qty": "2 teaspoons", "item": "King Arthur Pure Vanilla Plus"}, {"qty": "2 teaspoons", "item": "vanilla extract"}]}
+          ],
+          "makes": "choux batter",
+          "source": ["6.1", "6.2", "7.1", "8.1"]
+        },
+        {
+          "id": "spread-batter",
+          "part": "Choux layers",
+          "title": "Spread the batter in the pans",
+          "instruction": "Divide the batter equally between the two prepared pans, about {=230 g} per pan. Spread it evenly with a small offset spatula.",
+          "ingredients": [{"from": "choux batter"}],
+          "makes": "unbaked choux layers",
+          "source": ["9.1"]
+        },
+        {
+          "id": "bake-layers",
+          "part": "Choux layers",
+          "title": "Bake 25 to 30 minutes, then cool completely",
+          "instruction": "Bake the layers until golden brown, 25 to 30 minutes. Take them out of the oven and let them cool in the pans for 10 minutes. Then remove them from the pans and place them on a rack to cool completely.",
+          "minutes": {"wait": 35},
+          "ingredients": [{"from": "unbaked choux layers"}],
+          "makes": "choux layers",
+          "source": ["10.1", "10.2"]
+        },
+        {
+          "id": "beat-butter",
+          "during": "bake-layers",
+          "part": "Filling",
+          "title": "Beat the butter until fluffy",
+          "instruction": "In a stand mixer fitted with the flat beater, beat the butter, vanilla and salt on medium-high speed until smooth and fluffy, about 4 to 6 minutes.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "16 tablespoons", "also": "226 g", "item": "unsalted butter"},
+            {"or": [{"qty": "1 tablespoon", "also": "14 g", "item": "King Arthur Pure Vanilla Plus"}, {"qty": "1 tablespoon", "also": "14 g", "item": "vanilla bean paste"}]},
+            {"qty": "1/2 teaspoon", "item": "table salt"}
+          ],
+          "makes": "whipped butter",
+          "source": ["11.1"]
+        },
+        {
+          "id": "add-pastry-cream",
+          "during": "bake-layers",
+          "part": "Filling",
+          "title": "Beat in the pastry cream a little at a time",
+          "instruction": "Add the pastry cream to the whipped butter a few tablespoons at a time, beating well after each addition. Once it has all gone in, the filling may look separated or grainy, similar to ricotta cheese. Whipping it, which comes next, will smooth it out.",
+          "ingredients": [{"from": "whipped butter"}, {"from": "room-temperature pastry cream"}],
+          "makes": "unwhipped filling",
+          "source": ["12.1", "13.1"]
+        },
+        {
+          "id": "whip-filling",
+          "during": "bake-layers",
+          "part": "Filling",
+          "title": "Whip the filling until silky",
+          "instruction": "Switch to the whisk attachment and whip on high speed until light and fluffy, scraping down the sides of the bowl as needed. If the bottom of the bowl is cool to the touch, or the filling looks dense or greasy, warm it gently. Set the bowl over a pan of steaming-hot water for a few minutes, just until you see the edges begin to soften or melt. Then whip again until the filling is glossy and silky smooth, like mayonnaise.",
+          "ingredients": [{"from": "unwhipped filling"}],
+          "makes": "filling",
+          "source": ["13.2", "13.3", "13.4"]
+        },
+        {
+          "id": "line-springform",
+          "part": "To assemble",
+          "title": "Line the springform pan with a tall collar",
+          "instruction": "Cut a standard half-sheet of parchment paper, 16 1/2 by 12 1/4 inches, in half lengthwise to make two strips, each roughly 6 by 16 1/2 inches. Line the inside wall of a 9-inch springform pan with them, to make a tall collar that rises above the rim. It will help support the cake as you assemble and chill it. Leave the buckle of the pan open for now.",
+          "source": ["14.1", "14.2", "14.3"]
+        },
+        {
+          "id": "fill-first-layer",
+          "part": "To assemble",
+          "title": "Spread half the filling on the first layer",
+          "instruction": "Place one choux layer in the bottom of the lined springform pan, top side up. The smoother side should face down. Spoon half of the filling over it. With a small offset spatula, gently spread the filling as evenly as you can, out to the edges.",
+          "ingredients": [
+            {"from": "choux layers", "note": "one of the two"},
+            {"from": "filling", "qty": "half", "also": ["about 2 1/2 cups", "500 g"]}
+          ],
+          "makes": "filled first layer",
+          "source": ["15.1", "15.2", "15.3"]
+        },
+        {
+          "id": "add-jam",
+          "part": "To assemble",
+          "title": "Dot with jam and cover with the rest of the filling",
+          "instruction": "Dollop the jam over the filling and leave it in scattered dots. Do not spread it into an even layer. Now look at the bottom of the other choux layer. If it has any large craters, fill them with some of the remaining filling, so that the bottom is mostly level. Dollop the rest of the filling over the jam. Gently smooth it with a small offset spatula, covering the jam completely.",
+          "ingredients": [
+            {"from": "filled first layer"},
+            {"qty": "1/4 cup", "also": "85 g", "item": "raspberry jam"},
+            {"from": "choux layers", "note": "the other one, to check for craters"},
+            {"from": "filling", "qty": "the rest"}
+          ],
+          "makes": ["filled cake", "second choux layer"],
+          "source": ["16.1", "18.1", "17.1", "17.2"]
+        },
+        {
+          "id": "top-and-chill",
+          "part": "To assemble",
+          "title": "Top the cake and chill about 4 hours or overnight",
+          "instruction": "Place the second choux layer on top, top side up. Press down gently to help the layers stick together and to level the cake. Tighten the buckle of the springform pan to hold everything together. Cover the pan and refrigerate until the cake is fully set and chilled, about 4 hours or overnight.",
+          "minutes": {"wait": 240},
+          "ingredients": [{"from": "filled cake"}, {"from": "second choux layer"}],
+          "makes": "chilled karpatka",
+          "source": ["18.2", "18.3", "19.1", "19.2"]
+        },
+        {
+          "id": "dust-and-serve",
+          "part": "To assemble",
+          "title": "Dust with sugar and serve",
+          "instruction": "Take the karpatka out of the refrigerator and out of the springform pan. Dust it heavily with the sugar, then slice and serve.",
+          "ingredients": [
+            {"from": "chilled karpatka"},
+            {"or": [{"item": "non-melting sugar"}, {"item": "confectioners’ sugar"}], "note": "for dusting"}
+          ],
+          "source": ["20.1"]
+        }
+      ],
+      "notes": [
+        {"text": "The pastry cream is a separate recipe, crème pâtissière, and has to be made and fully cooled before you start.", "source": ["2.1"]},
+        {"text": "You can make the choux layers up to 2 days ahead. Store them in an airtight container at room temperature.", "source": ["10.3"]},
+        {"text": "Store leftover karpatka, covered, in the refrigerator for up to 3 days. Freezing is not recommended.", "source": ["21.1"]},
+        {"text": "The raspberry jam is not traditional. It adds sweetness, tartness and a bright pop of color.", "source": ["intro.3"]}
+      ]
+    }
+  ]
+}
