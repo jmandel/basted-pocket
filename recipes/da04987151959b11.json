@@ -1,0 +1,257 @@
+{
+  "id": "da04987151959b11",
+  "sourceHash": "19ce0fb68e61",
+  "corrections": ["The recipe points to a tip about freezing the wontons that was not saved. The original page has it."],
+  "recipes": [
+    {
+      "name": "Chile Oil Wontons",
+      "yield": "About 50 wontons",
+      "totalMinutes": 90,
+      "equipment": [
+        {"item": "large rimmed baking sheet or large platter", "qty": "1", "grows": true},
+        {"item": "medium heatproof bowl", "qty": "1"},
+        {"item": "slotted spoon or spider"}
+      ],
+      "steps": [
+        {
+          "id": "make-filling",
+          "part": "Wontons",
+          "title": "Mix the filling",
+          "instruction": "Combine everything in a large bowl, with the Shaoxing wine or sherry if you are using it. Mix with a spatula until thoroughly combined.",
+          "ingredients": [
+            {"or": [{"qty": "1 pound", "item": "ground pork"}, {"qty": "1 pound", "item": "ground chicken"}]},
+            {"qty": "1/4 pound", "item": "shrimp", "note": "large, peeled and deveined, chopped into 1/4-inch pieces"},
+            {"qty": "1 tablespoon", "item": "sesame oil"},
+            {"qty": "1 tablespoon", "item": "soy sauce"},
+            {"or": [{"qty": "1 tablespoon", "item": "Shaoxing wine"}, {"qty": "1 tablespoon", "item": "sherry"}], "optional": true},
+            {"qty": "1 teaspoon", "item": "ground white pepper"},
+            {"qty": "1 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"}
+          ],
+          "makes": "wonton filling",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "shape-wontons",
+          "part": "Wontons",
+          "title": "Fill and fold the wontons",
+          "instruction": "Dust a large rimmed baking sheet or large platter with cornstarch, and fill a small bowl with water. Hold a wonton wrapper in your hand and turn it so that it sits like a diamond, with a tip at the top. Spoon about {=1 scant tablespoon} of the filling into the middle. Dip a finger in the water and dab the top triangle of the diamond. Lift the bottom corner to meet the top corner, lining up the edges of the wrapper to make a triangle, then press firmly to seal. Dab some more water on one corner of the triangle, and press the opposite, dry corner on top to seal. Set the wonton on the cornstarch-dusted tray or platter.",
+          "ingredients": [
+            {"item": "cornstarch", "note": "for dusting"},
+            {"item": "water", "note": "for sealing the wrappers"},
+            {"qty": "about 50", "also": "1 (12- to 14-ounce) package", "item": "wonton wrappers", "note": "homemade or store-bought, thawed if frozen"},
+            {"from": "wonton filling"}
+          ],
+          "asides": [
+            {"kind": "repeat", "text": "Go on with the rest of the filling and wrappers, until you have about {50} wontons."},
+            {"kind": "or", "text": "This shape is meant to look like a gold ingot, a Chinese symbol of good fortune and wealth, but feel free to wrap the wontons however you like."}
+          ],
+          "makes": "raw wontons",
+          "source": ["2.1", "3.1", "3.2", "3.3", "3.4", "3.5", "intro.2"]
+        },
+        {
+          "id": "chill-wontons",
+          "part": "Wontons",
+          "title": "Chill the wontons while you make the sauce",
+          "instruction": "Cover the wontons with plastic wrap and put them in the fridge while you prepare the sauce.",
+          "ingredients": [{"from": "raw wontons"}],
+          "asides": [{"kind": "know", "text": "The page points to a tip about freezing the wontons here, but the tip was not saved."}],
+          "makes": "chilled wontons",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "make-sauce",
+          "part": "Chile oil sauce",
+          "during": "chill-wontons",
+          "title": "Make the chile oil sauce",
+          "instruction": "Combine the garlic, scallions, crushed red pepper, sesame seeds, bay leaf and star anise in a medium heatproof bowl. Heat the vegetable oil in a small pot over medium-high heat until it is very hot and almost smoking, 4 to 5 minutes. Carefully pour the hot oil over the garlic mixture. Let the sizzling subside, then add the sweet soy sauce, dark soy sauce and rice vinegar.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "6 cloves", "item": "garlic", "note": "smashed and coarsely chopped into 1/4-inch pieces"},
+            {"qty": "2", "item": "scallions", "note": "trimmed and cut into 1-inch pieces"},
+            {"qty": "3 tablespoons", "item": "crushed red pepper"},
+            {"qty": "2 tablespoons", "item": "white sesame seeds"},
+            {"or": [{"qty": "1", "item": "dried bay leaf"}, {"qty": "1", "item": "fresh bay leaf"}]},
+            {"qty": "1", "item": "whole star anise"},
+            {"qty": "2/3 cup", "item": "vegetable oil"},
+            {"qty": "1 tablespoon", "item": "sweet soy sauce"},
+            {"qty": "1 tablespoon", "item": "dark soy sauce"},
+            {"qty": "1 tablespoon", "item": "rice vinegar"}
+          ],
+          "asides": [{"kind": "know", "text": "You can make the sauce up to 3 days ahead. Keep it covered and refrigerated."}],
+          "makes": "chile oil sauce",
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "intro.3"]
+        },
+        {
+          "id": "make-garnish",
+          "part": "Peanut garnish",
+          "during": "chill-wontons",
+          "title": "Mix the peanut garnish",
+          "instruction": "Combine the peanuts, the Sichuan peppercorns, if you are using them, and the salt in a small bowl.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "peanuts", "note": "roasted, unsalted, finely ground or chopped"},
+            {"qty": "1 tablespoon", "item": "Sichuan peppercorns", "note": "finely ground", "optional": true},
+            {"qty": "1/2 teaspoon", "item": "kosher salt"}
+          ],
+          "makes": "peanut garnish",
+          "source": ["6.1"]
+        },
+        {
+          "id": "boil-wontons",
+          "part": "To serve",
+          "title": "Boil the wontons in batches",
+          "instruction": "Bring a large pot of water to a boil. Gently drop a batch of wontons into the boiling water, as many as suits the size of your pot. Cook over medium heat until they float to the top, 5 to 6 minutes. Lift them out with a slotted spoon or a spider, making sure to shake out the water each time, and transfer them to a serving bowl right away.",
+          "minutes": {"active": 5, "per": "batch"},
+          "ingredients": [{"item": "water", "note": "for boiling"}, {"from": "chilled wontons"}],
+          "asides": [{"kind": "repeat", "text": "Cook the rest of the wontons the same way, a batch at a time."}],
+          "makes": "boiled wontons",
+          "source": ["7.1", "7.2", "7.3", "7.4"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Sauce and serve the wontons",
+          "instruction": "Spoon the sauce over the hot wontons. Sprinkle with the peanut garnish and the scallions.",
+          "ingredients": [
+            {"from": "boiled wontons"},
+            {"from": "chile oil sauce"},
+            {"from": "peanut garnish"},
+            {"qty": "4", "item": "scallions", "note": "thinly sliced"}
+          ],
+          "source": ["8.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Extra sauce", "text": "Save any extra sauce to use with fried eggs, tofu, potatoes, rice, chicken or anything, really.", "source": ["intro.4"]}
+      ],
+      "readers": [
+        {
+          "says": "Several readers used 2 tablespoons of crushed red pepper instead of 3. They call it just the right amount of heat, a perfect amount without being crazy hot, and delicious, with room left for the other flavors. Another found the oil with 2 tablespoons so spicy that it was hard to breathe after tasting a tiny amount, and warns that some pepper flakes are especially spicy.",
+          "tried": [6, 13, 26],
+          "against": [21],
+          "change": [{"step": "make-sauce", "item": "crushed red pepper", "set": {"qty": "2 tablespoons"}}]
+        },
+        {
+          "says": "One reader followed the recipe with McCormick organic crushed red pepper, and it was not too spicy.",
+          "tried": [2]
+        },
+        {"says": "One reader asked whether the recipe means the common crushed red pepper used in Italian cooking, because 3 tablespoons of that would be a whole lot of heat. No answer was saved.", "said": [19]},
+        {
+          "says": "In most recipes that call for red pepper flakes, one reader uses Korean ones (gochugaru). They say the flakes commonly sold in the USA and Canada are hot because they include dried seeds and membrane. The Korean ones have no seeds, and still give heat, with a pleasant fruity flavor. The reader does not say they used them here.",
+          "said": [22],
+          "change": [
+            {"step": "make-sauce", "item": "crushed red pepper", "set": {"item": "gochugaru"}},
+            {"step": "make-sauce", "replace": ["scallions, crushed red pepper, sesame seeds", "scallions, gochugaru, sesame seeds"]}
+          ]
+        },
+        {
+          "says": "After finding the chile oil much too spicy, one reader added the dark soy sauce, sweet soy sauce and rice wine vinegar to some chile crisp instead. It was the perfect amount of heat.",
+          "tried": [21],
+          "change": [
+            {"step": "make-sauce", "item": "garlic", "remove": true},
+            {"step": "make-sauce", "item": "scallions", "remove": true},
+            {"step": "make-sauce", "item": "crushed red pepper", "remove": true},
+            {"step": "make-sauce", "item": "white sesame seeds", "remove": true},
+            {"step": "make-sauce", "item": "dried bay leaf", "remove": true},
+            {"step": "make-sauce", "item": "whole star anise", "remove": true},
+            {"step": "make-sauce", "item": "vegetable oil", "remove": true},
+            {"step": "make-sauce", "add": {"item": "chile crisp", "note": "amount not given"}},
+            {"step": "make-sauce", "replace": ["Make the chile oil sauce", "Mix a chile crisp sauce"]},
+            {
+              "step": "make-sauce",
+              "replace": [
+                "Combine the garlic, scallions, crushed red pepper, sesame seeds, bay leaf and star anise in a medium heatproof bowl. Heat the vegetable oil in a small pot over medium-high heat until it is very hot and almost smoking, 4 to 5 minutes. Carefully pour the hot oil over the garlic mixture. Let the sizzling subside, then add the sweet soy sauce, dark soy sauce and rice vinegar.",
+                "Add the sweet soy sauce, dark soy sauce and rice vinegar to the chile crisp."
+              ]
+            },
+            {"step": "make-sauce", "minutes": null}
+          ]
+        },
+        {
+          "says": "One reader’s chile oil flopped, though they followed the instructions faithfully. It was flavorless and way too oily. They had used avocado oil, the only vegetable oil they had, and guess that it was too heavy.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader says to start with fewer Sichuan peppercorns for kids, though the amount was just right for them. Another says the peppercorns are worth it, but spicy.",
+          "tried": [3, 10]
+        },
+        {
+          "says": "One reader had no sweet soy sauce and doubled up on the regular soy sauce. The sauce was still delicious.",
+          "tried": [13],
+          "change": [
+            {"step": "make-sauce", "item": "sweet soy sauce", "set": {"item": "soy sauce"}},
+            {"step": "make-sauce", "replace": ["add the sweet soy sauce, dark soy sauce", "add the soy sauce, dark soy sauce"]}
+          ]
+        },
+        {
+          "says": "One reader used light soy sauce instead of the sweet soy sauce, and it tasted great.",
+          "tried": [15],
+          "change": [
+            {"step": "make-sauce", "item": "sweet soy sauce", "set": {"item": "light soy sauce"}},
+            {"step": "make-sauce", "replace": ["add the sweet soy sauce, dark soy sauce", "add the light soy sauce, dark soy sauce"]}
+          ]
+        },
+        {
+          "says": "One reader made a first batch with tamari and white wine, without the special soy sauces or star anise, and found it so good. They then ordered dark soy sauce, sweet soy sauce and Shaoxing wine, made it again, and say they are worth it.",
+          "tried": [10]
+        },
+        {"says": "One reader made their own sweet soy sauce, from a recipe they found online.", "tried": [23]},
+        {
+          "says": "Two readers asked whether ABC sweet soy sauce, or kecap manis, an Indonesian brand, would work. Another says it should.",
+          "said": [17, 18, 24, 30]
+        },
+        {
+          "says": "Dark soy sauce adds color and depth of flavor, one reader says, and tastes and pours a little differently from regular soy sauce. The bottle needs to say that it is dark. They find Pearl River Bridge Superior at an Asian grocery store, and it is sold on Amazon too. Another points out that in Japanese cooking “dark soy sauce” means the everyday kind, such as Kikkoman.",
+          "said": [18, 30]
+        },
+        {
+          "says": "One reader found the wrappers used in the video could hold only about 3/4 tablespoon of filling at most. Another was careful to use less than the scant tablespoon, because the wrappers did not feel very pliable, and all of the wontons stayed intact while cooking.",
+          "tried": [13, 15],
+          "change": [{"step": "shape-wontons", "replace": ["about {=1 scant tablespoon} of the filling", "at most about {=3/4 tablespoon} of the filling"]}]
+        },
+        {
+          "says": "For boiling, one reader recommends thicker wrappers, which they buy as Shanghai style. They think the thinner ones, for frying and steaming, do not hold up as nicely.",
+          "tried": [12],
+          "change": [{"step": "shape-wontons", "item": "wonton wrappers", "set": {"note": "thicker, Shanghai style, thawed if frozen"}}]
+        },
+        {
+          "says": "The page has a video, and several readers found it a great help. One calls it a must-watch that made the recipe simple to understand. Two had never made wontons before, and one of them says the written steps look daunting but the video shows it can be done.",
+          "tried": [3, 5, 6]
+        },
+        {
+          "says": "Shaping the wontons takes some time but is easy, one reader says. Another gets faster with each batch, and others found it easier than they expected, or fun and worth doing again with friends.",
+          "tried": [3, 11, 14, 15]
+        },
+        {"says": "Expect about 1 hour of preparation and 15 minutes of cooking, one reader says, rather than 15 minutes of preparation for 50 wontons.", "said": [16]},
+        {"says": "One reader has made these with ground pork and with ground chicken, and found them equally delicious.", "tried": [14]},
+        {
+          "says": "One reader is allergic to shellfish and will have to leave out the shrimp.",
+          "said": [17],
+          "change": [{"step": "make-filling", "item": "shrimp", "remove": true}]
+        },
+        {
+          "says": "One reader says to add ground water chestnuts to the filling, which make it so crunchy and good.",
+          "said": [25],
+          "change": [{"step": "make-filling", "add": {"item": "water chestnuts", "note": "ground, amount not given"}}]
+        },
+        {
+          "says": "This makes a lot for two people. One reader divides the recipe into thirds and freezes two of them, and another has stashed a lot of wontons in the freezer.",
+          "tried": [1, 7]
+        },
+        {
+          "says": "One reader made burgers with one portion of the filling, and mixed some of the sauce with mayonnaise for the buns.",
+          "tried": [1]
+        },
+        {"says": "Leftover filling fries up very nicely in a nonstick skillet, and is great over rice for breakfast, one reader says.", "tried": [15]},
+        {
+          "says": "One reader fried the leftover wontons for lunch the next day, with the sauce and dry-roasted peanuts. They also had some in tomato sauce, where they were like light, fluffy ravioli.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader had tried several times to recreate the sauce of the Chongqing noodles at a restaurant they love, Mr. Liu’s Noodle House in Oakland. This sauce has a lot of the same complexity.",
+          "tried": [23]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [8, 20, 27, 28, 29]
+}

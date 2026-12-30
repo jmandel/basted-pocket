@@ -32,7 +32,7 @@
           "ingredients": [
             {"from": "seasoned chicken"},
             {"qty": "3 small", "item": "Yukon Gold potatoes", "note": "or similar, each cut into 1-inch-thick wedges"},
-            {"qty": "1 (15-ounce) can", "item": "chickpeas", "note": "rinsed"},
+            {"qty": "1 (15-ounce) can", "item": "canned chickpeas", "note": "rinsed"},
             {"qty": "3 medium", "item": "Roma tomatoes", "note": "halved lengthwise"},
             {"or": [
               {"qty": "4", "item": "romano peppers", "note": "halved lengthwise, stems removed"},
@@ -47,7 +47,7 @@
         },
         {
           "id": "bake",
-          "title": "Bake for 65 minutes",
+          "title": "Bake for 30 minutes, then 35 more",
           "instruction": "Bake for 30 minutes, then give the pan a gentle shake to encourage everything into an even layer. Bake until the chicken is tender and well browned, another 35 minutes.",
           "minutes": {"wait": 65},
           "ingredients": [{"from": "filled pan"}],
@@ -126,7 +126,8 @@
         },
         {
           "says": "Several readers made their own ras el hanout. One found the result fantastic, and another thanked the reader who wrote out the spices.",
-          "tried": [7, 10, 13, 17]
+          "tried": [7, 10, 17],
+          "said": [13]
         },
         {
           "says": "One reader gives this recipe for ras el hanout: 1 teaspoon each of salt, ground cumin, ground ginger and ground turmeric; 3/4 teaspoon each of ground cinnamon and black pepper; 1/2 teaspoon each of ground white pepper, coriander seed, cayenne, allspice and nutmeg; and 1/4 teaspoon of ground cloves.",
@@ -238,8 +239,8 @@
           "says": "One reader put very thin slices of lemon under the chicken halfway through, then nestled in about 12 spears of asparagus, cut to about 1 1/2 inches. They also used less chicken and more chickpeas.",
           "tried": [3],
           "change": [
-            {"step": "bake", "add": {"item": "lemon", "note": "very thinly sliced, amount not given"}},
-            {"step": "bake", "add": {"qty": "about 12 spears", "item": "asparagus", "note": "cut into 1 1/2-inch pieces"}},
+            {"step": "bake", "add": {"item": "lemon", "note": "sliced very thinly, amount not given"}},
+            {"step": "bake", "add": {"qty": "about 12", "item": "asparagus", "note": "cut into 1 1/2-inch pieces"}},
             {"step": "bake", "replace": ["into an even layer.", "into an even layer. Put the lemon slices under the chicken, then nestle in the asparagus."]}
           ]
         },
@@ -251,7 +252,7 @@
           "says": "One reader used butter beans instead of the chickpeas, because that was what they had.",
           "tried": [5],
           "change": [
-            {"step": "add-vegetables", "item": "chickpeas", "set": {"item": "canned butter beans"}},
+            {"step": "add-vegetables", "item": "canned chickpeas", "set": {"item": "canned butter beans"}},
             {"step": "add-vegetables", "replace": ["Add the vegetables and chickpeas", "Add the vegetables and beans"]},
             {"step": "add-vegetables", "replace": ["potatoes, chickpeas,", "potatoes, butter beans,"]}
           ]

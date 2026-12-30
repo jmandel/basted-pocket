@@ -189,7 +189,7 @@ export interface Change {
   recipe?: { yield?: string; totalMinutes?: number; equipment?: Tool[]; buy?: Whole[] };
   /** New times for the step, or null when the new way gives none. */
   minutes?: Step['minutes'] | null;
-  /** A new step to put after this one. */
+  /** A new step to put after this one, or before them all when `step` is "start". */
   addStep?: Step;
   removeStep?: boolean;
   /** A new name for what the step makes. */
@@ -222,6 +222,7 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
       }
       continue;
     }
+    if (c.addStep && c.step === 'start') { copy.steps.unshift(c.addStep); continue; }
     const step = copy.steps.find(s => s.id === c.step);
     const named = (i: StepIngredient) => (isMade(i) ? i.from === c.item : eachBought(i).some(b => b.item === c.item));
     const at = step?.ingredients?.findIndex(named) ?? -1;
