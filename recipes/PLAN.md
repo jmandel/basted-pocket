@@ -27,6 +27,7 @@ Finished means it passes `check`, and an agent that did not write it has compare
 - **Damaged pages** are written with `incomplete`, which is shown before everything else, when there is still something useful to cook from. Otherwise they are held.
 - **Page paragraph numbers are frozen,** because recipe files cite them.
 - **Weights:** densities and piece weights come from USDA first, then published tables and labels, named in `weighed`. A weight in the recipe always wins.
+- **Weights to doubt:** poha (labels run from 50 to 120 g a cup), a piece of kombu (5 to 15 g), a handful (taken as half a cup), a small can of baby corn (counted as 15 ounces), asafetida, dried anchovy, preserved radish, gurnard and mandu wrappers. Foods with no figure from a good source, such as bay leaves and wood ear mushrooms, show no grams.
 - **Reader findings count people, not comments,** and separate those who tried something from those who only mentioned it.
 - **Someone counts towards a finding only if their own comment says it.** Set after round 0's audit. The page works out how many people that is.
 - **A contradiction on the page, or an ingredient it never uses, is pointed out at the step** as well as in `corrections`.
