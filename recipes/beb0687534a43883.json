@@ -131,10 +131,11 @@
           "change": [{"step": "mix-batter", "replace": ["Drain the noodles and loosen them with tongs or your hands. Add", "Sauté the cabbage. Drain the noodles and loosen them with tongs or your hands. Add"]}]
         },
         {
-          "says": "Two readers added carrot, one grated and one shredded.",
+          "says": "Two readers added carrot, one grated and one shredded, and sautéed it with the cabbage. One of them added onion too.",
           "tried": [8, 17],
           "change": [
             {"step": "mix-batter", "add": {"item": "carrot", "note": "grated or shredded, amount not given"}},
+            {"step": "mix-batter", "replace": ["Drain the noodles and loosen", "Sauté the cabbage and carrot. Drain the noodles and loosen"]},
             {"step": "mix-batter", "replace": ["Add the noodles and cabbage to the eggs", "Add the noodles, cabbage and carrot to the eggs"]}
           ]
         },
@@ -161,7 +162,8 @@
         },
         {
           "says": "Several readers had no trouble flipping the pancakes, one of them without a plate. Another took a few pancakes to get the hang of it.",
-          "tried": [3, 11, 12, 30]
+          "tried": [3, 11, 30],
+          "against": [12]
         },
         {
           "says": "One reader flipped the pancake onto the pan’s lid and slipped it right back into the pan, without a problem.",
@@ -190,14 +192,14 @@
           ]
         },
         {
-          "says": "One reader advises against flipping the barely cooked top onto a plate. Slide the pancake, browned side down, onto the upturned lid and let it dry for 20 seconds, they say. Then turn the pan over on top of the pancake, and flip the whole thing back over.",
+          "says": "One reader advises against flipping the barely cooked top onto a plate. Let the pancake dry for 20 seconds, they say, then slide it, browned side down, onto the upturned lid. Then turn the pan over on top of the pancake, and flip the whole thing back over.",
           "said": [16],
           "change": [
             {
               "step": "cook-second-side",
               "replace": [
                 "Uncover the skillet and top it with a plate that is slightly bigger than the skillet. Flip confidently, so that the pancake lands on the plate with its cooked side up. Slide it back into the skillet and leave it to cook",
-                "Uncover the skillet and turn the lid upside down. Slide the pancake onto the lid, browned side down, and let it dry for 20 seconds. Turn the skillet upside down over the lid and pancake, then flip the whole thing back over. Leave the pancake to cook"
+                "Uncover the skillet and let the pancake dry for 20 seconds. Turn the lid upside down and slide the pancake onto it, browned side down. Turn the skillet upside down over the lid and pancake, then flip the whole thing back over. Leave the pancake to cook"
               ]
             }
           ]
@@ -216,7 +218,15 @@
                 "Uncover the skillet and slide it under the broiler to cook the top, as you would a frittata. The reader does not say for how long."
               ]
             },
-            {"step": "cook-second-side", "minutes": {"wait": "until ready"}}
+            {"step": "cook-second-side", "minutes": null},
+            {
+              "recipe": {
+                "equipment": [
+                  {"item": "6-inch or 8-inch broiler-safe skillet", "qty": "1", "note": "with a lid, or a large skillet or sheet pan to cover it"},
+                  {"item": "spatula", "note": "a flexible fish spatula works well"}
+                ]
+              }
+            }
           ]
         },
         {"says": "Extra-wide spatulas made for okonomiyaki work great, one reader says. Another bought one 6 1/2 by 7 inches to flip classic okonomiyaki.", "tried": [19, 26]},
@@ -226,12 +236,12 @@
           "tried": [17, 30]
         },
         {
-          "says": "One reader got four pancakes from half the recipe, each 3/8 inch thick and about 7 inches across, fried in a large cast-iron skillet.",
+          "says": "The recipe halves nicely, says one reader, who got four pancakes from half of it, each 3/8 inch thick and about 7 inches across, fried in a large cast-iron skillet.",
           "tried": [3]
         },
         {"says": "Smaller pans make the pancakes easier to flip, says one reader, who has made them in both small and large ones.", "tried": [8]},
         {
-          "says": "One reader makes a quarter of the recipe for a fast breakfast. They heat the noodles and water in the microwave, and cut the pancake into quarters in the pan to flip it. They leave out the extra salt and add onion powder.",
+          "says": "One reader makes a quarter of the recipe for a fast breakfast. They heat the noodles and water in the microwave, and cut the pancake into quarters in the pan to flip it. They leave out the extra salt and add onion powder. Ticking this leaves the amounts as they are for the whole recipe.",
           "tried": [7],
           "change": [
             {"step": "season-eggs", "item": "salt", "remove": true},
@@ -241,7 +251,7 @@
               "replace": ["Pour the just-boiled water over them and soak for 7 to 8 minutes.", "Add the water and heat them in the microwave. The reader does not say for how long."]
             },
             {"step": "soak-noodles", "item": "water", "set": {"note": null}},
-            {"step": "soak-noodles", "minutes": {"wait": "until ready"}},
+            {"step": "soak-noodles", "minutes": null},
             {
               "step": "cook-second-side",
               "replace": [

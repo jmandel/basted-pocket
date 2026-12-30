@@ -1,0 +1,251 @@
+{
+  "id": "0e95919e77709d16",
+  "sourceHash": "e755325d2a40",
+  "recipes": [
+    {
+      "name": "Pistachio Halvah Rice Krispies Treats",
+      "yield": "Serves 6 to 8",
+      "totalMinutes": 150,
+      "equipment": [
+        {"item": "8-inch square metal or glass pan", "qty": "1", "grows": true},
+        {"item": "parchment paper"},
+        {"item": "large Dutch oven or other heavy-bottomed pot", "qty": "1", "grows": true},
+        {"item": "heatproof flexible spatula"}
+      ],
+      "steps": [
+        {
+          "id": "line-pan",
+          "title": "Line the pan",
+          "instruction": "Line an 8-inch square metal or glass pan with parchment paper, leaving an overhang on two opposite sides. You will use it to lift out the treats.",
+          "makes": "lined pan",
+          "source": ["1.1", "7.1"]
+        },
+        {
+          "id": "brown-butter",
+          "title": "Brown the butter",
+          "instruction": "Melt the butter in a large Dutch oven or other heavy-bottomed pot over medium heat. Lower the heat to medium-low and cook, stirring constantly with a heatproof flexible spatula, until the butter foams, settles and then turns dark brown, about 5 minutes.",
+          "minutes": {"active": 5},
+          "ingredients": [{"qty": "1/2 cup", "also": "113 g", "item": "unsalted butter", "note": "cut into pieces"}],
+          "makes": "browned butter",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "melt-marshmallows",
+          "title": "Melt the marshmallows and stir in the flavorings",
+          "instruction": "Add the marshmallows to the browned butter and stir vigorously until melted and smooth, about 2 minutes. Add the condensed milk, tahini, pistachio butter, vanilla and salt. Stir well until everything is incorporated and the mixture is smooth, about 1 minute.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "browned butter"},
+            {"qty": "1 (10-ounce) bag", "also": "283 g", "item": "mini marshmallows"},
+            {"qty": "1/3 cup", "also": "100 g", "item": "sweetened condensed milk"},
+            {"qty": "2 tablespoons", "item": "tahini", "note": "well stirred"},
+            {"qty": "2 tablespoons", "item": "pistachio butter", "note": "preferably unsweetened"},
+            {"or": [{"qty": "1 tablespoon", "item": "vanilla bean paste"}, {"qty": "1 tablespoon", "item": "vanilla extract"}]},
+            {"qty": "1 1/2 teaspoons", "item": "kosher salt", "note": "such as Diamond Crystal"}
+          ],
+          "makes": "marshmallow mixture",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "add-cereal",
+          "title": "Fold in the cereal",
+          "instruction": "Take the pot off the heat and stir in everything else. Scrape the bottom of the pot and fold until the cereal is well coated.",
+          "ingredients": [
+            {"from": "marshmallow mixture"},
+            {"qty": "6 cups", "also": "160 g", "item": "Rice Krispies cereal"},
+            {"qty": "2 ounces", "item": "halvah", "note": "pistachio or sesame, store-bought or homemade, crumbled"},
+            {"qty": "1/4 cup", "item": "pistachios", "note": "shelled, roasted, coarsely chopped"},
+            {"qty": "1 tablespoon", "item": "white sesame seeds", "note": "lightly toasted"}
+          ],
+          "makes": "coated cereal",
+          "source": ["4.1"]
+        },
+        {
+          "id": "fill-pan",
+          "title": "Fill the pan and add the topping",
+          "instruction": "Scrape the mixture into the lined pan and smooth the top with the spatula. Immediately sprinkle the pistachios, sesame seeds and halvah on top, covering the surface evenly. Press down lightly with the spatula to help them stick. For the best texture, do not compact the mixture or press down too firmly.",
+          "ingredients": [
+            {"from": "coated cereal"},
+            {"from": "lined pan"},
+            {"qty": "1/4 cup", "item": "pistachios", "note": "shelled, roasted, coarsely chopped"},
+            {"qty": "1 tablespoon", "item": "white sesame seeds", "note": "lightly toasted"},
+            {"qty": "2 ounces", "item": "halvah", "note": "pistachio or sesame, store-bought or homemade, crumbled"}
+          ],
+          "makes": "filled pan",
+          "source": ["5.1", "5.2", "5.3", "5.4"]
+        },
+        {
+          "id": "set",
+          "title": "Leave to set for at least 2 hours",
+          "instruction": "Cover the pan loosely and leave it at room temperature until set, at least 2 hours and up to 24.",
+          "minutes": {"wait": 120, "atLeast": true},
+          "ingredients": [{"from": "filled pan"}],
+          "makes": "set treats",
+          "source": ["6.1"]
+        },
+        {
+          "id": "cut",
+          "title": "Cut and serve",
+          "instruction": "Just before serving, lift the treats out of the pan, using the overhanging parchment as a sling. Peel the parchment away from underneath and discard it. Place the treats on a cutting board and cut into {6 to 8} pieces with a sharp knife.",
+          "ingredients": [{"from": "set treats"}],
+          "source": ["7.1", "7.2", "7.3", "7.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "These are just gooey enough. The pistachios and halvah add another layer of texture, and the tahini offsets the sweetness that Rice Krispies treats can often have.",
+          "source": ["intro.1", "intro.3", "intro.4"]
+        },
+        {
+          "title": "Make it your own",
+          "text": "Nothing in the recipe needs changing, but in the Rice Krispies treat tradition, it invites you to be a bit playful with it.",
+          "source": ["intro.5"]
+        },
+        {"title": "Storing", "text": "Keep any leftovers in an airtight container at room temperature for up to 4 days.", "source": ["7.5"]},
+        {
+          "title": "Where it comes from",
+          "text": "The recipe is from Shilpa and Miro Uskokovic, the pastry chefs who opened Hani’s Bakery + Café in New York’s East Village in 2024.",
+          "source": ["intro.2", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers found the treats too sweet, or would cut the sugar next time. One of those who thought they were too sweet had used jarred marshmallow fluff in place of the marshmallows, and unsweetened condensed coconut milk. They put the sweetness down to the fluff and the Rice Krispies together.",
+          "tried": [5, 7, 8, 13]
+        },
+        {
+          "says": "One reader used half of the condensed milk, because the treats are already so sweet, and they were a hit. Another, who found them very gooey and very rich, thinks they will use less next time.",
+          "tried": [5],
+          "said": [6],
+          "change": [{"step": "melt-marshmallows", "item": "sweetened condensed milk", "set": {"qty": "2 2/3 tablespoons", "also": "50 g"}}]
+        },
+        {
+          "says": "One reader finished the treats with a sprinkle of salt on top, which really helped them pop. They had also used half of the condensed milk.",
+          "tried": [5],
+          "change": [
+            {"step": "fill-pan", "add": {"item": "salt", "note": "a sprinkle"}},
+            {"step": "fill-pan", "replace": ["to help them stick.", "to help them stick. Finish with a sprinkle of salt."]}
+          ]
+        },
+        {
+          "says": "One reader left out the condensed milk, and added more vanilla, and a bit of water to the tahini.",
+          "tried": [8],
+          "change": [
+            {"step": "melt-marshmallows", "item": "sweetened condensed milk", "remove": true},
+            {"step": "melt-marshmallows", "add": {"item": "water", "note": "a bit, stirred into the tahini"}},
+            {"step": "melt-marshmallows", "add": {"or": [{"item": "vanilla bean paste"}, {"item": "vanilla extract"}], "note": "more; amount not given"}},
+            {"step": "melt-marshmallows", "replace": ["Add the condensed milk, tahini, pistachio butter, vanilla and salt.", "Add a bit of water to the tahini. Add the tahini, pistachio butter, vanilla and salt to the pot."]}
+          ]
+        },
+        {
+          "says": "The halvah was too much for two readers. One cut off the top layer to get rid of the extra halvah, which they usually love. The other liked its texture and flavor, but will use less next time, because it added too much sugar for their taste.",
+          "tried": [7, 8]
+        },
+        {"says": "One reader used plain halvah, since it was what they had, and the treats were still plenty pistachio-y.", "tried": [7]},
+        {
+          "says": "Two readers could not find pistachio butter, and used almond butter instead. One could not be happier with the result, and the other loved them too.",
+          "tried": [14, 30],
+          "change": [
+            {"step": "melt-marshmallows", "item": "pistachio butter", "set": {"item": "almond butter", "note": null}},
+            {"step": "melt-marshmallows", "replace": ["tahini, pistachio butter, vanilla", "tahini, almond butter, vanilla"]}
+          ]
+        },
+        {
+          "says": "Two readers made their own pistachio butter by grinding pistachios, one of them in a food processor. That reader says no other ingredients are needed. A third would probably do the same, since the recipe uses such a small amount.",
+          "tried": [7, 12],
+          "said": [24],
+          "change": [{"step": "melt-marshmallows", "item": "pistachio butter", "set": {"note": "homemade, by grinding pistachios"}}]
+        },
+        {
+          "says": "One reader found pistachio butter at a Middle Eastern grocer. It was pricey, but so worth it, they say.",
+          "tried": [2]
+        },
+        {
+          "says": "Pistachio butter is like peanut butter made with pistachios, and is sometimes called pistachio paste or cream, one reader explains. They usually buy an Italian paste, and look for one with the prettiest green color and no added sugar. All the ones another reader can find locally have sugar added, and a lot of other stuff.",
+          "said": [18, 20, 29]
+        },
+        {
+          "says": "One reader uses all tahini in place of the pistachio butter, because of the price. They have made the treats twice, and call them a go-to.",
+          "tried": [9],
+          "change": [
+            {"step": "melt-marshmallows", "item": "pistachio butter", "remove": true},
+            {"step": "melt-marshmallows", "item": "tahini", "set": {"qty": "4 tablespoons"}},
+            {"step": "melt-marshmallows", "replace": ["tahini, pistachio butter, vanilla", "tahini, vanilla"]}
+          ]
+        },
+        {
+          "says": "The same reader uses salted butter, double or even triple the amount of pistachios, salted ones, and double the sesame seeds.",
+          "tried": [9],
+          "change": [
+            {"step": "brown-butter", "item": "unsalted butter", "set": {"item": "salted butter"}},
+            {"step": "add-cereal", "item": "pistachios", "set": {"qty": "1/2 cup", "note": "salted, shelled, roasted, coarsely chopped"}},
+            {"step": "add-cereal", "item": "white sesame seeds", "set": {"qty": "2 tablespoons"}},
+            {"step": "fill-pan", "item": "pistachios", "set": {"qty": "1/2 cup", "note": "salted, shelled, roasted, coarsely chopped"}},
+            {"step": "fill-pan", "item": "white sesame seeds", "set": {"qty": "2 tablespoons"}}
+          ]
+        },
+        {
+          "says": "The same reader bought coffee condensed milk by mistake, and cannot recommend it enough. It adds a little bite or earthiness that balances all the sugar. The brand they give is Bandi Foods.",
+          "tried": [9],
+          "change": [{"step": "melt-marshmallows", "item": "sweetened condensed milk", "set": {"item": "coffee condensed milk"}}]
+        },
+        {
+          "says": "One reader made them with cashew butter in place of the tahini, and they were amazing. They made them again with tahini, and their husband loved those even more, but the reader preferred the first batch.",
+          "tried": [3],
+          "change": [
+            {"step": "melt-marshmallows", "item": "tahini", "set": {"item": "cashew butter", "note": null}},
+            {"step": "melt-marshmallows", "replace": ["condensed milk, tahini, pistachio butter", "condensed milk, cashew butter, pistachio butter"]}
+          ]
+        },
+        {"says": "As one reader tastes them, these are tahini and sesame first, and pistachio second. They would like it the other way around, and will likely try more pistachio and less tahini.", "tried": [5]},
+        {
+          "says": "One reader made them vegan, and they were still really good. They used vegan butter, Trader Joe’s marshmallows, and Nature’s Charm sweetened condensed oat milk, which they found at Whole Foods. The butter and marshmallows took longer to melt and smooth out.",
+          "tried": [12],
+          "change": [
+            {"step": "brown-butter", "item": "unsalted butter", "set": {"item": "vegan butter"}},
+            {"step": "melt-marshmallows", "item": "mini marshmallows", "set": {"item": "vegan marshmallows", "note": "this reader used Trader Joe’s"}},
+            {"step": "melt-marshmallows", "item": "sweetened condensed milk", "set": {"item": "sweetened condensed oat milk", "note": "such as Nature’s Charm"}}
+          ]
+        },
+        {
+          "says": "One reader’s butter took twice as long to foam, settle and brown, 10 minutes. They think they may have had the heat too low.",
+          "tried": [14]
+        },
+        {"says": "The browned butter adds a nice caramel flavor, one reader says.", "tried": [13]},
+        {
+          "says": "It is a time commitment, one reader says. They recommend reading the recipe several times first, and having all the ingredients measured and ready. Another took about 45 minutes to get the treats ready to cool. A third found the recipe amazingly simple.",
+          "tried": [10, 14, 30]
+        },
+        {
+          "says": "One reader cooled them in the fridge for 1 hour.",
+          "tried": [10],
+          "change": [
+            {"step": "set", "replace": ["Leave to set for at least 2 hours", "Chill for 1 hour"]},
+            {"step": "set", "replace": ["Cover the pan loosely and leave it at room temperature until set, at least 2 hours and up to 24.", "Cover the pan loosely and put it in the fridge until set, 1 hour."]},
+            {"step": "set", "minutes": {"wait": 60}}
+          ]
+        },
+        {"says": "The treats were very sticky on foil for one reader, who says to spray it or use parchment.", "tried": [10]},
+        {"says": "The extra ingredients are pricey, one reader found, and had to be ordered from Amazon.", "tried": [10]},
+        {
+          "says": "One reader sliced the treats into thin rectangles and sandwiched a scoop of vanilla ice cream between two of them. The ice cream sandwiches were ridiculously delicious. Next time they are going to roll the edges in crushed pistachios.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader is thinking of a drizzle of bittersweet chocolate. Another, who has made the treats, thinks chocolate would overpower the pistachio and halvah.",
+          "said": [6, 21]
+        },
+        {
+          "says": "One reader’s favorite way with ordinary Rice Krispies treats is to put chocolate in the middle. They spread half of the mixture in a buttered dish, sprinkle it with chopped dark chocolate, and soften the chocolate in a 200°F oven. Then they spread the chocolate with an offset spatula, press the rest of the mixture on top with wet hands, and let it cool completely. They had not made these yet.",
+          "said": [22]
+        },
+        {
+          "says": "You can use unsalted puffed rice from an Indian store in place of the Rice Krispies, says one reader who had not made these yet. Another says that, in their experience, it is not as crispy, and would give a different texture and a different treat, though there is nothing wrong with that.",
+          "said": [25, 28]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 11, 15, 16, 17, 19, 23, 26, 27]
+}

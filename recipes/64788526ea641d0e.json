@@ -27,7 +27,6 @@
           "id": "cook-beans",
           "title": "Cook the shallots and add the beans",
           "instruction": "Heat the oil in the same skillet over medium-high heat. When it is warm, add the shallots and salt. Cook, stirring, until just softened, about 3 minutes. Stir in the garlic and, when it is sizzling, about 1 minute, stir in the beans and stock. Bring to a simmer, then turn the heat down to low.",
-          "minutes": {"active": 4},
           "ingredients": [
             {"qty": "2 tablespoons", "item": "olive oil"},
             {"qty": "3 large", "also": "about 2 cups", "item": "shallots", "note": "thinly sliced"},
@@ -42,7 +41,7 @@
         {
           "id": "add-cheese",
           "title": "Stir in the cheese, then the basil",
-          "instruction": "Sprinkle in the Parmesan in a few additions, stirring vigorously to combine. When the cheese has melted into the broth and the mixture looks creamy, season to taste with salt, then turn off the heat. While the beans are still hot, tear the basil leaves, or roughly chop them if you prefer, and stir them in. The basil goes in at the end so that it stays vibrant and fresh.",
+          "instruction": "Sprinkle in the Parmesan in a few additions, stirring vigorously to combine. When the cheese has melted into the broth and the mixture looks creamy, season to taste with salt, then turn off the heat. While the beans are still hot, tear the basil leaves, or roughly chop them if you prefer, and stir them in. The basil goes in at the end, as the lemon juice will, so that they stay vibrant and fresh.",
           "ingredients": [
             {"from": "beans in broth"},
             {"qty": "1 cup", "also": "about 4 ounces", "item": "Parmesan", "note": "finely grated"},
@@ -92,9 +91,12 @@
                 "Take the nuts out of the pan, leaving the oil behind. In a small serving bowl, toss the nuts with the turmeric and season lightly with salt and pepper."
               ]
             },
+            {"step": "toast-nuts", "makes": "sizzled nuts"},
             {"step": "cook-beans", "item": "olive oil", "remove": true},
             {"step": "cook-beans", "replace": ["Heat the oil in the same skillet over", "Heat the oil left in the skillet over"]},
-            {"step": "serve", "replace": ["Drizzle them with the nuts and their golden oil and a squeeze of lemon juice", "Top them with the nuts and a squeeze of lemon juice"]}
+            {"step": "serve", "replace": ["Drizzle them with the nuts and their golden oil and a squeeze of lemon juice", "Top them with the nuts and a squeeze of lemon juice"]},
+            {"step": "serve", "item": "sizzled nuts in oil", "remove": true},
+            {"step": "serve", "add": {"from": "sizzled nuts"}}
           ]
         },
         {"says": "Two readers loved the turmeric and pine nut oil. One calls it genius.", "tried": [5, 11]},
@@ -192,7 +194,7 @@
           ]
         },
         {
-          "says": "One reader roasted a pint of grape tomatoes in the oven and stirred them in at the end, which added a little more acidity and color.",
+          "says": "The reader who left out the Parmesan also roasted a pint of grape tomatoes in the oven and stirred them in at the end, which added a little more acidity and color.",
           "tried": [16],
           "change": [
             {"step": "add-cheese", "add": {"qty": "1 pint", "item": "grape tomatoes", "note": "roasted in the oven"}},
@@ -229,7 +231,7 @@
           "change": [{"step": "add-cheese", "replace": ["tear the basil leaves, or roughly chop them if you prefer, and stir them in.", "cut the basil leaves into thin strips and stir them in."]}]
         },
         {
-          "says": "Several readers stirred some ready-made or leftover pesto into the beans, or topped them with it. One would use less garlic next time, because the pesto had garlic in it too.",
+          "says": "Several readers stirred some ready-made or leftover pesto into the beans, or topped them with it. One might use less garlic next time, because the pesto had garlic in it too.",
           "tried": [2, 13, 21]
         },
         {
@@ -258,7 +260,8 @@
         },
         {
           "says": "Readers served it with crusty bread, garlic bread, or a slice of rustic bread to sop up the broth. The page does not list bread with the ingredients, and one reader found that out too late to buy any.",
-          "tried": [2, 6, 14, 25]
+          "tried": [2, 14, 25],
+          "said": [6]
         }
       ]
     }

@@ -1,0 +1,308 @@
+{
+  "id": "85545b2d8ec23a58",
+  "sourceHash": "e3563794c3ca",
+  "recipes": [
+    {
+      "name": "Stir-Fried Cabbage and Pork in Fish Sauce Butter",
+      "yield": "Serves 4",
+      "totalMinutes": 30,
+      "equipment": [{"item": "12-inch nonstick skillet"}],
+      "steps": [
+        {
+          "id": "cook-pork",
+          "title": "Cook the pork with the aromatics",
+          "instruction": "In a 12-inch nonstick skillet, heat the oil over medium-high heat. Add the pork, season with salt and pepper, and cook, stirring occasionally and breaking up the meat, until it is no longer pink, about 5 minutes. Add the scallions, garlic and ginger, and stir until fragrant, 30 seconds. Transfer the pork mixture to a plate.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "neutral oil", "note": "such as canola or safflower"},
+            {"qty": "1 pound", "item": "ground pork"},
+            {"item": "salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"},
+            {"qty": "3", "item": "scallions", "note": "thinly sliced"},
+            {"qty": "3 cloves", "item": "garlic", "note": "minced"},
+            {"qty": "1 tablespoon", "item": "fresh ginger", "note": "minced"}
+          ],
+          "makes": "pork mixture",
+          "source": ["1.1", "1.2", "2.1", "2.2"]
+        },
+        {
+          "id": "char-cabbage",
+          "title": "Char the cabbage in butter",
+          "instruction": "Add the butter to the skillet and stir until melted. Add the cabbage, season with salt and pepper, and cook, stirring occasionally, until it is crisp-tender and golden in spots, 5 minutes. The butter browns as the cabbage cooks and chars, which adds richness to the lean vegetable.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "unsalted butter"},
+            {"or": [
+              {"qty": "1 pound", "also": "about 5 cups", "item": "green cabbage", "note": "chopped into 1-inch pieces"},
+              {"qty": "1 pound", "also": "about 5 cups", "item": "red cabbage", "note": "chopped into 1-inch pieces"}
+            ]},
+            {"item": "salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"}
+          ],
+          "makes": "charred cabbage",
+          "source": ["3.1", "3.2", "intro.2"]
+        },
+        {
+          "id": "combine",
+          "title": "Combine the pork, cabbage and seasonings",
+          "instruction": "Stir the pork mixture and any juices that have collected into the cabbage. Add the fish sauce, lime juice, crushed red pepper or chile, and butter, and mix well. Turn off the heat. Season with salt and pepper, and stir in the cilantro.",
+          "ingredients": [
+            {"from": "charred cabbage"},
+            {"from": "pork mixture"},
+            {"qty": "1 tablespoon", "item": "fish sauce"},
+            {"qty": "1 tablespoon", "item": "lime juice"},
+            {"or": [
+              {"qty": "1/4 teaspoon", "item": "crushed red pepper"},
+              {"item": "bird’s-eye chile", "note": "thinly sliced, for a jolt of heat, amount not given"}
+            ]},
+            {"qty": "1 tablespoon", "item": "unsalted butter"},
+            {"item": "salt", "note": "to season"},
+            {"item": "black pepper", "note": "to season"},
+            {"qty": "1/2 cup", "item": "cilantro", "note": "coarsely chopped"}
+          ],
+          "makes": "pork and cabbage",
+          "source": ["4.1", "4.2", "4.3", "intro.4"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve over rice",
+          "instruction": "Divide the rice among bowls and spoon the pork and cabbage over it. Top with more cilantro, and serve with lime wedges for squeezing over.",
+          "ingredients": [
+            {"item": "rice", "note": "cooked, such as short-grain white or brown, for serving"},
+            {"from": "pork and cabbage"},
+            {"item": "cilantro", "note": "more, for garnish"},
+            {"item": "lime", "note": "cut into wedges, for serving"}
+          ],
+          "source": ["5.1", "5.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The ingredients are humble, but the stir-fry is packed with flavor from briny fish sauce, rich brown butter, ginger, garlic and red pepper. The fish sauce, lime juice and cilantro added at the end make a punchy sauce.",
+          "source": ["intro.1", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "It needs a good bit of salt, several readers found. One says that a pound of cabbage and a pound of pork take a lot, and that a sprinkling is nowhere near enough. Another needed a good deal more even with a sprinkle of MSG, and says a splash of soy sauce at the table can fix it.",
+          "tried": [4, 18]
+        },
+        {
+          "says": "Salt at every stage, one reader says. A single tablespoon of fish sauce is very salty, but it is not enough for the whole dish. Another suggests some salt and pepper as you cook, and adjusting at the end.",
+          "tried": [23],
+          "said": [15]
+        },
+        {
+          "says": "Fish sauce varies in saltiness by brand, readers point out, and that decides how much more salt you need. One prefers to go light on the salt and check. Another says good, undiluted fish sauce brings a lot of funk and some saltiness, while most grocery store ones taste almost entirely of salt, and the best brand they have found is Red Boat.",
+          "said": [17, 20, 27]
+        },
+        {"says": "One reader used Squid Brand fish sauce, from H Mart.", "tried": [21]},
+        {
+          "says": "One reader thinks the dish needs a great deal more seasoning. They suggest doubling the fish sauce, and maybe adding a healthy dose of hoisin.",
+          "said": [4],
+          "change": [{"step": "combine", "item": "fish sauce", "set": {"qty": "2 tablespoons"}}]
+        },
+        {
+          "says": "Do not be shy with the lime juice and fish sauce, one reader says. They really sing here, and blend nicely with the buttery cabbage.",
+          "tried": [24]
+        },
+        {
+          "says": "One reader used the juice of a whole lime.",
+          "tried": [21],
+          "change": [{"step": "combine", "item": "lime juice", "set": {"qty": "1 whole lime"}}]
+        },
+        {
+          "says": "One reader had no fish sauce, and used a bit of soy sauce and Worcestershire sauce.",
+          "tried": [29],
+          "change": [
+            {"step": "combine", "item": "fish sauce", "remove": true},
+            {"step": "combine", "add": {"item": "soy sauce", "note": "a bit"}},
+            {"step": "combine", "add": {"item": "Worcestershire sauce", "note": "a bit"}},
+            {"step": "combine", "replace": ["Add the fish sauce, lime juice", "Add the soy sauce, Worcestershire sauce, lime juice"]}
+          ]
+        },
+        {
+          "says": "One reader used only the 2 tablespoons of butter with the cabbage, and thinks 3 would have been too rich.",
+          "tried": [3],
+          "change": [
+            {"step": "combine", "item": "unsalted butter", "remove": true},
+            {"step": "combine", "replace": ["lime juice, crushed red pepper or chile, and butter, and mix well.", "lime juice, and crushed red pepper or chile, and mix well."]}
+          ]
+        },
+        {
+          "says": "The same reader drained the pork so that it was not so greasy.",
+          "tried": [3],
+          "change": [{"step": "cook-pork", "replace": ["until it is no longer pink, about 5 minutes. Add the scallions", "until it is no longer pink, about 5 minutes. Drain off the fat. Add the scallions"]}]
+        },
+        {
+          "says": "One reader might use only oil next time. They had used a jalapeño, and thought it might have overwhelmed the flavor of the butter.",
+          "said": [23],
+          "change": [
+            {"step": "char-cabbage", "item": "unsalted butter", "set": {"item": "neutral oil"}},
+            {"step": "char-cabbage", "replace": ["Char the cabbage in butter", "Char the cabbage in oil"]},
+            {"step": "char-cabbage", "replace": ["Add the butter to the skillet and stir until melted.", "Heat the oil in the skillet."]},
+            {"step": "char-cabbage", "replace": [" The butter browns as the cabbage cooks and chars, which adds richness to the lean vegetable.", ""]},
+            {"step": "combine", "item": "unsalted butter", "remove": true},
+            {"step": "combine", "replace": ["lime juice, crushed red pepper or chile, and butter, and mix well.", "lime juice, and crushed red pepper or chile, and mix well."]}
+          ]
+        },
+        {
+          "says": "Several readers cooked this in a wok or a Dutch oven, and one found a large frying pan too full to stir comfortably. The one who used a wok got a good char on the cabbage, which added another layer of flavor, and it kept the pan from being crowded. Another used a large enameled Dutch oven for the best sear.",
+          "tried": [5, 16, 21, 26],
+          "change": [{"step": "cook-pork", "replace": ["In a 12-inch nonstick skillet,", "In a wok or a large Dutch oven,"]}]
+        },
+        {
+          "says": "Cabbage needs a blazing heat, says one reader, so that its sugars char and caramelize before it gets soggy. They plan to use a wok or heavy-bottomed skillet next time.",
+          "said": [11],
+          "change": [{"step": "char-cabbage", "replace": ["Add the butter to the skillet", "Raise the heat to high. Add the butter to the skillet"]}]
+        },
+        {"says": "The cabbage came out slightly firmer than one reader would like.", "tried": [12]},
+        {
+          "says": "One reader found the dish desperately needed a sweet note. Next time they will add light brown sugar, or palm sugar, with the cabbage or at the end.",
+          "said": [11],
+          "change": [
+            {"step": "combine", "add": {"or": [{"item": "light brown sugar", "note": "amount not given"}, {"item": "palm sugar", "note": "amount not given"}]}},
+            {"step": "combine", "replace": ["Season with salt and pepper, and stir in the cilantro.", "Season with salt, pepper and the sugar, and stir in the cilantro."]}
+          ]
+        },
+        {
+          "says": "One reader used gochujang in place of the crushed red pepper, and definitely recommends it. Another will try gochujang or gochugaru next time.",
+          "tried": [11],
+          "said": [10],
+          "change": [
+            {"step": "combine", "item": "crushed red pepper", "remove": true},
+            {"step": "combine", "add": {"item": "gochujang", "note": "amount not given"}},
+            {"step": "combine", "replace": ["crushed red pepper or chile", "gochujang"]}
+          ]
+        },
+        {
+          "says": "One reader used gochugaru in place of the crushed red pepper, with ground chicken, and really enjoyed it.",
+          "tried": [19],
+          "change": [
+            {"step": "combine", "item": "crushed red pepper", "remove": true},
+            {"step": "combine", "add": {"qty": "1/4 teaspoon", "item": "gochugaru"}},
+            {"step": "combine", "replace": ["crushed red pepper or chile", "gochugaru"]}
+          ]
+        },
+        {
+          "says": "One reader used 1/2 teaspoon of Aleppo pepper in place of the crushed red pepper. They had made a double batch, and do not say whether this was for the whole of it.",
+          "tried": [6]
+        },
+        {
+          "says": "One reader added a diced jalapeño with the garlic, ginger and scallions, and left out the crushed red pepper. Another used a leftover jalapeño in place of the flakes.",
+          "tried": [21, 23],
+          "change": [
+            {"step": "cook-pork", "add": {"qty": "1", "item": "jalapeño", "note": "diced"}},
+            {"step": "cook-pork", "replace": ["Add the scallions, garlic and ginger,", "Add the scallions, garlic, ginger and jalapeño,"]},
+            {"step": "combine", "item": "crushed red pepper", "remove": true},
+            {"step": "combine", "replace": ["Add the fish sauce, lime juice, crushed red pepper or chile, and butter, and mix well.", "Add the fish sauce, lime juice and butter, and mix well."]}
+          ]
+        },
+        {"says": "One reader used a dried bird’s-eye chile.", "tried": [30]},
+        {"says": "One reader might add more heat next time, perhaps some thinly sliced fresh chile.", "said": [9]},
+        {
+          "says": "One reader had no cilantro and used parsley, which worked perfectly.",
+          "tried": [2],
+          "change": [
+            {"step": "combine", "item": "cilantro", "set": {"item": "parsley"}},
+            {"step": "combine", "replace": ["stir in the cilantro", "stir in the parsley"]},
+            {"step": "serve", "item": "cilantro", "set": {"item": "parsley"}},
+            {"step": "serve", "replace": ["Top with more cilantro", "Top with more parsley"]}
+          ]
+        },
+        {
+          "says": "One reader had no scallions or cilantro, and added extra garlic and ginger instead. It was amazing and flavorful, they say. Another probably used more ginger than the recipe calls for.",
+          "tried": [5, 10]
+        },
+        {
+          "says": "One reader used ground turkey, with some bacon fat as well as the butter to give it more fat, and it turned out great.",
+          "tried": [30],
+          "change": [
+            {"step": "cook-pork", "item": "ground pork", "set": {"item": "ground turkey"}},
+            {"step": "cook-pork", "add": {"item": "bacon fat", "note": "some, amount not given"}},
+            {"step": "cook-pork", "replace": ["Cook the pork with the aromatics", "Cook the turkey with the aromatics"]},
+            {"step": "cook-pork", "replace": ["heat the oil over medium-high heat. Add the pork,", "heat the oil and bacon fat over medium-high heat. Add the turkey,"]},
+            {"step": "cook-pork", "replace": ["Transfer the pork mixture", "Transfer the turkey mixture"]},
+            {"step": "cook-pork", "makes": "turkey mixture"},
+            {"step": "combine", "item": "pork mixture", "remove": true},
+            {"step": "combine", "add": {"from": "turkey mixture"}},
+            {"step": "combine", "replace": ["Combine the pork, cabbage", "Combine the turkey, cabbage"]},
+            {"step": "combine", "replace": ["Stir the pork mixture", "Stir the turkey mixture"]}
+          ]
+        },
+        {"says": "The same reader added some onions as well as the scallions, and some fresh basil.", "tried": [30]},
+        {
+          "says": "One reader made it a second time with ground lamb and loved it even more. They say a sprinkle of lemon zest adds extra brightness.",
+          "tried": [13],
+          "change": [
+            {"step": "cook-pork", "item": "ground pork", "set": {"item": "ground lamb"}},
+            {"step": "cook-pork", "replace": ["Cook the pork with the aromatics", "Cook the lamb with the aromatics"]},
+            {"step": "cook-pork", "replace": ["Add the pork,", "Add the lamb,"]},
+            {"step": "cook-pork", "replace": ["Transfer the pork mixture", "Transfer the lamb mixture"]},
+            {"step": "cook-pork", "makes": "lamb mixture"},
+            {"step": "combine", "item": "pork mixture", "remove": true},
+            {"step": "combine", "add": {"from": "lamb mixture"}},
+            {"step": "combine", "replace": ["Combine the pork, cabbage", "Combine the lamb, cabbage"]},
+            {"step": "combine", "replace": ["Stir the pork mixture", "Stir the lamb mixture"]},
+            {"step": "serve", "add": {"item": "lemon zest", "note": "a sprinkle"}},
+            {"step": "serve", "replace": ["Top with more cilantro,", "Top with more cilantro and the lemon zest,"]}
+          ]
+        },
+        {
+          "says": "One reader used ground chicken and really enjoyed it. They may use leftovers as the base for something like bibimbap.",
+          "tried": [19],
+          "change": [
+            {"step": "cook-pork", "item": "ground pork", "set": {"item": "ground chicken"}},
+            {"step": "cook-pork", "replace": ["Cook the pork with the aromatics", "Cook the chicken with the aromatics"]},
+            {"step": "cook-pork", "replace": ["Add the pork,", "Add the chicken,"]},
+            {"step": "cook-pork", "replace": ["Transfer the pork mixture", "Transfer the chicken mixture"]},
+            {"step": "cook-pork", "makes": "chicken mixture"},
+            {"step": "combine", "item": "pork mixture", "remove": true},
+            {"step": "combine", "add": {"from": "chicken mixture"}},
+            {"step": "combine", "replace": ["Combine the pork, cabbage", "Combine the chicken, cabbage"]},
+            {"step": "combine", "replace": ["Stir the pork mixture", "Stir the chicken mixture"]}
+          ]
+        },
+        {"says": "One reader used a block of crumbled tofu in place of the pork, and it worked out well with additional oil, and soy sauce and salt to taste.", "tried": [14]},
+        {"says": "One reader used pork chops, marinated in soy sauce, fish sauce and garlic, and added furikake to the rice.", "tried": [1]},
+        {
+          "says": "One reader used napa cabbage, and thinks it has a better flavor.",
+          "tried": [21],
+          "change": [
+            {"step": "char-cabbage", "item": "green cabbage", "remove": true},
+            {"step": "char-cabbage", "add": {"qty": "1 pound", "item": "napa cabbage", "note": "chopped into 1-inch pieces"}}
+          ]
+        },
+        {"says": "One reader used a Taiwanese cabbage, and found the dish excellent.", "tried": [23]},
+        {
+          "says": "One reader used undressed coleslaw mix that was already in the refrigerator, and added chopped red bell pepper. It made a very easy dinner.",
+          "tried": [25],
+          "change": [
+            {"step": "char-cabbage", "item": "green cabbage", "remove": true},
+            {"step": "char-cabbage", "add": {"qty": "1 pound", "item": "coleslaw mix", "note": "undressed"}},
+            {"step": "char-cabbage", "add": {"item": "red bell pepper", "note": "chopped, amount not given"}},
+            {"step": "char-cabbage", "replace": ["Add the cabbage, season", "Add the coleslaw mix and bell pepper, season"]}
+          ]
+        },
+        {
+          "says": "One reader says it is also good with rice noodles.",
+          "tried": [7],
+          "change": [
+            {"step": "serve", "item": "rice", "set": {"item": "rice noodles", "note": "cooked, for serving"}},
+            {"step": "serve", "replace": ["Serve over rice", "Serve over rice noodles"]},
+            {"step": "serve", "replace": ["Divide the rice among", "Divide the rice noodles among"]}
+          ]
+        },
+        {"says": "One reader has made something similar for years, with cabbage shredded finely on a mandoline, and noodles in place of rice. Another would love to try this with vermicelli, as a cold salad for lunch.", "said": [8, 30]},
+        {"says": "For crunch, one reader suggests a sprinkle of chow mein noodles. Another will add peanuts next time.", "said": [6, 20]},
+        {"says": "There is a lot of prep before you start cooking, one reader says, but once everything is in place it comes together quickly.", "tried": [2]},
+        {
+          "says": "Two readers doubled the recipe, one because it is ideal for a quick reheated lunch. The other cooked the pork and aromatics in two batches, and managed the double amount of cabbage in a single wok. The first says to use a big wok.",
+          "tried": [6, 24]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [22, 28]
+}

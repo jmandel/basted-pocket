@@ -55,7 +55,7 @@
         {
           "id": "simmer-stew",
           "title": "Cook the stew with the potato and stock",
-          "instruction": "Take {1/2 cup} of the peas out of the pan and set them aside in a bowl. Add the potato and stock to the pan. Turn the heat up to high and bring to a boil, then cook for 20 minutes more, stirring occasionally, until the sauce has thickened.",
+          "instruction": "Take {1/2 cup} of the pea mixture out of the pan and set it aside in a bowl. Add the potato and stock to the pan. Turn the heat up to high and bring to a boil, then cook for 20 minutes more, stirring occasionally, until the sauce has thickened.",
           "minutes": {"wait": 20},
           "ingredients": [
             {"from": "spiced peas"},
@@ -117,7 +117,7 @@
         },
         {
           "says": "One reader found it good, but more soup than stew, and would use slightly less broth next time.",
-          "said": [30]
+          "tried": [30]
         },
         {
           "says": "One reader cooked the stew a bit longer than the recipe says, and thinks the heat may not have been high enough.",
@@ -129,13 +129,14 @@
           "said": [25]
         },
         {
-          "says": "One reader used much less oil, just enough to sauté the onion and a little more when the garlic and ginger went in, and does not think it needs more. Another used a bit less.",
-          "tried": [5, 6],
+          "says": "One reader used much less oil, just enough to sauté the onion and a little more when the garlic and ginger went in, and does not think it needs more.",
+          "tried": [6],
           "change": [
             {"step": "cook-onion", "item": "extra-virgin olive oil", "set": {"qty": null, "note": "enough to sauté the onion"}},
             {"step": "cook-peas", "add": {"item": "extra-virgin olive oil", "note": "a little"}}
           ]
         },
+        {"says": "Another reader used a bit less oil, and found the stew absolutely delicious.", "tried": [5]},
         {
           "says": "In the video, one reader points out, Yotam Ottolenghi puts the strips of lemon peel in the pot whole, without chopping them. They have made the stew that way twice, and it was delicious both times.",
           "tried": [8],
@@ -149,7 +150,12 @@
         {
           "says": "One reader kept it simple and just zested the lemon.",
           "tried": [5],
-          "change": [{"step": "prepare-lemon", "replace": ["Use a vegetable peeler to peel {4} strips of zest from the lemon, then finely chop them.", "Zest the lemon."]}]
+          "change": [
+            {"step": "prepare-lemon", "replace": ["Use a vegetable peeler to peel {4} strips of zest from the lemon, then finely chop them.", "Zest the lemon."]},
+            {"step": "prepare-lemon", "makes": ["grated lemon zest", "lemon juice"]},
+            {"step": "cook-peas", "item": "chopped lemon zest", "remove": true},
+            {"step": "cook-peas", "add": {"from": "grated lemon zest"}}
+          ]
         },
         {
           "says": "It looks as if you need the zest and juice of only half a lemon, one reader says, so you can leave the other half unpeeled.",
@@ -174,7 +180,10 @@
             {"step": "cook-peas", "item": "cumin seeds", "set": {"item": "ground cardamom", "qty": null, "note": "amount not given"}},
             {"step": "make-topping", "item": "toasted sesame seeds", "remove": true},
             {"step": "make-topping", "replace": ["Make the sesame pea topping", "Make the pea topping"]},
-            {"step": "make-topping", "replace": ["Lightly crush the sesame seeds with a mortar and pestle. Add the reserved peas and lightly crush them too, then stir", "Lightly crush the reserved peas with a mortar and pestle, then stir"]}
+            {"step": "make-topping", "replace": ["Lightly crush the sesame seeds with a mortar and pestle. Add the reserved peas and lightly crush them too, then stir", "Lightly crush the reserved peas with a mortar and pestle, then stir"]},
+            {"step": "make-topping", "makes": "pea topping"},
+            {"step": "serve", "item": "sesame pea topping", "remove": true},
+            {"step": "serve", "add": {"from": "pea topping"}}
           ]
         },
         {"says": "Trader Joe’s sells ginger frozen in little cube trays, one reader says, and it is great to keep in the freezer.", "said": [17]},
@@ -239,7 +248,10 @@
           "says": "A Persian reader is pretty sure the stew that inspired this one is asheh goje faringi, which is very popular.",
           "said": [26]
         },
-        {"says": "One reader wonders why the tomatoes of the Persian dish were left out, and thinks the red would brighten the way this one looks.", "said": [24]},
+        {
+          "says": "Two readers wonder why the tomatoes of the Persian dish were left out, and one of them thinks the red would brighten the way this one looks. A third points to the reason the page gives: this version lets the sweetness of the peas and the warmth of the spices lead.",
+          "said": [19, 24, 26]
+        },
         {
           "says": "One reader served it with raita, crispy brown rice and flatbread, and another with crunchy Persian rice.",
           "tried": [10, 11]
@@ -247,5 +259,5 @@
       ]
     }
   ],
-  "readersSkipped": [4, 7, 19, 21, 22]
+  "readersSkipped": [4, 7, 21, 22]
 }

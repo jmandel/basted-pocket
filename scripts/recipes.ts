@@ -356,7 +356,7 @@ function check(overlay: Overlay, id: string): Result {
         const lost = [...numbers(line)].filter(n => !mentioned.has(n) && !corrected.has(n));
         if (lost.length) look.push(`"${item}" has ${lost.map(Number).join(' and ')}, which neither "buy" nor the rows it gives say`);
         matchedBuys.add(whole);
-        if (first && ![...numbers(whole.qty)].every(n => numbers(line).has(n))) boughtFrom.set(whole, [...(boughtFrom.get(whole) ?? []), item]);
+        if (first && ![...numbers(whole.qty)].every(n => numbers(source.flatMap(r => r.lines!).find(l => l.item.includes(item))?.item ?? line).has(n))) boughtFrom.set(whole, [...(boughtFrom.get(whole) ?? []), item]);
         continue;
       }
       // Between two forms the line could mean, the row with the line's own amount is the likelier.
@@ -559,6 +559,15 @@ function check(overlay: Overlay, id: string): Result {
       const { recipe: changed, failed } = applyChanges(r, f.change ?? []);
       for (const c of failed) errors.push(`${where}: this change does not fit the recipe: ${JSON.stringify(c)}`);
       if (f.change) look.push(`${where} makes this: ${[...changed.steps.filter(x => JSON.stringify(x) !== JSON.stringify(r.steps.find(y => y.id === x.id))).map(x => `"${plainSentence(`${x.title}. ${x.instruction}`)}"${x.asides?.length ? ` (${x.asides.map(a => plainSentence(a.text)).join(' ')})` : ''} [${(x.ingredients ?? []).map(i => (isMade(i) ? i.from : plain(i))).join('; ')}]`), ...(f.change.some(c => c.recipe) ? [JSON.stringify(f.change.find(c => c.recipe)!.recipe)] : [])].join(' ')}`);
+      // A food that is gone should not still be named by a later step, an aside or something a step makes.
+      const uses = (x: Recipe) => new Set(x.steps.flatMap(y => y.ingredients ?? []).flatMap(i => (isMade(i) ? [] : eachBought(i).map(b => b.item))));
+      const kept = uses(changed);
+      const keptNames = [...kept].join(' ').toLowerCase();
+      for (const gone of [...uses(r)].filter(i => !kept.has(i))) {
+        const word = gone.toLowerCase().replace(/s$/, '');
+        if (word === 'water' || keptNames.includes(word)) continue;
+        for (const y of changed.steps) if (says([y.title, y.instruction, ...(y.asides ?? []).map(z => z.text), ...madeBy(y), ...(y.ingredients ?? []).flatMap(i => (isMade(i) ? [i.from] : []))].join(' . ').toLowerCase(), word)) look.push(`${where}: after this change "${y.title}" still speaks of ${gone}`);
+      }
       for (const s of changed.steps.filter((x, k) => JSON.stringify(x) !== JSON.stringify(r.steps[k]))) {
         marked(s.instruction, where);
         for (const b of (s.ingredients ?? []).flatMap(i => (isMade(i) ? [] : eachBought(i)))) {

@@ -1,0 +1,254 @@
+{
+  "id": "5be29eaaaba8678b",
+  "sourceHash": "bd6e294f2f8b",
+  "recipes": [
+    {
+      "name": "Chile-Lime Crispy Rice With Roasted Vegetables",
+      "yield": "Serves 4",
+      "totalMinutes": 40,
+      "equipment": [
+        {"item": "large sheet pan", "qty": "1", "grows": true},
+        {"item": "large skillet", "qty": "1", "grows": true}
+      ],
+      "steps": [
+        {
+          "id": "roast-vegetables",
+          "part": "Roasted vegetables",
+          "title": "Roast the vegetables for 25 to 30 minutes",
+          "instruction": "Heat the oven to 425°F. In a large bowl, toss the brussels sprouts, green beans and peppers with the oil. Spread the vegetables out in a single layer on a large sheet pan, and keep the bowl to use again later. Roast until the brussels sprouts are tender, 25 to 30 minutes.",
+          "minutes": {"wait": 25},
+          "ingredients": [
+            {"qty": "8 ounces", "also": "about 2 cups", "item": "brussels sprouts", "note": "trimmed and halved"},
+            {"qty": "8 ounces", "also": "about 2 cups", "item": "green beans", "note": "trimmed and cut into 2-inch lengths"},
+            {"qty": "8 ounces", "also": "about 2 cups", "item": "mini sweet peppers", "note": "stemmed, seeded and halved"},
+            {"or": [{"qty": "2 tablespoons", "item": "canola oil"}, {"qty": "2 tablespoons", "item": "vegetable oil"}]}
+          ],
+          "makes": "roasted vegetables",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5"]
+        },
+        {
+          "id": "make-dressing",
+          "during": "roast-vegetables",
+          "part": "Dressing",
+          "title": "Mix the dressing",
+          "instruction": "In a medium bowl or a jar, combine the lime juice, fish sauce, chile-garlic sauce or Sriracha, and garlic.",
+          "ingredients": [
+            {"qty": "5 tablespoons", "item": "lime juice"},
+            {"qty": "2 tablespoons", "item": "fish sauce"},
+            {"or": [
+              {"qty": "1 1/2 to 2 tablespoons", "item": "chile-garlic sauce", "note": "to taste"},
+              {"qty": "1 1/2 to 2 tablespoons", "item": "Sriracha", "note": "to taste"}
+            ]},
+            {"qty": "2 cloves", "item": "garlic", "note": "finely chopped"}
+          ],
+          "makes": "dressing",
+          "source": ["2.1"]
+        },
+        {
+          "id": "crisp-rice",
+          "during": "roast-vegetables",
+          "part": "Crispy rice",
+          "title": "Crisp the rice",
+          "instruction": "In a large skillet, heat the oil over medium-high heat until hot, about 3 minutes. Add the rice carefully, because the oil can spatter and pop. With a spatula, firmly press the rice into an even layer. Cook until golden on the bottom, about 3 minutes. Turn the rice over and press it down again. Cook until golden on the other side, pressing down now and then, another 3 minutes. Transfer the rice to a large plate lined with paper towels, and let it cool slightly.",
+          "minutes": {"active": 9},
+          "ingredients": [
+            {"or": [{"qty": "4 tablespoons", "item": "canola oil"}, {"qty": "4 tablespoons", "item": "vegetable oil"}]},
+            {"qty": "2 cups", "item": "jasmine rice", "note": "cooked, leftover, packed"}
+          ],
+          "makes": "crispy rice",
+          "source": ["3.1", "4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7"]
+        },
+        {
+          "id": "toss-serve",
+          "part": "To serve",
+          "title": "Toss everything together",
+          "instruction": "In the bowl you kept, toss the roasted vegetables with the dressing and red onion. Break up the clumps of rice and add them to the bowl, along with the cilantro and mint. Toss to combine, then serve immediately.",
+          "ingredients": [
+            {"from": "roasted vegetables"},
+            {"from": "dressing"},
+            {"qty": "1/2 small", "item": "red onion", "note": "thinly sliced"},
+            {"from": "crispy rice"},
+            {"qty": "1/2 cup", "item": "fresh cilantro", "note": "loosely packed, coarsely chopped"},
+            {"qty": "1/2 cup", "item": "fresh mint", "note": "loosely packed, coarsely chopped"}
+          ],
+          "source": ["5.1", "5.2", "5.3"]
+        }
+      ],
+      "buy": [{"qty": "about 3", "item": "lime", "note": "juiced", "gives": ["lime juice"]}],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Cool-weather food can mean heavy flavors that rely on richness. This goes the other way, with sweet, caramelized vegetables, a very bright, spicy dressing, and unexpected pops of crunch and chew from the rice crisped in a skillet.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Adding protein",
+          "text": "Serve it as is, or toss in chopped peanuts, cooked shrimp, ground pork or shredded chicken.",
+          "source": ["intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers found the dressing too strong. For one it was a little too intense, with too much lime, until they added ground chicken, more rice and peanuts. One called it thin, with strong flavors that did not meld, and wished they had not poured it over the vegetables. One thought it was awful, and that it needed something to give a break from the fish sauce and lime. One found the dish a tad strong, more pungent than spicy, though it blended well.",
+          "tried": [1, 2, 4, 10]
+        },
+        {
+          "says": "Other readers liked the dressing as it is. One called the sauce perfect and would not change a thing, one loved its tart citrus taste, and one says the sauce and the crisp rice make the dish.",
+          "tried": [5, 8, 19]
+        },
+        {
+          "says": "One reader halved the dressing, because it seemed like too much for the other ingredients.",
+          "tried": [18],
+          "change": [
+            {"step": "make-dressing", "item": "lime juice", "set": {"qty": "2 1/2 tablespoons"}},
+            {"step": "make-dressing", "item": "fish sauce", "set": {"qty": "1 tablespoon"}},
+            {"step": "make-dressing", "item": "chile-garlic sauce", "remove": true},
+            {"step": "make-dressing", "add": {"or": [
+              {"qty": "3/4 to 1 tablespoon", "item": "chile-garlic sauce", "note": "to taste"},
+              {"qty": "3/4 to 1 tablespoon", "item": "Sriracha", "note": "to taste"}
+            ]}},
+            {"step": "make-dressing", "item": "garlic", "set": {"qty": "1 clove"}}
+          ]
+        },
+        {
+          "says": "One reader added water and honey to the dressing to balance the acidity.",
+          "tried": [14],
+          "change": [
+            {"step": "make-dressing", "add": {"item": "water", "note": "amount not given"}},
+            {"step": "make-dressing", "add": {"item": "honey", "note": "amount not given"}},
+            {"step": "make-dressing", "replace": ["and garlic.", "garlic, water and honey."]}
+          ]
+        },
+        {
+          "says": "One reader felt the dressing needed some palm sugar or another sweetener to balance all the lime juice. There was also so much of it that it ruined the crisp rice, and hid the taste of the green beans and peppers.",
+          "tried": [21],
+          "change": [
+            {"step": "make-dressing", "add": {"item": "palm sugar", "note": "or another sweetener, amount not given"}},
+            {"step": "make-dressing", "replace": ["and garlic.", "garlic and palm sugar."]}
+          ]
+        },
+        {
+          "says": "One reader judges by eye how much dressing to pour on, and says you could also taste it, rather than tipping in the whole bowl. They would not want sugar in it.",
+          "said": [20],
+          "change": [{"step": "toss-serve", "replace": ["toss the roasted vegetables with the dressing and red onion.", "toss the roasted vegetables with the red onion and some of the dressing. Judge by eye, or by tasting, whether to add the rest."]}]
+        },
+        {
+          "says": "One reader doubled the recipe, and the lime juice made it too tangy for others in the family. Another cut the recipe in half but made all of the dressing, and it was too acidic to finish.",
+          "tried": [11, 16]
+        },
+        {
+          "says": "One reader who disliked the dressing wonders about coconut milk in it. Next time they plan to make one with tahini instead, maybe with garlic and honey.",
+          "said": [10]
+        },
+        {
+          "says": "One reader served all the components separately, so that people could put together their own bowls to taste. They say it also solves the problem of too much dressing. Another likes the idea, because the rice stays crispy.",
+          "tried": [17],
+          "said": [8],
+          "change": [
+            {"step": "toss-serve", "replace": ["Toss everything together", "Serve everything separately"]},
+            {"step": "toss-serve", "replace": ["In the bowl you kept, toss the roasted vegetables with the dressing and red onion. Break up the clumps of rice and add them to the bowl, along with the cilantro and mint. Toss to combine, then serve immediately.", "Break up the clumps of rice. Serve the roasted vegetables, dressing, red onion, rice, cilantro and mint separately and immediately, so that people can put together their own bowls to taste."]}
+          ]
+        },
+        {
+          "says": "One reader served the vegetables over steamed rice, with just a few pieces of the crispy rice on top, and did not feel it was overdressed. They also added slivered roasted carrots.",
+          "tried": [13]
+        },
+        {
+          "says": "The rice took longer to crisp for several readers. One needed about 10 to 15 minutes over medium-high heat, and one a lot longer than 3 minutes a side, but says not to skip it. For another it took a while to brown. Wild rice also took longer than the recipe says.",
+          "tried": [7, 15, 16, 18],
+          "change": [
+            {"step": "crisp-rice", "replace": ["Cook until golden on the bottom, about 3 minutes.", "Cook until golden on the bottom."]},
+            {"step": "crisp-rice", "replace": ["pressing down now and then, another 3 minutes.", "pressing down now and then. Allow 10 to 15 minutes for both sides."]},
+            {"step": "crisp-rice", "minutes": {"active": 13}}
+          ]
+        },
+        {
+          "says": "One reader’s rice became an enormous pancake that they could not imagine flipping, and it started to fall apart. Some of it browned on both sides, and some stayed whitish on one. Two things helped a lot: the rice was very sticky after two days in the fridge, and they turned the burner up to full high.",
+          "tried": [1],
+          "change": [{"step": "crisp-rice", "replace": ["over medium-high heat", "over high heat"]}]
+        },
+        {
+          "says": "One reader had trouble frying the rice, and does not think the oil was hot enough.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader probably used more than 2 cups of rice. It absorbed most of the dressing, so the dish did not seem overdressed, but the rice could have been much crispier, likely because there was too much in the pan.",
+          "tried": [8]
+        },
+        {
+          "says": "One reader used carrots instead of brussels sprouts, and they were excellent. They cooked perfectly in 25 minutes.",
+          "tried": [7],
+          "change": [
+            {"step": "roast-vegetables", "item": "brussels sprouts", "set": {"item": "carrots", "note": null}},
+            {"step": "roast-vegetables", "replace": ["toss the brussels sprouts,", "toss the carrots,"]},
+            {"step": "roast-vegetables", "replace": ["Roast until the brussels sprouts are tender, 25 to 30 minutes.", "Roast until the carrots are tender, about 25 minutes."]},
+            {"step": "roast-vegetables", "replace": ["Roast the vegetables for 25 to 30 minutes", "Roast the vegetables for 25 minutes"]}
+          ]
+        },
+        {
+          "says": "Use whatever vegetables you have, two readers say. Another, who had not made it yet, would probably use a full bag of one of them for simplicity, rather than half bags of all three.",
+          "tried": [15, 19],
+          "said": [12]
+        },
+        {
+          "says": "One reader used chile-garlic sauce instead of Sriracha, and says it made the taste of the vegetables stand out.",
+          "tried": [7],
+          "change": [
+            {"step": "make-dressing", "item": "chile-garlic sauce", "remove": true},
+            {"step": "make-dressing", "add": {"qty": "1 1/2 to 2 tablespoons", "item": "chile-garlic sauce", "note": "to taste"}},
+            {"step": "make-dressing", "replace": ["chile-garlic sauce or Sriracha, and garlic", "chile-garlic sauce and garlic"]}
+          ]
+        },
+        {
+          "says": "Two readers added ground chicken. One says it would have been just fine without, as a purely vegetarian dish.",
+          "tried": [14, 17],
+          "change": [
+            {"step": "toss-serve", "add": {"item": "ground chicken", "note": "cooked, amount not given"}},
+            {"step": "toss-serve", "replace": ["along with the cilantro and mint.", "along with the ground chicken, cilantro and mint."]}
+          ]
+        },
+        {
+          "says": "One reader who found the dressing too intense had also made a pound of well-seasoned ground chicken and an extra 1/2 cup of crispy rice. They added both, with some chopped peanuts, and then the dressing was perfect.",
+          "tried": [2],
+          "change": [
+            {"step": "toss-serve", "add": {"qty": "1 pound", "item": "ground chicken", "note": "cooked and well seasoned"}},
+            {"step": "toss-serve", "add": {"item": "peanuts", "note": "chopped, amount not given"}},
+            {"step": "crisp-rice", "item": "jasmine rice", "set": {"qty": "2 1/2 cups"}},
+            {"step": "toss-serve", "replace": ["along with the cilantro and mint.", "along with the ground chicken, peanuts, cilantro and mint."]}
+          ]
+        },
+        {
+          "says": "Three readers added tofu. One crisp-fried seasoned extra-firm tofu, and one put it in the oven with the vegetables. Two others suggest it, one of them with crushed peanuts and one baked or sautéed until crispy.",
+          "tried": [8, 15, 18],
+          "said": [6, 12]
+        },
+        {
+          "says": "One reader put tofu in the oven with the vegetables.",
+          "tried": [15],
+          "change": [
+            {"step": "roast-vegetables", "add": {"item": "tofu", "note": "amount not given", "unclear": true}},
+            {"step": "roast-vegetables", "replace": ["Spread the vegetables out in a single layer", "Spread the vegetables and tofu out in a single layer"]}
+          ]
+        },
+        {
+          "says": "Other ideas from readers are a fried egg on top, grilled flank steak, and edamame. None of them had tried these.",
+          "said": [15, 18, 22]
+        },
+        {
+          "says": "One reader, who had not cooked it yet, points out that it is easily made vegan if you use something other than fish sauce.",
+          "said": [12]
+        },
+        {
+          "says": "One reader found it best on the first night. The leftovers, warmed the next day, did not have the same taste. Another is not sure how well it reheats, because of all the oil.",
+          "tried": [5],
+          "said": [7]
+        },
+        {
+          "says": "It dirtied a lot of dishes for a fast weeknight dinner, one reader says. Another found it very easy, especially if you can make the dressing and cut the vegetables ahead.",
+          "tried": [7, 9]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [3]
+}

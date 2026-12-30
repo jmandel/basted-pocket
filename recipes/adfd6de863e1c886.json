@@ -111,6 +111,8 @@
           "said": [4],
           "change": [
             {"step": "mix-batter", "replace": ["Pour the batter into the buttered pan.", "Pour half of the batter into the buttered pan, and keep the rest."]},
+            {"step": "mix-batter", "makes": ["batter in the pan", "rest of the batter"]},
+            {"step": "add-bean-paste", "add": {"from": "rest of the batter"}},
             {
               "step": "add-bean-paste",
               "replace": [
@@ -132,7 +134,7 @@
           ]
         },
         {
-          "says": "One reader does not like sesame seeds, so covered the top with confectioners’ sugar instead.",
+          "says": "One reader does not like sesame seeds, so left them off and rained confectioners’ sugar on the cake instead. They do not say when, and we have put it after the cooling.",
           "tried": [6],
           "change": [
             {"step": "add-seeds", "removeStep": true},
@@ -163,7 +165,7 @@
           "says": "Asked about a substitute for coconut milk, one reader says they have used regular whole milk, but you would miss out on the coconut flavor.",
           "tried": [8],
           "change": [
-            {"step": "mix-batter", "item": "coconut milk", "set": {"item": "whole milk", "note": "in place of the coconut milk"}},
+            {"step": "mix-batter", "item": "coconut milk", "set": {"item": "whole milk", "qty": null, "note": "in place of the coconut milk; amount not given"}},
             {"step": "mix-batter", "replace": ["Add the butter, coconut milk and condensed milk to the eggs", "Add the butter, whole milk and condensed milk to the eggs"]}
           ]
         },

@@ -1,13 +1,6 @@
 {
   "id": "52be0da84445d509",
   "sourceHash": "bfb8d7fe7bdd",
-  "misfits": [
-    {
-      "source": "1 cup cilantro sprigs, for serving",
-      "problem": "check wants chopped or leaves for a cup of cilantro. Sprigs are neither, and the catalog has no density for a cup of them.",
-      "did": "Kept \"sprigs\", so check fails."
-    }
-  ],
   "recipes": [
     {
       "name": "Coconut Chicken Curry",
@@ -53,7 +46,6 @@
           "id": "add-coconut-milk",
           "title": "Add the chicken and coconut milk",
           "instruction": "Add the chicken to the onions and stir, so that the spices are released into the onions. Pour in the coconut milk and bring it to a near boil. Let it simmer briskly for about 4 minutes, to thicken a bit. Lower the heat to medium-low and add the fish sauce. Stir in the water and bring it to a near boil. The broth will thin out as the chicken starts to release its juices.",
-          "minutes": {"active": 4},
           "ingredients": [
             {"from": "cooked onions"},
             {"from": "marinated chicken"},
@@ -117,7 +109,7 @@
       ],
       "readers": [
         {
-          "says": "Several readers found the curry much too thin with the full 1 1/2 cups of liquid. One of them had used chicken stock in place of the water, and said it was overkill. One said the dominant flavor was onion and the coconut did not come through, and one siphoned off some of the broth to make rice.",
+          "says": "Several readers say the full 1 1/2 cups of water is too much, and most of them found the curry too thin, very liquid or very watery. One of them had used chicken stock in place of the water, and said it was overkill. One said the dominant flavor was onion and the coconut did not come through, and one siphoned off some of the broth to make rice.",
           "tried": [4, 9, 12, 13, 14]
         },
         {
@@ -165,11 +157,12 @@
           ]
         },
         {
-          "says": "Some readers found it bland or boring. For one of them, no amount of added curry, garam masala or lemongrass could rescue it.",
-          "tried": [11, 12, 14]
+          "says": "Some readers found it bland or boring. For one of them, no amount of added curry, garam masala or lemongrass could rescue it. Others disagree: one calls it so flavorful, and one found great depth and complexity in the sauce.",
+          "tried": [11, 12, 14],
+          "against": [2, 22]
         },
         {
-          "says": "One reader calls the original very good but very bland, and made a version with more of everything: double the garlic, pounded, plus fresh ginger, twice the turmeric and fish sauce, red curry paste in place of the cayenne, lime zest, coconut oil, and 1 cup of chicken stock in place of the water. It was delicious. Another did the same, and it turned out very well. The reader does not say when the ginger, curry paste and zest go in; ticking this puts the ginger in with the garlic, and the curry paste and zest in at the end.",
+          "says": "One reader calls the original very good but very bland, and changed a good deal: double the garlic, pounded, plus fresh ginger, twice the turmeric and fish sauce, red curry paste in place of the cayenne, lime zest, coconut oil in place of the canola, and 1 cup of chicken stock in place of the water. It was delicious. Another did the same, and it turned out very well. The reader does not say when the ginger, curry paste and zest go in; ticking this puts the ginger in with the garlic, and the curry paste and zest in at the end.",
           "tried": [18, 26],
           "change": [
             {"step": "season-chicken", "item": "ground turmeric", "set": {"qty": "1 teaspoon"}},
@@ -203,12 +196,11 @@
           ]
         },
         {
-          "says": "One reader used a generous amount of Thai Kitchen green curry paste for the curry seasoning, and kept the turmeric, paprika and salt on the chicken. It was delicious.",
+          "says": "One reader used a generous amount of Thai Kitchen green curry paste for the curry seasoning, and kept the turmeric, paprika and salt on the chicken. It was delicious. They do not say whether the cayenne still went in; ticking this keeps it.",
           "tried": [4],
           "change": [
             {"step": "add-curry-powder", "item": "Madras curry powder", "set": {"item": "green curry paste", "qty": null, "note": "a generous amount"}},
-            {"step": "add-curry-powder", "item": "cayenne", "remove": true},
-            {"step": "add-curry-powder", "replace": ["Stir in the curry powder and cayenne", "Stir in the curry paste"]},
+            {"step": "add-curry-powder", "replace": ["Stir in the curry powder and cayenne", "Stir in the curry paste and cayenne"]},
             {"step": "add-curry-powder", "replace": ["The curry powder goes in", "The curry paste goes in"]}
           ]
         },
@@ -218,7 +210,7 @@
           "change": [{"step": "add-curry-powder", "item": "Madras curry powder", "set": {"item": "curry powder"}}]
         },
         {
-          "says": "One reader, who makes this almost every week, left out the cayenne the first time because of a husband’s wobbly stomach. They loved it then, and love it even more now with the full amount.",
+          "says": "One reader, who makes this almost every week with full-fat coconut milk, left out the cayenne the first time because of a husband’s wobbly stomach. They loved it then, and love it even more now with the full amount.",
           "tried": [27],
           "change": [
             {"step": "add-curry-powder", "item": "cayenne", "remove": true},
@@ -237,7 +229,7 @@
           "tried": [3]
         },
         {
-          "says": "One reader added broccoli florets when the curry powder went in.",
+          "says": "The reader with the sweetened coconut milk also added broccoli florets when the curry powder went in.",
           "tried": [3],
           "change": [
             {"step": "add-curry-powder", "add": {"item": "broccoli", "note": "cut into florets, amount not given"}},

@@ -1,0 +1,198 @@
+{
+  "id": "5906ddb6b9a9cf28",
+  "sourceHash": "a3175e56c8cd",
+  "recipes": [
+    {
+      "name": "Scallion-Oil Fish",
+      "yield": "Serves 2",
+      "totalMinutes": 25,
+      "equipment": [{"item": "small skillet", "qty": "1"}],
+      "steps": [
+        {
+          "id": "salt-fish",
+          "title": "Salt the fish and refrigerate for 10 minutes",
+          "instruction": "Sprinkle the kosher salt over the fish fillets. Refrigerate them, uncovered, to brine and air-dry a little, about 10 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "8 ounces", "item": "white fish fillets", "note": "such as cod, halibut, black sea bass, haddock, flounder, tilapia or lemon sole"},
+            {"qty": "heaping 1/4 teaspoon", "item": "kosher salt", "note": "coarse"}
+          ],
+          "makes": "salted fish",
+          "source": ["1.1"]
+        },
+        {
+          "id": "simmer-scallions",
+          "during": "salt-fish",
+          "title": "Simmer the scallions in the oil",
+          "instruction": "Put the olive oil and scallions in a small, cold skillet and bring to a simmer over medium heat. Cook, stirring occasionally, until most of the scallions are dark green and some are brown, anywhere from 7 to 12 minutes. The gentle heat draws moisture out of the scallions, which crisps them and concentrates their savoriness, while the oil turns green and takes on a deeply savory scallion aroma. Turn off the heat, but keep the skillet on the burner.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"qty": "6 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1 bunch", "also": "1 heaping cup", "item": "scallions", "note": "thinly sliced crosswise"}
+          ],
+          "makes": "hot scallion oil with scallions",
+          "source": ["2.1", "2.2", "2.3", "intro.2", "intro.3"]
+        },
+        {
+          "id": "poach-fish",
+          "title": "Poach the fish in the hot oil",
+          "instruction": "Immediately and gently add the fish to the skillet, cutting it into two or three pieces if needed to fit. Spoon some of the hot oil over the fish. Leave it to cook in the residual heat on the first side, 1 to 3 minutes. Flip the fish and cover it with the fried scallions. Let it cook on the second side until the insides are no longer translucent, 1 to 5 minutes. Sprinkle with the flaky sea salt, if using.",
+          "minutes": {"active": 1, "per": "side"},
+          "ingredients": [
+            {"from": "salted fish"},
+            {"from": "hot scallion oil with scallions"},
+            {"item": "flaky sea salt", "optional": true, "note": "for serving"}
+          ],
+          "makes": "scallion-oil fish",
+          "source": ["3.1", "3.2", "3.3", "3.4", "intro.1"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve with bread",
+          "instruction": "Serve the fish immediately, straight from the pan if you like, with the bread. Be sure to dip the bread into the flavorful scallion oil.",
+          "ingredients": [{"from": "scallion-oil fish"}, {"item": "crusty bread", "note": "for serving"}],
+          "source": ["4.1", "intro.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Scallion oil",
+          "text": "Scallion oil is called pa gireum in Korean, and is the star of this easy, foolproof dish. Gently poaching the fillets in it gives the most flavorful fish.",
+          "source": ["intro.1"]
+        },
+        {"title": "With rice", "text": "This is great with rice, too.", "source": ["intro.5"]}
+      ],
+      "readers": [
+        {
+          "says": "The residual heat did not cook thicker fish through. One reader’s 1-inch halibut was completely raw in the center, and another’s mahi mahi did not come close to cooking all the way. A third had 1-inch cod that was only about 110°F at the end of the stated time. The one with halibut turned the heat back on, and will choose much thinner pieces in the future.",
+          "tried": [2, 5, 15]
+        },
+        {
+          "says": "One reader, whose 1-inch cod was about 110°F at the end of the stated time, turned the heat back on for a minute or two until it reached 145°F. They say a thermometer is your ally here.",
+          "tried": [2],
+          "change": [
+            {
+              "step": "poach-fish",
+              "replace": [
+                "Let it cook on the second side until the insides are no longer translucent, 1 to 5 minutes.",
+                "Let it cook on the second side until the insides are no longer translucent, 1 to 5 minutes. If the fish is not yet 145°F inside, turn the heat back on for a minute or two until it is."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "If your fish is a bit thicker, one reader suggests a probe thermometer rather than relying only on time, and looking for 145°F inside. A heavy cast-iron pan holds a lot of heat, they say, and thinner aluminum or steel quite a bit less.",
+          "said": [22]
+        },
+        {
+          "says": "Eric Kim, the recipe’s author, was asked about induction stoves. He might still turn off the stove and let the hot oil gently poach the fish. Thin fillets cook in 2 or so minutes, he says, and thicker ones need a little longer. Check that the insides are opaque before eating. In the worst case, just heat the fish to temperature over low heat. The key is slow, gentle heat, more confit than fry.",
+          "said": [16],
+          "change": [
+            {
+              "step": "poach-fish",
+              "replace": [
+                "Let it cook on the second side until the insides are no longer translucent, 1 to 5 minutes.",
+                "Let it cook on the second side until the insides are no longer translucent, 1 to 5 minutes. Check that they are opaque. If they are not, heat the fish to temperature over low heat."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Two readers covered the pan. One did it after flipping, to trap the heat, and 3 minutes on the second side was fine for 3/4-inch halibut, which reached 115°F.",
+          "tried": [18, 19],
+          "change": [{"step": "poach-fish", "replace": ["cover it with the fried scallions.", "cover it with the fried scallions, then cover the pan to trap the heat."]}]
+        },
+        {
+          "says": "One reader forgot to turn off the heat, and the fish still turned out beautifully.",
+          "tried": [10],
+          "change": [
+            {"step": "simmer-scallions", "replace": [" Turn off the heat, but keep the skillet on the burner.", ""]},
+            {"step": "poach-fish", "replace": ["Leave it to cook in the residual heat on the first side", "Leave it to cook on the first side"]}
+          ]
+        },
+        {
+          "says": "One reader loves the scallion oil but finds the cooking method needlessly fussy, and says to cook the fish any way that does not burn it. They put defrosted tilapia in the pan and keep cooking over medium heat, which works great.",
+          "tried": [4],
+          "change": [
+            {"step": "salt-fish", "item": "white fish fillets", "set": {"item": "tilapia fillets", "note": "defrosted if frozen"}},
+            {"step": "simmer-scallions", "replace": ["Turn off the heat, but keep the skillet on the burner.", "Keep the skillet over medium heat."]},
+            {"step": "poach-fish", "replace": ["Leave it to cook in the residual heat on the first side", "Leave it to cook over medium heat on the first side"]}
+          ]
+        },
+        {"says": "One reader used plaice, because the fillets were very thin, and it cooked beautifully in the residual heat.", "tried": [24]},
+        {
+          "says": "One reader used swordfish and cooked it a little longer, they think 8 minutes a side.",
+          "tried": [8],
+          "change": [
+            {"step": "salt-fish", "item": "white fish fillets", "set": {"item": "swordfish", "note": null}},
+            {"step": "poach-fish", "replace": ["on the first side, 1 to 3 minutes", "on the first side, about 8 minutes"]},
+            {"step": "poach-fish", "replace": ["no longer translucent, 1 to 5 minutes", "no longer translucent, about 8 minutes"]},
+            {"step": "poach-fish", "minutes": {"active": 8, "per": "side"}}
+          ]
+        },
+        {
+          "says": "A thick fillet may need some heat, thinks one reader who had not made this. In that case they would take out some of the scallions, and hold back some more to add later, for a mix of caramelized and zingy.",
+          "said": [27]
+        },
+        {"says": "One reader suspects they should have let the scallions brown more than they did, but it was still great.", "tried": [24]},
+        {
+          "says": "One reader says oil made with garlic chives (nira) is just as good.",
+          "tried": [4],
+          "change": [
+            {"step": "simmer-scallions", "item": "scallions", "set": {"item": "Asian chives"}},
+            {"step": "simmer-scallions", "replace": ["Simmer the scallions in the oil", "Simmer the garlic chives in the oil"]},
+            {"step": "simmer-scallions", "replace": ["Put the olive oil and scallions in", "Put the olive oil and garlic chives in"]},
+            {"step": "simmer-scallions", "replace": ["until most of the scallions are", "until most of the garlic chives are"]},
+            {"step": "simmer-scallions", "replace": ["moisture out of the scallions", "moisture out of the garlic chives"]},
+            {"step": "simmer-scallions", "makes": "hot garlic chive oil with chives"},
+            {"step": "poach-fish", "item": "hot scallion oil with scallions", "remove": true},
+            {"step": "poach-fish", "add": {"from": "hot garlic chive oil with chives"}},
+            {"step": "poach-fish", "replace": ["with the fried scallions", "with the fried garlic chives"]},
+            {"step": "serve", "replace": ["the flavorful scallion oil", "the flavorful garlic chive oil"]}
+          ]
+        },
+        {
+          "says": "One reader suggests adding a couple of tablespoons of chopped cilantro, leaves and stems, and half a teaspoon of red pepper flakes when the scallions start to brown.",
+          "said": [6],
+          "change": [
+            {"step": "simmer-scallions", "add": {"qty": "2 tablespoons", "item": "cilantro", "note": "leaves and stems, chopped"}},
+            {"step": "simmer-scallions", "add": {"qty": "1/2 teaspoon", "item": "red pepper flakes"}},
+            {"step": "simmer-scallions", "replace": ["The gentle heat draws", "When the scallions start to brown, add the cilantro and red pepper flakes. The gentle heat draws"]}
+          ]
+        },
+        {
+          "says": "One reader says you can use other flavorings too: garlic, sun-dried tomatoes, capers, dukkah or other spices.",
+          "said": [20]
+        },
+        {
+          "says": "The fish itself was a little plain and fishy for one reader, without any citrus or other seasoning, though the oil was delicious. Another felt the dish needed something else, and served it with soy sauce, sesame seeds and hoisin sauce mixed together, to pour over.",
+          "tried": [7, 9]
+        },
+        {"says": "Salting the fish added the perfect amount of salt, one reader found. They put chile crisp on theirs, which was not necessary.", "tried": [23]},
+        {
+          "says": "One reader used the extra oil to wilt some spinach, then added some lemon juice to the greens.",
+          "tried": [10],
+          "change": [
+            {"step": "serve", "add": {"item": "spinach", "note": "amount not given"}},
+            {"step": "serve", "add": {"item": "lemon juice", "note": "some"}},
+            {
+              "step": "serve",
+              "replace": [
+                "Be sure to dip the bread into the flavorful scallion oil.",
+                "Be sure to dip the bread into the flavorful scallion oil. Use the extra oil to wilt the spinach, then add some lemon juice to the greens."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Readers put the scallion oil on other things as well. One spooned a bit over roasted vegetables and quinoa, and another pours a little into a baked potato that is ready when the fish is. A third will use what is left for eggs.",
+          "tried": [3, 17],
+          "said": [19]
+        },
+        {"says": "Readers served the fish over spaghetti, and on veggie rice pilaf.", "tried": [23, 24]},
+        {"says": "One reader finds this perfect for someone who lives alone in a small place. There is very little prep work, and it makes dinner for two, or dinner with leftovers for one more meal.", "tried": [21]}
+      ]
+    }
+  ],
+  "readersSkipped": [1, 11, 12, 13, 14, 25, 26, 28, 29]
+}

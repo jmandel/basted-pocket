@@ -1,0 +1,250 @@
+{
+  "id": "cd743a78f5f3e5c8",
+  "sourceHash": "c238b2eac85b",
+  "recipes": [
+    {
+      "name": "Blueberry Polenta Upside-Down Cake",
+      "yield": "One 9-inch square cake (9 to 12 servings)",
+      "totalMinutes": 60,
+      "equipment": [
+        {"item": "9-inch square cake pan", "qty": "1", "grows": true},
+        {"item": "parchment paper"},
+        {"item": "cooling rack"}
+      ],
+      "buy": [{"qty": "1 large", "item": "orange", "note": "zest finely grated", "gives": ["orange zest"]}],
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "title": "Heat the oven and line the pan with blueberries",
+          "instruction": "Heat the oven to 350°F. Grease a 9-inch square cake pan, line the base and sides with parchment paper, and grease the parchment. Sprinkle the sugar over the base of the pan and cover it evenly with the blueberries.",
+          "ingredients": [
+            {"item": "vegetable oil", "note": "for greasing the pan and parchment"},
+            {"qty": "1/3 cup", "item": "sugar"},
+            {"qty": "3 cups", "item": "blueberries"}
+          ],
+          "makes": "blueberry-lined pan",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "whisk-eggs",
+          "title": "Whisk the eggs, sugar and liquids",
+          "instruction": "In a large mixing bowl, combine the eggs, sugar and orange zest. Whisk until pale and thick. Add the orange juice and the olive or sunflower oil, and whisk until blended.",
+          "ingredients": [
+            {"qty": "2 large", "item": "eggs"},
+            {"qty": "1 cup", "item": "sugar"},
+            {"item": "orange zest", "note": "finely grated, all of it"},
+            {"qty": "2/3 cup", "item": "orange juice"},
+            {"or": [{"qty": "2/3 cup", "item": "olive oil", "note": "not extra virgin"}, {"qty": "2/3 cup", "item": "sunflower oil"}]}
+          ],
+          "makes": "egg mixture",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "mix-batter",
+          "title": "Mix the batter and fill the pan",
+          "instruction": "In a separate bowl, whisk together the polenta, flour, baking powder and salt. Add this to the egg mixture, whisking until smooth. Pour the batter into the pan, over the blueberries.",
+          "ingredients": [
+            {"qty": "1/2 cup", "item": "polenta", "note": "regular or instant"},
+            {"qty": "1 1/4 cups", "item": "all-purpose flour"},
+            {"qty": "2 teaspoons", "item": "baking powder"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"from": "egg mixture"},
+            {"from": "blueberry-lined pan"}
+          ],
+          "makes": "unbaked cake",
+          "source": ["2.4", "2.5", "2.6"]
+        },
+        {
+          "id": "bake-cake",
+          "title": "Bake the cake",
+          "instruction": "Bake until the cake is golden brown and springy to the touch, and a toothpick inserted near the center comes out clean, about 45 to 55 minutes.",
+          "minutes": {"wait": 45},
+          "ingredients": [{"from": "unbaked cake"}],
+          "makes": "baked cake",
+          "source": ["3.1"]
+        },
+        {
+          "id": "turn-out-cake",
+          "title": "Cool briefly and turn out",
+          "instruction": "Cool the cake on a rack for about 5 minutes. Carefully invert it onto a serving plate, and slowly peel off the parchment paper. Serve warm or at room temperature.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"from": "baked cake"}],
+          "source": ["3.2", "3.3", "3.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "A weeknight cake",
+          "text": "This cake is light but satisfying. You can shop for it at lunch and bake it after work without too much fanfare.",
+          "source": ["intro.1"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Fine-ground cornmeal works best, say two readers who have tried both. Stone-ground left a few crunchy bits for one, and stayed a bit undercooked and crunchy for the other, which was not bad but not ideal. A third found that Bob’s Red Mill polenta made the texture a bit tough, and will use a finer one next time.",
+          "tried": [21, 22, 1],
+          "change": [{"step": "mix-batter", "item": "polenta", "set": {"item": "cornmeal", "note": "fine-ground"}}, {"step": "mix-batter", "replace": ["whisk together the polenta,", "whisk together the cornmeal,"]}]
+        },
+        {
+          "says": "One reader used Quaker yellow cornmeal. They took the cake to a get-together with a lot of desserts, and it all went.",
+          "tried": [30],
+          "change": [{"step": "mix-batter", "item": "polenta", "set": {"item": "cornmeal", "note": "yellow, such as Quaker"}}, {"step": "mix-batter", "replace": ["whisk together the polenta,", "whisk together the cornmeal,"]}]
+        },
+        {
+          "says": "One reader had asked about masa harina. Another points out that its corn is soaked in an alkaline mixture, often lime, which substantially changes the flavor.",
+          "said": [16]
+        },
+        {
+          "says": "Three readers used frozen blueberries, and liked the cake. One thawed and slightly drained them, and they worked perfectly.",
+          "tried": [6, 19, 21],
+          "change": [{"step": "prepare-pan", "item": "blueberries", "set": {"item": "frozen blueberries", "note": "thawed and slightly drained"}}]
+        },
+        {
+          "says": "One reader used fresh blackberries, with the zest of a small lemon in place of the orange zest. At first they thought it might be too gritty, but after a night in a tight container in the fridge it tasted wonderful, and it did again the day after.",
+          "tried": [32],
+          "change": [
+            {"step": "prepare-pan", "item": "blueberries", "set": {"item": "blackberries", "note": "fresh"}},
+            {"step": "prepare-pan", "replace": ["Heat the oven and line the pan with blueberries", "Heat the oven and line the pan with blackberries"]},
+            {"step": "prepare-pan", "replace": ["evenly with the blueberries", "evenly with the blackberries"]},
+            {"step": "whisk-eggs", "item": "orange zest", "set": {"item": "lemon zest", "note": "from {1} small lemon, finely grated"}},
+            {"step": "whisk-eggs", "replace": ["sugar and orange zest", "sugar and lemon zest"]},
+            {"step": "mix-batter", "replace": ["over the blueberries", "over the blackberries"]}
+          ]
+        },
+        {
+          "says": "One reader used the zest of 2 lemons in place of the orange zest, and sprinkled some lemon zest on the blueberries too. They call it insanely delicious.",
+          "tried": [22],
+          "change": [
+            {"step": "whisk-eggs", "item": "orange zest", "set": {"item": "lemon zest", "note": "from {2} lemons, finely grated"}},
+            {"step": "whisk-eggs", "replace": ["sugar and orange zest", "sugar and lemon zest"]},
+            {"step": "prepare-pan", "add": {"item": "lemon zest", "note": "a sprinkling"}},
+            {"step": "prepare-pan", "replace": ["evenly with the blueberries.", "evenly with the blueberries. Sprinkle some lemon zest over them."]}
+          ]
+        },
+        {
+          "says": "One reader put a layer of white peaches under the blueberries, in an 8-inch springform pan. They used Meyer lemon zest instead of orange, a mix of lemon and orange juice, and 1/4 teaspoon of fiori di Sicilia, and found it delicious.",
+          "tried": [8],
+          "change": [
+            {"step": "prepare-pan", "add": {"item": "white peaches", "note": "amount not given"}},
+            {"step": "prepare-pan", "replace": ["a 9-inch square cake pan", "an 8-inch springform pan"]},
+            {"step": "prepare-pan", "replace": ["cover it evenly with the blueberries", "cover it with a layer of peaches, then evenly with the blueberries"]},
+            {"step": "whisk-eggs", "item": "orange zest", "set": {"item": "Meyer lemon zest", "note": "finely grated, amount not given"}},
+            {"step": "whisk-eggs", "item": "orange juice", "set": {"qty": null, "note": "amount not given"}},
+            {"step": "whisk-eggs", "add": {"item": "lemon juice", "note": "amount not given"}},
+            {"step": "whisk-eggs", "add": {"qty": "1/4 teaspoon", "item": "fiori di Sicilia"}},
+            {"step": "whisk-eggs", "replace": ["sugar and orange zest", "sugar and lemon zest"]},
+            {"step": "whisk-eggs", "replace": ["Add the orange juice and the olive or sunflower oil,", "Add the orange and lemon juice, the fiori di Sicilia and the olive or sunflower oil,"]}
+          ]
+        },
+        {
+          "says": "One reader added three apricots they needed to use up, along with frozen blueberries, and thought it a good recipe.",
+          "tried": [6],
+          "change": [
+            {"step": "prepare-pan", "add": {"qty": "3", "item": "apricots"}},
+            {"step": "prepare-pan", "item": "blueberries", "set": {"item": "frozen blueberries"}},
+            {"step": "prepare-pan", "replace": ["evenly with the blueberries", "evenly with the blueberries and apricots"]}
+          ]
+        },
+        {
+          "says": "One reader mixed 1/4 teaspoon of five-spice powder into the sugar under the fruit, and found it a nice warm spice. They had used sugar plums instead of blueberries.",
+          "tried": [12],
+          "change": [
+            {"step": "prepare-pan", "add": {"qty": "1/4 teaspoon", "item": "five-spice powder"}},
+            {"step": "prepare-pan", "replace": ["Sprinkle the sugar over", "Mix the sugar with the five-spice powder and sprinkle it over"]}
+          ]
+        },
+        {
+          "says": "The same reader’s sugar plums were way too ripe and juicy. If the fruit is too juicy next time, they will add a bit of tapioca or cornstarch to the sugar.",
+          "said": [12]
+        },
+        {
+          "says": "One reader plans to try pineapple, cherries, plums, apples or rhubarb. For rhubarb, another washes it, cuts it into chunks, freezes it raw and then uses it like fresh.",
+          "said": [26, 13]
+        },
+        {
+          "says": "One reader did not have a juicer, so they used the orange pulp.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader had asked what could replace the orange juice. Another plans to use buttermilk, because their favorite upside-down cake recipes always seem to call for it.",
+          "said": [10],
+          "change": [
+            {"step": "whisk-eggs", "item": "orange juice", "set": {"item": "buttermilk", "qty": null, "note": "amount not given"}},
+            {"step": "whisk-eggs", "replace": ["Add the orange juice and", "Add the buttermilk and"]}
+          ]
+        },
+        {
+          "says": "Readers disagree about extra-virgin olive oil. One used it, and the cake came out just fine, with a very nice flavor. Others, who do not say they tried it here, think it would be too strong or fruity for a cake, or a waste of money. One of them says not to use it on its own, a mistake they made when they were new to baking, but to mix it with a neutral oil to dilute the flavor.",
+          "tried": [1],
+          "said": [14, 18, 23, 24, 25, 27, 28]
+        },
+        {"says": "One reader has made it with several kinds of oil, and does not think it matters much.", "tried": [22]},
+        {"says": "Other oils readers used and liked the cake with were sunflower, a “light” olive oil, and a blend of coconut and canola.", "tried": [6, 30, 33]},
+        {
+          "says": "One reader, who used sunflower oil, thinks they will use melted butter in place of the oil next time.",
+          "said": [6],
+          "change": [
+            {"step": "whisk-eggs", "item": "olive oil", "remove": true},
+            {"step": "whisk-eggs", "add": {"item": "unsalted butter", "note": "melted, amount not given"}},
+            {"step": "whisk-eggs", "replace": ["the olive or sunflower oil", "the melted butter"]}
+          ]
+        },
+        {
+          "says": "Two readers answer comments that the cake is too sweet. One disagrees, and calls it not very sweet at all, and perfect for breakfast or tea. Another’s guests did not find it too sweet, though the reader ate the leftovers with plain Greek yogurt to cut the sweetness.",
+          "tried": [22, 33]
+        },
+        {
+          "says": "One reader left out the sugar at the base of the pan, and used only half of the orange zest. Their friends raved about the cake.",
+          "tried": [30],
+          "change": [
+            {"step": "prepare-pan", "item": "sugar", "remove": true},
+            {"step": "prepare-pan", "replace": ["Sprinkle the sugar over the base of the pan and cover it evenly with the blueberries.", "Cover the base of the pan evenly with the blueberries."]},
+            {"step": "whisk-eggs", "item": "orange zest", "set": {"note": "finely grated, half of it"}}
+          ]
+        },
+        {
+          "says": "For one reader the cake needed a solid 30 minutes more than the recipe says. It was perfectly delicious. Another baked theirs in a cast-iron skillet for 50 minutes, and it came out perfect.",
+          "tried": [4, 33]
+        },
+        {
+          "says": "Two readers baked the cake in a cast-iron skillet. One used no parchment, and it came out perfect. The other used a large one, which let the blueberries spread out very evenly, and says it presents well. That cake was a gluten-free, vegan version.",
+          "tried": [33, 31],
+          "change": [
+            {"step": "prepare-pan", "replace": ["Grease a 9-inch square cake pan, line the base and sides with parchment paper, and grease the parchment.", "Grease a cast-iron skillet."]},
+            {"step": "prepare-pan", "item": "vegetable oil", "set": {"note": "for greasing the skillet"}},
+            {"step": "turn-out-cake", "replace": ["Carefully invert it onto a serving plate, and slowly peel off the parchment paper.", "Carefully invert it onto a serving plate."]}
+          ]
+        },
+        {
+          "says": "One reader could not find their 9-inch pan. They used an 8-inch square one, 2 inches deep, and it was perfect.",
+          "tried": [30],
+          "change": [{"step": "prepare-pan", "replace": ["a 9-inch square cake pan", "an 8-inch square cake pan, 2 inches deep"]}]
+        },
+        {
+          "says": "One reader made a gluten-free, vegan version with Cup4Cup gluten-free flour, and extra oil in place of the eggs, though they think the extra oil may not be necessary. It turned out perfectly.",
+          "tried": [31]
+        },
+        {
+          "says": "One reader ran out of flour and used almond flour. The cake took about 10 minutes longer to bake. It was slightly grainy, and surprisingly like a blueberry tres leches cake. The top was ugly, so they covered it with lemon whipped cream, and the guests were happy.",
+          "tried": [2],
+          "change": [
+            {"step": "mix-batter", "item": "all-purpose flour", "set": {"item": "almond flour", "qty": null, "note": "amount not given"}},
+            {"step": "mix-batter", "replace": ["polenta, flour, baking powder", "polenta, almond flour, baking powder"]},
+            {"step": "bake-cake", "replace": ["about 45 to 55 minutes", "about 55 to 65 minutes"]},
+            {"step": "bake-cake", "minutes": {"wait": 55}}
+          ]
+        },
+        {
+          "says": "One reader calls this a perfect quick recipe for an impromptu dessert. They used applesauce instead of oil, brown sugar Truvia, and added minced ginger. They also write that they “substituted all-purpose flour for chickpea flour”, which we read as using chickpea flour.",
+          "tried": [29]
+        },
+        {
+          "says": "This is a forgiving recipe, by several readers’ accounts. One used whole wheat and corn flour, butter with grapeseed oil, and frozen blueberries, halved everything, baked it in a small cast-iron pan and forgot the paper, and it still turned out very well. Another used 1/3 cup too much oil and 1 cup less of blueberries, and could not remember how much sugar went in, and it was outstanding.",
+          "tried": [19, 7]
+        },
+        {"says": "The cake is best the next day, one reader says.", "tried": [22]}
+      ]
+    }
+  ],
+  "readersSkipped": [5, 9, 11, 15, 17, 20]
+}
