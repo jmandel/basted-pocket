@@ -1,20 +1,13 @@
 {
   "id": "93646ef9fc6ea1e3",
   "sourceHash": "388217b4b61e",
-  "misfits": [
-    {
-      "source": "1 tablespoon lemon zest (from 1 large or 2 small lemons)",
-      "problem": "\"buy\" does not take \"also\", so the same amount in another size has no field.",
-      "did": "Put \"or {2} small\" in the note."
-    }
-  ],
   "recipes": [
     {
       "name": "Chickpeas al Limone With Burrata",
       "yield": "Serves 4",
       "totalMinutes": 25,
       "equipment": [{"item": "deep, medium skillet", "qty": "1", "grows": true, "note": "or a pot"}],
-      "buy": [{"qty": "1 large", "item": "lemon", "note": "or {2} small, zested and juiced", "gives": ["lemon zest", "lemon juice"]}],
+      "buy": [{"qty": "1 large", "also": "2 small", "item": "lemon", "note": "zested and juiced", "gives": ["lemon zest", "lemon juice"]}],
       "steps": [
         {
           "id": "reduce-chickpeas",
@@ -93,12 +86,12 @@
       ],
       "readers": [
         {
-          "says": "One reader mashed some of the chickpeas, for a creamy, dreamy texture.",
+          "says": "One reader mashed some of the chickpeas, for a creamy, dreamy texture. They do not say when.",
           "tried": [1],
           "change": [{"step": "add-zest", "replace": ["When the brine has thickened, reduce the heat to low.", "When the brine has thickened, reduce the heat to low. Mash some of the chickpeas."]}]
         },
         {
-          "says": "One reader mashed half of the chickpeas, because they like the mix of textures.",
+          "says": "One reader mashed half of the chickpeas, because they like the mix of textures. They do not say when.",
           "tried": [6],
           "change": [{"step": "add-zest", "replace": ["When the brine has thickened, reduce the heat to low.", "When the brine has thickened, reduce the heat to low. Mash half of the chickpeas."]}]
         },

@@ -1,0 +1,254 @@
+{
+  "id": "3856781f9fd0b8b1",
+  "sourceHash": "c4f7ea52c121",
+  "recipes": [
+    {
+      "name": "One-Pot Miso-Turmeric Salmon and Coconut Rice",
+      "yield": "Serves 4",
+      "totalMinutes": 40,
+      "equipment": [{"item": "large Dutch oven or other large heavy pot with a tight-fitting lid", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "start-rice",
+          "title": "Bring the coconut rice to a boil",
+          "instruction": "In a large Dutch oven or other large heavy pot with a tight-fitting lid, combine the rice, coconut milk, water and salt. Cover and bring to a boil over high heat.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"qty": "2 cups", "item": "jasmine rice", "note": "white"},
+            {"qty": "1 (15-ounce) can", "item": "coconut milk", "note": "full-fat"},
+            {"qty": "2 cups", "item": "water"},
+            {"qty": "1 teaspoon", "item": "salt"}
+          ],
+          "makes": "boiling coconut rice",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "coat-salmon",
+          "during": "start-rice",
+          "title": "Coat the salmon in the miso paste",
+          "instruction": "In a medium bowl, combine everything except the salmon to form a chunky paste. Add the salmon and toss to coat.",
+          "ingredients": [
+            {"qty": "4", "item": "scallions", "note": "light white and green parts, thinly sliced"},
+            {"qty": "2 tablespoons", "item": "white miso"},
+            {"qty": "2 tablespoons", "item": "soy sauce"},
+            {"qty": "1 tablespoon", "item": "olive oil"},
+            {"qty": "1 teaspoon", "item": "ground turmeric"},
+            {"item": "black pepper", "note": "a few grinds"},
+            {"qty": "1 1/2 pounds", "item": "salmon fillets", "note": "skinless, cut into 2- to 3-inch pieces"}
+          ],
+          "makes": "coated salmon",
+          "source": ["2.1", "2.2", "intro.2"]
+        },
+        {
+          "id": "cook-salmon",
+          "title": "Layer the spinach and salmon on the rice and cook",
+          "instruction": "When the rice starts to boil, reduce the heat to medium-low, adjusting it as needed to keep a simmer. Stir to make sure nothing is sticking on the bottom. Layer the spinach on top of the rice, and squeeze {2} of the lime quarters over it. Nestle the salmon pieces on top in an even layer, scraping in any scallions left in the bowl. The spinach acts as a steamer basket, so that the fish cooks gently. Cover and cook until the salmon is just cooked through, 12 to 16 minutes. Break apart the thickest piece to check.",
+          "minutes": {"wait": 12},
+          "ingredients": [
+            {"from": "boiling coconut rice"},
+            {"qty": "5 cups", "also": "5 ounces", "item": "baby spinach", "note": "packed"},
+            {"qty": "1/2", "item": "lime", "note": "cut into quarters"},
+            {"from": "coated salmon"}
+          ],
+          "makes": "cooked salmon and rice",
+          "source": ["3.1", "3.2", "4.1", "4.2", "4.3", "4.4", "intro.1"]
+        },
+        {
+          "id": "serve",
+          "title": "Finish with lime and serve",
+          "instruction": "Squeeze the remaining lime quarters over the salmon. Top with cilantro, if you are using it. Scoop into bowls or onto plates to serve.",
+          "ingredients": [
+            {"from": "cooked salmon and rice"},
+            {"qty": "1/2", "item": "lime", "note": "cut into quarters"},
+            {"item": "cilantro", "note": "leaves, for garnish", "optional": true}
+          ],
+          "source": ["5.1", "5.2", "5.3", "intro.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Ways to change it",
+          "text": "This is a recipe to play with, depending on whim and what you have on hand. Swap the spinach for chopped chard or kale. Stir in preserved lemon for brightness, or sliced ginger for a warming kick. Or serve it with fresh avocado or radish slices.",
+          "source": ["intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Readers do not agree about whether the rice needs a head start. One says the recipe should make it clear that the spinach and salmon go in as soon as the rice has come to a boil and been stirred, and thinks the recipe is fantastic. Another points out that the rice has already been cooking while it comes to a boil, for about 5 minutes longer than the fish in all, and worries more that the fish will overcook. Others doubt it: one says 16 minutes is not enough to cook rice. Another finds that rice needs at least 20 to 25 minutes, then 5 to 10 minutes off the heat, so would add the salmon after about 10 to 15 minutes.",
+          "tried": [23],
+          "said": [17, 18, 25]
+        },
+        {
+          "says": "One reader cooked the rice for 10 minutes before adding the spinach and salmon, then cooked everything for another 12 to 15 minutes. They do not like overdone salmon, and this worked well, though the spinach turned kind of brown and lifeless.",
+          "tried": [27],
+          "change": [
+            {"step": "cook-salmon", "replace": ["nothing is sticking on the bottom.", "nothing is sticking on the bottom. Cook the rice for 10 minutes."]},
+            {"step": "cook-salmon", "replace": ["just cooked through, 12 to 16 minutes.", "just cooked through, another 12 to 15 minutes."]},
+            {"step": "cook-salmon", "minutes": {"wait": 22}}
+          ]
+        },
+        {
+          "says": "What worked best for one reader was to simmer the rice for 10 minutes, add the salmon and cook it for 8 minutes, then add the spinach and cook until it wilts, about 5 minutes, before checking the salmon.",
+          "tried": [7],
+          "change": [
+            {"step": "cook-salmon", "replace": ["Layer the spinach and salmon on the rice and cook", "Cook the salmon on the rice, then add the spinach"]},
+            {
+              "step": "cook-salmon",
+              "replace": [
+                "Layer the spinach on top of the rice, and squeeze {2} of the lime quarters over it. Nestle the salmon pieces on top in an even layer, scraping in any scallions left in the bowl. The spinach acts as a steamer basket, so that the fish cooks gently. Cover and cook until the salmon is just cooked through, 12 to 16 minutes. Break apart the thickest piece to check.",
+                "Let the rice simmer for 10 minutes. Nestle the salmon pieces on top in an even layer, scraping in any scallions left in the bowl. Cover and cook for 8 minutes. Add the spinach and squeeze {2} of the lime quarters over it. Cover and cook until the spinach is wilted, about 5 minutes. Break apart the thickest piece of salmon to check that it is just cooked through."
+              ]
+            },
+            {"step": "cook-salmon", "minutes": {"wait": 23}}
+          ]
+        },
+        {
+          "says": "The spinach was overcooked for two readers. One of them had cooked it for about 15 minutes, and next time will add it only at the very end, so that it stays nice and green and slightly wilted.",
+          "tried": [27, 28],
+          "change": [
+            {"step": "cook-salmon", "replace": ["Layer the spinach and salmon on the rice and cook", "Cook the salmon on the rice, then add the spinach"]},
+            {
+              "step": "cook-salmon",
+              "replace": [
+                "Layer the spinach on top of the rice, and squeeze {2} of the lime quarters over it. Nestle the salmon pieces on top in an even layer",
+                "Nestle the salmon pieces on top of the rice in an even layer"
+              ]
+            },
+            {"step": "cook-salmon", "replace": [" The spinach acts as a steamer basket, so that the fish cooks gently.", ""]},
+            {
+              "step": "cook-salmon",
+              "replace": [
+                "Break apart the thickest piece to check.",
+                "Break apart the thickest piece to check. Add the spinach at the very end, squeeze {2} of the lime quarters over it, and let it wilt slightly."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "The salmon was not cooked all the way through for one reader, who used a Le Creuset Dutch oven. Another says it takes longer than the recipe says, unless you like salmon medium rare. For a third, it did cook through in 16 minutes.",
+          "tried": [1, 14, 16]
+        },
+        {
+          "says": "The rice stuck to the bottom of the pot for two readers. One of them might stir it early on next time.",
+          "tried": [1, 14]
+        },
+        {"says": "Two readers loved the crispy rice at the bottom.", "tried": [15, 16]},
+        {
+          "says": "In a good nonstick pan, one reader says, do not stir the rice, and you will get some good crispy rice near the bottom.",
+          "tried": [7],
+          "change": [
+            {"step": "start-rice", "replace": ["In a large Dutch oven or other large heavy pot with a tight-fitting lid", "In a large, good nonstick pan with a tight-fitting lid"]},
+            {"step": "cook-salmon", "replace": ["Stir to make sure nothing is sticking on the bottom.", "Do not stir the rice, so that some of it turns crispy near the bottom."]}
+          ]
+        },
+        {
+          "says": "The dish did not turn out well for one reader, who thinks that bringing the rice to an actual boil was what went wrong. They recommend bringing it almost to a boil, then turning the heat way down.",
+          "tried": [28],
+          "change": [
+            {"step": "start-rice", "replace": ["Cover and bring to a boil over high heat.", "Cover and bring almost to a boil over high heat."]},
+            {"step": "start-rice", "replace": ["Bring the coconut rice to a boil", "Bring the coconut rice almost to a boil"]},
+            {"step": "start-rice", "makes": "hot coconut rice"},
+            {"step": "cook-salmon", "item": "boiling coconut rice", "remove": true},
+            {"step": "cook-salmon", "add": {"from": "hot coconut rice"}},
+            {"step": "cook-salmon", "replace": ["When the rice starts to boil, reduce the heat to medium-low, adjusting", "When the rice is almost boiling, turn the heat way down, adjusting"]}
+          ]
+        },
+        {
+          "says": "The rice was mushy for one reader, who will use only 1 cup of water next time because the spinach releases quite a bit of liquid. It was a little mushy for another. But a third started with 1 cup of water, and the rice was getting too clumpy, so they added the second cup.",
+          "tried": [5, 14, 24]
+        },
+        {
+          "says": "After the rice stuck and the salmon did not cook through, one reader made the rice on the stove with just the spinach, and grilled the salmon in its miso glaze. It came out great, and they have made the dish three times.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader made it all at once in a rice cooker, and found it delicious. They rinsed 2 rice-cooker cups of rice, filled to the cooker’s water line with half coconut milk and half water, and added salt. They mixed that, layered the spinach on top, then the coated salmon, dotted some tiny bits of the paste around, and pressed start on the white rice setting. The regular setting works too, they say. The same reader suggested another way: put some of the marinade in the rice water, and add the salmon and greens after the first 10 minutes.",
+          "tried": [10, 12, 30]
+        },
+        {
+          "says": "One reader cooked only the rice in a rice cooker. When it had about 10 minutes to go, they cooked the freshly washed spinach and the salmon in a covered pan over medium heat, stirring occasionally, for about 10 minutes. The pan needed no oil, because the spinach and marinated salmon release liquid.",
+          "tried": [20]
+        },
+        {"says": "One reader started with leftover rice. They reheated it in the oven with coconut milk, and cooked the salmon and spinach in a pan on the stove.", "tried": [2]},
+        {
+          "says": "Several readers wanted more flavor. They called the dish a tad bland, or said that it did not have a ton of flavor or could use more of something. For one, the salmon was very good, but the rice and spinach were bland.",
+          "tried": [8, 11, 14, 24]
+        },
+        {
+          "says": "Many readers add ginger, or would. Three who tried it liked the dish, and one of those calls ginger and garlic key. Garlic is the other thing readers add or suggest most.",
+          "tried": [2, 5, 20],
+          "said": [8, 13, 14, 16, 24]
+        },
+        {
+          "says": "One reader added ginger to the marinade, and it turned out well. Another would add grated fresh ginger to it.",
+          "tried": [20],
+          "said": [13],
+          "change": [{"step": "coat-salmon", "add": {"item": "fresh ginger", "note": "grated; amount not given"}}]
+        },
+        {"says": "One reader who has made this twice recommends grating “a tablespoon of ginger and garlic” into the rice.", "said": [16]},
+        {
+          "says": "For a punchier dish, one reader says to double the scallions and add some ginger or lemongrass.",
+          "said": [8],
+          "change": [
+            {"step": "coat-salmon", "item": "scallions", "set": {"qty": "8"}},
+            {"step": "coat-salmon", "add": {"or": [{"item": "fresh ginger", "note": "amount not given"}, {"item": "lemongrass", "note": "amount not given"}]}}
+          ]
+        },
+        {
+          "says": "Several readers used sesame oil in place of the olive oil, one of them toasted sesame oil. Three found the dish delicious or said it turned out well, and one found it “meh”.",
+          "tried": [5, 19, 20, 24],
+          "change": [{"step": "coat-salmon", "item": "olive oil", "set": {"item": "sesame oil"}}]
+        },
+        {
+          "says": "One reader found 1 teaspoon of turmeric way too much for their palate, and will use 1/4 teaspoon next time. Another thought the dish could use more turmeric, or some ginger slivers.",
+          "tried": [4, 14],
+          "change": [{"step": "coat-salmon", "item": "ground turmeric", "set": {"qty": "1/4 teaspoon"}}]
+        },
+        {
+          "says": "One reader used 1 tablespoon less soy sauce, and it turned out well.",
+          "tried": [20],
+          "change": [{"step": "coat-salmon", "item": "soy sauce", "set": {"qty": "1 tablespoon"}}]
+        },
+        {"says": "One reader added a touch too much salt to the marinade, forgetting that the miso and the tamari are already salty. They had used tamari in place of the soy sauce.", "tried": [2]},
+        {"says": "One reader used shallot in place of the scallions, and also added ginger, garlic and green chiles. They thought it was fantastic.", "tried": [2]},
+        {
+          "says": "One reader tossed in a handful of unsweetened coconut and a splash of lime juice, and found it so good. Another plans to add a handful of unsweetened coconut flakes to kick up the coconut flavor.",
+          "tried": [5],
+          "said": [24],
+          "change": [
+            {"step": "serve", "add": {"qty": "1 handful", "item": "coconut flakes", "note": "unsweetened"}},
+            {"step": "serve", "replace": ["Top with cilantro, if you are using it.", "Top with the coconut, and with cilantro, if you are using it."]}
+          ]
+        },
+        {
+          "says": "One reader tops it with peanuts alongside the cilantro.",
+          "tried": [7],
+          "change": [
+            {"step": "serve", "add": {"item": "peanuts", "note": "for topping"}},
+            {"step": "serve", "replace": ["Top with cilantro, if you are using it.", "Top with the peanuts, and with cilantro, if you are using it."]}
+          ]
+        },
+        {
+          "says": "Full-fat coconut milk was a little too decadent for one reader, who might use a lighter one next time.",
+          "said": [14],
+          "change": [{"step": "start-rice", "item": "coconut milk", "set": {"item": "light coconut milk", "note": null}}]
+        },
+        {
+          "says": "One reader used a full 10 ounces of spinach, and it was perfect for 4 adults. Another says you can add more than the recipe calls for, because spinach really cooks down. A third, who had not made it yet, thinks 5 ounces for 4 people is measly.",
+          "tried": [7, 11],
+          "said": [22],
+          "change": [{"step": "cook-salmon", "item": "baby spinach", "set": {"qty": "10 ounces", "also": null, "note": null}}]
+        },
+        {
+          "says": "One reader would use 1 1/2 cups of rice. Another, who had not made it yet, plans on a lot less than 2 cups, which they say makes 6 to 8 servings.",
+          "said": [13, 22],
+          "change": [{"step": "start-rice", "item": "jasmine rice", "set": {"qty": "1 1/2 cups"}}]
+        },
+        {"says": "One reader used other firm greens, perhaps mustard, in place of the spinach, along with toasted sesame oil, and thought it was delicious. Another cooked a mix of spinach and kale separately.", "tried": [5, 19]},
+        {"says": "One reader could not cut the skin off the salmon, for want of a really sharp knife. Once the fish was cooked, the skin came right off.", "tried": [5]},
+        {"says": "The salmon comes to 6 ounces each for 4 people. That worked out well for one reader, since one person at their table always eats double.", "tried": [31]}
+      ]
+    }
+  ],
+  "readersSkipped": [3, 6, 9, 21, 26, 29]
+}

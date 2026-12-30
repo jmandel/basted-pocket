@@ -28,8 +28,10 @@ export const tidy = (s: string) => scaleAmount(s, 1);
 
 const join = (parts: Array<string | false | undefined>) => parts.filter(Boolean).join(', ') || undefined;
 const same = (b: Bought) => JSON.stringify([b.qty, b.also, b.fixed]);
-export const others = (also?: string | string[], fixed?: boolean): Quantity | undefined => {
-  const text = [also ?? []].flat().map(tidy).join(', ');
+/** "2 small" beside "1 large" is another choice, not the same amount in other units. */
+const isCount = (s?: string) => !!s && !!readAmount(s)?.parts.every(p => !p.unit);
+export const others = (also?: string | string[], fixed?: boolean, qty?: string): Quantity | undefined => {
+  const text = [also ?? []].flat().map(a => (isCount(qty) && isCount(a) ? 'or ' : '') + tidy(a)).join(', ');
   return text ? { text, fixed } : undefined;
 };
 function quantity(options: Bought[]): Quantity | undefined {
@@ -51,7 +53,7 @@ function counted(b: Bought): View['names'] {
 }
 
 export function view(i: Bought | Choice): View {
-  if (!isChoice(i)) return { food: i.item, names: counted(i), amount: quantity([i]), also: others(i.also, i.fixed), note: join([i.note, i.optional && 'optional', i.unclear && unclear(i)]), recipe: i.recipe };
+  if (!isChoice(i)) return { food: i.item, names: counted(i), amount: quantity([i]), also: others(i.also, i.fixed, i.qty), note: join([i.note, i.optional && 'optional', i.unclear && unclear(i)]), recipe: i.recipe };
   const options = i.or.map(o => [o].flat());
   const [first] = eachBought(i);
   const note = join([i.note, i.optional && 'optional']);

@@ -1,0 +1,227 @@
+{
+  "id": "7db37f7ecbfcaac9",
+  "sourceHash": "ee588e22d1e2",
+  "corrections": [
+    "The recipe points to a tip about using the leftover chicken fat. The tip was not saved; the original page has it."
+  ],
+  "recipes": [
+    {
+      "name": "Crispy Chicken With Lime Butter",
+      "yield": "Serves 4",
+      "totalMinutes": 40,
+      "equipment": [{"item": "large skillet", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "season-chicken",
+          "title": "Season the chicken",
+          "instruction": "Pat the chicken dry and season it with salt and pepper. If you have time, set it aside at room temperature for at least 10 minutes and up to 30 minutes.",
+          "ingredients": [
+            {"qty": "4 large", "also": "about 2 pounds", "item": "chicken thighs", "note": "bone-in, skin-on"},
+            {"item": "salt"},
+            {"item": "black pepper"}
+          ],
+          "makes": "seasoned chicken",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "crisp-skin",
+          "title": "Crisp the chicken skin",
+          "instruction": "Heat a large skillet over medium heat. Add the oil and swirl the pan to coat it. Place the chicken in the pan skin side down and cook, without moving it, until the skin is crispy and golden brown, 20 to 25 minutes. Reduce the heat if the chicken splatters too much or browns too quickly.",
+          "minutes": {"active": 20},
+          "ingredients": [
+            {"or": [{"qty": "1 tablespoon", "item": "peanut oil"}, {"qty": "1 tablespoon", "item": "canola oil"}]},
+            {"from": "seasoned chicken"}
+          ],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "You don’t need a thermometer to know when the chicken is done, just your ears. The gentle sputtering is the sound of moisture from the chicken hitting the hot fat. It stops when the meat is fully cooked and the skin is crisp and evenly browned."
+            }
+          ],
+          "makes": "crisp-skinned chicken",
+          "source": ["2.1", "2.2", "2.3", "2.4", "intro.1", "intro.2", "intro.4"]
+        },
+        {
+          "id": "finish-chicken",
+          "title": "Flip the chicken and cook it through",
+          "instruction": "Add the garlic to the pan. Flip the chicken and cook until the bottom is lightly browned and the meat is cooked through, about 5 minutes. Transfer the chicken to a plate, skin side up. Remove all but {3 tablespoons} of the fat from the pan, and save what you remove for another use.",
+          "minutes": {"active": 5},
+          "ingredients": [{"from": "crisp-skinned chicken"}, {"qty": "2 cloves", "item": "garlic", "note": "crushed"}],
+          "makes": ["cooked chicken", "garlic and chicken fat in the pan"],
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "make-sauce",
+          "title": "Make the lime butter sauce",
+          "instruction": "Add the chicken stock or water, lime juice and maple syrup to the skillet. Season with salt and pepper. Bring to a simmer over high heat, then reduce the heat to medium and cook, stirring occasionally, until reduced by half, about 3 minutes. Add the butter and keep simmering, now stirring constantly, until it is incorporated. The sauce will thicken and become shiny as the butter melts. Taste, and add more salt and pepper if you like.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "garlic and chicken fat in the pan"},
+            {"or": [{"qty": "1/2 cup", "item": "chicken stock"}, {"qty": "1/4 cup", "item": "water"}]},
+            {"qty": "2 tablespoons", "item": "lime juice", "note": "fresh"},
+            {"qty": "2 teaspoons", "item": "maple syrup"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"},
+            {"qty": "3 tablespoons", "item": "unsalted butter", "note": "cold, cut into pats"}
+          ],
+          "makes": "lime butter sauce",
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5"]
+        },
+        {
+          "id": "serve",
+          "title": "Dress the herbs and serve",
+          "instruction": "If you are using the herbs, spritz them with a little lime juice and season them lightly with salt and pepper. Serve the chicken with the pan sauce, lime wedges and herbs.",
+          "ingredients": [
+            {"from": "cooked chicken"},
+            {"from": "lime butter sauce"},
+            {"item": "lime", "note": "cut into wedges, for serving"},
+            {
+              "or": [
+                {"item": "fresh parsley", "note": "leaves, for serving"},
+                {"item": "cilantro", "note": "leaves, for serving"},
+                {"item": "basil", "note": "leaves, for serving"},
+                {"item": "fresh mint", "note": "leaves, for serving"}
+              ],
+              "optional": true
+            },
+            {"item": "lime juice", "note": "a little, for the herbs", "optional": true},
+            {"item": "salt", "note": "for the herbs", "optional": true},
+            {"item": "black pepper", "note": "for the herbs", "optional": true}
+          ],
+          "source": ["5.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Bottom-up cooking",
+          "text": "The chicken is seared slowly, using a technique the chef Paul Bertolli called “bottom-up cooking.” It cooks almost entirely on the skin side over moderate heat, which makes the skin shatteringly crisp.",
+          "source": ["intro.3"]
+        },
+        {
+          "title": "The sauce",
+          "text": "The dish is finished with a quick pan sauce of chicken stock, lime juice and maple syrup, made glossy with a few pats of butter.",
+          "source": ["intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "This recipe splatters a lot, several readers found. One loved the chicken but did not think it was worth the oil on the stovetop, countertops and floor. Another found the cleanup an ordeal, and calls the dish a one-off because of the smoke, the mess and the fat, though the crust was much better than they have had from the oven. A third found it more work and mess than Eric Kim’s chicken thighs with fish sauce butter, and will stick with that recipe.",
+          "tried": [2, 3, 12]
+        },
+        {
+          "says": "One reader used a splatter guard, and it helped. Another suggests a spatter cover.",
+          "tried": [1],
+          "said": [23],
+          "change": [{"step": "crisp-skin", "replace": ["Place the chicken in the pan skin side down and cook,", "Place the chicken in the pan skin side down, put a splatter guard over the pan and cook,"]}]
+        },
+        {"says": "One reader highly recommends a Frywall, a collar that fits around the skillet and catches the splatter. It goes in the dishwasher.", "said": [6]},
+        {
+          "says": "One reader has never found splattering to be a problem with this method in a Dutch oven, because of its high walls.",
+          "tried": [20],
+          "change": [
+            {"step": "crisp-skin", "replace": ["Heat a large skillet", "Heat a Dutch oven"]},
+            {"step": "make-sauce", "replace": ["to the skillet", "to the Dutch oven"]}
+          ]
+        },
+        {
+          "says": "Eric Kim, who wrote the recipe, finds that a lower heat and less oil at the start help. It just takes a little longer. What matters, he says, is to listen for the gentle sputtering to stop. A reader in Mexico City used a lower heat too. It took a lot of time, and tasted amazing.",
+          "tried": [16, 10]
+        },
+        {
+          "says": "“Medium” is subjective, one reader points out, and they put the comments about cooking time and sticking down to that. They say you have to know your stove, your pan and your ingredients.",
+          "said": [25]
+        },
+        {
+          "says": "The recipe took some readers longer. For one it was about 65 minutes in all, and in a cast-iron skillet the thighs were still popping and spitting after almost 30 minutes. Another had to cook the chicken for about 20 minutes longer, 10 of them in a hot oven, to cook the inside.",
+          "tried": [3, 22]
+        },
+        {
+          "says": "Several readers’ chicken came out with crisp or crunchy skin. For one other the skin did not get crisp enough, even with longer cooking and the chicken at 180, and the sputtering never stopped. They were new to their gas stove, and wonder if the heat should have been higher.",
+          "tried": [2, 9, 11, 15],
+          "against": [7]
+        },
+        {
+          "says": "One reader cooks the thighs with no oil at all, which avoids the splatter. They go skin side down into a hot nonstick skillet, on high for 3 to 5 minutes, then covered on medium-low heat for about 20 minutes. The reader learned this from Jacques Pépin, and says the skin always comes out gorgeous and crispy. Another says never to put a nonstick pan on high heat, or to use no fat in it.",
+          "tried": [17],
+          "said": [28],
+          "change": [
+            {"step": "crisp-skin", "item": "peanut oil", "remove": true},
+            {
+              "step": "crisp-skin",
+              "replace": [
+                "Heat a large skillet over medium heat. Add the oil and swirl the pan to coat it. Place the chicken in the pan skin side down and cook, without moving it, until the skin is crispy and golden brown, 20 to 25 minutes.",
+                "Heat a large nonstick skillet over high heat until hot. Place the chicken in the dry pan skin side down and leave the heat on high for 3 to 5 minutes. Turn the heat down to medium-low, cover the pan and cook until the skin is crispy and golden brown, about 20 minutes."
+              ]
+            },
+            {"step": "crisp-skin", "minutes": {"active": 3, "wait": 20}}
+          ]
+        },
+        {
+          "says": "One reader describes another method of Jacques Pépin’s. Slash the thighs on both sides of the bone so that they cook faster, and put them skin side down in a cold nonstick skillet. Start on high heat, then lower the heat, cover the pan and cook for 20 to 25 minutes, and check that they are done.",
+          "said": [27]
+        },
+        {
+          "says": "The skin will release cleanly once it browns, one reader says. If it is sticking, let it go longer.",
+          "said": [24]
+        },
+        {
+          "says": "One reader says to shake the skillet after the first minute, to release the skin from the pan.",
+          "said": [29],
+          "change": [{"step": "crisp-skin", "replace": ["and cook, without moving it, until", "and cook for 1 minute, then shake the skillet to release the skin from the pan. Cook, without moving the chicken again, until"]}]
+        },
+        {
+          "says": "One reader’s thighs did not lie flat in the pan, so they put them under the broiler, which worked well for the curved edges.",
+          "tried": [13],
+          "change": [{"step": "finish-chicken", "replace": ["Transfer the chicken to a plate, skin side up.", "If the thighs did not lie flat in the pan, put them under the broiler to crisp the curved edges. Transfer the chicken to a plate, skin side up."]}]
+        },
+        {
+          "says": "One reader took the bones out before cooking. That shortens the cooking time, they say, and makes the chicken easier to eat.",
+          "tried": [14],
+          "change": [{"step": "season-chicken", "item": "chicken thighs", "set": {"note": "skin-on, bone removed"}}]
+        },
+        {
+          "says": "For crispy chicken, one reader suggests salting the thighs lightly and coating them with cornstarch, Korean style, before frying them skin side down.",
+          "said": [5],
+          "change": [
+            {"step": "season-chicken", "add": {"item": "cornstarch", "note": "for coating, amount not given"}},
+            {"step": "season-chicken", "item": "salt", "set": {"note": "a bit"}},
+            {"step": "season-chicken", "item": "black pepper", "remove": true},
+            {"step": "season-chicken", "replace": ["season it with salt and pepper.", "season it lightly with salt."]},
+            {"step": "season-chicken", "replace": ["up to 30 minutes.", "up to 30 minutes. Coat the chicken with cornstarch."]}
+          ]
+        },
+        {
+          "says": "Skip the stovetop splatter and do all of this in a very hot oven, one reader says. Another often bakes bone-in, skin-on thighs at 400 to 425°F for about 40 minutes or longer, and finds that it cooks them through and guarantees crispy skin.",
+          "said": [19, 18]
+        },
+        {
+          "says": "One reader does not think you need so much butter, and suggests maybe just 1 tablespoon, because the chicken comes out quite rich.",
+          "said": [11],
+          "change": [{"step": "make-sauce", "item": "unsalted butter", "set": {"qty": "1 tablespoon"}}]
+        },
+        {
+          "says": "One reader added the butter to the sauce first instead of last, and too much maple syrup. They fixed it with lemon juice, having used all their limes, and more butter at the end. The sauce was tangy and velvety.",
+          "tried": [13]
+        },
+        {
+          "says": "One reader doubled the garlic, and the chicken was fantastic.",
+          "tried": [1],
+          "change": [{"step": "finish-chicken", "item": "garlic", "set": {"qty": "4 cloves"}}]
+        },
+        {"says": "For such a small amount of stock, one reader always mixes Better Than Bouillon with water, and it came out excellent.", "tried": [3]},
+        {
+          "says": "When you serve it, one reader says, put the sauce alongside or underneath the chicken, so that it does not ruin the crisp skin.",
+          "said": [22],
+          "change": [{"step": "serve", "replace": ["Serve the chicken with the pan sauce, lime wedges and herbs.", "Serve the chicken with the lime wedges and herbs, and put the pan sauce alongside or underneath, so that it does not ruin the crisp skin."]}]
+        },
+        {"says": "Don’t skip the fresh herbs at the end, one reader says.", "tried": [13]},
+        {"says": "One reader can see adapting the sauce for boneless, skinless chicken breasts, which would cook much quicker, or for grilled meats.", "said": [2]},
+        {
+          "says": "One reader served it at a dinner party with spicy roast vegetables, scalloped potatoes and crisp garlic toast. The heat of the Thai red chiles in the vegetables went well with the sweet sauce. Another spooned some of the sauce over asparagus.",
+          "tried": [22, 7]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [4, 8, 21, 26, 30]
+}

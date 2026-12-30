@@ -108,13 +108,13 @@
         },
         {
           "title": "What to expect",
-          "text": "The cake is moist and fragrant, and just sweet enough for breakfast, brunch or a mid-afternoon treat. The tea pairs surprisingly well with the cardamom, as each brings out the other’s citrusy brightness and delicate floral notes. Cardamom’s sweet, peppery flavor adds extra warmth to every bite.",
+          "text": "The cake is moist and fragrant, crowned with clusters of cardamom-spiced brown sugar streusel, and just sweet enough for breakfast, brunch or a mid-afternoon treat. The tea pairs surprisingly well with the cardamom, as each brings out the other’s citrusy brightness and delicate floral notes. Cardamom’s sweet, peppery flavor adds extra warmth to every bite.",
           "source": ["intro.1", "intro.2", "intro.3"]
         }
       ],
       "readers": [
         {
-          "says": "Readers do not agree on how well the Earl Grey holds up. It held its own for one, was lovely for another who used ordinary jarred cardamom, and came through for a third who found the cake bland. One who made the cake without the streusel called it strong. But one feels the cardamom overshadows it, and another says the two seem to battle it out, though the cake is delicious.",
+          "says": "Readers do not agree on how well the Earl Grey holds up. It held its own for one, was lovely for another who used ordinary jarred cardamom, and came through for a third who found the cake bland. One who made the cake without the streusel, and so without cardamom, called it strong. But one feels the cardamom overshadows it, and another, who had used less of both, says the two seem to battle it out, though the cake is delicious.",
           "tried": [10, 11, 8, 12, 20, 7]
         },
         {
@@ -152,13 +152,17 @@
           "change": [{"step": "mix-wet", "item": "Earl Grey tea", "set": {"qty": null, "note": "loose, from {5} tea bags"}}]
         },
         {
-          "says": "One reader used only 1/2 teaspoon of cardamom in the streusel, and the cake came out wonderful.",
+          "says": "One reader, who changed several things, used only 1/2 teaspoon of cardamom in the streusel, and the cake came out wonderful.",
           "tried": [7],
           "change": [{"step": "make-streusel", "item": "ground cardamom", "set": {"qty": "1/2 teaspoon"}}]
         },
         {
           "says": "One reader ground the seeds from about 5 green cardamom pods with a mortar and pestle, for half the recipe. That was a bit less cardamom than it calls for, and they still feel it overshadows the tea.",
           "tried": [20]
+        },
+        {
+          "says": "One reader, who finds green cardamom potent, asks about white cardamom seeds. They understand that white is milder, and preferred in Scandinavian baking.",
+          "said": [22]
         },
         {
           "says": "One reader found the cake kind of bland, though its texture was great. They had used vegetable oil for half of the olive oil, and some whole wheat flour. They recommend slightly more tea, more cardamom, with some in the cake itself, and walnuts in the streusel. Freshly ground cardamom may not need increasing.",
@@ -173,7 +177,7 @@
           ]
         },
         {
-          "says": "One reader used half avocado oil and half coconut oil in place of the olive oil, and the cake was delicious and fluffy.",
+          "says": "One reader, who changed several things, used half avocado oil and half coconut oil in place of the olive oil, and the cake was delicious and fluffy.",
           "tried": [7],
           "change": [
             {"step": "mix-wet", "item": "extra-virgin olive oil", "remove": true},
@@ -184,7 +188,7 @@
         },
         {"says": "One reader used less salt in the batter, going by how salty the streusel was.", "tried": [7]},
         {
-          "says": "One reader made it without the streusel, and with honey yogurt because they had no plain. It was very fluffy and light, and barely sweet, in a lovely way. They do not think it needs anything else.",
+          "says": "One reader made it without the streusel, and with honey yogurt because they had no plain. It was very fluffy and light, and barely sweet, in a lovely way. It needed something like an extra 30 to 40 minutes in the oven. They do not think the cake needs anything else.",
           "tried": [12],
           "change": [
             {"step": "make-streusel", "removeStep": true},
@@ -194,11 +198,13 @@
             {"step": "fill-pan", "item": "chilled streusel", "remove": true},
             {"step": "fill-pan", "replace": ["Fill the pan and add the streusel", "Fill the pan"]},
             {"step": "fill-pan", "replace": [" Crumble the streusel evenly over the top.", ""]},
-            {"step": "bake-cake", "replace": ["until the streusel is browned and a toothpick", "until a toothpick"]}
+            {"step": "bake-cake", "replace": ["until the streusel is browned and a toothpick", "until a toothpick"]},
+            {"step": "bake-cake", "replace": ["40 to 50 minutes", "40 to 50 minutes plus something like an extra 30 to 40 minutes"]},
+            {"step": "bake-cake", "minutes": {"wait": 70}}
           ]
         },
         {
-          "says": "The cake may need longer than 40 minutes. It took one reader about 50 minutes in a glass pan. Another, who left off the streusel and used honey yogurt, says it needed something like an extra 30 to 40 minutes.",
+          "says": "Baking times differed. It took one reader about 50 minutes in a glass pan. Another, who left off the streusel and used honey yogurt, says that this is a big cake, and it needed something like an extra 30 to 40 minutes.",
           "tried": [11, 12]
         },
         {
@@ -218,7 +224,7 @@
           ]
         },
         {
-          "says": "One reader added some frozen blueberries.",
+          "says": "One reader added some frozen blueberries. They do not say when.",
           "tried": [7],
           "change": [
             {"step": "add-flour", "add": {"item": "frozen blueberries", "note": "amount not given"}},

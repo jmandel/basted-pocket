@@ -23,8 +23,10 @@ export function unclearForms(b: Bought): string[] {
   // A weight in the recipe itself settles it.
   if (grams(b)?.from === 'recipe') return [];
   const forms = Object.keys(density);
-  return forms.length > 1 && !forms.some(f => named(f, b)) ? forms : [];
+  return forms.length > 1 && !forms.some(f => named(f, b)) && !OTHER.test(b.note ?? '') ? forms : [];
 }
+/** Ways to cut a food that it may have no weight for. Then it gets none, rather than the weight of another way. */
+const OTHER = /\b(?:grated|puréed|crushed|sprigs|shaved|riced)\b/i;
 const ALSO: Record<string, string> = { chopped: 'chopped|minced|diced', leaves: 'leaves|torn', shredded: 'shredded|grated' };
 /** Looks at the amount too, for "1 packed cup". */
 const named = (form: string, b: Bought) => new RegExp(`\\b(?:${ALSO[form] ?? form})\\b`, 'i').test(`${b.qty ?? ''} ${b.note ?? ''} ${b.item}`);
@@ -42,6 +44,7 @@ export function grams(b: Bought): Grams | undefined {
   const { density, weights } = FOODS[key]!;
   const forms = typeof density === 'object' ? density : undefined;
   const form = forms && (Object.keys(forms).find(f => new RegExp(`\\b${f}\\b`, 'i').test(b.note ?? '')) ?? Object.keys(forms).find(f => named(f, b)));
+  if (forms && !form && OTHER.test(b.note ?? '')) return undefined;
   const perMl = forms ? forms[form ?? Object.keys(forms)[0]!] : (density as number | undefined);
 
   const weigh = (p: Part) => {

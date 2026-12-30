@@ -130,13 +130,25 @@
             {"step": "cook-couscous", "item": "pearl couscous", "set": {"item": "orzo"}},
             {"step": "cook-couscous", "replace": ["Cook the pearl couscous", "Cook the orzo"]},
             {"step": "cook-couscous", "replace": ["Add the pearl couscous and cook according to the package instructions until tender, about 8 minutes.", "Add the orzo and cook according to the package instructions until tender."]},
-            {"step": "cook-couscous", "minutes": {"wait": "until ready"}},
+            {"step": "cook-couscous", "minutes": null},
             {"step": "cook-couscous", "makes": "cooked orzo"},
             {"step": "toss-salad", "item": "cooked couscous", "remove": true},
             {"step": "toss-salad", "add": {"from": "cooked orzo"}}
           ]
         },
-        {"says": "One reader used quinoa instead of the couscous.", "tried": [14]},
+        {
+          "says": "One reader used quinoa instead of the couscous.",
+          "tried": [14],
+          "change": [
+            {"step": "cook-couscous", "item": "pearl couscous", "set": {"item": "quinoa"}},
+            {"step": "cook-couscous", "replace": ["Cook the pearl couscous", "Cook the quinoa"]},
+            {"step": "cook-couscous", "replace": ["Add the pearl couscous and cook according to the package instructions until tender, about 8 minutes.", "Add the quinoa and cook according to the package instructions until tender."]},
+            {"step": "cook-couscous", "minutes": null},
+            {"step": "cook-couscous", "makes": "cooked quinoa"},
+            {"step": "toss-salad", "item": "cooked couscous", "remove": true},
+            {"step": "toss-salad", "add": {"from": "cooked quinoa"}}
+          ]
+        },
         {"says": "One reader used turmeric pearl couscous, and the yellow and green colors were bright and attractive. They also doubled the recipe, and their guests loved it.", "tried": [4]},
         {"says": "Pearl couscous is actually toasted pasta, one reader says.", "said": [4]},
         {

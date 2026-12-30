@@ -1,0 +1,274 @@
+{
+  "id": "478fa33efb46e02f",
+  "sourceHash": "3fcf36a87dc8",
+  "recipes": [
+    {
+      "name": "Vegan Potato Salad With Tahini",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 105,
+      "equipment": [{"item": "large pot"}, {"item": "sheet pan", "qty": "1", "grows": true}],
+      "before": [
+        {
+          "title": "Make ahead",
+          "text": "This is a good one to make a day before you want to serve it, because the flavors get better as they sit. Just be sure to let it come to room temperature, so that everything is at its brightest and most supple.",
+          "source": ["intro.2", "intro.3"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "boil-potatoes",
+          "title": "Boil the potatoes",
+          "instruction": "Place the potatoes in a large pot with enough salted water to cover them by 1 inch. Bring to a boil over high heat and cook until the potatoes are just tender, 10 to 15 minutes, depending on the kind of potato. Drain very well.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "1 3/4 pounds", "item": "yellow potatoes", "note": "such as Yukon Gold, cut into 1-inch chunks"},
+            {"item": "water", "note": "enough to cover the potatoes by 1 inch"},
+            {"item": "salt", "note": "for the water"}
+          ],
+          "makes": "hot potatoes",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "char-scallions",
+          "during": "boil-potatoes",
+          "title": "Char one bunch of scallions and slice the other",
+          "instruction": "Heat the broiler. Arrange 1 bunch of the scallions, left whole, on a sheet pan. Thinly slice the other bunch and set the slices aside for serving. Season the whole scallions with salt and pepper, and drizzle them very lightly with olive oil. Broil until charred, 3 to 7 minutes, tossing occasionally. Transfer to a cutting board to cool, then chop coarsely and set aside.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "1 bunch", "item": "scallions", "note": "trimmed, left whole"},
+            {"qty": "1 bunch", "item": "scallions", "note": "trimmed, thinly sliced"},
+            {"item": "salt"},
+            {"item": "black pepper", "note": "freshly ground"},
+            {"item": "extra-virgin olive oil", "note": "more, for drizzling"}
+          ],
+          "makes": ["charred scallions", "raw scallion slices"],
+          "source": ["2.1", "2.2", "2.3", "3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "make-dressing",
+          "during": "boil-potatoes",
+          "title": "Make the tahini dressing",
+          "instruction": "In a large bowl, whisk together the lemon juice, garlic, cumin and a large pinch of salt. Let it sit for 1 minute, to mellow the garlic and dissolve the salt. Whisk in the tahini, then gradually add the ice water, {=1 tablespoon} at a time, until the dressing thickens and is smooth enough to drizzle. It can take 30 seconds to 1 minute to thicken, so keep whisking. If it gets too thick, thin it down with a little more water. Taste, and add more lemon juice and salt if needed.",
+          "minutes": {"active": 1, "wait": 1},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "lemon juice", "note": "freshly squeezed"},
+            {"qty": "1 to 2 cloves", "item": "garlic", "note": "finely grated"},
+            {"qty": "1 teaspoon", "item": "ground cumin"},
+            {"qty": "1 large pinch", "item": "salt"},
+            {"qty": "1/4 cup", "item": "tahini"},
+            {"qty": "3 to 6 tablespoons", "item": "ice water", "note": "as needed"},
+            {"item": "lemon juice", "note": "more, as needed"},
+            {"item": "salt", "note": "more, as needed"}
+          ],
+          "makes": "tahini dressing",
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5"]
+        },
+        {
+          "id": "dress-potatoes",
+          "title": "Dress the hot potatoes",
+          "instruction": "Add the hot potatoes and charred scallions to the bowl of dressing. Drizzle in the olive oil and toss until the potatoes are well coated. Taste, and add more salt and lemon juice if needed.",
+          "ingredients": [
+            {"from": "tahini dressing"},
+            {"from": "hot potatoes"},
+            {"from": "charred scallions"},
+            {"qty": "1/3 cup", "item": "extra-virgin olive oil"},
+            {"item": "salt", "note": "as needed"},
+            {"item": "lemon juice", "note": "as needed"}
+          ],
+          "makes": "dressed potatoes",
+          "source": ["5.1", "5.2", "5.3"]
+        },
+        {
+          "id": "cool-salad",
+          "title": "Cool for at least 1 hour",
+          "instruction": "Let the salad cool to room temperature for at least 1 hour before serving, or refrigerate it for up to 24 hours. The potatoes will absorb the dressing as they sit.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [{"from": "dressed potatoes"}],
+          "makes": "cooled potato salad",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "finish-salad",
+          "title": "Add the herbs and serve",
+          "instruction": "Just before serving, taste, and add more salt or lemon juice if needed. Toss with the raw scallion slices and herbs.",
+          "ingredients": [
+            {"from": "cooled potato salad"},
+            {"item": "salt", "note": "as needed"},
+            {"item": "lemon juice", "note": "as needed"},
+            {"from": "raw scallion slices"},
+            {"qty": "1/2 cup", "item": "soft herbs", "note": "such as cilantro, parsley, mint, dill or a combination"}
+          ],
+          "source": ["6.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This robustly seasoned salad is lively and earthy from the cumin and charred scallion. Loads of tahini give it a rich and creamy texture.",
+          "source": ["intro.1"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers did not need all of the olive oil that goes in with the potatoes. One scaled it back because it seemed like a lot, one used less, and one says they definitely did not need all of it.",
+          "tried": [6, 11, 12]
+        },
+        {
+          "says": "One reader left out the extra olive oil at the end, and otherwise pretty much followed the recipe. They think it might be a summer staple this year.",
+          "tried": [28],
+          "change": [
+            {"step": "dress-potatoes", "item": "extra-virgin olive oil", "remove": true},
+            {"step": "dress-potatoes", "replace": ["Drizzle in the olive oil and toss", "Toss"]}
+          ]
+        },
+        {
+          "says": "One reader whisked the olive oil into the dressing, so that they did not keep jostling the delicate potatoes. Another wonders whether coating the potatoes with oil would keep them from absorbing all of the dressing.",
+          "tried": [8],
+          "said": [7],
+          "change": [
+            {"step": "dress-potatoes", "item": "extra-virgin olive oil", "remove": true},
+            {"step": "dress-potatoes", "replace": ["Drizzle in the olive oil and toss", "Toss"]},
+            {"step": "make-dressing", "add": {"qty": "1/3 cup", "item": "extra-virgin olive oil"}},
+            {"step": "make-dressing", "replace": ["thin it down with a little more water.", "thin it down with a little more water. Whisk in the olive oil."]}
+          ]
+        },
+        {
+          "says": "One reader found the salad bland, and dry after a few hours. Others say to season it. One found it very flavorful, and says that if you taste the dressing as you add the lemon, salt and pepper, it will be seasoned to your own taste. Another needed a bit more water to liven it, and says that a bland one may need more lemon, salt and pepper.",
+          "tried": [14, 6, 13]
+        },
+        {"says": "It needs a lot of lemon, says one reader who thought the salad very nice.", "tried": [22]},
+        {
+          "says": "One reader needed to add black pepper at the end, for balance.",
+          "tried": [8],
+          "change": [
+            {"step": "finish-salad", "add": {"item": "black pepper", "note": "to taste"}},
+            {"step": "finish-salad", "replace": ["add more salt or lemon juice if needed.", "add black pepper, and more salt or lemon juice if needed."]}
+          ]
+        },
+        {
+          "says": "One reader thinks the cumin can be skipped, much as they love it, because tahini, lemon and garlic are a gorgeous trio on their own.",
+          "said": [2],
+          "change": [
+            {"step": "make-dressing", "item": "ground cumin", "remove": true},
+            {"step": "make-dressing", "replace": ["the lemon juice, garlic, cumin and a large pinch", "the lemon juice, garlic and a large pinch"]}
+          ]
+        },
+        {
+          "says": "The only thing one reader would add is heat. They plan to use some jalapeños next time.",
+          "said": [4],
+          "change": [
+            {"step": "finish-salad", "add": {"item": "jalapeños", "note": "amount not given"}},
+            {"step": "finish-salad", "replace": ["raw scallion slices and herbs", "raw scallion slices, jalapeños and herbs"]}
+          ]
+        },
+        {
+          "says": "For subtle heat, one reader suggests a bit of ancho chili powder in the dressing.",
+          "said": [29],
+          "change": [
+            {"step": "make-dressing", "add": {"item": "ancho chile powder", "note": "a bit"}},
+            {"step": "make-dressing", "replace": ["garlic, cumin and a large pinch", "garlic, cumin, ancho chile powder and a large pinch"]}
+          ]
+        },
+        {
+          "says": "One reader doubled the scallions, because they think the charred flavor is what elevates this salad.",
+          "tried": [16],
+          "change": [
+            {"step": "char-scallions", "item": "scallions", "remove": true},
+            {"step": "char-scallions", "item": "scallions", "remove": true},
+            {"step": "char-scallions", "add": {"qty": "2 bunches", "item": "scallions", "note": "trimmed, left whole"}},
+            {"step": "char-scallions", "add": {"qty": "2 bunches", "item": "scallions", "note": "trimmed, thinly sliced"}},
+            {"step": "char-scallions", "replace": ["Char one bunch of scallions and slice the other", "Char half of the scallions and slice the rest"]},
+            {"step": "char-scallions", "replace": ["Arrange 1 bunch of the scallions, left whole,", "Arrange half of the scallions, left whole,"]},
+            {"step": "char-scallions", "replace": ["Thinly slice the other bunch", "Thinly slice the rest"]}
+          ]
+        },
+        {
+          "says": "One reader says to double only the charred scallions, and to consider adding them right before serving, so that they do not get mushy.",
+          "said": [21],
+          "change": [
+            {"step": "char-scallions", "item": "scallions", "set": {"qty": "2 bunches"}},
+            {"step": "char-scallions", "replace": ["Char one bunch of scallions and slice the other", "Char two bunches of scallions and slice another"]},
+            {"step": "char-scallions", "replace": ["Arrange 1 bunch of the scallions, left whole,", "Arrange {2 bunches} of the scallions, left whole,"]},
+            {"step": "dress-potatoes", "item": "charred scallions", "remove": true},
+            {"step": "dress-potatoes", "replace": ["Add the hot potatoes and charred scallions", "Add the hot potatoes"]},
+            {"step": "finish-salad", "add": {"from": "charred scallions"}},
+            {"step": "finish-salad", "replace": ["Toss with the raw scallion slices and herbs.", "Toss with the charred scallions, raw scallion slices and herbs."]}
+          ]
+        },
+        {
+          "says": "One reader chopped the charred scallions into 1-inch pieces before adding them to the potatoes.",
+          "tried": [8],
+          "change": [{"step": "char-scallions", "replace": ["then chop coarsely and set aside", "then chop into 1-inch pieces and set aside"]}]
+        },
+        {
+          "says": "One reader soaked the second bunch of scallions in ice water before adding them, to crisp them up and add crunch.",
+          "tried": [6],
+          "change": [
+            {"step": "finish-salad", "add": {"item": "ice water", "note": "for soaking the raw scallions"}},
+            {"step": "finish-salad", "replace": ["Just before serving, taste,", "Soak the raw scallion slices in ice water to crisp them up, then drain them. Just before serving, taste,"]}
+          ]
+        },
+        {
+          "says": "One reader says to slice the raw scallions thinly into ice water so that they curl, and to add them with freshly chopped dill before the salad sits for 24 hours. They say a day in the refrigerator gives it a huge flavor boost.",
+          "said": [21],
+          "change": [
+            {"step": "char-scallions", "add": {"item": "ice water", "note": "for curling the scallion slices"}},
+            {"step": "char-scallions", "replace": ["Thinly slice the other bunch and set the slices aside for serving.", "Thinly slice the other bunch into ice water, so that the slices curl, and set them aside."]},
+            {"step": "dress-potatoes", "add": {"from": "raw scallion slices"}},
+            {"step": "dress-potatoes", "add": {"qty": "1/2 cup", "item": "fresh dill", "note": "chopped"}},
+            {"step": "dress-potatoes", "replace": ["add more salt and lemon juice if needed.", "add more salt and lemon juice if needed. Drain the raw scallion slices and toss them in with the dill."]},
+            {"step": "cool-salad", "replace": ["Cool for at least 1 hour", "Refrigerate for 24 hours"]},
+            {"step": "cool-salad", "replace": ["Let the salad cool to room temperature for at least 1 hour before serving, or refrigerate it for up to 24 hours.", "Refrigerate the salad for 24 hours, then let it come to room temperature."]},
+            {"step": "cool-salad", "minutes": {"wait": 1440}},
+            {"step": "finish-salad", "item": "raw scallion slices", "remove": true},
+            {"step": "finish-salad", "item": "soft herbs", "remove": true},
+            {"step": "finish-salad", "replace": ["Add the herbs and serve", "Season and serve"]},
+            {"step": "finish-salad", "replace": [" Toss with the raw scallion slices and herbs.", ""]}
+          ]
+        },
+        {
+          "says": "For crunch, one reader says celery is a nice addition. Another, who was told that some crunch would be nice, is thinking of a little celery next time.",
+          "tried": [6],
+          "said": [25],
+          "change": [
+            {"step": "finish-salad", "add": {"item": "celery", "note": "amount not given"}},
+            {"step": "finish-salad", "replace": ["raw scallion slices and herbs", "raw scallion slices, celery and herbs"]}
+          ]
+        },
+        {
+          "says": "One reader, who had seen comments about the salad being boring and needing crunch, added cucumber, radishes, red bell pepper, red kale and arugula, and onion and green bell pepper sautéed with garlic and chili powder. They doubled the dressing to go around, and got a ton of compliments.",
+          "tried": [3]
+        },
+        {
+          "says": "For a bit of extra protein, one reader added a cup or more of black-eyed peas, and found the salad very nice.",
+          "tried": [5],
+          "change": [
+            {"step": "dress-potatoes", "add": {"qty": "1 cup", "item": "black-eyed peas", "note": "or more"}},
+            {"step": "dress-potatoes", "replace": ["Add the hot potatoes and charred scallions", "Add the hot potatoes, charred scallions and black-eyed peas"]}
+          ]
+        },
+        {"says": "One reader thinks something briny, such as chopped olives or capers, could be a nice addition.", "said": [8]},
+        {
+          "says": "One reader had only mint, and it worked, but they think a mixture of herbs would be even better. Another says the salad was nice with dill, mint or cilantro.",
+          "tried": [12, 5]
+        },
+        {
+          "says": "One reader has made something similar with roasted cauliflower and roasted lemon slices, inspired by a side dish at Ox Restaurant in Portland, Oregon. They will do it with cauliflower again, because it is so good and less work for them than potatoes.",
+          "tried": [24]
+        },
+        {
+          "says": "One reader’s tiny golden potatoes only needed to be cut in half.",
+          "tried": [28],
+          "change": [{"step": "boil-potatoes", "item": "yellow potatoes", "set": {"note": "tiny golden ones, cut in half"}}]
+        },
+        {
+          "says": "One reader made triple batches for two family reunions, where it was a big hit, and found it even better after a few days. Another suggests doubling or tripling it, because it goes fast.",
+          "tried": [15],
+          "said": [11]
+        },
+        {"says": "One reader says it does not go bad when it sits outside, unlike a potato salad with mayonnaise and egg.", "said": [11]}
+      ]
+    }
+  ],
+  "readersSkipped": [1, 9, 10, 17, 18, 19, 20, 23, 26, 27]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "adfd6de863e1c886",
+  "sourceHash": "eb06ff686ed1",
+  "recipes": [
+    {
+      "name": "Baked Red Bean Nian Gao (Mochi Cake)",
+      "yield": "One 9-by-13-inch cake",
+      "totalMinutes": 90,
+      "equipment": [
+        {"item": "9-by-13-inch cake pan", "qty": "1", "grows": true},
+        {"item": "large flexible or offset spatula"},
+        {"item": "wire rack"}
+      ],
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "title": "Heat the oven and butter the pan",
+          "instruction": "Heat the oven to 350°F. Butter a 9-by-13-inch cake pan. Be generous, because the butter gives the cake a deeply golden brown crust.",
+          "ingredients": [{"item": "unsalted butter", "note": "more, for greasing the pan"}],
+          "makes": "buttered pan",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "mix-batter",
+          "title": "Mix the batter",
+          "instruction": "Whisk the mochiko, baking powder and salt in a large bowl. In a separate large bowl, whisk the eggs to break up the yolks. Add the butter, coconut milk and condensed milk to the eggs, and whisk until smooth. Pour the liquid mixture into the dry ingredients. Whisk until the batter is smooth, with no lumps or streaks of flour remaining, making sure that the whisk touches the bottom of the bowl. Pour the batter into the buttered pan.",
+          "ingredients": [
+            {"qty": "3 cups", "also": "454 g", "item": "mochiko", "note": "sweet rice flour, such as Koda Farms Blue Star brand"},
+            {"qty": "1 tablespoon", "item": "baking powder"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"},
+            {"qty": "4 large", "item": "eggs"},
+            {"qty": "1/2 cup", "also": "113 g", "item": "unsalted butter", "note": "melted and cooled"},
+            {"qty": "1 (14-ounce) can", "item": "coconut milk", "note": "unsweetened"},
+            {"qty": "1 (14-ounce) can", "item": "sweetened condensed milk"},
+            {"from": "buttered pan"}
+          ],
+          "makes": "batter in the pan",
+          "source": ["2.1", "2.2", "2.3", "3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "add-bean-paste",
+          "title": "Marble in the red bean paste",
+          "instruction": "Scatter about a third of the red bean paste evenly all over the surface of the batter, in small spoonfuls of about {=1 teaspoon}. With a large flexible or offset spatula, smooth and gently press the surface, so that the paste naturally falls deeper into the batter and marbling streaks begin to appear.",
+          "ingredients": [
+            {"from": "batter in the pan"},
+            {"qty": "2 cups", "also": "500 g", "item": "red bean paste", "note": "anko, homemade or store-bought"}
+          ],
+          "asides": [{"kind": "repeat", "text": "Dot on the red bean paste and smooth the batter twice more, with a third of the paste each time."}],
+          "makes": "marbled batter",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "add-seeds",
+          "title": "Scatter the sesame seeds on top",
+          "instruction": "Scatter the sesame seeds all over the top of the cake.",
+          "ingredients": [{"from": "marbled batter"}, {"qty": "2 tablespoons", "item": "white sesame seeds"}],
+          "asides": [{"kind": "or", "text": "For a more elaborate design, use a toothpick or the tip of a paring knife to make rustic swirls on the surface of the cake."}],
+          "makes": "unbaked cake",
+          "source": ["4.4", "4.5"]
+        },
+        {
+          "id": "bake",
+          "title": "Bake the cake",
+          "instruction": "Bake until the cake is golden brown around the edges, deeply blond across the surface and slightly puffed, 35 to 45 minutes. A cake tester, toothpick or paring knife should come out mostly clean, with perhaps a few clingy crumbs. When you touch the cake, it should have some bounce without feeling too tough.",
+          "minutes": {"wait": 35},
+          "ingredients": [{"from": "unbaked cake"}],
+          "makes": "baked cake",
+          "source": ["5.1", "5.2", "5.3"]
+        },
+        {
+          "id": "cool",
+          "title": "Cool for at least 20 minutes and serve",
+          "instruction": "Cool the cake in the pan on a wire rack for at least 20 minutes. Serve it warm or at room temperature.",
+          "minutes": {"wait": 20, "atLeast": true},
+          "ingredients": [{"from": "baked cake"}],
+          "source": ["6.1", "6.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The cake tastes decadent, but it could not be simpler to make. Mochiko gives it a paradoxical crumb that is both chewy and springy.",
+          "source": ["intro.1", "intro.2", "intro.4"]
+        },
+        {"title": "Toppings", "text": "The recipe is easy to vary. Try different nuts and seeds on top, as well as the sesame seeds or in place of them.", "source": ["intro.3"]},
+        {
+          "title": "Broil or sear it",
+          "text": "For more caramelization and even more contrast in texture, briefly broil the top, or lightly sear any leftover pieces in a cast-iron skillet.",
+          "source": ["intro.6", "intro.7"]
+        },
+        {"title": "Storing", "text": "Keep leftovers in an airtight container in the refrigerator for up to 3 days.", "source": ["6.3"]},
+        {
+          "title": "Where it comes from",
+          "text": "The recipe comes from Jessica Wang, who runs Gu Grocery, a Chinese Taiwanese online store in Los Angeles, and her mother, Peggy Wang. They teach cooking classes together, and sell lemon-honey nian gao and other versions of Peggy Wang’s baked nian gao at pop-ups.",
+          "source": ["intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "How sweet your red bean paste is will make a real difference to how sweet the cake is, one reader says. They used an all-natural Japanese one, not from a can, that was not very sweet, and it was great. Another reader, who followed the recipe, found the cake not too sweet.",
+          "tried": [5, 15]
+        },
+        {
+          "says": "The red bean paste one reader buys comes in 400 g packets, so they used just one, and thought the ratio was fine.",
+          "tried": [4],
+          "change": [{"step": "add-bean-paste", "item": "red bean paste", "set": {"qty": "400 g", "also": null}}]
+        },
+        {"says": "One reader used koshian, the smooth kind of red bean paste, and thinks tsubuan, the chunky kind, would probably be nice too.", "tried": [4]},
+        {
+          "says": "To spread the red bean paste more through the cake, one reader plans to pour in half of the batter, add the paste and swirl it, then top it with the rest of the batter.",
+          "said": [4],
+          "change": [
+            {"step": "mix-batter", "replace": ["Pour the batter into the buttered pan.", "Pour half of the batter into the buttered pan, and keep the rest."]},
+            {
+              "step": "add-bean-paste",
+              "replace": [
+                "Scatter about a third of the red bean paste evenly all over the surface of the batter, in small spoonfuls of about {=1 teaspoon}. With a large flexible or offset spatula, smooth and gently press the surface, so that the paste naturally falls deeper into the batter and marbling streaks begin to appear.",
+                "Drop all of the red bean paste onto the batter in the pan and swirl it in. Pour the rest of the batter on top."
+              ]
+            },
+            {"step": "add-bean-paste", "replace": ["Dot on the red bean paste and smooth the batter twice more, with a third of the paste each time.", ""]}
+          ]
+        },
+        {
+          "says": "One reader used lotus seed paste in place of the red bean paste, and found the cake absolutely delicious, with just the right amount of chewiness.",
+          "tried": [6],
+          "change": [
+            {"step": "add-bean-paste", "item": "red bean paste", "set": {"item": "lotus seed paste", "note": null}},
+            {"step": "add-bean-paste", "replace": ["Marble in the red bean paste", "Marble in the lotus seed paste"]},
+            {"step": "add-bean-paste", "replace": ["a third of the red bean paste", "a third of the lotus seed paste"]},
+            {"step": "add-bean-paste", "replace": ["Dot on the red bean paste", "Dot on the lotus seed paste"]}
+          ]
+        },
+        {
+          "says": "One reader does not like sesame seeds, so covered the top with confectioners’ sugar instead.",
+          "tried": [6],
+          "change": [
+            {"step": "add-seeds", "removeStep": true},
+            {"step": "bake", "item": "unbaked cake", "remove": true},
+            {"step": "bake", "add": {"from": "marbled batter"}},
+            {"step": "cool", "add": {"item": "confectioners’ sugar", "note": "for the top; amount not given"}},
+            {"step": "cool", "replace": ["Serve it warm or at room temperature.", "Cover the top with confectioners’ sugar. Serve the cake warm or at room temperature."]}
+          ]
+        },
+        {"says": "One reader had run out of sesame seeds, so left them out. They still thought it was a good mochi cake.", "tried": [4]},
+        {
+          "says": "One reader put some black sesame seeds on top as well as the white, and says it looks very pretty.",
+          "tried": [15],
+          "change": [
+            {"step": "add-seeds", "add": {"item": "black sesame seeds", "note": "some; amount not given"}},
+            {"step": "add-seeds", "replace": ["Scatter the sesame seeds all over", "Scatter the white and black sesame seeds all over"]}
+          ]
+        },
+        {
+          "says": "One reader thinks almond extract would improve the flavor, and will try it next time.",
+          "said": [6],
+          "change": [
+            {"step": "mix-batter", "add": {"item": "almond extract", "note": "amount not given"}},
+            {"step": "mix-batter", "replace": ["Add the butter, coconut milk and condensed milk to the eggs", "Add the butter, coconut milk, condensed milk and almond extract to the eggs"]}
+          ]
+        },
+        {
+          "says": "Asked about a substitute for coconut milk, one reader says they have used regular whole milk, but you would miss out on the coconut flavor.",
+          "tried": [8],
+          "change": [
+            {"step": "mix-batter", "item": "coconut milk", "set": {"item": "whole milk", "note": "in place of the coconut milk"}},
+            {"step": "mix-batter", "replace": ["Add the butter, coconut milk and condensed milk to the eggs", "Add the butter, whole milk and condensed milk to the eggs"]}
+          ]
+        },
+        {
+          "says": "Plain rice flour will not do, one reader told someone who asked, because the two are very different. Sweet rice flour is also known as glutinous rice flour, and any Chinese grocery store has it.",
+          "said": [10]
+        },
+        {"says": "There is very little to measure, one reader found, because the recipe uses full cans of both milks and exactly one full box of the rice flour. They thought it was super easy.", "tried": [15]},
+        {"says": "One reader says it took them much longer than a five-minute prep, but was so worth it.", "tried": [7]},
+        {"says": "It would serve about a dozen if each person eats just two pieces, one reader says, though they have never been able to stop at two.", "tried": [12]},
+        {"says": "One reader calls it a great dessert for a big dinner.", "tried": [5]},
+        {
+          "says": "One reader is going to try freezing it, after enough people online said it could be done. They say to wrap each piece individually and freeze it for no more than 3 months.",
+          "said": [7]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 2, 3, 9, 11, 13, 14]
+}

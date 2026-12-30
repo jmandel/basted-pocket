@@ -1,0 +1,225 @@
+{
+  "id": "bca1c1639b589751",
+  "sourceHash": "5a1de0f20134",
+  "corrections": [
+    "The page gives a total of 45 minutes, but the dough has to chill for at least 1 1/2 hours.",
+    "The ingredient list points to a tip about the roasted black sesame seeds that was not saved. The original page has it."
+  ],
+  "recipes": [
+    {
+      "name": "Black Sesame Shortbread",
+      "yield": "About 24 cookies",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "food processor"},
+        {"item": "baking sheet", "qty": "2", "grows": true, "note": "lined with parchment paper"},
+        {"item": "wire racks"}
+      ],
+      "before": [
+        {
+          "title": "Plan for chilling",
+          "text": "The dough has to chill for at least 1 1/2 hours before you slice and bake it. You can leave it in the refrigerator, wrapped as a log, for a few days.",
+          "source": ["2.3", "intro.3"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "grind-seeds",
+          "title": "Grind the sesame seeds",
+          "instruction": "In a food processor, process the black sesame seeds, sugar and salt until the mixture forms a mass around the blade, about 3 minutes. The seeds should release their fat, and the mixture should go from the texture of wet sand to the verge of becoming pasty.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "3/4 cup", "also": "100 g", "item": "black sesame seeds", "note": "roasted"},
+            {"qty": "1/3 cup", "also": "80 g", "item": "granulated sugar"},
+            {"or": [
+              {"qty": "3/4 teaspoon", "item": "fine sea salt"},
+              {"qty": "3/4 teaspoon", "item": "table salt"}
+            ]}
+          ],
+          "makes": "ground sesame mixture",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "mix-dough",
+          "title": "Mix the dough",
+          "instruction": "Scrape the bowl and add the flour. Pulse until the flour is evenly mixed with the seeds and the mixture is sandy. Add the butter and vanilla, and pulse until the dough forms a mass around the blade.",
+          "ingredients": [
+            {"from": "ground sesame mixture"},
+            {"qty": "1 cup", "also": "132 g", "item": "all-purpose flour"},
+            {"qty": "1/2 cup", "also": "114 g", "item": "unsalted butter", "note": "cold, cut into small cubes"},
+            {"qty": "1 teaspoon", "item": "vanilla extract", "note": "pure"}
+          ],
+          "makes": "soft dough",
+          "source": ["1.3", "1.4", "2.1"]
+        },
+        {
+          "id": "chill-dough",
+          "title": "Shape into a log and chill for 1 1/2 hours",
+          "instruction": "Transfer the dough to a sheet of plastic wrap. Squeeze it firmly and roll it into a log 2 inches in diameter. Wrap it tightly and refrigerate until firm, at least 1 1/2 hours or up to 3 days.",
+          "minutes": {"wait": 90, "atLeast": true},
+          "ingredients": [{"from": "soft dough"}],
+          "makes": "chilled log",
+          "source": ["2.2", "2.3"]
+        },
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven and line the baking sheets",
+          "instruction": "When you are ready to bake, place racks in the top and bottom thirds of the oven and heat it to 350°F. Line {2} baking sheets with parchment paper.",
+          "makes": "lined baking sheets",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "slice-cookies",
+          "title": "Slice the cookies",
+          "instruction": "Cut the chilled log into slices 1/3 inch thick and place them on the lined baking sheets, 1/2 inch apart. If any bits of dough crumble off while you are slicing, pat them back into the rounds. Sprinkle the tops with the white sesame seeds.",
+          "ingredients": [
+            {"from": "chilled log"},
+            {"from": "lined baking sheets"},
+            {"qty": "2 tablespoons", "item": "white sesame seeds", "note": "for sprinkling"}
+          ],
+          "makes": "unbaked cookies",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "bake-cookies",
+          "title": "Bake the cookies",
+          "instruction": "Bake until the edges are brown and the tops golden brown, 18 to 20 minutes, switching the positions of the baking sheets halfway through.",
+          "minutes": {"wait": 18},
+          "ingredients": [{"from": "unbaked cookies"}],
+          "makes": "baked cookies",
+          "source": ["5.1"]
+        },
+        {
+          "id": "cool-cookies",
+          "title": "Cool completely",
+          "instruction": "Set the baking sheets on wire racks and let the cookies cool completely on the sheets.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "baked cookies"}],
+          "source": ["5.2"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "The shortbread will keep in an airtight container for up to 5 days.", "source": ["5.3"]},
+        {
+          "title": "What to expect",
+          "text": "These cookies are snappy, crumbly and not too sweet, with complex nutty, toasty and savory notes from the black sesame. They are great with tea. The dough comes together entirely in a food processor, so there is only one bowl to wash.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Two readers found the cookies too salty. One wishes they had used half as much salt, and the other wishes they had listened to others and used less.",
+          "tried": [1, 12],
+          "change": [
+            {"step": "grind-seeds", "item": "fine sea salt", "remove": true},
+            {"step": "grind-seeds", "add": {"or": [
+              {"qty": "3/8 teaspoon", "item": "fine sea salt"},
+              {"qty": "3/8 teaspoon", "item": "table salt"}
+            ]}}
+          ]
+        },
+        {
+          "says": "Readers disagree about how long to bake these. One who has made them four times says it is critically important to bake them longer than a typical shortbread, for the texture and the full sesame flavor, and gives them the full 20 minutes. Another says to err on the side of underbaking. A third, who baked in Denver, found one tray overdone and slightly bitter.",
+          "tried": [2, 3, 18]
+        },
+        {
+          "says": "At high altitude, in Denver, one reader says to bake for about 17 minutes and add about 4 teaspoons of liquid, so the cookies are not too crumbly. They added an extra 1/2 teaspoon of vanilla and 1 tablespoon of water.",
+          "tried": [18],
+          "change": [
+            {"step": "mix-dough", "item": "vanilla extract", "set": {"qty": "1 1/2 teaspoons"}},
+            {"step": "mix-dough", "add": {"qty": "1 tablespoon", "item": "water"}},
+            {"step": "mix-dough", "replace": ["Add the butter and vanilla,", "Add the butter, vanilla and water,"]},
+            {"step": "bake-cookies", "replace": ["18 to 20 minutes", "about 17 minutes"]},
+            {"step": "bake-cookies", "minutes": {"wait": 17}}
+          ]
+        },
+        {"says": "It is difficult to tell when the edges and tops are brown, one reader says, because the black sesame colors the dough.", "tried": [18]},
+        {
+          "says": "If the dough falls apart, one reader says to make sure you process the seeds, sugar and salt until you get nice clumps, because the oil from the seeds binds everything together. They measured by weight, and the cookies came out exactly as in the picture. Another, who may have processed the seeds too long, had no trouble with crumbling.",
+          "tried": [17, 15]
+        },
+        {"says": "One reader’s dough came out too soft to roll into a log. They asked what went wrong, and nobody answered.", "tried": [7]},
+        {
+          "says": "One reader used 120 grams of flour, as King Arthur recommends, and the cookies were tender and delicious but quite soft and fatty. If you use King Arthur flour, they recommend keeping strictly to the recipe’s weights.",
+          "tried": [27]
+        },
+        {
+          "says": "To keep the log round, chill it in a tube, readers suggest. One puts the dough in a cylindrical container such as a Pringles tube and stands it upright for a couple of hours, then takes the dough out and lets it go on resting upright. It can be hard to get out if it stays in too long, especially if it was a tight fit. Another suggests the tube from a roll of paper towels, a third plans to use a container next time, and a fourth, who had no tube, got a log a little flat on one side.",
+          "tried": [26, 15],
+          "said": [16, 6]
+        },
+        {"says": "One reader wasn’t able to get the cookies round, but loved them anyway.", "tried": [10]},
+        {
+          "says": "One reader found it easier to press the cookies into a small dish of white sesame seeds than to sprinkle them. For the half-and-half design in the photo, they push the seeds into a straight line and line up the cookie with it.",
+          "tried": [9],
+          "change": [{"step": "slice-cookies", "replace": ["Sprinkle the tops with the white sesame seeds.", "Press the tops into a small dish of the white sesame seeds."]}]
+        },
+        {
+          "says": "One reader brushes half of each cookie lightly with egg white, then dips that half into the white sesame seeds. Pushing the seeds gently against a thin knife blade gives them a neat edge. The cookies spread a bit in the oven and blur it slightly, so the reader wonders about chilling them first.",
+          "tried": [30],
+          "change": [
+            {"step": "slice-cookies", "add": {"item": "egg white", "note": "for brushing, amount not given"}},
+            {"step": "slice-cookies", "replace": ["Sprinkle the tops with the white sesame seeds.", "Lightly brush half of the top of each cookie with egg white. Put the white sesame seeds in a small bowl and dip that half into them."]}
+          ]
+        },
+        {"says": "One reader dipped the flat side of their cookies in white sesame seeds, so that it would look like part of the design.", "tried": [15]},
+        {
+          "says": "One reader covers the whole surface of the cookies with sesame seeds, for better looks and more crunch.",
+          "tried": [2],
+          "change": [{"step": "slice-cookies", "replace": ["Sprinkle the tops with the white sesame seeds.", "Cover the whole surface of the cookies with the white sesame seeds."]}]
+        },
+        {"says": "One reader might add raw sugar to the sesame seeds on top, to balance the salt.", "said": [1]},
+        {
+          "says": "Two readers used ground black sesame seeds, one of them from a package, and the cookies came out well.",
+          "tried": [10, 23]
+        },
+        {
+          "says": "One reader used about 6 tablespoons of black sesame paste, also called black tahini, and added 3 tablespoons of flour because such a fine paste is more oily. The dough was very soft, but the cookies baked up fine and were delicious.",
+          "tried": [13],
+          "change": [
+            {"step": "grind-seeds", "item": "black sesame seeds", "remove": true},
+            {"step": "grind-seeds", "add": {"qty": "about 6 tablespoons", "item": "black sesame paste"}},
+            {"step": "grind-seeds", "replace": ["Grind the sesame seeds", "Mix the sesame paste"]},
+            {"step": "grind-seeds", "replace": ["In a food processor, process the black sesame seeds, sugar and salt until the mixture forms a mass around the blade, about 3 minutes. The seeds should release their fat, and the mixture should go from the texture of wet sand to the verge of becoming pasty.", "In a food processor, process the black sesame paste, sugar and salt."]},
+            {"step": "mix-dough", "add": {"qty": "3 tablespoons", "item": "all-purpose flour", "note": "extra, because the paste is oily"}}
+          ]
+        },
+        {
+          "says": "Asked about using black tahini, one reader expects the cookies would not be as good, because in their experience tahini lacks the nutty taste of toasted sesame seeds.",
+          "said": [22]
+        },
+        {"says": "To tell if old sesame seeds have gone rancid, one reader says to eat a few. If they taste off, or just not good, they are.", "said": [22]},
+        {
+          "says": "One reader plans to use fewer black sesame seeds next time, maybe 1/2 cup.",
+          "said": [6],
+          "change": [{"step": "grind-seeds", "item": "black sesame seeds", "set": {"qty": "1/2 cup", "also": null}}]
+        },
+        {"says": "One reader would not call this shortbread, because the black sesame overpowers the butter, though they loved it. Another found the texture more delicate than usual shortbread.", "tried": [10, 30]},
+        {"says": "One reader ran short of sesame seeds and made up the rest with poppy seeds. The cookies came out beautifully.", "tried": [8]},
+        {
+          "says": "One reader used toasted white sesame seeds, a scant 120 grams of King Arthur flour, and a teaspoon of toasted sesame oil because the dough seemed to need it. They skipped the chilling, rolled the dough into small balls, dipped them in seeds and pressed them into discs on parchment. The cookies baked for only 15 minutes, and more would have burned them. Let them set a bit before lifting, because the first one crumbled.",
+          "tried": [25]
+        },
+        {
+          "says": "A blender works in place of a food processor, one reader who used a Vitamix says. They ground the seeds in short bursts, to avoid taxing the motor, and paused to scrape down the sides. They also did the flour part in the blender, but mixed in the butter with a hand mixer, in a bowl. The cookies were beautiful and divine.",
+          "tried": [11]
+        },
+        {
+          "says": "One reader used brown rice flour, and the cookies came out great.",
+          "tried": [24],
+          "change": [{"step": "mix-dough", "item": "all-purpose flour", "set": {"item": "brown rice flour"}}]
+        },
+        {
+          "says": "One reader made these gluten-free with Bob’s 1-to-1 flour. The people at their book club, who all eat gluten, raved about them.",
+          "tried": [29],
+          "change": [{"step": "mix-dough", "item": "all-purpose flour", "set": {"item": "gluten-free flour", "note": "Bob’s 1-to-1"}}]
+        },
+        {"says": "One reader finds that the cookies definitely taste better on the second day.", "tried": [2]},
+        {"says": "One reader made sandwich cookies filled with whipped goat cheese, honey and a pinch of five-spice powder.", "tried": [28]},
+        {"says": "One reader highly recommends crumbling the cookies over good vanilla gelato, for a sophisticated cookies and cream.", "tried": [20]},
+        {"says": "There is a video of the recipe on the NYT Cooking channel on YouTube, one reader points out.", "said": [17]}
+      ]
+    }
+  ],
+  "readersSkipped": [4, 5, 14, 19, 21]
+}

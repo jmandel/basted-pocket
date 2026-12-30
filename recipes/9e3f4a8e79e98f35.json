@@ -1,0 +1,232 @@
+{
+  "id": "9e3f4a8e79e98f35",
+  "sourceHash": "66bacfbff658",
+  "misfits": [
+    {
+      "source": "Add 1 tablespoon oil to the skillet.",
+      "problem": "The oil is for one pan. The source does not say whether later batches need more, so neither scaling it nor \"fixed\" is certainly right.",
+      "did": "Marked it \"fixed\", with \"for the pan\" in the note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Perfect Buttermilk Pancakes",
+      "yield": "Serves 4",
+      "totalMinutes": 10,
+      "equipment": [
+        {"item": "large nonstick griddle or skillet", "qty": "1", "note": "preferably cast-iron"},
+        {"item": "wire rack set inside a rimmed baking sheet", "qty": "1"}
+      ],
+      "steps": [
+        {
+          "id": "mix-batter",
+          "title": "Heat the oven and mix the batter",
+          "instruction": "Heat the oven to 325°F, for keeping the finished pancakes warm. In a bowl, whisk together the flour, sugar, baking powder, baking soda and salt. Use the whisk to make a well in the center. Pour the buttermilk into the well, crack the eggs into the buttermilk, and pour in the melted butter. Starting in the center and moving toward the outside of the bowl, whisk everything together until all of the ingredients are incorporated. Do not overbeat. Lumps are fine.",
+          "ingredients": [
+            {"qty": "2 cups", "item": "all-purpose flour"},
+            {"qty": "3 tablespoons", "item": "sugar"},
+            {"qty": "1 1/2 teaspoons", "item": "baking powder"},
+            {"qty": "1 1/2 teaspoons", "item": "baking soda"},
+            {"qty": "1 1/4 teaspoons", "item": "kosher salt"},
+            {"qty": "2 1/2 cups", "item": "buttermilk"},
+            {"qty": "2 large", "item": "eggs"},
+            {"qty": "3 tablespoons", "item": "unsalted butter", "note": "melted"}
+          ],
+          "asides": [{"kind": "know", "text": "You can refrigerate the batter for up to 1 hour."}],
+          "makes": "pancake batter",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7", "1.8"]
+        },
+        {
+          "id": "heat-pan",
+          "title": "Heat the griddle or skillet",
+          "instruction": "Heat a large nonstick griddle or skillet over low heat for about 5 minutes. Add the oil, then turn the heat up to medium-low.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"or": [
+              {"qty": "1 tablespoon", "item": "vegetable oil", "fixed": true, "note": "for the pan"},
+              {"qty": "1 tablespoon", "item": "canola oil", "fixed": true, "note": "for the pan"},
+              {"qty": "1 tablespoon", "item": "coconut oil", "fixed": true, "note": "for the pan"}
+            ]}
+          ],
+          "makes": "hot oiled pan",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "cook-pancakes",
+          "title": "Cook the pancakes",
+          "instruction": "Using a measuring cup, ladle {=1/3 cup} of batter into the pan. If the skillet is large or you are using a griddle, do this once or twice more, taking care not to crowd the surface. Cook until bubbles rise to the surface and the bottoms are brown, about 2 to 4 minutes, then flip. Cook until the other sides are lightly browned. Move the pancakes to a wire rack set inside a rimmed baking sheet, and keep them in the heated oven until all the batter is cooked and you are ready to serve.",
+          "ingredients": [{"from": "pancake batter"}, {"from": "hot oiled pan"}],
+          "asides": [{"kind": "repeat", "text": "Cook the rest of the batter the same way, {=1/3 cup} for each pancake, moving each batch to the rack in the oven as it is done."}],
+          "source": ["2.3", "2.4", "3.1", "3.2", "3.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "These are fluffy pancakes with crisped edges. They taste eggy, salty and just this side of sweet. Serve them in stacks, dripping with maple syrup.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The batter was too thin or watery for several readers. One whisked in more flour after letting it sit for a little while, and it did not help much at all. Another feels fairly certain the cause is too much buttermilk: other pancake recipes they use have the same amount of flour and 1/2 cup less.",
+          "tried": [2, 7, 26]
+        },
+        {
+          "says": "Let the batter sit at room temperature for about half an hour, one reader says, so that the buttermilk thickens it and the pancakes come out super fluffy. Another agrees. Their first batch had rested for a while by accident, and the pancakes were thick and fluffy. The second time they made the recipe, it was super runny.",
+          "tried": [3],
+          "said": [17],
+          "change": [
+            {"step": "mix-batter", "replace": ["Lumps are fine.", "Lumps are fine. Let the batter sit at room temperature for about 30 minutes, to thicken."]},
+            {"step": "mix-batter", "minutes": {"wait": 30}}
+          ]
+        },
+        {
+          "says": "One reader finds that the batter is thicker after sitting for about 10 minutes. It spreads like crazy if you cook it right away.",
+          "tried": [21],
+          "change": [
+            {"step": "mix-batter", "replace": ["Lumps are fine.", "Lumps are fine. Let the batter sit for about 10 minutes, to thicken."]},
+            {"step": "mix-batter", "minutes": {"wait": 10}}
+          ]
+        },
+        {
+          "says": "One reader’s pancakes came out flat, and they do not know why. They had let the batter rest, measured correctly and used cast iron.",
+          "tried": [16]
+        },
+        {
+          "says": "Buttermilk varies a lot in thickness, says one reader who has made these several times in both the US and the UK. What they buy in the US is consistently thinner. They say to start with 1/4 to 1/2 cup less, and adjust as necessary.",
+          "tried": [25],
+          "change": [
+            {"step": "mix-batter", "item": "buttermilk", "set": {"qty": "2 to 2 1/4 cups", "note": "plus more as needed"}},
+            {"step": "mix-batter", "replace": ["Lumps are fine.", "Lumps are fine. Add more buttermilk as necessary."]}
+          ]
+        },
+        {
+          "says": "The pancakes were fluffy for other readers. One had been very skeptical, because their usual recipe has them beat the egg whites separately, and found this one much quicker. One, who added blueberries and vanilla, calls them by far the best of the many they have tried. Another says not to change anything.",
+          "tried": [27, 29, 31]
+        },
+        {
+          "says": "For fluffier pancakes, one reader separates the eggs, whips the whites and folds them into the batter.",
+          "tried": [10],
+          "change": [
+            {"step": "mix-batter", "item": "eggs", "set": {"note": "separated"}},
+            {"step": "mix-batter", "replace": ["crack the eggs into the buttermilk", "add the egg yolks to the buttermilk"]},
+            {"step": "mix-batter", "replace": ["Lumps are fine.", "Lumps are fine. Whip the egg whites and fold them into the batter."]}
+          ]
+        },
+        {
+          "says": "One reader always beats the eggs, combines them with the melted butter and buttermilk, and then adds that to the dry ingredients. They say the recipe puts the eggs straight in so that there is one less bowl to clean.",
+          "tried": [24],
+          "change": [
+            {
+              "step": "mix-batter",
+              "replace": [
+                "Pour the buttermilk into the well, crack the eggs into the buttermilk, and pour in the melted butter.",
+                "In another bowl, beat the eggs and combine them with the melted butter and buttermilk. Pour this into the well."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader put all the ingredients in a Vitamix for 30 to 60 seconds, let the batter rest at room temperature for 45 minutes, and cooked the pancakes on a barbecue griddle. They had also cut the salt to 1 teaspoon and added 1/2 teaspoon of vanilla. The pancakes were light and fluffy, and voted best ever.",
+          "tried": [11],
+          "change": [
+            {
+              "step": "mix-batter",
+              "replace": [
+                "In a bowl, whisk together the flour, sugar, baking powder, baking soda and salt. Use the whisk to make a well in the center. Pour the buttermilk into the well, crack the eggs into the buttermilk, and pour in the melted butter. Starting in the center and moving toward the outside of the bowl, whisk everything together until all of the ingredients are incorporated. Do not overbeat. Lumps are fine.",
+                "Put all of the ingredients in a Vitamix and blend for 30 to 60 seconds. Let the batter rest at room temperature for 45 minutes."
+              ]
+            },
+            {"step": "mix-batter", "minutes": {"wait": 45}},
+            {"step": "mix-batter", "item": "kosher salt", "set": {"qty": "1 teaspoon"}},
+            {"step": "mix-batter", "add": {"qty": "1/2 teaspoon", "item": "vanilla extract"}},
+            {"step": "heat-pan", "replace": ["Heat a large nonstick griddle or skillet", "Heat a barbecue griddle"]}
+          ]
+        },
+        {
+          "says": "Several readers add vanilla to the batter. Two used 1/2 teaspoon, one of them when making the recipe for 2 people. One says a generous teaspoon of extract makes a big difference, or a scraped piece of vanilla bean 1 inch or longer. Another uses 2 teaspoons, and one does not say how much.",
+          "tried": [11, 19, 22, 27, 30],
+          "change": [
+            {"step": "mix-batter", "add": {"qty": "1/2 to 2 teaspoons", "item": "vanilla extract"}},
+            {"step": "mix-batter", "replace": ["and pour in the melted butter.", "and pour in the melted butter and vanilla."]}
+          ]
+        },
+        {
+          "says": "One reader used yogurt for some of the buttermilk, and the pancakes were fantastic. They do not say how much.",
+          "tried": [30]
+        },
+        {
+          "says": "The same reader says the pancakes are great with orange zest, marmalade and vanilla in the batter.",
+          "tried": [30],
+          "change": [
+            {"step": "mix-batter", "add": {"item": "orange zest", "note": "amount not given"}},
+            {"step": "mix-batter", "add": {"item": "orange marmalade", "note": "amount not given"}},
+            {"step": "mix-batter", "add": {"item": "vanilla extract", "note": "amount not given"}},
+            {"step": "mix-batter", "replace": ["and pour in the melted butter.", "and pour in the melted butter. Add the orange zest, marmalade and vanilla."]}
+          ]
+        },
+        {
+          "says": "One reader says a bit of buckwheat flour makes these even better.",
+          "tried": [15],
+          "change": [
+            {"step": "mix-batter", "add": {"item": "buckwheat flour", "note": "a bit"}},
+            {"step": "mix-batter", "replace": ["whisk together the flour,", "whisk together the flour, buckwheat flour,"]}
+          ]
+        },
+        {
+          "says": "For lighter pancakes, use unbleached self-rising biscuit flour instead of all-purpose, says a reader who makes about 160 pancakes a week for high school boys at church. You want flour from soft wheat, not hard, and bread flour makes pancakes really bad. They were describing their own pancakes, which have 10 percent sugar and lots of butter.",
+          "said": [28]
+        },
+        {
+          "says": "One reader prefers pancakes thin, a tad crispy outside and creamy in the center. They say to use more milk, so that the batter spreads a bit more, and another tablespoon or two of sugar, to help it crisp.",
+          "said": [6]
+        },
+        {
+          "says": "One reader weighed the ingredients in the bowl: 250 g flour, 38 g sugar, 600 g buttermilk and 45 g butter, with 1 1/2 teaspoons each of baking soda, baking powder and salt.",
+          "tried": [20],
+          "change": [
+            {"step": "mix-batter", "item": "all-purpose flour", "set": {"also": "250 g"}},
+            {"step": "mix-batter", "item": "sugar", "set": {"also": "38 g"}},
+            {"step": "mix-batter", "item": "buttermilk", "set": {"also": "600 g"}},
+            {"step": "mix-batter", "item": "unsalted butter", "set": {"also": "45 g"}},
+            {"step": "mix-batter", "item": "kosher salt", "set": {"qty": "1 1/2 teaspoons"}}
+          ]
+        },
+        {
+          "says": "The same reader used about 550 g of buttermilk and 50 g of milk in place of all buttermilk, and found the pancakes delicious.",
+          "tried": [20],
+          "change": [
+            {"step": "mix-batter", "item": "buttermilk", "set": {"qty": "550 g"}},
+            {"step": "mix-batter", "add": {"qty": "50 g", "item": "milk"}},
+            {"step": "mix-batter", "replace": ["Pour the buttermilk into the well, crack the eggs into the buttermilk,", "Pour the buttermilk and milk into the well, crack the eggs into them,"]}
+          ]
+        },
+        {
+          "says": "The same reader melted the butter in the frying pan or on the griddle.",
+          "tried": [20],
+          "change": [
+            {"step": "mix-batter", "item": "unsalted butter", "set": {"note": null}},
+            {"step": "mix-batter", "replace": ["Heat the oven to 325°F, for keeping the finished pancakes warm.", "Heat the oven to 325°F, for keeping the finished pancakes warm. Melt the butter in the frying pan or on the griddle."]}
+          ]
+        },
+        {
+          "says": "One reader questions the unsalted butter, since some of the salt only makes up for it. Another says unsalted lets you control the amount of salt, because brands vary. Salted butter is probably no big deal, they add, and you lose just a small bit of control.",
+          "said": [8, 9]
+        },
+        {
+          "says": "At 325°F, some of one reader’s pancakes were more like cookies by the end. They say 200°F is plenty to keep pancakes warm.",
+          "tried": [23],
+          "change": [{"step": "mix-batter", "replace": ["Heat the oven to 325°F", "Heat the oven to 200°F"]}]
+        },
+        {"says": "One reader says to heat some plates for serving.", "said": [23]},
+        {"says": "The recipe does not serve enough people, one reader says.", "tried": [7]},
+        {
+          "says": "One reader topped the pancakes with cinnamon, peach compote, a sprinkling of granola and a dab of yogurt.",
+          "tried": [1]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [4, 5, 12, 13, 14, 18]
+}

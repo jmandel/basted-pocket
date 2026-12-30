@@ -132,7 +132,7 @@ function joinNotes(a?: string, b?: string): string | undefined {
 }
 
 function addBought(a: Bought, b: Bought): Bought {
-  if (a.qty && !b.qty) return { ...a, note: [a.note, `plus more ${(b.note ?? '').replace(/^(plus )?more\b\s*/, '')}`.trim()].filter(Boolean).join(', ') };
+  if (a.qty && !b.qty) return { ...a, note: [a.note, `plus more ${(b.note ?? '').replace(/^(plus )?more\b,?\s*/, '')}`.trim()].filter(Boolean).join(', ') };
   if (b.qty && !a.qty) return addBought(b, a);
   return {
     ...a,
@@ -185,8 +185,8 @@ export interface Finding {
 export interface Change {
   /** The step to edit. Left out when `recipe` is set. */
   step?: string;
-  /** New values for the whole recipe, when a change alters how long it takes or how much it makes. */
-  recipe?: { yield?: string; totalMinutes?: number };
+  /** New values for the whole recipe, when a change alters how long it takes, how much it makes or what it needs. */
+  recipe?: { yield?: string; totalMinutes?: number; equipment?: Tool[] };
   /** New times for the step, or null when the new way gives none. */
   minutes?: Step['minutes'] | null;
   /** A new step to put after this one. */

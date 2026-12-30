@@ -112,7 +112,7 @@
             {"qty": "2 tablespoons", "item": "tenkasu", "note": "fried batter bits"},
             {"qty": "1 tablespoon", "item": "scallions", "note": "finely chopped"},
             {"qty": "50 g", "also": "1.8 ounces", "item": "pork belly", "note": "thinly sliced"},
-            {"qty": "1 pinch", "item": "salt", "note": "for the pork"},
+            {"qty": "1 pinch", "item": "salt", "note": "for the top of the pile"},
             {"qty": "1 pinch", "item": "black pepper"}
           ],
           "asides": [
@@ -225,7 +225,14 @@
       "readers": [
         {
           "says": "One reader’s family, from Yamaguchi Prefecture, very close to Hiroshima, sometimes likes to use oysters or squid in place of the pork belly. They call this probably the most authentic Hiroshima okonomiyaki they have seen.",
-          "tried": [1]
+          "tried": [1],
+          "change": [
+            {"step": "pile-toppings", "item": "pork belly", "remove": true},
+            {"step": "pile-toppings", "add": {"or": [{"qty": "50 g", "also": "1.8 ounces", "item": "oysters"}, {"qty": "50 g", "also": "1.8 ounces", "item": "squid"}]}},
+            {"step": "pile-toppings", "replace": ["then spread the pork slices over them. Try to cover the toppings with the pork,", "then spread the oysters or squid over them. Try to cover the toppings with the oysters or squid,"]},
+            {"step": "pile-toppings", "replace": ["salt and pepper over the pork.", "salt and pepper over the oysters or squid."]},
+            {"step": "flip", "replace": ["the pork at the bottom", "the oysters or squid at the bottom"]}
+          ]
         },
         {"says": "One reader found the flipping an experience but not too bad, and the taste very much worth it. They made their own tempura bits because of what is available where they live.", "tried": [2]}
       ]

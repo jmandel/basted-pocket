@@ -92,7 +92,7 @@ function problems(id: string): string[] {
 }
 
 const AMOUNT = /\d+\s*[½¼¾⅓⅔⅛⅜⅝⅞]|[½¼¾⅓⅔⅛⅜⅝⅞]|\d+\s+\d+\/\d+|\d+\/\d+|\d*\.\d+|\d+/g;
-const UNIT = /^[\s-]*(teaspoons?|tsps?|tablespoons?|tbsps?|tbs|cupfuls?|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kg|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|["”″]|cm|mm|(?:[°º]|degrees)\s?(?:celsius|fahrenheit|[CF](?![a-z]))|[°º]|[CF]|degrees|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
+const UNIT = /^[\s-]*(teaspoons?|tsps?|tablespoons?|tbsps?|tbs|cupfuls?|cups?|fluid ounces?|fl\.? oz\.?|ounces?|oz|pounds?|lbs?|grams?|g|kg|ml|liters?|litres?|l|quarts?|pints?|inch(?:es)?|["”″]|centim(?:eter|etre)s?|cm|mm|(?:[°º]|degrees)\s?(?:celsius|fahrenheit|[CF](?![a-z]))|[°º]|[CF]|degrees|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)(?![a-z])/i;
 const NUMBER_WORDS: Record<string, number> = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, 'forty-five': 45 };
 
 /** "two and a half hours" and "an hour" as digits, so times written in words are compared too. */
@@ -101,8 +101,9 @@ const digits = (s: string) => s
   .replace(/\bthree[- ]quarters of an? /gi, '3/4 ')
   .replace(/\b(?:the|an) (?:remaining|extra|additional|other) (?=(?:teaspoon|tablespoon|cup)\b)/gi, '1 ')
   .replace(/⁄/g, '/')
+  .replace(/\b(one|two|three|four) (?=(?:[½¼¾⅓⅔⅛]|\d\/\d)-(?:ounce|pound|inch))/gi, '$1 x ')
   .replace(/(?<!half )\ban inch\b/gi, '1 inch')
-  .replace(/([\d½¼¾⅓⅔]) (?:heaping|heaped|rounded|level|scant|packed) (?=tea|table|tsp|tbsp|cup)/gi, '$1 ')
+  .replace(/([\d½¼¾⅓⅔]) (?:heaping|heaped|rounded|level|scant|loosely packed|packed|loose) (?=tea|table|tsp|tbsp|cup)/gi, '$1 ')
   .replace(/\b(\d{2,}) ?[x×] ?(?=\d+ ?cm)/gi, '$1 cm x ')
   .replace(/(\d)[oº] ?([CF])\b/g, '$1°$2')
   .replace(/\bhalf an inch\b/gi, '1/2 inch')
@@ -135,6 +136,7 @@ function unitName(text: string): string {
   if (/^(?:(?:[°º]|degrees)\s?(?:F(?:ahrenheit)?)?|F)$/i.test(text)) return '°F';
   if (/^fl/i.test(text)) return 'fluid ounce';
   if (/^cup/i.test(text)) return 'cup';
+  if (/^centi/i.test(text)) return 'cm';
   if (/^["”″]$/.test(text)) return 'inch';
   const one = text.toLowerCase().replace(/s$/, '');
   return findUnit(text)?.one ?? findUnit(one)?.one ?? TIMES[one] ?? one;
@@ -352,7 +354,7 @@ function check(overlay: Overlay, id: string): Result {
         const mentioned = numbers(JSON.stringify([whole, rows.filter(r => whole.gives.includes(r.b.item)).map(r => r.b), written.flatMap(r => r.steps).map(s => s.instruction)]));
         const lost = [...numbers(line)].filter(n => !mentioned.has(n) && !corrected.has(n));
         if (lost.length) look.push(`"${item}" has ${lost.map(Number).join(' and ')}, which neither "buy" nor the rows it gives say`);
-        if (first) boughtFrom.set(whole, [...(boughtFrom.get(whole) ?? []), item]);
+        if (first && ![...numbers(whole.qty)].every(n => numbers(line).has(n))) boughtFrom.set(whole, [...(boughtFrom.get(whole) ?? []), item]);
         continue;
       }
       // Between two forms the line could mean, the row with the line's own amount is the likelier.
@@ -466,7 +468,7 @@ function check(overlay: Overlay, id: string): Result {
     const counts = numbers(cited.join(' '));
     for (const p of sentence(words)) for (const n of p.amount ? numbers(p.amount.text) : []) if (!counts.has(n)) look.push(`${where} has {${p.amount!.text}}, a number its source sentences do not have`);
     for (const p of sentence(words)) {
-      const bare = p.text?.match(/\b(?:\d+|two|three|four|five|six|eight|ten|twelve) (?!(?:minutes?|hours?|seconds?|days?|weeks?|flour|inch|cm|mm|to|or|more|percent|months?|by|sides?|times|bowls?|and|long|inches|°F)\b)[a-z]+/i);
+      const bare = p.text?.match(/\b(?:\d+|two|three|four|five|six|eight|ten|twelve) (?!(?:minutes?|hours?|seconds?|days?|weeks?|flour|inch|centim(?:eter|etre)s?|cm|mm|to|or|more|percent|months?|by|sides?|times|bowls?|and|long|inches|°F)\b)[a-z]+/i);
       if (bare) look.push(`${where}: should "${bare[0]}" scale? If so, mark it {…}`);
     }
   }
