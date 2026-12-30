@@ -87,7 +87,7 @@
       ],
       "readers": [
         {
-          "says": "Many readers take the chicken out once it is browned, cook the onion, garlic and tomato paste without it, and put it back on top of the spaghetti before the pan goes in the oven. One says the pan is otherwise way too crowded, and added the juices from the plate too. That reader baked it for the same time, and it was delicious. One of them browned both sides first. Another who had not made it suggests the same, because the onions could be hard to stir with the chicken in the way.",
+          "says": "Many readers take the chicken out once it is browned and cook the onion, garlic and tomato paste without it. Those who say when they put it back did so once the spaghetti was in. One says the pan is otherwise way too crowded, and added the juices from the plate too. That reader baked it for the same time, and it was delicious. One browned both sides of the chicken before taking it out. Another, who does not seem to have made it, suggests doing that, because the onions could be hard to stir with the chicken in the way.",
           "tried": [5, 6, 7, 8, 10, 12, 19, 23],
           "said": [18],
           "change": [
@@ -115,12 +115,12 @@
           ]
         },
         {
-          "says": "You don’t have to debone the thighs. Several readers left the bone in and were happy with it. For one of them the chicken reached 180°F in the time the recipe gives, and was not dry.",
+          "says": "You don’t have to debone the thighs. Several readers left the bone in and were happy with it. For one of them the chicken was above the temperature it needs after the time the recipe gives, at 180°F, and was not dry.",
           "tried": [9, 11, 13, 19, 27],
           "change": [{"step": "brown-chicken", "item": "chicken thighs", "set": {"note": "bone-in and skin-on"}}]
         },
         {
-          "says": "Why buy bone-in thighs and take out the bone? Boneless thighs are usually sold without skin, two readers say, and a third found the same at their store. The skin is important for making the chicken crispy and delicious, that reader says. Two say that deboning is easy or not too hard, and one of those found a video on YouTube that shows how.",
+          "says": "Why buy bone-in thighs and take out the bone? Unless you have an accommodating butcher, boneless thighs are usually sold without skin, readers say, and one found the same at their own store. The skin is important for making the chicken crispy and delicious, that last reader says. Two say that deboning is easy or not too hard, and one of those found a video on YouTube that shows how.",
           "tried": [10, 19],
           "said": [21, 29]
         },
@@ -134,7 +134,7 @@
           ]
         },
         {
-          "says": "Did the spaghetti crisp? For one reader the top was nicely browned but the pasta below was not crispy. If that happens to you after broiling, they say, return the pan to the stove for a bit to crisp up the bottom. Another reader agrees with that.",
+          "says": "Did the spaghetti crisp? For one reader the top was nicely browned but the pasta below was not crispy, though the dish was still good. If you want it crispier after broiling, they say, return the pan to the stove for a bit to crisp up the bottom. Another reader agrees with that.",
           "tried": [24],
           "said": [10],
           "change": [{"step": "broil", "replace": ["3 to 4 minutes. Leave it", "3 to 4 minutes. If the pasta underneath isn’t crispy enough for you, return the pan to the stove for a bit to crisp up the bottom. Leave it"]}]
@@ -173,9 +173,13 @@
           ]
         },
         {
-          "says": "Several readers added heat. One puts a pinch of red pepper flakes in with the tomato paste, one added the flakes liberally, and one adds chiles while the onion and garlic brown. One sometimes adds a bit of chile, and another plans to use red pepper flakes next time.",
-          "tried": [4, 5, 6, 12, 25],
-          "said": [11],
+          "says": "Several other readers added heat. One used red pepper flakes liberally, one added some of the flakes, and one adds chiles while the onion and garlic brown. One sometimes adds a bit of chile, and another plans to use red pepper flakes next time.",
+          "tried": [4, 5, 6, 12],
+          "said": [11]
+        },
+        {
+          "says": "The reader who adds a little more water also puts a pinch of red pepper flakes in with the tomato paste, and finds the dish very tasty.",
+          "tried": [25],
           "change": [
             {"step": "cook-onion", "add": {"qty": "1 pinch", "item": "red pepper flakes"}},
             {"step": "cook-onion", "replace": ["Add the tomato paste, garlic", "Add the tomato paste, red pepper flakes, garlic"]}
@@ -190,10 +194,20 @@
           "said": [28]
         },
         {
-          "says": "Two readers use panko in place of the fresh breadcrumbs. One often has no fresh crumbs, and mixes the panko with the parsley, thyme and lemon zest, then moistens it with olive oil so there is no need to drizzle any on before broiling. The other says that it keeps on the shelf, is sold everywhere and amps up the crunch perfectly.",
+          "says": "One reader often has no fresh breadcrumbs and uses panko in their place. Another says to use panko because it keeps on the shelf, is sold everywhere and amps up the crunch perfectly.",
           "tried": [25],
           "said": [28],
           "change": [{"step": "mix-topping", "item": "fresh breadcrumbs", "set": {"item": "panko"}}, {"step": "mix-topping", "replace": ["the Parmesan, breadcrumbs,", "the Parmesan, panko,"]}]
+        },
+        {
+          "says": "The reader who often uses panko moistens the topping with some olive oil once it is mixed, so there is no need to drizzle any on before broiling.",
+          "tried": [25],
+          "change": [
+            {"step": "mix-topping", "add": {"item": "olive oil", "note": "some, to moisten; amount not given"}},
+            {"step": "mix-topping", "replace": ["and the rest of the thyme.", "and the rest of the thyme. Add some olive oil to moisten the mixture."]},
+            {"step": "broil", "item": "olive oil", "remove": true},
+            {"step": "broil", "replace": ["over the pasta and chicken and drizzle with the rest of the olive oil.", "over the pasta and chicken."]}
+          ]
         },
         {
           "says": "One reader used seasoned breadcrumbs, along with fettuccine in place of the spaghetti and thighs with the bone in, and found the dish absolutely amazing.",
@@ -214,7 +228,7 @@
           "change": [{"step": "mix-topping", "item": "fresh breadcrumbs", "set": {"qty": "2 tablespoons", "also": null}}]
         },
         {
-          "says": "Don’t leave out the lemon zest, the same reader says. It adds a wonderful zap of flavor.",
+          "says": "Don’t leave out the lemon zest, says the reader who used fewer breadcrumbs. It adds a wonderful zap of flavor.",
           "tried": [8]
         },
         {
@@ -229,15 +243,15 @@
           ]
         },
         {
-          "says": "One reader doubts that smaller or chunkier pasta would work as well as spaghetti. The ends and bends that catch the direct heat turn crunchy and chewy, and blend with the smooth al dente parts.",
+          "says": "One reader doubts that smaller or chunkier pasta would work as well as spaghetti. The ends and bends that catch the direct heat turn crunchy and chewy, and blend with the smooth al dente parts. But if spaghetti is just a bridge too far for you, they think the other shapes someone had asked about should work.",
           "said": [26]
         },
         {
-          "says": "The dish is incredibly flexible, says the reader who has made it at least ten times, and often uses whatever fresh herbs are on hand.",
+          "says": "The dish is incredibly flexible in its herbs and spices, says the reader who has made it at least ten times, and often uses whatever fresh herbs are on hand.",
           "tried": [4]
         },
         {
-          "says": "In summer, one reader simmered it on the stovetop and did not use the oven at all. The chicken was moist and flavorful.",
+          "says": "In summer, one reader simmered it on the stovetop and did not use the oven at all. They had browned the chicken on both sides and taken it out first, and used chicken broth. The dish was very good, and the chicken moist and flavorful.",
           "tried": [5]
         },
         {
@@ -249,7 +263,7 @@
           "said": [20]
         },
         {
-          "says": "Not everyone liked it. One reader followed the instructions and found it bland and lacking in brightness, and learned that they don’t like pasta cooked this way. Another calls it edible, but blah. A third found it unappealing, and would rather have a good spaghetti dish without the chicken.",
+          "says": "Not everyone liked it. One reader followed the instructions and found it disappointing, bland and lacking a bit of brightness, and realized that they don’t like to cook pasta this way. Another calls it edible, but blah. Neither will make it again. A third found it unappealing, and would rather have a good spaghetti dish without the chicken.",
           "tried": [3, 14, 30]
         },
         {

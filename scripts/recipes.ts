@@ -608,6 +608,12 @@ function check(overlay: Overlay, id: string): Result {
         for (const i of x.ingredients ?? []) if (isMade(i) && !changed.steps.slice(0, k).some(y => madeBy(y).includes(i.from))) errors.push(`${where}: after this change "${x.title}" uses "${i.from}", which no earlier step makes`);
       }
       for (const c of f.change ?? []) {
+        // What a change brings into a step has to be used in its words.
+        const step = changed.steps.find(x => x.id === c.step);
+        const brought = step && !/\beverything\b|\ball (?:of )?the\b|\bthe (?:rest|ingredients)\b/i.test(step.instruction) ? [...(c.add && !isMade(c.add) ? eachBought(c.add).map(b => b.item) : []), ...(typeof c.set?.item === 'string' ? [c.set.item] : [])] : [];
+        const words = step && [step.title, step.instruction, ...(step.asides ?? []).map(a => a.text)].join(' . ').toLowerCase();
+        const unused = brought.filter(i => step!.ingredients?.some(x => !isMade(x) && eachBought(x).some(b => b.item === i)) && ![i, ...lineage(findFood(i) ?? '').map(k => FOODS[k]!.name), ...(/fish|meat/.test(FOODS[findFood(i) ?? '']?.aisle ?? '') ? ['fish', 'meat'] : FOODS[findFood(i) ?? '']?.aisle === 'spices' ? ['spice', 'seasoning'] : [])].join(' ').toLowerCase().split(' ').some(w => w.length > 2 && words!.includes(w.replace(/(?:es|s)$/, ''))));
+        if (unused.length) look.push(`${where}: "${step!.title}" lists ${unused.join(' and ')} after the change, but its words never use ${unused.length > 1 ? 'them' : 'it'}`);
         const after = c.replace && changed.steps.find(x => x.id === c.step);
         if (after && !c.replace![1].includes(c.replace![0]) && c.replace![0].split(' ').length > 1 && [after.title, after.instruction, ...(after.asides ?? []).map(a => a.text)].some(t => t?.includes(c.replace![0]))) look.push(`${where}: "${c.replace![0]}" is still in "${after.title}" after the change`);
       }

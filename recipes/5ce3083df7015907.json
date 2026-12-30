@@ -7,7 +7,7 @@
       "yield": "Serves 4",
       "totalMinutes": 60,
       "equipment": [{"item": "small, oven-proof, high-sided sauté pan with a 6-inch (15 cm) base", "qty": "1", "grows": true, "note": "or similar"}],
-      "buy": [{"qty": "1", "item": "orange", "note": "zest finely grated, then juiced", "gives": ["orange juice", "orange zest"]}],
+      "buy": [{"qty": "2", "item": "eggs", "note": "separated", "gives": ["egg yolks", "egg whites"]}, {"qty": "1", "item": "orange", "note": "zest finely grated, then juiced", "gives": ["orange juice", "orange zest"]}],
       "before": [
         {"title": "Ripe figs", "text": "Make sure you use really ripe figs that are in season, as they make all the difference here.", "source": ["intro.2"]}
       ],
@@ -102,13 +102,13 @@
           ]
         },
         {
-          "says": "Several readers would use fewer figs. One suggests maybe 6 to 8, and found the cake otherwise good, despite the fig protests from their family. One likes the chocolate, rum and orange but not the figs, and thinks way less of them, perhaps puréed or as preserves, would be better. One other reader found the figs amazing.",
+          "says": "Several readers would use fewer figs. One suggests maybe 6 to 8, and found the cake otherwise good, despite the fig protests from their family. One, who was not enthused, likes the chocolate, rum and orange but not the figs, and thinks way less of them, perhaps puréed or as preserves, would be better. A third, who loved the orange and chocolate, just says to use fewer. One other reader found the figs amazing.",
           "tried": [9, 12, 24],
           "against": [13],
           "change": [{"step": "make-caramel", "item": "black figs", "set": {"qty": "6 to 8", "also": null}}]
         },
         {
-          "says": "Two readers had the caramel seize. One finds it annoying to make, but says it works out if you keep stirring it over low heat. The other had also added the orange juice, and reheated it gently, stirring in a little more juice until the caramel melted into the sauce and was as thick as they wanted.",
+          "says": "Two readers had the caramel seize. One finds it annoying to make, but says it works out if you keep stirring it over low heat. The other had also added the orange juice, and reheated it gently, stirring in a little more juice until the caramel melted into the sauce and was as thick as they wanted. That worked well.",
           "tried": [2, 6]
         },
         {
@@ -128,11 +128,14 @@
             {"step": "make-caramel", "replace": ["Make the caramel and add the figs", "Mix the rum and brown sugar and add the figs"]},
             {"step": "make-caramel", "replace": ["Put {1/4 cup} of the sugar in a small, oven-proof, high-sided sauté pan with a 6-inch (15 cm) base, or similar. Cook over medium-high heat, swirling the pan a few times, until the sugar has melted and turned a dark caramel color, 5 to 8 minutes. Carefully add the rum, which will spit and seize up a little, and cook for another 30 seconds, stirring until it is combined and thick.", "Cook the rum in a small, oven-proof, high-sided sauté pan with a 6-inch (15 cm) base, or similar, then mix in the brown sugar."]},
             {"step": "make-caramel", "replace": ["to the caramel. The page", "to the pan. The page"]},
-            {"step": "make-caramel", "minutes": null}
+            {"step": "make-caramel", "minutes": null},
+            {"step": "make-caramel", "makes": "figs in rum and brown sugar"},
+            {"step": "whisk-whites", "item": "figs in caramel", "remove": true},
+            {"step": "whisk-whites", "add": {"from": "figs in rum and brown sugar"}}
           ]
         },
         {
-          "says": "One reader, a seasoned baker, suggests skipping the caramel and just mixing the rum, orange juice and figs with 1/4 cup of dark brown sugar, because the caramel may get lost among the other flavors anyway. You save a little time and sanity, they say, and the flavor and texture will likely come pretty close. Another reader passes on the same advice.",
+          "says": "One reader, a seasoned baker, suggests skipping the caramel and just mixing the rum, orange juice and figs with 1/4 cup of dark brown sugar, because the caramel may get lost among the other flavors anyway. You may not get exactly the same result, they say, but you save a little time and sanity, and the flavors and textures will likely come pretty close. Another reader passes on the same advice.",
           "said": [10, 23],
           "change": [
             {"step": "make-caramel", "item": "superfine sugar", "set": {"item": "dark brown sugar", "also": null}},
@@ -157,7 +160,7 @@
               "id": "roast-figs",
               "part": "Figs",
               "title": "Roast the figs 15 minutes",
-              "instruction": "Heat the oven to 425°F. Roast the figs until they are juicy, about 15 minutes.",
+              "instruction": "Heat the oven to 425°F. Put the figs in the oven and roast them for 15 minutes, or until they are juicy.",
               "minutes": {"wait": 15},
               "ingredients": [{"qty": "12", "also": ["about 14 ounces", "400 g"], "item": "black figs", "note": "ripe, tough stems removed, halved lengthwise"}],
               "makes": "roasted figs"
@@ -165,7 +168,7 @@
           ]
         },
         {
-          "says": "Two readers pass on another way to roast the figs, which one of them links to a recipe by David Lebovitz: sliced, in one layer, at 400°F, for 15 to 30 minutes depending on how ripe they are.",
+          "says": "Two readers pass on another way to roast the figs, and one of them links to David Lebovitz’s recipe for roasted figs: sliced, in one layer, at 400°F, for 15 to 30 minutes depending on how ripe they are.",
           "said": [10, 30],
           "change": [
             {"step": "make-caramel", "item": "black figs", "remove": true},
@@ -176,7 +179,7 @@
               "id": "roast-figs",
               "part": "Figs",
               "title": "Roast the figs 15 to 30 minutes",
-              "instruction": "Heat the oven to 400°F. Roast the figs in one layer for 15 to 30 minutes, depending on how ripe they are.",
+              "instruction": "Heat the oven to 400°F. Put the figs in the oven in one layer and roast them for 15 to 30 minutes, depending on how ripe they are.",
               "minutes": {"wait": 15},
               "ingredients": [{"qty": "12", "also": ["about 14 ounces", "400 g"], "item": "black figs", "note": "ripe, tough stems removed, sliced"}],
               "makes": "roasted figs"
@@ -184,7 +187,7 @@
           ]
         },
         {
-          "says": "One reader doubled the cocoa powder by accident and added a little more cream so that the batter could still be stirred. When they made it again with the right amounts, they much preferred the first: soft and cloudlike, like a soufflé. They will do it on purpose from now on, and call the cake absolutely delicious in general.",
+          "says": "One reader doubled the cocoa powder by accident and added a little more cream so that the batter could still be stirred. When they made it again with the right amounts, they realized how much better the texture had been with more cocoa and cream: soft and cloudlike, like a soufflé. They will do it on purpose from now on, and call the cake absolutely delicious in general.",
           "tried": [4],
           "change": [
             {"step": "make-yolk-batter", "item": "cocoa powder", "set": {"qty": "4 tablespoons", "also": "30 g"}},
@@ -197,21 +200,21 @@
           "change": [{"step": "make-yolk-batter", "item": "cocoa powder", "set": {"item": "black cocoa powder"}}]
         },
         {
-          "says": "Several readers say you don’t have to whisk by hand. One did the egg whites in a jiffy in a KitchenAid, another did not beat them by hand and it worked fine, and one plans to use a little mixer for them next time.",
+          "says": "Several readers say you don’t have to whisk by hand. For the egg whites, one was done in a jiffy with a KitchenAid, another did not beat them by hand and it worked fine, and one plans to use a little mixer next time.",
           "tried": [2, 12, 13, 14],
           "said": [7],
           "change": [
-            {"step": "whisk-whites", "replace": ["using a clean whisk, whisk the egg whites by hand with", "using an electric mixer, whisk the egg whites with"]},
+            {"step": "whisk-whites", "replace": ["using a clean whisk, whisk the egg whites by hand with", "using an electric mixer with clean beaters, whisk the egg whites with"]},
             {"step": "whisk-whites", "replace": ["stiff peaks, 4 to 5 minutes.", "stiff peaks."]},
             {"step": "whisk-whites", "minutes": null}
           ]
         },
         {
-          "says": "Another reader likes whisking by hand: no beaters to wash, a good arm workout, only a few egg whites, and the satisfaction of making magic happen in one little bowl.",
+          "says": "Another reader likes whisking by hand: no beaters to wash, a good arm workout, a way to get out frustrations, only a few egg whites, and the immense satisfaction of making magic happen in one little bowl.",
           "said": [20]
         },
         {
-          "says": "Egg whites won’t get nice and fluffy if you beat them with the beaters you just used for the yolks, says one reader, who usually does the whites first. Their grandmother taught them to wash the beaters in hot water with a little vinegar first, because anything oily on them prevents the fluffiness.",
+          "says": "Why do recipes say to whisk the whites by hand? Because they won’t get nice and fluffy if you use the same beaters after the yolks, says one reader, who usually does the whites first. Their grandmother taught them to wash the beaters in hot water with a little vinegar first, because anything oily on them prevents the fluffiness.",
           "said": [26]
         },
         {
@@ -219,12 +222,17 @@
           "tried": [14]
         },
         {
-          "says": "One reader followed the recipe exactly and worried about fitting all the figs into a tiny pan. They used their smallest, which was 8 inches rather than 6, and cooked the figs down in the caramel without roasting them first. It was delightful, and they wouldn’t change a thing.",
+          "says": "One reader followed the recipe exactly and worried about fitting all the figs into a tiny pan. They used their smallest, which was 8 inches rather than 6. It was delightful, and they wouldn’t change a thing.",
           "tried": [27],
           "change": [
             {"recipe": {"equipment": [{"item": "small, oven-proof, high-sided sauté pan, 8 inches across", "qty": "1", "grows": true}]}},
             {"step": "make-caramel", "replace": ["high-sided sauté pan with a 6-inch (15 cm) base, or similar", "high-sided sauté pan, 8 inches across"]}
           ]
+        },
+        {
+          "says": "The reader with the 8-inch pan cooked the figs down in the caramel, and did not roast them first.",
+          "tried": [27],
+          "change": [{"step": "make-caramel", "replace": ["Take the pan off the heat, stir in the orange juice and figs, and set it aside to cool.", "Stir in the orange juice and figs and cook the figs down in the caramel. Take the pan off the heat and set it aside to cool."]}]
         },
         {
           "says": "What else can you bake it in? One reader says to use an iron skillet, and another’s cast-iron pan was fine except for the burned sugar. The cast-iron bottom of a Dutch oven worked great, and an oven-proof clay pot worked fine.",
@@ -245,7 +253,7 @@
           ]
         },
         {
-          "says": "The reader who followed the recipe exactly had no crème fraîche, and thought vanilla ice cream would overpower the delicate chocolate and fig flavors. They ate the cake warm, just as it was.",
+          "says": "The reader with the 8-inch pan had no crème fraîche, and thought vanilla ice cream would overpower the delicate chocolate and fig flavors. They ate the cake warm, just as it was.",
           "tried": [27],
           "change": [
             {"step": "serve", "item": "crème fraîche", "remove": true},

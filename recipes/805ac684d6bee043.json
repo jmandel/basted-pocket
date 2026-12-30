@@ -10,7 +10,7 @@
       "equipment": [{"item": "large frying pan or wok", "qty": "1"}],
       "before": [
         {"title": "Time", "text": "The page gives 5 to 10 minutes for the cooking, plus prep. Do it the way street vendors in Thailand do, with all the prep done first, so you can finish the dish in a flash.", "source": ["28.1", "4.2"]},
-        {"title": "Two portions at most", "text": "Never cook more than two portions at once, which leads to “clumps of oily, sticky noodles.” The textures and flavors of a proper pad thai come largely from a “quick footloose dance in an ultra hot wok.” You can still feed a crowd: prep as much as you need, but cook only a portion or two at a time.", "source": ["4.5", "4.6", "4.7", "4.8"]},
+        {"title": "Two portions at most", "text": "Never cook more than two portions at once, because more leads to “clumps of oily, sticky noodles.” The textures and flavors of a proper pad thai come largely from a “quick footloose dance in an ultra hot wok.” You can still feed a crowd: prep as much as you need, but cook only a portion or two at a time.", "source": ["4.5", "4.6", "4.7", "4.8"]},
         {"title": "Make the sauce ahead", "text": "Fish sauce and tamarind concentrate vary in strength between brands, so you will want to adjust the sauce before you cook, not over a screaming hot pan while your noodles get soft. Make extra, because it keeps well. If the dish needs a little more oomph, you won’t have to run back to the fridge to measure from bottles and jars.", "source": ["4.3", "4.4"]},
         {"title": "Shrimp, chicken or pork", "text": "The author always orders pad thai with tofu, but you can use another protein. For shrimp, she estimates 6 medium fresh ones per serving, peeled and deveined. For chicken or pork, she estimates 2 ounces per serving, chopped into rough chunks. The step “Cook the noodles in the sauce” says how to cook them.", "source": ["6.4", "56.3", "56.5"]}
       ],
@@ -52,7 +52,10 @@
               {"qty": "2 tablespoons", "item": "fish sauce", "note": "plus more to taste"},
               {"qty": "2 tablespoons", "item": "vegetarian fish sauce", "note": "plus more to taste"}
             ]},
-            {"qty": "2 tablespoons", "item": "tamarind concentrate", "note": "plus more to taste"},
+            {"or": [
+              {"qty": "2 tablespoons", "item": "tamarind concentrate", "note": "plus more to taste"},
+              {"item": "tamarind paste", "note": "stirred into water first; amount not given"}
+            ]},
             {"or": [
               {"qty": "2 to 4 teaspoons", "item": "dark brown sugar", "note": "plus more to taste"},
               {"item": "palm sugar", "note": "3 teaspoons for every 2 of brown sugar, then to taste"},
@@ -87,8 +90,7 @@
         {
           "id": "cook-noodles",
           "title": "Cook the noodles in the sauce",
-          "instruction": "Add another generous glug of oil to the hot pan. Once it is very hot, cook the garlic, shallot and radish for 1 minute, until they take on a little edge of color. Add the noodles and sauce and cook until the noodles absorb the sauce. Press a noodle with the edge of your spatula to get an idea of whether it is still too firm to cut. If the noodles need longer to soften, add water, {=2 tablespoons} at a time, until they are fully cooked. You can also use the spatula to break them into shorter chunks. Add half of the bean sprouts and half of the garlic chives or scallion greens, and toss to combine. Keep the rest for garnish.",
-          "minutes": {"active": 1},
+          "instruction": "Add another generous glug of oil to the hot pan. Once it is very hot, cook the garlic, shallot and radish for 1 minute, until they take on a little edge of color. Add the noodles and sauce and cook until the noodles absorb the sauce. To get an idea of whether they are still too firm, try to cut one with the edge of your spatula. If they need longer to soften, add water, {=2 tablespoons} at a time, until they are fully cooked. You can also break them into shorter chunks with the spatula, if you like. Add half of the bean sprouts and half of the garlic chives or scallion greens, and toss to combine. Keep the rest for garnish.",
           "ingredients": [
             {"item": "neutral oil", "note": "a generous glug, and more as needed"},
             {"qty": "2 cloves", "item": "garlic", "note": "chopped"},
@@ -157,12 +159,13 @@
       ],
       "readers": [
         {
-          "says": "Go easy on the tamarind. Many readers found the sauce too tart, too strong or very dark, and several of them had used Tamicon concentrate. One, who used Aunt Patty’s, had to throw the whole dish out. Another missed the note about adding water, and theirs was terrible. One thinks a third as much sauce would have been enough, and one plans to halve the tamarind and water it down. One says it is otherwise good stuff, if you dial the tamarind way down. Others were happy with the sauce. One used 2 tablespoons of Tamicon with 2 tablespoons of brown sugar and loved it. One found the sauce made with thick, nearly black concentrate very flavorful and intense, but not overwhelmingly so. For a third, the sauce was 100 percent spot on.",
-          "tried": [["186.1", "186.3"], ["190.1", "190.2", "190.3"], ["192.1", "192.2"], ["194.1", "194.2"], ["196.2", "196.4"], "198.1", ["379.2", "379.3", "379.4"], ["166.1", "166.2"]],
+          "says": "Go easy on the tamarind. Many readers found the sauce too tart, too strong or very dark, and most of them had used Tamicon concentrate. One, who used Aunt Patty’s, had to throw the whole dish out. Another missed the note about adding water, and theirs was terrible. One thinks a third as much sauce would have been enough, and one plans to halve the tamarind and water it down. One, who had changed many other things too, found the sauce way too acidic and stirred in some peanut butter. Others were happy. One loved the dish with 2 tablespoons of Tamicon and 2 tablespoons of brown sugar. One found the sauce made with thick, nearly black concentrate very flavorful and intense, but not overwhelmingly so. For a third, the sauce was spot on.",
+          "tried": [["186.1", "186.3"], ["190.1", "190.2", "190.3"], ["192.1", "192.2"], ["194.1", "194.2"], ["196.2", "196.4"], "198.1", ["379.2", "379.3"], ["166.1", "166.2"], ["406.1", "406.3"]],
           "against": [["417.1", "417.2"], "251.2", "373.5"]
         },
         {
-          "says": "One reader explains why. Bottled tamarind concentrate, which is often also labeled paste, is the strongest form, and they suggest diluting it with the same amount of water: 1 tablespoon of concentrate and 1 tablespoon of water. If you make your own from a block of pulp, as the author describes, the 2 tablespoons will probably be fine.",
+          "says": "Bottled tamarind concentrate, which is often also labeled paste, is the strongest form, one reader explains. They suggest diluting it with the same amount of water: 1 tablespoon of concentrate and 1 tablespoon of water. If you make your own from a block of pulp, as the author describes, the 2 tablespoons will probably be fine. Watering it down was not always enough. Another reader used 1 tablespoon of Aunt Patty’s with a little water and a splash of sweet white wine. The sauce tasted balanced, but was too sour once it hit the pan, and they encourage others to add more water than they think they need.",
+          "tried": ["200.1"],
           "said": [["247.2", "248.1", "248.2", "248.3"]],
           "change": [
             {"step": "make-sauce", "item": "tamarind concentrate", "set": {"qty": "1 tablespoon"}},
@@ -171,23 +174,12 @@
           ]
         },
         {
-          "says": "One reader used only 1 tablespoon of Aunt Patty’s tamarind, with a little water and a splash of sweet white wine. The sauce tasted very balanced, but became too sour once it hit the pan. They encourage others to add more water than they think they need. They don’t blame the recipe, and call its flavors and techniques as close to perfect as they have seen online.",
-          "tried": ["200.1"]
+          "says": "One reader mixed 2 tablespoons of concentrate with 4 tablespoons of water. They think it was too much for the noodles, because the dish came out a lot darker than in a restaurant. With no preserved radish, the sauce also needed a lot more brown sugar. Everyone said they loved it.",
+          "tried": [["259.2", "259.3", "259.4", "260.1", "262.1"]]
         },
         {
-          "says": "Two readers used De Siam tamarind, which has sugar in it. For one, who left out the fish sauce, it was not overpowering at all. The other used Red Boat fish sauce, and woke up the next morning with an overwhelming taste of it still there.",
-          "tried": ["391.5", "412.1"]
-        },
-        {
-          "says": "One reader mixed 2 tablespoons of concentrate with 4 tablespoons of water. It was too much for the noodles, they think, because the dish came out a lot darker than in a restaurant. With no preserved radish, it also needed a lot more brown sugar. Everyone said they loved it, even a husband who says he hates tofu.",
-          "tried": [["259.2", "259.3", "259.4", "260.1", "260.2", "262.1"]]
-        },
-        {
-          "says": "It can go wrong with paste too. One reader mixed Whole Foods tamarind paste with the same amount of water, and was not sure how much to use. The sauce was very dark, so they added many more noodles, cooked the dish for way too long, and got mush. Another softened a sticky block in hot water, and had barely a smidgen of sauce, which was not tasty.",
-          "tried": [["298.4", "298.5", "298.6", "298.7", "298.8"], ["395.2", "395.4"]]
-        },
-        {
-          "says": "Tamarind can also be too weak. The first time one reader made pad thai, the paste from Whole Foods was terribly weak next to the Indian kind they are used to, and the noodles went soggy while they fixed the sauce. They praise the advice to make the sauce in advance.",
+          "says": "Tamarind paste varies too. One reader mixed a dark, thick paste from Whole Foods with the same amount of water, and was not sure how much to use. The sauce was very dark, so they added many more noodles, cooked the dish for way too long, and got mush. Another softened a sticky block in hot water, and had barely a smidgen of sauce, which was not tasty. When a third made pad thai once before, the Whole Foods paste was terribly weak next to the Indian kind they are used to, and the noodles went soggy while they fixed the sauce. They praise the advice to make the sauce in advance.",
+          "tried": [["298.4", "298.5", "298.6", "298.7", "298.8"], ["395.2", "395.4"]],
           "said": [["301.1", "301.2", "302.1"]]
         },
         {
@@ -196,8 +188,8 @@
           "said": ["102.2", ["170.2", "170.3", "170.5", "170.6"], ["248.4", "248.5"]]
         },
         {
-          "says": "Where to find the ingredients: readers got them at an Asian market, at H-Mart or on Amazon, and one found tamarind concentrate at Sprouts. Another says Whole Foods, health food stores and online shops have tamarind, that it is really important here, and that it keeps for a very long time.",
-          "tried": ["311.3", "373.2", "339.2", "259.2"],
+          "says": "Where to find the ingredients: readers got them at an Asian market, at H-Mart or on Amazon, and one found tamarind concentrate at Sprouts. Another says Whole Foods, health food stores and online shops have tamarind, that it is really important here, and that it keeps for a very long time. Garlic chives are also called Chinese chives, says a reader who could not find any.",
+          "tried": ["311.3", "373.2", "339.2", "259.2", "327.5"],
           "said": [["121.1", "121.2"]]
         },
         {
@@ -217,14 +209,17 @@
           "says": "One reader could not find tamarind paste, so they bought samosas from an Indian restaurant and used the tamarind sauce that came with them, in the same amount. They might use 1 1/2 times or twice as much next time.",
           "tried": [["242.1", "242.2"]],
           "change": [
-            {"step": "make-sauce", "item": "tamarind concentrate", "set": {"item": "tamarind sauce", "note": "the kind that comes with samosas, plus more to taste"}}
+            {"step": "make-sauce", "item": "tamarind concentrate", "remove": true},
+            {"step": "make-sauce", "add": {"qty": "2 tablespoons", "item": "tamarind sauce", "note": "the kind that comes with samosas, plus more to taste"}},
+            {"step": "make-sauce", "replace": ["Tamarind comes as concentrate, which is what the recipe uses, and more often as paste. If you have paste, first stir 1 part of it into 2 parts of water until combined. People usually add water to the concentrate as well, but here the water goes into the pan as needed, to cook the noodles.", ""]}
           ]
         },
         {
           "says": "Where tamarind is hard to come by, one reader finds pomegranate molasses a pretty decent substitute: still tangy, in a fruity, slightly sweet way. The author likes the idea, and would add vinegar to it.",
           "said": ["157.1", ["159.1", "159.2"]],
           "change": [
-            {"step": "make-sauce", "item": "tamarind concentrate", "set": {"item": "pomegranate molasses"}},
+            {"step": "make-sauce", "item": "tamarind concentrate", "remove": true},
+            {"step": "make-sauce", "add": {"qty": "2 tablespoons", "item": "pomegranate molasses", "note": "plus more to taste"}},
             {"step": "make-sauce", "add": {"item": "vinegar", "note": "to taste"}},
             {"step": "make-sauce", "replace": ["Stir together the fish sauce, tamarind,", "Stir together the fish sauce, pomegranate molasses, vinegar,"]},
             {"step": "make-sauce", "replace": ["Tamarind comes as concentrate, which is what the recipe uses, and more often as paste. If you have paste, first stir 1 part of it into 2 parts of water until combined. People usually add water to the concentrate as well, but here the water goes into the pan as needed, to cook the noodles.", ""]},
@@ -241,86 +236,83 @@
           ]
         },
         {
-          "says": "One reader brines tofu in place of pressing it, and will never skip that step again. The texture improves, and the tofu is much easier to handle in a hot pan. Slice it into planks about an inch thick, put them in water that has been boiled, salted like pasta water and taken off the heat, and leave them for 15 minutes. Then leave them between paper towels for 15 minutes, with nothing heavy on top. The reader who also used cornstarch did pretty much this with the recipe, and it turned out beautifully.",
+          "says": "One reader brines tofu in place of pressing it, and will never skip that step again. The texture improves, and the tofu is much easier to handle in a hot pan. It works with any tofu except silken, they say. Slice it into planks about an inch thick, put them in water that has been boiled, salted like pasta water and taken off the heat, and leave them for 15 minutes. Then leave them between paper towels for 15 minutes, with nothing heavy on top. The reader who also used cornstarch did pretty much this with the recipe, and it turned out beautifully.",
           "tried": [["215.1", "215.2"]],
           "said": [["212.1", "212.2", "213.1", "213.2", "213.3", "213.4"]],
           "change": [
             {"step": "press-tofu", "replace": ["Press the tofu 10 minutes and cube it", "Brine the tofu 30 minutes and cube it"]},
-            {"step": "press-tofu", "replace": ["Drain the tofu and put it on a few paper towels, with a few more on top. Put a heavy object, like a big frying pan, over it and let it rest for 10 minutes, or up to 30 if you have the time, to press out as much liquid as you can. When you can’t wait any longer, cut it into 1/2- to 3/4-inch cubes.", "Boil a pot of water, salt it as you would for pasta and turn off the heat. Slice the tofu into planks about an inch thick and leave them in the water for 15 minutes. Move them to a cutting board lined with paper towels, put more on top and squish a little with your hands. Leave them alone for 15 minutes, then cut them into 1/2- to 3/4-inch cubes."]},
+            {"step": "press-tofu", "replace": ["Drain the tofu and put it on a few paper towels, with a few more on top. Put a heavy object, like a big frying pan, over it and let it rest for 10 minutes, or up to 30 if you have the time, to press out as much liquid as you can. When you can’t wait any longer, cut it into 1/2- to 3/4-inch cubes.", "Boil a pot of water, salt it as you would for pasta and turn off the heat. Drain the tofu, slice it into planks about an inch thick and leave them in the water for 15 minutes. Move them to a cutting board lined with paper towels, put more on top and squish a little with your hands. Leave them alone for 15 minutes, then cut them into 1/2- to 3/4-inch cubes."]},
             {"step": "press-tofu", "add": {"item": "salt", "note": "a lot, for the tofu water"}},
             {"step": "press-tofu", "add": {"item": "water", "note": "boiling, for the tofu"}},
             {"step": "press-tofu", "minutes": {"wait": 30}}
           ]
         },
         {
-          "says": "Several readers found the tofu bland, though they liked the dish. One usually soaks tofu in the sauce before frying it, and will do that next time. Another wondered whether more sauce, or less frying, would help. One reader disagrees: with the salt and chile powder, their husband called it the best tofu they had ever made, and it was very snackable.",
-          "tried": [["273.1", "275.1"], ["277.1"], ["325.1"], ["335.3", "335.4"]],
+          "says": "Several readers found the tofu bland, though they liked the dish. One usually soaks tofu in the sauce before frying it, and will do that next time. Another might toss the cubes in 1 teaspoon each of soy sauce and dry sherry before frying. A third would season it a bit more once it is cooked, and a fourth wondered whether more sauce, or less frying, would help. One reader disagrees: with the salt and chile powder, their husband called it the best tofu they had ever made.",
+          "tried": [["273.1", "275.1"], ["277.1", "277.2"], "325.1", ["335.3", "335.4"]],
           "against": ["373.4"]
-        },
-        {
-          "says": "One of the readers who found it bland might toss the cubes in 1 teaspoon each of soy sauce and dry sherry before frying them next time.",
-          "said": [["277.1", "277.2"]],
-          "change": [
-            {"step": "crisp-tofu", "add": {"qty": "1 teaspoon", "item": "soy sauce"}},
-            {"step": "crisp-tofu", "add": {"qty": "1 teaspoon", "item": "dry sherry"}},
-            {"step": "crisp-tofu", "replace": ["Heat a large frying pan", "Toss the tofu cubes in the soy sauce and sherry. Heat a large frying pan"]}
-          ]
         },
         {
           "says": "One reader bakes the tofu to save time and avoid oil splatters, and did so with Pim’s own pad thai recipe. Toss it in neutral oil with some salt and bake it at 400°F on a silicone mat for 25 to 30 minutes. The cubes are crispy, but not as airy and light as fried ones. Another reader, who made this recipe and found the tofu a tad bland, will probably bake it next time and season it more afterwards.",
           "said": [["246.2", "246.4", "246.5", "246.6"], "325.1"],
           "change": [
             {"step": "crisp-tofu", "replace": ["Crisp the tofu", "Bake the tofu 25 to 30 minutes"]},
-            {"step": "crisp-tofu", "replace": ["Heat a large frying pan or a wok over high heat for a full minute. Add the oil and let it heat for a full minute too, then add the tofu cubes and reduce the heat to medium-high. Cook until they are browned underneath, then turn them with a thin spatula and cook some more, until all sides are golden and crisp. Drain them on paper towels and season them while hot with a little salt and chile powder, to taste.", "Heat the oven to 400°F. Toss the tofu cubes in the oil with some salt and spread them on a silicone baking mat. Bake until crispy, 25 to 30 minutes. Season them while hot with chile powder, to taste."]},
+            {"step": "crisp-tofu", "replace": ["Heat a large frying pan or a wok over high heat for a full minute. Add the oil and let it heat for a full minute too, then add the tofu cubes and reduce the heat to medium-high. Cook until they are browned underneath, then turn them with a thin spatula and cook some more, until all sides are golden and crisp. Drain them on paper towels and season them while hot with a little salt and chile powder, to taste.", "Heat the oven to 400°F. Toss the tofu cubes in the oil with some salt and spread them on a baking sheet lined with a silicone baking mat. Bake until crispy, 25 to 30 minutes. Season them while hot with chile powder, to taste."]},
             {"step": "crisp-tofu", "minutes": {"wait": 25}},
-            {"step": "cook-noodles", "replace": ["Add another generous glug of oil to the hot pan. Once it is very hot,", "Heat a large frying pan or a wok over high heat for a full minute, then add a generous glug of oil. Once it is very hot,"]}
+            {"step": "cook-noodles", "replace": ["Add another generous glug of oil to the hot pan. Once it is very hot,", "Heat a large frying pan or a wok over high heat for a full minute, then add a generous glug of oil. Once it is very hot,"]},
+            {"recipe": {"equipment": [{"item": "baking sheet", "qty": "1"}, {"item": "silicone baking mat", "qty": "1"}, {"item": "large frying pan or wok", "qty": "1"}]}}
           ]
         },
         {
           "says": "One reader used pre-fried tofu from a local maker, which saved a step, and loved the dish. They had no preserved radish.",
-          "tried": [["315.1", "315.2", "315.3", "315.4"]]
+          "tried": [["315.1", "315.2", "315.3", "315.4"]],
+          "change": [
+            {"step": "press-tofu", "removeStep": true},
+            {"step": "crisp-tofu", "removeStep": true},
+            {"step": "cook-noodles", "replace": ["Add another generous glug of oil to the hot pan. Once it is very hot,", "Heat a large frying pan or a wok over high heat for a full minute, then add a generous glug of oil. Once it is very hot,"]},
+            {"step": "add-egg", "item": "crispy tofu", "remove": true},
+            {"step": "add-egg", "add": {"item": "fried tofu", "note": "bought already fried; amount not given"}},
+            {"step": "add-egg", "replace": ["Return the crispy tofu to the pan", "Add the fried tofu to the pan"]}
+          ]
         },
         {
           "says": "One reader’s tofu was too soft and fell apart, although the box said firm. They just let it get crispy, and once everything was mixed together it didn’t matter.",
           "tried": ["306.1"]
         },
         {
-          "says": "How hot should the soaking water be? Hot tap water is fine, the author says. One reader used almost boiling water and thinks the noodles overcooked a bit. Two others found that the noodles stayed too firm in the pan, or took long to cook. One of those will soak them in boiling water for the 10 minutes, or in hot water for 15, next time. For another, they came out just right.",
-          "tried": ["305.1", "291.3", "412.1", "375.11"],
+          "says": "How hot should the soaking water be? Hot tap water is fine, the author says. One reader used almost boiling water and thinks the noodles overcooked a bit. Two others found that the noodles stayed too firm in the pan, or took long to cook. One of those will soak them in boiling water for the 10 minutes, or in hot water for 15, next time. For another, they came out the right texture. A fourth reader’s were nearly cooked when they went in, so they added no water to the pan, and wondered whether a little would have balanced the flavors.",
+          "tried": ["305.1", "291.3", "412.1", "375.11", ["251.3", "251.4"]],
           "said": ["351.1"]
         },
         {
-          "says": "The noodles stuck together for a few readers. One will use more hot water next time, and stir the noodles as they soak. Another soaked them as directed, and asks whether to rinse them too. A reader whose noodles overcooked a bit had rinsed them in cold water.",
+          "says": "The noodles stuck together for a few readers. One will use more hot water next time, and stir the noodles as they soak. Another soaked them as directed, and asks whether to rinse them too. The reader who used almost boiling water rinsed theirs in cold water, and does not mention sticking.",
           "tried": [["187.1", "187.2"], "192.3", "277.3", "305.2"],
           "change": [{"step": "soak-noodles", "replace": ["pour hot water over them to cover.", "pour plenty of hot water over them to cover, stirring so they don’t stick together."]}]
         },
         {
-          "says": "One reader added no water to the pan, because the noodles were nearly cooked when they went in. They wonder whether a little water would have balanced the flavors.",
-          "tried": [["251.3", "251.4"]]
+          "says": "One reader would like more sauce next time, because the dish came out quite light, though they might have used too many noodles. They call it a 9 out of 10.",
+          "tried": [["373.1", "373.7", "373.8"]]
         },
         {
-          "says": "One reader would like more sauce next time, because the dish came out quite light, though they might have used too many noodles. They call it a 9 out of 10, and easy and quick to put together.",
-          "tried": [["373.1", "373.6", "373.7", "373.8"]]
-        },
-        {
-          "says": "Readers adjusted the sauce to taste. With Red Boat fish sauce and reconstituted tamarind paste, one needed more sugar and heat than the recipe says. Another used 2 tablespoons of brown sugar, and will use more next time. One tasted the sauce a few times before cooking, and says you really need to understand its flavors.",
-          "tried": ["327.3", ["417.2", "417.3"], "304.4"]
+          "says": "Some readers used more sugar. One put 2 tablespoons of brown sugar in the sauce with 2 tablespoons of Tamicon tamarind concentrate, loved the dish, and will use still more next time. Another, with Red Boat fish sauce and reconstituted tamarind paste, needed more sugar and more heat than the recipe says.",
+          "tried": [["417.1", "417.2", "417.3"], "327.3"],
+          "change": [{"step": "make-sauce", "item": "dark brown sugar", "set": {"qty": "2 tablespoons"}}]
         },
         {
           "says": "The quality of the fish sauce matters, says a reader who bought the cheapest bottle. They mixed 3 or 4 batches of sauce that they would not eat. The one that wasn’t bad had less fish sauce, with soy sauce to make up the difference, but it did not have the authentic taste they craved.",
           "tried": [["375.3", "375.4", "375.5", "375.6", "375.7", "375.8", "375.9"]]
         },
         {
-          "says": "Another reader has made this twice, and halved the fish sauce the second time. It still seemed too much, perhaps because theirs is extremely fishy, and they think teaspoons might work better.",
-          "tried": [["362.1", "362.2", "362.3"]],
+          "says": "The fish sauce can take over. One reader made this twice, and halved it the second time. It still seemed too much, perhaps because theirs is extremely fishy, and they think teaspoons might work better. Another, who used Red Boat, woke up the next morning with an overwhelming taste of it still there.",
+          "tried": [["362.1", "362.2", "362.3"], "412.1"],
           "change": [
             {"step": "make-sauce", "item": "fish sauce", "set": {"qty": "1 tablespoon"}},
             {"step": "make-sauce", "item": "vegetarian fish sauce", "set": {"qty": "1 tablespoon"}}
           ]
         },
         {
-          "says": "One reader had no fish sauce and used lime juice, tablespoon for tablespoon. They were surprised at how well it turned out.",
-          "tried": [["391.2", "391.4"]],
+          "says": "One reader had no fish sauce and used lime juice, tablespoon for tablespoon. They were surprised at how well it turned out. Their tamarind was De Siam sauce, which is tamarind, water and sugar, and they had none of the overpowering flavor or stickiness that others did.",
+          "tried": [["391.2", "391.4", "391.5"]],
           "change": [
             {"step": "make-sauce", "item": "fish sauce", "remove": true},
             {"step": "make-sauce", "add": {"qty": "2 tablespoons", "item": "lime juice"}},
@@ -353,24 +345,16 @@
           "tried": [["346.1", "346.2", "346.3", "346.4"]]
         },
         {
-          "says": "One reader used just a squirt of sriracha, and added chopped fresh chile at the end for more heat. They don’t usually like pad thai, and found this one delicious, quick and easy.",
-          "tried": [["145.1", "145.2", "150.1", "150.2", "150.3"]],
+          "says": "How much is a shot of sriracha? One reader used just a squirt, and added chopped fresh chile at the end for more heat. They found the dish delicious, quick and easy.",
+          "tried": [["145.1", "145.2", "150.1", "150.3"]],
           "change": [
             {"step": "garnish", "add": {"item": "fresh chile", "note": "chopped"}},
             {"step": "garnish", "replace": ["the peanuts, more chile,", "the peanuts, the fresh chile, more dried chile,"]}
           ]
         },
         {
-          "says": "One reader added kaffir lime leaves, which the cashier at an Asian market suggested, and highly recommends their flavor.",
-          "tried": [["311.4", "311.5", "311.6"]]
-        },
-        {
-          "says": "The reader whose noodles stayed too firm put slivered red peppers in the wok, and that was the part they loved.",
-          "tried": ["413.1"],
-          "change": [
-            {"step": "cook-noodles", "add": {"item": "red bell pepper", "note": "slivered; amount not given"}},
-            {"step": "cook-noodles", "replace": ["cook the garlic, shallot and radish", "cook the garlic, shallot, radish and red pepper"]}
-          ]
+          "says": "Two readers added things they loved: kaffir lime leaves, which one highly recommends for their flavor, and slivered red peppers, which another put in the wok. Neither says how much.",
+          "tried": [["311.5", "311.6"], "413.1"]
         },
         {
           "says": "One reader used spiralized carrot in place of some of the rice noodles, adding it when the rice noodles went into the pan. It worked beautifully. The dish was close to takeout pad thai, without feeling super heavy or oily.",
@@ -389,27 +373,20 @@
           ]
         },
         {
-          "says": "One reader had no peanuts, found the sauce way too acidic, and stirred in some peanut butter. For their diet they also used ginger in place of garlic, and carrots, kohlrabi and cilantro in place of the other vegetables and sprouts. They were making it again that night.",
-          "tried": [["406.1", "406.2", "406.3", "406.5"]]
-        },
-        {
           "says": "One reader used palm sugar, and broke up the block by hitting it with a rolling pin. The amounts were not exact, but the dish was delicious.",
           "tried": ["364.2"]
         },
         {
-          "says": "You need a very hot pan and have to work quickly, one reader says. They have no wok, and a Lodge cast-iron pan on a gas stove worked well.",
-          "tried": [["307.1", "308.1", "308.2"]]
+          "says": "You need a very hot pan and have to work quickly, one reader says. They have no wok, and a Lodge cast-iron pan on a gas stove worked well. They also say you really need to understand the flavors in the sauce, and had tasted it a few times first.",
+          "tried": [["304.4", "307.1", "308.1", "308.2"]]
         },
         {
-          "says": "One reader did all the prep in the afternoon, and the dish came together quickly at dinner. For another there was nothing quick about it, and it took three trips to the store.",
-          "tried": ["327.2", ["298.9", "298.10"]]
+          "says": "One reader did all the prep in the afternoon, and the dish came together quickly at dinner.",
+          "tried": ["327.2"]
         },
         {
-          "says": "One reader found the dish both overwhelming and underwhelming at first, but amazing as leftovers the next day. The trick, they say, is to let it sit for a day.",
-          "tried": [["264.1", "264.2", "264.3"]]
-        },
-        {
-          "says": "The tofu will not stay crisp overnight in the fridge, says a reader who had made a similar tofu pad thai from Cook’s Illustrated, though they expected it to taste good all the same.",
+          "says": "Leftovers: one reader found the dish both overwhelming and underwhelming at first, but amazing the next day, and says the trick is to let it sit for a day for the sauce to work. The tofu will not stay crisp overnight in the fridge, says another, who had made a similar tofu pad thai from Cook’s Illustrated. They expected it to taste good all the same.",
+          "tried": [["264.1", "264.2", "264.3"]],
           "said": [["112.1", "112.2", "112.3", "112.4"]]
         },
         {
@@ -417,17 +394,9 @@
           "said": ["134.1", ["130.2", "130.3"]]
         },
         {
-          "says": "How does it compare? It came closest to the pad thai that one reader learned to make in Thailand, which should be dryish, with just enough moisture that the noodles don’t clump. Another calls it the closest they have found to the true taste. Two say it is not wet or goopy, and one of those found it light, tangy and sweet, with great textures.",
-          "tried": ["291.2", "309.1", ["353.2", "353.3"]],
+          "says": "Pad thai should be dryish, with just enough moisture that the noodles don’t clump, says a reader who learned to make it in Thailand, and this recipe comes closest to theirs. Two who cooked it say it is not wet or goopy.",
+          "tried": ["309.1", "353.2"],
           "said": [["164.3", "164.7"]]
-        },
-        {
-          "says": "Not everyone was won over. One reader made it exactly as described and found it inedible, but does not say why. Two others, one with too-tart sauce and sticky noodles and one with noodles that stayed too firm, have decided to leave pad thai to the professionals.",
-          "tried": [["415.1", "415.2"], ["192.2", "192.3", "192.4"], "412.1"]
-        },
-        {
-          "says": "It’s not difficult to make your own bean sprouts, one reader says.",
-          "said": ["179.1"]
         }
       ]
     }
