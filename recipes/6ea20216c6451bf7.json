@@ -1,0 +1,287 @@
+{
+  "id": "6ea20216c6451bf7",
+  "sourceHash": "35fac582d9f3",
+  "corrections": [
+    "The introduction says the cake lasts for three days at room temperature, and the last step says to serve it within 2 days. Both are given in the notes."
+  ],
+  "recipes": [
+    {
+      "name": "Lazy Daisy Cake",
+      "yield": "Serves 8 to 12",
+      "totalMinutes": 60,
+      "equipment": [
+        {"item": "9-inch square or round baking pan", "qty": "1", "grows": true},
+        {"item": "electric mixer or beaters", "note": "or a wire whisk"},
+        {"item": "wire rack"}
+      ],
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "part": "Cake",
+          "title": "Heat the oven and prepare the pan",
+          "instruction": "Heat the oven to 350°F. Butter a 9-inch square or round baking pan, line the bottom with parchment paper, then butter the paper.",
+          "ingredients": [{"item": "unsalted butter", "note": "more, for the pan"}],
+          "makes": "prepared pan",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "beat-batter",
+          "part": "Cake",
+          "title": "Beat the eggs, sugar and flour",
+          "instruction": "Using an electric mixer or beaters, beat the eggs and sugar until fluffy and pale yellow, about 2 minutes. Beat in the flour, baking powder and salt. Beat in the vanilla or cardamom, if using.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"qty": "2 large", "item": "eggs", "note": "at room temperature"},
+            {"qty": "3/4 cup", "also": "150 g", "item": "granulated sugar"},
+            {"qty": "1 cup", "also": "128 g", "item": "all-purpose flour"},
+            {"qty": "1 teaspoon", "item": "baking powder"},
+            {"or": [{"qty": "1/2 teaspoon", "item": "fine sea salt"}, {"qty": "1/2 teaspoon", "item": "table salt"}]},
+            {"or": [{"qty": "2 teaspoons", "item": "vanilla extract"}, {"qty": "1 teaspoon", "item": "ground cardamom"}], "optional": true}
+          ],
+          "asides": [{"kind": "or", "text": "You can also beat the eggs and sugar with a wire whisk, though it will take some time and effort."}],
+          "makes": "egg mixture",
+          "source": ["2.1", "2.2", "2.3", "2.4"]
+        },
+        {
+          "id": "add-milk",
+          "part": "Cake",
+          "title": "Add the hot milk and butter",
+          "instruction": "In a small saucepan, heat the milk and butter, stirring until the butter melts and the milk steams. A gentle simmer at the edges of the pan is fine, but do not let the mixture boil. Pour the hot mixture into the egg mixture, beating briefly until you have a smooth, runny batter. Pour the batter into the prepared pan.",
+          "ingredients": [
+            {"qty": "1/2 cup", "also": "118 ml", "item": "whole milk"},
+            {"qty": "2 tablespoons", "item": "unsalted butter"},
+            {"from": "egg mixture"},
+            {"from": "prepared pan"}
+          ],
+          "makes": "cake batter in the pan",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "bake-cake",
+          "part": "Cake",
+          "title": "Bake the cake",
+          "instruction": "Bake until the surface is pale golden and the top springs back when lightly pressed with your finger, 22 to 32 minutes.",
+          "minutes": {"wait": 22},
+          "ingredients": [{"from": "cake batter in the pan"}],
+          "makes": "baked cake",
+          "source": ["4.1"]
+        },
+        {
+          "id": "make-topping",
+          "part": "Coconut topping",
+          "during": "bake-cake",
+          "title": "Make the coconut topping",
+          "instruction": "In a small saucepan, melt the butter. You can use the same pan you used for the milk, and you do not have to wash it. Add the brown sugar, milk and salt, and stir until the mixture comes to a simmer. Turn off the heat and stir in the coconut.",
+          "ingredients": [
+            {"qty": "1/2 cup", "also": "113 g", "item": "unsalted butter"},
+            {"or": [
+              {"qty": "3/4 cup", "also": "165 g", "item": "dark brown sugar", "note": "packed"},
+              {"qty": "3/4 cup", "also": "165 g", "item": "light brown sugar", "note": "packed"}
+            ]},
+            {"qty": "1/4 cup", "also": "60 ml", "item": "whole milk"},
+            {"or": [{"qty": "1 pinch", "item": "fine sea salt"}, {"qty": "1 pinch", "item": "table salt"}]},
+            {"qty": "1 1/4 cups", "also": "105 g", "item": "shredded coconut", "note": "unsweetened or sweetened"}
+          ],
+          "makes": "coconut topping",
+          "source": ["5.1", "5.2", "5.3"]
+        },
+        {
+          "id": "broil-topping",
+          "part": "Coconut topping",
+          "title": "Top the cake and broil it",
+          "instruction": "When the cake is done, leave it in its pan and pour the coconut topping evenly over it. Place it under the broiler until the topping is bubbling and browned, 1 to 4 minutes. The brown sugar melts and turns fudgy, and the coconut toasts.",
+          "minutes": {"active": 1},
+          "ingredients": [{"from": "baked cake"}, {"from": "coconut topping"}],
+          "asides": [{"kind": "careful", "text": "Watch the topping carefully so that it does not burn. A few singed shreds of coconut are nice."}],
+          "makes": "broiled cake",
+          "source": ["6.1", "6.2", "intro.2"]
+        },
+        {
+          "id": "cool-cake",
+          "part": "To serve",
+          "title": "Cool the cake and serve",
+          "instruction": "Transfer the cake to a wire rack to cool before serving.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "broiled cake"}],
+          "source": ["7.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Storing",
+          "text": "This cake keeps well. If you are not serving it on the day it is baked, store it at room temperature. The last step says to serve it within 2 days, and the introduction says it will last for three. The topping is brittle and crunchy on the first day, and gets softer and creamier after sitting overnight.",
+          "source": ["7.2", "intro.3", "intro.4"]
+        },
+        {
+          "title": "About this cake",
+          "text": "This is a vintage recipe, also called Danish dream cake (drømmekage): a tender cake with a “lazy” frosting of butter, brown sugar and coconut.",
+          "source": ["intro.1"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The cake did not rise much for two readers. One, who used gluten-free flour both times, got 1 inch the first time. The second time they made sure the eggs were really at room temperature and added an extra 1/2 teaspoon of baking powder, and got 1 1/2 inches. The other says the cake would have been better light and fluffy.",
+          "tried": [1, 2],
+          "change": [
+            {"step": "beat-batter", "item": "baking powder", "set": {"qty": "1 1/2 teaspoons"}},
+            {"step": "beat-batter", "item": "eggs", "set": {"note": "really at room temperature"}}
+          ]
+        },
+        {
+          "says": "Two readers found the cake fluffy. One says it was surprisingly moist, and the other says the batter is very runny but bakes up light.",
+          "tried": [22, 24]
+        },
+        {
+          "says": "One reader’s cake came out tough and lackluster. They think there is no way to get the hot milk mixed in without overbeating. They thought the topping was fantastic, will make that part again, and say it could go on any kind of cake.",
+          "tried": [10]
+        },
+        {
+          "says": "One reader brought the melted milk and butter to 150°F, by thermometer, before pouring it into the batter. The cake came out light and fluffy.",
+          "tried": [22],
+          "change": [{"step": "add-milk", "replace": ["stirring until the butter melts and the milk steams.", "stirring until the butter melts and the milk reaches 150°F on a thermometer."]}]
+        },
+        {
+          "says": "Do not let parchment stick up out of the pan, two readers warn, because it could catch fire under the broiler. One of them had run it up the sides of the cake, and was glad of it because the topping puddled there.",
+          "tried": [24],
+          "said": [28],
+          "change": [{"step": "prepare-pan", "replace": ["line the bottom with parchment paper, then butter the paper.", "line the bottom with parchment paper, then butter the paper. Do not let the paper stick up out of the pan, because it could catch fire under the broiler."]}]
+        },
+        {
+          "says": "One reader would leave out the parchment. You cannot take it off the bottom without turning the cake upside down, and when they once lined the pan for another cake that could not be turned over, the paper wrinkled and tore.",
+          "said": [30],
+          "change": [
+            {"step": "prepare-pan", "replace": ["Butter a 9-inch square or round baking pan, line the bottom with parchment paper, then butter the paper.", "Butter a 9-inch square or round baking pan."]}
+          ]
+        },
+        {
+          "says": "One reader let the cake cool in its pan on a wire rack, then sliced and served it from the pan. There is no need to take the whole cake out, they say.",
+          "tried": [20],
+          "change": [{"step": "cool-cake", "replace": ["Transfer the cake to a wire rack to cool before serving.", "Transfer the cake, in its pan, to a wire rack to cool. Slice it and serve it from the pan."]}]
+        },
+        {
+          "says": "The topping was a bit runny for one reader and puddled at the sides, because the cake was a little domed. Next time they might use less butter in the topping, poke holes in the top of the cake, or let the topping sit and thicken a bit as the butter cools.",
+          "tried": [24]
+        },
+        {
+          "says": "To keep the cake level, one reader suggests tilting the pan and rolling the batter around the whole outside edge once you have poured it in. The “high water mark” gives the cake something to climb as it rises. They do this for tiered cakes and quick breads, but did not think of it here, and will next time.",
+          "said": [24],
+          "change": [{"step": "add-milk", "replace": ["Pour the batter into the prepared pan.", "Pour the batter into the prepared pan. Tilt the pan and roll the batter around the entire outside edge, so that the cake has something to climb as it rises."]}]
+        },
+        {"says": "Under the broiler, one reader’s topping took the full 4 minutes.", "tried": [20]},
+        {
+          "says": "One reader passes on their mother’s advice for the broiling: keep your hand on the oven handle. If you let go and walk away, you will forget the cake and torch it.",
+          "said": [31],
+          "change": [{"step": "broil-topping", "replace": ["Watch the topping carefully so that it does not burn.", "Watch the topping carefully so that it does not burn, and keep your hand on the oven handle. Do not walk away."]}]
+        },
+        {
+          "says": "Two readers used unsweetened coconut. One found the cake plenty sweet with it, and the other says it might be too sweet otherwise, because there is plenty of brown sugar in the topping.",
+          "tried": [22, 24],
+          "change": [{"step": "make-topping", "item": "shredded coconut", "set": {"note": "unsweetened"}}]
+        },
+        {
+          "says": "One reader cut the brown sugar in the topping to 1/2 cup, and says to use at most 1/2 cup of granulated sugar in the cake, so that you taste the cake and not just sugar. They also used unsweetened coconut, and added chopped walnuts to the topping.",
+          "tried": [23],
+          "change": [
+            {"step": "beat-batter", "item": "granulated sugar", "set": {"qty": "1/2 cup", "also": null}},
+            {"step": "make-topping", "item": "dark brown sugar", "remove": true},
+            {"step": "make-topping", "add": {"or": [{"qty": "1/2 cup", "item": "dark brown sugar", "note": "packed"}, {"qty": "1/2 cup", "item": "light brown sugar", "note": "packed"}]}},
+            {"step": "make-topping", "item": "shredded coconut", "set": {"note": "unsweetened"}},
+            {"step": "make-topping", "add": {"item": "walnuts", "note": "chopped, amount not given"}},
+            {"step": "make-topping", "replace": ["stir in the coconut.", "stir in the coconut and walnuts."]}
+          ]
+        },
+        {
+          "says": "For one reader everyone loves the crunchy topping, but it is so sweet. They sprinkled Maldon salt on top for a salted caramel effect.",
+          "tried": [12],
+          "change": [
+            {"step": "cool-cake", "add": {"item": "flaky sea salt", "note": "such as Maldon, for sprinkling"}},
+            {"step": "cool-cake", "replace": ["to cool before serving.", "to cool before serving. Sprinkle the top with the flaky salt."]}
+          ]
+        },
+        {
+          "says": "One reader added pecans to the topping.",
+          "tried": [5],
+          "change": [
+            {"step": "make-topping", "add": {"item": "pecans", "note": "amount not given"}},
+            {"step": "make-topping", "replace": ["stir in the coconut.", "stir in the coconut and pecans."]}
+          ]
+        },
+        {
+          "says": "One reader used pecans in place of the coconut, and stirred in chocolate chips.",
+          "tried": [3],
+          "change": [
+            {"step": "make-topping", "item": "shredded coconut", "set": {"item": "pecans", "note": null, "also": null}},
+            {"step": "make-topping", "add": {"item": "semisweet chocolate chips", "note": "kind and amount not given"}},
+            {"step": "make-topping", "replace": ["Make the coconut topping", "Make the pecan topping"]},
+            {"step": "make-topping", "makes": "pecan topping"},
+            {"step": "broil-topping", "item": "coconut topping", "remove": true},
+            {"step": "broil-topping", "add": {"from": "pecan topping"}},
+            {"step": "broil-topping", "replace": ["pour the coconut topping evenly", "pour the pecan topping evenly"]},
+            {"step": "broil-topping", "replace": ["turns fudgy, and the coconut toasts.", "turns fudgy."]},
+            {"step": "broil-topping", "replace": [" A few singed shreds of coconut are nice.", ""]},
+            {"step": "make-topping", "replace": ["stir in the coconut.", "stir in the pecans and chocolate chips."]}
+          ]
+        },
+        {
+          "says": "One reader remembers sometimes using flaked almonds in place of the coconut, when they made this in home economics in the 1970s and called it butter crunch cake.",
+          "tried": [26],
+          "change": [
+            {"step": "make-topping", "item": "shredded coconut", "set": {"item": "sliced almonds", "note": null, "also": null}},
+            {"step": "make-topping", "replace": ["Make the coconut topping", "Make the almond topping"]},
+            {"step": "make-topping", "makes": "almond topping"},
+            {"step": "broil-topping", "item": "coconut topping", "remove": true},
+            {"step": "broil-topping", "add": {"from": "almond topping"}},
+            {"step": "broil-topping", "replace": ["pour the coconut topping evenly", "pour the almond topping evenly"]},
+            {"step": "broil-topping", "replace": ["turns fudgy, and the coconut toasts.", "turns fudgy."]},
+            {"step": "broil-topping", "replace": [" A few singed shreds of coconut are nice.", ""]},
+            {"step": "make-topping", "replace": ["stir in the coconut.", "stir in the almonds."]}
+          ]
+        },
+        {"says": "One reader’s mother made a version with oats and chopped pecans in the topping, which she called Lazy Daisy Oatmeal Cake.", "said": [31]},
+        {
+          "says": "One reader used Thai coconut milk in both the batter and the topping, and says it does wonders. The topping came out a bit like caramel, with nice toasted flakes of coconut.",
+          "tried": [9],
+          "change": [
+            {"step": "add-milk", "item": "whole milk", "set": {"item": "coconut milk"}},
+            {"step": "add-milk", "replace": ["heat the milk and butter, stirring until the butter melts and the milk steams.", "heat the coconut milk and butter, stirring until the butter melts and the coconut milk steams."]},
+            {"step": "add-milk", "replace": ["Add the hot milk and butter", "Add the hot coconut milk and butter"]},
+            {"step": "make-topping", "item": "whole milk", "set": {"item": "coconut milk"}},
+            {"step": "make-topping", "replace": ["Add the brown sugar, milk and salt", "Add the brown sugar, coconut milk and salt"]}
+          ]
+        },
+        {
+          "says": "The same reader had only salted butter, and left out the salt in the recipe. They thought the cake might be on the salty side, but the salt picked up the sweet coconut flavor nicely.",
+          "tried": [9],
+          "change": [
+            {"step": "prepare-pan", "item": "unsalted butter", "set": {"item": "salted butter"}},
+            {"step": "beat-batter", "item": "fine sea salt", "remove": true},
+            {"step": "beat-batter", "replace": ["Beat in the flour, baking powder and salt.", "Beat in the flour and baking powder."]},
+            {"step": "add-milk", "item": "unsalted butter", "set": {"item": "salted butter"}},
+            {"step": "make-topping", "item": "unsalted butter", "set": {"item": "salted butter"}},
+            {"step": "make-topping", "item": "fine sea salt", "remove": true},
+            {"step": "make-topping", "replace": ["Add the brown sugar, milk and salt", "Add the brown sugar and milk"]}
+          ]
+        },
+        {
+          "says": "For cooking without dairy, one reader says unflavored, unsweetened soy milk is the closest substitute for cow’s milk, better than nut or oat milk. They learned this from a son’s casein allergy, and do not say they made this cake with it.",
+          "said": [25]
+        },
+        {
+          "says": "One reader used both flavorings, a whole vanilla bean and the teaspoon of cardamom, and says the house smelled amazing.",
+          "tried": [29],
+          "change": [
+            {"step": "beat-batter", "item": "vanilla extract", "remove": true},
+            {"step": "beat-batter", "add": {"qty": "1", "item": "vanilla bean"}},
+            {"step": "beat-batter", "add": {"qty": "1 teaspoon", "item": "ground cardamom"}},
+            {"step": "beat-batter", "replace": ["Beat in the vanilla or cardamom, if using.", "Beat in the vanilla and cardamom."]}
+          ]
+        },
+        {"says": "One reader has a family friend’s recipe from the early 1960s that is almost the same, but uses nutmeg.", "said": [21]},
+        {"says": "One reader served it with blueberries and ice cream on the side, and thinks a sprinkle of orange zest on top might also work.", "tried": [12]},
+        {"says": "A first-time baker asked about adding cranberries to the batter. Another reader thinks they would be a very interesting addition.", "said": [14, 15]},
+        {"says": "One reader finds the cake better on the second day, when the caramelized topping seems to sink into it. They also say it freezes great.", "tried": [6]}
+      ]
+    }
+  ],
+  "readersSkipped": [4, 7, 8, 11, 13, 16, 17, 18, 19, 27]
+}

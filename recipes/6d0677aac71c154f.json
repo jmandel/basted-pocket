@@ -1,13 +1,6 @@
 {
   "id": "6d0677aac71c154f",
   "sourceHash": "eb2e29506052",
-  "misfits": [
-    {
-      "source": "8 ounces graham crackers (about 2 sleeves)",
-      "problem": "The site cannot read \"sleeves\" as an amount, so it cannot go in \"also\".",
-      "did": "Wrote \"about two sleeves\" in the note, where it does not scale."
-    }
-  ],
   "recipes": [
     {
       "name": "Delicata Squash Pie",
@@ -35,12 +28,12 @@
           "title": "Heat the oven and make the crumbs",
           "instruction": "Heat the oven to 350°F. Put the graham crackers, sugar and salt in the bowl of a food processor and pulse to medium to fine crumbs, about 20 long pulses. You should have about {2 cups}. Add the melted butter and pulse to combine.",
           "ingredients": [
-            {"qty": "8 ounces", "item": "graham crackers", "note": "about two sleeves"},
+            {"qty": "8 ounces", "also": "about 2 sleeves", "item": "graham crackers"},
             {"qty": "2 tablespoons", "item": "sugar"},
             {"qty": "1/2 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"},
             {"qty": "1/2 cup", "also": "113 g", "item": "unsalted butter", "note": "melted and cooled slightly"}
           ],
-          "makes": "graham cracker mixture",
+          "makes": "crumb mixture",
           "source": ["1.1", "1.2", "1.3", "1.4"]
         },
         {
@@ -49,7 +42,7 @@
           "title": "Shape and bake the crust",
           "instruction": "Tip the crumb mixture into a 9-inch pie plate. Use a measuring cup to press it firmly from the center to the edge, forming an even crust. Bake until the crust sets, about 15 minutes. Take it out to cool, and raise the oven temperature to 375°F.",
           "minutes": {"wait": 15},
-          "ingredients": [{"from": "graham cracker mixture"}],
+          "ingredients": [{"from": "crumb mixture"}],
           "makes": "baked crust",
           "source": ["1.5", "1.6", "1.7", "2.1"]
         },
@@ -157,7 +150,7 @@
       ],
       "readers": [
         {
-          "says": "Several readers left the skin on, and the filling came out smooth. One of them had been doubtful, but the food processor took care of it.",
+          "says": "Several readers left the skin on. The filling came out smooth for two of them, and the third calls the texture perfect. One of them had been doubtful, but the food processor took care of it.",
           "tried": [1, 3, 6]
         },
         {
@@ -170,9 +163,9 @@
           ]
         },
         {
-          "says": "One reader roasted the squash instead of steaming it, and the pie was delicious. Another expects roasting to give more flavor. A third would steam it for this recipe, because steaming brings out the sweetness and roasting brings out the fiber.",
+          "says": "One reader roasted the squash instead of steaming it, and the pie was delicious. Another is thinking of roasting it, for a richer flavor, and one more says it definitely gives more. A fourth would steam it for this recipe, because steaming brings out the sweetness and roasting brings out the fiber.",
           "tried": [7],
-          "said": [15, 16]
+          "said": [15, 16, 17]
         },
         {
           "says": "One reader used two small delicatas that weighed more than 1 pound in total, and ended up with 1 cup of purée.",
@@ -183,7 +176,7 @@
           "tried": [2]
         },
         {
-          "says": "The rings on top were not worth it for several readers. One did not care for their taste and texture. One found them a bit of a barrier to get through, and one had hoped for something more candied, when they just tasted like squash on a dinner plate. Another calls them unnecessary, but cute. One reader liked them.",
+          "says": "The rings on top were not worth it for several readers. One did not care for their taste and texture. One, who had broiled theirs, found them a bit of a barrier to get through, and one had hoped for something more candied, when they just tasted like squash on a dinner plate. Another calls them unnecessary, but cute. One reader liked them.",
           "tried": [3, 4, 6, 8, 7],
           "against": [1],
           "change": [
@@ -191,7 +184,18 @@
             {"step": "simmer-rings", "removeStep": true},
             {"step": "top-pie", "item": "cooked squash rings", "remove": true},
             {"step": "top-pie", "replace": ["Top the pie and serve", "Serve the pie"]},
-            {"step": "top-pie", "replace": ["Shingle the squash rings on the cooled pie and serve.", "Serve the cooled pie."]}
+            {"step": "top-pie", "replace": ["Shingle the squash rings on the cooled pie and serve.", "Serve the cooled pie."]},
+            {
+              "recipe": {
+                "equipment": [
+                  {"item": "food processor"},
+                  {"item": "9-inch pie plate", "qty": "1", "grows": true},
+                  {"item": "large saucepan with a fitted lid", "qty": "1"},
+                  {"item": "steamer basket", "qty": "1"},
+                  {"item": "baking sheet", "qty": "1", "grows": true}
+                ]
+              }
+            }
           ]
         },
         {
@@ -214,7 +218,18 @@
                 "Steam the squash rings until they are tender but not falling apart. You should be able to poke a toothpick into the flesh easily. Sprinkle them with turbinado sugar and broil for about 5 minutes to caramelize. Gently move the rings to a plate to cool."
               ]
             },
-            {"step": "simmer-rings", "minutes": {"active": 5}}
+            {"step": "simmer-rings", "minutes": {"active": 5}},
+            {
+              "recipe": {
+                "equipment": [
+                  {"item": "food processor"},
+                  {"item": "9-inch pie plate", "qty": "1", "grows": true},
+                  {"item": "large saucepan with a fitted lid", "qty": "1"},
+                  {"item": "steamer basket", "qty": "1"},
+                  {"item": "baking sheet", "qty": "1", "grows": true}
+                ]
+              }
+            }
           ]
         },
         {
@@ -222,12 +237,12 @@
           "tried": [2],
           "change": [
             {"step": "simmer-rings", "item": "sugar", "set": {"qty": "1 cup", "also": null}},
-            {"step": "simmer-rings", "item": "water", "set": {"qty": "2 cups", "note": "a little less than this"}},
+            {"step": "simmer-rings", "item": "water", "set": {"qty": "almost 2 cups"}},
             {"step": "simmer-rings", "replace": ["the {1 cup} of water", "the water"]}
           ]
         },
         {
-          "says": "After 4 to 6 minutes one reader’s rings were still al dente, so they put them in the oven to caramelize. They were not as pretty as the picture, but the reader thinks the flavor was better.",
+          "says": "The reader who used more sugar and water simmered the rings for 4 to 6 minutes. The rings were still al dente, so they put them in the oven to caramelize. The rings were not as pretty as the picture, but the reader thinks the flavor was better.",
           "tried": [2]
         },
         {
@@ -239,7 +254,7 @@
           "tried": [9, 14],
           "said": [22],
           "change": [
-            {"step": "make-crumbs", "item": "graham crackers", "set": {"qty": "12 ounces", "note": null}},
+            {"step": "make-crumbs", "item": "graham crackers", "set": {"qty": "12 ounces", "also": null}},
             {"step": "make-crumbs", "item": "sugar", "set": {"qty": "3 tablespoons"}},
             {"step": "make-crumbs", "item": "kosher salt", "set": {"qty": "3/4 teaspoon"}},
             {"step": "make-crumbs", "item": "unsalted butter", "set": {"qty": "3/4 cup", "also": null}},
@@ -256,15 +271,15 @@
           "tried": [6, 10],
           "said": [18],
           "change": [
-            {"step": "make-crumbs", "item": "graham crackers", "set": {"item": "ginger snaps", "note": "thin ones"}},
+            {"step": "make-crumbs", "item": "graham crackers", "set": {"item": "ginger snaps", "also": null, "note": "thin ones"}},
             {"step": "make-crumbs", "replace": ["Put the graham crackers,", "Put the ginger snaps,"]}
           ]
         },
         {
-          "says": "Two readers have used a Biscoff cookie crust for pumpkin pie, though not for this one, and it was a success. One says the crust would not need the added sugar.",
+          "says": "Two readers have used a Biscoff cookie crust for pumpkin pie, not for this one, and it was a success. One says the crust would not need the added sugar.",
           "said": [19, 21],
           "change": [
-            {"step": "make-crumbs", "item": "graham crackers", "set": {"item": "Biscoff cookies", "note": null}},
+            {"step": "make-crumbs", "item": "graham crackers", "set": {"item": "Biscoff cookies", "also": null}},
             {"step": "make-crumbs", "item": "sugar", "remove": true},
             {"step": "make-crumbs", "replace": ["Put the graham crackers, sugar and salt", "Put the Biscoff cookies and salt"]}
           ]
@@ -272,7 +287,7 @@
         {
           "says": "One reader used Kinnikinnick graham crackers to make the crust gluten free, and they worked perfectly.",
           "tried": [4],
-          "change": [{"step": "make-crumbs", "item": "graham crackers", "set": {"note": "gluten-free, such as Kinnikinnick"}}]
+          "change": [{"step": "make-crumbs", "item": "graham crackers", "set": {"also": null, "note": "gluten-free, such as Kinnikinnick"}}]
         },
         {
           "says": "One reader’s cookie crust stuck to the side of the dish. They wonder whether their scalloped-edge pie pan made a difference.",
@@ -332,7 +347,18 @@
             {"step": "blend-filling", "makes": "sweet potato filling"},
             {"step": "bake-pie", "item": "squash filling", "remove": true},
             {"step": "bake-pie", "add": {"from": "sweet potato filling"}},
-            {"step": "bake-pie", "replace": ["scrape the squash filling", "scrape the filling"]}
+            {"step": "bake-pie", "replace": ["scrape the squash filling", "scrape the filling"]},
+            {
+              "recipe": {
+                "equipment": [
+                  {"item": "food processor"},
+                  {"item": "9-inch pie plate", "qty": "1", "grows": true},
+                  {"item": "microwave"},
+                  {"item": "baking sheet", "qty": "1", "grows": true},
+                  {"item": "medium saucepan", "qty": "1"}
+                ]
+              }
+            }
           ]
         },
         {
@@ -346,5 +372,5 @@
       ]
     }
   ],
-  "readersSkipped": [13, 17]
+  "readersSkipped": [13]
 }

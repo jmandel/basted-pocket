@@ -4,13 +4,6 @@
   "corrections": [
     "The page gives a total of 2 hours 20 minutes, which cannot include the 4 hours or more that the dough has to chill."
   ],
-  "misfits": [
-    {
-      "source": "had to transfer everything, crust and filling, into a 10” pan",
-      "problem": "A reader change cannot alter the equipment list.",
-      "did": "Changed the pan in the step, but the equipment still says 9-inch."
-    }
-  ],
   "recipes": [
     {
       "name": "Apple and Cream Pie",
@@ -57,7 +50,7 @@
           "id": "chill-dough",
           "part": "Dough",
           "title": "Chill the dough for at least 4 hours",
-          "instruction": "Divide the dough evenly between two pieces of plastic wrap. Wrap it tightly and flatten it into disks. Refrigerate for at least 4 hours, or preferably overnight.",
+          "instruction": "Divide the dough evenly between {2} pieces of plastic wrap. Wrap it tightly and flatten it into disks. Refrigerate for at least 4 hours, or preferably overnight.",
           "minutes": {"wait": 240, "atLeast": true},
           "ingredients": [{"from": "clumpy dough"}],
           "makes": "dough disks",
@@ -196,19 +189,19 @@
           "tried": [7, 8, 11, 15]
         },
         {
-          "says": "Do not skip the foil on the baking sheet, one reader says. A pie with uncrimped edges can leak a great deal, but that is only a problem if you have not prepared for it. The pie was a big hit.",
+          "says": "Do not skip the foil on the baking sheet, one reader says. A pie with uncrimped edges may weep colossally, but that is only a problem if you have not prepared for it. The pie was a big hit.",
           "tried": [2]
         },
         {
           "says": "After juice ran all over the foil, one reader says it is important to seal the edges, and to wrap the foil around the sides of the baking sheet. Another does not see how an unsealed crust could avoid leaking.",
           "said": [8, 7],
           "change": [
-            {"step": "top-pie", "replace": ["There is no need to crimp the crust or press the squares to seal.", "Seal the edges."]},
+            {"step": "top-pie", "replace": ["There is no need to crimp the crust or press the squares to seal. The edges will drape naturally as the pie bakes.", "Seal the edges."]},
             {"step": "heat-oven", "replace": ["Line a baking sheet with foil and", "Line a baking sheet with foil, wrapping it around the sides, and"]}
           ]
         },
         {
-          "says": "Next time, one reader would drain off most of the liquid from the cooked apples before adding the cream, because far too much spilled out in the oven.",
+          "says": "Next time, one reader would drain off most of the liquid from the cooked apples before adding the cream, because far too much spilled out in the oven. They had also used a different crust and about a third less sugar.",
           "said": [15],
           "change": [{"step": "fill-pie", "replace": ["Stir the sugars,", "Drain off most of the cooking liquid from the apples. Stir the sugars,"]}]
         },
@@ -227,7 +220,21 @@
         {
           "says": "A 9-inch pan was a disaster for one reader, who had to move the crust and filling into a 10-inch one. It still oozed and bubbled over a lot.",
           "tried": [11],
-          "change": [{"step": "roll-bottom", "replace": ["a 9-inch pie plate", "a 10-inch pie plate"]}]
+          "change": [
+            {"step": "roll-bottom", "replace": ["a 9-inch pie plate", "a 10-inch pie plate"]},
+            {
+              "recipe": {
+                "equipment": [
+                  {"item": "food processor", "note": "or make the dough by hand"},
+                  {"item": "large saucepan", "qty": "1"},
+                  {"item": "10-inch pie plate", "qty": "1", "grows": true},
+                  {"item": "rolling pin"},
+                  {"item": "baking sheet", "qty": "1", "grows": true, "note": "lined with foil"},
+                  {"item": "pastry brush"}
+                ]
+              }
+            }
+          ]
         },
         {
           "says": "The filling looked like far too much for one reader’s pie pan, so they baked the pie in a cast-iron pan that was slightly larger and deeper. It needed more dough, and the crust came out even flakier and crunchier.",
@@ -251,7 +258,7 @@
           ]
         },
         {
-          "says": "The dough was too dry for two readers. One, who thinks it may also have needed longer in the refrigerator, ended up with a crumbled mess. The other chilled it for 24 hours and found it hard to roll out, though the pie was delicious. They think they should have added at least 1 more tablespoon of water.",
+          "says": "The dough was too dry for two readers. One, who thinks it may also have needed longer in the refrigerator, ended up with a crumbled mess. The other chilled it for 24 hours and found it hard to roll out, though the pie was delicious. That second reader thinks they should have added at least 1 more tablespoon of water.",
           "tried": [6, 22],
           "change": [{"step": "make-dough", "item": "ice water", "set": {"qty": "7 tablespoons"}}]
         },
@@ -264,19 +271,23 @@
           "tried": [9]
         },
         {
-          "says": "The bottom crust was not soggy for several readers. One credits the preheated baking sheet and sautéing the apples first. Another thinks the preheated pan and their cast-iron pan may have helped, along with cooking off most of the moisture.",
+          "says": "The bottom crust was not soggy for several readers. One credits the preheated baking sheet. Another thinks it may be because most of the moisture is cooked off, and because of the apples’ natural pectins, and that the preheated sheet and their cast-iron pan may have helped too.",
           "tried": [4, 12, 13]
         },
         {
-          "says": "Several readers found the apples cooked through, or juicy, and not mushy. One had cooked theirs a little too long, and says to watch the time closely: they were not mushy, but a little too done when the pie was finished.",
+          "says": "Several readers’ apples were not mushy. They were firm but thoroughly cooked for one, and juicy for another, who credits sautéing them first. One more had cooked theirs a little too long, and says to watch the time closely: they were not mushy, but a little too done when the pie was finished.",
           "tried": [4, 13, 22, 15]
         },
         {
           "says": "When you cook the apples, one reader who always does so for pies says to stop as soon as they release their juices. The flavor is deeper, and the apples shrink less, so there is no big air gap under the top crust.",
-          "said": [25]
+          "said": [25],
+          "change": [
+            {"step": "cook-apples", "replace": ["until the apples are softened and lightly translucent on the edges, 10 to 12 minutes", "just until the apples release their juices"]},
+            {"step": "cook-apples", "minutes": null}
+          ]
         },
         {
-          "says": "One reader questions the baking time, and says that an hour to 70 minutes is enough, depending on the oven.",
+          "says": "The same reader questions the baking time, and says that an hour to 70 minutes is enough, depending on the oven.",
           "said": [25],
           "change": [
             {"step": "bake-pie", "replace": ["80 to 90 minutes", "60 to 70 minutes"]},
@@ -286,6 +297,10 @@
         {
           "says": "One reader makes a French apple pie another way. They cook the apples with sugar, covered, for about 10 minutes, then uncovered until the liquid has evaporated. Once cooled and covered with a top crust, the pie bakes for 20 minutes at 425°F and another 20 minutes at 325°F. They have had no trouble with mush, and say to be gentle with the apples as they cook.",
           "said": [17]
+        },
+        {
+          "says": "Cook the apples together with the rest of the filling, one reader advises, which is not how this recipe does it. They say the flavor is deeper, the filling sets properly and is not watery, and the bottom crust does not go soggy.",
+          "said": [16]
         },
         {
           "says": "Mix kinds of apples, several readers suggest from other pies. One mixes tart Granny Smith with sweeter ones such as Pink Lady, Braeburn or Cortland. Two mix Honeycrisp and Granny Smith, and one of those also says to think about how thick the slices are.",
@@ -339,7 +354,7 @@
           "against": [4]
         },
         {
-          "says": "One reader cut the top crust into rounds with a 3-inch biscuit cutter and laid them in a spiral. It was pretty, and a great way to vent the pie.",
+          "says": "One reader cut the top crust into rounds with a 3-inch biscuit cutter and laid them in a spiral. It was pretty, and a great way to vent the pie, with no excess dough to crimp.",
           "tried": [9],
           "change": [
             {"step": "top-pie", "replace": ["Roll the other disk of dough into a 12-inch square, then use a knife or pizza cutter to cut it into {=16} (3-inch) squares, or any shape you like. Do not worry if the squares are not precise. Shingle them over the apples, slightly overlapping, to cover.", "Roll out the other disk of dough, then cut it into rounds with a 3-inch biscuit cutter. Shingle them over the apples in a spiral, slightly overlapping, to cover."]},

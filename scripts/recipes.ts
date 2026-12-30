@@ -339,6 +339,7 @@ function check(overlay: Overlay, id: string): Result {
     });
     const buys = written.flatMap(r => r.buy ?? []);
     const boughtFrom = new Map<(typeof buys)[number], string[]>();
+    const matchedBuys = new Set<(typeof buys)[number]>();
     for (const item of lines) {
       if (/^(?:special )?equipment\b/i.test(item)) continue;
       const line = item.toLowerCase().replace(/[’‘]/g, "'").replace(/\b(\d+)-(?=\d\/\d|[½¼¾⅓⅔⅛⅜⅝⅞])/g, '$1 ');
@@ -354,6 +355,7 @@ function check(overlay: Overlay, id: string): Result {
         const mentioned = numbers(JSON.stringify([whole, rows.filter(r => whole.gives.includes(r.b.item)).map(r => r.b), written.flatMap(r => r.steps).map(s => s.instruction)]));
         const lost = [...numbers(line)].filter(n => !mentioned.has(n) && !corrected.has(n));
         if (lost.length) look.push(`"${item}" has ${lost.map(Number).join(' and ')}, which neither "buy" nor the rows it gives say`);
+        matchedBuys.add(whole);
         if (first && ![...numbers(whole.qty)].every(n => numbers(line).has(n))) boughtFrom.set(whole, [...(boughtFrom.get(whole) ?? []), item]);
         continue;
       }
@@ -385,7 +387,7 @@ function check(overlay: Overlay, id: string): Result {
       const inChoice = rows.some(r => r.choice && mine.includes(r.b));
       // Water or oil that only a step mentions is a row too, but not part of the listed amount.
       const inSteps = new Set(source.flatMap(r => r.steps).flatMap(s => measured(s.instruction)).map(m => m.n));
-      const covered = new Set(rows.filter(r => [...boughtFrom.keys()].some(w => w.gives.includes(r.b.item) && (!w.part || w.part === r.part))).map(r => r.b));
+      const covered = new Set(rows.filter(r => [...matchedBuys].some(w => w.gives.includes(r.b.item) && (!w.part || w.part === r.part))).map(r => r.b));
       const listed = [mine, mine.filter(b => !covered.has(b)), ...mine.filter(b => b.qty && measured(b.qty).some(m => inSteps.has(m.n))).map(x => mine.filter(b => b !== x))];
       // "70g butter, plus 15g extra" is 85 g in all.
       const extra = lines.flatMap(l => [l, ...[...l.matchAll(/\bplus (?:an extra )?(?=[\d½¼¾⅓⅔⅛])/gi)].map(m => l.slice(m.index! + m[0].length))]);

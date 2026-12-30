@@ -1,0 +1,320 @@
+{
+  "id": "45b19bdcd826496d",
+  "sourceHash": "de98bf9745c1",
+  "recipes": [
+    {
+      "name": "Chickpea Noodle Soup",
+      "yield": "Serves 4",
+      "totalMinutes": 30,
+      "equipment": [{"item": "large pot or Dutch oven", "qty": "1"}],
+      "steps": [
+        {
+          "id": "cook-vegetables",
+          "title": "Cook the vegetables",
+          "instruction": "Heat the oil in a large pot or Dutch oven over medium heat. Add the carrots, celery, onion, nutritional yeast, thyme sprigs or bay leaves, turmeric, and half of the dill or parsley. Season with salt and pepper. Cook, stirring occasionally, until the vegetables are softened and juicy, 7 to 10 minutes.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "extra-virgin olive oil"},
+            {"qty": "2 medium", "item": "carrots", "note": "cut into 1/2-inch pieces"},
+            {"qty": "2 stalks", "item": "celery", "note": "cut into 1/2-inch pieces"},
+            {"qty": "1 large", "item": "yellow onion", "note": "finely chopped"},
+            {"qty": "1/4 cup", "item": "nutritional yeast"},
+            {"or": [{"qty": "2 sprigs", "item": "fresh thyme"}, {"qty": "2", "item": "bay leaves", "unclear": true}]},
+            {"qty": "1/4 teaspoon", "item": "ground turmeric"},
+            {"or": [
+              {"qty": "1/4 cup", "item": "fresh dill", "note": "finely chopped"},
+              {"qty": "1/4 cup", "item": "fresh parsley", "note": "finely chopped"}
+            ]},
+            {"item": "salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The oil is generous on purpose. It makes the broth silky and helps carry the flavor of the vegetables and herbs. The nutritional yeast makes the broth savory, with the soul-satisfying properties of chicken bouillon."}
+          ],
+          "makes": "cooked vegetables",
+          "source": ["1.1", "1.2", "1.3", "intro.2", "intro.3"]
+        },
+        {
+          "id": "add-broth",
+          "title": "Add the broth and chickpeas and bring to a boil",
+          "instruction": "Add the water, broth and chickpeas to the pot. Bring to a boil over high heat. Season to taste with salt and pepper. The broth should be very flavorful at this point.",
+          "ingredients": [
+            {"from": "cooked vegetables"},
+            {"qty": "2 cups", "item": "water"},
+            {"qty": "4 cups", "item": "vegetable broth"},
+            {"qty": "2 (15-ounce) cans", "item": "canned chickpeas", "note": "drained and rinsed"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "makes": "boiling soup",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "cook-pasta",
+          "title": "Cook the pasta and finish the soup",
+          "instruction": "Add the pasta and cook, stirring occasionally, until tender, following the time on the package. Remove the thyme sprigs or bay leaves, and stir in the rest of the dill or parsley.",
+          "ingredients": [
+            {"from": "boiling soup"},
+            {"qty": "4 ounces", "item": "pasta", "note": "long and thin, preferably angel hair, broken into short pieces"},
+            {"or": [
+              {"qty": "1/4 cup", "item": "fresh dill", "note": "finely chopped"},
+              {"qty": "1/4 cup", "item": "fresh parsley", "note": "finely chopped"}
+            ]}
+          ],
+          "source": ["3.1", "3.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This quick vegan soup will remind you of chicken noodle soup, with its golden broth, creamy chickpeas and bouncy noodles.",
+          "source": ["intro.1"]
+        },
+        {
+          "title": "Which pasta",
+          "text": "You can use broken pieces of any long noodle, but angel hair is especially wonderful. It is delicate, soft and highly slurpable, like the fine egg noodles in many delis’ chicken noodle soup.",
+          "source": ["intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader finds the vegetables need a little longer to soften.",
+          "tried": [9],
+          "change": [{"step": "cook-vegetables", "replace": ["until the vegetables are softened and juicy, 7 to 10 minutes.", "until the vegetables are softened and juicy, a little longer than 7 to 10 minutes."]}]
+        },
+        {
+          "says": "Next time, one reader will cut the carrots and celery smaller and sauté them longer, to make the timing work better.",
+          "said": [7]
+        },
+        {
+          "says": "The recipe once called for another 2 cups of water by mistake, readers say, and it has been corrected. One reader took it for a typo and used 4 cups of broth and 2 cups of water. Another used all 6 cups of liquid, and it worked out well.",
+          "tried": [17, 19],
+          "said": [23, 26]
+        },
+        {
+          "says": "One reader used only 1 1/2 cups of water with the broth. They cooked their pasta separately.",
+          "tried": [1],
+          "change": [{"step": "add-broth", "item": "water", "set": {"qty": "1 1/2 cups"}}]
+        },
+        {
+          "says": "One reader found the soup bland, and the most tasteless recipe they have made from this site. Added spice did not save it. They think chicken stock might have helped, but they were cooking vegetarian.",
+          "tried": [6]
+        },
+        {
+          "says": "Two readers used homemade chicken stock in place of the vegetable broth.",
+          "tried": [5, 13],
+          "change": [
+            {"step": "add-broth", "item": "vegetable broth", "set": {"item": "chicken stock"}},
+            {"step": "add-broth", "replace": ["Add the broth and chickpeas and", "Add the stock and chickpeas and"]},
+            {"step": "add-broth", "replace": ["Add the water, broth and chickpeas", "Add the water, stock and chickpeas"]}
+          ]
+        },
+        {
+          "says": "Readers made the broth from Better Than Bouillon, liquid bouillon, or three Not Chick’n bouillon cubes, and all liked the soup.",
+          "tried": [3, 14, 21, 25]
+        },
+        {
+          "says": "One reader used 6 cups of stock, made from liquid bouillon, and found the soup really flavorful.",
+          "tried": [3],
+          "change": [
+            {"step": "add-broth", "item": "water", "remove": true},
+            {"step": "add-broth", "item": "vegetable broth", "set": {"qty": "6 cups"}},
+            {"step": "add-broth", "replace": ["Add the water, broth and chickpeas", "Add the broth and chickpeas"]}
+          ]
+        },
+        {
+          "says": "One reader makes this at least once a month with 6 cups of water and no broth, and finds it delicious.",
+          "tried": [16],
+          "change": [
+            {"step": "add-broth", "item": "vegetable broth", "remove": true},
+            {"step": "add-broth", "item": "water", "set": {"qty": "6 cups"}},
+            {"step": "add-broth", "replace": ["Add the broth and chickpeas and", "Add the water and chickpeas and"]},
+            {"step": "add-broth", "replace": ["Add the water, broth and chickpeas", "Add the water and chickpeas"]}
+          ]
+        },
+        {
+          "says": "One reader had no nutritional yeast, and put a Parmesan rind in to simmer with the broth.",
+          "tried": [10],
+          "change": [
+            {"step": "cook-vegetables", "item": "nutritional yeast", "remove": true},
+            {"step": "cook-vegetables", "replace": ["onion, nutritional yeast, thyme", "onion, thyme"]},
+            {"step": "cook-vegetables", "replace": [" The nutritional yeast makes the broth savory, with the soul-satisfying properties of chicken bouillon.", ""]},
+            {"step": "add-broth", "add": {"qty": "1", "item": "Parmesan rind"}},
+            {"step": "add-broth", "replace": ["Add the water, broth and chickpeas to the pot.", "Add the water, broth, chickpeas and Parmesan rind to the pot."]}
+          ]
+        },
+        {
+          "says": "Another reader, who is not vegetarian and has never tried nutritional yeast, used some packets of chicken broth concentrate that they really love.",
+          "tried": [2]
+        },
+        {"says": "Nutritional yeast adds body and a savory, cheesy flavor, one reader says.", "said": [24]},
+        {
+          "says": "Several readers used parsley. One of them had no dill, and used lots of it. Another used loads of dill, because they love it.",
+          "tried": [2, 4, 15, 25]
+        },
+        {
+          "says": "One reader combined parsley and dill. Next time they think they will use only dill, for more flavor.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader used dried dill during the cooking, and stirred in fresh chopped parsley to finish.",
+          "tried": [13],
+          "change": [
+            {"step": "cook-vegetables", "item": "fresh dill", "remove": true},
+            {"step": "cook-vegetables", "add": {"item": "dried dill", "note": "amount not given"}},
+            {"step": "cook-vegetables", "replace": ["turmeric, and half of the dill or parsley.", "turmeric and dried dill."]},
+            {"step": "cook-pasta", "item": "fresh dill", "remove": true},
+            {"step": "cook-pasta", "add": {"qty": "1/4 cup", "item": "fresh parsley", "note": "finely chopped"}},
+            {"step": "cook-pasta", "replace": ["stir in the rest of the dill or parsley", "stir in the parsley"]}
+          ]
+        },
+        {
+          "says": "Two readers used both thyme and bay leaf. One of them used a single bay leaf.",
+          "tried": [3, 16],
+          "change": [
+            {"step": "cook-vegetables", "item": "fresh thyme", "remove": true},
+            {"step": "cook-vegetables", "add": {"qty": "2 sprigs", "item": "fresh thyme"}},
+            {"step": "cook-vegetables", "add": {"qty": "1", "item": "bay leaf", "unclear": true}},
+            {"step": "cook-vegetables", "replace": ["thyme sprigs or bay leaves", "thyme sprigs, bay leaf"]},
+            {"step": "cook-pasta", "replace": ["Remove the thyme sprigs or bay leaves", "Remove the thyme sprigs and bay leaf"]}
+          ]
+        },
+        {
+          "says": "One reader used bay leaves, and might add a pinch or two of dried thyme next time.",
+          "said": [7],
+          "change": [
+            {"step": "cook-vegetables", "item": "fresh thyme", "remove": true},
+            {"step": "cook-vegetables", "add": {"qty": "2", "item": "bay leaves", "unclear": true}},
+            {"step": "cook-vegetables", "add": {"qty": "1 to 2 pinches", "item": "dried thyme"}},
+            {"step": "cook-vegetables", "replace": ["thyme sprigs or bay leaves", "bay leaves, dried thyme"]},
+            {"step": "cook-pasta", "replace": ["Remove the thyme sprigs or bay leaves", "Remove the bay leaves"]}
+          ]
+        },
+        {
+          "says": "Three readers added garlic. One sautéed fresh garlic with the onion before adding the other vegetables, and another grated it.",
+          "tried": [2, 3, 11],
+          "change": [
+            {"step": "cook-vegetables", "add": {"item": "garlic", "note": "amount not given"}},
+            {"step": "cook-vegetables", "replace": ["Add the carrots, celery, onion, nutritional yeast,", "Add the onion and garlic and sauté them first. Then add the carrots, celery, nutritional yeast,"]}
+          ]
+        },
+        {
+          "says": "One reader added diced chicken thighs and garlic, and reduced the liquid. It turned out delicious.",
+          "tried": [12]
+        },
+        {
+          "says": "Three readers added chile flakes. One of them also added extra turmeric, one extra nutritional yeast, and one shredded Parmesan, for a bit more flavor, though that reader finds the soup yummy as is.",
+          "tried": [2, 14, 27],
+          "change": [
+            {"step": "cook-vegetables", "add": {"item": "chile flakes", "note": "amount not given"}},
+            {"step": "cook-vegetables", "replace": ["Season with salt and pepper.", "Season with salt, pepper and chile flakes."]}
+          ]
+        },
+        {
+          "says": "One reader adds a pinch of cumin.",
+          "tried": [16],
+          "change": [
+            {"step": "cook-vegetables", "add": {"qty": "1 pinch", "item": "ground cumin"}},
+            {"step": "cook-vegetables", "replace": ["Season with salt and pepper.", "Season with salt, pepper and the cumin."]}
+          ]
+        },
+        {
+          "says": "A lot of black pepper is good at the end, one reader says.",
+          "tried": [7],
+          "change": [
+            {"step": "cook-pasta", "add": {"item": "black pepper", "note": "a lot"}},
+            {"step": "cook-pasta", "replace": ["stir in the rest of the dill or parsley.", "stir in the rest of the dill or parsley. Finish with a lot of black pepper."]}
+          ]
+        },
+        {
+          "says": "One reader used 4 carrots instead of 2.",
+          "tried": [19],
+          "change": [{"step": "cook-vegetables", "item": "carrots", "set": {"qty": "4 medium"}}]
+        },
+        {
+          "says": "The soup can take any vegetable, including asparagus, one reader says. Another calls it a great way to use up sad fridge vegetables.",
+          "tried": [10],
+          "said": [4]
+        },
+        {
+          "says": "One reader used 8 ounces of pasta instead of 4, with 4 cups of broth and 2 cups of water. Everyone enjoyed it, and they planned to double it for the next time, at the request of the kids.",
+          "tried": [17],
+          "change": [{"step": "cook-pasta", "item": "pasta", "set": {"qty": "8 ounces"}}]
+        },
+        {"says": "Straight pasta falls off the spoon too easily, says one reader who used a thin one, though not angel hair. They will try something different next time.", "tried": [29]},
+        {
+          "says": "Two readers used ditalini. One of them uses 1 cup, on the recommendation of America’s Test Kitchen, with 6 cups of liquid.",
+          "tried": [5, 16],
+          "change": [{"step": "cook-pasta", "item": "pasta", "set": {"item": "ditalini", "qty": "1 cup", "note": null}}]
+        },
+        {
+          "says": "One reader used 4 ounces of pastina, because they had no angel hair.",
+          "tried": [19],
+          "change": [{"step": "cook-pasta", "item": "pasta", "set": {"item": "pastina", "note": null}}]
+        },
+        {
+          "says": "If the soup does not need to be vegan, one reader suggests fine egg noodles, so that you do not have to break up pasta by hand.",
+          "said": [15],
+          "change": [
+            {"step": "cook-pasta", "item": "pasta", "set": {"item": "egg noodles", "note": "fine"}},
+            {"step": "cook-pasta", "replace": ["Cook the pasta and", "Cook the noodles and"]},
+            {"step": "cook-pasta", "replace": ["Add the pasta", "Add the noodles"]}
+          ]
+        },
+        {"says": "One reader found a thin whole-wheat spaghetti that worked perfectly. Another used spaetzle from Aldi.", "tried": [7, 14]},
+        {
+          "says": "One reader used gluten-free elbows, and cooked them separately before adding them to the soup.",
+          "tried": [1],
+          "change": [
+            {"step": "cook-pasta", "item": "pasta", "set": {"note": "gluten-free elbows, cooked separately"}},
+            {"step": "cook-pasta", "replace": ["Cook the pasta and finish", "Add the cooked pasta and finish"]},
+            {"step": "cook-pasta", "replace": ["Add the pasta and cook, stirring occasionally, until tender, following the time on the package.", "Add the cooked pasta to the soup."]}
+          ]
+        },
+        {
+          "says": "One reader used cooked wild rice in place of the pasta.",
+          "tried": [25],
+          "change": [
+            {"step": "cook-pasta", "item": "pasta", "set": {"item": "wild rice", "qty": null, "note": "cooked, amount not given"}},
+            {"step": "cook-pasta", "replace": ["Cook the pasta and finish", "Add the wild rice and finish"]},
+            {"step": "cook-pasta", "replace": ["Add the pasta and cook, stirring occasionally, until tender, following the time on the package.", "Add the cooked wild rice to the soup."]}
+          ]
+        },
+        {
+          "says": "Two readers cooked their own chickpeas. One used a pressure cooker, and thinks the taste is much better than canned. The other did not see any skins.",
+          "tried": [7, 25]
+        },
+        {
+          "says": "One reader poured in the whole contents of the chickpea cans instead of straining them. They used Eden brand, and not one chickpea skin surfaced in the soup.",
+          "tried": [19],
+          "change": [{"step": "add-broth", "item": "canned chickpeas", "set": {"note": "with their liquid"}}]
+        },
+        {
+          "says": "One reader will try cannellini beans instead of chickpeas next time, because they like their creaminess.",
+          "said": [5],
+          "change": [
+            {"step": "add-broth", "item": "canned chickpeas", "set": {"item": "canned cannellini beans"}},
+            {"step": "add-broth", "replace": ["Add the broth and chickpeas and", "Add the broth and beans and"]},
+            {"step": "add-broth", "replace": ["Add the water, broth and chickpeas", "Add the water, broth and beans"]}
+          ]
+        },
+        {
+          "says": "One reader topped the soup with grated vegan Parmesan (Violife) and a sprinkle more nutritional yeast, salt and pepper, and served it with fresh-baked sesame bread.",
+          "tried": [19]
+        },
+        {
+          "says": "A squeeze of lemon would also be nice, one reader thinks.",
+          "said": [27],
+          "change": [
+            {"step": "cook-pasta", "add": {"item": "lemon", "note": "a squeeze"}},
+            {"step": "cook-pasta", "replace": ["stir in the rest of the dill or parsley.", "stir in the rest of the dill or parsley. Finish with a squeeze of lemon."]}
+          ]
+        },
+        {"says": "One reader made a half batch, just for themselves. Another says it would easily halve.", "tried": [2], "said": [15]},
+        {"says": "One reader found the soup filling enough for a meal.", "tried": [5]},
+        {"says": "One reader who wanted a nostalgic chicken noodle soup says this delivered. They made it exactly as written, but with Better Than Bouillon, and their preschooler even ate it.", "tried": [21]}
+      ]
+    }
+  ],
+  "readersSkipped": [8, 18, 20, 22, 28]
+}

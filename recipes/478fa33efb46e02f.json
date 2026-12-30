@@ -31,8 +31,8 @@
         {
           "id": "char-scallions",
           "during": "boil-potatoes",
-          "title": "Char one bunch of scallions and slice the other",
-          "instruction": "Heat the broiler. Arrange 1 bunch of the scallions, left whole, on a sheet pan. Thinly slice the other bunch and set the slices aside for serving. Season the whole scallions with salt and pepper, and drizzle them very lightly with olive oil. Broil until charred, 3 to 7 minutes, tossing occasionally. Transfer to a cutting board to cool, then chop coarsely and set aside.",
+          "title": "Char half of the scallions and slice the rest",
+          "instruction": "Heat the broiler. Arrange half of the scallions, left whole, on a sheet pan. Thinly slice the other half and set the slices aside for serving. Season the whole scallions with salt and pepper, and drizzle them very lightly with olive oil. Broil until charred, 3 to 7 minutes, tossing occasionally. Transfer to a cutting board to cool, then chop coarsely and set aside.",
           "minutes": {"active": 3},
           "ingredients": [
             {"qty": "1 bunch", "item": "scallions", "note": "trimmed, left whole"},
@@ -176,10 +176,7 @@
             {"step": "char-scallions", "item": "scallions", "remove": true},
             {"step": "char-scallions", "item": "scallions", "remove": true},
             {"step": "char-scallions", "add": {"qty": "2 bunches", "item": "scallions", "note": "trimmed, left whole"}},
-            {"step": "char-scallions", "add": {"qty": "2 bunches", "item": "scallions", "note": "trimmed, thinly sliced"}},
-            {"step": "char-scallions", "replace": ["Char one bunch of scallions and slice the other", "Char half of the scallions and slice the rest"]},
-            {"step": "char-scallions", "replace": ["Arrange 1 bunch of the scallions, left whole,", "Arrange half of the scallions, left whole,"]},
-            {"step": "char-scallions", "replace": ["Thinly slice the other bunch", "Thinly slice the rest"]}
+            {"step": "char-scallions", "add": {"qty": "2 bunches", "item": "scallions", "note": "trimmed, thinly sliced"}}
           ]
         },
         {
@@ -187,8 +184,9 @@
           "said": [21],
           "change": [
             {"step": "char-scallions", "item": "scallions", "set": {"qty": "2 bunches"}},
-            {"step": "char-scallions", "replace": ["Char one bunch of scallions and slice the other", "Char two bunches of scallions and slice another"]},
-            {"step": "char-scallions", "replace": ["Arrange 1 bunch of the scallions, left whole,", "Arrange {2 bunches} of the scallions, left whole,"]},
+            {"step": "char-scallions", "replace": ["Char half of the scallions and slice the rest", "Char most of the scallions and slice the rest"]},
+            {"step": "char-scallions", "replace": ["Arrange half of the scallions, left whole,", "Arrange {2 bunches} of the scallions, left whole,"]},
+            {"step": "char-scallions", "replace": ["Thinly slice the other half", "Thinly slice the remaining {1 bunch}"]},
             {"step": "dress-potatoes", "item": "charred scallions", "remove": true},
             {"step": "dress-potatoes", "replace": ["Add the hot potatoes and charred scallions", "Add the hot potatoes"]},
             {"step": "finish-salad", "add": {"from": "charred scallions"}},
@@ -213,9 +211,9 @@
           "said": [21],
           "change": [
             {"step": "char-scallions", "add": {"item": "ice water", "note": "for curling the scallion slices"}},
-            {"step": "char-scallions", "replace": ["Thinly slice the other bunch and set the slices aside for serving.", "Thinly slice the other bunch into ice water, so that the slices curl, and set them aside."]},
+            {"step": "char-scallions", "replace": ["Thinly slice the other half and set the slices aside for serving.", "Thinly slice the other half into ice water, so that the slices curl, and set them aside."]},
             {"step": "dress-potatoes", "add": {"from": "raw scallion slices"}},
-            {"step": "dress-potatoes", "add": {"qty": "1/2 cup", "item": "fresh dill", "note": "chopped"}},
+            {"step": "dress-potatoes", "add": {"item": "fresh dill", "note": "freshly chopped, amount not given"}},
             {"step": "dress-potatoes", "replace": ["add more salt and lemon juice if needed.", "add more salt and lemon juice if needed. Drain the raw scallion slices and toss them in with the dill."]},
             {"step": "cool-salad", "replace": ["Cool for at least 1 hour", "Refrigerate for 24 hours"]},
             {"step": "cool-salad", "replace": ["Let the salad cool to room temperature for at least 1 hour before serving, or refrigerate it for up to 24 hours.", "Refrigerate the salad for 24 hours, then let it come to room temperature."]},
