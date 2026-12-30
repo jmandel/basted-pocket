@@ -1,6 +1,13 @@
 {
   "id": "6d0677aac71c154f",
   "sourceHash": "eb2e29506052",
+  "misfits": [
+    {
+      "source": "8 ounces graham crackers (about 2 sleeves)",
+      "problem": "The site cannot read \"sleeves\" as an amount, so it cannot go in \"also\".",
+      "did": "Wrote \"about two sleeves\" in the note, where it does not scale."
+    }
+  ],
   "recipes": [
     {
       "name": "Delicata Squash Pie",
@@ -28,7 +35,7 @@
           "title": "Heat the oven and make the crumbs",
           "instruction": "Heat the oven to 350°F. Put the graham crackers, sugar and salt in the bowl of a food processor and pulse to medium to fine crumbs, about 20 long pulses. You should have about {2 cups}. Add the melted butter and pulse to combine.",
           "ingredients": [
-            {"qty": "8 ounces", "also": "about 2 sleeves", "item": "graham crackers"},
+            {"qty": "8 ounces", "item": "graham crackers", "note": "about two sleeves"},
             {"qty": "2 tablespoons", "item": "sugar"},
             {"qty": "1/2 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"},
             {"qty": "1/2 cup", "also": "113 g", "item": "unsalted butter", "note": "melted and cooled slightly"}
@@ -159,7 +166,7 @@
           "said": [20],
           "change": [
             {"step": "steam-squash", "replace": ["You do not have to peel it, because the skin is surprisingly delicate. ", ""]},
-            {"step": "puree-squash", "replace": ["Transfer the steamed squash to", "Scrape the steamed squash off its skin and transfer it to"]}
+            {"step": "puree-squash", "replace": ["Transfer the steamed squash to", "Scrape the steamed squash off its skin. Transfer it to"]}
           ]
         },
         {
@@ -215,8 +222,8 @@
           "tried": [2],
           "change": [
             {"step": "simmer-rings", "item": "sugar", "set": {"qty": "1 cup", "also": null}},
-            {"step": "simmer-rings", "item": "water", "set": {"qty": "2 cups", "note": "not quite all of it"}},
-            {"step": "simmer-rings", "replace": ["the {1 cup} of water", "almost all of the {2 cups} of water"]}
+            {"step": "simmer-rings", "item": "water", "set": {"qty": "almost 2 cups"}},
+            {"step": "simmer-rings", "replace": ["the {1 cup} of water", "the water"]}
           ]
         },
         {
@@ -229,9 +236,10 @@
         },
         {
           "says": "The crust shrinks as it bakes, two readers found. One reader’s did not reach all the way up the side of the pan, so the pie was more like a tart. They say to make 1 1/2 times the amount of crust. A third would also add more graham crackers.",
-          "tried": [9, 14, 22],
+          "tried": [9, 14],
+          "said": [22],
           "change": [
-            {"step": "make-crumbs", "item": "graham crackers", "set": {"qty": "12 ounces", "also": "about 3 sleeves"}},
+            {"step": "make-crumbs", "item": "graham crackers", "set": {"qty": "12 ounces", "note": null}},
             {"step": "make-crumbs", "item": "sugar", "set": {"qty": "3 tablespoons"}},
             {"step": "make-crumbs", "item": "kosher salt", "set": {"qty": "3/4 teaspoon"}},
             {"step": "make-crumbs", "item": "unsalted butter", "set": {"qty": "3/4 cup", "also": null}},
@@ -248,15 +256,15 @@
           "tried": [6, 10],
           "said": [18],
           "change": [
-            {"step": "make-crumbs", "item": "graham crackers", "set": {"item": "ginger snaps", "also": null, "note": "thin ones"}},
+            {"step": "make-crumbs", "item": "graham crackers", "set": {"item": "ginger snaps", "note": "thin ones"}},
             {"step": "make-crumbs", "replace": ["Put the graham crackers,", "Put the ginger snaps,"]}
           ]
         },
         {
-          "says": "Two readers have paired a Biscoff or other cookie crust with pumpkin pie, not this one, and it was a success. One says the crust would not need the added sugar.",
+          "says": "Two readers have used a Biscoff cookie crust for pumpkin pie, though not for this one, and it was a success. One says the crust would not need the added sugar.",
           "said": [19, 21],
           "change": [
-            {"step": "make-crumbs", "item": "graham crackers", "set": {"item": "Biscoff cookies", "also": null}},
+            {"step": "make-crumbs", "item": "graham crackers", "set": {"item": "Biscoff cookies", "note": null}},
             {"step": "make-crumbs", "item": "sugar", "remove": true},
             {"step": "make-crumbs", "replace": ["Put the graham crackers, sugar and salt", "Put the Biscoff cookies and salt"]}
           ]
@@ -291,12 +299,9 @@
           ]
         },
         {
-          "says": "The pie was a little too sweet for one reader, whose squash was sweet, and they will try a little less sugar next time. Another reduced the sugar a little, and found the flavor very good.",
-          "tried": [3, 23]
-        },
-        {
-          "says": "One reader found it not too sweet. They had roasted the squash, and otherwise made the pie as written.",
-          "tried": [7]
+          "says": "The pie was a little too sweet for one reader, whose squash was sweet, and they will try a little less sugar next time. Another reduced the sugar a little, and found the flavor very good. A third found it not too sweet. They had roasted the squash, and otherwise made the pie as written.",
+          "tried": [3, 23],
+          "against": [7]
         },
         {
           "says": "One reader used sweet potatoes instead of squash, and it was perfect. They microwaved them and weighed out 1 pound of flesh.",
@@ -310,7 +315,7 @@
               "step": "steam-squash",
               "replace": [
                 "Trim off the ends of the squash and discard them, then quarter and core the squash. You do not have to peel it, because the skin is surprisingly delicate. Fill a large saucepan with 2 inches of water and put a steamer basket inside. Bring the water to a boil over high heat and add the squash quarters. Lower the heat to medium, cover with a fitted lid and steam until the squash is tender, about 15 minutes.",
-                "Microwave the sweet potatoes until tender, then weigh out {1 pound} of the flesh."
+                "Microwave the sweet potatoes, then weigh out {1 pound} of the flesh."
               ]
             },
             {"step": "steam-squash", "minutes": {"wait": "until ready"}},
@@ -318,7 +323,7 @@
             {"step": "puree-squash", "item": "steamed squash", "remove": true},
             {"step": "puree-squash", "add": {"from": "cooked sweet potatoes"}},
             {"step": "puree-squash", "replace": ["Cool and purée the squash", "Cool and purée the sweet potatoes"]},
-            {"step": "puree-squash", "replace": ["Transfer the steamed squash", "Transfer the sweet potatoes"]},
+            {"step": "puree-squash", "replace": ["Transfer the steamed squash to the bowl of a food processor and let it cool", "Transfer the sweet potatoes to the bowl of a food processor and let them cool"]},
             {"step": "puree-squash", "replace": [" You should have about {1 cup}.", ""]},
             {"step": "puree-squash", "makes": "sweet potato purée"},
             {"step": "blend-filling", "item": "squash purée", "remove": true},
@@ -332,11 +337,7 @@
         },
         {
           "says": "One reader made it with kabocha squash and tiled the candied squash on top. They had not tasted it yet when they wrote.",
-          "tried": [12],
-          "change": [
-            {"step": "steam-squash", "item": "delicata squash", "set": {"item": "kabocha squash", "qty": null, "also": null, "note": "amount not given"}},
-            {"step": "cut-rings", "item": "delicata squash", "set": {"item": "kabocha squash", "qty": null, "also": null, "note": "amount not given"}}
-          ]
+          "tried": [12]
         },
         {
           "says": "It is so much easier than using fresh pumpkin or butternut, one reader says.",

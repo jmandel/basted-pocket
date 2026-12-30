@@ -16,7 +16,7 @@
         {
           "id": "cook-rice",
           "part": "Rice",
-          "title": "Heat the oven and cook the rice for 30 minutes",
+          "title": "Heat the oven and cook the rice",
           "instruction": "Heat the oven to 375°F. In a medium saucepan, combine the rice and water and bring to a boil. Cover and simmer gently over low heat until all of the liquid is absorbed, about 20 minutes. Turn off the heat and let the rice stand, still covered, for 10 minutes. Fluff with a fork.",
           "minutes": {"wait": 30},
           "ingredients": [
@@ -57,7 +57,7 @@
             {"qty": "4 teaspoons", "item": "white miso"},
             {"from": "miso-butter bread crumbs"}
           ],
-          "makes": "topped cod",
+          "makes": "topped fish",
           "source": ["3.1", "3.2", "3.3", "3.4"]
         },
         {
@@ -67,8 +67,8 @@
           "title": "Roast the cod",
           "instruction": "Roast until the top is golden and the fish is cooked through to an internal temperature of 145°F, about 12 to 14 minutes.",
           "minutes": {"wait": 12},
-          "ingredients": [{"from": "topped cod"}],
-          "makes": "baked cod",
+          "ingredients": [{"from": "topped fish"}],
+          "makes": "baked fish",
           "source": ["3.5"]
         },
         {
@@ -83,7 +83,7 @@
             {"item": "kosher salt", "note": "to season"},
             {"item": "black pepper", "note": "to season"},
             {"qty": "1 tablespoon", "item": "lemon juice"},
-            {"from": "baked cod"},
+            {"from": "baked fish"},
             {"from": "cooked brown rice"}
           ],
           "source": ["4.1", "4.2", "4.3", "4.4"]
@@ -102,7 +102,6 @@
           "tried": [12, 28],
           "change": [
             {"step": "cook-rice", "replace": ["about 20 minutes", "about 45 minutes"]},
-            {"step": "cook-rice", "replace": ["cook the rice for 30 minutes", "cook the rice for 55 minutes"]},
             {"step": "cook-rice", "minutes": {"wait": 55}}
           ]
         },
@@ -233,7 +232,7 @@
                 "Bake uncovered until the fish is cooked through to an internal temperature of 145°F, then put it under the broiler to crunch up the miso paste."
               ]
             },
-            {"step": "roast-cod", "minutes": null}
+            {"step": "roast-cod", "minutes": {"wait": "until ready"}}
           ]
         },
         {
