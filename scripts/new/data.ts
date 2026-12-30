@@ -236,7 +236,7 @@ export function sourceSentences(id: string, scraped: Recipe[]): Map<string, stri
     const parts = [...sentences([{ name: '', steps: [{ instruction: t }] }]).values()];
     return [[`${kind}.${k + 1}`, t] as const, ...(parts.length > 1 ? parts.map((p, m) => [`${kind}.${k + 1}.${m + 1}`, p] as const) : [])];
   });
-  return new Map([...steps, ...[...first].map(([n, s]) => [n.replace(/^1\./, 'intro.'), s] as const), ...numbered(page, 'page'), ...numbered(again, 'live')]);
+  return new Map([...steps, ...[...first].map(([n, s]) => [n.replace(/^1\./, 'intro.'), s] as const), ...numbered(page, 'page'), ...numbered(again, 'live'), ...scraped.flatMap(r => r.lines!).map((l, k) => [`line.${k + 1}`, l.item] as const)]);
 }
 
 export const hashRecipes = (recipes: Recipe[]) =>

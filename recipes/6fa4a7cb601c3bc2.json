@@ -1,0 +1,167 @@
+{
+  "id": "6fa4a7cb601c3bc2",
+  "sourceHash": "43d4995737a9",
+  "recipes": [
+    {
+      "name": "Shanghai Scallion Flatbread (Qiāng Bǐng)",
+      "yield": "Serves 6",
+      "totalMinutes": 180,
+      "equipment": [
+        {"item": "large flat-bottomed nonstick or cast-iron pan with a lid, such as a 12-inch cast-iron pan", "qty": "1", "grows": true},
+        {"item": "rolling pin"},
+        {"item": "bench scraper or large spatula"}
+      ],
+      "steps": [
+        {
+          "id": "mix-dough",
+          "title": "Mix the dough",
+          "instruction": "In a large mixing bowl, combine the flour, yeast and sugar. Pour in the tepid water and work it into the flour gradually with chopsticks or a rubber spatula. The dough will be sticky and slightly wet, but still workable. Do your best not to add any more flour from this point on.",
+          "ingredients": [
+            {"qty": "2 cups", "item": "all-purpose flour"},
+            {"or": [{"qty": "1 teaspoon", "item": "active dry yeast"}, {"qty": "1 teaspoon", "item": "instant yeast"}]},
+            {"qty": "2 teaspoons", "item": "sugar"},
+            {"qty": "3/4 cup", "item": "water", "note": "tepid"}
+          ],
+          "makes": "sticky dough",
+          "source": ["1.1", "1.2", "1.3", "page.14", "page.15"]
+        },
+        {
+          "id": "proof-dough",
+          "title": "Knead, then proof 60 to 90 minutes",
+          "instruction": "Knead the dough until it forms a soft, smooth ball. Cover the mixing bowl with a damp kitchen towel and leave the dough to proof in a warm spot until it triples in size, 60 to 90 minutes.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "sticky dough"}],
+          "asides": [{"kind": "know", "text": "The author’s warm spot is the microwave. The bowl goes in next to a large mug of just-boiled water, with the door closed."}],
+          "makes": "proofed dough",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "knead-in-seasonings",
+          "title": "Knead in the seasonings",
+          "instruction": "Add the salt, white pepper, and the Sichuan peppercorns or five-spice powder, if using, to the dough. Knead for another 5 minutes, until everything is well combined. If the dough is so sticky that it is difficult to work with, oil your hands rather than using more flour.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "proofed dough"},
+            {"qty": "1 teaspoon", "item": "sea salt"},
+            {"qty": "1/2 teaspoon", "item": "white pepper", "note": "ground"},
+            {"or": [{"qty": "1/4 teaspoon", "item": "Sichuan peppercorn", "note": "ground"}, {"qty": "1/4 teaspoon", "item": "Chinese five-spice powder"}], "optional": true},
+            {"item": "neutral oil", "note": "for your hands, if needed"}
+          ],
+          "makes": "seasoned dough",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "rest-dough",
+          "title": "Rest the dough 15 minutes",
+          "instruction": "Cover the dough with the towel again and let it rest on the counter for another 15 minutes.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "seasoned dough"}],
+          "makes": "rested dough",
+          "source": ["4.1"]
+        },
+        {
+          "id": "chop-scallions",
+          "during": "rest-dough",
+          "title": "Chop the scallions",
+          "instruction": "Chop the scallions very finely. They must be small to spread evenly throughout the pancake and release more flavor.",
+          "ingredients": [{"qty": "3", "also": "about 1/2 cup", "item": "scallions", "note": "finely chopped"}],
+          "makes": "chopped scallions",
+          "source": ["4.2"]
+        },
+        {
+          "id": "roll-out-dough",
+          "title": "Roll the dough into a thin rectangle",
+          "instruction": "Knead the dough one more time for 2 minutes to get rid of any air bubbles. Lightly brush a clean, flat work surface, such as a counter or cutting board, with oil. With an oiled rolling pin, roll the dough into a thin rectangle a little less than ¼ inch (0.6 cm) thick.",
+          "ingredients": [{"from": "rested dough"}, {"item": "neutral oil", "note": "for the work surface and rolling pin"}],
+          "makes": "rectangle of dough",
+          "source": ["5.1", "5.2", "5.3"]
+        },
+        {
+          "id": "roll-up-log",
+          "title": "Add the scallions and roll up",
+          "instruction": "Brush the dough with a thin layer of oil and cover it evenly with the scallions. Roll it up lengthwise into a tight log.",
+          "ingredients": [{"from": "rectangle of dough"}, {"item": "neutral oil", "note": "for brushing"}, {"from": "chopped scallions"}],
+          "makes": "scallion log",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "shape-circle",
+          "title": "Coil the log and press it into a 10-inch circle",
+          "instruction": "Roll the log into a thinner tube, which also helps reduce air pockets. Roll the tube into a spiral to form a thick disc, and tuck the end underneath. With your hands and a rolling pin, press the disc down into a 10-inch circle.",
+          "ingredients": [{"from": "scallion log"}],
+          "makes": "dough circle",
+          "source": ["7.1", "7.2", "8.1"]
+        },
+        {
+          "id": "coat-with-sesame",
+          "title": "Coat both sides with sesame seeds",
+          "instruction": "Sprinkle the top of the dough circle liberally with sesame seeds, making sure the entire surface is covered. Press the seeds into the dough with the palm of your hand. The circle will be very soft, so use a bench scraper or a large spatula to help you flip it over. Cover the other side with sesame seeds and press them in too.",
+          "ingredients": [{"from": "dough circle"}, {"qty": "2 to 3 tablespoons", "item": "sesame seeds", "note": "raw"}],
+          "makes": "sesame-coated dough",
+          "source": ["8.2", "8.3", "8.4"]
+        },
+        {
+          "id": "rest-in-pan",
+          "title": "Rest in the oiled pan 20 minutes, heat off",
+          "instruction": "Add the oil to a large flat-bottomed nonstick or cast-iron pan with a lid (the author uses a 12-inch cast-iron pan) and spread it evenly across the surface. Lay the dough circle over your rolling pin to transfer it, and place it in the pan. Cover the pan and let the dough rest for another 20 minutes, without turning on the heat.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"qty": "3 tablespoons", "item": "neutral oil"}, {"from": "sesame-coated dough"}],
+          "makes": "rested flatbread in the pan",
+          "source": ["9.1", "9.2", "9.3", "9.4"]
+        },
+        {
+          "id": "cook-first-side",
+          "title": "Cook the first side, covered, 12 minutes",
+          "instruction": "With the lid still on, turn the heat on to medium. Set a timer for 12 minutes, then open the lid and check the bottom of the flatbread. It is ready to flip when it is evenly golden brown.",
+          "minutes": {"wait": 12},
+          "ingredients": [{"from": "rested flatbread in the pan"}],
+          "makes": "half-cooked flatbread",
+          "source": ["10.1", "10.2", "10.3", "10.4"]
+        },
+        {
+          "id": "cook-second-side",
+          "title": "Flip and cook 6 minutes more",
+          "instruction": "Flip the flatbread, cover the pan again, and cook for another 6 minutes.",
+          "minutes": {"wait": 6},
+          "ingredients": [{"from": "half-cooked flatbread"}],
+          "makes": "cooked flatbread",
+          "source": ["10.4"]
+        },
+        {
+          "id": "crisp-crust",
+          "title": "Uncover to crisp the crust, then slice",
+          "instruction": "Take off the lid and cook for another few minutes to dry out the crust. The flatbread is done when both sides are a deep golden brown and the outer crust is crisp. It should sound hollow when you tap on it. Slice and serve.",
+          "ingredients": [{"from": "cooked flatbread"}],
+          "source": ["11.1", "11.2", "11.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Qiāng bǐng",
+          "text": "This is a thick, leavened pancake cooked on a griddle rather than baked, with a crisp sesame crust and a soft, fluffy middle. It smells much like a regular scallion pancake. In thickness and in its oil-crisped crust it is quite similar to focaccia, but it is much softer and has a hint of sweetness. The author grew up with it in the Shanghai area, and there are different variations across China.",
+          "source": ["intro.1", "page.1", "page.3", "page.4", "page.9", "page.10"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader recommends medium-low heat instead of medium, having read in the comments that most people burnt theirs. They started at 4 on an electric flat-top stove, in a cast-iron pan, and still had a few burnt spots.",
+          "tried": [1],
+          "change": [{"step": "cook-first-side", "replace": ["turn the heat on to medium.", "turn the heat on to medium-low."]}]
+        },
+        {
+          "says": "One reader started a little below medium in a cast-iron pan, and at 12 minutes the bottom was largely burned. They turned the heat lower after flipping, but the second side was burned at 9 minutes, when the inside of the bread was at 207°F. The bread was still soft but chewy with great flavor, and they will watch it more closely next time. They asked whether it could be finished in the oven.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader asked how to keep the second side from burning where the bread puffs up while the first side cooks, and whether to flatten it so that all of it touches the pan. Nobody answered.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader, who has made this a few times, enjoys it with many different meals, not just with Chinese soups and stir-fries.",
+          "tried": [2]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [5, 6]
+}

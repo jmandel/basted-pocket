@@ -1,0 +1,123 @@
+{
+  "id": "6661ea4cdf05d411",
+  "sourceHash": "cbabc9aeca0a",
+  "misfits": [
+    {
+      "source": "fill up to the 600ml mark with boiling water",
+      "problem": "The amount is a level in a jug that already holds the mushrooms, not a measure of water, so it cannot be a \"qty\".",
+      "did": "Gave the mark in the instruction and listed the water without an amount."
+    },
+    {
+      "source": "1 glass white wine",
+      "problem": "The site has no unit called a glass.",
+      "did": "Left out \"qty\" and put \"a glass\" in the note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Walkers’ Wild Mushroom, Bacon and Barley Broth",
+      "yield": "Serves 6",
+      "totalMinutes": 95,
+      "equipment": [
+        {"item": "large saucepan with a lid"},
+        {"item": "measuring jug, at least 600 ml"},
+        {"item": "slotted spoon"}
+      ],
+      "steps": [
+        {
+          "id": "fry-bacon",
+          "title": "Fry the bacon until golden",
+          "instruction": "Put a large saucepan over medium heat. Sizzle the bacon until golden, 10 minutes, stirring now and then.",
+          "minutes": {"active": 10},
+          "ingredients": [{"qty": "1 (200 g) package", "item": "bacon", "note": "lardons or slices"}],
+          "makes": "golden bacon",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "chop-vegetables",
+          "during": "fry-bacon",
+          "title": "Chop the vegetables",
+          "instruction": "While the bacon cooks, chop the onions, carrots and celery into smallish pieces.",
+          "ingredients": [
+            {"qty": "2", "item": "onions"},
+            {"qty": "4 medium", "item": "carrots"},
+            {"qty": "3 sticks", "item": "celery"}
+          ],
+          "makes": "chopped vegetables",
+          "source": ["1.3"]
+        },
+        {
+          "id": "cook-vegetables",
+          "title": "Cook the vegetables with the bacon",
+          "instruction": "When the bacon is ready, stir in the chopped vegetables, garlic, rosemary and thyme. Cover and cook gently for 10 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "golden bacon"},
+            {"from": "chopped vegetables"},
+            {"qty": "2 cloves", "item": "garlic", "note": "crushed"},
+            {"qty": "1 sprig", "item": "fresh rosemary"},
+            {"qty": "1 sprig", "item": "fresh thyme"}
+          ],
+          "makes": "soup base",
+          "source": ["1.4"]
+        },
+        {
+          "id": "soak-mushrooms",
+          "during": "cook-vegetables",
+          "title": "Soak the dried mushrooms",
+          "instruction": "Meanwhile, put the mushrooms in a measuring jug, then fill it up to the {600 ml} mark with boiling water. Leave to soak for 10 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"or": [{"qty": "1 (30 g) package", "item": "dried porcini"}, {"qty": "1 (30 g) package", "item": "dried mixed wild mushrooms"}]},
+            {"item": "water", "note": "boiling"}
+          ],
+          "makes": ["soaked mushrooms", "mushroom liquid"],
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "fry-mushrooms",
+          "title": "Fry the mushrooms and boil down the wine",
+          "instruction": "Lift the mushrooms out of their liquid with a slotted spoon and roughly chop them. Keep the liquid. Turn up the heat under the pan, add the mushrooms and fry for 1 minute. Pour in the wine and let it evaporate right down.",
+          "ingredients": [{"from": "soaked mushrooms"}, {"from": "soup base"}, {"item": "white wine", "note": "a glass"}],
+          "makes": "mushroom and bacon base",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "simmer-barley",
+          "title": "Simmer with the barley 40 minutes",
+          "instruction": "Pour the mushroom liquid from the jug into the pan, but leave the last drops behind, as they can be gritty. Add the stock and barley. Simmer for 40 minutes, until the barley is tender. Lift out the thyme and rosemary stalks.",
+          "minutes": {"wait": 40},
+          "ingredients": [
+            {"from": "mushroom and bacon base"},
+            {"from": "mushroom liquid"},
+            {"qty": "1 1/2 liters", "item": "chicken stock"},
+            {"qty": "175 g", "item": "pearl barley", "note": "well rinsed"}
+          ],
+          "makes": "barley soup",
+          "source": ["3.3", "3.4", "3.5", "3.6"]
+        },
+        {
+          "id": "finish",
+          "title": "Add the greens and serve",
+          "instruction": "When you are ready to serve, finely shred the greens or cabbage and simmer them in the soup for 5 minutes, until tender. Season to taste. Serve with the cheese for sprinkling over the top, and crusty bread and butter.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "barley soup"},
+            {"or": [{"qty": "1 small head", "item": "spring greens", "unclear": true}, {"qty": "1 piece", "item": "Savoy cabbage"}]},
+            {"item": "Parmesan", "note": "or any strong hard cheese, grated, for serving"},
+            {"item": "crusty bread", "note": "for serving"},
+            {"item": "butter", "note": "for serving"}
+          ],
+          "source": ["4.1", "4.2", "intro.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Make ahead",
+          "text": "The soup can be made up to 2 days ahead, or frozen for up to 1 month. The barley thickens it over time, so it will need loosening with a little more stock.",
+          "source": ["3.7", "3.8"]
+        }
+      ]
+    }
+  ]
+}

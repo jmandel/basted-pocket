@@ -60,7 +60,7 @@ async function source(id: string, live: boolean) {
     // The numbered sentences hold all of this when the recipe was saved or the page was read live, so it is not printed twice.
     ...(recipes.length ? {} : { savedText: readableText(data?.main_html_content ?? '').join('\n').slice(0, 60000) || plainText(data?.main_text_content) }),
     ...(loadLive(id) && { liveRead: loadLive(id)!.readOn, liveRecipes: recipes.length ? undefined : loadLive(id)!.recipes }),
-    sentences: Object.fromEntries([...sourceSentences(id, recipes)].filter(([n]) => !/^(page|live)\.\d+\.\d+$/.test(n))),
+    sentences: Object.fromEntries([...sourceSentences(id, recipes)].filter(([n]) => !/^(?:(page|live)\.\d+\.\d+|line\.\d+)$/.test(n))),
     readerNotes: Object.fromEntries(entry.notes.map((n, i) => [i + 1, `${n.author ?? 'no name'}: ${n.text}`])),
   }, null, 1));
 }
@@ -98,6 +98,7 @@ const digits = (s: string) => s
   .replace(/\bthree[- ]quarters of an? /gi, '3/4 ')
   .replace(/\b(?:the|an) (?:remaining|extra|additional|other) (?=(?:teaspoon|tablespoon|cup)\b)/gi, '1 ')
   .replace(/⁄/g, '/')
+  .replace(/\b(\d+)-(?=\d\/\d|[½¼¾⅓⅔⅛⅜⅝⅞])/g, '$1 ')
   .replace(/℉/g, '°F').replace(/℃/g, '°C').replace(/[- ]degrees? ?([CF])\b/g, '°$1')
   .replace(/^(\d\S*) (\w+) ([^(]*)\(up to (\d\S*) \2\)/, '$1 to $4 $2 $3')
   .replace(/[’'′]{2}/g, '”')
@@ -309,7 +310,8 @@ function check(overlay: Overlay, id: string): Result {
     return overlay.recipes!.reduce((best, w) => (score(w) > score(best) ? w : best));
   };
   const matched = scraped.map(like);
-  const pairs = scraped.length === overlay.recipes.length ? scraped.map((r, n) => ({ source: [r], written: [overlay.recipes![n]!] }))
+  // A file based on the live page is compared with that; the saved list it replaces was damaged.
+  const pairs = overlay.basis && live && scraped.length ? [] : scraped.length === overlay.recipes.length ? scraped.map((r, n) => ({ source: [r], written: [overlay.recipes![n]!] }))
     : scraped.length < overlay.recipes.length && new Set(matched).size === scraped.length ? scraped.map((r, n) => ({ source: [r], written: [matched[n]!] }))
     : [{ source: scraped, written: overlay.recipes }];
   for (const { source, written } of pairs) {
@@ -327,7 +329,7 @@ function check(overlay: Overlay, id: string): Result {
     const boughtFrom = new Map<(typeof buys)[number], string[]>();
     for (const item of lines) {
       if (/^(?:special )?equipment\b/i.test(item)) continue;
-      const line = item.toLowerCase().replace(/[’‘]/g, "'");
+      const line = item.toLowerCase().replace(/[’‘]/g, "'").replace(/\b(\d+)-(?=\d\/\d|[½¼¾⅓⅔⅛⅜⅝⅞])/g, '$1 ');
       // A row's own names count before those of the broader foods above it, so dried sage does not claim the fresh sage.
       // What comes before the first comma is the food; "egg, beaten with water" is not water.
       const head = line.split(',')[0]!;
@@ -384,7 +386,7 @@ function check(overlay: Overlay, id: string): Result {
       const optional = (i: Bought | { optional?: boolean }) => !!i.optional;
       if (lines.length === 1 && /\boptional\b/i.test(lines[0]!) !== rows.filter(r => mine.includes(r.b)).some(r => optional(r.b) || r.choice?.optional)) {
         // The word can be in a heading, which the saved lines lose.
-        const headed = !/\boptional\b/i.test(lines[0]!) && /\(optional\)|\boptional:/i.test([...sourceSentences(id, scraped).values()].join(' '));
+        const headed = !/\boptional\b/i.test(lines[0]!) && /\(optional\)|\boptional\b[\w ]*:/i.test([...sourceSentences(id, scraped).values()].join(' '));
         (headed ? look : errors).push(`"optional" does not match the source: "${lines[0]}"`);
       }
     }
@@ -393,7 +395,7 @@ function check(overlay: Overlay, id: string): Result {
   const everything = [scraped.flatMap(r => [...r.lines!.map(l => l.item), ...r.steps.map(s => s.instruction)]), live?.text ?? '', readableText(loadScraped(id)?.main_html_content ?? ''), ...sourceSentences(id, scraped).values()].flat().join(' ').toLowerCase().replace(/[’‘]/g, "'");
   for (const b of overlay.recipes.flatMap(r => r.steps.flatMap(s => s.ingredients ?? [])).flatMap(i => (isMade(i) ? [] : eachBought(i)))) {
     // "French or helda beans" names French beans.
-    const apart = (n: string) => { const w = n.split(' '); return w.length === 2 && new RegExp(`\\b${w[0]!.replace(/[^a-z']/g, '.')} (?:or|and) [a-z]+ ${w[1]!.replace(/[^a-z']/g, '.')}`).test(everything); };
+    const apart = (n: string) => { const w = n.split(' '); return w.length === 2 && new RegExp(`\\b${w[0]!.replace(/[^a-z']/g, '.')} ?(?:(?:or|and)|,[^.]{0,60}? (?:or|and)) [a-z -]{0,25}${w[1]!.replace(/[^a-z']/g, '.')}`).test(everything); };
     if (!names(b.item).some(n => everything.includes(n) || apart(n))) errors.push(`the source never names ${b.item}`);
   }
   if (scraped.length === overlay.recipes.length) {
@@ -420,7 +422,7 @@ function check(overlay: Overlay, id: string): Result {
       }
     }
   }
-  if (scraped.length) for (const [n, text] of original) if (!carried.has(n) && !/^(intro|page|live)\./.test(n)) errors.push(`no step carries sentence ${n}: "${text}"`);
+  if (scraped.length) for (const [n, text] of original) if (!carried.has(n) && !/^(intro|page|live|line)\./.test(n)) errors.push(`no step carries sentence ${n}: "${text}"`);
 
   // Amounts, temperatures and times in the source's steps have to survive, and nothing may be made
   // up. Both compare a number together with its unit; sums and remainders of a split food are fine.
@@ -437,7 +439,7 @@ function check(overlay: Overlay, id: string): Result {
   }
   // Each step is compared with the very sentences it cites, so a number cannot move to another step.
   const parts = overlay.recipes.flatMap(r => [...r.steps, ...(r.notes ?? []), ...(r.before ?? [])]).filter(x => typeof x === 'object');
-  const anywhere = units([...original.values()]);
+  const anywhere = units([...original].filter(([n]) => !n.startsWith('line.')).map(([, t]) => t));
   for (const x of parts) {
     const where = 'text' in x ? 'a note' : `"${x.title}"`;
     const cited = (x.source ?? []).map(n => original.get(n) ?? '');
@@ -456,7 +458,7 @@ function check(overlay: Overlay, id: string): Result {
   }
   for (const [n, sentenceText] of original) {
     // An ingredient line that says "divided" has its amount spread over several steps.
-    if (/^(intro|page|live)\./.test(n) || !carried.has(n) || /\bdivided\b/i.test(sentenceText)) continue;
+    if (/^(intro|page|live|line)\./.test(n) || !carried.has(n) || /\bdivided\b/i.test(sentenceText)) continue;
     const citing = parts.filter(x => x.source?.includes(n));
     // So is one that two steps share; the totals are compared with the source lines above.
     if (citing.length > 1 && !scraped.length && leadingAmount(sentenceText)) { look.push(`${n} "${sentenceText}" is shared by ${citing.length} steps; do their amounts add up?`); continue; }
@@ -490,7 +492,7 @@ function check(overlay: Overlay, id: string): Result {
   if (!scraped.length) {
     const order = [...original];
     const used = order.map(([n], i) => (carried.has(n) ? i : -1)).filter(i => i >= 0);
-    for (const [n, t] of order.slice(used[0] ?? 0, (used.at(-1) ?? -1) + 1)) if (!/^(intro|page|live)\./.test(n) && !carried.has(n) && t.split(/\s+/).length > 4 && !findings.some(({ f }) => citedNotes(f).includes(n))) look.push(`not used: ${n} "${t.slice(0, 160)}"`);
+    for (const [n, t] of order.slice(used[0] ?? 0, (used.at(-1) ?? -1) + 1)) if (!/^(intro|page|live|line)\./.test(n) && !carried.has(n) && t.split(/\s+/).length > 4 && !findings.some(({ f }) => citedNotes(f).includes(n))) look.push(`not used: ${n} "${t.slice(0, 160)}"`);
   }
 
   if (!scraped.length && !buildEntry(links.find(l => l.id === id)!, 0).notes.length) {

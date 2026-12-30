@@ -1,7 +1,10 @@
 {
   "id": "2f7d3602b7198e74",
   "sourceHash": "aa7a7667b28d",
-  "corrections": ["The cold milk has an asterisk in the ingredient list, but the note it points to was not saved. The original page may have it."],
+  "corrections": [
+    "The cold milk has an asterisk in the ingredient list, and the saved copy lost the note it points to. The page still had it on 2026-12-30: “Cold milk will help cool down the tangzhong and bring the dough to a slightly warm temperature.”",
+    "The page’s tip about grades of matcha says “your cookies”. It is taken to mean this bread."
+  ],
   "recipes": [
     {
       "name": "Marbled Matcha Milk Bread",
@@ -13,6 +16,11 @@
         {"item": "8 1/2-inch by 4 1/2-inch or 9-inch by 5-inch loaf pan, or 9-inch by 4-inch Pullman pan", "qty": "1", "grows": true},
         {"item": "digital thermometer"},
         {"item": "wire rack"}
+      ],
+      "before": [
+        {"title": "Kneading", "text": "For best results, knead this dough in a stand mixer, or in a bread machine set to the dough cycle. It’s difficult to incorporate all the butter when kneading by hand.", "source": ["live.16"]},
+        {"title": "Choosing a pan", "text": "The loaf will fit in a standard 8 1/2-inch by 4 1/2-inch or 9-inch by 5-inch loaf pan, but the top may mushroom over the sides. A tall, straight-sided Pullman pan encourages it to rise straight up instead.", "source": ["live.17"]},
+        {"title": "Choosing matcha", "text": "Ceremonial-grade matcha is more expensive than culinary-grade, and gives a more vibrant green.", "source": ["live.18"]}
       ],
       "steps": [
         {
@@ -44,6 +52,9 @@
             {"qty": "1 large", "item": "egg"},
             {"qty": "3 1/2 cups", "also": "420 g", "item": "all-purpose flour", "note": "unbleached"},
             {"qty": "2 teaspoons", "item": "table salt"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Cold milk helps cool down the tangzhong and brings the dough to a slightly warm temperature."}
           ],
           "makes": "shaggy dough",
           "source": ["2.1", "3.1", "3.2"]
@@ -156,7 +167,7 @@
           "part": "Baking",
           "during": "second-rise",
           "title": "Heat the oven",
-          "instruction": "Towards the end of the rising time, heat the oven to 350°F.",
+          "instruction": "Toward the end of the rising time, heat the oven to 350°F.",
           "source": ["11.3"]
         },
         {
@@ -185,7 +196,8 @@
       ],
       "notes": [
         {"title": "Storing", "text": "Store any leftover bread, well wrapped, at room temperature for up to 5 days. Freeze it for longer storage.", "source": ["14.1"]},
-        {"title": "Ways to use it", "text": "Despite the loaf’s vibrant color, the flavor of the matcha is subtle. That makes the bread good for all sorts of uses, from French toast to bread pudding.", "source": ["intro.3"]}
+        {"title": "Ways to use it", "text": "Despite the loaf’s vibrant color, the flavor of the matcha is subtle. That makes the bread good for all sorts of uses, from French toast to bread pudding.", "source": ["intro.3"]},
+        {"title": "Tangzhong", "text": "Tangzhong has its origins in Japan’s yukone, or yudane, and was popularized across Asia by the Taiwanese cookbook author Yvonne Chen. Some of the flour in a bread recipe is cooked in liquid before it is added to the rest of the dough ingredients. Bringing the flour and liquid to 149°F (65°C) pre-gelatinizes the flour’s starches, so they can retain more liquid. That makes the bread softer and helps it keep longer.", "source": ["live.19"]}
       ]
     }
   ]

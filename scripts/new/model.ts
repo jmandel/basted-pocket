@@ -215,7 +215,10 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
     else if (c.minutes) step.minutes = c.minutes;
     else if (c.makes) step.makes = c.makes;
     else if (c.addStep) copy.steps.splice(copy.steps.indexOf(step) + 1, 0, c.addStep);
-    else if (c.removeStep) copy.steps.splice(copy.steps.indexOf(step), 1);
+    else if (c.removeStep) {
+      copy.steps.splice(copy.steps.indexOf(step), 1);
+      for (const x of copy.steps) if (x.during === step.id) delete x.during;
+    }
     else if (c.replace) {
       const [from, to] = c.replace;
       const field = step.instruction.includes(from) ? 'instruction' : step.title?.includes(from) ? 'title' : undefined;

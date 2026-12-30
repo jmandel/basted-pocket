@@ -1,0 +1,136 @@
+{
+  "id": "2295f9d11e9bec8a",
+  "sourceHash": "91ad6496782b",
+  "recipes": [
+    {
+      "name": "Slow-Cooked Chicken with a Crisp Corn Crust",
+      "equipment": [
+        {"item": "large sauté pan with a lid", "qty": "1", "grows": true},
+        {"item": "high-sided ceramic baking dish, about 20 x 30 cm", "qty": "1", "grows": true},
+        {"item": "blender"}
+      ],
+      "before": [
+        {
+          "title": "Make ahead",
+          "text": "You can make the chicken well in advance. It keeps in the fridge for up to 3 days, or in the freezer for 1 month, but it needs to be thawed before it goes into the oven. Make the batter fresh, and spoon it on just before baking.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        }
+      ],
+      "buy": [{"qty": "3", "item": "eggs", "note": "separated", "gives": ["egg yolks", "egg whites"]}],
+      "steps": [
+        {
+          "id": "fry-onions",
+          "part": "Chicken",
+          "title": "Fry the onions",
+          "instruction": "Heat the oil in a large sauté pan that has a lid, over medium-high heat. Add the onions and fry, stirring a few times, until caramelized and soft, 8 to 9 minutes.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "3", "also": "500 g", "item": "red onions", "note": "thinly sliced"}
+          ],
+          "makes": "caramelized onions",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "simmer-covered",
+          "part": "Chicken",
+          "title": "Simmer the chicken, covered, for 30 minutes",
+          "instruction": "Reduce the heat to medium. Add the garlic, harissa, paprika, chicken, salt and a good grind of black pepper to the onions, and cook for 5 minutes, stirring frequently. Add the passata and tomatoes, then pour in the water. Bring to a boil, then cover and simmer over medium heat for 30 minutes, stirring every once in a while.",
+          "minutes": {"active": 5, "wait": 30},
+          "ingredients": [
+            {"from": "caramelized onions"},
+            {"qty": "2 cloves", "item": "garlic", "note": "crushed"},
+            {"qty": "3 tablespoons", "also": "60 g", "item": "rose harissa"},
+            {"qty": "2 teaspoons", "item": "sweet smoked paprika"},
+            {"qty": "850 g", "also": "about 9 to 10", "item": "chicken thighs", "note": "skinless and boneless"},
+            {"qty": "1 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"},
+            {"qty": "200 ml", "item": "passata"},
+            {"qty": "5 large", "also": "400 g", "item": "fresh tomatoes", "note": "quartered"},
+            {"qty": "350 ml", "item": "water"}
+          ],
+          "makes": "simmering chicken",
+          "source": ["1.3", "1.4", "1.5"]
+        },
+        {
+          "id": "simmer-uncovered",
+          "part": "Chicken",
+          "title": "Simmer uncovered for 35 to 40 minutes",
+          "instruction": "Uncover the pan and add the peppers and chocolate. Continue to simmer, stirring frequently, until the sauce is getting thick and the chicken is falling apart, another 35 to 40 minutes. Take the pan off the heat and stir in the cilantro.",
+          "minutes": {"active": 35},
+          "ingredients": [
+            {"from": "simmering chicken"},
+            {"qty": "200 g", "item": "jarred roasted red peppers", "note": "drained and cut into 2 cm-thick rounds"},
+            {"qty": "15 g", "item": "dark chocolate", "note": "70% cocoa solids"},
+            {"qty": "20 g", "item": "cilantro", "note": "roughly chopped"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "To serve the chicken as it is, as a stew without the corn topping, stop here. It is ready to serve, or to freeze once it has come to room temperature."}
+          ],
+          "makes": "chicken stew",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "fill-dish",
+          "part": "Corn crust",
+          "title": "Move the chicken to a baking dish and heat the oven",
+          "instruction": "Spoon the chicken into a ceramic baking dish with high sides that measures about 20 x 30 cm, and set it aside. Heat the oven to 180°C on the fan setting.",
+          "ingredients": [{"from": "chicken stew"}],
+          "makes": "chicken in the baking dish",
+          "source": ["2.4", "3.1"]
+        },
+        {
+          "id": "blend-corn",
+          "part": "Corn crust",
+          "title": "Blend the corn batter",
+          "instruction": "Pour the butter into a blender and add the corn, milk, egg yolks and salt. Blitz for a few seconds, to form a rough paste, then spoon it into a large bowl.",
+          "ingredients": [
+            {"qty": "70 g", "item": "unsalted butter", "note": "melted"},
+            {"or": [
+              {"qty": "500 g", "also": "4 large", "item": "fresh corn", "note": "kernels shaved from the cobs"},
+              {"qty": "500 g", "item": "frozen corn", "note": "kernels, defrosted"}
+            ]},
+            {"qty": "3 tablespoons", "item": "whole milk"},
+            {"qty": "3", "item": "egg yolks"},
+            {"qty": "3/4 teaspoon", "item": "salt"}
+          ],
+          "makes": "corn mixture",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "top-chicken",
+          "part": "Corn crust",
+          "title": "Fold in the egg whites and top the chicken",
+          "instruction": "Put the egg whites in a separate clean bowl and whisk them to firm peaks. Fold them gently into the runny corn mixture until just combined, then pour the batter evenly over the chicken.",
+          "ingredients": [{"qty": "3", "item": "egg whites"}, {"from": "corn mixture"}, {"from": "chicken in the baking dish"}],
+          "makes": "topped chicken",
+          "source": ["4.3", "4.4"]
+        },
+        {
+          "id": "bake",
+          "part": "Corn crust",
+          "title": "Bake for 35 minutes, then rest 10 minutes",
+          "instruction": "Bake for 35 minutes, until the top is golden brown. Keep an eye on it after 25 minutes to make sure the top is not taking on too much color. You might need to cover it with foil for the final 10 minutes. Take the dish out of the oven and set it aside for 10 minutes before serving.",
+          "minutes": {"wait": 45},
+          "ingredients": [{"from": "topped chicken"}],
+          "source": ["5.1", "5.2"]
+        }
+      ],
+      "notes": [
+        {"title": "Baking ahead", "text": "The finished dish can be baked a few hours in advance. Warm it through for 10 minutes, covered in foil, before serving.", "source": ["intro.4"]},
+        {
+          "title": "Without the crust",
+          "text": "The authors love the chicken and corn together, but the chicken also works well as it is, on top of rice, in a wrap or with a buttery baked potato.",
+          "source": ["intro.5"]
+        }
+      ]
+    }
+  ],
+  "misfits": [
+    {
+      "source": "Preheat the oven to 180°C fan.",
+      "problem": "The guide says fan settings can be left out, but this source gives only the fan setting.",
+      "did": "Said in the instruction that 180°C is on the fan setting."
+    }
+  ]
+}

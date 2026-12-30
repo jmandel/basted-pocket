@@ -1,0 +1,128 @@
+{
+  "id": "c60e8d0c6f0ba397",
+  "sourceHash": "aabaddcf42f6",
+  "recipes": [
+    {
+      "name": "Jamaican Jerk Chicken with Serrano Lime Slaw",
+      "yield": "8 chicken thighs",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "broiler pan with a top section that drains", "grows": true},
+        {"item": "food processor or blender"},
+        {"item": "large sealable plastic bag"}
+      ],
+      "buy": [{"qty": "2", "item": "lime", "note": "zest grated", "gives": ["lime zest"]}],
+      "before": [
+        {"title": "Plan ahead", "text": "The chicken marinates for at least 30 minutes and up to 3 hours, and the dressed slaw sits for 30 minutes before serving.", "source": ["2.2", "7.2"]},
+        {"title": "How hot", "text": "This version uses serranos in place of the traditional Scotch bonnets, which makes it milder and more wine friendly. If you like your mouth on fire, use Scotch bonnets or habaneros.", "source": ["intro.1", "page.54"]}
+      ],
+      "steps": [
+        {
+          "id": "blend-marinade",
+          "part": "Jerk chicken",
+          "title": "Blend the marinade",
+          "instruction": "Put everything in a food processor or blender and blend until it forms a smooth paste.",
+          "ingredients": [
+            {"qty": "1 teaspoon", "item": "ground coriander"},
+            {"qty": "1 teaspoon", "item": "ground allspice"},
+            {"qty": "1 tablespoon", "item": "dried thyme"},
+            {"qty": "1 teaspoon", "item": "black pepper", "note": "ground"},
+            {"qty": "2 teaspoons", "item": "salt"},
+            {"qty": "1 tablespoon", "item": "brown sugar", "note": "packed"},
+            {"qty": "3", "item": "serrano chiles", "note": "stemmed and seeded"},
+            {"qty": "4", "item": "scallions"},
+            {"qty": "6 cloves", "item": "garlic"},
+            {"qty": "3 tablespoons", "item": "canola oil"},
+            {"qty": "2 tablespoons", "item": "soy sauce"},
+            {"qty": "2 1/2 tablespoons", "item": "lime zest", "note": "grated"},
+            {"qty": "1 tablespoon", "item": "apple cider vinegar"},
+            {"qty": "2 tablespoons", "item": "fresh ginger", "note": "peeled and diced"}
+          ],
+          "makes": "jerk marinade",
+          "source": ["1.1"]
+        },
+        {
+          "id": "marinate-chicken",
+          "part": "Jerk chicken",
+          "title": "Marinate the chicken 30 minutes to 3 hours",
+          "instruction": "Put the chicken in a large sealable plastic bag with the marinade and shake until the chicken is evenly coated. Leave it to marinate for at least 30 minutes and up to 3 hours.",
+          "minutes": {"wait": 30, "atLeast": true},
+          "ingredients": [{"qty": "8", "item": "chicken thighs", "note": "bone in, skin on"}, {"from": "jerk marinade"}],
+          "makes": "marinated chicken",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "heat-oven",
+          "part": "Jerk chicken",
+          "title": "Heat the oven and line the broiler pan",
+          "instruction": "When you are ready to cook, place a rack in the middle of the oven and heat the oven to 425°F (220°C). Line the bottom of the broiler pan with foil to make cleaning up easier. Do not line the top with foil, or the fat will not drain properly.",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "bake-chicken",
+          "part": "Jerk chicken",
+          "title": "Bake the chicken 35 minutes",
+          "instruction": "Take the chicken out of the marinade and place the pieces on the top section of the broiler pan. Bake for 35 minutes.",
+          "minutes": {"wait": 35},
+          "ingredients": [{"from": "marinated chicken"}],
+          "makes": "baked chicken",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "blend-dressing",
+          "part": "Serrano lime slaw",
+          "during": "bake-chicken",
+          "title": "Blend the dressing",
+          "instruction": "Combine the lime juice, serrano, scallions, cilantro, honey and oil in a blender and blend until smooth. Season with salt and pepper to taste.",
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "lime juice", "note": "freshly squeezed"},
+            {"qty": "1", "item": "serrano chile", "note": "seeded"},
+            {"qty": "4", "item": "scallions", "note": "coarsely chopped"},
+            {"qty": "4 tablespoons", "item": "cilantro", "note": "leaves, chopped"},
+            {"qty": "2 1/2 tablespoons", "item": "honey"},
+            {"qty": "1/3 cup", "item": "canola oil"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "makes": "serrano lime dressing",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "dress-slaw",
+          "part": "Serrano lime slaw",
+          "during": "bake-chicken",
+          "title": "Dress the slaw and let it sit 30 minutes",
+          "instruction": "Put the slaw greens in a large bowl and toss them with the dressing. Season with more salt and pepper if needed. Let the slaw sit for 30 minutes before serving.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "1 package", "also": "4 to 5 cups", "item": "slaw greens", "note": "store-bought"},
+            {"from": "serrano lime dressing"},
+            {"item": "salt", "note": "if needed"},
+            {"item": "black pepper", "note": "if needed"}
+          ],
+          "source": ["7.1", "7.2"]
+        },
+        {
+          "id": "broil-chicken",
+          "part": "Jerk chicken",
+          "title": "Broil until crisp, 5 to 10 minutes",
+          "instruction": "Switch the oven to broil on high. Broil the tops of the chicken for 5 to 10 minutes, moving the pan around as necessary so it browns evenly under the flame. Keep an eye on it so that the chicken gets crispy without turning black, which can happen fast.",
+          "minutes": {"active": 5},
+          "ingredients": [{"from": "baked chicken"}],
+          "source": ["5.1", "5.2", "5.3"]
+        }
+      ],
+      "notes": [
+        {"title": "Jerk chicken", "text": "Authentic jerk chicken is barbecued, usually over pimento (allspice) wood, which gives the meat a smoky flavor. This version is made in the oven instead.", "source": ["intro.1", "page.54"]},
+        {"title": "The slaw", "text": "The slaw cools your mouth slightly, while holding its own with a touch of heat and loads of lime flavor.", "source": ["page.54"]}
+      ],
+      "readers": [
+        {
+          "says": "One reader explains how to add smoke in the oven, though it is more like infusing, since it is aromatic steam. Soak wood chips in water. Put them in a pan smaller than your roasting pan, such as a disposable aluminum loaf pan bent to fit, and set it in one side of the roasting pan. Add the meat, then seal the roasting pan tightly with several layers of heavy-duty foil. They say it works great, especially as the skin is finished under the broiler, but had not yet tried it with this recipe.",
+          "said": ["page.89"]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": ["page.78", "page.79", "page.82", "page.83", "page.87", "page.91", "page.93"]
+}

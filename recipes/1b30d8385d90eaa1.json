@@ -1,0 +1,312 @@
+{
+  "id": "1b30d8385d90eaa1",
+  "sourceHash": "20270da2f271",
+  "corrections": [
+    "The page was rewritten after it was saved. The recipe there now is about twice the size, for a 7 to 8 inch pan, and its author says that halving it gives the same result as this one, with a more tart taste. This is the recipe as it was saved, for a 5 inch pan. Tips that apply to both come from the page as read on 2026-12-30.",
+    "The page says to pour on half a cup of the tempering water first and the rest later, but the tempering is made with only 1/2 cup of water in all.",
+    "The page lists 1/4 cup of water, and 1 to 2 tablespoons more or as needed, for thinning the batter. It does not say whether the tablespoon of water added with the Eno is part of that, so it has its own row here. The water for the steamer is not on the ingredient list.",
+    "The page promises two ways to avoid orange or red spots. The second was not saved, and the page no longer has it."
+  ],
+  "misfits": [
+    {
+      "source": "To use a 5 or 6 inch pan, halve the recipe … cut down water by 3 tbsps (live page, for a recipe twice the size)",
+      "problem": "The saved recipe is complete, but the live page now has a different one. README says to use the live page when it has changed, while check compares everything with the saved recipe.",
+      "did": "Wrote the saved recipe, used live tips that apply to both, and said when an amount belongs to the larger recipe."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Khaman Dhokla",
+      "yield": "Serves 3 to 4",
+      "totalMinutes": 25,
+      "equipment": [
+        {"item": "5-inch cake pan or steel container", "qty": "1", "grows": true},
+        {"item": "steamer, or a large pot with a lid", "note": "the lid should have a vent"},
+        {"item": "steel rack, ring or long-legged trivet"},
+        {"item": "sieve"},
+        {"item": "whisk"},
+        {"item": "tadka pan", "note": "for the tempering"}
+      ],
+      "before": [
+        {
+          "title": "The batter",
+          "text": "The consistency of the batter is the key to a spongy dhokla. Without enough water, the dhokla turns out dense and crumbly. The batter should be thick enough to coat the back of a spoon, and thin enough that it does not have a ribbon consistency.",
+          "source": ["page.44"]
+        },
+        {
+          "title": "Work quickly at the end",
+          "text": "Once the Eno is in, the batter has to go straight into a steamer that is ready with boiling water. Dhokla is not spongy if the batter is not the right consistency, if it waits a long time after the Eno goes in, or if the steaming is interrupted midway.",
+          "source": ["page.32", "page.50"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "mix-spiced-water",
+          "part": "Batter",
+          "title": "Mix the spiced water",
+          "instruction": "Pour the water into a bowl. Add the salt, sugar, oil, ginger paste, green chile, and the citric acid or the lemon or lime juice. Stir well until the sugar dissolves. Set aside.",
+          "ingredients": [
+            {"qty": "1/2 cup", "item": "water", "note": "to start off"},
+            {"qty": "1/3 teaspoon", "item": "salt"},
+            {"qty": "1 teaspoon", "item": "sugar"},
+            {"qty": "1 tablespoon", "item": "oil", "note": "peanut or coconut"},
+            {"qty": "1/2 tablespoon", "item": "ginger paste"},
+            {"qty": "1", "item": "green chile", "note": "made into a paste, or deseeded and minced"},
+            {"or": [
+              {"qty": "1/3 teaspoon", "item": "citric acid", "note": "natural, food grade"},
+              {"qty": "1 tablespoon", "item": "lemon juice"},
+              {"qty": "1 tablespoon", "item": "lime juice"}
+            ]}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The acid is needed to activate the leavening. Citric acid gives the best results, and together with Eno makes the airiest, fluffiest dhokla. Lemon or lime juice also works well, with a slight difference in the rise and airy texture."}
+          ],
+          "makes": "spiced water",
+          "source": ["1.1", "1.2", "1.3", "1.4", "page.16", "page.18", "page.54", "live.56"]
+        },
+        {
+          "id": "sift-flour",
+          "part": "Batter",
+          "title": "Sift the chickpea flour",
+          "instruction": "Place a sieve over a large mixing bowl. Add the chickpea flour and turmeric and sift them well into the bowl. Add the semolina to the same bowl and mix well.",
+          "ingredients": [
+            {"qty": "1 cup", "also": "125 g", "item": "chickpea flour", "note": "besan or gram flour, preferably fine"},
+            {"qty": "1/4 teaspoon", "item": "ground turmeric"},
+            {"qty": "1 tablespoon", "also": "10 g", "item": "semolina", "note": "fine; also sold as suji or rava"}
+          ],
+          "asides": [
+            {"kind": "careful", "text": "Too much turmeric can leave red spots in your dhokla."}
+          ],
+          "makes": "flour mixture",
+          "source": ["2.1", "2.2", "2.3", "2.4", "page.46", "live.16"]
+        },
+        {
+          "id": "make-batter",
+          "part": "Batter",
+          "title": "Make the batter",
+          "instruction": "Pour the spiced water into the flour mixture. Mix well with a whisk to a lump-free batter. It will be thick at this stage. Add more water, a tablespoon at a time so you don’t add a lot, until the batter is free flowing yet still slightly thick. How much you need depends on the texture of the flour.",
+          "ingredients": [
+            {"from": "spiced water"},
+            {"from": "flour mixture"},
+            {"qty": "1/4 cup plus 1 to 2 tablespoons", "item": "water", "note": "more or less, as needed"}
+          ],
+          "makes": "thinned batter",
+          "source": ["3.1", "3.2", "4.1", "4.2", "4.3", "page.45", "page.46"]
+        },
+        {
+          "id": "beat-batter",
+          "part": "Batter",
+          "title": "Beat the batter in one direction",
+          "instruction": "Beat the batter very well with the whisk for exactly 50 to 60 seconds, always in one direction, clockwise or counterclockwise. Dip in a spoon to check the consistency. The batter should be neither too thick nor too runny. It has to be thick enough to coat the back of the spoon, yet should not be of a ribbon consistency. Set aside while you prepare the steamer.",
+          "minutes": {"active": 1},
+          "ingredients": [{"from": "thinned batter"}],
+          "asides": [
+            {"kind": "know", "text": "Whisking well like this works the turmeric into the batter, which helps to avoid orange or red spots. Baking soda can cause them when it reacts with turmeric."}
+          ],
+          "makes": "beaten batter",
+          "source": ["5.1", "6.1", "6.2", "6.3", "6.4", "6.5", "page.56", "page.57"]
+        },
+        {
+          "id": "heat-steamer",
+          "part": "Steaming",
+          "title": "Boil the water and grease the pan",
+          "instruction": "Pour the water into a steamer or pot. Place a steel rack, a ring or a long-legged trivet in it. Cover and bring to a rolling boil. Meanwhile, grease a 5-inch pan or container with the oil, including the sides.",
+          "ingredients": [
+            {"qty": "2 1/2 to 3 1/2 cups", "item": "water", "note": "for the steamer", "fixed": true},
+            {"qty": "1/2 to 1 teaspoon", "item": "oil", "note": "for greasing the pan"}
+          ],
+          "asides": [
+            {"kind": "careful", "text": "Make sure there is enough water to steam constantly for 20 minutes. The author uses about {=4 cups} in her large pot."},
+            {"kind": "or", "text": "If you do not have a pan, you can use the cups of a masala dabba."}
+          ],
+          "makes": ["boiling steamer", "greased pan"],
+          "source": ["7.1", "7.2", "7.3", "7.4", "8.1", "8.2", "page.27", "page.28"]
+        },
+        {
+          "id": "add-eno",
+          "part": "Steaming",
+          "title": "Mix in the Eno and fill the pan",
+          "instruction": "When the water in the steamer is about to come to a boil, add the Eno to the batter and pour the water over it. The Eno will activate and froth up. Quickly mix everything well, running the whisk around the whole bowl, including the sides. The batter will begin to thicken and turn light as you mix. If it is not mixed evenly all over, the dhokla will be dense in some parts. Immediately pour the batter into the greased pan and even out the top with the whisk. An uneven surface is very common.",
+          "ingredients": [
+            {"from": "beaten batter"},
+            {"or": [
+              {"qty": "3/4 teaspoon", "item": "Eno fruit salt", "note": "plain, unflavored"},
+              {"item": "baking soda", "note": "amount not given"}
+            ]},
+            {"qty": "1 tablespoon", "item": "water", "note": "to activate the Eno"},
+            {"from": "greased pan"}
+          ],
+          "asides": [
+            {"kind": "careful", "text": "Too much leavening can make the dhokla bitter. Use only the recommended amount, along with an acidic ingredient."},
+            {"kind": "know", "text": "Eno gives the best results, without affecting the color or taste. The page does not say how much baking soda to use here. The larger recipe now on the page uses {=1 teaspoon} of baking soda in place of {=1 1/2 teaspoons} of Eno."}
+          ],
+          "makes": "filled pan",
+          "source": ["9.1", "9.2", "10.1", "10.2", "10.3", "11.1", "11.2", "page.15", "page.30", "page.31", "page.52", "live.60"]
+        },
+        {
+          "id": "steam-dhokla",
+          "part": "Steaming",
+          "title": "Steam 18 to 20 minutes",
+          "instruction": "Quickly place the pan in the steamer and cover it. Steam over medium-high heat for 18 to 20 minutes. It has to steam constantly the whole time. A knife inserted in the center should come out clean. Turn off the heat and leave the dhokla covered in the pot for another 5 minutes.",
+          "minutes": {"wait": 23},
+          "ingredients": [{"from": "filled pan"}, {"from": "boiling steamer"}],
+          "asides": [
+            {"kind": "careful", "text": "If the water in the pot runs out, pour in hot water from the side. Cold water cools the steamer instantly and stops the steaming halfway. The leavening then does not work as well as it should, and the dhokla turns out partly dense."},
+            {"kind": "careful", "text": "The lid should have a vent for the steam to escape. Otherwise some moisture may collect on top of the dhokla. A pressure cooker lid without its whistle also works."},
+            {"kind": "know", "text": "After 5 minutes or so, the author reduces the heat a bit, because the water comes out from the sides. This depends on your stove and steamer."}
+          ],
+          "makes": "steamed dhokla",
+          "source": ["11.3", "12.1", "12.2", "12.3", "12.4", "page.32", "page.33", "page.47", "page.48"]
+        },
+        {
+          "id": "make-tempering",
+          "part": "Tempering",
+          "title": "Make the tempering",
+          "instruction": "Heat the oil in a tadka pan. Add the mustard seeds. When they begin to crackle, add the curry leaves and green chiles, and sauté until the curry leaves turn crisp. Add the asafetida, sugar and salt, and mix the asafetida with the oil. Pour in the water, bring it to a rolling boil and turn off the heat. Stir a few times to dissolve the sugar. Cover and let it cool down a bit.",
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "oil"},
+            {"qty": "3/4 teaspoon", "item": "mustard seeds"},
+            {"qty": "1 sprig", "item": "curry leaves"},
+            {"qty": "2", "item": "green chiles", "note": "slit or sliced; adjust to taste"},
+            {"qty": "1/8 teaspoon", "item": "asafetida", "note": "hing"},
+            {"qty": "1 to 2 tablespoons", "item": "sugar", "note": "adjust to taste"},
+            {"qty": "1/4 teaspoon", "item": "salt", "note": "adjust to taste"},
+            {"qty": "1/2 cup", "item": "water", "note": "adjust as needed"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "You can put sesame seeds in the tempering, {1 tablespoon}, instead of sprinkling toasted ones at the end. When the curry leaves are crisp, turn the heat to low, add the seeds and sauté until they crackle. Then go on with the asafetida."}
+          ],
+          "makes": "tempering",
+          "source": ["13.1", "13.2", "13.3", "13.4", "14.1", "14.2", "14.3", "14.4", "14.5", "page.35", "page.36"]
+        },
+        {
+          "id": "unmold-dhokla",
+          "part": "To finish",
+          "title": "Cool completely, unmold and cut",
+          "instruction": "Take the dhokla pan out of the steamer and let it cool completely before you unmold it. Loosen the sides with a knife if needed. Hold a plate over the pan and invert the dhokla onto the plate. Cut it into squares.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "steamed dhokla"}],
+          "asides": [
+            {"kind": "know", "text": "If the pan has even sides, the dhokla will loosen on its own. The author’s has a dent in the sides, so she has to run a knife around it."}
+          ],
+          "makes": "cut dhokla",
+          "source": ["15.1", "15.2", "16.1", "16.2", "16.3", "page.37"]
+        },
+        {
+          "id": "pour-tempering",
+          "part": "To finish",
+          "title": "Pour the tempering over the dhokla",
+          "instruction": "Spread the spices from the tempering all over the dhokla. Pour on part of the tempering water and wait for a while, then pour on the rest. The dhokla will absorb all of it. Let it cool completely.",
+          "ingredients": [{"from": "cut dhokla"}, {"from": "tempering"}],
+          "asides": [
+            {"kind": "know", "text": "The author prefers to pour the tempering on while it is warm."},
+            {"kind": "know", "text": "The page says to pour on half a cup of the water first and then the rest, but the tempering is made with only {1/2 cup} of water in all."}
+          ],
+          "makes": "tempered dhokla",
+          "source": ["17.1", "17.2", "17.3", "17.4", "18.1", "page.39"]
+        },
+        {
+          "id": "garnish",
+          "part": "To finish",
+          "title": "Garnish and serve",
+          "instruction": "Just before serving, sprinkle the dhokla with the toasted sesame seeds, coconut and cilantro. Serve with cilantro chutney or red garlic chutney.",
+          "ingredients": [
+            {"from": "tempered dhokla"},
+            {"item": "toasted sesame seeds", "note": "for garnish"},
+            {"item": "fresh coconut", "note": "grated, for garnish"},
+            {"item": "cilantro", "note": "leaves, finely chopped, for garnish"},
+            {"or": [{"item": "cilantro chutney", "note": "for serving"}, {"item": "red garlic chutney", "note": "for serving"}]}
+          ],
+          "source": ["18.2", "18.3", "page.1", "page.40"]
+        }
+      ],
+      "notes": [
+        {"title": "Refrigerating", "text": "Put the cooled dhokla, without the coconut, in an airtight box and use it within 2 days. The page as it is now says within 4 days.", "source": ["page.42", "live.50"]},
+        {"title": "Reheating", "text": "Steam it again in a steamer or cooker until very hot, which makes it super soft and spongy. Or put the bowl uncovered in an Instant Pot and pressure cook for 0 minutes. The page as it is now says 2 minutes.", "source": ["page.42", "live.50"]},
+        {"title": "Freezing", "text": "You can freeze it for a month in an airtight container or zip-top bag. Defrost it overnight or longer in the refrigerator, then steam until very hot.", "source": ["live.52"]},
+        {"title": "If it dries out", "text": "Make a fresh tempering with a little water and pour it on just before serving.", "source": ["page.43"]},
+        {"title": "At room temperature", "text": "It keeps for 4 hours, covered, because the citric acid works as a preservative.", "source": ["live.49"]},
+        {"title": "Pans", "text": "The dhokla releases easily from a bare aluminum, steel or nonstick cake pan. The author lines an aluminum pan with parchment for easy cleanup, and to keep the batter from reacting with the pan. You can also use a springform or other pan with a removable bottom.", "source": ["live.19"]},
+        {"title": "Old Eno", "text": "If your bottle of Eno is very old, though not yet expired, consider adding a little more for the best leavening. For the larger recipe now on the page, about twice this size, the author suggests {=1/4 to 1/2 teaspoon} more.", "source": ["live.21", "live.53"]},
+        {"title": "Without gluten", "text": "The semolina gives texture and keeps the dhokla from collapsing. For a gluten-free dhokla, leave it out and use less water. In the larger recipe now on the page, about twice this size, the author uses {=3 tablespoons} less. Use gluten-free asafetida too.", "source": ["live.13", "live.17", "live.53"]},
+        {"title": "Chiles", "text": "You can use Indian or Thai chiles or serrano peppers. Leave the chiles out for kids.", "source": ["live.16", "live.58"]},
+        {"title": "Yogurt in place of citric acid", "text": "In the larger recipe now on the page, about twice this size, {=1 cup} of yogurt, {=1/4 cup} of water and {=1 tablespoon} of lemon juice can take the place of all the water in the batter and the citric acid. With thick yogurt, the batter may need another tablespoon or two of water.", "source": ["live.79", "live.53"]},
+        {"title": "On the page now", "text": "In the larger recipe now on the page, the author also rests the batter for 10 minutes before the Eno goes in, knocks the filled pan on the counter twice to reduce air bubbles, and cools the pan on a rack to prevent sweating.", "source": ["live.33", "live.37", "live.39"]},
+        {"title": "Sweet and tangy chaat", "text": "Drizzle the dhokla with date tamarind chutney and green chutney, and top with sev, onions, tomatoes, pomegranate arils and cilantro.", "source": ["live.5"]},
+        {"title": "Serving", "text": "Serve it for breakfast or as a snack, with chutney. If you don’t like cilantro, try mint chutney.", "source": ["intro.2", "live.4"]},
+        {"title": "Dhokla and khaman", "text": "Traditionally these are two different snacks, both savory steamed cakes. Dhokla is made with a fermented batter of rice and lentils. Khaman is made with an instant batter of gram flour, and a leavening agent such as baking soda or Eno takes the place of fermenting.", "source": ["page.5", "page.6"]}
+      ],
+      "readers": [
+        {"says": "One reader was confused by the water in the printed recipe, and followed the photo guide instead. Theirs turned out fabulous. The photo guide says you may need 4 to 5 tablespoons of water to thin the batter.", "tried": [3]},
+        {
+          "says": "One reader left out the semolina to make the dhokla gluten free, and found it delicious. They used Eno and citric acid. They used the smaller number of green chiles, and will use them all next time for a little more heat.",
+          "tried": ["live.85"],
+          "change": [
+            {"step": "sift-flour", "item": "semolina", "remove": true},
+            {"step": "sift-flour", "replace": [" Add the semolina to the same bowl and mix well.", " Mix well."]}
+          ]
+        },
+        {
+          "says": "One reader used baking soda because they had no Eno. The results were better than expected, super soft and delicious. Another used baking soda and lemon juice because that was what they had, and it tasted very good.",
+          "tried": ["live.105", "live.88"],
+          "change": [
+            {"step": "add-eno", "item": "Eno fruit salt", "remove": true},
+            {"step": "add-eno", "add": {"item": "baking soda", "note": "amount not given"}},
+            {"step": "add-eno", "item": "water", "set": {"note": "to activate the baking soda"}},
+            {"step": "add-eno", "replace": ["Mix in the Eno and fill the pan", "Mix in the baking soda and fill the pan"]},
+            {"step": "add-eno", "replace": ["add the Eno to the batter", "add the baking soda to the batter"]},
+            {"step": "add-eno", "replace": ["The Eno will activate", "The baking soda will activate"]}
+          ]
+        },
+        {"says": "Swasthi Shreekanth, the author, says Eno gives better, fluffier results than baking soda, which can sometimes leave orange specks in the khaman.", "said": ["live.106"]},
+        {
+          "says": "One reader steamed theirs for only 12 minutes, because their bowl was bigger than 5 inches. They used a masala dabba, and the dhokla was very spongy.",
+          "tried": ["live.97"],
+          "change": [
+            {"step": "steam-dhokla", "replace": ["for 18 to 20 minutes.", "for 12 minutes."]},
+            {"step": "steam-dhokla", "replace": ["Steam 18 to 20 minutes", "Steam 12 minutes"]},
+            {"step": "steam-dhokla", "minutes": {"wait": 17}},
+            {"step": "heat-steamer", "replace": ["grease a 5-inch pan or container", "grease a masala dabba, or another container bigger than 5 inches,"]}
+          ]
+        },
+        {
+          "says": "Asked about a 6- or 7-inch pan, the author says the time changes with the size of the pan. Her 5-inch steel box takes 18 to 20 minutes. For a larger pan, she suggests cutting the steaming to 15 minutes.",
+          "said": ["live.115"],
+          "change": [
+            {"step": "steam-dhokla", "replace": ["for 18 to 20 minutes.", "for 15 minutes."]},
+            {"step": "steam-dhokla", "replace": ["Steam 18 to 20 minutes", "Steam 15 minutes"]},
+            {"step": "steam-dhokla", "minutes": {"wait": 20}},
+            {"step": "heat-steamer", "replace": ["grease a 5-inch pan or container", "grease a 6- or 7-inch pan or container"]}
+          ]
+        },
+        {"says": "One reader’s dhokla had a lot of cracks on top.", "tried": ["live.95"]},
+        {"says": "On cracks, the author says that too small a pan for the amount of batter will crack the top, and that you can divide the batter between two plates or trays. Very high heat can also do it, or too much leavening, especially baking soda. She was talking about the larger recipe now on the page, which needs a 7- or 8-inch pan.", "said": ["live.96"]},
+        {
+          "says": "One reader added fresh lemon juice to the tempering, as their sister-in-law always does, and it was the best they had ever made.",
+          "tried": ["live.97"],
+          "change": [
+            {"step": "make-tempering", "add": {"item": "lemon juice", "note": "fresh; amount not given"}},
+            {"step": "make-tempering", "replace": ["Stir a few times to dissolve the sugar.", "Stir a few times to dissolve the sugar. Add the lemon juice."]}
+          ]
+        },
+        {"says": "One reader thought it came out well on the first try, but will add more citric acid or lemon or lime juice.", "tried": ["live.103"]},
+        {"says": "If you want it more tart, the author says it is better to add more to the tempering than to the batter. If you add too much to the batter, there is no fix.", "said": ["live.104"]},
+        {
+          "says": "One reader makes the tempering in ghee, and says the flavor is excellent. They otherwise follow the recipe to a T.",
+          "tried": ["live.99"],
+          "change": [
+            {"step": "make-tempering", "item": "oil", "set": {"item": "ghee"}},
+            {"step": "make-tempering", "replace": ["Heat the oil", "Heat the ghee"]},
+            {"step": "make-tempering", "replace": ["mix the asafetida with the oil", "mix the asafetida with the ghee"]}
+          ]
+        },
+        {"says": "Asked whether to cool the tempering water before pouring it over, the author says to cool both it and the dhokla slightly.", "said": ["live.102"]},
+        {"says": "One reader took the dhokla to work, where friends loved it with green chutney. For a potluck, they say to carry the tempering water in a thermos and pour it on while slightly hot. It softened the dhokla instantly and made it perfect.", "tried": ["live.90"]},
+        {"says": "One reader liked that the liquid goes in in batches, because adding it all at once makes too many lumps. The recipe also worked well for them without sifting.", "tried": ["live.107"]},
+        {"says": "Asked whether the sugar is needed for the texture, the author says yes. Maple syrup may work, but the liquid would need adjusting.", "said": ["live.87"]},
+        {"says": "Asked about refrigerating the batter and adding the leavening later, the author says it may work, but she has not tried it. The batter may get too thick, and need a splash of water and a longer time in the steamer.", "said": ["live.93"]}
+      ]
+    }
+  ],
+  "readersSkipped": [1, 2, 4, "live.86", "live.89", "live.91", "live.92", "live.94", "live.98", "live.100", "live.101", "live.108", "live.109", "live.110", "live.111", "live.112", "live.113", "live.114", "live.116"]
+}
