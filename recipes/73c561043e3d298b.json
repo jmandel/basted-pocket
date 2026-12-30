@@ -1,84 +1,85 @@
 {
   "id": "73c561043e3d298b",
   "sourceHash": "4f53cda18c2b",
-  "basis": "maangchi.com, read on 2026-12-30",
   "title": "Dumpling Soup (Mandu-guk, 만두국)",
   "description": "Dumplings in a garlicky beef brisket broth, finished with egg, green onion and sesame oil.",
-  "corrections": ["The saved copy had no ingredients or steps. Both were read again from the original page."],
+  "corrections": [
+    "The saved copy had no ingredients or steps. Both were read again from the original page."
+  ],
+  "basis": "maangchi.com, read on 2026-12-30",
   "recipes": [
     {
       "name": "Dumpling Soup",
       "yield": "Serves 2",
-      "ingredients": [
-        { "id": "water", "qty": "8 cups", "item": "water" },
-        { "id": "brisket", "qty": "½ pound", "metric": "230 grams", "item": "beef brisket", "note": "cut into small pieces" },
-        { "id": "garlic", "qty": "3 cloves", "item": "garlic", "note": "minced" },
-        { "id": "mandu", "qty": "14", "item": "shrimp and Asian chive dumplings", "note": "homemade, or any frozen dumplings" },
-        { "id": "fish-sauce", "qty": "1 tablespoon", "item": "fish sauce" },
-        { "id": "onions", "qty": "2", "item": "green onions", "note": "sliced, or ½ cup sliced large green onion (dae-pa)" },
-        { "id": "egg", "qty": "1", "item": "egg", "note": "beaten" },
-        { "id": "sesame-oil", "qty": "1 teaspoon", "item": "toasted sesame oil" },
-        { "id": "pepper", "qty": "½ teaspoon", "item": "ground black pepper" }
-      ],
       "steps": [
         {
+          "id": "make-stock",
           "title": "Make the beef stock",
           "instruction": "Bring the water to a boil over medium-high heat. Add the brisket and garlic, cover, and boil over medium heat for 30 minutes. If the beef is still tough, add more water and keep going until it is tender.",
-          "uses": [{ "id": "water" }, { "id": "brisket" }, { "id": "garlic" }],
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "8 cups", "item": "water"},
+            {"qty": "1/2 pound", "item": "beef brisket", "note": "about 230 grams, cut into small pieces"},
+            {"qty": "3 cloves", "item": "garlic", "note": "minced"}
+          ],
           "makes": "beef stock"
         },
         {
+          "id": "cook-dumplings",
           "title": "Cook the dumplings",
           "instruction": "Turn the heat up to medium-high and add the dumplings. They are done when they all float and look translucent: about 7 minutes if fresh, 10 to 12 minutes from frozen.",
-          "uses": [{ "id": "mandu" }],
-          "from": ["beef stock"]
+          "minutes": {"wait": 12},
+          "ingredients": [{"qty": "14", "item": "shrimp and Asian chive dumplings", "note": "homemade, or any frozen dumplings"}, {"from": "make-stock"}]
         },
         {
+          "id": "season",
           "title": "Season",
           "instruction": "Gently stir in the fish sauce and green onions. Cook 1 minute.",
-          "uses": [{ "id": "fish-sauce" }, { "id": "onions" }]
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "fish sauce"},
+            {"qty": "2", "item": "scallions", "note": "sliced", "or": [{"qty": "1/2 cup", "item": "large green onion (dae-pa)", "note": "sliced"}]}
+          ]
         },
         {
+          "id": "add-egg",
           "title": "Add the egg",
           "instruction": "Pour the beaten egg over the top, leave it about 20 seconds, then stir gently.",
-          "uses": [{ "id": "egg" }]
+          "ingredients": [{"qty": "1", "item": "egg", "note": "beaten"}]
         },
         {
+          "id": "finish",
           "title": "Finish",
           "instruction": "Add the sesame oil and pepper, take the pot off the heat and serve right away, with kimchi and other side dishes.",
-          "uses": [{ "id": "sesame-oil" }, { "id": "pepper" }]
+          "ingredients": [{"qty": "1 teaspoon", "item": "toasted sesame oil"}, {"qty": "1/2 teaspoon", "item": "black pepper"}]
         }
       ]
     },
     {
       "name": "Egg garnish (Gyeran-jidan)",
-      "ingredients": [
-        { "id": "eggs", "qty": "2", "item": "eggs" },
-        { "id": "salt", "qty": "2 pinches", "item": "kosher salt" },
-        { "id": "oil", "qty": "2 teaspoons", "item": "vegetable oil" }
-      ],
       "steps": [
         {
+          "id": "separate-eggs",
           "title": "Separate the eggs",
           "instruction": "Put the yolks in one bowl and the whites in another. Remove the white stringy bits from the yolks. Mix a pinch of salt into each bowl.",
-          "uses": [{ "id": "eggs" }, { "id": "salt" }],
+          "ingredients": [{"qty": "2", "item": "eggs"}, {"qty": "2 pinches", "item": "kosher salt"}],
           "makes": "yolks and whites"
         },
         {
+          "id": "cook-yolks",
           "title": "Cook the yolks",
           "instruction": "Heat a nonstick pan, swirl in the oil and wipe out all but a thin film. Turn off the heat, pour in the yolks and tilt to spread them thin. Leave about 1 minute, flip, and leave 1 more minute.",
-          "uses": [{ "id": "oil", "qty": "1 teaspoon" }],
-          "from": ["yolks and whites"]
+          "minutes": {"active": 2},
+          "ingredients": [{"qty": "1 teaspoon", "item": "vegetable oil"}, {"from": "separate-eggs"}]
         },
         {
+          "id": "cook-whites",
           "title": "Cook the whites the same way",
           "instruction": "Oil and wipe the pan again first.",
-          "uses": [{ "id": "oil", "qty": "1 teaspoon" }]
+          "minutes": {"active": 2},
+          "ingredients": [{"qty": "1 teaspoon", "item": "vegetable oil"}]
         },
-        {
-          "title": "Slice",
-          "instruction": "Roll up each sheet and cut it into thin ribbons."
-        }
+        {"id": "slice", "title": "Slice", "instruction": "Roll up each sheet and cut it into thin ribbons."}
       ]
     }
   ]

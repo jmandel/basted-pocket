@@ -1,110 +1,127 @@
 {
   "id": "24e556f34395d9ce",
-  "sourceHash": "2fafbbadd660",
-  "corrections": ["The page ran the cake, mousse and ganache ingredients together in one list. They are separated here."],
+  "sourceHash": "9ac350b69426",
+  "corrections": [
+    "The page ran the cake, mousse and ganache ingredients together in one list. They are separated here."
+  ],
   "recipes": [
     {
       "name": "Chocolate Tahini Mousse Cake",
       "yield": "Serves 8 to 12",
-      "totalMinutes": 535,
-      "ingredients": [
-        { "id": "flour", "group": "Cake", "qty": "1 cup", "metric": "126 grams", "item": "all-purpose flour" },
-        { "id": "sugar", "group": "Cake", "qty": "⅔ cup", "metric": "135 grams", "item": "light brown sugar", "note": "packed" },
-        { "id": "cocoa", "group": "Cake", "qty": "⅓ cup", "metric": "35 grams", "item": "black cocoa powder" },
-        { "id": "soda", "group": "Cake", "qty": "½ teaspoon", "item": "baking soda" },
-        { "id": "cake-salt", "group": "Cake", "qty": "¼ teaspoon", "item": "fine salt" },
-        { "id": "egg", "group": "Cake", "qty": "1", "item": "large egg" },
-        { "id": "oil", "group": "Cake", "qty": "⅓ cup", "metric": "70 grams", "item": "neutral oil", "note": "such as vegetable, grapeseed or canola" },
-        { "id": "milk", "group": "Cake", "qty": "¼ cup", "metric": "55 grams", "item": "whole milk" },
-        { "id": "vinegar", "group": "Cake", "qty": "1 teaspoon", "item": "distilled white vinegar" },
-        { "id": "cake-vanilla", "group": "Cake", "qty": "1 teaspoon", "item": "vanilla extract" },
-        { "id": "cake-blossom", "group": "Cake", "qty": "1 teaspoon", "item": "orange blossom water" },
-        { "id": "coffee", "group": "Cake", "qty": "½ cup", "metric": "112 grams", "item": "hot coffee" },
-        { "id": "tahini", "group": "Tahini mousse", "qty": "1 cup", "metric": "255 grams", "item": "tahini", "note": "made with sesame only, well stirred" },
-        { "id": "mascarpone", "group": "Tahini mousse", "qty": "½ cup", "metric": "115 grams", "item": "mascarpone" },
-        { "id": "maple", "group": "Tahini mousse", "qty": "½ cup", "metric": "160 grams", "item": "maple syrup" },
-        { "id": "mousse-vanilla", "group": "Tahini mousse", "qty": "1 teaspoon", "item": "vanilla extract" },
-        { "id": "mousse-blossom", "group": "Tahini mousse", "qty": "1 teaspoon", "item": "orange blossom water" },
-        { "id": "sesame-oil", "group": "Tahini mousse", "qty": "1 teaspoon", "item": "toasted sesame oil" },
-        { "id": "mousse-salt", "group": "Tahini mousse", "qty": "¼ teaspoon", "item": "fine salt" },
-        { "id": "mousse-cream", "group": "Tahini mousse", "qty": "2 cups", "metric": "480 grams", "item": "heavy whipping cream", "note": "cold" },
-        { "id": "chocolate", "group": "Ganache", "qty": "6 ounces", "metric": "170 grams", "item": "bittersweet (60%) chocolate chips", "note": "about 1 cup" },
-        { "id": "espresso", "group": "Ganache", "qty": "¼ teaspoon", "item": "espresso powder", "optional": true },
-        { "id": "ganache-cream", "group": "Ganache", "qty": "¾ cup", "metric": "180 grams", "item": "heavy whipping cream" }
-      ],
       "steps": [
         {
-          "group": "Cake",
+          "id": "prepare-pan",
+          "part": "Cake",
           "title": "Prepare the oven and pan",
           "instruction": "Heat the oven to 325°F. Line the bottom of a 9-inch springform pan with parchment and wrap the outside tightly in foil."
         },
         {
-          "group": "Cake",
+          "id": "mix-dry",
+          "part": "Cake",
           "title": "Mix the dry ingredients",
           "instruction": "Sift all of the dry ingredients into a large bowl and whisk until the color is even.",
-          "uses": [{ "id": "flour" }, { "id": "sugar" }, { "id": "cocoa" }, { "id": "soda" }, { "id": "cake-salt" }],
+          "ingredients": [
+            {"qty": "1 cup", "metric": "126 g", "item": "all-purpose flour"},
+            {"qty": "2/3 cup", "metric": "135 g", "item": "light brown sugar", "note": "packed"},
+            {"qty": "1/3 cup", "metric": "35 g", "item": "black cocoa powder"},
+            {"qty": "1/2 teaspoon", "item": "baking soda"},
+            {"qty": "1/4 teaspoon", "item": "fine salt"}
+          ],
           "makes": "dry mix"
         },
         {
-          "group": "Cake",
+          "id": "make-batter",
+          "part": "Cake",
           "title": "Make the batter",
           "instruction": "Whisk everything except the coffee into the dry mix, then whisk in the hot coffee. The batter will be runny.",
-          "uses": [{ "id": "egg" }, { "id": "oil" }, { "id": "milk" }, { "id": "vinegar" }, { "id": "cake-vanilla" }, { "id": "cake-blossom" }, { "id": "coffee" }],
-          "from": ["dry mix"],
+          "ingredients": [
+            {"qty": "1 large", "item": "egg"},
+            {"qty": "1/3 cup", "metric": "70 g", "item": "neutral oil", "note": "such as vegetable, grapeseed or canola"},
+            {"qty": "1/4 cup", "metric": "55 g", "item": "whole milk"},
+            {"qty": "1 teaspoon", "item": "distilled white vinegar"},
+            {"qty": "1 teaspoon", "item": "vanilla extract"},
+            {"qty": "1 teaspoon", "item": "orange blossom water"},
+            {"qty": "1/2 cup", "metric": "112 g", "item": "hot coffee"},
+            {"from": "mix-dry"}
+          ],
           "makes": "batter"
         },
         {
-          "group": "Cake",
+          "id": "bake-and-chill",
+          "part": "Cake",
           "title": "Bake, then chill",
           "instruction": "Bake 30 to 35 minutes, until the top is no longer sticky and a toothpick comes out with a few moist crumbs. Do not overbake. Cool in the pan at least 20 minutes, then refrigerate at least 30 minutes.",
-          "from": ["batter"],
+          "minutes": {"wait": 80},
+          "ingredients": [{"from": "make-batter"}],
           "makes": "chilled cake"
         },
         {
-          "group": "Tahini mousse",
+          "id": "mix-tahini-base",
+          "part": "Tahini mousse",
           "title": "Mix the tahini base",
           "instruction": "Whisk the tahini and mascarpone with everything else for the base in a large bowl until smooth.",
-          "uses": [{ "id": "tahini" }, { "id": "mascarpone" }, { "id": "maple" }, { "id": "mousse-vanilla" }, { "id": "mousse-blossom" }, { "id": "sesame-oil" }, { "id": "mousse-salt" }],
+          "ingredients": [
+            {"qty": "1 cup", "metric": "255 g", "item": "tahini", "note": "made with sesame only, well stirred"},
+            {"qty": "1/2 cup", "metric": "115 g", "item": "mascarpone"},
+            {"qty": "1/2 cup", "metric": "160 g", "item": "maple syrup"},
+            {"qty": "1 teaspoon", "item": "vanilla extract"},
+            {"qty": "1 teaspoon", "item": "orange blossom water"},
+            {"qty": "1 teaspoon", "item": "toasted sesame oil"},
+            {"qty": "1/4 teaspoon", "item": "fine salt"}
+          ],
           "makes": "tahini base"
         },
         {
-          "group": "Tahini mousse",
+          "id": "fold-mousse",
+          "part": "Tahini mousse",
           "title": "Whip the cream and fold it in",
           "instruction": "Beat the cream on high until stiff, about 2 minutes. Fold a third of it into the tahini base to loosen it, then gently fold in the rest in 2 additions. Stop while a few small streaks remain.",
-          "uses": [{ "id": "mousse-cream" }],
-          "from": ["tahini base"],
+          "minutes": {"active": 2},
+          "ingredients": [{"qty": "2 cups", "metric": "480 g", "item": "heavy cream", "note": "cold"}, {"from": "mix-tahini-base"}],
           "makes": "tahini mousse"
         },
         {
-          "group": "Tahini mousse",
+          "id": "top-and-chill",
+          "part": "Tahini mousse",
           "title": "Top the cake and chill 6 hours",
           "instruction": "Spread the mousse over the chilled cake, right to the edges. Lay a 9-inch round of parchment on top and press gently until level. Refrigerate with the parchment on for at least 6 hours, or overnight.",
-          "from": ["chilled cake", "tahini mousse"],
+          "minutes": {"wait": 360},
+          "ingredients": [{"from": "bake-and-chill"}, {"from": "fold-mousse"}],
           "makes": "mousse cake"
         },
         {
-          "group": "Ganache",
+          "id": "make-ganache",
+          "part": "Ganache",
           "title": "Make the ganache",
           "instruction": "Put the chocolate and espresso powder in a heatproof bowl. Heat the cream in a small saucepan 2 to 3 minutes, just until steaming, and pour it over. Stir until smooth and glossy. Let it cool 10 to 15 minutes: it should still pour, but not be warm enough to melt the mousse.",
-          "uses": [{ "id": "chocolate" }, { "id": "espresso" }, { "id": "ganache-cream" }],
+          "minutes": {"active": 3, "wait": 15},
+          "ingredients": [
+            {"qty": "6 ounces", "metric": "170 g", "item": "bittersweet chocolate chips", "note": "about 1 cup, 60% cocoa"},
+            {"qty": "1/4 teaspoon", "item": "espresso powder", "optional": true},
+            {"qty": "3/4 cup", "metric": "180 g", "item": "heavy cream"}
+          ],
           "makes": "ganache"
         },
         {
-          "group": "Ganache",
+          "id": "unmold",
+          "part": "Ganache",
           "title": "Unmold the cake",
           "instruction": "Overlap 3 long strips of parchment in a triangle on the serving plate to catch drips. Peel the parchment off the mousse, run a small knife around the edge and unlatch the pan. Slide a spatula under the bottom parchment and lift the cake onto the plate.",
-          "from": ["mousse cake"]
+          "ingredients": [{"from": "top-and-chill"}]
         },
         {
-          "group": "Ganache",
+          "id": "glaze",
+          "part": "Ganache",
           "title": "Glaze it",
           "instruction": "Stir the ganache, pour it over the center and spread it to the edges so it drips down the sides. Work quickly to cover any gaps. When it has settled but not hardened, slide out the parchment strips.",
-          "from": ["ganache"]
+          "ingredients": [{"from": "make-ganache"}]
         },
         {
-          "group": "Ganache",
+          "id": "set-and-slice",
+          "part": "Ganache",
           "title": "Set and slice",
-          "instruction": "Refrigerate until the ganache is set, at least 30 minutes. Cut with a sharp knife, wiping it clean between slices."
+          "instruction": "Refrigerate until the ganache is set, at least 30 minutes. Cut with a sharp knife, wiping it clean between slices.",
+          "minutes": {"wait": 30}
         }
       ]
     }

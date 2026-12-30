@@ -1,56 +1,53 @@
 {
   "id": "0a9b8c4281b1229a",
-  "sourceHash": "95269a430cf5",
+  "sourceHash": "b2aebd02e5f6",
   "recipes": [
     {
       "name": "Black Lime Salmon",
       "yield": "Serves 4",
-      "totalMinutes": 35,
-      "ingredients": [
-        { "id": "limes", "group": "Salmon", "qty": "3", "item": "dried black limes", "note": "or 5 teaspoons black lime powder" },
-        { "id": "sugar", "group": "Salmon", "qty": "2½ teaspoons", "item": "light brown sugar" },
-        { "id": "cumin", "group": "Salmon", "qty": "1 teaspoon", "item": "ground cumin" },
-        { "id": "cayenne", "group": "Salmon", "qty": "½ teaspoon", "item": "cayenne" },
-        { "id": "paprika", "group": "Salmon", "qty": "1½ teaspoons", "item": "sweet paprika", "note": "divided" },
-        { "id": "salt", "group": "Salmon", "qty": "1¼ teaspoons", "item": "fine sea salt", "note": "divided" },
-        { "id": "oil", "group": "Salmon", "qty": "4 tablespoons", "item": "extra-virgin olive oil" },
-        { "id": "salmon", "group": "Salmon", "qty": "1", "item": "whole salmon fillet, 1½ to 2 pounds", "note": "skin on or off" },
-        { "id": "tomatoes", "group": "Topping", "qty": "3", "item": "plum tomatoes" },
-        { "id": "garlic", "group": "Topping", "qty": "1 small clove", "item": "garlic", "note": "minced" },
-        { "id": "cream", "group": "Topping", "qty": "⅓ cup", "metric": "80 grams", "item": "sour cream", "note": "plus extra to serve" }
-      ],
       "steps": [
+        {"id": "heat-oven", "title": "Heat the oven", "instruction": "Set it to 475°F."},
         {
-          "title": "Heat the oven",
-          "instruction": "Set it to 475°F."
-        },
-        {
+          "id": "make-lime-oil",
           "title": "Make the black lime oil",
           "instruction": "Grind everything except the oil to a fine powder in a spice grinder. Tip into a small bowl and stir in the oil.",
-          "uses": [
-            { "id": "limes" }, { "id": "sugar" }, { "id": "cumin" }, { "id": "cayenne" },
-            { "id": "paprika", "qty": "1 teaspoon" }, { "id": "salt", "qty": "1 teaspoon" }, { "id": "oil" }
+          "ingredients": [
+            {"qty": "3", "item": "dried black limes", "or": [{"qty": "5 teaspoons", "item": "black lime powder"}]},
+            {"qty": "2 1/2 teaspoons", "item": "light brown sugar"},
+            {"qty": "1 teaspoon", "item": "ground cumin"},
+            {"qty": "1/2 teaspoon", "item": "cayenne"},
+            {"qty": "1 teaspoon", "item": "sweet paprika"},
+            {"qty": "1 teaspoon", "item": "fine sea salt"},
+            {"qty": "4 tablespoons", "item": "extra-virgin olive oil"}
           ],
           "makes": "black lime oil"
         },
         {
+          "id": "roast-salmon",
           "title": "Roast the salmon",
           "instruction": "Lay the salmon in a large roasting pan, skin side down if it has skin, and cover it with all of the oil. Roast until just cooked through and flaky, about 12 minutes. Rest 2 minutes.",
-          "uses": [{ "id": "salmon" }],
-          "from": ["black lime oil"],
+          "minutes": {"wait": 14},
+          "ingredients": [{"qty": "1 whole", "item": "salmon fillet", "note": "1 1/2 to 2 pounds, skin on or off"}, {"from": "make-lime-oil"}],
           "makes": "roast salmon"
         },
         {
-          "title": "While it roasts, make the tomato topping",
+          "id": "make-tomato-topping",
+          "title": "Make the tomato topping",
           "instruction": "Grate the tomatoes on the coarse side of a box grater and throw away the skins. Stir the pulp in a fine sieve to drain it, then discard the liquid. Mix the pulp with the garlic, paprika and salt.",
-          "uses": [{ "id": "tomatoes" }, { "id": "garlic" }, { "id": "paprika", "qty": "½ teaspoon" }, { "id": "salt", "qty": "¼ teaspoon" }],
+          "during": "roast-salmon",
+          "ingredients": [
+            {"qty": "3", "item": "plum tomatoes"},
+            {"qty": "1 small clove", "item": "garlic", "note": "minced"},
+            {"qty": "1/2 teaspoon", "item": "sweet paprika"},
+            {"qty": "1/4 teaspoon", "item": "fine sea salt"}
+          ],
           "makes": "tomato topping"
         },
         {
+          "id": "serve",
           "title": "Serve",
           "instruction": "Move the salmon to a platter. Dollop on the sour cream, then half of the tomato topping, and spoon the roasting oil back over. Put extra sour cream and the rest of the tomato on the side.",
-          "uses": [{ "id": "cream" }],
-          "from": ["roast salmon", "tomato topping"]
+          "ingredients": [{"qty": "1/3 cup", "metric": "80 g", "item": "sour cream", "note": "plus extra to serve"}, {"from": "roast-salmon"}, {"from": "make-tomato-topping"}]
         }
       ]
     }

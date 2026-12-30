@@ -2,7 +2,8 @@
 /// <reference lib="dom.iterable" />
 /** Search, filter and sort for the recipe list. The cards are already in the page; this hides and reorders them. */
 
-interface Row { id: string; t: string; g: string[]; i: string[]; s: string; m?: number }
+/** i: ingredient lines, each alone or with other names to search by. */
+interface Row { id: string; t: string; g: string[]; i: Array<string | [string, string]>; s: string; m?: number }
 
 const rows: Row[] = JSON.parse(document.getElementById('data')!.textContent!);
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -22,7 +23,7 @@ const stem = (w: string) => (w.length > 3 ? w.replace(/(?:(?<=[oxs]|ch|sh)es|(?<
 const index = rows.map((row, order) => ({
   row, order,
   card: document.getElementById('c-' + row.id)!,
-  title: words(row.t), tags: row.g.flatMap(words), source: words(row.s), ingredients: row.i.map(words),
+  title: words(row.t), tags: row.g.flatMap(words), source: words(row.s), lines: row.i.map(l => (typeof l === 'string' ? l : l[0])), ingredients: row.i.map(l => words(typeof l === 'string' ? l : l.join(' '))),
 }));
 
 const starts = (list: string[], term: string) => list.some(w => w.startsWith(term));
@@ -35,7 +36,7 @@ function match(entry: (typeof index)[number], terms: string[]) {
     const line = entry.ingredients.findIndex(words => starts(words, term));
     if (starts(entry.title, term)) score += 8;
     else if (starts(entry.tags, term)) score += 5;
-    else if (line >= 0) { score += 3; if (!lines.includes(entry.row.i[line]!)) lines.push(entry.row.i[line]!); }
+    else if (line >= 0) { score += 3; if (!lines.includes(entry.lines[line]!)) lines.push(entry.lines[line]!); }
     else if (starts(entry.source, term)) score += 1;
     else return undefined;
   }

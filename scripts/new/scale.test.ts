@@ -1,5 +1,5 @@
 import { expect, test } from 'bun:test';
-import { scaleText, scaleYield } from './scale.ts';
+import { addAmounts, scaleText, scaleYield } from './scale.ts';
 
 const cases: Array<[string, number, string]> = [
   ['1 cup/126 grams all-purpose flour', 2, '2 cups/252 grams all-purpose flour'],
@@ -31,4 +31,12 @@ test('yield', () => {
   expect(scaleYield('Serves 4 to 6', 2)).toBe('Serves 8 to 12');
   expect(scaleYield('8 to 10 servings (about 4 quarts)', 0.5)).toBe('4 to 5 servings (about 2 quarts)');
   expect(scaleYield('One 9-inch loaf', 2)).toBe('One 9-inch loaf');
+});
+
+test('adding amounts', () => {
+  expect(addAmounts('1 teaspoon', '1/4 teaspoon')).toBe('1¼ teaspoons');
+  expect(addAmounts('2 cups', '1/2 cup')).toBe('2½ cups');
+  expect(addAmounts('80 g', '45 g')).toBe('125 g');
+  expect(addAmounts('1 cup', '2 tablespoons')).toBe('1 cup + 2 tablespoons');
+  expect(addAmounts('2', '1')).toBe('3');
 });

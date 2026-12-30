@@ -2,7 +2,9 @@
 /** Builds the redesigned site into dist/new. */
 import { copyFileSync, mkdirSync, writeFileSync } from 'fs';
 import sharp from 'sharp';
-import { formatMinutes, loadEntries, type Entry, type Ingredient, type Recipe, type Step } from './new/data.ts';
+import { writeExports } from './new/export.ts';
+import { formatMinutes, isMade, loadEntries, shoppingList, type Bought, type Entry, type Recipe, type Step } from './new/data.ts';
+import { findFood, FOODS, lineage } from './new/foods.ts';
 
 const OUT = 'dist/new';
 const REPO = 'https://github.com/jmandel/basted-pocket';
@@ -11,7 +13,7 @@ const FONT = 'atkinson-hyperlegible-next-latin-wght-normal.woff2';
 const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 const each = <T>(list: T[], render: (item: T, i: number) => string) => list.map(render).join('');
 
-function layout(o: { title: string; bodyClass: string; id?: string; search: string; main: string; script: string; data?: string }): string {
+function layout(o: { title: string; bodyClass: string; id?: string; search: string; head?: string; main: string; script: string; data?: string }): string {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -20,7 +22,7 @@ function layout(o: { title: string; bodyClass: string; id?: string; search: stri
 <title>${esc(o.title)}</title>
 <link rel="preload" href="assets/${FONT}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
-</head>
+${o.head ?? ''}</head>
 <body class="${o.bodyClass}"${o.id ? ` data-id="${o.id}"` : ''}>
 <header class="top"><div class="wrap">
 <a class="brand" href="./">👨‍🍳 Basted Pocket</a>
@@ -52,10 +54,11 @@ function homePage(entries: Entry[]): string {
   const tags = [...counts].sort((a, b) => b[1] - a[1]);
   const data = entries.map(e => ({
     id: e.id, t: e.title, g: e.tags, s: e.source, m: e.totalMinutes,
-    i: e.recipes.flatMap(r => r.ingredients.map(ingredientText)),
+    i: e.recipes.flatMap(searchLines),
   }));
   return layout({
-    title: 'Basted Pocket', bodyClass: 'home', search: 'Search dishes and ingredients', script: 'home.js',
+    title: 'Basted Pocket', bodyClass: 'home',
+    head: '<link rel="alternate" type="application/json" href="index.json">\n<link rel="alternate" type="text/plain" title="For AI agents" href="llms.txt">\n', search: 'Search dishes and ingredients', script: 'home.js',
     main: `<main class="wrap">
 <div class="tags" role="group" aria-label="Tags">${each(tags, ([t, n]) => `<button class="chip" type="button" aria-pressed="false" data-tag="${esc(t)}">${esc(t)} <span>${n}</span></button>`)}</div>
 <div class="bar">
@@ -72,39 +75,42 @@ ${entries.map(card).join('\n')}
   });
 }
 
-const ingredientText = (i: Ingredient) => [i.qty, i.item].filter(Boolean).join(' ') + (i.note ? `, ${i.note}` : '');
-
-function amount(i: { qty?: string; metric?: string }): string {
-  if (!i.qty) return '';
-  return `<span class="amount q">${esc(i.qty)}</span> ${i.metric ? `<span class="metric q">(${esc(i.metric)})</span> ` : ''}`;
+/** Ingredient lines for search. Broader and other names are added, so "chile" finds cayenne and "green onion" finds scallions. */
+function searchLines(r: Recipe): Array<string | [string, string]> {
+  if (r.lines) return r.lines.map(l => l.item);
+  return shoppingList(r).flatMap(i => [i, ...(i.or ?? [])]).map(i => {
+    const key = findFood(i.item);
+    const other = key ? lineage(key).flatMap(k => [FOODS[k]!.name, ...(FOODS[k]!.aka ?? [])]).filter(n => n !== i.item) : [];
+    const text = [i.qty, i.item].filter(Boolean).join(' ');
+    return other.length ? [text, other.join(' ')] : text;
+  });
 }
 
-function ingredientLine(i: Ingredient, structured: boolean): string {
-  if (!structured) return `<span class="q">${esc(i.item)}</span>`;
-  const note = [i.note, i.optional && 'optional'].filter(Boolean).join(', ');
-  return `<span>${amount(i)}${esc(i.item)}${note ? `<span class="note">, <span class="q">${esc(note)}</span></span>` : ''}</span>`;
+function bought(i: Bought): string {
+  const one = (x: Omit<Bought, 'or'>) => {
+    const note = [x.note, x.optional && 'optional'].filter(Boolean).join(', ');
+    return `${x.qty ? `<span class="amount q">${esc(tidy(x.qty))}</span> ` : ''}${x.metric ? `<span class="metric q">(${esc(x.metric)})</span> ` : ''}${esc(x.item)}${note ? `<span class="note">, <span class="q">${esc(tidy(note))}</span></span>` : ''}`;
+  };
+  return [i, ...(i.or ?? [])].map(one).join(' <span class="note">or</span> ');
 }
 
-/** Inserts a heading whenever an item's group differs from the one before it. */
-function grouped<T extends { group?: string }>(items: T[], render: (item: T, i: number) => string): string {
-  return each(items, (item, i) => (item.group && item.group !== items[i - 1]?.group ? `<li class="group">${esc(item.group)}</li>` : '') + render(item, i));
+const GLYPHS: Record<string, string> = { '1/2': '½', '1/4': '¼', '3/4': '¾', '1/3': '⅓', '2/3': '⅔', '1/8': '⅛', '3/8': '⅜', '5/8': '⅝', '7/8': '⅞' };
+const tidy = (s: string) => s.replace(/(?:(\d+) )?\b(\d\/\d)\b/g, (m, whole, f) => (GLYPHS[f] ? `${whole ?? ''}${GLYPHS[f]}` : m));
+
+/** Inserts a heading whenever an item's part differs from the one before it. */
+function grouped<T extends { part?: string }>(items: T[], render: (item: T, i: number) => string): string {
+  return each(items, (item, i) => (item.part && item.part !== items[i - 1]?.part ? `<li class="group">${esc(item.part)}</li>` : '') + render(item, i));
 }
 
 function stepItem(step: Step, n: number, recipe: Recipe, at: string): string {
-  const byId = new Map(recipe.ingredients.map(i => [i.id, i]));
-  const uses = (step.uses ?? []).map(use => {
-    const i = byId.get(use.id)!;
-    const whole = !use.qty;
-    // Preparation notes matter where the ingredient is used; "divided" is already answered by the step's own amount.
-    const note = [i.note !== 'divided' && i.note, i.optional && 'optional'].filter(Boolean).join(', ');
-    return `<li>${amount(whole ? i : use)}${esc(i.item)}${note ? `<span class="note">, <span class="q">${esc(note)}</span></span>` : ''}</li>`;
-  });
-  const from = (step.from ?? []).map(name => {
-    const made = recipe.steps.findIndex(s => s.makes === name) + 1;
-    return `<li>${esc(name)} <span class="note">from step ${made}</span></li>`;
-  });
-  return `<li class="step"><label><input type="checkbox" data-tick="${at}s${n}" aria-label="Step ${n + 1} done"><span>${n + 1}</span></label><div>${step.title ? `<h4>${esc(step.title)}</h4>` : ''}<p>${esc(step.instruction)}</p>${uses.length + from.length ? `<ul class="uses">${uses.join('')}${from.join('')}</ul>` : ''}</div></li>`;
+  const number = (id: string) => recipe.steps.findIndex(s => s.id === id) + 1;
+  const rows = (step.ingredients ?? []).map(i => isMade(i)
+    ? `<li>${esc(recipe.steps[number(i.from) - 1]!.makes)} <span class="note">from step ${number(i.from)}</span></li>`
+    : `<li>${bought(i)}</li>`);
+  return `<li class="step"><label><input type="checkbox" data-tick="${at}s${n}" aria-label="Step ${n + 1} done"><span>${n + 1}</span></label><div>${step.title ? `<h4>${esc(step.title)}</h4>` : ''}${step.during ? `<p class="during">Do this during step ${number(step.during)}.</p>` : ''}<p>${esc(step.instruction)}</p>${rows.length ? `<ul class="uses">${rows.join('')}</ul>` : ''}</div></li>`;
 }
+
+const needed = (n: number, k: number, line: string) => `<li><label><input class="tick" type="checkbox" data-tick="${n}i${k}">${line}</label></li>`;
 
 function recipeSection(r: Recipe, n: number, e: Entry): string {
   const only = e.recipes.length === 1;
@@ -115,7 +121,7 @@ ${only ? '' : `<h2>${esc(r.name)}</h2>${facts ? `<p class="meta">${facts}</p>` :
 <div class="need">
 <div class="head"><h3>Ingredients</h3><div class="scale" role="group" aria-label="Scale the amounts">${each([[0.5, '½×'], [1, '1×'], [2, '2×'], [3, '3×']] as const, ([f, label]) => `<button type="button" data-factor="${f}" aria-pressed="${f === 1}">${label}</button>`)}</div></div>
 <p class="hint" hidden>${e.structured ? 'Pan sizes and cooking times stay as written.' : 'Amounts, pan sizes and times inside the steps stay as written.'}</p>
-<ul>${grouped(r.ingredients, (i, k) => `<li><label><input class="tick" type="checkbox" data-tick="${n}i${k}">${ingredientLine(i, e.structured)}</label></li>`)}</ul>
+<ul>${r.lines ? each(r.lines, (l, k) => needed(n, k, `<span class="q">${esc(l.item)}</span>`)) : grouped(shoppingList(r), (i, k) => needed(n, k, `<span>${bought(i)}</span>`))}</ul>
 <button class="plain copy" type="button">Copy ingredients</button>
 </div>
 <div>
@@ -130,7 +136,7 @@ function origin(e: Entry): string {
   if (!e.structured) return e.corrections.length ? `<div class="origin">${each(e.corrections, c => `<p>${esc(c)}</p>`)}</div>` : '';
   const from = e.basis ?? e.source;
   return `<div class="origin"><p>An AI rewrote these steps from ${esc(from)} so that each one lists its own ingredients.</p>${each(e.corrections, c => `<p>${esc(c)}</p>`)}</div>
-${e.scraped.length ? `<details><summary>Original wording</summary>${each(e.scraped, r => `${e.scraped.length > 1 ? `<h3>${esc(r.name)}</h3>` : ''}<ul class="original ing">${each(r.ingredients, i => `<li>${esc(i.item)}</li>`)}</ul><br><ol class="original">${each(r.steps, s => `<li>${esc(s.instruction)}</li>`)}</ol>`)}</details>` : ''}`;
+${e.scraped.length ? `<details><summary>Original wording</summary>${each(e.scraped, r => `${e.scraped.length > 1 ? `<h3>${esc(r.name)}</h3>` : ''}<ul class="original ing">${each(r.lines ?? [], l => `<li>${esc(l.item)}</li>`)}</ul><br><ol class="original">${each(r.steps, s => `<li>${esc(s.instruction)}</li>`)}</ol>`)}</details>` : ''}`;
 }
 
 function entryPage(e: Entry): string {
@@ -154,7 +160,8 @@ ${each(e.recipes, (r, n) => recipeSection(r, n, e))}
 ${e.recipes.length ? origin(e) : e.text.length ? `<section class="saved"><h2>Text saved from the page</h2>${each(e.text, t => `<p>${esc(t)}</p>`)}</section>` : ''}
 ${e.notes.length ? `<details><summary>${e.notes.length} reader ${e.notes.length === 1 ? 'note' : 'notes'}</summary><ul class="notes">${each(e.notes, n => `<li>${n.author ? `<b>${esc(n.author)}</b><br>` : ''}${esc(n.text)}</li>`)}</ul></details>` : ''}
 </main>`;
-  return layout({ title: `${e.title} - Basted Pocket`, bodyClass: 'recipe-page', id: e.id, search: 'Search recipes', main, script: 'recipe.js' });
+  return layout({ title: `${e.title} - Basted Pocket`, bodyClass: 'recipe-page', id: e.id, search: 'Search recipes', main,
+    head: `<link rel="alternate" type="application/json" href="${e.id}.json">\n<link rel="alternate" type="text/markdown" href="${e.id}.md">\n`, script: 'recipe.js' });
 }
 
 async function images(entries: Entry[]): Promise<number> {
@@ -190,4 +197,5 @@ writeFileSync(`${OUT}/assets/style.css`, face + (await Bun.file('scripts/new/sty
 writeFileSync(`${OUT}/index.html`, homePage(entries));
 const pages = entries.filter(e => e.saved);
 for (const e of pages) writeFileSync(`${OUT}/${e.id}.html`, entryPage(e));
+writeExports(entries, OUT);
 console.log(`Built ${OUT}: ${entries.length} links, ${pages.length} pages, ${pages.filter(e => e.structured).length} with step-by-step ingredients`);

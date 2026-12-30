@@ -7,9 +7,10 @@
  */
 import { existsSync, readdirSync } from 'fs';
 import {
-  buildEntry, findRecipes, hashRecipes, loadOverlay, loadScraped, parseMinutes, plainText, readableText,
+  buildEntry, findRecipes, hashRecipes, isMade, loadOverlay, loadScraped, plainText, readableText, shoppingList,
   type Overlay, type Recipe,
 } from './new/data.ts';
+import { findFood } from './new/foods.ts';
 import { parseAmount } from './new/scale.ts';
 import { parseLinksMarkdown } from './parseLinks.ts';
 
@@ -54,14 +55,14 @@ function problems(id: string): string[] {
   if (!recipes.length) return ['no recipe data'];
   const found: string[] = [];
   for (const r of recipes) {
-    if (!r.ingredients.length) found.push('no ingredients');
+    if (!r.lines!.length) found.push('no ingredients');
     if (!r.steps.length) found.push('no steps');
     if (!r.totalMinutes) found.push('no time');
     else if (r.totalMinutes > 1440) found.push(`time over a day (${r.totalMinutes} min)`);
     if (!r.yield) found.push('no servings');
     if (r.steps.length === 1 && r.steps[0]!.instruction.length > 500) found.push('all steps in one block');
     const text = r.steps.map(s => s.instruction).join(' ').toLowerCase();
-    const unused = r.ingredients.filter(i => {
+    const unused = r.lines!.filter(i => {
       const words = i.item.toLowerCase().replace(/\(.*?\)/g, '').split(',')[0]!.match(/[a-z]{4,}/g) ?? [];
       return words.length && !words.some(w => text.includes(w.replace(/(es|s)$/, '')));
     });
@@ -87,33 +88,34 @@ function check(overlay: Overlay, id: string): string[] {
 
   for (const r of overlay.recipes) {
     const at = overlay.recipes.length > 1 ? `${r.name}: ` : '';
-    const ids = new Map(r.ingredients.map(i => [i.id, i]));
-    if (ids.size !== r.ingredients.length) errors.push(`${at}two ingredients share an id`);
-    const made = new Set<string>();
-    const uses = new Map<string, Array<{ step: number; qty?: string }>>();
+    const earlier = new Map<string, string | undefined>();
+    const taken = new Set<string>();
     r.steps.forEach((step, n) => {
-      if (!step.title) errors.push(`${at}step ${n + 1} has no title`);
-      for (const use of step.uses ?? []) {
-        if (!ids.has(use.id)) errors.push(`${at}step ${n + 1} uses unknown ingredient "${use.id}"`);
-        uses.set(use.id, [...(uses.get(use.id) ?? []), { step: n + 1, qty: use.qty }]);
+      const where = `${at}step ${n + 1}`;
+      if (!step.id || !step.title) errors.push(`${where} needs an id and a title`);
+      if (earlier.has(step.id!)) errors.push(`${where} repeats the id "${step.id}"`);
+      if (step.during && !earlier.has(step.during)) errors.push(`${where} is during "${step.during}", which is not an earlier step`);
+      for (const i of step.ingredients ?? []) {
+        if (isMade(i)) {
+          if (!earlier.get(i.from)) errors.push(`${where} takes from "${i.from}", which is not an earlier step that makes something`);
+          taken.add(i.from);
+          continue;
+        }
+        for (const choice of [i, ...(i.or ?? [])]) {
+          if (!findFood(choice.item)) errors.push(`${where}: "${choice.item}" is not in config/foods.json`);
+          if (/^\d/.test(choice.item)) errors.push(`${where}: put the amount of "${choice.item}" in qty`);
+        }
       }
-      for (const from of step.from ?? []) if (!made.has(from)) errors.push(`${at}step ${n + 1} uses "${from}" before any step makes it`);
-      if (step.makes) made.add(step.makes);
+      earlier.set(step.id!, step.makes);
     });
-    for (const [ref, ingredient] of ids) {
-      const used = uses.get(ref) ?? [];
-      if (!used.length) errors.push(`${at}no step uses "${ref}"`);
-      if (used.length > 1 && ingredient.qty && used.some(u => !u.qty)) {
-        errors.push(`${at}"${ref}" is used in steps ${used.map(u => u.step).join(', ')}, so each needs its own qty`);
-      }
-    }
+    for (const [id, makes] of earlier) if (makes && !taken.has(id)) errors.push(`${at}"${makes}" from step "${id}" is never used`);
   }
 
   // Every number that matters in the source has to survive: ingredient amounts, temperatures and times.
-  const list = overlay.recipes.flatMap(r => r.ingredients).map(i => [i.qty, i.metric, i.item, i.note].join(' ')).join(' | ');
-  const amounts = new Set((list.match(AMOUNT) ?? []).map(a => parseAmount(a).toFixed(2)));
+  const list = overlay.recipes.flatMap(r => [...r.steps.flatMap(s => s.ingredients ?? []), ...shoppingList(r)]);
+  const amounts = new Set((JSON.stringify(list).match(AMOUNT) ?? []).map(a => parseAmount(a).toFixed(2)));
   const corrected = (overlay.corrections ?? []).join(' ');
-  for (const line of scraped.flatMap(r => r.ingredients)) {
+  for (const line of scraped.flatMap(r => r.lines!)) {
     const lost = (line.item.match(AMOUNT) ?? []).filter(a => !amounts.has(parseAmount(a).toFixed(2)) && !corrected.includes(a));
     if (lost.length) errors.push(`ingredient amount ${lost.join(', ')} is missing: "${line.item}"`);
   }

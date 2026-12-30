@@ -41,6 +41,21 @@ export function formatAmount(n: number, decimal: boolean): string {
   return units ? `${units}${glyph.includes('/') ? ' ' : ''}${glyph}` : glyph;
 }
 
+/** Adds two amounts with the same unit ("1 teaspoon" and "1/4 teaspoon"), or joins them with a plus sign. */
+export function addAmounts(a?: string, b?: string): string | undefined {
+  if (!a || !b) return a ?? b;
+  const read = (s: string) => {
+    const m = s.match(new RegExp(`^(${NUMBER.source})\\s*(.*)$`));
+    const unit = m?.[2]?.toLowerCase() ?? '';
+    return m && { n: parseAmount(m[1]!), rest: unit.replace(/^\w+/, w => SINGULARS[w] ?? w) };
+  };
+  const x = read(a);
+  const y = read(b);
+  if (!x || !y || x.rest !== y.rest) return `${a} + ${b}`;
+  const total = x.n + y.n;
+  return [formatAmount(total, IS_METRIC.test(x.rest)), total > 1 ? x.rest.replace(/^\w+/, w => PLURALS[w] ?? w) : x.rest].filter(Boolean).join(' ');
+}
+
 export interface Piece { text: string; changed: boolean }
 
 export function scaleLine(source: string, factor: number): Piece[] {

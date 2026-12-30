@@ -1,48 +1,70 @@
 import { createHash } from 'crypto';
 import { existsSync, readFileSync } from 'fs';
 import { parseLinksMarkdown, type ParsedLink } from '../parseLinks.ts';
+import { addAmounts } from './scale.ts';
 
-/** One line of an ingredient list. `metric` is only set when the source gives it. */
-export interface Ingredient {
-  id: string;
+/** An ingredient of a scraped recipe is one line of text. */
+export interface Line { item: string }
+
+/** An ingredient in a recipe file: something bought, or `from` an earlier step. */
+export interface Bought {
   qty?: string;
+  /** Grams or milliliters, when the source gives them. */
   metric?: string;
   item: string;
   note?: string;
-  group?: string;
   optional?: boolean;
+  /** Other choices for the same job, each with its own amount. */
+  or?: Array<{ qty?: string; metric?: string; item: string; note?: string }>;
 }
-
-/** An ingredient as used in one step. `qty` is set when a step uses only part of it. */
-export interface Use {
-  id: string;
-  qty?: string;
-  metric?: string;
-}
+export interface Made { from: string }
+export type StepIngredient = Bought | Made;
+export const isMade = (i: StepIngredient): i is Made => 'from' in i;
 
 export interface Step {
+  id?: string;
+  part?: string;
   title?: string;
   instruction: string;
-  uses?: Use[];
-  /** Things made in earlier steps that this step uses, by their `makes` name. */
-  from?: string[];
+  /** Id of an earlier, mostly unattended step this one happens alongside. */
+  during?: string;
+  /** Times the source states: hands-on and waiting. */
+  minutes?: { active?: number; wait?: number };
+  ingredients?: StepIngredient[];
   makes?: string;
-  group?: string;
 }
 
 export interface Recipe {
   name: string;
   yield?: string;
   totalMinutes?: number;
-  activeMinutes?: number;
-  ingredients: Ingredient[];
+  /** Scraped recipes only. In a recipe file each step has its own, and shoppingList() adds them up. */
+  lines?: Line[];
   steps: Step[];
+}
+
+/** One entry in the list at the top of a recipe: the same item from several steps is added together. */
+export interface Needed extends Bought { part?: string }
+
+export function shoppingList(recipe: Recipe): Needed[] {
+  const list: Needed[] = [];
+  for (const step of recipe.steps) {
+    for (const i of step.ingredients ?? []) {
+      if (isMade(i)) continue;
+      const same = list.find(n => n.part === step.part && n.item === i.item && !n.or && !i.or);
+      if (!same) { list.push({ ...i, part: step.part }); continue; }
+      same.qty = addAmounts(same.qty, i.qty);
+      same.metric = same.metric && i.metric ? addAmounts(same.metric, i.metric) : undefined;
+      if (i.note && i.note !== same.note) same.note = [same.note, i.note].filter(Boolean).join('; ');
+    }
+  }
+  return list;
 }
 
 /** A checked-in file, recipes/<link id>.json, laid over the scraped data. */
 export interface Overlay {
   id: string;
-  /** Hash of the scraped recipe this was written from; `check` reports it when the source changes. */
+  /** Hash of the scraped wording this was written from; `check` reports it when the source changes. */
   sourceHash?: string;
   /** Where the content came from when the archive did not have the whole recipe. */
   basis?: string;
@@ -144,15 +166,15 @@ function walk(node: any, visit: (o: any) => void): void {
 
 const isType = (o: any, type: string) => [o?.['@type']].flat().includes(type);
 
-function readSteps(node: any, group?: string): Step[] {
+function readSteps(node: any, part?: string): Step[] {
   if (!node) return [];
-  if (Array.isArray(node)) return node.flatMap(n => readSteps(n, group));
+  if (Array.isArray(node)) return node.flatMap(n => readSteps(n, part));
   if (typeof node === 'string') {
-    return node.split(/\n+/).map(plainText).filter(Boolean).map(instruction => ({ instruction, group }));
+    return node.split(/\n+/).map(plainText).filter(Boolean).map(instruction => ({ instruction, part }));
   }
-  if (isType(node, 'HowToSection')) return readSteps(node.itemListElement, plainText(node.name).replace(/:$/, '') || group);
+  if (isType(node, 'HowToSection')) return readSteps(node.itemListElement, plainText(node.name).replace(/:$/, '') || part);
   const instruction = plainText(node.text || node.name);
-  return instruction ? [{ instruction, group }] : [];
+  return instruction ? [{ instruction, part }] : [];
 }
 
 export function readRecipe(raw: any): Recipe {
@@ -163,7 +185,7 @@ export function readRecipe(raw: any): Recipe {
     name: cleanTitle(plainText(raw.name)),
     yield: cleanYield(raw.recipeYield),
     totalMinutes: parseMinutes(raw.totalTime) ?? (prep + cook || undefined),
-    ingredients: ingredients.map((item, i) => ({ id: `i${i + 1}`, item })),
+    lines: ingredients.map(item => ({ item })),
     steps: readSteps(raw.recipeInstructions),
   };
 }
@@ -222,15 +244,17 @@ export function findRecipes(scraped: any): Recipe[] {
   walk(scraped?.json_ld_objects, o => {
     if (!isType(o, 'Recipe')) return;
     const recipe = readRecipe(o);
-    const size = recipe.ingredients.length + recipe.steps.length;
+    const size = recipe.lines!.length + recipe.steps.length;
     const seen = byName.get(recipe.name);
-    if (size && (!seen || size > seen.ingredients.length + seen.steps.length)) byName.set(recipe.name, recipe);
+    if (size && (!seen || size > seen.lines!.length + seen.steps.length)) byName.set(recipe.name, recipe);
   });
   return [...byName.values()];
 }
 
 export const hashRecipes = (recipes: Recipe[]) =>
-  createHash('sha256').update(JSON.stringify(recipes)).digest('hex').slice(0, 12);
+  createHash('sha256')
+    .update(JSON.stringify(recipes.map(r => [r.name, r.lines?.map(l => l.item), r.steps.map(s => s.instruction)])))
+    .digest('hex').slice(0, 12);
 
 export function loadScraped(id: string): any | undefined {
   const file = `archive/${id}/data.json`;
