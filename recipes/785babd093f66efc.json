@@ -25,7 +25,7 @@
           "id": "make-caramel",
           "part": "Caramel sauce",
           "title": "Make the caramel sauce",
-          "instruction": "In a small saucepan, stir together the sugar, vinegar and {1 tablespoon} of water over medium heat until the sugar nearly dissolves, 60 to 90 seconds. Cook without stirring until champagne yellow, about 3 minutes. Continue cooking for another 1 to 2 minutes, frequently picking up the pan and swirling it to control the caramelization. When the mixture is a dark tea color, turn off the heat and keep the pan on the burner. Expect faint smoking. Let the caramelization continue until the mixture is burgundy in color, 1 to 2 minutes. Slide the pan to a cool burner and add another {3 tablespoons} of water, stirring to dissolve the sugar. If needed, warm the sauce over medium heat to loosen it.",
+          "instruction": "In a small saucepan, stir together the sugar, vinegar and {1 tablespoon} of water over medium heat until the sugar nearly dissolves, 60 to 90 seconds. Cook without stirring until champagne yellow, about 3 minutes. Continue cooking for another 1 to 2 minutes, frequently picking up the pan and swirling it to control the caramelization. When the mixture is a dark tea color (expect faint smoking), turn off the heat and keep the pan on the burner. Let the caramelization continue until the mixture is burgundy in color, 1 to 2 minutes. Slide the pan to a cool burner and add another {3 tablespoons} of water, stirring to dissolve the sugar. If needed, warm the sauce over medium heat to loosen it.",
           "ingredients": [
             {"qty": "1/4 cup", "item": "granulated sugar"},
             {"or": [{"qty": "1/8 teaspoon", "item": "unseasoned rice vinegar"}, {"qty": "1/8 teaspoon", "item": "distilled white vinegar"}]},
@@ -95,7 +95,7 @@
           "id": "coat-pork",
           "part": "Pork and eggs",
           "title": "Coat the pork and eggs in the sauce",
-          "instruction": "Lower the heat to maintain a simmer, then add the pork and eggs. Cook, gently stirring now and then, until they are heated through and coated with the dark sauce, 3 to 5 minutes. Turn off the heat and let rest for 5 minutes, uncovered, to concentrate the flavors. Taste, and add fish sauce or sugar, or both, as needed for a pleasant savory-sweet finish.",
+          "instruction": "Lower the heat to maintain a simmer, then add the pork and eggs. Cook, gently stirring now and then, until they are heated through and coated with the dark sauce, 3 to 5 minutes. Turn off the heat and let rest for 5 minutes, uncovered, to concentrate the flavors. Taste, and add more fish sauce or sugar, or both, as needed for a pleasant savory-sweet finish.",
           "minutes": {"active": 3, "wait": 5},
           "ingredients": [
             {"from": "dark sauce"},
@@ -132,9 +132,8 @@
       ],
       "readers": [
         {
-          "says": "Plan on more time than the recipe says. It took one reader a good hour and a half, so they would not call it a regular weeknight recipe, and another almost two hours. One says that it takes time and focus, so don’t start it with friends due in half an hour. Another found the estimated time a bit low.",
-          "tried": [6, 7, 8, 22],
-          "change": [{"recipe": {"totalMinutes": 90}}]
+          "says": "Plan on more time than the recipe says. It took one reader a good hour and a half, so they would not call it a regular weeknight recipe, and another almost two hours. One says that it takes time and focus, so don’t start it with friends due in half an hour. A fourth found the estimated time a bit low overall.",
+          "tried": [6, 7, 8, 22]
         },
         {
           "says": "The caramel took longer than the recipe says for two readers. For one, who made it in a skillet, the steps took more like 10 to 15 minutes longer.",
@@ -213,8 +212,12 @@
           "tried": [1]
         },
         {
-          "says": "One reader found the flavor not exciting enough to be worth the work, and another thought it needed a little something more. That reader added the juice of 1 lime and some red pepper flakes, and it was perfect.",
-          "tried": [7, 12],
+          "says": "For one reader the flavor was not exciting enough to be worth the long time it took, though they were glad to have tried it.",
+          "tried": [7]
+        },
+        {
+          "says": "One reader followed the recipe exactly, but found that it needed a little something more. They added the juice of 1 lime and some red pepper flakes, and it was perfect. They left the eggs off.",
+          "tried": [12],
           "change": [
             {"step": "coat-pork", "add": {"qty": "1", "item": "lime", "note": "juiced"}},
             {"step": "coat-pork", "add": {"item": "red pepper flakes", "note": "amount not given"}},
@@ -236,7 +239,7 @@
           "tried": [9],
           "change": [
             {"step": "brown-pork", "item": "pork shoulder", "remove": true},
-            {"step": "brown-pork", "add": {"qty": "1 1/2 pounds", "item": "pork shoulder", "note": "picnic cut, skin on"}}
+            {"step": "brown-pork", "add": {"qty": "1 1/2 pounds", "item": "pork shoulder", "note": "boneless, picnic cut, skin on"}}
           ]
         },
         {
@@ -281,7 +284,7 @@
           ]
         },
         {
-          "says": "One reader used Coco Rico, a coconut soda, in place of the coconut water, as their father does, and it tasted just like they remembered. Another’s mother has always used coconut soda, and that reader says it makes the pork more tender.",
+          "says": "One reader used Coco Rico, a coconut soda, in place of the coconut water, as their father does, and it tasted just like they remembered. Another’s mother has always used coconut soda, and that reader says it further tenderizes the pork.",
           "tried": [25],
           "said": [20],
           "change": [
@@ -295,9 +298,9 @@
           "said": [16]
         },
         {"says": "Two readers call this an authentic or pretty accurate version of the dish.", "said": [2, 21]},
-        {"says": "One reader gives the address of the page’s stovetop recipe, “Thit Heo Kho Trung (Pork and Eggs in Caramel Sauce)”, also on NYT Cooking.", "said": [23]},
+        {"says": "One reader links to another NYT Cooking recipe for this dish, “Thit Heo Kho Trung (Pork and Eggs in Caramel Sauce)”.", "said": [23]},
         {
-          "says": "Readers served it with coconut rice, white rice, or jasmine rice with lime and coconut, and with bok choy, broccoli rabe or steamed broccoli. One left out the eggs and sprinkled it with cilantro.",
+          "says": "Readers served it with coconut rice, white rice, or jasmine rice with lime and coconut, and with bok choy, broccoli rabe or steamed broccoli. One insists on the coconut rice, from the NYT recipe, and another says to definitely make the stir-fried greens. One left out the eggs and sprinkled it with cilantro.",
           "tried": [6, 8, 24, 17, 12]
         }
       ]

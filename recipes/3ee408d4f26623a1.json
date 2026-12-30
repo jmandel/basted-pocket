@@ -33,7 +33,7 @@
         {
           "id": "simmer-orzo",
           "title": "Simmer the orzo",
-          "instruction": "Add the stock or water, and scrape up any browned bits from the pot. If you’re using water, add the salt. Simmer, stirring often, until the orzo is al dente, 7 to 9 minutes.",
+          "instruction": "Add {2 3/4 cups} of the stock or water, and scrape up any browned bits from the pot. If you’re using water, add the salt. Simmer, stirring often, until the orzo is al dente, 7 to 9 minutes.",
           "minutes": {"active": 7},
           "ingredients": [
             {"from": "toasted orzo"},
@@ -92,7 +92,8 @@
           "tried": [13, 15],
           "change": [
             {"step": "simmer-orzo", "item": "chicken stock", "remove": true},
-            {"step": "simmer-orzo", "add": {"or": [{"qty": "1 3/4 cups", "item": "chicken stock"}, {"qty": "1 3/4 cups", "item": "water"}]}}
+            {"step": "simmer-orzo", "add": {"or": [{"qty": "1 3/4 cups", "item": "chicken stock"}, {"qty": "1 3/4 cups", "item": "water"}]}},
+            {"step": "simmer-orzo", "replace": ["Add {2 3/4 cups} of", "Add {1 3/4 cups} of"]}
           ]
         },
         {
@@ -137,7 +138,7 @@
             {"step": "simmer-orzo", "item": "chicken stock", "remove": true},
             {"step": "simmer-orzo", "add": {"qty": "2 3/4 cups", "item": "chicken stock", "note": "low-sodium or no-sodium"}},
             {"step": "simmer-orzo", "item": "salt", "remove": true},
-            {"step": "simmer-orzo", "replace": ["Add the stock or water, and scrape up any browned bits from the pot. If you’re using water, add the salt.", "Add the stock, and scrape up any browned bits from the pot."]},
+            {"step": "simmer-orzo", "replace": ["Add {2 3/4 cups} of the stock or water, and scrape up any browned bits from the pot. If you’re using water, add the salt.", "Add {2 3/4 cups} of the stock, and scrape up any browned bits from the pot."]},
             {"step": "add-parmesan", "item": "chicken stock", "remove": true},
             {"step": "add-parmesan", "add": {"qty": "1/4 cup", "item": "chicken stock", "note": "low-sodium or no-sodium, only if the pasta is dry"}},
             {"step": "add-parmesan", "item": "salt", "remove": true},
@@ -260,7 +261,7 @@
             {"step": "simmer-orzo", "item": "chicken stock", "remove": true},
             {"step": "simmer-orzo", "add": {"or": [{"qty": "1/2 cup", "item": "chicken stock"}, {"qty": "1/2 cup", "item": "water"}]}},
             {"step": "simmer-orzo", "replace": ["Simmer the orzo", "Heat the cooked orzo"]},
-            {"step": "simmer-orzo", "replace": ["Add the stock or water, and scrape up", "Stir in the cooked orzo and the stock or water, and scrape up"]},
+            {"step": "simmer-orzo", "replace": ["Add {2 3/4 cups} of the stock or water, and scrape up", "Stir in the cooked orzo and {1/2 cup} of the stock or water, and scrape up"]},
             {"step": "simmer-orzo", "replace": ["Simmer, stirring often, until the orzo is al dente, 7 to 9 minutes.", "Heat, stirring often, until the orzo is hot."]},
             {"step": "simmer-orzo", "minutes": null},
             {"step": "simmer-orzo", "makes": "hot orzo"},

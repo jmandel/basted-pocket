@@ -60,8 +60,8 @@
             {"qty": "4 sprigs", "item": "fresh thyme"},
             {"qty": "2", "item": "Scotch bonnet peppers", "note": "pierced through the flesh with a paring knife"},
             {"or": [
-              {"qty": "2 tablespoons", "item": "chicken stock concentrated paste", "note": "concentrated paste"},
-              {"qty": "1", "item": "chicken bouillon cube", "note": "in cube form"}
+              {"qty": "2 tablespoons", "item": "chicken bouillon", "note": "concentrated chicken stock paste"},
+              {"qty": "1 cube", "item": "chicken bouillon"}
             ]},
             {"qty": "2 tablespoons", "item": "tomato paste"},
             {"qty": "4 teaspoons", "item": "browning sauce", "note": "preferably Grace brand"},
@@ -83,7 +83,7 @@
             {"kind": "know", "text": "This step alone takes as long as the page’s total time of 2 hours, or longer."}
           ],
           "makes": "tender stew",
-          "source": ["4.1", "4.2", "intro.2"]
+          "source": ["4.1", "4.2"]
         },
         {
           "id": "add-beans",
@@ -132,7 +132,7 @@
           ]
         },
         {
-          "says": "If you do not tolerate much heat, one reader used 1 Scotch bonnet pepper, did not pierce it, simmered it with the oxtails for only 30 minutes, and then took it out. The heat was still strong in the finished dish, but not too spicy for them.",
+          "says": "One reader, for anyone else with a lower heat tolerance, used 1 Scotch bonnet pepper, did not pierce it, simmered it with the oxtails for only 30 minutes, and then took it out. The heat was still strong in the finished dish, but not too spicy for them.",
           "tried": [3],
           "change": [
             {"step": "cook-aromatics", "item": "Scotch bonnet peppers", "set": {"qty": "1", "note": "whole, not pierced"}},
@@ -142,10 +142,12 @@
           ]
         },
         {
-          "says": "Do not cut the Scotch bonnets or let them burst, says a Jamaican-born reader who puts a whole one in everything they cook. They warn that two in 4 pounds of oxtails makes a very spicy pot. Another reader thinks that piercing them is a great way to add the heat.",
+          "says": "Do not cut the Scotch bonnets or let them burst, says a Jamaican-born reader who puts a whole one in everything they cook. They warn that two in 4 pounds of oxtails makes a very spicy pot, and that if they are cut open your family will not enjoy it, because their mouths will be on fire. Another reader thinks that piercing them is a great way to add the heat.",
           "tried": [22],
           "against": [5],
-          "change": [{"step": "cook-aromatics", "item": "Scotch bonnet peppers", "set": {"note": "whole, not cut or pierced"}}]
+          "change": [{"step": "cook-aromatics", "item": "Scotch bonnet peppers", "set": {"note": "whole, not cut or pierced"}},
+            {"step": "simmer-oxtails", "replace": ["stirring occasionally,", "stirring occasionally and taking care not to burst the Scotch bonnets,"]}
+          ]
         },
         {
           "says": "One reader, who does not like it too spicy, used jalapeño in place of the Scotch bonnets, and it was delicious.",
@@ -173,7 +175,7 @@
           "says": "For a Jamaican country-style oxtail, one Jamaican reader says you can use molasses instead of the Worcestershire and browning sauces. They also mention using ketchup instead, but not in place of what.",
           "said": [20]
         },
-        {"says": "One comment just names Gravy Master browning sauce.", "said": [4]},
+        {"says": "One comment, headed “modifications”, names Gravy Master browning sauce.", "said": [4]},
         {
           "says": "Have everything measured and prepped before you start, one reader says, because once the browning sauce goes in, things begin to burn quickly.",
           "tried": [10]
@@ -209,6 +211,7 @@
               ]
             },
             {"step": "simmer-oxtails", "minutes": {"wait": 150}},
+            {"step": "brown-oxtails", "replace": ["In a large pot,", "In a Dutch oven,"]},
             {"recipe": {"equipment": [{"item": "Dutch oven", "qty": "1"}]}}
           ]
         },
@@ -274,7 +277,7 @@
           "tried": [26],
           "said": [6]
         },
-        {"says": "If you cannot get butter beans, one reader says similar beans will do. They think these are called lima beans in the US, and are almost the same.", "said": [8]},
+        {"says": "You can use similar beans as a substitute, one reader says. They think these are called lima beans in the US, and are almost the same.", "said": [8]},
         {
           "says": "One reader used fresh lima beans the second time they made it, and cooked them before adding them to the oxtails. It was delicious.",
           "tried": [14],

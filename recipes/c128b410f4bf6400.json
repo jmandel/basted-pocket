@@ -13,7 +13,6 @@
           "id": "boil-rice",
           "title": "Boil the rice briefly",
           "instruction": "Bring the water to a hard boil in a Dutch oven or other large pot over high heat. Add the rice and let it boil, stirring regularly, until the grains begin to soften around the edges but are still crunchy in the center, 1 to 2 minutes. Strain the rice, but do not rinse it. Rinse the pot with cold water to cool it down, then return it to the stove.",
-          "minutes": {"active": 1},
           "ingredients": [
             {"qty": "4 cups", "item": "water"},
             {"qty": "1 cup", "item": "arborio rice", "note": "unrinsed"}
@@ -70,7 +69,7 @@
           "ingredients": [
             {"from": "sholeh zard"},
             {"qty": "1 teaspoon", "item": "ground cinnamon"},
-            {"qty": "1 cup", "item": "freeze-dried strawberries", "note": "finely ground"},
+            {"qty": "1 cup", "item": "freeze-dried strawberries", "note": "finely ground to a powder"},
             {"qty": "1/2 cup", "item": "pistachios", "note": "roasted and salted, coarsely chopped"},
             {"item": "flaky sea salt", "note": "for sprinkling"}
           ],
@@ -101,11 +100,11 @@
           "said": [23]
         },
         {
-          "says": "A Persian reader answers that you can use tapioca, barley or regular basmati that has been soaked, and black or green cardamom. No eggs are needed, they say, because the sugar and starch will set the pudding. They always top theirs with slivered almonds, pistachio dust and a light dusting of cinnamon.",
+          "says": "A Persian reader answers that you can use tapioca, barley or regular basmati that has been soaked, and black or green cardamom. No eggs are needed, they say, because the sugar and starch will set the pudding. Every family makes it differently, they add, but the base concept is the same. They always top theirs with slivered almonds, pistachio dust and a light dusting of cinnamon.",
           "said": [29]
         },
         {
-          "says": "One reader left out the eggs and used coconut milk in place of the cream, and thought it was wonderful.",
+          "says": "One reader left out the eggs and used coconut milk in place of the cream, and thought the recipe was wonderful.",
           "tried": [11],
           "change": [
             {"step": "infuse-milk", "item": "heavy cream", "set": {"item": "coconut milk"}},
@@ -199,7 +198,10 @@
         {
           "says": "One reader could not tell whether to serve the pudding slightly warm, or refrigerated and cold. Another found it much tastier after refrigeration, and says that rice pudding ought to be eaten cold.",
           "tried": [9, 27],
-          "change": [{"step": "serve", "replace": ["Divide the sholeh zard among bowls.", "Refrigerate the sholeh zard until cold, then divide it among bowls."]}]
+          "change": [
+            {"step": "serve", "replace": ["Top the bowls and serve", "Chill, then top the bowls and serve"]},
+            {"step": "serve", "replace": ["Divide the sholeh zard among bowls.", "Refrigerate the sholeh zard until cold, then divide it among bowls."]}
+          ]
         },
         {
           "says": "One reader points out that the recipe does not say when to take out the cinnamon stick and cardamom pod, before the rice goes in or only before serving. If the pod does not open and release its seeds, they guess it could be either.",
@@ -211,7 +213,7 @@
           "change": [{"recipe": {"yield": "Serves 8"}}]
         },
         {
-          "says": "It was perfect to make for guests, one reader says. The rice cooked while they ate dinner, and by the time the pudding was cooled and assembled, everyone was ready for dessert. The ingredients were a bit of an investment, but now there are enough to make it a few more times.",
+          "says": "It was perfect to make for guests, one reader says. The rice cooked while they ate dinner, and by the time the pudding was cooled and assembled, everyone was ready for dessert. The ingredients were a bit of an investment, but now they have enough to make it a few more times.",
           "tried": [3]
         },
         {"says": "One reader served it in a tall, slender glass, in layers of rice pudding, raspberry powder and chopped pistachios. It looked lovely.", "tried": [24]},

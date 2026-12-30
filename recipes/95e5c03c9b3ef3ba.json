@@ -1,0 +1,558 @@
+{
+  "id": "95e5c03c9b3ef3ba",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "smittenkitchen.com, read on 2026-12-30",
+  "description": "One-bite Ukrainian dumplings filled with potato, tossed in butter and vinegar until glossy. The dough, and the more luxurious of the two fillings, are chef Bonnie Morales’s, of the restaurant Kachka in Portland, Oregon.",
+  "corrections": [
+    "The page says to roll the dough “on a very well-floured counter” and, in the same sentence, “on a lightly floured countertop”. The rolling step gives both."
+  ],
+  "misfits": [
+    {
+      "source": "I’m sharing one dough … and two filling recipes",
+      "problem": "Two full components of equal standing, of which the cook makes one. An either/or row cannot offer one “from” or the other, and an “or” aside cannot carry ingredients.",
+      "did": "Wrote the simple filling as the steps and the luxurious one as optional steps, said so in “before”, and gave the forming steps an optional row for the second filling."
+    },
+    {
+      "source": "Form vareniki by hand … Form vareniki with a pelmenitsa",
+      "problem": "Two whole methods for one stage, both used by the author.",
+      "did": "Wrote forming by hand as the step and the pelmenitsa as an optional step that replaces it."
+    },
+    {
+      "source": "For each serving … about 2 teaspoons to 1 tablespoons of butter and 1 to 2 teaspoons of plain vinegar",
+      "problem": "An amount for each serving, on a page whose yield is a count of dumplings, so it neither scales with the recipe nor stays the same. The site also cannot read a range from one unit to another, “2 teaspoons to 1 tablespoon”.",
+      "did": "Marked them “fixed”, with “for each serving” in the note. Gave the butter as 1 tablespoon on its row, and the whole range in the instruction."
+    },
+    {
+      "source": "3/4 cup plus 2 to 3 tablespoons cold water … add half the water",
+      "problem": "One amount goes into the bowl in three stages within one step.",
+      "did": "Kept it as one row and described the stages in the words."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Potato Vareniki",
+      "yield": "About 110 dumplings by hand, or 111 to 148 in a pelmenitsa; a serving is 20",
+      "totalMinutes": 150,
+      "equipment": [
+        {"item": "rolling pin"},
+        {"item": "2-inch round cutter or drinking glass", "note": "to form them by hand"},
+        {"item": "pelmenitsa", "note": "optional; a mold that makes 37 dumplings at a time"},
+        {"item": "spray bottle or pastry brush", "note": "for wetting the dough; a finger is enough when you form them by hand"},
+        {"item": "rimmed baking sheet", "note": "one that fits in the freezer"},
+        {"item": "sieve", "note": "for the luxurious filling"},
+        {"item": "large slotted spoon"}
+      ],
+      "before": [
+        {"title": "Two fillings", "text": "Make one of the two. The simple filling is the author’s: a lightly luxurious potato mash, good enough for everyday, and one she promises is still miles better than anything from a store. The luxurious one is Bonnie Morales’s, and is honestly the most luxurious bite of potato the author has ever eaten. It is more cheffy: you sieve the potatoes, add egg, and thicken it with semolina.", "source": ["33.1", "33.2", "33.3", "33.4", "33.5", "33.6", "33.7"]},
+        {"title": "Work ahead", "text": "The simple filling keeps in the fridge for 4 to 5 days, the luxurious one for 2 days. Shaped vareniki can be frozen for later.", "source": ["64.1", "60.11"]},
+        {"title": "By hand or in a mold", "text": "You don’t need a pelmeni mold, called a pelmenitsa. You can fold the dumplings by hand into half moons and crimp the edges, or into tortellini-like shapes, or use a potsticker mold.", "source": ["9.1", "9.2"]},
+        {"title": "A forgiving dough", "text": "The dough is mixed and kneaded by hand and needs only a rolling pin to stretch it out, no machines at all. It’s wildly forgiving: the author did a downright sloppy job of sealing hers, and not one of them tore or leaked.", "source": ["7.9", "7.10", "7.11"]}
+      ],
+      "steps": [
+        {
+          "id": "simmer-potatoes",
+          "part": "Simple filling",
+          "title": "Simmer the potatoes in milk",
+          "instruction": "Put the potatoes in a medium saucepan and add the milk and salt. The milk should just barely cover the potatoes. Bring to a simmer and cook, stirring occasionally, until the potatoes are cooked through, about 15 minutes.",
+          "minutes": {"active": 15},
+          "ingredients": [
+            {"qty": "1 1/2 pounds", "also": "680 g", "item": "Yukon Gold potatoes", "note": "peeled and diced; weighed whole"},
+            {"qty": "1 cup plus 2 tablespoons", "item": "milk", "note": "any variety"},
+            {"qty": "1 teaspoon", "item": "kosher salt"}
+          ],
+          "makes": "potatoes in milk",
+          "source": ["35.1", "36.1", "37.1", "55.1", "55.2"]
+        },
+        {
+          "id": "mash-potatoes",
+          "part": "Simple filling",
+          "title": "Mash and cool the filling",
+          "instruction": "Take the pan off the heat and add the butter and pepper. Mash until very smooth, and adjust the seasonings to taste. Set the filling aside to cool until needed. You can hurry this along in the fridge.",
+          "ingredients": [
+            {"from": "potatoes in milk"},
+            {"qty": "2 tablespoons", "item": "unsalted butter"},
+            {"item": "black pepper", "note": "a few grinds"}
+          ],
+          "makes": "potato filling",
+          "source": ["38.1", "39.1", "55.3", "55.4", "55.5"]
+        },
+        {
+          "id": "simmer-potatoes-luxurious",
+          "part": "Luxurious filling, in place of the simple one",
+          "optional": true,
+          "title": "Simmer the potatoes in whole milk",
+          "instruction": "Put the potatoes in a medium saucepan and add as much milk as you need to cover them. Bring to a simmer and cook, stirring occasionally, until the potatoes are cooked through, about 15 minutes. Strain off the milk, saving {2 tablespoons} and discarding the rest.",
+          "minutes": {"active": 15},
+          "ingredients": [
+            {"qty": "1 1/2 pounds", "also": "680 g", "item": "Yukon Gold potatoes", "note": "peeled and diced; weighed whole", "optional": true},
+            {"item": "whole milk", "note": "enough to cover the potatoes", "optional": true}
+          ],
+          "makes": ["cooked potatoes", "reserved milk"],
+          "source": ["41.1", "42.1", "56.1", "56.2", "56.3"]
+        },
+        {
+          "id": "sieve-potatoes",
+          "part": "Luxurious filling, in place of the simple one",
+          "optional": true,
+          "title": "Mash and sieve the potatoes",
+          "instruction": "Put the potatoes and reserved milk back in the pot and add the salt and butter. Use a potato masher to gently bring everything together. Transfer the mixture to a sieve and push it through with a spoon or bowl scraper. Let it cool to room temperature.",
+          "ingredients": [
+            {"from": "cooked potatoes", "optional": true},
+            {"from": "reserved milk", "optional": true},
+            {"qty": "1 teaspoon", "item": "kosher salt", "optional": true},
+            {"qty": "5 tablespoons", "also": "70 g", "item": "unsalted butter", "optional": true}
+          ],
+          "makes": "sieved potatoes",
+          "source": ["43.1", "44.1", "56.4", "56.5", "56.6"]
+        },
+        {
+          "id": "finish-luxurious",
+          "part": "Luxurious filling, in place of the simple one",
+          "optional": true,
+          "title": "Fold in the egg and semolina, and chill",
+          "instruction": "Whisk the egg and yolk until uniform. With a spatula, gently fold them into the potatoes until just combined. Add the semolina and mix until uniform, trying not to overwork the mixture. Add the dill, if you are using it. Put the filling in the fridge until fully cooled before you use it.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"from": "sieved potatoes", "optional": true},
+            {"qty": "1 large", "item": "egg", "optional": true},
+            {"qty": "1", "item": "egg yolk", "optional": true},
+            {"qty": "5 tablespoons", "also": "55 g", "item": "fine semolina", "optional": true},
+            {"qty": "2 teaspoons", "item": "fresh dill", "note": "chopped", "optional": true}
+          ],
+          "makes": "luxurious filling",
+          "source": ["45.1", "46.1", "47.1", "56.7", "56.8", "56.9", "56.10"]
+        },
+        {
+          "id": "mix-dough",
+          "part": "Dumpling dough",
+          "title": "Mix the dough",
+          "instruction": "Combine the flour and salt in a large bowl with a fork. Add the egg and half of the water and mix them in with the fork. Drizzle in all but the last {1 tablespoon} of the remaining water, mixing as you pour, until the dough forms shaggy clumps. Use your hands to bring the dough together inside the bowl, adding the last tablespoon of water if needed. Knead it several times in the bowl.",
+          "ingredients": [
+            {"qty": "3 1/2 cups", "also": "450 g", "item": "all-purpose flour"},
+            {"qty": "1 tablespoon", "item": "kosher salt", "note": "Diamond brand; use half as much of any other"},
+            {"qty": "1 large", "item": "egg"},
+            {"qty": "3/4 cup plus 2 to 3 tablespoons", "item": "water", "note": "cold"}
+          ],
+          "makes": "shaggy dough",
+          "source": ["49.1", "50.1", "51.1", "52.1", "57.1", "57.2", "57.3", "57.4", "57.5"]
+        },
+        {
+          "id": "knead-dough",
+          "part": "Dumpling dough",
+          "title": "Knead the dough",
+          "instruction": "Transfer the dough to your counter and knead it until it is smooth and elastic, 10 to 12 minutes. Set a timer, and don’t skimp.",
+          "minutes": {"active": 10},
+          "ingredients": [{"from": "shaggy dough"}],
+          "asides": [
+            {"kind": "or", "text": "Make the dough in a stand mixer, and knead it with the dough hook for 5 to 7 minutes."}
+          ],
+          "makes": "kneaded dough",
+          "source": ["57.5", "57.6", "58.1"]
+        },
+        {
+          "id": "rest-dough",
+          "part": "Dumpling dough",
+          "title": "Rest the dough 1 hour",
+          "instruction": "Return the dough to the empty bowl and cover the bowl tightly with plastic wrap. Let it rest at room temperature for 1 hour, which relaxes the dough and makes it easy to roll thin.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "kneaded dough"}],
+          "makes": "rested dough",
+          "source": ["57.7", "57.8"]
+        },
+        {
+          "id": "roll-dough",
+          "part": "Vareniki",
+          "title": "Roll out part of the dough",
+          "instruction": "Get out a rolling pin and a spray bottle of water, or a dish of water and a pastry brush. Dust a rimmed baking sheet liberally with flour. Take a quarter of the dough from the bowl if you are forming the vareniki by hand, or a sixth for a pelmenitsa, and keep the rest wrapped until you need it. On a floured counter, roll it out until it’s thin enough that you can see light through it when you hold it up. You should be able to roll it to the thinness of pasta dough.",
+          "ingredients": [
+            {"from": "rested dough", "note": "a quarter or a sixth at a time"},
+            {"item": "all-purpose flour", "note": "for the baking sheet and counter"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page says both a very well-floured counter and a lightly floured one. Bonnie Morales explains that the dough will absorb only as much flour as it needs and no more, so you cannot use too much."}
+          ],
+          "makes": ["thin sheet of dough", "floured baking sheet"],
+          "source": ["49.1", "59.1", "59.2", "59.3"]
+        },
+        {
+          "id": "form-by-hand",
+          "part": "Vareniki",
+          "title": "Fill and fold the vareniki by hand",
+          "instruction": "Cut out rounds of dough with a 2-inch round cutter or a drinking glass. Using two spoons, a small scoop or a pastry bag, put a blob of filling, about {=1 teaspoon}, on each round. Dab, brush or mist the edges of the dough with water, then fold the round into a half-circle and press the edges to seal. Pull the two ends towards each other and pinch the corners to seal, in a tortellini shape. Put the dumplings on the floured baking sheet, and slide it into the freezer while you work on the next batch, because they’re easier to move around once semi-frozen.",
+          "ingredients": [
+            {"from": "thin sheet of dough"},
+            {"from": "floured baking sheet"},
+            {"from": "potato filling"},
+            {"from": "luxurious filling", "optional": true, "note": "in place of the simple one"},
+            {"item": "water", "note": "for wetting the edges"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "As you shape a few, you’ll get a sense of how much filling you can stuff into each one and still stretch the dough around it to seal."},
+            {"kind": "repeat", "text": "Gather the scraps back into a ball. Roll, fill and fold the rest of the dough a quarter at a time, then the scraps, once they’ve rested enough to be rolled again. If they resist, wait 5 minutes and try again, repeating this until they roll as thinly as the first round did."},
+            {"kind": "know", "text": "Cook them right away, semi-frozen or fresh, or freeze them for later. Freeze them the rest of the way on the baking sheet so they don’t stick, then transfer them to a sealed bag."}
+          ],
+          "makes": "shaped vareniki",
+          "source": ["60.1", "60.2", "60.3", "60.4", "60.5", "60.6", "60.7", "60.8", "60.9", "60.10", "60.11", "60.12"]
+        },
+        {
+          "id": "form-in-pelmenitsa",
+          "part": "Vareniki",
+          "optional": true,
+          "title": "Or form them in a pelmenitsa",
+          "instruction": "Drape the rolled-out dough over the pelmenitsa, so that it reaches over the ends of the mold. Press or pat it lightly so the mold leaves an imprint, which shows you where to center the filling. With two spoons, or a pastry bag fitted with a wide tip, put a little blob of filling, a heaping teaspoon or so, into each of the 37 divots. Roll out a second piece of dough until it’s slightly larger than the mold. Lightly spray some water over the filled dumplings, or lightly brush the exposed dough with water, then gently lay the second sheet over the top. Roll firmly over it with your rolling pin, several times as needed, to seal the vareniki and cut the dough between them. Remove the outer trimmings. Turn the pelmenitsa upside down over the floured baking sheet and nudge the dumplings out, and slide the sheet into the freezer while you repeat with the rest of the dough and filling.",
+          "ingredients": [
+            {"from": "thin sheet of dough", "optional": true},
+            {"from": "floured baking sheet", "optional": true},
+            {"from": "potato filling", "optional": true},
+            {"from": "luxurious filling", "optional": true, "note": "in place of the simple one"},
+            {"item": "water", "note": "for wetting the dough", "optional": true}
+          ],
+          "asides": [
+            {"kind": "careful", "text": "Don’t get carried away with the amount of filling, or you won’t be able to seal them."},
+            {"kind": "know", "text": "Don’t worry if they don’t separate right away. Once they are firm, you can easily break them apart."},
+            {"kind": "know", "text": "Depending on how thin she’s gotten the dough, the author can reuse the trimmings to fill the mold a 4th time. Let them rest until they roll easily again."},
+            {"kind": "know", "text": "Cook them right away, semi-frozen or fresh, or freeze them for later. Freeze them the rest of the way on the baking sheet so they don’t stick, then transfer them to a sealed bag."}
+          ],
+          "makes": "molded vareniki",
+          "source": ["61.1", "61.2", "61.3", "61.4", "61.5", "61.6", "61.7", "61.8", "61.9", "61.10", "61.11", "61.12", "61.13", "61.14", "61.15", "61.16"]
+        },
+        {
+          "id": "boil-vareniki",
+          "part": "To serve",
+          "title": "Boil the vareniki",
+          "instruction": "Bring a large pot of salted water to a boil. Add the dumplings, about {=20} per person, or 12 to 15 if they’re larger, and give them a few good stirs, making sure none stick to the bottom of the pot. Adjust the heat as needed to keep a healthy but not too vigorous boil. Cook until the dumplings rise to the surface, and then 1 minute more, 4 to 5 minutes in all. If you’re not sure they’re done, take one out and cut it in half; it should be hot in the center.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"item": "water", "note": "for boiling"},
+            {"item": "salt", "note": "for the water"},
+            {"from": "shaped vareniki"},
+            {"from": "molded vareniki", "optional": true, "note": "if you used the mold"}
+          ],
+          "makes": "boiled vareniki",
+          "source": ["62.1", "62.2", "62.3", "62.4", "62.5", "62.6"]
+        },
+        {
+          "id": "ready-bowl",
+          "during": "boil-vareniki",
+          "part": "To serve",
+          "title": "Ready the butter and vinegar",
+          "instruction": "For each serving, put a good pat of butter, about {=2 teaspoons} to {=1 tablespoon}, and the vinegar in the bottom of a mixing bowl. Add salt and pepper, if you wish.",
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "butter", "note": "for each serving, or a little less", "fixed": true},
+            {"qty": "1 to 2 teaspoons", "item": "vinegar", "note": "plain; for each serving", "fixed": true},
+            {"item": "salt", "optional": true},
+            {"item": "black pepper", "optional": true}
+          ],
+          "makes": "butter and vinegar",
+          "source": ["63.1", "63.3", "63.4"]
+        },
+        {
+          "id": "toss-and-serve",
+          "part": "To serve",
+          "title": "Toss until glossy, and serve",
+          "instruction": "Lift the dumplings out with a large slotted spoon, shaking off the extra water, right into the bowl. Toss. The butter will melt from the heat of the dumplings and come together with the vinegar. Keep stirring, whirling everything together, until the vareniki look glossy and lightly sauced. Transfer them to individual bowls and let everyone add the finishes they wish.",
+          "ingredients": [
+            {"from": "boiled vareniki"},
+            {"from": "butter and vinegar"},
+            {"item": "fresh dill", "note": "minced, for serving", "optional": true},
+            {"item": "onion", "note": "caramelized, for serving", "optional": true},
+            {"item": "sour cream", "note": "for serving; a bonus if you find the extra-rich kind from a Russian store", "optional": true}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Everyone likes their vareniki a little differently. Tossing them in butter and vinegar is Bonnie Morales’s method, and the author has been forever converted to it. You can also serve them with any of the finishes, alone or together."}
+          ],
+          "source": ["54.1", "63.2", "63.5", "63.6", "63.7", "63.8", "63.9"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "They’re slippery and light where you’d expect heaviness, and uplifting instead of nap-inducing. Store-bought dumplings need a dough stiff enough for machines and for shipping. A homemade dough is much more tender and delicate.", "source": ["9.5", "9.6", "7.6", "7.7"]},
+        {"title": "Vareniki and pelmeni", "text": "They use the same dough, but pelmeni are generally filled with meat, and vareniki with vegetables, fruit or cheese. Vareniki, the Ukrainian cousin of Polish pierogi, are often a little larger. The author prefers the one-bite perfection of pelmeni, and makes them the same size.", "source": ["6.4", "7.3", "7.4"]},
+        {"title": "The pelmenitsa", "text": "Bonnie Morales is an enthusiast. The mold is economical, with no wasted dough; its 3-cm width is “the perfect bite”; the round opening in the center of each is “the ideal void” to pack in more filling; and you make 37 at a time. The author bought hers inexpensively online.", "source": ["8.1", "8.2", "8.3", "8.4"]},
+        {"title": "At the restaurant", "text": "The author’s photo shows them with Kachka’s sauerkraut powder, which is dehydrated and ground. At the restaurant they are served with a caviar beurre blanc, and that recipe is on page 304 of the Kachka cookbook.", "source": ["54.2", "54.3"]},
+        {"title": "From the freezer", "text": "Most Russians the author knows, her husband included, keep bags of vareniki and pelmeni in the freezer for quick meals.", "source": ["7.5", "9.7"]}
+      ],
+      "readers": [
+        {
+          "says": "The pelmenitsa needs a lot of flour. Flour the heck out of it, the author says, and don’t worry about using too much, because the dough leaves behind what it doesn’t need. Even she has used too little sometimes. A reader who grew up using a metal one in Ukraine agrees that you have to flour it quite a bit.",
+          "tried": ["89.2"],
+          "said": [["91.4", "91.5", "91.6", "320.1", "320.2"]],
+          "change": [
+            {"step": "form-in-pelmenitsa", "replace": ["Drape the rolled-out dough over the pelmenitsa", "Flour the pelmenitsa heavily, and don’t worry about using too much. Drape the rolled-out dough over it"]},
+            {"step": "form-in-pelmenitsa", "add": {"item": "all-purpose flour", "note": "for the mold", "optional": true}}
+          ]
+        },
+        {
+          "says": "The mold can go wrong. One reader overfilled it, couldn’t get a good seal and struggled to get the dumplings out. It was a red hot mess, but the vareniki were delicious.",
+          "tried": [["318.3", "318.4", "318.5", "318.6"]]
+        },
+        {
+          "says": "Metal or plastic? The author has been happy with her metal one, the kind the restaurant uses because of its crisp edges. One reader who grew up with a metal one prefers their plastic one, and another’s cheap plastic mold worked with no sticking.",
+          "tried": ["89.3", ["302.1", "302.2"]],
+          "said": [["91.1", "91.2", "91.3"]]
+        },
+        {
+          "says": "Once the first sheet of dough is over the mold, push it in slightly with your fingertips, says a reader who made these in the Soviet Union. You’ll see where the filling goes, and you can fit more in.",
+          "tried": [["285.2", "285.3"]],
+          "change": [
+            {"step": "form-in-pelmenitsa", "replace": ["Press or pat it lightly so the mold leaves an imprint, which shows you where to center the filling.", "Use your fingertips to push the dough in slightly, so that you know where to center the filling and can get more in."]}
+          ]
+        },
+        {
+          "says": "Is the mold worth buying? Several readers who have one say yes. One, who is staunchly against tools with a single use, uses it for pelmeni and small ravioli too. Another bought theirs after realizing how often they wanted to eat these. A third gets better at it each time, 4 or 5 times in. One who shaped them by hand found it very easy but tedious, and will get a mold before making them again.",
+          "tried": [["351.1", "351.2", "351.3"], ["383.1", "383.2"], "385.2", ["310.7", "312.2", "312.3"]]
+        },
+        {
+          "says": "One reader used a ravioli press that makes 12 at a time, and says it works exactly like a pelmenitsa. For each side of a batch, 50 to 55 g of dough was perfect; the first time there was a lot of overhang and wasted dough.",
+          "tried": [["333.2", "334.3", "334.5", "336.4"]]
+        },
+        {
+          "says": "The dough can be hard to roll thin, several readers found. For one it was nearly impossible even after a very generous rest, and they wouldn’t make these again without a pasta roller. Another found it very stiff after at least an hour, and won’t use this dough again; they recommend the pelmeni dough from Natasha’s Kitchen. A third’s fought back even after two hours and came out a little tough. They wonder whether they rolled it too aggressively, or not thin enough. Others found the dough very easy to work with or easy to shape.",
+          "tried": [["329.2", "329.3"], ["331.1", "331.2", "331.3", "331.4"], ["324.3", "325.1", "325.2", "325.3"], "339.2"],
+          "against": ["95.3", ["310.6"], "322.3"]
+        },
+        {
+          "says": "Go slow with the dough, says one reader. Their second time was so much more successful, mainly because they rolled it out very slowly until it really was ultra thin and see-through. They still had some filling left, but less than before.",
+          "tried": [["374.1", "374.3", "374.4", "374.6"]],
+          "change": [
+            {"step": "roll-dough", "replace": ["roll it out until it’s thin enough", "roll it out very slowly until it’s thin enough"]}
+          ]
+        },
+        {
+          "says": "Stretch the dough by hand. One reader started it by stretching it across their knuckles, like strudel or pizza dough, and it then seemed to relax and could be rolled flatter. Another had trouble rolling it thin enough, but could stretch it by hand fairly easily before forming the dumplings.",
+          "tried": ["372.1", "339.2"],
+          "change": [
+            {"step": "roll-dough", "replace": ["On a floured counter, roll it out", "Stretch the dough across your knuckles, like strudel or pizza dough, to relax it. On a floured counter, roll it out"]}
+          ]
+        },
+        {
+          "says": "A pasta maker made rolling so much faster and easier for one reader, though it was still a project. They had not boiled those dumplings yet, and hoped that they weren’t rolled too thin. Several others would like to try one.",
+          "tried": [["378.1", "378.2"]],
+          "said": ["325.4", "327.1", "374.7"],
+          "change": [
+            {"step": "roll-dough", "replace": ["Get out a rolling pin and a spray bottle", "Get out a pasta maker and a spray bottle"]},
+            {"step": "roll-dough", "replace": ["On a floured counter, roll it out until", "Roll it out in the pasta maker until"]},
+            {"recipe": {"equipment": [{"item": "2-inch round cutter or drinking glass", "note": "to form them by hand"}, {"item": "pelmenitsa", "note": "optional; a mold that makes 37 dumplings at a time"}, {"item": "spray bottle or pastry brush", "note": "for wetting the dough; a finger is enough when you form them by hand"}, {"item": "rimmed baking sheet", "note": "one that fits in the freezer"}, {"item": "sieve", "note": "for the luxurious filling"}, {"item": "large slotted spoon"}, {"item": "pasta maker"}]}}
+          ]
+        },
+        {
+          "says": "The reader who found the dough nearly impossible to roll got it thinner by rolling out a quarter of it, cutting the rounds, then rolling each round again. It took a very long time.",
+          "tried": [["329.2", "329.4"]]
+        },
+        {
+          "says": "The rest matters. For one reader, kneading the dough and then waiting for it to rest is crucial to rolling it out well.",
+          "tried": [["289.5", "289.6"]]
+        },
+        {
+          "says": "In a dry climate, one reader usually adds a tablespoon or so of extra water to the author’s dough recipes, and then they work fine.",
+          "tried": ["371.1"],
+          "change": [
+            {"step": "mix-dough", "item": "water", "set": {"qty": "3/4 cup plus 3 to 4 tablespoons"}}
+          ]
+        },
+        {
+          "says": "One reader who makes these regularly highly recommends mixing the dough in a food processor. Give it a few knocks around the blade and rest it as instructed, and you won’t need to knead it.",
+          "tried": [["383.1", "383.5"]],
+          "change": [
+            {"step": "mix-dough", "replace": ["Combine the flour and salt in a large bowl with a fork. Add the egg and half of the water and mix them in with the fork. Drizzle in all but the last {1 tablespoon} of the remaining water, mixing as you pour, until the dough forms shaggy clumps. Use your hands to bring the dough together inside the bowl, adding the last tablespoon of water if needed. Knead it several times in the bowl.", "Put everything in a food processor, holding back the last {1 tablespoon} of the water, and mix until the dough has gone around the blade a few times. Add the last tablespoon of water if needed."]},
+            {"step": "mix-dough", "makes": "kneaded dough"},
+            {"step": "knead-dough", "removeStep": true},
+            {"step": "rest-dough", "replace": ["Return the dough to the empty bowl", "Put the dough in a bowl"]},
+            {"recipe": {"equipment": [{"item": "rolling pin"}, {"item": "2-inch round cutter or drinking glass", "note": "to form them by hand"}, {"item": "pelmenitsa", "note": "optional; a mold that makes 37 dumplings at a time"}, {"item": "spray bottle or pastry brush", "note": "for wetting the dough; a finger is enough when you form them by hand"}, {"item": "rimmed baking sheet", "note": "one that fits in the freezer"}, {"item": "sieve", "note": "for the luxurious filling"}, {"item": "large slotted spoon"}, {"item": "food processor"}]}}
+          ]
+        },
+        {
+          "says": "Scraps are harder to roll. For one reader rolling them once more was difficult at first, and a little tricky the next time, but possible. A second time was totally impossible.",
+          "tried": [["334.4", "336.6"]]
+        },
+        {
+          "says": "The filling and dough don’t always come out even. One reader always had too much dough, and now uses closer to 1000 g of potatoes for 5 batches in the mold, with the dough weighed into pieces of about 88 g and rolled quite thin. Another also ran out of filling first, and could have made around 24 more. But one who had trouble rolling the dough thin had half the filling left, and one who rolled it very slowly had some left too.",
+          "tried": [["383.3", "383.4"], ["336.5", "336.6"]],
+          "against": ["329.5", "374.4"],
+          "change": [
+            {"step": "simmer-potatoes", "item": "Yukon Gold potatoes", "set": {"qty": "1000 g", "also": null}},
+            {"step": "simmer-potatoes-luxurious", "item": "Yukon Gold potatoes", "set": {"qty": "1000 g", "also": null}}
+          ]
+        },
+        {
+          "says": "Use up leftover dough. One reader kept it in the fridge and made fried tschebureki, which became their favorite part. Another rolled it out for buttered noodles, not quite as good as the egg-rich ones they usually make, but still a treat.",
+          "tried": ["291.2", "379.1"]
+        },
+        {
+          "says": "Fold them just once if you like. One reader gave up on the second fold into a tortellini shape because the potato kept leaking out, probably from too much filling. No one minded the larger dumplings that were only folded in half.",
+          "tried": ["339.4"],
+          "change": [
+            {"step": "form-by-hand", "replace": [" Pull the two ends towards each other and pinch the corners to seal, in a tortellini shape.", ""]}
+          ]
+        },
+        {
+          "says": "Two readers object that these don’t look like varenyky, which are half moons with a full belly, made by hand, and not small like pelmeni. The author’s answer is that, as she understands it, the filling makes them vareniki. She says in the post that this isn’t the traditional shape; her family prefers the one-bite size, and so does the visiting chef.",
+          "said": [["209.2", "209.3", "209.4"], ["213.2", "213.4"], ["215.1", "215.3", "216.1"]]
+        },
+        {
+          "says": "Two family ways to cut the dough without scraps: one reader’s grandmother sliced it into squares and folded them into triangles, and another’s mother-in-law makes a log, cuts one slice at a time, flattens it and fills it.",
+          "said": [["254.2", "254.3"], ["274.1", "274.2"]]
+        },
+        {
+          "says": "The luxurious filling won several readers over: exquisite little pillows, one says, and absolutely incredible, says another. A third doesn’t regret a second of the time it took.",
+          "tried": [["109.1", "109.2", "109.3"], "324.2", "269.3"]
+        },
+        {
+          "says": "The simple filling is very good too, say two readers who made it.",
+          "tried": ["291.1", "347.1"]
+        },
+        {
+          "says": "Pushing the potatoes through a sieve was difficult for one reader. The next time they used a ricer, which was 10 times easier but slightly less magically pillowy. Another person, who hasn’t tried it here, says that two passes through a ricer give a really silky mash.",
+          "tried": [["334.2", "336.3"]],
+          "said": ["80.2"],
+          "change": [
+            {"step": "sieve-potatoes", "replace": ["Mash and sieve the potatoes", "Mash and rice the potatoes"]},
+            {"step": "sieve-potatoes", "replace": ["Transfer the mixture to a sieve and push it through with a spoon or bowl scraper.", "Push the mixture through a potato ricer."]},
+            {"recipe": {"equipment": [{"item": "rolling pin"}, {"item": "2-inch round cutter or drinking glass", "note": "to form them by hand"}, {"item": "pelmenitsa", "note": "optional; a mold that makes 37 dumplings at a time"}, {"item": "spray bottle or pastry brush", "note": "for wetting the dough; a finger is enough when you form them by hand"}, {"item": "rimmed baking sheet", "note": "one that fits in the freezer"}, {"item": "large slotted spoon"}, {"item": "potato ricer", "note": "for the luxurious filling"}]}}
+          ]
+        },
+        {
+          "says": "One reader used an immersion blender very briefly in place of the strainer, and found the vareniki amazing.",
+          "tried": [["139.1", "139.2"]],
+          "change": [
+            {"step": "sieve-potatoes", "replace": ["Mash and sieve the potatoes", "Mash and blend the potatoes"]},
+            {"step": "sieve-potatoes", "replace": ["Transfer the mixture to a sieve and push it through with a spoon or bowl scraper.", "Blend the mixture very briefly with an immersion blender."]},
+            {"recipe": {"equipment": [{"item": "rolling pin"}, {"item": "2-inch round cutter or drinking glass", "note": "to form them by hand"}, {"item": "pelmenitsa", "note": "optional; a mold that makes 37 dumplings at a time"}, {"item": "spray bottle or pastry brush", "note": "for wetting the dough; a finger is enough when you form them by hand"}, {"item": "rimmed baking sheet", "note": "one that fits in the freezer"}, {"item": "large slotted spoon"}, {"item": "immersion blender", "note": "for the luxurious filling"}]}}
+          ]
+        },
+        {
+          "says": "Save the milk the potatoes cooked in, one reader recommends. They made it into a tasty chowder a day or two later.",
+          "tried": ["269.4"],
+          "change": [
+            {"step": "simmer-potatoes-luxurious", "replace": ["saving {2 tablespoons} and discarding the rest.", "saving {2 tablespoons}. Keep the rest for a chowder a day or two later."]}
+          ]
+        },
+        {
+          "says": "Dill in the luxurious filling is good, says a reader who tried it both ways. They had first been glad to leave it out, thinking it better fresh on top.",
+          "tried": [["334.6", "337.1"]]
+        },
+        {
+          "says": "Two readers found them boring. One, a recipe developer who made the luxurious filling exactly as written, calls them tasteless at worst, and labor-intensive. The other says OK to eat, but not worth the effort. The author is sorry, and stands by them: she has bought frozen vareniki of every brand for almost 15 years, and found these miles better.",
+          "tried": [["191.1", "191.2", "191.3", "191.8"], ["287.1", "287.2"]],
+          "against": [["193.1", "193.3"]]
+        },
+        {
+          "says": "Watch the salt. One reader’s simple filling, with cream cheese added, seemed a little under-seasoned, and they don’t think they used enough. Another’s first dumplings tasted a bit under-seasoned too, until they salted the boiling water.",
+          "tried": ["312.5", ["316.1", "316.2"]]
+        },
+        {
+          "says": "One reader added some cream cheese to the simple filling, and calls this a really good recipe. They may try some grated cheese next time, for a bit more flavor.",
+          "tried": [["310.1", "310.2", "310.3", "312.9"]],
+          "change": [
+            {"step": "mash-potatoes", "add": {"item": "cream cheese", "note": "amount not given"}},
+            {"step": "mash-potatoes", "replace": ["add the butter and pepper", "add the butter, cream cheese and pepper"]}
+          ]
+        },
+        {
+          "says": "Onion belongs in the potato for some. One reader adds fried onion to theirs, and another says that where they live in Manitoba the filling always has translucent, butter-soaked onions.",
+          "tried": ["149.3"],
+          "said": ["141.3"],
+          "change": [
+            {"step": "mash-potatoes", "add": {"item": "onion", "note": "fried, amount not given"}},
+            {"step": "mash-potatoes", "replace": ["Mash until very smooth, and adjust", "Mash until very smooth, stir in the fried onion, and adjust"]}
+          ]
+        },
+        {
+          "says": "One reader’s family has always used goose or chicken fat, both in the potato filling and for the onions on top. Another’s grandmother put schmaltz in hers.",
+          "tried": ["279.1"],
+          "said": ["304.1"]
+        },
+        {
+          "says": "One reader made a different potato filling, with sour cream, a dash of cider vinegar, pepper and a single clove of garlic.",
+          "tried": ["379.1"]
+        },
+        {
+          "says": "The dough takes other fillings. Two readers used it with sweet potato, and with caramelized cabbage, carrot and onion. Another has made butternut squash dumplings.",
+          "tried": ["302.1", "339.3", "103.1"]
+        },
+        {
+          "says": "Asked whether cherries would work with this dough, the author says yes. Several readers love other traditional fillings: cottage cheese, sour cherry, or blueberry, one of them fresh with sugar. One in Manitoba lists the local ones: dry cottage cheese with egg yolk and heavy cream, saskatoon berries, apples or dried fruit.",
+          "said": ["360.1", "163.3", "165.1", ["172.1", "172.2"], "213.4", "218.5", ["141.4", "141.5"]]
+        },
+        {
+          "says": "The butter and vinegar win over doubters. One reader was skeptical, did it anyway, and it was great. Others call it magical, or delicious, and one doesn’t think the vinegar is optional.",
+          "tried": ["348.1", "333.3", "310.4", "269.5", "351.5", "345.5"]
+        },
+        {
+          "says": "One reader’s favorite way is the butter and vinegar with chopped cilantro, a liberal dusting of curry powder and a drizzle of sriracha. It’s probably not traditional, they say, but totally out of this world. Another says a dumpling restaurant in Madison serves its own much like that, with sour cream.",
+          "tried": [["95.1", "95.2"]],
+          "said": [["267.2", "267.4", "267.5"]],
+          "change": [
+            {"step": "toss-and-serve", "add": {"item": "cilantro", "note": "chopped, for serving"}},
+            {"step": "toss-and-serve", "add": {"item": "curry powder", "note": "a liberal dusting, for serving"}},
+            {"step": "toss-and-serve", "add": {"item": "sriracha", "note": "a drizzle, for serving"}}
+          ]
+        },
+        {
+          "says": "Other toppings readers liked: sour cream with sautéed apples; sautéed leeks and bacon; caramelized onions and sour cream mixed with some vinegar, salt, pepper and dill; and minced onion and tomato with fresh dill and sour cream.",
+          "tried": [["310.5"], ["345.5", "345.6"], "322.4", "370.2"]
+        },
+        {
+          "says": "Fry them in butter for a few minutes after boiling, one reader highly recommends. The bottoms get wonderfully crispy, a nice contrast to the pillowy center.",
+          "tried": [["376.1", "376.2"]],
+          "change": [
+            {"step": "boil-vareniki", "addStep": {
+              "id": "fry-vareniki",
+              "part": "To serve",
+              "title": "Fry the vareniki in butter",
+              "instruction": "Lift the dumplings out of the water with a slotted spoon, shaking off the extra water. Fry them in butter for a few minutes, until the bottoms are crispy.",
+              "ingredients": [
+                {"from": "boiled vareniki"},
+                {"item": "butter", "note": "for frying, amount not given"}
+              ],
+              "makes": "fried vareniki"
+            }},
+            {"step": "toss-and-serve", "item": "boiled vareniki", "remove": true},
+            {"step": "toss-and-serve", "add": {"from": "fried vareniki"}},
+            {"step": "toss-and-serve", "replace": ["Lift the dumplings out with a large slotted spoon, shaking off the extra water, right into the bowl.", "Put the fried dumplings right into the bowl."]}
+          ]
+        },
+        {
+          "says": "Another reader’s favorite, though not traditional, is to cook them in brown butter until toasted all over, drizzle the butter on top and add about three times the amount of caramelized onions.",
+          "tried": ["220.1"]
+        },
+        {
+          "says": "Family ways of serving them: with the gravy from braised chicken or meat, or, in the Manitoba prairies, boiled, then covered with butter-fried onions, garlic, dill and heavy cream and baked until browned and bubbly.",
+          "tried": [["149.2", "353.2"]],
+          "said": ["141.6"]
+        },
+        {
+          "says": "Freeze them as you go, even the ones you will eat right away, says one reader who didn’t. Fresh, they are hard to drop into the boiling water without spoiling the shape.",
+          "tried": [["337.3", "337.4", "337.5"]]
+        },
+        {
+          "says": "They freeze well. One reader’s cooked up beautifully, and for another they made a 10-minute dinner. A third put them straight into the freezer in a zip-top bag, with no tray first, and very few stuck together. Those were frozen for only a day, so they don’t know whether that helped.",
+          "tried": ["263.1", "289.3", ["302.3", "302.4", "302.5"], "385.3"]
+        },
+        {
+          "says": "Can the dough be made ahead? The author would have to check. She thinks it would be fine from the fridge if you let it warm up a little, but remembers that after too long, and not in the fridge, it became too stretchy and tore more easily.",
+          "said": [["265.1", "265.2", "265.3"]]
+        },
+        {
+          "says": "Asked about an egg allergy, one reader says they make the dough without eggs, from just water, flour and oil, as their Russian grandmother taught them. It works perfectly and can be frozen. Another recommends a vegan dough recipe from Ukraivin, made in a food processor.",
+          "tried": [["180.1", "180.2", "180.3"], ["176.1", "176.2"]]
+        },
+        {
+          "says": "A spray bottle for the water made the difference for one reader, who is terrible with a pastry brush. That and the pelmenitsa changed how they approach stuffed dumplings.",
+          "tried": [["289.7", "289.9"]]
+        },
+        {
+          "says": "How much work is it? One reader calls it considerable, but worth it. Two find it therapeutic, even the 12 minutes of kneading. One made it a rainy Saturday project with a friend and a couple of mostly willing tweens. For another, who had a pelmenitsa, it was remarkably easy.",
+          "tried": ["333.1", ["250.1", "250.2"], "339.1", "269.1", ["289.4", "289.7"]]
+        },
+        {
+          "says": "One reader has never liked pierogi for their thick, gluey outside, but found these light and tender, unlike anything frozen.",
+          "tried": [["312.6", "312.7"]]
+        },
+        {
+          "says": "Children loved them in several homes. One 5-year-old was excited to have a “noodle pocket filled with mashed potatoes”.",
+          "tried": ["289.3", "292.1", "339.5"]
+        }
+      ]
+    }
+  ]
+}

@@ -46,7 +46,7 @@
           "id": "bake-eggs",
           "title": "Bake the eggs",
           "instruction": "Put the dish in the oven and bake until the whites are set and the yolks are still a bit runny, 8 to 10 minutes.",
-          "minutes": {"active": 8},
+          "minutes": {"wait": 8},
           "ingredients": [{"from": "filled dish"}],
           "makes": "baked eggs",
           "source": ["2.1"]
@@ -83,9 +83,9 @@
           "tried": [6, 12, 20]
         },
         {
-          "says": "One reader does not recommend the recipe for a crowd, though it was delicious, because the timing varies so much and is hard to coordinate with other dishes. Another used 16 eggs for a party of 10 at Christmas brunch, found it not at all difficult to make, and had not a bit left over.",
+          "says": "One reader does not recommend the recipe for a crowd, though it was delicious, because the timing varies so much and is hard to coordinate with other dishes. Another used 16 eggs for a party of 10 at Christmas brunch, found it not at all difficult to make, and had not a bit left over. One made it for a family of 12, who are asking for it again.",
           "tried": [12],
-          "against": [4]
+          "against": [4, 8]
         },
         {
           "says": "One reader avoids slow eggs in the middle by using a heavy rectangular pan for 8 eggs.",
@@ -96,11 +96,11 @@
           "tried": [6]
         },
         {
-          "says": "One reader used a 9-inch deep-dish pie plate, which held only 9 eggs. They baked it longer than the recipe says, because of other reviews, and the yolks were firm, unfortunately. The liquid was runny, so remember to use a shallow bowl to serve.",
+          "says": "One reader used a 9-inch deep-dish pie plate, which held only 9 eggs. They baked it longer than the recipe says, because of other reviews, and the yolks were firm, unfortunately. The milk was liquidy, they say, so remember to use a shallow bowl to serve. They will definitely try it again.",
           "tried": [7]
         },
         {
-          "says": "For five people, one reader baked 6 eggs in an 8-inch round ceramic pie dish for 12 to 13 minutes. To keep it from being too loose and runny, they used less cream and quite a bit of chopped ham. It was still a little loose, but the top crisped a bit, and they liked it.",
+          "says": "For five people, one reader baked 6 eggs in an 8-inch round ceramic pie dish for 12 to 13 minutes. They used less cream, and quite a bit of chopped ham, which they figured would make it less loose and runny. It was still a little loose, but the top crisped a bit, and they liked it.",
           "tried": [24]
         },
         {
@@ -127,7 +127,7 @@
           "change": [
             {"step": "butter-dish", "replace": ["Heat the oven to 500°F.", "Heat a convection oven to 400°F."]},
             {"step": "bake-eggs", "replace": ["8 to 10 minutes", "10 minutes"]},
-            {"step": "bake-eggs", "minutes": {"active": 10}}
+            {"step": "bake-eggs", "minutes": {"wait": 10}}
           ]
         },
         {
@@ -167,7 +167,7 @@
           ]
         },
         {
-          "says": "One reader added kasaggio, a hard cheese billed as similar to a mix of Parmesan and Gouda, with fresh thyme and chives, and guests loved it.",
+          "says": "One reader added Kaasaggio, a hard cheese something like Asiago, which is billed as similar to a mix of Parmesan and Gouda, with fresh thyme and chives, and guests loved it.",
           "tried": [10]
         },
         {
@@ -244,5 +244,5 @@
       ]
     }
   ],
-  "readersSkipped": [8, 25]
+  "readersSkipped": [25]
 }

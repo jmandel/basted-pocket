@@ -1,0 +1,617 @@
+{
+  "id": "7f75405be1283669",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "smittenkitchen.com, read on 2026-12-30",
+  "description": "A buttery, nutty, braided sweet bread filled with cinnamon sugar and chopped pistachios and walnuts, then soaked in honey syrup as it leaves the oven, which makes it glossy and deeply like baklava. It makes two loaves or one large ring.",
+  "misfits": [
+    {
+      "source": "Transfer to a greased bowl",
+      "problem": "The page never says what to grease the bowl with, and a row needs a food.",
+      "did": "Said “greased bowl” in the instruction, with no row."
+    },
+    {
+      "source": "two 9-by-4-inch loaf pans … or one tube pan",
+      "problem": "The equipment list has no way to offer one pan in place of two others.",
+      "did": "Listed the loaf pans and put the tube pan in their note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Baklava Babka",
+      "yield": "Serves 12 to 16",
+      "totalMinutes": 180,
+      "equipment": [
+        {"item": "9-by-4-inch loaf pans", "qty": "2", "grows": true, "note": "slightly larger or smaller will work too; or 1 tube pan"},
+        {"item": "stand mixer", "note": "with a dough hook"},
+        {"item": "food processor"},
+        {"item": "large tray", "note": "one that fits in the freezer"},
+        {"item": "instant-read thermometer or skewer", "note": "to check for doneness"}
+      ],
+      "before": [
+        {"title": "Two loaves or a ring", "text": "This makes two loaves of babka, or one larger ring in a tube pan, which is what the author does.", "source": ["29.1", "29.2"]},
+        {"title": "Work ahead", "text": "The dough can rise overnight, and up to 2 days, in the fridge. Take it out about 1 1/2 hours before you roll it.", "source": ["55.3", "55.4"]},
+        {"title": "Your own flavors", "text": "Baklava ranges in its flavors and its mix of nuts, depending on the place and even the person who makes it. If you have a favorite combination, use it here. Maybe you hate cinnamon in it but love rose water.", "source": ["29.4", "29.5", "29.6"]},
+        {"title": "Sugar", "text": "Baklava is a sweet dessert. The author did her best to keep the sugar in check, and everyone who tasted it told her not to reduce it further.", "source": ["29.7", "29.8"]},
+        {"title": "Hard to mess up", "text": "It’s not nearly as much work as the fanned and woven layers make it seem, and it’s also really hard to mess up.", "source": ["5.4"]}
+      ],
+      "steps": [
+        {
+          "id": "make-dough",
+          "part": "Dough",
+          "title": "Mix and knead the dough",
+          "instruction": "In the bottom of the bowl of a stand mixer, whisk together the butter, milk, yeast, sugar, eggs and vanilla until smooth. Add the flour and salt, bring the mixture together with the dough hook, and knead on low speed for 5 to 7 minutes.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "6 tablespoons", "also": "85 g", "item": "unsalted butter", "note": "melted and cooled"},
+            {"or": [{"qty": "3/4 cup", "also": "175 ml", "item": "whole milk"}, {"qty": "3/4 cup", "also": "175 ml", "item": "milk", "note": "low-fat"}]},
+            {"qty": "3 1/2 teaspoons", "also": "11 g", "item": "instant yeast"},
+            {"qty": "3/4 cup", "also": "150 g", "item": "granulated sugar"},
+            {"qty": "3 large", "item": "eggs"},
+            {"qty": "1 1/2 teaspoons", "item": "vanilla extract"},
+            {"qty": "4 1/2 cups", "also": "585 g", "item": "all-purpose flour"},
+            {"qty": "1 teaspoon", "item": "fine sea salt"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "Active dry yeast works fine too. Use the same amount, but replace half of the milk with water. Warm the water to 110 to 116°F, which is warm to the touch but not hot, stir the yeast into it and set it aside for 5 to 10 minutes, until slightly foamy. Then go on as written. The author finds that dough with active dry yeast doubles faster, so keep an eye on it, though your experience may vary."},
+            {"kind": "know", "text": "Instant yeast doesn’t need a warm liquid to start, and can go into cold ingredients."}
+          ],
+          "makes": "dough",
+          "source": ["33.1", "34.1", "35.1", "36.1", "37.1", "38.1", "39.1", "40.1", "55.1", "55.2", "30.1", "30.2", "30.3", "30.4", "30.5", "30.6"]
+        },
+        {
+          "id": "first-rise",
+          "part": "Dough",
+          "title": "Let the dough rise 1 to 2 hours",
+          "instruction": "Transfer the dough to a greased bowl, cover it tightly with plastic and set it aside in a warm spot until it is about 1 1/2 times its original size, 1 to 2 hours. It doesn’t usually fully double for the author, and this is fine.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "dough"}],
+          "asides": [
+            {"kind": "or", "text": "Let it rise in the fridge overnight, and up to 2 days. Take it out about 1 1/2 hours before using it, so it has time to warm up again before you roll it out."}
+          ],
+          "makes": "risen dough",
+          "source": ["55.3", "55.4"]
+        },
+        {
+          "id": "toast-nuts",
+          "during": "first-rise",
+          "part": "Filling",
+          "title": "Toast the nuts lightly",
+          "instruction": "For the best crunch and flavor, spread the nuts on a large tray and toast them lightly in a 350°F oven for 8 minutes. Let them cool.",
+          "minutes": {"wait": 8},
+          "ingredients": [
+            {"or": [{"qty": "2 cups", "also": ["about 250 g", "9 ounces"], "item": "mixed nuts"}, [{"qty": "1 cup", "item": "pistachios", "note": "as the author does"}, {"qty": "1 cup", "item": "walnuts", "note": "as the author does"}]]}
+          ],
+          "makes": "toasted nuts",
+          "source": ["31.1", "44.1"]
+        },
+        {
+          "id": "mix-cinnamon-sugar",
+          "during": "first-rise",
+          "part": "Filling",
+          "title": "Mix the cinnamon sugar",
+          "instruction": "Combine the cinnamon and sugar in a small bowl and set it aside.",
+          "ingredients": [
+            {"qty": "2/3 cup", "also": "135 g", "item": "granulated sugar"},
+            {"qty": "1 1/2 teaspoons", "item": "ground cinnamon"}
+          ],
+          "makes": "cinnamon sugar",
+          "source": ["42.1", "43.1", "56.1"]
+        },
+        {
+          "id": "grind-nuts",
+          "during": "first-rise",
+          "part": "Filling",
+          "title": "Chop the nuts with the flavorings",
+          "instruction": "Put the nuts, salt, vanilla and zest in a food processor, along with any other flavorings you plan to use. Run it until everything is finely chopped but not like a powder or meal; think of couscous. Set it aside.",
+          "ingredients": [
+            {"from": "toasted nuts"},
+            {"or": [{"qty": "1/2", "item": "lemon", "note": "zest only, finely grated"}, {"qty": "1/2", "item": "orange", "note": "zest only, finely grated"}]},
+            {"qty": "a few pinches", "item": "sea salt"},
+            {"qty": "1 teaspoon", "item": "vanilla extract"},
+            {"or": [{"qty": "1/4 to 1/2 teaspoon", "item": "rose water", "note": "to taste"}, {"qty": "1/4 to 1/2 teaspoon", "item": "orange blossom water", "note": "to taste"}], "optional": true},
+            {"mix": "any", "or": [{"qty": "1/8 teaspoon", "item": "ground cloves"}, {"qty": "1/8 teaspoon", "item": "ground cardamom"}], "optional": true}
+          ],
+          "makes": "ground nuts",
+          "source": ["45.1", "46.1", "47.1", "48.1", "49.1", "57.1", "57.2"]
+        },
+        {
+          "id": "prepare-pans",
+          "during": "first-rise",
+          "part": "Babka",
+          "title": "Grease and line the pans",
+          "instruction": "Coat the 9-by-4-inch loaf pans or the tube pan with butter or nonstick spray. Line the bottom of each with parchment paper for extra security: a rectangle for a loaf pan, a donut-shaped ring for a tube pan.",
+          "ingredients": [
+            {"or": [{"item": "butter", "note": "for greasing the pans"}, {"item": "nonstick spray", "note": "for greasing the pans"}]}
+          ],
+          "makes": "lined pans",
+          "source": ["58.1"]
+        },
+        {
+          "id": "roll-and-fill",
+          "part": "Babka",
+          "title": "Roll out, fill and roll up the dough",
+          "instruction": "On a large, well-floured counter, roll out the dough until it is about 24 inches wide, along the side closest to you, and as long as you can get it going away from you when rolling it thin, likely 12 to 14 inches. Dab the last 1/2 inch, along the edge furthest from you, with water. Brush the rest of the dough with the melted butter and sprinkle it evenly with the cinnamon sugar. Set aside {2 tablespoons} of the ground nuts, and sprinkle the remainder over the cinnamon sugar. Roll the dough up away from you, with the filling inside, into a long, tight tube. Seal the end to the roll as best as you can.",
+          "ingredients": [
+            {"from": "risen dough"},
+            {"item": "all-purpose flour", "note": "for the counter"},
+            {"item": "water", "note": "for dabbing the edge"},
+            {"qty": "1/3 cup", "also": "75 g", "item": "unsalted butter", "note": "melted"},
+            {"from": "cinnamon sugar"},
+            {"from": "ground nuts"}
+          ],
+          "makes": ["filled roll", "reserved nuts"],
+          "source": ["50.1", "59.1", "59.2", "59.3", "59.4", "59.5", "59.6", "59.7"]
+        },
+        {
+          "id": "freeze-roll",
+          "part": "Babka",
+          "title": "Divide the roll and freeze it 10 to 15 minutes",
+          "instruction": "For two loaves, cut the tube into two even lengths now. For a ring, you can cut it in half too, and make the ring from two shorter twists, or leave it whole for one long one. Transfer the roll to a large, lightly floured tray and freeze it until it is firmer to the touch, 10 to 15 minutes. This makes it much easier to slice neatly in half.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "filled roll"},
+            {"item": "all-purpose flour", "note": "for the tray"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "One long twist scared the author a little, so she divided hers in half. If you think you’re up for it, go for a single rope, and bend it into a U to fit the tray. If it gets pesky, you can always cut it in half later, before you fit it in the pan."}
+          ],
+          "makes": "chilled roll",
+          "source": ["60.1", "60.2", "60.3", "60.4", "60.5", "61.1"]
+        },
+        {
+          "id": "shape-babka",
+          "part": "Babka",
+          "title": "Split, twist and pan the babka",
+          "instruction": "Trim the last 1/2 inch off each end of the log or logs. Gently saw each log in half lengthwise, with a long serrated knife as the author does, and lay the halves next to each other on the counter, cut sides up. Pinch the top ends gently together. Lift one side over the next, forming a twist and trying to keep the cut sides facing up, because they’re pretty. Transfer each twist as best as you can to a prepared pan; an extra spatula or set of hands makes the lifting easier. For a ring made from two pieces, do your best to tuck and twist the ends around each other.",
+          "ingredients": [
+            {"from": "chilled roll"},
+            {"from": "lined pans"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Don’t worry if this makes a mess. Even if it looks like a total mess right now, and even if your twists don’t fill the pan, the dough will fill in any gaps by the time it is baked, and it will look gorgeous once it’s baked and glossy. The author honestly tried her best to make it look ugly, and failed."}
+          ],
+          "makes": "shaped babka",
+          "source": ["62.1", "62.2", "62.3", "62.4", "62.5", "62.6", "62.7", "63.1", "63.2"]
+        },
+        {
+          "id": "second-rise",
+          "part": "Babka",
+          "title": "Let the babka rise 45 minutes",
+          "instruction": "Cover the pans with plastic wrap and let the babka rise in a warm place for about 45 minutes. Heat the oven to 350°F.",
+          "minutes": {"wait": 45},
+          "ingredients": [{"from": "shaped babka"}],
+          "makes": "proofed babka",
+          "source": ["64.1", "65.1"]
+        },
+        {
+          "id": "bake-babka",
+          "part": "Babka",
+          "title": "Bake the babka 30 to 40 minutes",
+          "instruction": "Sprinkle the babka with the reserved nuts and put it in the oven. Bake it for 30 to 40 minutes, or until the top is a deep golden brown. The time will vary with the size and number of twists, so check for doneness in one of two ways: the internal temperature will reach 185°F, or a skewer will meet almost no resistance. In an underbaked babka the skewer feels stretchy or rubbery inside, and may come back with damp dough on it. If it needs more time, put it back for 5 minutes at a time, then test again.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"from": "proofed babka"},
+            {"from": "reserved nuts"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "If it browns too quickly, you can cover it with foil, but the author doesn’t expect this to be necessary."}
+          ],
+          "makes": "baked babka",
+          "source": ["66.1", "66.2", "66.3", "66.4", "66.5", "66.7", "66.8", "66.9", "66.10"]
+        },
+        {
+          "id": "make-syrup",
+          "during": "bake-babka",
+          "part": "Honey syrup",
+          "title": "Boil down the honey syrup",
+          "instruction": "Combine the honey, water and salt in a small saucepan and bring to a boil. Reduce the heat to a simmer and cook until the syrup is reduced by a third, which you can judge by eye. Pour it into a spouted bowl, if you have one, or just have a spoon and pastry brush nearby.",
+          "ingredients": [
+            {"qty": "3/4 cup", "also": "250 g", "item": "honey", "note": "any kind you like"},
+            {"qty": "3/4 cup", "also": "175 ml", "item": "water"},
+            {"qty": "1 pinch", "item": "sea salt"}
+          ],
+          "makes": "honey syrup",
+          "source": ["52.1", "53.1", "54.1", "67.1", "67.2", "67.3"]
+        },
+        {
+          "id": "pour-syrup",
+          "part": "To finish",
+          "title": "Pour the syrup over the hot babka",
+          "instruction": "As soon as the babka leaves the oven, pour and brush all of the syrup over it, or keep back {1/4 cup} for serving. It will seem like too much, but it will taste just right: glossy and truly like baklava.",
+          "ingredients": [
+            {"from": "baked babka"},
+            {"from": "honey syrup"}
+          ],
+          "makes": "syrup-soaked babka",
+          "source": ["67.4", "67.5"]
+        },
+        {
+          "id": "cool-and-serve",
+          "part": "To finish",
+          "title": "Cool, unmold and serve",
+          "instruction": "Let the babka cool until lukewarm. Loosen it from the sides of the pan with a knife and transfer it to a serving plate, which the parchment paper at the bottom makes easier. Serve it lukewarm or at room temperature.",
+          "ingredients": [{"from": "syrup-soaked babka"}],
+          "source": ["68.1", "68.2"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "Keep it at room temperature for 3 days, in the fridge for up to a week, or in the freezer, triple-wrapped, for a month or longer. The author finds most babkas not as great on the second and third days, but this one is the exception: the third day might be her favorite so far.", "source": ["69.1", "69.2", "69.3"]},
+        {"title": "Why the syrup", "text": "Syrup is the finishing soak that pulls together the crispy phyllo and chopped nuts of baklava, and it is the shiny finish on the krantz-style babkas that Ottolenghi made popular. It was the honey syrup that convinced the author that babka could meet baklava.", "source": ["4.1", "4.2", "4.3", "4.4", "4.5"]}
+      ],
+      "readers": [
+        {
+          "says": "It often takes longer than 40 minutes to bake. In a tube pan it took two readers close to an hour, and one of those was definitely still raw inside at 40 minutes. As loaves, readers report about 42 minutes, 40 to 50, and 50 or so. Two who don’t name their pan report 45 minutes and almost 55. In one reader’s springform pan it took 40, going from 176°F to 190°F in the last 10.",
+          "tried": ["154.3", ["157.1", "157.2"], "395.1", ["200.2", "200.4"], ["242.4", "242.5"], "310.4", "269.4", ["260.8", "260.9", "260.10"]]
+        },
+        {
+          "says": "One reader baked two loaves for 50 minutes or so, and covered them with foil at the 30-minute mark.",
+          "tried": [["242.4", "242.5", "242.6"]],
+          "change": [
+            {"step": "bake-babka", "replace": ["Bake the babka 30 to 40 minutes", "Bake the babka 50 minutes"]},
+            {"step": "bake-babka", "replace": ["Bake it for 30 to 40 minutes, or until the top is a deep golden brown.", "Bake it for 30 minutes, cover it with foil, and bake for about 20 minutes more, or until the top is a deep golden brown."]},
+            {"step": "bake-babka", "replace": ["If it browns too quickly, you can cover it with foil, but the author doesn’t expect this to be necessary.", ""]},
+            {"step": "bake-babka", "minutes": {"wait": 50}}
+          ]
+        },
+        {
+          "says": "One reader’s second loaf was very dry within 12 hours, though it was wrapped. They suspect the longer baking and opening the oven door 5 extra times. Next time they will cover it with foil to protect the top, and not check until 40 minutes.",
+          "tried": [["310.5", "310.7", "311.1"]]
+        },
+        {
+          "says": "Readers differ on 185°F. One’s skewer came out gooey at 180°F, yet the babka was done, if not overdone, so they were glad of the temperature. Another found the ring a little undercooked at 185°F, and a third’s seemed gummy and underbaked, though they wonder whether that was the syrup, and would leave it in longer. A reader who is always nervous about underbaking found having a temperature to aim for perfect.",
+          "tried": ["269.5", ["219.3", "219.4"]],
+          "against": ["430.7", ["456.2", "456.3", "456.4", "456.6"]]
+        },
+        {
+          "says": "The bottom burned black for one reader, who used the round pan and baked for 35 minutes, with a thermometer in the oven. The rest was delicious.",
+          "tried": [["377.3", "377.4", "377.7"]]
+        },
+        {
+          "says": "The dough can be very slow to rise. One reader’s showed no movement for 4 hours in a proofing box at 86°F, and nearly doubled after about 6. Another’s barely budged in 90 minutes next to a hot oven, then took 3 more hours in an oven cooled to about 80°F, though the yeast had been tested. For two others it had risen little after 2 hours or more, and one of those babkas took forever to bake and didn’t come close to filling the tube pan. Their advice is to go by how it looks and be patient. One reader, who always proofs the yeast first, had it rise within an hour.",
+          "tried": [["471.2", "471.3", "471.4", "471.5"], ["372.2", "372.3", "372.4", "372.5", "372.10"], ["256.1", "256.2"], "456.5"],
+          "against": [["89.2", "89.3"]]
+        },
+        {
+          "says": "The same reader whose dough took 6 hours saw little movement at 45 minutes of the second rise too, and kept the babka in the proofing box for 1 1/2 hours. It was absolutely delicious, and probably could have gone a bit longer. They can see how it might have ended up overly dense had they not gone by how it looked.",
+          "tried": [["471.7", "471.8"]],
+          "change": [
+            {"step": "second-rise", "replace": ["Let the babka rise 45 minutes", "Let the babka rise 1 1/2 hours"]},
+            {"step": "second-rise", "replace": ["for about 45 minutes", "for about 1 1/2 hours"]},
+            {"step": "second-rise", "minutes": {"wait": 90}}
+          ]
+        },
+        {
+          "says": "Several readers’ babkas came out dense, and one also found it dry. For one the dough had refused to rise although the yeast tested fine, and for another it was dense even after rising in a warm place both times. One had cooked it to the right temperature. Several of them liked the flavor or the filling, and three would make the babka again with a different dough, or not at all without one.",
+          "tried": [["87.3", "87.4"], ["258.1", "258.2", "258.3"], "332.1", "412.2", ["462.2", "462.5"], ["466.1", "466.2"]]
+        },
+        {
+          "says": "Two readers put the shaped babka in the fridge overnight, and it came out dense. One baked it without letting it warm up or rise a second time; the other took it out only about 40 minutes before baking. The author’s answer is that butter hardens when cold, so doughs with butter in them need about an hour more to warm up, or at least to get back close to room temperature. Then pick up where you left off, including any rising it still needs.",
+          "tried": [["254.1", "254.2", "294.1"], "292.1"],
+          "said": [["296.1", "296.2"]]
+        },
+        {
+          "says": "Another reader who chilled the shaped babka overnight let it sit out for about an hour the next morning. It was taking at least 70 minutes to bake.",
+          "tried": [["372.7", "372.8", "372.9"]]
+        },
+        {
+          "says": "To have it ready for the morning, one reader’s plan is simply to bake it the day before, wrap it once it’s cool and let it rest overnight.",
+          "said": ["232.1"]
+        },
+        {
+          "says": "Letting the dough rise overnight in the fridge worked for several readers. One says it firmed up a little there and was then very easy to roll out thinly. Another gave it an hour on the counter first, and in a very cold fridge it took a bit longer to come back to room temperature. One, whose doughs never rise well in the fridge, left it on the counter overnight, and it rose well.",
+          "tried": [["393.4", "394.2", "394.3"], ["387.5", "387.6"], "438.2"],
+          "change": [
+            {"step": "first-rise", "replace": ["Let the dough rise 1 to 2 hours", "Let the dough rise overnight in the fridge"]},
+            {"step": "first-rise", "replace": ["set it aside in a warm spot until it is about 1 1/2 times its original size, 1 to 2 hours. It doesn’t usually fully double for the author, and this is fine.", "let it rise in the fridge overnight, until it is about 1 1/2 times its original size. It doesn’t usually fully double for the author, and this is fine. Take it out about 1 1/2 hours before using it, so it has time to warm up again before you roll it out."]},
+            {"step": "first-rise", "replace": ["Let it rise in the fridge overnight, and up to 2 days. Take it out about 1 1/2 hours before using it, so it has time to warm up again before you roll it out.", ""]},
+            {"step": "first-rise", "minutes": {"wait": "overnight"}}
+          ]
+        },
+        {
+          "says": "The dough is wet and sticky. One reader says it seemed more like a very thick batter, but it came out wonderfully, and you do need a well-floured board. Another calls it very wet, but it came together and kneaded into a cohesive dough. For others it never came together: one compares it to a really thick pudding, although they weighed everything.",
+          "tried": [["393.2", "394.1", "394.3"], "308.3"],
+          "against": [["91.2", "91.3"], "87.3", "236.1"]
+        },
+        {
+          "says": "One reader added about half a cup more flour to get an elastic but not too sticky dough, and found the babka superb.",
+          "tried": [["430.2", "430.3"]],
+          "change": [
+            {"step": "make-dough", "item": "all-purpose flour", "set": {"qty": "5 cups", "also": null}}
+          ]
+        },
+        {
+          "says": "Another, who had weighed everything, needed at least a full cup more flour before the dough would knead in a KitchenAid, and it was still sticky. Before that, 2/3 of it hung on the hook and the rest sat in the bottom of the bowl.",
+          "tried": [["306.4", "306.5", "306.6"]],
+          "change": [
+            {"step": "make-dough", "item": "all-purpose flour", "set": {"qty": "5 1/2 cups", "also": null}}
+          ]
+        },
+        {
+          "says": "You can make the dough without a stand mixer, the author says. It takes a lot of kneading and is sticky and messy, but resist adding more flour, which makes it tough and dry, and just scrape up whatever sticks. One reader did it that way, smearing and scraping until the dough felt elastic and springy. They were glad not to have added flour, though they had to use a fair bit when rolling it out, and would use a mixer next time.",
+          "tried": [["387.3", "388.1", "388.2", "388.3", "391.1"]],
+          "said": [["132.1", "132.2"]],
+          "change": [
+            {"step": "make-dough", "replace": ["In the bottom of the bowl of a stand mixer, whisk", "In a large bowl, whisk"]},
+            {"step": "make-dough", "replace": ["bring the mixture together with the dough hook, and knead on low speed for 5 to 7 minutes.", "bring the mixture together, and knead by hand until it feels elastic and springy. It is sticky and messy, but resist adding more flour, which makes it tough and dry. Just scrape up whatever sticks."]},
+            {"step": "make-dough", "minutes": null}
+          ]
+        },
+        {
+          "says": "Other ways to knead: one reader had no dough hook and it came together fine, with the help of a pastry scraper at first. Another used a bread machine and left the dough to rise for about twice the time.",
+          "tried": [["310.1", "310.2"], "290.2"]
+        },
+        {
+          "says": "The layers may flop open when you cut the roll. Two readers’ logs unfolded as soon as they were split, one of them after 15 minutes in the freezer. Others lost filling: from two it fell or spilled out, and one had trouble keeping it in while rolling up. One wonders about rolling tighter or freezing longer, and another also thinks they should have rolled tighter. One managed the slicing and twisting without much hassle.",
+          "tried": [["340.1", "340.2"], ["410.1", "410.3", "410.4"], "456.5", "430.4", "385.2", "438.3"],
+          "against": ["462.3"]
+        },
+        {
+          "says": "One reader froze the roll for about 20 minutes, calls that the key, and had no trouble slicing and shaping it. Because it was so cold, they gave it about 55 minutes for the second rise.",
+          "tried": [["394.4", "394.5"]],
+          "change": [
+            {"step": "freeze-roll", "replace": ["freeze it 10 to 15 minutes", "freeze it 20 minutes"]},
+            {"step": "freeze-roll", "replace": ["until it is firmer to the touch, 10 to 15 minutes", "until it is firmer to the touch, about 20 minutes"]},
+            {"step": "freeze-roll", "minutes": {"wait": 20}},
+            {"step": "second-rise", "replace": ["Let the babka rise 45 minutes", "Let the babka rise 55 minutes"]},
+            {"step": "second-rise", "replace": ["for about 45 minutes", "for about 55 minutes"]},
+            {"step": "second-rise", "minutes": {"wait": 55}}
+          ]
+        },
+        {
+          "says": "One reader’s single long rope kept opening up and losing filling, so they halved the two lengths, wove the four pieces into two braids, and stuck the ends together in the tube pan. You would never know from looking at it, they say.",
+          "tried": [["389.1", "389.2"]]
+        },
+        {
+          "says": "One reader didn’t trim as much off the ends as the recipe says. The first slice wasn’t very swirly, but the swirls grew more pronounced further in.",
+          "tried": ["200.5"]
+        },
+        {
+          "says": "One reader made the nut filling the night before, with orange zest and vanilla, and left it out overnight, covered.",
+          "tried": ["387.7"]
+        },
+        {
+          "says": "Watch a video of the shaping, says one reader, who thinks it’s easier to understand that way. The author has one of this babka in her Instagram stories.",
+          "tried": ["452.1"],
+          "said": [["348.1", "348.2"]]
+        },
+        {
+          "says": "It comes out of a tube pan the right way up. The author doesn’t invert it, but plates it the way it bakes.",
+          "said": [["118.1", "118.2"]]
+        },
+        {
+          "says": "Getting it out can be a worry. One reader lined the sides of the tube pan as well as the bottom, and pulled the babka out by the parchment, so as not to turn it over and ruin the top. For loaves, another left the parchment long at the ends to pull on. To cut a ring, trace the pan in pencil on parchment, says a third, who also sprayed the inside of the pan.",
+          "tried": [["426.3", "426.4"], "267.6", ["198.1", "198.2"]],
+          "change": [
+            {"step": "prepare-pans", "replace": ["a rectangle for a loaf pan, a donut-shaped ring for a tube pan.", "a rectangle for a loaf pan, left long at the ends to pull on, or a donut-shaped ring for a tube pan, with more parchment around the sides."]},
+            {"step": "cool-and-serve", "replace": ["Loosen it from the sides of the pan with a knife and transfer it to a serving plate, which the parchment paper at the bottom makes easier.", "Pull it out of the pan by the parchment paper and put it on a serving plate."]}
+          ]
+        },
+        {
+          "says": "No tube pan? One reader used a springform pan with foil wadded into a ball in the center to act as the tube, and it worked well. Another used a springform pan too, and some of the syrup ran out of the bottom.",
+          "tried": [["260.10", "260.11", "190.2"], "462.2"]
+        },
+        {
+          "says": "Don’t use a Bundt pan for this, one reader warns, without saying what happened.",
+          "tried": ["367.1"]
+        },
+        {
+          "says": "One reader made small ones for the neighbors in mini round pans, with about a twist and a half in each, and went by the thermometer for the baking time.",
+          "tried": [["217.2", "219.2", "219.3"]]
+        },
+        {
+          "says": "Half the recipe in one loaf pan worked for two readers. One of them rolled the dough only about 12 inches wide, to get enough turns from half the dough. Another person would make two loaves and freeze one, and a reader who made half came to regret it.",
+          "tried": [["83.1", "83.2"], "385.1", "361.5"],
+          "said": ["81.1"]
+        },
+        {
+          "says": "One reader had only one package of active dry yeast, and used all of it in half the recipe, made as one loaf. They call it amazing.",
+          "tried": [["200.1", "200.2"]]
+        },
+        {
+          "says": "Several readers used active dry yeast, and two of them did it the way the author describes, blooming it in warm water first.",
+          "tried": ["393.3", "387.4", "200.2"],
+          "change": [
+            {"step": "make-dough", "item": "instant yeast", "set": {"item": "active dry yeast", "also": null}},
+            {"step": "make-dough", "item": "whole milk", "remove": true},
+            {"step": "make-dough", "add": {"qty": "6 tablespoons", "item": "milk", "note": "whole or low-fat"}},
+            {"step": "make-dough", "add": {"qty": "6 tablespoons", "item": "water", "note": "warmed to 110 to 116°F"}},
+            {"step": "make-dough", "replace": ["In the bottom of the bowl of a stand mixer, whisk together the butter, milk, yeast, sugar", "Stir the yeast into the warm water and set it aside for 5 to 10 minutes, until slightly foamy. In the bottom of the bowl of a stand mixer, whisk together the butter, milk, yeast mixture, sugar"]},
+            {"step": "make-dough", "replace": ["Active dry yeast works fine too. Use the same amount, but replace half of the milk with water. Warm the water to 110 to 116°F, which is warm to the touch but not hot, stir the yeast into it and set it aside for 5 to 10 minutes, until slightly foamy. Then go on as written. The author finds that dough with active dry yeast doubles faster, so keep an eye on it, though your experience may vary.", ""]},
+            {"step": "make-dough", "replace": ["Instant yeast doesn’t need a warm liquid to start, and can go into cold ingredients.", ""]},
+            {"step": "first-rise", "replace": ["It doesn’t usually fully double for the author, and this is fine.", "It doesn’t usually fully double for the author, and this is fine. She finds that dough with active dry yeast doubles faster, so keep an eye on it."]}
+          ]
+        },
+        {
+          "says": "Asked about rapid-rise yeast, the author thought it was the same as instant but isn’t sure. She’d say yes, and to keep an eye on it in case it is more rapid.",
+          "said": [["300.1", "300.2", "300.3"]]
+        },
+        {
+          "says": "The author thinks this would be delicious with sourdough starter in place of the yeast. One reader made it that way. They mixed 90 g flour, 25 g active starter, 40 g water and 20 g brown sugar and left it until bubbly, then took those amounts off the flour, milk and sugar in the recipe. The dough went into the fridge for 24 hours, and had an hour at 68°F once shaped. It was puffier and looked less like baklava, but they loved it.",
+          "tried": [["260.1", "260.2", "260.3", "260.4", "260.5", "260.6", "226.1"]],
+          "said": ["436.1"]
+        },
+        {
+          "says": "The second time, the reader who used sourdough took 3 tablespoons of sugar out of the dough and used 100 g of whole wheat pastry flour in place of as much white flour. It was still plenty sweet.",
+          "tried": [["262.1", "262.2"]],
+          "change": [
+            {"step": "make-dough", "item": "granulated sugar", "set": {"qty": "9 tablespoons", "also": null}},
+            {"step": "make-dough", "item": "all-purpose flour", "set": {"qty": "485 g", "also": null}},
+            {"step": "make-dough", "add": {"qty": "100 g", "item": "whole wheat pastry flour"}}
+          ]
+        },
+        {
+          "says": "With an egg allergy in the house, one reader used 9 tablespoons of aquafaba in place of the eggs, with no issues. It took slightly longer to bake, but that may have been the oven, or a second rise that went on too long.",
+          "tried": [["286.1", "286.2"]],
+          "change": [
+            {"step": "make-dough", "item": "eggs", "set": {"qty": "9 tablespoons", "item": "aquafaba"}},
+            {"step": "make-dough", "replace": ["sugar, eggs and vanilla", "sugar, aquafaba and vanilla"]}
+          ]
+        },
+        {
+          "says": "For a dairy-free version, the author thinks almond milk would be fine. Two readers who bake without dairy suggest swaps they have used in other things: a dairy-free baking block or coconut oil for the butter, and almond milk for the milk.",
+          "said": ["359.1", ["161.1", "161.2", "161.3", "161.4"], ["165.1", "165.2", "165.3"]]
+        },
+        {
+          "says": "Asked about buttermilk in the dough, the author says that it wouldn’t upset the baking, but that it can make the dough seem more sticky and tender, and can sometimes add rising time.",
+          "said": ["381.1"]
+        },
+        {
+          "says": "Asked about bread flour, the author doesn’t use it for babka and doesn’t think it necessary.",
+          "said": [["319.1", "319.2"]]
+        },
+        {
+          "says": "Some readers want more filling. One, whose babka felt quite bready, would probably double it. Another wishes they had used more nuts. A third likes that some of the filling lands in each bite.",
+          "tried": ["452.1", "438.3"],
+          "against": ["361.2"],
+          "change": [
+            {"step": "toast-nuts", "item": "mixed nuts", "set": {"qty": "4 cups", "also": null}},
+            {"step": "toast-nuts", "item": "pistachios", "set": {"qty": "2 cups"}},
+            {"step": "toast-nuts", "item": "walnuts", "set": {"qty": "2 cups"}},
+            {"step": "mix-cinnamon-sugar", "item": "granulated sugar", "set": {"qty": "1 1/3 cups", "also": null}},
+            {"step": "mix-cinnamon-sugar", "item": "ground cinnamon", "set": {"qty": "1 tablespoon"}},
+            {"step": "grind-nuts", "item": "lemon", "set": {"qty": "1"}},
+            {"step": "grind-nuts", "item": "orange", "set": {"qty": "1"}},
+            {"step": "grind-nuts", "item": "vanilla extract", "set": {"qty": "2 teaspoons"}},
+            {"step": "grind-nuts", "item": "rose water", "set": {"qty": "1/2 to 1 teaspoon"}},
+            {"step": "grind-nuts", "item": "orange blossom water", "set": {"qty": "1/2 to 1 teaspoon"}},
+            {"step": "grind-nuts", "item": "ground cloves", "set": {"qty": "1/4 teaspoon"}},
+            {"step": "grind-nuts", "item": "ground cardamom", "set": {"qty": "1/4 teaspoon"}},
+            {"step": "roll-and-fill", "item": "unsalted butter", "set": {"qty": "2/3 cup", "also": null}}
+          ]
+        },
+        {
+          "says": "The melted butter for brushing may be more than you need. One reader brushed it on generously and used maybe half, but hadn’t baked the babka yet. Another put the butter into the nuts by accident, still brushed the dough with some, but less, and it came out great.",
+          "tried": [["248.1", "248.2", "248.3"], ["269.2", "269.3", "269.4"]]
+        },
+        {
+          "says": "Orange zest is the one to use for a reader who found it had a huge, divine effect on the aroma. They used walnuts and pecans. Another used orange zest and cardamom with walnuts and pistachios, and loved the result.",
+          "tried": [["200.3"], ["176.1", "176.3"]],
+          "change": [
+            {"step": "grind-nuts", "item": "lemon", "remove": true},
+            {"step": "grind-nuts", "add": {"qty": "1/2", "item": "orange", "note": "zest only, finely grated"}}
+          ]
+        },
+        {
+          "says": "One reader used 2 cups of the author’s spiced pecans in place of the pistachios, and says you’ll love it.",
+          "tried": [["428.3", "428.4"]]
+        },
+        {
+          "says": "One reader could only find pistachios that were already roasted and salted. They used less salt in the filling to make up for it.",
+          "tried": ["390.1"]
+        },
+        {
+          "says": "One reader, who has made this at least 6 times, leaves out the rose water and adds Kahlúa and honey with cocoa.",
+          "tried": [["369.2", "369.3"]]
+        },
+        {
+          "says": "One reader filled the dough with apple butter. That was a little messy to handle, but putting it in the freezer seriously helped when it came to cutting. Another, whose nuts spilled out everywhere when the roll was cut with scissors, might mix them with apple jam next time.",
+          "tried": ["406.1", ["430.4", "430.5"]]
+        },
+        {
+          "says": "Asked for a filling without nuts, the author says to make her chocolate babka instead. For a nut and chocolate filling, she agrees that you could mix half of the filling from each recipe. One reader suggests poppy seeds or sesame seeds.",
+          "said": ["106.1", "475.1", "104.1"]
+        },
+        {
+          "says": "One reader added a teaspoon of orange blossom water to the honey syrup, which gave the babka a beautiful fragrance. One used it in place of the rose water. Another says it is amazing in syrup, with a more citrus aroma than the soap or perfume that rose can bring to mind.",
+          "tried": ["430.6", "432.3"],
+          "said": [["146.1", "146.2"]],
+          "change": [
+            {"step": "make-syrup", "add": {"qty": "1 teaspoon", "item": "orange blossom water"}},
+            {"step": "make-syrup", "replace": ["Pour it into a spouted bowl", "Stir in the orange blossom water. Pour the syrup into a spouted bowl"]}
+          ]
+        },
+        {
+          "says": "One reader put the rose water in the syrup and not in the filling, and thinks it worked really well there.",
+          "tried": ["439.2"],
+          "change": [
+            {"step": "grind-nuts", "item": "rose water", "remove": true},
+            {"step": "make-syrup", "add": {"qty": "1/4 to 1/2 teaspoon", "item": "rose water", "note": "to taste"}},
+            {"step": "make-syrup", "replace": ["Pour it into a spouted bowl", "Stir in the rose water. Pour the syrup into a spouted bowl"]}
+          ]
+        },
+        {
+          "says": "One reader’s baklava has half a cup of orange juice in the honey syrup, plus more sugar, so they used orange juice for some of the water here.",
+          "tried": ["150.1"]
+        },
+        {
+          "says": "In place of the honey syrup, one reader used a dessert syrup from “Aromas of Aleppo”: 3 cups of sugar, 1 teaspoon of lemon juice and 1/2 teaspoon of orange blossom water, brought to a boil, simmered for 15 minutes and cooled. It basically shellacked the babka.",
+          "tried": [["432.4", "432.5", "432.6", "432.7", "432.8", "432.9"]]
+        },
+        {
+          "says": "The recipe doesn’t say how long the syrup takes to reduce, and two readers wish it did. One waited patiently and it was fine. A third’s took a long time and wasn’t ready when the babka came out, so it went on 5 minutes late. The author’s answer is that the syrup should still be warm, and that a 5-minute wait is fine.",
+          "tried": [["322.1", "322.2", "322.3"], ["363.3", "363.4"]],
+          "said": ["324.1", ["365.1", "365.2"]]
+        },
+        {
+          "says": "Asked why the syrup starts with so much water only to be boiled down, one reader answers that reducing thickens it and strengthens the flavor, which using less water wouldn’t do as well.",
+          "said": [["252.1", "252.2", "252.3"]]
+        },
+        {
+          "says": "The syrup looks like an awful lot, but one reader poured it on hot as instructed, and the babka was simply moist, not wet or overly sweet. Another thinks there should be more of it. For a third it was super sweet, and the syrup stayed on their tongue long after eating.",
+          "tried": [["396.1", "396.2"], "439.1"],
+          "against": ["336.2"]
+        },
+        {
+          "says": "One reader left the syrup off. The bread wasn’t dry on the first day but was a little dry the day after, and still very good.",
+          "tried": [["267.3", "267.4"]],
+          "change": [
+            {"step": "make-syrup", "removeStep": true},
+            {"step": "pour-syrup", "removeStep": true},
+            {"step": "cool-and-serve", "item": "syrup-soaked babka", "remove": true},
+            {"step": "cool-and-serve", "add": {"from": "baked babka"}}
+          ]
+        },
+        {
+          "says": "Asked about maple syrup in place of the honey, the author says maybe.",
+          "said": ["110.1"]
+        },
+        {
+          "says": "One reader felt it missed the best of both: the flaky crispness of baklava, and the bitterness that chocolate gives a babka.",
+          "tried": ["336.1"]
+        },
+        {
+          "says": "It tastes even better on the second and third day, says one reader, so don’t worry about serving it warm.",
+          "tried": ["369.4"]
+        },
+        {
+          "says": "It freezes well. One reader sliced what was left on day 3 and froze it, and the slices were excellent thawed slightly in the microwave or on the counter.",
+          "tried": [["260.7", "262.4", "262.5"]]
+        },
+        {
+          "says": "Two readers think it would make great French toast.",
+          "said": ["139.4", "310.8"]
+        },
+        {
+          "says": "How much work is it? One reader says it’s not as difficult as it seems, and doable in a free afternoon with not too much hands-on time, unless you’re shelling the pistachios yourself. Another says most of the time is waiting. A third calls it definitely a project.",
+          "tried": ["242.2", "262.6"],
+          "against": ["438.1"]
+        },
+        {
+          "says": "It looks ugly on its way into the oven, say two readers who trusted the author. One of them had made her chocolate babka many times, and knew it always turns out gorgeous. The other’s turned out beautiful.",
+          "tried": [["152.1", "152.2", "152.3"], "407.1"]
+        },
+        {
+          "says": "Asked how this dough differs from the one in her better chocolate babka, the author says that one is adapted from Ottolenghi, and this one is her own and a bit simpler to make. She’d use this for a peanut butter babka.",
+          "said": [["421.1", "421.2", "421.3", "421.4"]]
+        },
+        {
+          "says": "One reader uses this dough for kulich, the Russian Easter bread that is usually dry, and their 85-year-old grandmother approves.",
+          "tried": [["370.2", "370.3"]]
+        },
+        {
+          "says": "It reminds readers of other nut-filled breads: potica, Hungarian beigli and kindel.",
+          "said": ["194.3", "355.1", ["271.2", "271.3"]]
+        },
+        {
+          "says": "Look for rose water at a Middle Eastern grocery store, one reader says. Another found it at Sur La Table.",
+          "tried": ["208.1"],
+          "said": ["206.1"]
+        },
+        {
+          "says": "It’s perfect with a cup of coffee in the morning, one reader says.",
+          "tried": ["361.4"]
+        }
+      ]
+    }
+  ]
+}

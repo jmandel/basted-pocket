@@ -227,7 +227,7 @@ function check(overlay: Overlay, id: string): Result {
   }
   const amountsOf = (i: { qty?: string; also?: string | string[]; note?: string }, where: string, share?: RegExp) => {
     for (const a of [i.qty ?? [], i.also ?? []].flat()) if (!readAmount(a) && !share?.test(a)) errors.push(`${where}: "${a}" is not an amount the site can read`);
-    if (/\bor \d/.test(i.note ?? '')) errors.push(`${where}: "${i.note}" has another amount in a note; use "also" for the same food, "or" for a different one`);
+    if (/\bor \d+\b(?! percent|%)/.test(i.note ?? '')) errors.push(`${where}: "${i.note}" has another amount in a note; use "also" for the same food, "or" for a different one`);
     else if (/\d ?-?(?:teaspoons?|tablespoons?|cups?|ounces?|pounds?|g|kg|ml|liters?)\b(?! (?:per|for each|for every)\b)/.test(i.note ?? '')) errors.push(`${where}: "${i.note}" has an amount in a note; put it in "also"`);
   };
   /** Volumes and weights in a sentence are marked, so the site knows whether they scale. */
@@ -354,14 +354,14 @@ function check(overlay: Overlay, id: string): Result {
     : scraped.length < overlay.recipes.length && new Set(matched).size === scraped.length ? scraped.map((r, n) => ({ source: [r], written: [matched[n]!] }))
     : [{ source: scraped, written: overlay.recipes }];
   for (const { source, written } of pairs) {
-    const rows = written.flatMap(r => r.steps.flatMap(s => (s.ingredients ?? []).map(i => ({ i, part: s.part })))).flatMap(({ i, part }) => (isMade(i) ? [] : eachBought(i).map(b => ({ b, part, choice: isChoice(i) ? { also: i.also, note: i.note, optional: i.optional } : undefined }))));
+    const rows = written.flatMap(r => r.steps.flatMap(s => (s.ingredients ?? []).map(i => ({ i, part: s.part })))).flatMap(({ i, part }) => (isMade(i) ? [] : eachBought(i).map(b => ({ b, part, group: i, choice: isChoice(i) ? { also: i.also, note: i.note, optional: i.optional } : undefined }))));
     const totals = written.flatMap(shoppingList).flatMap(eachBought);
     const linesOf = new Map<string, string[]>();
     // Each source line has to turn up as its own food with its own amounts. A second amount in
     // brackets or after a slash may be left out, since it says the same thing again.
     // One line can name two foods, "3 eggs plus 2 egg yolks", and each is then a line of its own.
     const lines = source.flatMap(r => r.lines!).flatMap(({ item }) => {
-      const pieces = item.split(/,?\s+(?:plus|and|(?:then )?(?:stirred into|dissolved in|mixed with|beaten with|soaked in|whisked with|rehydrated in))\s+(?=[\d½¼¾⅓⅔⅛])/);
+      const pieces = item.split(/,?\s+(?:plus|and|(?:then )?(?:stirred into|dissolved in|mixed with|beaten with|soaked in|whisked with|rehydrated in|[a-z ]+ with))\s+(?=[\d½¼¾⅓⅔⅛])/);
       return pieces.length > 1 && pieces.every(p => foodsIn(p).length) ? pieces : [item];
     });
     const buys = written.flatMap(r => r.buy ?? []);
@@ -391,19 +391,26 @@ function check(overlay: Overlay, id: string): Result {
       const found = rows.map(r => ({ r, fit: fits(r.b) })).sort((a, b) => b.fit - a.fit || same(b.r.b) - same(a.r.b))[0];
       if (!found?.fit) { errors.push(`no step uses: "${item}"`); continue; }
       const food = findFood(found.r.b.item) ?? found.r.b.item;
+      if (/\bor\b/.test(line) && !/\b(?:such as|like|preferably|or (?:an)?other)\b/.test(line)) {
+        const listed = new Set(rows.flatMap(r => lineage(findFood(r.b.item) ?? '')));
+        const missing = foodsIn(item.replace(/\([^)]*\)/g, ' ')).filter(k => !listed.has(k) && !FOODS[k]!.choose?.some(c => listed.has(c)));
+        if (missing.length) look.push(`"${item}" also names ${missing.map(k => FOODS[k]!.name).join(' and ')}; is that an option no row offers?`);
+      }
       linesOf.set(food, [...(linesOf.get(food) ?? []), item]);
       // On several lines, only the total can be judged. Otherwise the line's own amounts have to be there, with their units.
       if (lines.filter(l => fits(found.r.b) && l !== item && names(found.r.b.item).slice(0, 1).some(n => l.toLowerCase().includes(n))).length) continue;
-      const mine = [rows.filter(r => fits(r.b)), totals.filter(fits)];
+      const mine = [rows.filter(r => fits(r.b) || r.group === found.r.group), totals.filter(fits)];
       const have = numbers(JSON.stringify(mine));
       const haveUnits = new Set(strings(mine).flatMap(measured).map(m => m.n));
-      const needed = line.replace(/\([^)]*\)/g, ' ').replace(/([a-z])\s*\/\s*\d[\d\s/.½¼¾⅓⅔]*[a-z]+/g, '$1 ');
+      // How long to soak something is said in a step's words.
+      const spokenOf = numbers(written.flatMap(r => r.steps).map(s => s.instruction).join(' '));
+      const needed = line.replace(/\d+(?: ?(?:to|or|-|–) ?\d+)? (?:minutes?|hours?|days?)\b/g, t => ([...numbers(t)].every(n => spokenOf.has(n)) ? ' ' : t)).replace(/\([^)]*\)/g, ' ').replace(/([a-z])\s*\/\s*\d[\d\s/.½¼¾⅓⅔]*[a-z]+/g, '$1 ');
       const lost = [...new Set([
         ...(needed.match(AMOUNT) ?? []).filter(n => !have.has(key(n)) && !corrected.has(key(n))),
         ...measured(needed).filter(m => !haveUnits.has(m.n) && !inCorrections.has(m.n)).map(m => m.text),
       ])];
       const split = rows.filter(r => findFood(r.b.item) === food).map(r => r.b);
-      if (lost.length && !(split.length > 1 && leadingAmount(item) && totalsAgree([item], split))) errors.push(`${lost.join(' and ')} is missing or changed: "${item}"`);
+      if (lost.length && !(split.length > 1 && leadingAmount(item) && (totalsAgree([item], split) || totalsAgree([item, ...[...item.matchAll(/\bplus (?=[\d½¼¾⅓⅔⅛])/gi)].map(m => item.slice(m.index! + m[0].length))], split)))) errors.push(`${lost.join(' and ')} is missing or changed: "${item}"`);
     }
     for (const [whole, from] of boughtFrom) if (totalsAgree(from, [whole]) === false) ((overlay.corrections ?? []).some(c => names(whole.item).some(n => c.toLowerCase().includes(n))) ? look : errors).push(`"buy" says ${whole.qty} ${whole.item}, but the source says ${from.map(l => `"${l}"`).join(' and ')}`);
     for (const [food, lines] of linesOf) {
@@ -423,7 +430,7 @@ function check(overlay: Overlay, id: string): Result {
       const gone = agree === undefined && lines.length > 1 ? lines.flatMap(l => measured(leadingAmount(l) ?? '')).filter(m => !here.has(m.n)) : [];
       if (gone.length) errors.push(`${gone.map(m => m.text).join(' and ')} of ${mine[0]!.item} is missing or changed`);
       if (!inChoice && agree === false) {
-        const explained = names(mine[0]!.item).some(n => (overlay.corrections ?? []).join(' ').toLowerCase().includes(n));
+        const explained = names(mine[0]!.item).some(n => [...(overlay.corrections ?? []), ...(overlay.misfits ?? []).map(m => m.source)].join(' ').toLowerCase().includes(n));
         (explained ? look : errors).push(`the amounts of ${mine[0]!.item} do not add up to: ${lines.map(l => `"${l}"`).join(', ')}${explained ? '; does the correction explain it?' : ''}`);
       }
       const optional = (i: Bought | { optional?: boolean }) => !!i.optional;

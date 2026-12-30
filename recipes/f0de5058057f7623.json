@@ -47,7 +47,7 @@
           "id": "make-chile-oil",
           "during": "boil-water",
           "title": "Make the chile-peanut oil",
-          "instruction": "While the water heats, put the oil, peanuts and orange rind in a large (12-inch) skillet over medium heat. Cook, shaking the pan occasionally, until the peanuts are golden and bubbling, 3 to 5 minutes. Immediately pour everything in the skillet over the red-pepper mixture, and set the bowl aside. As it sits, the flavors become more pronounced and fiery.",
+          "instruction": "While the water heats, put {1/2 cup} of the oil, the peanuts and orange rind in a large (12-inch) skillet over medium heat. Cook, shaking the pan occasionally, until the peanuts are golden and bubbling, 3 to 5 minutes. Immediately pour everything in the skillet over the red-pepper mixture, and set the bowl aside. As it sits, the flavors become more pronounced and fiery.",
           "minutes": {"active": 3},
           "ingredients": [
             {"qty": "1/2 cup", "item": "neutral oil", "note": "like grapeseed or vegetable; keep the rest for the chicken"},
@@ -151,7 +151,7 @@
           "tried": [12],
           "change": [
             {"step": "make-chile-oil", "add": {"item": "garlic", "note": "amount not given"}},
-            {"step": "make-chile-oil", "replace": ["put the oil, peanuts and orange rind in", "put the oil, peanuts, garlic and orange rind in"]},
+            {"step": "make-chile-oil", "replace": ["the peanuts and orange rind in", "the peanuts, garlic and orange rind in"]},
             {"step": "make-chile-oil", "replace": ["until the peanuts are golden and bubbling, 3 to 5 minutes. Immediately pour everything in the skillet over the red-pepper mixture, and set the bowl aside.", "until the peanuts are golden and bubbling, 3 to 5 minutes, and the garlic is crispy. Immediately strain the oil over the red-pepper mixture. Chop up the crispy garlic and peanuts, stir them into the bowl with the orange rind, and set the bowl aside."]}
           ]
         },
@@ -165,7 +165,7 @@
             {"step": "mix-seasonings", "add": {"item": "orange zest", "note": "grated, amount not given"}},
             {"step": "mix-seasonings", "replace": ["the red-pepper flakes, soy sauce and sesame oil.", "the red-pepper flakes, soy sauce, sesame oil and orange zest."]},
             {"step": "make-chile-oil", "item": "orange", "remove": true},
-            {"step": "make-chile-oil", "replace": ["put the oil, peanuts and orange rind in", "put the oil and peanuts in"]},
+            {"step": "make-chile-oil", "replace": ["of the oil, the peanuts and orange rind in", "of the oil and the peanuts in"]},
             {"step": "toss-noodles", "replace": ["Remove the orange rind from the chile-peanut oil and discard it. Take", "Take"]}
           ]
         },
@@ -180,7 +180,7 @@
             {"step": "make-chile-oil", "add": {"qty": "1 tablespoon", "item": "toasted sesame oil"}},
             {"step": "make-chile-oil", "add": {"qty": "1 1/2 tablespoons", "item": "red-pepper flakes"}},
             {"step": "make-chile-oil", "add": {"qty": "2", "item": "orange", "note": "peel only, grated"}},
-            {"step": "make-chile-oil", "replace": ["put the oil, peanuts and orange rind in a large (12-inch) skillet over medium heat.", "put the oil and peanuts in a small pan over medium heat."]},
+            {"step": "make-chile-oil", "replace": ["of the oil, the peanuts and orange rind in a large (12-inch) skillet over medium heat.", "of the oil and the peanuts in a small pan over medium heat."]},
             {"step": "make-chile-oil", "replace": ["Immediately pour everything in the skillet over the red-pepper mixture, and set the bowl aside.", "Add the soy sauce, sesame oil and red-pepper flakes. Let the mixture cool a bit, then stir in the grated orange peel and set it aside."]},
             {"step": "make-chile-oil", "replace": ["Be careful of splattering when you pour the sizzling hot oil into the bowl.", "Be careful of splattering when you add the soy sauce to the hot oil."]},
             {"step": "brown-chicken", "replace": ["In the same skillet, heat the oil", "In a large (12-inch) skillet, heat the oil"]},
@@ -229,7 +229,7 @@
             {"step": "mix-seasonings", "add": {"qty": "1 teaspoon", "item": "orange marmalade"}},
             {"step": "mix-seasonings", "replace": ["stir together the red-pepper flakes, soy sauce and sesame oil.", "whisk together the red-pepper flakes, soy sauce, sesame oil and marmalade to make a vinaigrette."]},
             {"step": "make-chile-oil", "item": "orange", "remove": true},
-            {"step": "make-chile-oil", "replace": ["put the oil, peanuts and orange rind in", "put the oil and peanuts in"]},
+            {"step": "make-chile-oil", "replace": ["of the oil, the peanuts and orange rind in", "of the oil and the peanuts in"]},
             {"step": "toss-noodles", "replace": ["Remove the orange rind from the chile-peanut oil and discard it. Take", "Take"]}
           ]
         },
@@ -238,6 +238,7 @@
           "tried": [29],
           "change": [
             {"step": "make-chile-oil", "item": "neutral oil", "set": {"qty": "2 tablespoons", "item": "grapeseed oil", "note": null}},
+            {"step": "make-chile-oil", "replace": ["{1/2 cup} of the oil", "all of the oil"]},
             {"step": "make-chile-oil", "replace": ["Immediately pour everything in the skillet over the red-pepper mixture, and set the bowl aside.", "Immediately move the peanuts and orange rind to the red-pepper mixture with a slotted spoon, leaving the oil in the skillet, and set the bowl aside."]},
             {"step": "make-chile-oil", "replace": ["Be careful of splattering when you pour the sizzling hot oil into the bowl.", ""]},
             {"step": "brown-chicken", "item": "neutral oil", "remove": true},

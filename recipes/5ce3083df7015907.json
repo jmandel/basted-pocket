@@ -1,0 +1,272 @@
+{
+  "id": "5ce3083df7015907",
+  "sourceHash": "9307a3b829af",
+  "recipes": [
+    {
+      "name": "Warm Fig and Chocolate Sponge Cake",
+      "yield": "Serves 4",
+      "totalMinutes": 60,
+      "equipment": [{"item": "small, oven-proof, high-sided sauté pan with a 6-inch (15 cm) base", "qty": "1", "grows": true, "note": "or similar"}],
+      "buy": [{"qty": "1", "item": "orange", "note": "zest finely grated, then juiced", "gives": ["orange juice", "orange zest"]}],
+      "before": [
+        {"title": "Ripe figs", "text": "Make sure you use really ripe figs that are in season, as they make all the difference here.", "source": ["intro.2"]}
+      ],
+      "steps": [
+        {
+          "id": "make-caramel",
+          "part": "Figs",
+          "title": "Make the caramel and add the figs",
+          "instruction": "Heat the oven to 375°F (190°C). Put {1/4 cup} of the sugar in a small, oven-proof, high-sided sauté pan with a 6-inch (15 cm) base, or similar. Cook over medium-high heat, swirling the pan a few times, until the sugar has melted and turned a dark caramel color, 5 to 8 minutes. Carefully add the rum, which will spit and seize up a little, and cook for another 30 seconds, stirring until it is combined and thick. Take the pan off the heat, stir in the orange juice and figs, and set it aside to cool.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "1/4 cup", "also": "50 g", "item": "superfine sugar"},
+            {"qty": "2 tablespoons", "item": "dark rum"},
+            {"qty": "1 tablespoon", "item": "orange juice"},
+            {"qty": "12", "also": ["about 14 ounces", "400 g"], "item": "black figs", "note": "ripe, tough stems removed, halved lengthwise"}
+          ],
+          "asides": [{"kind": "or", "text": "For a more concentrated flavor, roast the figs separately before adding them to the caramel. The page does not say how hot or how long."}],
+          "makes": "figs in caramel",
+          "source": ["1.1", "2.1", "2.2", "2.3", "2.4", "intro.4"]
+        },
+        {
+          "id": "make-yolk-batter",
+          "part": "Sponge",
+          "title": "Whisk the yolk batter",
+          "instruction": "Put the egg yolks in a medium bowl with {2 tablespoons} of the sugar. Whisk by hand until pale and thick, about 3 minutes. Add the cream, flour, cocoa powder, vanilla, salt and orange zest, then whisk until smooth and thick.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "2", "item": "egg yolks"},
+            {"qty": "2 tablespoons", "also": "25 g", "item": "superfine sugar"},
+            {"qty": "1/3 cup plus 2 tablespoons", "also": "100 ml", "item": "heavy cream"},
+            {"qty": "1/4 cup", "also": "35 g", "item": "all-purpose flour"},
+            {"qty": "2 tablespoons", "also": "15 g", "item": "cocoa powder"},
+            {"qty": "1 teaspoon", "item": "vanilla extract"},
+            {"qty": "1/4 teaspoon", "item": "flaky sea salt"},
+            {"qty": "2 teaspoons", "item": "orange zest", "note": "finely grated"}
+          ],
+          "makes": "yolk batter",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "whisk-whites",
+          "part": "Sponge",
+          "title": "Whisk the egg whites and cover the figs",
+          "instruction": "In another medium bowl, using a clean whisk, whisk the egg whites by hand with the remaining {2 tablespoons} of sugar until they form stiff peaks, 4 to 5 minutes. Fold them gently into the yolk batter, then pour the mixture over the figs in the pan. It should cover them completely.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "2", "item": "egg whites"},
+            {"qty": "2 tablespoons", "also": "25 g", "item": "superfine sugar"},
+            {"from": "yolk batter"},
+            {"from": "figs in caramel"}
+          ],
+          "makes": "unbaked cake",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "bake",
+          "part": "Sponge",
+          "title": "Bake the cake about 25 minutes",
+          "instruction": "Sprinkle the chocolate all over the top. Put the pan in the oven and bake until the batter rises and is cooked through, about 25 minutes.",
+          "minutes": {"wait": 25},
+          "ingredients": [
+            {"from": "unbaked cake"},
+            {"qty": "1 1/2 ounces", "also": "40 g", "item": "dark chocolate", "note": "70 percent, roughly chopped into scant 1/2-inch (1 cm) pieces"}
+          ],
+          "makes": "baked cake",
+          "source": ["5.1"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve hot with crème fraîche",
+          "instruction": "Take the cake out of the oven, divide it among {4} bowls and drizzle with any liquid left in the pan. Serve hot, with some crème fraîche alongside. A spoonful is all you need, but you could serve it with vanilla ice cream if you’re looking for a supertreat.",
+          "ingredients": [
+            {"from": "baked cake"},
+            {"or": [
+              {"item": "crème fraîche", "note": "for serving"},
+              {"item": "vanilla ice cream", "note": "for serving"}
+            ]}
+          ],
+          "source": ["5.2", "5.3", "intro.5"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "This is somewhere between a sponge cake and a clafoutis: light and airy, yet rich from the dark chocolate and rum. The figs release their juices into the caramel, rum and orange to make a sauce that is perfect to scoop over the cake when you serve it.", "source": ["intro.1", "intro.3"]}
+      ],
+      "readers": [
+        {
+          "says": "This is a go-to for one reader, who has made it with both fresh and dried figs and thinks dried ones give better flavor and texture. They are also easier to find all year, and cheaper. Soak them in water for 20 minutes or so and remove the stems.",
+          "tried": [2],
+          "change": [
+            {"step": "make-caramel", "item": "black figs", "set": {"item": "dried figs", "qty": null, "also": null, "note": "soaked in water for 20 minutes or so, stems removed; amount not given"}}
+          ]
+        },
+        {
+          "says": "Several readers would use fewer figs. One suggests maybe 6 to 8, and found the cake otherwise good, despite the fig protests from their family. One likes the chocolate, rum and orange but not the figs, and thinks way less of them, perhaps puréed or as preserves, would be better. One other reader found the figs amazing.",
+          "tried": [9, 12, 24],
+          "against": [13],
+          "change": [{"step": "make-caramel", "item": "black figs", "set": {"qty": "6 to 8", "also": null}}]
+        },
+        {
+          "says": "Two readers had the caramel seize. One finds it annoying to make, but says it works out if you keep stirring it over low heat. The other had also added the orange juice, and reheated it gently, stirring in a little more juice until the caramel melted into the sauce and was as thick as they wanted.",
+          "tried": [2, 6]
+        },
+        {
+          "says": "For the caramel, one reader says to make sure the sugar is hot enough and fully melted. They set the heat to actual medium-high, waited until the sugar was fully brown and bubbly, and used a small saucepan successfully.",
+          "tried": [11]
+        },
+        {
+          "says": "Don’t add the rum too quickly, warns one reader, who got a fire in the kitchen.",
+          "tried": [24],
+          "change": [{"step": "make-caramel", "replace": ["Carefully add the rum, which will spit and seize up a little, and cook for another 30 seconds,", "Carefully add the rum, not too quickly or it may catch fire. It will spit and seize up a little. Cook for another 30 seconds,"]}]
+        },
+        {
+          "says": "One reader burned the sugar in a cast-iron pan the first time. The second time they used dark brown sugar, mixed into the cooked rum, rather than making a caramel. They found the cake delicious and interesting, but say you have to put in the work.",
+          "tried": [3],
+          "change": [
+            {"step": "make-caramel", "item": "superfine sugar", "set": {"item": "dark brown sugar"}},
+            {"step": "make-caramel", "replace": ["Make the caramel and add the figs", "Mix the rum and brown sugar and add the figs"]},
+            {"step": "make-caramel", "replace": ["Put {1/4 cup} of the sugar in a small, oven-proof, high-sided sauté pan with a 6-inch (15 cm) base, or similar. Cook over medium-high heat, swirling the pan a few times, until the sugar has melted and turned a dark caramel color, 5 to 8 minutes. Carefully add the rum, which will spit and seize up a little, and cook for another 30 seconds, stirring until it is combined and thick.", "Cook the rum in a small, oven-proof, high-sided sauté pan with a 6-inch (15 cm) base, or similar, then mix in the brown sugar."]},
+            {"step": "make-caramel", "replace": ["to the caramel. The page", "to the pan. The page"]},
+            {"step": "make-caramel", "minutes": null}
+          ]
+        },
+        {
+          "says": "One reader, a seasoned baker, suggests skipping the caramel and just mixing the rum, orange juice and figs with 1/4 cup of dark brown sugar, because the caramel may get lost among the other flavors anyway. You save a little time and sanity, they say, and the flavor and texture will likely come pretty close. Another reader passes on the same advice.",
+          "said": [10, 23],
+          "change": [
+            {"step": "make-caramel", "item": "superfine sugar", "set": {"item": "dark brown sugar", "also": null}},
+            {"step": "make-caramel", "replace": ["Make the caramel and add the figs", "Mix the figs with brown sugar and rum"]},
+            {"step": "make-caramel", "replace": ["Put {1/4 cup} of the sugar in a small, oven-proof, high-sided sauté pan with a 6-inch (15 cm) base, or similar. Cook over medium-high heat, swirling the pan a few times, until the sugar has melted and turned a dark caramel color, 5 to 8 minutes. Carefully add the rum, which will spit and seize up a little, and cook for another 30 seconds, stirring until it is combined and thick. Take the pan off the heat, stir in the orange juice and figs, and set it aside to cool.", "In a small, oven-proof, high-sided sauté pan with a 6-inch (15 cm) base, or similar, mix together the rum, orange juice, figs and brown sugar."]},
+            {"step": "make-caramel", "replace": ["before adding them to the caramel. The page", "before adding them to the pan. The page"]},
+            {"step": "make-caramel", "minutes": null},
+            {"step": "make-caramel", "makes": "figs in rum and brown sugar"},
+            {"step": "whisk-whites", "item": "figs in caramel", "remove": true},
+            {"step": "whisk-whites", "add": {"from": "figs in rum and brown sugar"}}
+          ]
+        },
+        {
+          "says": "How do you roast the figs first? The reader who burned the sugar roasted some at 425°F for 15 minutes, until juicy.",
+          "tried": [3],
+          "change": [
+            {"step": "make-caramel", "item": "black figs", "remove": true},
+            {"step": "make-caramel", "add": {"from": "roasted figs"}},
+            {"step": "make-caramel", "replace": ["Heat the oven to 375°F (190°C).", "Lower the oven to 375°F (190°C)."]},
+            {"step": "make-caramel", "replace": ["For a more concentrated flavor, roast the figs separately before adding them to the caramel. The page does not say how hot or how long.", ""]},
+            {"step": "start", "addStep": {
+              "id": "roast-figs",
+              "part": "Figs",
+              "title": "Roast the figs 15 minutes",
+              "instruction": "Heat the oven to 425°F. Roast the figs until they are juicy, about 15 minutes.",
+              "minutes": {"wait": 15},
+              "ingredients": [{"qty": "12", "also": ["about 14 ounces", "400 g"], "item": "black figs", "note": "ripe, tough stems removed, halved lengthwise"}],
+              "makes": "roasted figs"
+            }}
+          ]
+        },
+        {
+          "says": "Two readers pass on another way to roast the figs, which one of them links to a recipe by David Lebovitz: sliced, in one layer, at 400°F, for 15 to 30 minutes depending on how ripe they are.",
+          "said": [10, 30],
+          "change": [
+            {"step": "make-caramel", "item": "black figs", "remove": true},
+            {"step": "make-caramel", "add": {"from": "roasted figs"}},
+            {"step": "make-caramel", "replace": ["Heat the oven to 375°F (190°C).", "Lower the oven to 375°F (190°C)."]},
+            {"step": "make-caramel", "replace": ["For a more concentrated flavor, roast the figs separately before adding them to the caramel. The page does not say how hot or how long.", ""]},
+            {"step": "start", "addStep": {
+              "id": "roast-figs",
+              "part": "Figs",
+              "title": "Roast the figs 15 to 30 minutes",
+              "instruction": "Heat the oven to 400°F. Roast the figs in one layer for 15 to 30 minutes, depending on how ripe they are.",
+              "minutes": {"wait": 15},
+              "ingredients": [{"qty": "12", "also": ["about 14 ounces", "400 g"], "item": "black figs", "note": "ripe, tough stems removed, sliced"}],
+              "makes": "roasted figs"
+            }}
+          ]
+        },
+        {
+          "says": "One reader doubled the cocoa powder by accident and added a little more cream so that the batter could still be stirred. When they made it again with the right amounts, they much preferred the first: soft and cloudlike, like a soufflé. They will do it on purpose from now on, and call the cake absolutely delicious in general.",
+          "tried": [4],
+          "change": [
+            {"step": "make-yolk-batter", "item": "cocoa powder", "set": {"qty": "4 tablespoons", "also": "30 g"}},
+            {"step": "make-yolk-batter", "item": "heavy cream", "set": {"note": "plus a little more, until the batter can be stirred"}}
+          ]
+        },
+        {
+          "says": "The reader who switched to brown sugar also used black cocoa powder, which made a beautifully rich chocolate cake with less sweetness.",
+          "tried": [3],
+          "change": [{"step": "make-yolk-batter", "item": "cocoa powder", "set": {"item": "black cocoa powder"}}]
+        },
+        {
+          "says": "Several readers say you don’t have to whisk by hand. One did the egg whites in a jiffy in a KitchenAid, another did not beat them by hand and it worked fine, and one plans to use a little mixer for them next time.",
+          "tried": [2, 12, 13, 14],
+          "said": [7],
+          "change": [
+            {"step": "whisk-whites", "replace": ["using a clean whisk, whisk the egg whites by hand with", "using an electric mixer, whisk the egg whites with"]},
+            {"step": "whisk-whites", "replace": ["stiff peaks, 4 to 5 minutes.", "stiff peaks."]},
+            {"step": "whisk-whites", "minutes": null}
+          ]
+        },
+        {
+          "says": "Another reader likes whisking by hand: no beaters to wash, a good arm workout, only a few egg whites, and the satisfaction of making magic happen in one little bowl.",
+          "said": [20]
+        },
+        {
+          "says": "Egg whites won’t get nice and fluffy if you beat them with the beaters you just used for the yolks, says one reader, who usually does the whites first. Their grandmother taught them to wash the beaters in hot water with a little vinegar first, because anything oily on them prevents the fluffiness.",
+          "said": [26]
+        },
+        {
+          "says": "The sugar goes in at three separate points. One reader, moving quickly, put in all 100 g at the start. The cake was still quite delicious, if a bit sweet.",
+          "tried": [14]
+        },
+        {
+          "says": "One reader followed the recipe exactly and worried about fitting all the figs into a tiny pan. They used their smallest, which was 8 inches rather than 6, and cooked the figs down in the caramel without roasting them first. It was delightful, and they wouldn’t change a thing.",
+          "tried": [27],
+          "change": [
+            {"recipe": {"equipment": [{"item": "small, oven-proof, high-sided sauté pan, 8 inches across", "qty": "1", "grows": true}]}},
+            {"step": "make-caramel", "replace": ["high-sided sauté pan with a 6-inch (15 cm) base, or similar", "high-sided sauté pan, 8 inches across"]}
+          ]
+        },
+        {
+          "says": "What else can you bake it in? One reader says to use an iron skillet, and another’s cast-iron pan was fine except for the burned sugar. The cast-iron bottom of a Dutch oven worked great, and an oven-proof clay pot worked fine.",
+          "tried": [3, 9, 13, 24]
+        },
+        {
+          "says": "One reader’s cake was soupy at the bottom, yet like a soufflé at the top. They found it lovely, but wondered whether it is supposed to be mostly dry all the way through. Another’s was light and spongy.",
+          "tried": [13, 15]
+        },
+        {
+          "says": "One reader thinks sour cream is better than ice cream on this.",
+          "tried": [3],
+          "change": [
+            {"step": "serve", "item": "crème fraîche", "remove": true},
+            {"step": "serve", "add": {"item": "sour cream", "note": "for serving"}},
+            {"step": "serve", "replace": ["Serve hot with crème fraîche", "Serve hot with sour cream"]},
+            {"step": "serve", "replace": ["with some crème fraîche alongside. A spoonful is all you need, but you could serve it with vanilla ice cream if you’re looking for a supertreat.", "with some sour cream alongside."]}
+          ]
+        },
+        {
+          "says": "The reader who followed the recipe exactly had no crème fraîche, and thought vanilla ice cream would overpower the delicate chocolate and fig flavors. They ate the cake warm, just as it was.",
+          "tried": [27],
+          "change": [
+            {"step": "serve", "item": "crème fraîche", "remove": true},
+            {"step": "serve", "replace": ["Serve hot with crème fraîche", "Serve warm"]},
+            {"step": "serve", "replace": ["Serve hot, with some crème fraîche alongside. A spoonful is all you need, but you could serve it with vanilla ice cream if you’re looking for a supertreat.", "Serve warm, just as it is."]}
+          ]
+        },
+        {
+          "says": "It’s delicious if you love orange and chocolate together, one reader says. The orange really came through, and they loved it.",
+          "tried": [12]
+        },
+        {
+          "says": "Is it worth the work? To one reader it was a lot of effort for something with the flavors and textures of a figgy brownie. Others call it a spectacular, impressive dessert, and decadent: not for every day, but perfect for a special treat. One made it for a friend’s birthday, and everyone loved it.",
+          "tried": [5, 7, 13, 14]
+        },
+        {
+          "says": "If you have a fig tree, one reader says to pick the figs first thing in the morning. They say that plants draw some of the sugar out of the fruit in the heat of the day, and let it back in overnight.",
+          "said": [19]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 8, 16, 17, 18, 21, 22, 25, 28, 29]
+}

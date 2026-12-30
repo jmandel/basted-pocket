@@ -13,7 +13,7 @@
       "before": [
         {
           "title": "Cooked twice, gently",
-          "text": "This is “two-passes” cooking, as the authors of the classic 1969 cookbook “Chinese Gastronomy” call it. The fish is cooked twice, first to velvet it, then to cover it with sauce. It’s important, the chef Jonathan Wu notes, not to think of it as stir-frying with high heat, but as gentle, careful cooking that does not break up the fish.",
+          "text": "This is “two-passes” cooking, as Tsuifeng Lin and Hsiang Ju Lin call it in their classic 1969 cookbook “Chinese Gastronomy”. The fish is cooked twice, first to velvet it, then to cover it with sauce. It’s important, the chef Jonathan Wu notes, not to think of it as stir-frying with high heat, but as gentle, careful cooking that does not break up the fish.",
           "source": ["intro.2", "intro.3", "intro.4"]
         }
       ],
@@ -34,6 +34,7 @@
               {"item": "firm tofu", "note": "amount not given; use it in place of the fish, or go half and half"}
             ]}
           ],
+          "asides": [{"kind": "know", "text": "The page says that firm tofu can replace all or half of the fish, but not how to cut it or whether to cook it any differently."}],
           "makes": "marinated fish",
           "source": ["1.1", "1.2", "1.3", "intro.6"]
         },
@@ -106,7 +107,7 @@
       "notes": [
         {
           "title": "Choosing the fish",
-          "text": "It’s great with flounder, but also with tilapia, halibut or whatever firm-fleshed white fish you can find at the market.",
+          "text": "It’s great with flounder, as at the restaurant China Xiang, but also with tilapia, halibut or whatever firm-fleshed white fish you can find at the market.",
           "source": ["intro.5"]
         },
         {
@@ -125,9 +126,9 @@
           "tried": [4, 12, 14, 16]
         },
         {
-          "says": "Two readers doubled the sauce, and loved the dish. One had 12 ounces of fish for two people. Another reader found the sauce skimpy and will double it next time, and one more says to definitely double it.",
-          "tried": [13, 21],
-          "said": [6, 16],
+          "says": "Two readers doubled the sauce, and loved the dish. One had 12 ounces of fish for two people. Another reader, who found the sauce skimpy, will double it next time and use less cornstarch, and one more says to definitely double it.",
+          "tried": [13, 21, 16],
+          "said": [6],
           "change": [
             {"step": "make-sauce", "item": "oyster sauce", "set": {"qty": "2 teaspoons"}},
             {"step": "make-sauce", "item": "Chinese rice wine", "remove": true},
@@ -146,7 +147,10 @@
           "tried": [29],
           "change": [
             {"step": "marinate-fish", "item": "white fish fillets", "remove": true},
-            {"step": "marinate-fish", "add": {"qty": "1/2 pound", "item": "white fish fillets", "note": "firm-fleshed and thick, such as flounder, cod or halibut"}},
+            {"step": "marinate-fish", "add": {"or": [
+              {"qty": "1/2 pound", "item": "white fish fillets", "note": "firm-fleshed and thick, such as flounder, cod or halibut"},
+              {"item": "firm tofu", "note": "amount not given; use it in place of the fish, or go half and half"}
+            ]}},
             {"recipe": {"yield": "Serves 2"}}
           ]
         },
@@ -160,15 +164,15 @@
           "tried": [4, 9, 10]
         },
         {
-          "says": "Other readers liked what the velveting did. One found the texture of the fish particularly nice, one called the method perfect, and one says it makes the fish firm and slightly chewy. Another found the process oddly very relaxing.",
-          "tried": [3, 13, 11, 8]
+          "says": "The velveting method was perfect, says one reader, and another found the process oddly very relaxing. A third says that it gives the fish a firm and slightly chewy texture. One who does not mention velveting found the texture of the fish particularly nice.",
+          "tried": [13, 8, 11, 3]
         },
         {
           "says": "One reader’s fish broke up with the gentlest of handling, and they think 1/2-inch slices are too thin. For them it was a terrible way to use an expensive fish.",
           "tried": [14]
         },
         {
-          "says": "One reader’s Florida snapper held up beautifully. Two others used tilapia, one of them frozen, and one used halibut together with tofu. All of them liked the dish.",
+          "says": "One reader’s Florida snapper held up beautifully. Two others used tilapia, one of them frozen, and one used halibut together with tofu, which was a big hit with everyone.",
           "tried": [13, 11, 21, 16]
         },
         {
@@ -192,7 +196,8 @@
             {"step": "finish-dish", "replace": ["and stir-fry until fragrant, or for 30 seconds.", "and stir-fry until the garlic and ginger are almost crispy."]},
             {"step": "finish-dish", "replace": ["and cook until it has thickened slightly, 2 to 3 minutes. If it is too thick, thin it out with some of the mushroom-soaking liquid. Add the fish and carefully toss until the flesh is coated. Transfer everything to a warm platter and serve immediately.", "and cook until it is searing hot. Pour the sauce over the fish and tofu, and serve immediately."]},
             {"step": "finish-dish", "item": "mushroom-soaking liquid", "remove": true},
-            {"step": "finish-dish", "replace": ["Cook the sauce and coat the fish", "Cook the sauce and pour it over the fish"]}
+            {"step": "finish-dish", "replace": ["Cook the sauce and coat the fish", "Cook the sauce and pour it over the fish"]},
+            {"recipe": {"equipment": [{"item": "deep dish", "qty": "1", "note": "for steaming the fish and tofu"}, {"item": "wok or large skillet", "qty": "1"}]}}
           ]
         },
         {

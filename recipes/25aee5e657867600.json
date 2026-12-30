@@ -1,0 +1,348 @@
+{
+  "id": "25aee5e657867600",
+  "sourceHash": "5fcde53ff64f",
+  "recipes": [
+    {
+      "name": "Miso-Maple Loaf Cake",
+      "yield": "One 8 1/2-inch loaf",
+      "totalMinutes": 70,
+      "equipment": [
+        {"item": "8 1/2-inch loaf pan", "qty": "1", "grows": true},
+        {"item": "stand mixer with a paddle attachment, or a hand mixer"},
+        {"item": "cooling rack"},
+        {"item": "foil or parchment paper", "note": "in case the top browns too fast"}
+      ],
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "title": "Heat the oven and prepare the pan",
+          "instruction": "Center a rack in the oven and heat the oven to 350°F. Butter an 8 1/2-inch loaf pan and dust it with flour, or use baker’s spray.",
+          "ingredients": [
+            {"or": [
+              [{"item": "unsalted butter", "note": "more, for the pan"}, {"item": "all-purpose flour", "note": "more, for the pan"}],
+              {"item": "baking spray with flour", "note": "baker’s spray, for the pan"}
+            ]}
+          ],
+          "makes": "prepared pan",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "mix-dry",
+          "title": "Mix the dry ingredients",
+          "instruction": "Whisk together the flour, baking powder and baking soda in a medium bowl.",
+          "ingredients": [
+            {"qty": "1 3/4 cups", "also": "238 g", "item": "all-purpose flour"},
+            {"qty": "1 3/4 teaspoons", "item": "baking powder"},
+            {"qty": "1/4 teaspoon", "item": "baking soda"}
+          ],
+          "makes": "dry ingredients",
+          "source": ["2.1"]
+        },
+        {
+          "id": "rub-sugar",
+          "title": "Rub the zest into the sugar",
+          "instruction": "Put the sugar, salt and zest in the bowl of a stand mixer, or in a large bowl that you can use with a hand mixer. Reach in and rub everything together until the sugar is moist and fragrant. It may even turn orange.",
+          "ingredients": [
+            {"qty": "3/4 cup", "also": "150 g", "item": "granulated sugar"},
+            {"qty": "1/4 teaspoon", "item": "fine sea salt"},
+            {"or": [
+              {"qty": "1", "item": "orange", "note": "zest only, finely grated"},
+              {"qty": "1", "item": "tangerine", "note": "zest only, finely grated"}
+            ]}
+          ],
+          "makes": "citrus sugar",
+          "source": ["2.2", "2.3"]
+        },
+        {
+          "id": "beat-batter",
+          "title": "Beat in the butter, miso, maple syrup and eggs",
+          "instruction": "Add the butter, miso and maple syrup to the citrus sugar. If you are using a stand mixer, attach the bowl and fit it with the paddle attachment. Beat on medium speed for about 3 minutes, scraping down the bowl and beaters as needed, until the mixture is smooth and creamy. Add the eggs one by one, beating for 1 minute after each goes in. Beat in the vanilla. The mixture might curdle, but this is only temporary.",
+          "ingredients": [
+            {"from": "citrus sugar"},
+            {"qty": "4 ounces", "also": "113 g", "item": "unsalted butter", "note": "at room temperature"},
+            {"or": [
+              {"qty": "1/4 cup", "also": "70 g", "item": "white miso"},
+              {"qty": "1/4 cup", "also": "70 g", "item": "yellow miso"}
+            ]},
+            {"qty": "1/4 cup", "also": "60 ml", "item": "maple syrup", "note": "pure"},
+            {"qty": "2 large", "item": "eggs", "note": "at room temperature"},
+            {"qty": "1 1/2 teaspoons", "item": "vanilla extract", "note": "pure"}
+          ],
+          "makes": "butter and egg mixture",
+          "source": ["2.4", "2.5", "3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "finish-batter",
+          "title": "Finish the batter and fill the pan",
+          "instruction": "Turn off the mixer and add the dry ingredients all at once. Pulse to begin the blending, turning the mixer on and off in very short spurts on the lowest speed. Then beat on low speed until the dry ingredients are almost incorporated. With the mixer still on low, pour in the buttermilk and blend well. Scrape the batter into the prepared pan, working it into the corners and smoothing the top.",
+          "ingredients": [
+            {"from": "butter and egg mixture"},
+            {"from": "dry ingredients"},
+            {"qty": "1/3 cup", "also": "80 ml", "item": "buttermilk", "note": "well shaken before measuring"},
+            {"from": "prepared pan"}
+          ],
+          "makes": "unbaked loaf",
+          "source": ["3.5", "3.6", "3.7", "3.8"]
+        },
+        {
+          "id": "bake-loaf",
+          "title": "Bake the loaf",
+          "instruction": "Put the pan in the oven and bake until the loaf pulls away from the sides of the pan and a tester inserted into the center comes out clean, 50 to 55 minutes. Check the loaf after 40 minutes, and if the top is browning too fast, cover it loosely with foil or tented parchment.",
+          "minutes": {"wait": 50},
+          "ingredients": [{"from": "unbaked loaf"}],
+          "makes": "baked loaf",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "unmold-loaf",
+          "title": "Rest and unmold the loaf",
+          "instruction": "Transfer the pan to a rack and let the loaf rest for 5 minutes. Run a table knife around the edges, unmold the loaf onto the rack, and turn it right side up.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"from": "baked loaf"}],
+          "makes": "unmolded loaf",
+          "source": ["4.3"]
+        },
+        {
+          "id": "glaze-loaf",
+          "optional": true,
+          "title": "Glaze the loaf, if you’d like",
+          "instruction": "Stir the marmalade or jam with the water. Heat the mixture in the microwave or over low heat until it comes just to a boil. Cover the top of the loaf with the glaze, using a pastry brush or a spoon.",
+          "ingredients": [
+            {"or": [
+              {"qty": "1/4 cup", "also": "80 g", "item": "orange marmalade"},
+              {"qty": "1/4 cup", "also": "80 g", "item": "apricot jam"}
+            ], "optional": true},
+            {"qty": "1 tablespoon", "item": "water", "optional": true}
+          ],
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "cool-loaf",
+          "title": "Cool before slicing",
+          "instruction": "Let the loaf cool to room temperature before slicing it.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "unmolded loaf"}],
+          "source": ["5.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This cake, adapted from “Baking With Dorie” (Mariner Books, 2021), is comforting and surprising. Miso and maple syrup are strong characters, but good team players. Baked, their flavors turn warm, satisfying and mellow, somewhere between sweet and savory, and you may not recognize them at first. The cake is coarse-crumbed, admirably so, and sturdy, so it is easy to slice.",
+          "source": ["intro.1", "intro.2", "intro.3", "intro.4", "intro.5"]
+        },
+        {
+          "title": "Serving",
+          "text": "The cake is easy to serve at breakfast, and easy to pick up and nibble in the afternoon. It is as good with butter and jam as it is with a little cheese. If it goes stale, and maybe even if it doesn’t, toast it lightly before serving.",
+          "source": ["intro.5", "intro.6", "5.5"]
+        },
+        {
+          "title": "Storing",
+          "text": "Wrapped well, the cake keeps for about 4 days at room temperature. If you haven’t glazed it, you can wrap it airtight and freeze it for up to 2 months. Defrost it, still wrapped, at room temperature.",
+          "source": ["5.4", "intro.7", "5.6"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "In place of the jam glaze, several readers made one from miso and maple syrup. One calls it a must and the best part of the cake, and another says it is like a sweet and salty caramel glaze. One whisked 2 tablespoons of maple syrup and 1 tablespoon of miso over heat until bubbling and melted, and brushed it on once the cake had cooled. Another simmered a large spoonful of miso in maple syrup for a bit. One who had not made the cake also suggests it.",
+          "tried": [1, 7, 30],
+          "said": [24],
+          "change": [
+            {"step": "glaze-loaf", "removeStep": true},
+            {
+              "step": "cool-loaf",
+              "addStep": {
+                "id": "miso-maple-glaze",
+                "optional": true,
+                "title": "Glaze the loaf with miso and maple syrup",
+                "instruction": "Whisk the maple syrup and miso together over heat until bubbling and melted. Brush the glaze over the cooled cake.",
+                "ingredients": [
+                  {"qty": "2 tablespoons", "item": "maple syrup", "optional": true},
+                  {"or": [{"qty": "1 tablespoon", "item": "white miso"}, {"qty": "1 tablespoon", "item": "yellow miso"}], "optional": true}
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "says": "One reader glazed the cake with a mix of miso, powdered sugar and maple syrup, and thinks a miso-maple glaze is key, because the flavors in the cake are pretty subtle. They also felt it needs some texture, and might top it next time with walnuts or pecans candied in maple syrup.",
+          "tried": [15]
+        },
+        {"says": "One reader glazed the cake with maple syrup and powdered sugar, and found it really delightful, with a hint of extra sweetness from the glaze.", "tried": [8]},
+        {"says": "Two readers used the apricot glaze. One brushed on melted apricot jam, and the other thinks this glaze should be required.", "tried": [14, 26]},
+        {"says": "One reader made the cake without a glaze, and loved the balance of sweet and savory.", "tried": [12]},
+        {
+          "says": "Several readers found the maple too faint, and some the miso too. One of them found neither flavor strong at all. The tangerine zest came through most, though they had used a small one. They wondered about adding more syrup, but feared it would be too sweet, or that cutting the sugar to make up for it would spoil the texture.",
+          "tried": [15, 18, 23, 26]
+        },
+        {
+          "says": "One reader finds the miso a little too strong for the more delicate maple, and uses 1 tablespoon less of it.",
+          "tried": [2],
+          "change": [
+            {"step": "beat-batter", "item": "white miso", "remove": true},
+            {"step": "beat-batter", "add": {"or": [{"qty": "3 tablespoons", "item": "white miso"}, {"qty": "3 tablespoons", "item": "yellow miso"}]}}
+          ]
+        },
+        {"says": "One reader, who enjoyed the steps with their five-year-old, ended up with a cake that was a little too savory, and found the balance of sweet and salty hard to get. The final texture was great.", "tried": [5]},
+        {
+          "says": "One reader used maple extract instead of vanilla to be sure of the maple flavor, and it worked.",
+          "tried": [22],
+          "change": [
+            {"step": "beat-batter", "item": "vanilla extract", "set": {"item": "maple extract"}},
+            {"step": "beat-batter", "replace": ["Beat in the vanilla.", "Beat in the maple extract."]}
+          ]
+        },
+        {
+          "says": "If they make it again, one reader will use a teaspoon of maple extract to boost the maple flavor.",
+          "said": [18],
+          "change": [
+            {"step": "beat-batter", "add": {"qty": "1 teaspoon", "item": "maple extract"}},
+            {"step": "beat-batter", "replace": ["Beat in the vanilla.", "Beat in the vanilla and maple extract."]}
+          ]
+        },
+        {
+          "says": "One reader bought a bottle of Grade B after reading the comments, and its flavor came through proudly in the cake. Two others say that darker syrup has a stronger flavor than the light, delicate grades.",
+          "tried": [6],
+          "said": [25, 27]
+        },
+        {
+          "says": "One reader used more miso and more maple syrup in the cake, and less white sugar. They call it a good base recipe, and the cake came out more savory than sweet.",
+          "tried": [8]
+        },
+        {"says": "One reader wonders about swapping some of the granulated sugar for maple sugar.", "said": [20]},
+        {
+          "says": "The darker the miso, the saltier and more intense it is, one reader explains: red is intensely salty, white is sweeter and milder, and yellow is in between. As others found the miso and maple too faint, they would choose yellow.",
+          "said": [17],
+          "change": [
+            {"step": "beat-batter", "item": "white miso", "remove": true},
+            {"step": "beat-batter", "add": {"qty": "1/4 cup", "also": "70 g", "item": "yellow miso"}}
+          ]
+        },
+        {
+          "says": "One reader used red miso, and it added a lovely umami.",
+          "tried": [10],
+          "change": [
+            {"step": "beat-batter", "item": "white miso", "remove": true},
+            {"step": "beat-batter", "add": {"qty": "1/4 cup", "also": "70 g", "item": "red miso"}}
+          ]
+        },
+        {
+          "says": "To play up the savory side, one reader replaced a third of the butter with bacon fat. It added a dreamy, smoky saltiness without competing with the miso and maple.",
+          "tried": [10],
+          "change": [
+            {"step": "beat-batter", "item": "unsalted butter", "set": {"qty": "2 2/3 ounces", "also": null}},
+            {"step": "beat-batter", "add": {"qty": "1 1/3 ounces", "item": "bacon fat"}},
+            {"step": "beat-batter", "replace": ["Add the butter, miso", "Add the butter, bacon fat, miso"]}
+          ]
+        },
+        {
+          "says": "The butter is 4 ounces, a whole stick. One reader misread it as 4 tablespoons, and warns others not to make the same mistake.",
+          "tried": [28]
+        },
+        {
+          "says": "One reader added a heaping teaspoon of grated fresh ginger, and thought it was very nice.",
+          "tried": [4],
+          "change": [
+            {"step": "beat-batter", "add": {"qty": "1 heaping teaspoon", "item": "fresh ginger", "note": "grated"}},
+            {"step": "beat-batter", "replace": ["Beat in the vanilla.", "Beat in the vanilla and ginger."]}
+          ]
+        },
+        {
+          "says": "One reader stirred powdered buttermilk into the dry ingredients, in the amount that suits, and used 1/3 cup of juice from the zested orange in place of the liquid. The orange flavor was more prominent, and went perfectly with the maple and miso.",
+          "tried": [13],
+          "change": [
+            {"step": "mix-dry", "add": {"item": "powdered buttermilk", "note": "the appropriate amount"}},
+            {"step": "mix-dry", "replace": ["Whisk together the flour, baking powder and baking soda", "Whisk together the flour, powdered buttermilk, baking powder and baking soda"]},
+            {"step": "finish-batter", "item": "buttermilk", "set": {"item": "orange juice", "also": null, "note": "from the zested orange"}},
+            {"step": "finish-batter", "replace": ["pour in the buttermilk", "pour in the orange juice"]}
+          ]
+        },
+        {
+          "says": "For any dessert that needs a lot of zest, one reader takes it off with a peeler, which leaves virtually no pith, and chops it finely in a food processor along with the sugar. They find it gives more flavor for less work.",
+          "said": [16],
+          "change": [
+            {"step": "rub-sugar", "item": "orange", "remove": true},
+            {"step": "rub-sugar", "add": {"or": [{"qty": "1", "item": "orange", "note": "zest only, taken off with a peeler"}, {"qty": "1", "item": "tangerine", "note": "zest only, taken off with a peeler"}]}},
+            {
+              "step": "rub-sugar",
+              "replace": [
+                "Put the sugar, salt and zest in the bowl",
+                "Chop the zest finely in a food processor along with the sugar. Put the sugar mixture and salt in the bowl"
+              ]
+            },
+            {"recipe": {"equipment": [
+              {"item": "8 1/2-inch loaf pan", "qty": "1", "grows": true},
+              {"item": "stand mixer with a paddle attachment, or a hand mixer"},
+              {"item": "food processor"},
+              {"item": "cooling rack"},
+              {"item": "foil or parchment paper", "note": "in case the top browns too fast"}
+            ]}}
+          ]
+        },
+        {
+          "says": "One reader used 1/4 cup of yogurt in place of the buttermilk, and the cake turned out well.",
+          "tried": [23],
+          "change": [
+            {"step": "finish-batter", "item": "buttermilk", "set": {"item": "yogurt", "qty": "1/4 cup", "also": null, "note": null}},
+            {"step": "finish-batter", "replace": ["pour in the buttermilk", "add the yogurt"]}
+          ]
+        },
+        {
+          "says": "In place of the buttermilk, one reader used Greek yogurt thinned with milk, with a little baking soda.",
+          "tried": [30],
+          "change": [
+            {"step": "finish-batter", "item": "buttermilk", "set": {"item": "Greek yogurt", "note": "thinned with milk, with a little baking soda stirred in, to replace buttermilk"}},
+            {"step": "finish-batter", "replace": ["pour in the buttermilk", "pour in the thinned yogurt"]}
+          ]
+        },
+        {
+          "says": "One reader made the cake vegan, and found it delicious, both sweet and savory, with a large but tender crumb. They used one flax egg for the two eggs, vegan butter, and almond milk soured with a dash of vinegar for 5 minutes in place of the buttermilk. They also used white whole wheat flour, yellow miso and 5 tablespoons of maple syrup.",
+          "tried": [19],
+          "change": [
+            {"step": "prepare-pan", "item": "unsalted butter", "remove": true},
+            {"step": "prepare-pan", "add": {"or": [[{"item": "vegan butter", "note": "more, for the pan"}, {"item": "white whole wheat flour", "note": "more, for the pan"}], {"item": "baking spray with flour", "note": "baker’s spray, for the pan"}]}},
+            {"step": "mix-dry", "item": "all-purpose flour", "set": {"item": "white whole wheat flour", "also": null}},
+            {"step": "beat-batter", "item": "unsalted butter", "set": {"item": "vegan butter"}},
+            {"step": "beat-batter", "item": "white miso", "remove": true},
+            {"step": "beat-batter", "add": {"qty": "1/4 cup", "also": "70 g", "item": "yellow miso"}},
+            {"step": "beat-batter", "item": "maple syrup", "set": {"qty": "5 tablespoons", "also": null}},
+            {"step": "beat-batter", "item": "eggs", "set": {"item": "flax egg", "qty": "1", "note": null}},
+            {"step": "beat-batter", "replace": ["miso, maple syrup and eggs", "miso, maple syrup and flax egg"]},
+            {"step": "beat-batter", "replace": ["Add the eggs one by one, beating for 1 minute after each goes in.", "Add the flax egg and beat for 1 minute."]},
+            {"step": "finish-batter", "item": "buttermilk", "set": {"item": "almond milk", "note": "mixed with a dash of vinegar and left to sit for 5 minutes"}},
+            {"step": "finish-batter", "replace": ["pour in the buttermilk", "pour in the soured almond milk"]}
+          ]
+        },
+        {
+          "says": "One reader changed a lot, and it came out perfectly and not too sweet. They used 1/4 cup of sugar, almond extract instead of vanilla, 1 cup of whole wheat flour with 3/4 cup of superfine almond flour, and 6 tablespoons of olive oil instead of the butter. They mixed the dry and wet ingredients separately by hand, added the dry to the wet and the oil last, and lined the pan with parchment paper.",
+          "tried": [11]
+        },
+        {
+          "says": "One reader used King Arthur’s gluten-free 1-to-1 flour. The cake took the full baking time in their oven. Another names King Arthur’s Measure for Measure flour.",
+          "tried": [7],
+          "said": [29],
+          "change": [
+            {"step": "mix-dry", "item": "all-purpose flour", "set": {"item": "gluten-free flour blend", "also": null, "note": "a 1-to-1 kind"}}
+          ]
+        },
+        {
+          "says": "The cake was done early for two readers. One loaf was ready at 40 minutes, and the other at 45, even though that reader’s oven runs cool. Another baked theirs for 50 minutes.",
+          "tried": [1, 3, 26],
+          "change": [
+            {"step": "bake-loaf", "replace": ["50 to 55 minutes. Check the loaf after 40 minutes, and if", "40 to 55 minutes. Check the loaf after 40 minutes. If"]},
+            {"step": "bake-loaf", "minutes": {"wait": 40}}
+          ]
+        },
+        {"says": "One reader baked the cake in a 9-by-13-inch pan, because they had no loaf pan, and enjoyed it a lot.", "tried": [15]},
+        {"says": "One reader baked it in three smaller loaf pans, and it turned out well.", "tried": [23]},
+        {"says": "This is a love-it-or-hate-it cake, says one reader who loves it. Their household split down the middle.", "tried": [30]},
+        {"says": "One reader says it has a rich, nutty flavor that even their picky children love.", "tried": [9]},
+        {
+          "says": "One reader would eat it with coffee, a glass of wine, salty butter, Greek yogurt, or Brie and prosciutto. Another finds it perfect with coffee or tea.",
+          "tried": [10, 26]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [21]
+}

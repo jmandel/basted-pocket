@@ -248,7 +248,7 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
       if (step.title) step.title = swap(step.title);
       // Replacing all of an aside with nothing takes it away.
       step.asides &&= step.asides.map(x => ({ ...x, text: swap(x.text) })).filter(x => x.text.trim());
-      const key = `${c.step} ${from}`;
+      const key = `${c.step} ${from} -> ${to}`; // A finding may name the title and the instruction separately.
       if (!found && !swapped.has(key)) failed.push(c);
       swapped.add(key);
     } else if (c.add) (step.ingredients ??= []).push(c.add);

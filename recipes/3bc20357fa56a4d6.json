@@ -16,7 +16,7 @@
           "id": "marinate-chicken",
           "part": "Chicken and vegetables",
           "title": "Marinate the chicken and potatoes for 30 minutes",
-          "instruction": "Combine the chicken and potatoes in a large bowl and season with the salt and pepper. In a small bowl, whisk together the harissa or hot sauce, the cumin and the oil. Pour it over the chicken and potatoes and toss to combine. Let stand at room temperature for 30 minutes, or in the refrigerator for up to 8 hours.",
+          "instruction": "Combine the chicken and potatoes in a large bowl and season with the salt and pepper. In a small bowl, whisk together the harissa or hot sauce, the cumin and {3 tablespoons} of the oil. Pour it over the chicken and potatoes and toss to combine. Let stand at room temperature for 30 minutes, or in the refrigerator for up to 8 hours.",
           "minutes": {"wait": 30},
           "ingredients": [
             {"or": [
@@ -324,6 +324,7 @@
           "tried": [9],
           "change": [
             {"step": "marinate-chicken", "item": "extra-virgin olive oil", "set": {"qty": "1 1/2 tablespoons"}},
+            {"step": "marinate-chicken", "replace": ["{3 tablespoons} of the oil", "{1 1/2 tablespoons} of the oil"]},
             {"step": "dress-leeks", "item": "extra-virgin olive oil", "set": {"qty": "3/4 tablespoon"}}
           ]
         },
@@ -356,7 +357,7 @@
           "tried": [1],
           "change": [
             {"step": "marinate-chicken", "item": "harissa", "remove": true},
-            {"step": "marinate-chicken", "replace": ["whisk together the harissa or hot sauce, the cumin and the oil.", "whisk together the cumin and the oil."]},
+            {"step": "marinate-chicken", "replace": ["whisk together the harissa or hot sauce, the cumin", "whisk together the cumin"]},
             {"step": "dress-leeks", "removeStep": true},
             {"step": "add-leeks", "item": "dressed leeks", "remove": true},
             {"step": "add-leeks", "replace": ["Add the leeks and roast until golden", "Roast until golden"]},
@@ -394,7 +395,7 @@
           "tried": [6],
           "change": [
             {"step": "marinate-chicken", "add": {"qty": "1/4 cup", "item": "Greek yogurt"}},
-            {"step": "marinate-chicken", "replace": ["the harissa or hot sauce, the cumin and the oil.", "the harissa or hot sauce, the cumin, the oil and the yogurt."]}
+            {"step": "marinate-chicken", "replace": ["the cumin and {3 tablespoons} of the oil.", "the cumin, {3 tablespoons} of the oil and the yogurt."]}
           ]
         },
         {

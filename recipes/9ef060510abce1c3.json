@@ -107,15 +107,16 @@
       ],
       "readers": [
         {
-          "says": "Several readers wanted less oil. Two say that about 2/3 of the amount would have been ideal, or would have kept them happy. One used about 1/2 cup for 3 cans of chickpeas, and found it enough. Another just eyeballs it, in a cast-iron skillet, and one simply says to use less.",
-          "tried": [1, 9, 13, 19, 21],
+          "says": "Two readers wanted less oil. About 2/3 of the amount would have been ideal, says one, and the other would have been happy with it, though they are very fond of olive oil.",
+          "tried": [19, 21],
           "change": [
             {"step": "bake-chickpeas", "item": "extra-virgin olive oil", "set": {"qty": "1/2 to 2/3 cup", "note": null}},
             {"step": "bake-chickpeas", "replace": ["Pour in olive oil just until the chickpeas are covered. This will look like a lot, but don’t worry: it forms part of the dressing.", "Pour in the olive oil. It forms part of the dressing."]}
           ]
         },
+        {"says": "One reader used about 1/2 cup of oil for 3 cans of chickpeas, and found it enough. Another simply says to use less oil.", "tried": [1, 9]},
         {
-          "says": "One reader says not to cover the chickpeas with oil. Leave the top layer out of it, and those on the top get crispy.",
+          "says": "One reader says not to cover the chickpeas with oil, because that’s too much. Leave the top layer out of it, and those on the top get crispy.",
           "said": [23],
           "change": [
             {"step": "bake-chickpeas", "item": "extra-virgin olive oil", "set": {"qty": null, "note": "not enough to cover the top layer of chickpeas"}},
@@ -132,9 +133,8 @@
             {"step": "bake-chickpeas", "item": "ground cumin", "remove": true},
             {"step": "bake-chickpeas", "add": {"qty": "1 teaspoon", "item": "ground cumin"}},
             {"step": "bake-chickpeas", "add": {"qty": "1 teaspoon", "item": "ground coriander"}},
-            {"step": "bake-chickpeas", "item": "garlic", "remove": true},
             {"step": "bake-chickpeas", "replace": ["Bake the chickpeas for 35 to 40 minutes", "Sauté the chickpeas"]},
-            {"step": "bake-chickpeas", "replace": ["Heat the oven to 425°F. Pour the chickpeas into a small baking dish, about 6 by 8 inches. They should be crowded together in a thick layer, not spread out. Pour in olive oil just until the chickpeas are covered. This will look like a lot, but don’t worry: it forms part of the dressing. Add the garlic, spices, salt and pepper, and stir gently to combine. Bake until the oil is bubbling around the chickpeas and they are turning reddish-brown, 35 to 40 minutes. Set aside to cool.", "Sauté the chickpeas in the olive oil with the spices, salt and pepper until warm and fragrant."]},
+            {"step": "bake-chickpeas", "replace": ["Heat the oven to 425°F. Pour the chickpeas into a small baking dish, about 6 by 8 inches. They should be crowded together in a thick layer, not spread out. Pour in olive oil just until the chickpeas are covered. This will look like a lot, but don’t worry: it forms part of the dressing. Add the garlic, spices, salt and pepper, and stir gently to combine. Bake until the oil is bubbling around the chickpeas and they are turning reddish-brown, 35 to 40 minutes. Set aside to cool.", "In a frying pan, sauté the chickpeas in the olive oil with the garlic, spices, salt and pepper until warm and fragrant."]},
             {"step": "bake-chickpeas", "minutes": null},
             {"step": "cook-greens", "removeStep": true},
             {"step": "assemble", "item": "cooked greens", "remove": true},
@@ -146,10 +146,10 @@
           ]
         },
         {
-          "says": "Two other readers cooked the chickpeas in a frying pan with less oil. One used a lot less, to avoid heating an entire oven, and also added harissa and more garlic. Theirs tasted pretty good. The other found the chickpeas too mushy, since they are already cooked and then cooked again, and did not like the texture of the greens and chickpeas together.",
-          "tried": [22, 10]
+          "says": "Three other readers used a frying pan or skillet for the chickpeas, with less oil. One just tosses them into a cast-iron skillet and eyeballs the oil. One used a lot less, to avoid heating an entire oven, and also added harissa and more garlic. Theirs tasted pretty good. The third found the chickpeas too mushy, since they are already cooked and then cooked again, and did not like the texture of the greens and chickpeas together.",
+          "tried": [13, 22, 10]
         },
-        {"says": "One reader makes this just for the chickpeas, which were so good straight from the oven.", "tried": [4]},
+        {"says": "One reader made this just for the chickpeas, which were so good straight from the oven.", "tried": [4]},
         {
           "says": "One reader baked the chickpeas in a loaf pan.",
           "tried": [5],
@@ -186,8 +186,8 @@
           "change": [{"step": "bake-chickpeas", "add": {"qty": "1/2 teaspoon", "item": "smoked paprika"}}]
         },
         {
-          "says": "One reader used both cumin and coriander.",
-          "tried": [25],
+          "says": "Two readers used both cumin and coriander, and both loved the dish.",
+          "tried": [18, 25],
           "change": [
             {"step": "bake-chickpeas", "item": "ground cumin", "remove": true},
             {"step": "bake-chickpeas", "add": {"qty": "1 teaspoon", "item": "ground cumin"}},
@@ -315,7 +315,7 @@
           "tried": [1, 5]
         },
         {
-          "says": "In one house the omnivores were very happy with this for dinner, but the carnivores, who are used to vegetarian meals, were not satisfied. It was made with some more spice on the chickpeas, and with fresh lettuce. Another reader did not miss the meat.",
+          "says": "In one house the omnivores were very happy with this for dinner, but the carnivores, who are not unfamiliar with vegetarian meals, were not satisfied. It was made with some more spice on the chickpeas, and with fresh lettuce. Another reader did not miss the meat.",
           "tried": [14, 5]
         }
       ]

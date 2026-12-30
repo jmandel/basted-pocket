@@ -11,7 +11,7 @@
         {
           "id": "soften-onion",
           "title": "Soften the onion, garlic and ginger",
-          "instruction": "In a large pot or Dutch oven, heat the oil over medium heat. Add the onion and cook, stirring occasionally, until softened, about 3 minutes. Add the garlic and ginger and cook, stirring, until fragrant, 1 minute.",
+          "instruction": "In a large pot or Dutch oven, heat {2 tablespoons} of the oil over medium heat. Add the onion and cook, stirring occasionally, until softened, about 3 minutes. Add the garlic and ginger and cook, stirring, until fragrant, 1 minute.",
           "minutes": {"active": 4},
           "ingredients": [
             {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
@@ -104,7 +104,7 @@
           "said": [3, 7],
           "change": [
             {"step": "simmer-couscous", "add": {"qty": "2 tablespoons", "item": "miso", "note": "white or yellow"}},
-            {"step": "simmer-couscous", "replace": ["Add the clam juice and water,", "Add the clam juice, water and miso,"]}
+            {"step": "simmer-couscous", "replace": ["Add the ", "Add the miso, "]}
           ]
         },
         {
@@ -125,7 +125,7 @@
           "tried": [11, 20, 28],
           "change": [
             {"step": "simmer-couscous", "add": {"qty": "1 tablespoon", "item": "soy sauce"}},
-            {"step": "simmer-couscous", "replace": ["Add the clam juice", "Add the soy sauce, clam juice"]}
+            {"step": "simmer-couscous", "replace": ["the clam juice", "the soy sauce, clam juice"]}
           ]
         },
         {
@@ -134,7 +134,7 @@
           "said": [7],
           "change": [
             {"step": "simmer-couscous", "item": "water", "set": {"item": "chicken stock"}},
-            {"step": "simmer-couscous", "replace": ["clam juice and water", "clam juice and stock"]}
+            {"step": "simmer-couscous", "replace": ["and water,", "and stock,"]}
           ]
         },
         {
@@ -142,7 +142,7 @@
           "tried": [11, 13],
           "change": [
             {"step": "simmer-couscous", "item": "water", "set": {"item": "vegetable broth"}},
-            {"step": "simmer-couscous", "replace": ["clam juice and water", "clam juice and broth"]}
+            {"step": "simmer-couscous", "replace": ["and water,", "and broth,"]}
           ]
         },
         {
@@ -157,7 +157,7 @@
             {"step": "simmer-couscous", "item": "water", "remove": true},
             {"step": "simmer-couscous", "add": {"qty": "4 cups", "item": "mushroom broth"}},
             {"step": "simmer-couscous", "add": {"qty": "1 cup", "item": "white wine"}},
-            {"step": "simmer-couscous", "replace": ["clam juice and water", "clam juice, broth and wine"]}
+            {"step": "simmer-couscous", "replace": [" and water,", ", broth and wine,"]}
           ]
         },
         {
@@ -189,7 +189,7 @@
           "change": [
             {"step": "toast-couscous", "item": "pearl couscous", "set": {"qty": "2 cups"}},
             {"step": "simmer-couscous", "item": "water", "set": {"item": "stock"}},
-            {"step": "simmer-couscous", "replace": ["clam juice and water", "clam juice and stock"]}
+            {"step": "simmer-couscous", "replace": ["and water,", "and stock,"]}
           ]
         },
         {"says": "One reader had no couscous and used orzo, which worked fine.", "tried": [6]},
@@ -215,7 +215,8 @@
             {"step": "cook-cod", "add": {"from": "cooked ditalini"}},
             {"step": "cook-cod", "replace": ["Add the cod and peas and", "Add the cod, peas and ditalini and"]},
             {"step": "cook-cod", "replace": ["and the couscous is tender,", "and the ditalini is tender,"]},
-            {"step": "serve", "replace": ["vegetables and couscous", "vegetables and ditalini"]}
+            {"step": "serve", "replace": ["vegetables and couscous", "vegetables and ditalini"]},
+            {"recipe": {"equipment": [{"item": "large pot or Dutch oven", "qty": "1"}, {"item": "separate pot", "note": "for the ditalini"}]}}
           ]
         },
         {
@@ -247,7 +248,7 @@
           "tried": [1],
           "change": [
             {"step": "simmer-couscous", "item": "clam juice", "set": {"item": "fish sauce", "qty": null, "note": "anchovy-based, amount not given"}},
-            {"step": "simmer-couscous", "replace": ["Add the clam juice", "Add the fish sauce"]}
+            {"step": "simmer-couscous", "replace": ["clam juice", "fish sauce"]}
           ]
         },
         {
@@ -255,11 +256,11 @@
           "tried": [14],
           "change": [
             {"step": "simmer-couscous", "item": "clam juice", "set": {"item": "vegetable bouillon", "qty": null, "note": "amount not given"}},
-            {"step": "simmer-couscous", "replace": ["Add the clam juice", "Add the bouillon"]}
+            {"step": "simmer-couscous", "replace": ["clam juice", "bouillon"]}
           ]
         },
         {
-          "says": "One reader left out the clam juice and the mushrooms, and used broth instead of water. They still call it a great recipe.",
+          "says": "One reader left out the clam juice and the mushrooms, and used broth instead of water. They also added string beans, more ginger and a squirt of lemon juice, and call it a great recipe.",
           "tried": [16],
           "change": [
             {"step": "simmer-couscous", "item": "clam juice", "remove": true},
@@ -272,7 +273,11 @@
           ]
         },
         {
-          "says": "One reader used baby bella mushrooms, and Better Than Bouillon fish base in place of the clam juice. The soup seemed a bit “brown” and bland. Fresh tarragon and tiny sweet red Peruvian pickled peppers, cut in quarters, brightened the flavor and added a pop of color and sweetness, and the recipe is a keeper.",
+          "says": "One reader had only baby bella mushrooms, and used Better Than Bouillon fish base in place of the clam juice. The soup seemed a bit “brown” and bland, maybe because it had no clam juice.",
+          "tried": [8]
+        },
+        {
+          "says": "To brighten a soup that seemed a bit “brown” and bland, made with fish base and baby bella mushrooms, one reader added some fresh tarragon and some tiny sweet red Peruvian pickled peppers, cut in quarters. Those brightened the flavor and added a pop of color and sweetness, and the reader calls the recipe a keeper.",
           "tried": [8],
           "change": [
             {"step": "cook-cod", "add": {"item": "tarragon", "note": "fresh, some"}},
@@ -326,7 +331,8 @@
             {"step": "cook-cod", "add": {"item": "spinach", "note": "amount not given", "unclear": true}},
             {"step": "cook-cod", "add": {"item": "honey", "note": "a small amount"}},
             {"step": "cook-cod", "replace": ["Cook the cod and peas", "Cook the cod and spinach"]},
-            {"step": "cook-cod", "replace": ["Add the cod and peas and", "Add the cod, spinach and honey and"]}
+            {"step": "cook-cod", "replace": ["Add the cod and peas and", "Add the cod and spinach and"]},
+            {"step": "cook-cod", "replace": [", and season with salt and pepper", ", add the honey, and season with salt and pepper"]}
           ]
         },
         {"says": "One reader added broccoli and thinly sliced jalapeño with the peas. Another put in parboiled string beans.", "tried": [11, 16]},

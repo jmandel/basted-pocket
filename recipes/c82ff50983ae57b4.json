@@ -1,0 +1,267 @@
+{
+  "id": "c82ff50983ae57b4",
+  "sourceHash": "1391418fbb59",
+  "recipes": [
+    {
+      "name": "One-Pan Crispy Spaghetti and Chicken",
+      "yield": "Serves 4",
+      "totalMinutes": 60,
+      "equipment": [{"item": "large, ovenproof skillet with a lid", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "brown-chicken",
+          "title": "Brown the chicken",
+          "instruction": "Heat the oven to 425°F (220°C). Put half of the olive oil in a large, ovenproof skillet that has a lid, and heat it over high heat. Season the chicken with the salt and pepper, then add it to the hot oil, skin side down. Cook for 7 minutes, without turning, to brown it well.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "olive oil"},
+            {"qty": "2 1/2 pounds", "also": ["1 kg", "4 to 6"], "item": "chicken thighs", "note": "bone-in and skin-on, deboned"},
+            {"qty": "3/4 teaspoon", "item": "kosher salt"},
+            {"qty": "1/2 teaspoon", "item": "black pepper"}
+          ],
+          "makes": "browned chicken",
+          "source": ["1.1", "2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "cook-onion",
+          "title": "Cook the onion and tomato paste around the chicken",
+          "instruction": "Turn the heat down to medium-high, then stir in the onion and turn the chicken over. Cook until the onion has softened and is lightly browned, 5 minutes. Add the tomato paste, garlic and half of the thyme. Cook, stirring the paste into the onions, until fragrant and everything is nicely browned, 2 minutes.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"from": "browned chicken"},
+            {"qty": "1 large", "also": ["about 8 ounces", "220 g"], "item": "yellow onion", "note": "cut into 1/2-inch (1 cm) dice"},
+            {"qty": "3 tablespoons", "item": "tomato paste"},
+            {"qty": "3 cloves", "item": "garlic", "note": "finely chopped"},
+            {"qty": "1 tablespoon", "item": "fresh thyme", "note": "leaves"}
+          ],
+          "makes": "chicken and onions",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "bake-spaghetti",
+          "title": "Add the spaghetti and bake 30 minutes",
+          "instruction": "Add the boiling water, salt and pepper, then the spaghetti, stirring to submerge it and spread it out evenly. Use tongs to lift the chicken pieces so they sit on top of the spaghetti, skin side up. Bring to a simmer, cover with the lid and move the skillet to the oven. Bake until the liquid is absorbed, 30 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"from": "chicken and onions"},
+            {"qty": "2 cups", "also": "480 ml", "item": "water", "note": "boiling"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt"},
+            {"qty": "1/4 teaspoon", "item": "black pepper"},
+            {"qty": "8 ounces", "also": "230 g", "item": "spaghetti", "note": "broken into thirds"}
+          ],
+          "makes": "baked spaghetti and chicken",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "mix-topping",
+          "during": "bake-spaghetti",
+          "title": "Mix the Parmesan topping",
+          "instruction": "In a small bowl, mix together the Parmesan, breadcrumbs, parsley, lemon zest and the rest of the thyme.",
+          "ingredients": [
+            {"qty": "1/3 cup", "also": ["about 3/4 ounce", "20 g"], "item": "Parmesan", "note": "finely grated, lightly packed"},
+            {"qty": "3 tablespoons", "also": "20 g", "item": "fresh breadcrumbs"},
+            {"qty": "1/2 cup", "also": "10 g", "item": "fresh parsley", "note": "finely chopped"},
+            {"qty": "1 1/2 teaspoons", "item": "lemon zest", "note": "freshly grated"},
+            {"qty": "1 tablespoon", "item": "fresh thyme", "note": "leaves"}
+          ],
+          "makes": "Parmesan breadcrumbs",
+          "source": ["5.1"]
+        },
+        {
+          "id": "broil",
+          "title": "Broil until crisp, then rest 5 minutes",
+          "instruction": "After 30 minutes, take the skillet out of the oven and switch the oven to a high broil setting. Sprinkle the Parmesan breadcrumbs over the pasta and chicken and drizzle with the rest of the olive oil. Return the skillet to the center rack and broil until nicely browned and crisp, 3 to 4 minutes. Leave it to settle for about 5 minutes, then serve it warm, directly from the pan.",
+          "minutes": {"active": 3, "wait": 5},
+          "ingredients": [
+            {"from": "baked spaghetti and chicken"},
+            {"from": "Parmesan breadcrumbs"},
+            {"qty": "1 tablespoon", "item": "olive oil"}
+          ],
+          "source": ["6.1", "6.2", "6.3"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "This dish has won the hearts of adults and children alike: it’s easy to prepare, fun to eat and needs no hard-to-find ingredients. Cooking the spaghetti this way gives it plenty of texture, with crispier bits at the edges and softer bits throughout.", "source": ["intro.1", "intro.2"]},
+        {"title": "Make it your own", "text": "Use up any soft herbs or hard cheeses you have on hand, or spruce the dish up further with a spice. Cumin would work great here.", "source": ["intro.3"]},
+        {"title": "Serving", "text": "Serve it with some lightly cooked greens for a complete meal.", "source": ["intro.4"]}
+      ],
+      "readers": [
+        {
+          "says": "Many readers take the chicken out once it is browned, cook the onion, garlic and tomato paste without it, and put it back on top of the spaghetti before the pan goes in the oven. One says the pan is otherwise way too crowded, and added the juices from the plate too. That reader baked it for the same time, and it was delicious. Two of them browned both sides first. Another who had not made it suggests the same, because the onions could be hard to stir with the chicken in the way.",
+          "tried": [5, 6, 7, 8, 10, 12, 19, 23],
+          "said": [18],
+          "change": [
+            {"step": "brown-chicken", "replace": ["to brown it well.", "to brown it well. Move the chicken to a plate."]},
+            {"step": "cook-onion", "replace": ["Cook the onion and tomato paste around the chicken", "Cook the onion and tomato paste"]},
+            {"step": "cook-onion", "replace": ["then stir in the onion and turn the chicken over.", "then stir in the onion."]},
+            {"step": "cook-onion", "item": "browned chicken", "remove": true},
+            {"step": "cook-onion", "makes": "cooked onions"},
+            {"step": "bake-spaghetti", "item": "chicken and onions", "remove": true},
+            {"step": "bake-spaghetti", "add": {"from": "cooked onions"}},
+            {"step": "bake-spaghetti", "add": {"from": "browned chicken"}},
+            {"step": "bake-spaghetti", "replace": ["Use tongs to lift the chicken pieces so they sit on top of the spaghetti, skin side up.", "Put the chicken and any juices from the plate on top of the spaghetti, skin side up."]}
+          ]
+        },
+        {
+          "says": "One of these readers found the thighs overcooked, so they now brown only the skin side before taking them out. The thighs cook through perfectly in the oven, and are moist and delicious.",
+          "tried": [7]
+        },
+        {
+          "says": "One reader suggests taking the chicken out later, once the onion and tomato paste are cooked, and adding it back after the spaghetti.",
+          "said": [1],
+          "change": [
+            {"step": "cook-onion", "replace": ["everything is nicely browned, 2 minutes.", "everything is nicely browned, 2 minutes. Move the chicken to a plate."]},
+            {"step": "bake-spaghetti", "replace": ["Use tongs to lift the chicken pieces so they sit on top of the spaghetti, skin side up.", "Put the chicken on top of the spaghetti, skin side up."]}
+          ]
+        },
+        {
+          "says": "You don’t have to debone the thighs. Several readers left the bone in and were happy with it. For one of them the chicken reached 180°F in the time the recipe gives, and was not dry.",
+          "tried": [9, 11, 13, 19, 27],
+          "change": [{"step": "brown-chicken", "item": "chicken thighs", "set": {"note": "bone-in and skin-on"}}]
+        },
+        {
+          "says": "Why buy bone-in thighs and take out the bone? Boneless thighs are usually sold without skin, two readers say, and a third found the same at their store. The skin is important for making the chicken crispy and delicious, that reader says. Two say that deboning is easy or not too hard, and one of those found a video on YouTube that shows how.",
+          "tried": [10, 19],
+          "said": [21, 29]
+        },
+        {
+          "says": "One reader uses boneless, skinless thighs, because that is all the local shop stocks. This has become one of their favorite things to cook, and they have made it at least ten times.",
+          "tried": [4],
+          "change": [
+            {"step": "brown-chicken", "item": "chicken thighs", "set": {"note": "boneless and skinless"}},
+            {"step": "brown-chicken", "replace": [", then add it to the hot oil, skin side down.", ", then add it to the hot oil."]},
+            {"step": "bake-spaghetti", "replace": ["on top of the spaghetti, skin side up.", "on top of the spaghetti."]}
+          ]
+        },
+        {
+          "says": "Did the spaghetti crisp? For one reader the top was nicely browned but the pasta below was not crispy. If that happens to you after broiling, they say, return the pan to the stove for a bit to crisp up the bottom. Another reader agrees with that.",
+          "tried": [24],
+          "said": [10],
+          "change": [{"step": "broil", "replace": ["3 to 4 minutes. Leave it", "3 to 4 minutes. If the pasta underneath isn’t crispy enough for you, return the pan to the stove for a bit to crisp up the bottom. Leave it"]}]
+        },
+        {
+          "says": "The reader who browns only the skin side has a problem getting all the water absorbed and the spaghetti crisp in 30 to 35 minutes covered, and wonders whether leaving the lid off for half of the time would help.",
+          "tried": [7]
+        },
+        {
+          "says": "One reader, whose husband begs for this as comfort food, adds an extra 2 to 4 tablespoons of water. Another uses a little less water than the recipe says.",
+          "tried": [10, 25]
+        },
+        {
+          "says": "Brown the onion and tomato paste well, says one reader. Cooked in the chicken drippings and olive oil, they are the backbone of the flavor, and browning brings out the savoriness of the tomato paste.",
+          "tried": [9]
+        },
+        {
+          "says": "Several readers used more tomato paste than the recipe says, and another says to use lots of extra.",
+          "tried": [5, 6, 12],
+          "said": [28]
+        },
+        {
+          "says": "Two readers used chicken stock or broth in place of the water. One calls it a pretty nice swap.",
+          "tried": [5, 12],
+          "change": [
+            {"step": "bake-spaghetti", "item": "water", "set": {"item": "chicken stock"}},
+            {"step": "bake-spaghetti", "replace": ["the boiling water", "the boiling chicken stock"]}
+          ]
+        },
+        {
+          "says": "One reader added some Better Than Bouillon with the boiling water, and found the dish really good.",
+          "tried": [11],
+          "change": [
+            {"step": "bake-spaghetti", "add": {"item": "Better Than Bouillon", "note": "some; amount not given"}},
+            {"step": "bake-spaghetti", "replace": ["the boiling water, salt", "the boiling water, Better Than Bouillon, salt"]}
+          ]
+        },
+        {
+          "says": "Several readers added heat. One puts a pinch of red pepper flakes in with the tomato paste, one added the flakes liberally, and one adds chiles while the onion and garlic brown. One sometimes adds a bit of chile, and another plans to use red pepper flakes next time.",
+          "tried": [4, 5, 6, 12, 25],
+          "said": [11],
+          "change": [
+            {"step": "cook-onion", "add": {"qty": "1 pinch", "item": "red pepper flakes"}},
+            {"step": "cook-onion", "replace": ["Add the tomato paste, garlic", "Add the tomato paste, red pepper flakes, garlic"]}
+          ]
+        },
+        {
+          "says": "One reader thought the dish needed more seasoning, even with more garlic, more tomato paste and some red pepper flakes, and would use more salt, pepper and spices next time. They also added turmeric, to make it more like Persian spaghetti. They found it very good, and much easier and faster than other recipes they have tried by this chef.",
+          "tried": [6]
+        },
+        {
+          "says": "One reader says to use cumin, as much extra garlic as your heart desires, and extra Parmesan.",
+          "said": [28]
+        },
+        {
+          "says": "Two readers use panko in place of the fresh breadcrumbs. One often has no fresh crumbs, and mixes the panko with the parsley, thyme and lemon zest, then moistens it with olive oil so there is no need to drizzle any on before broiling. The other says that it keeps on the shelf, is sold everywhere and amps up the crunch perfectly.",
+          "tried": [25],
+          "said": [28],
+          "change": [{"step": "mix-topping", "item": "fresh breadcrumbs", "set": {"item": "panko"}}, {"step": "mix-topping", "replace": ["the Parmesan, breadcrumbs,", "the Parmesan, panko,"]}]
+        },
+        {
+          "says": "One reader used seasoned breadcrumbs, along with fettuccine in place of the spaghetti and thighs with the bone in, and found the dish absolutely amazing.",
+          "tried": [27],
+          "change": [
+            {"step": "mix-topping", "item": "fresh breadcrumbs", "set": {"item": "seasoned breadcrumbs"}},
+            {"step": "brown-chicken", "item": "chicken thighs", "set": {"note": "bone-in and skin-on"}},
+            {"step": "bake-spaghetti", "item": "spaghetti", "set": {"item": "fettuccine"}},
+            {"step": "bake-spaghetti", "replace": ["spaghetti", "fettuccine"]},
+            {"step": "bake-spaghetti", "makes": "baked fettuccine and chicken"},
+            {"step": "broil", "item": "baked spaghetti and chicken", "remove": true},
+            {"step": "broil", "add": {"from": "baked fettuccine and chicken"}}
+          ]
+        },
+        {
+          "says": "One reader cut the breadcrumbs to 2 tablespoons, because the dish just didn’t need so many.",
+          "tried": [8],
+          "change": [{"step": "mix-topping", "item": "fresh breadcrumbs", "set": {"qty": "2 tablespoons", "also": null}}]
+        },
+        {
+          "says": "Don’t leave out the lemon zest, the same reader says. It adds a wonderful zap of flavor.",
+          "tried": [8]
+        },
+        {
+          "says": "The reader who has made this at least ten times prefers linguine, for a slightly thicker noodle.",
+          "tried": [4],
+          "change": [
+            {"step": "bake-spaghetti", "item": "spaghetti", "set": {"item": "linguine"}},
+            {"step": "bake-spaghetti", "replace": ["spaghetti", "linguine"]},
+            {"step": "bake-spaghetti", "makes": "baked linguine and chicken"},
+            {"step": "broil", "item": "baked spaghetti and chicken", "remove": true},
+            {"step": "broil", "add": {"from": "baked linguine and chicken"}}
+          ]
+        },
+        {
+          "says": "One reader doubts that smaller or chunkier pasta would work as well as spaghetti. The ends and bends that catch the direct heat turn crunchy and chewy, and blend with the smooth al dente parts.",
+          "said": [26]
+        },
+        {
+          "says": "The dish is incredibly flexible, says the reader who has made it at least ten times, and often uses whatever fresh herbs are on hand.",
+          "tried": [4]
+        },
+        {
+          "says": "In summer, one reader simmered it on the stovetop and did not use the oven at all. The chicken was moist and flavorful.",
+          "tried": [5]
+        },
+        {
+          "says": "Asked about a Dutch oven in place of the skillet, one reader thinks it would be too deep. The food would not be near enough to the broiler to brown at the end.",
+          "said": [22]
+        },
+        {
+          "says": "For a vegetarian version, one reader suggests cauliflower in place of the chicken.",
+          "said": [20]
+        },
+        {
+          "says": "Not everyone liked it. One reader followed the instructions and found it bland and lacking in brightness, and learned that they don’t like pasta cooked this way. Another calls it edible, but blah. A third found it unappealing, and would rather have a good spaghetti dish without the chicken.",
+          "tried": [3, 14, 30]
+        },
+        {
+          "says": "One reader sees it as a fancy pasta bake, for when you want the ease of a one-pot meal but also something a little more special.",
+          "tried": [13]
+        },
+        {
+          "says": "The reader who adds a little more water finds that the leftovers make a great lunch the next day.",
+          "tried": [25]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [2, 15, 16, 17]
+}

@@ -68,7 +68,7 @@ const PART = new RegExp(`^(${NUMBER})(?: ?(to|or|-|–) ?(${NUMBER}))?((?: (?:${
 /** Undefined when the text is not an amount the site can work with, such as "to taste" or "half". */
 export function readAmount(text: string): Amount | undefined {
   let rest = text.trim();
-  const lead = rest.match(/^(?:(about) )?(?:(almost|scant|heaping|heaped|rounded|generous|a few) ?)?/i)!;
+  const lead = rest.match(/^(?:(about) )?(?:(up to|almost|scant|heaping|heaped|rounded|generous|a few) ?)?/i)!;
   const few = lead[2]?.toLowerCase() === 'a few';
   rest = rest.slice(lead[0].length);
   if (few) {

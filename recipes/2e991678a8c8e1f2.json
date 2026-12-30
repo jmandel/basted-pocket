@@ -1,0 +1,357 @@
+{
+  "id": "2e991678a8c8e1f2",
+  "sourceHash": "340e12a7029a",
+  "recipes": [
+    {
+      "name": "Caramelized Corn and Asparagus Pasta With Ricotta",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 25,
+      "equipment": [
+        {"item": "large pot", "qty": "1"},
+        {"item": "large, deep skillet", "qty": "1"},
+        {"item": "tongs"}
+      ],
+      "steps": [
+        {
+          "id": "boil-water",
+          "title": "Boil the water and cut the corn",
+          "instruction": "Bring a large pot of salted water to a boil over high heat. Meanwhile, slice the corn kernels off the cobs, and add the cobs to the pot of water. They lend a hint of sweetness.",
+          "ingredients": [
+            {"item": "water", "note": "for the pasta"},
+            {"item": "kosher salt", "note": "for the water"},
+            {"qty": "3 ears", "item": "fresh corn", "note": "husked"}
+          ],
+          "makes": ["corn kernels", "boiling water"],
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "cook-pasta",
+          "title": "Cook the pasta",
+          "instruction": "Once the water comes to a boil, add the pasta and cook over medium-high heat until tender but toothsome, just shy of al dente. Follow the package instructions for the time. Set aside {1 1/2 cups} of the pasta water, then drain the pasta and discard the corn cobs.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"from": "boiling water"},
+            {"or": [
+              {"qty": "1 pound", "item": "spaghetti"},
+              {"qty": "1 pound", "item": "linguine"},
+              {"qty": "1 pound", "item": "pasta", "note": "any shape"}
+            ]}
+          ],
+          "makes": ["cooked pasta", "pasta water"],
+          "source": ["2.1", "4.1"]
+        },
+        {
+          "id": "caramelize-corn",
+          "during": "cook-pasta",
+          "title": "Caramelize the corn with the asparagus",
+          "instruction": "In a large, deep skillet, heat the oil over medium-high. Add the corn kernels and sugar, and season with salt and pepper. Cook, stirring occasionally, until the corn begins to caramelize, about 6 minutes. Stir in the asparagus, the scallions or shallot, and half of the turmeric. Cook, stirring frequently, until the vegetables are just softened and the corn is caramelized, 2 to 3 minutes. Transfer to a bowl.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "olive oil"},
+            {"from": "corn kernels"},
+            {"qty": "1/4 teaspoon", "item": "granulated sugar"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"},
+            {"qty": "16 medium stalks", "also": ["about 8 ounces", "about 2 cups"], "item": "asparagus", "note": "trimmed and thinly sliced on an angle"},
+            {"or": [
+              {"qty": "3", "item": "scallions", "note": "trimmed and minced"},
+              {"qty": "1 small", "item": "shallot", "note": "minced"}
+            ]},
+            {"qty": "1 teaspoon", "item": "ground turmeric"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "It’s not easy to brown corn without losing all its moisture. The pinch of sugar helps it caramelize faster."}
+          ],
+          "makes": "corn mixture",
+          "source": ["3.1", "3.2", "3.3", "3.4", "intro.2"]
+        },
+        {
+          "id": "make-sauce",
+          "title": "Make the garlic butter sauce",
+          "instruction": "Add the butter, the garlic and the remaining turmeric to the large skillet. Cook over medium heat until the butter melts and starts to foam, about 3 minutes. Whisk in the vermouth, or whichever you are using in its place, to deglaze the pan, and cook for 1 to 2 minutes. Then whisk in {1 cup} of the pasta water.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "6 tablespoons", "item": "unsalted butter"},
+            {"qty": "3 cloves", "item": "garlic", "note": "minced"},
+            {"qty": "1 teaspoon", "item": "ground turmeric"},
+            {"or": [
+              {"qty": "1/3 cup", "item": "vermouth"},
+              {"qty": "1/3 cup", "item": "white wine"},
+              {"qty": "1 tablespoon", "item": "lemon juice"},
+              {"qty": "1 tablespoon", "item": "champagne vinegar"}
+            ]},
+            {"from": "pasta water", "qty": "1 cup"}
+          ],
+          "makes": "garlic butter sauce",
+          "source": ["5.1", "5.2", "intro.3"]
+        },
+        {
+          "id": "toss-pasta",
+          "title": "Toss the pasta in the sauce",
+          "instruction": "Add the pasta to the skillet and toss with tongs over medium heat until it is thoroughly coated and al dente, 1 to 2 minutes. Add more of the pasta water as needed. Remove from the heat, stir in half of the corn mixture, and season to taste with salt and pepper.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "garlic butter sauce"},
+            {"from": "cooked pasta"},
+            {"from": "pasta water", "qty": "the rest"},
+            {"from": "corn mixture", "qty": "half"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "makes": "sauced pasta",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Top with ricotta and corn, and serve",
+          "instruction": "Divide the pasta among plates. Dollop it with the ricotta and top with the remaining corn mixture. Drizzle with olive oil. If you are using the lemon, shower the pasta with the zest, then cut the lemon into quarters for squeezing on top. Serve immediately.",
+          "ingredients": [
+            {"from": "sauced pasta"},
+            {"qty": "1 cup", "item": "ricotta", "note": "fresh, seasoned to taste with salt"},
+            {"from": "corn mixture", "qty": "half"},
+            {"item": "olive oil", "note": "more, for drizzling"},
+            {"qty": "1", "item": "lemon", "optional": true}
+          ],
+          "source": ["7.1", "7.2", "7.3", "7.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is a summery pasta with caramelized corn and crisp-tender asparagus. Earthy turmeric gives it a sunny hue. The sauce is light, glossy and garlicky, and the vermouth, or what you use in its place, adds acidity and lift. Fresh ricotta makes it rich.",
+          "source": ["intro.1", "intro.3", "intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers used half of the turmeric, 1 teaspoon in all, or would next time. One found the full amount fine on the night but a bit overpowering in the leftovers the next day, and another says that too much makes the dish almost curried and less light. A reader who had it with the full amount did not find it at all overpowering, and one likes the touch of earthiness it adds.",
+          "tried": [1, 2, 9, 20, 22, 23],
+          "against": [27, 32],
+          "change": [
+            {"step": "caramelize-corn", "item": "ground turmeric", "set": {"qty": "1/2 teaspoon"}},
+            {"step": "make-sauce", "item": "ground turmeric", "set": {"qty": "1/2 teaspoon"}}
+          ]
+        },
+        {
+          "says": "One reader who is not a huge fan of turmeric used saffron instead, and found it delicious.",
+          "tried": [4],
+          "change": [
+            {"step": "caramelize-corn", "item": "ground turmeric", "set": {"item": "saffron", "qty": null, "note": "amount not given"}},
+            {"step": "caramelize-corn", "replace": ["half of the turmeric", "half of the saffron"]},
+            {"step": "make-sauce", "item": "ground turmeric", "set": {"item": "saffron", "qty": null, "note": "amount not given"}},
+            {"step": "make-sauce", "replace": ["the remaining turmeric", "the remaining saffron"]}
+          ]
+        },
+        {
+          "says": "Several readers thought there was too much butter or oil. One calls the dish way too oily as written, one used less than half of the butter and still found it delicious, and two left out the oil and used less butter.",
+          "tried": [1, 3, 17, 28]
+        },
+        {
+          "says": "One reader used 4 tablespoons of butter, along with other changes, and thought the dish great. Another suggests the same cut, 2 tablespoons less than the recipe.",
+          "tried": [1],
+          "said": [2],
+          "change": [{"step": "make-sauce", "item": "unsalted butter", "set": {"qty": "4 tablespoons"}}]
+        },
+        {
+          "says": "Frozen corn worked well for several readers. One used 2 cups. Asked about it, Alexa Weibel, a senior staff editor at NYT Cooking, suggested thawing it first in a colander in the sink, under cool running water for a couple of minutes, so that it has a better chance of caramelizing. All you lose is the light sweetness the cobs give the pasta water, one reader says, and with so much other flavor it is not likely to be missed.",
+          "tried": [11, 26, 27, 31],
+          "said": [21, 23],
+          "change": [
+            {"step": "boil-water", "item": "fresh corn", "set": {"item": "frozen corn", "qty": "2 cups", "note": null}},
+            {"step": "boil-water", "replace": ["Boil the water and cut the corn", "Boil the water and thaw the corn"]},
+            {
+              "step": "boil-water",
+              "replace": [
+                "Meanwhile, slice the corn kernels off the cobs, and add the cobs to the pot of water. They lend a hint of sweetness.",
+                "Meanwhile, set the corn in a colander in the sink and run it under cool water for a couple of minutes to thaw, so that it has a better chance of caramelizing."
+              ]
+            },
+            {"step": "cook-pasta", "replace": ["drain the pasta and discard the corn cobs", "drain the pasta"]}
+          ]
+        },
+        {"says": "One reader used fire-roasted frozen corn, and calls it a very successful shortcut.", "tried": [10]},
+        {
+          "says": "One reader had only canned corn, and the dish still turned out nicely.",
+          "tried": [13],
+          "change": [
+            {"step": "boil-water", "item": "fresh corn", "set": {"item": "canned corn", "qty": null, "note": "amount not given"}},
+            {"step": "boil-water", "replace": ["Boil the water and cut the corn", "Boil the water"]},
+            {"step": "boil-water", "replace": [" Meanwhile, slice the corn kernels off the cobs, and add the cobs to the pot of water. They lend a hint of sweetness.", ""]},
+            {"step": "cook-pasta", "replace": ["drain the pasta and discard the corn cobs", "drain the pasta"]}
+          ]
+        },
+        {
+          "says": "One reader did not want to caramelize perfect fresh corn, because its season is so short. They caramelized the green onions and shallots instead, and added the crisp, sweet corn at the end, just to warm it.",
+          "tried": [24]
+        },
+        {
+          "says": "One reader let the cobs boil in the water for 10 minutes before adding the pasta. Another suggests starting early and cooking them a little longer for more flavor.",
+          "tried": [19],
+          "said": [20],
+          "change": [{"step": "cook-pasta", "replace": ["Once the water comes to a boil, add the pasta", "Once the water comes to a boil, let the cobs boil for 10 minutes. Add the pasta"]}]
+        },
+        {
+          "says": "Save the extra corn broth, one reader suggests, because it is useful for other dishes through the week.",
+          "said": [20],
+          "change": [{"step": "cook-pasta", "replace": ["then drain the pasta and discard the corn cobs", "then drain the pasta, saving the rest of the corn broth for other dishes, and discard the corn cobs"]}]
+        },
+        {"says": "One reader boiled the pasta in some watered-down vegetable stock.", "tried": [31]},
+        {
+          "says": "One reader used 3/4 pound of pasta with 4 ears of corn and 1 1/2 pounds of asparagus, along with other changes, and thought the dish great.",
+          "tried": [1],
+          "change": [
+            {"step": "boil-water", "item": "fresh corn", "set": {"qty": "4 ears"}},
+            {"step": "cook-pasta", "item": "spaghetti", "remove": true},
+            {"step": "cook-pasta", "add": {"or": [
+              {"qty": "3/4 pound", "item": "spaghetti"},
+              {"qty": "3/4 pound", "item": "linguine"},
+              {"qty": "3/4 pound", "item": "pasta", "note": "any shape"}
+            ]}},
+            {"step": "caramelize-corn", "item": "asparagus", "set": {"qty": "1 1/2 pounds", "also": null}}
+          ]
+        },
+        {"says": "One reader has made this several times and always wants far more corn in each serving. They suggest using less pasta, or more corn and asparagus.", "tried": [12]},
+        {
+          "says": "One reader made it with 12 ounces of gluten-free pasta and twice the asparagus, and it was so good.",
+          "tried": [31],
+          "change": [
+            {"step": "cook-pasta", "item": "spaghetti", "remove": true},
+            {"step": "cook-pasta", "add": {"qty": "12 ounces", "item": "gluten-free pasta"}},
+            {"step": "caramelize-corn", "item": "asparagus", "set": {"qty": "32 medium stalks", "also": null}}
+          ]
+        },
+        {
+          "says": "One reader used ditalini instead of spaghetti, and found it delicious.",
+          "tried": [8],
+          "change": [
+            {"step": "cook-pasta", "item": "spaghetti", "remove": true},
+            {"step": "cook-pasta", "add": {"qty": "1 pound", "item": "ditalini"}}
+          ]
+        },
+        {
+          "says": "Do not skip the lemon, several readers say. Two call it essential or not to be left out, and one of those needed more juice than the recipe calls for. Others say that the juice brings out the flavor, or that the lemon and ricotta really put the dish over the top.",
+          "tried": [8, 11, 13, 16, 19, 31]
+        },
+        {
+          "says": "One reader mixed the lemon zest and a little of the juice into the ricotta, which was delicious on top of the pasta. Another did the same with half of the ricotta, with salt and pepper.",
+          "tried": [1, 2],
+          "change": [
+            {"step": "serve", "item": "lemon", "set": {"optional": null, "note": "zested, then a little juice squeezed"}},
+            {"step": "serve", "replace": ["Divide the pasta among plates.", "Mix the lemon zest and a little of the juice into the ricotta. Divide the pasta among plates."]},
+            {"step": "serve", "replace": ["If you are using the lemon, shower the pasta with the zest, then cut the lemon into quarters for squeezing on top. ", ""]}
+          ]
+        },
+        {
+          "says": "Two readers mixed half of the ricotta into the sauce. One of them did it right before adding the pasta, and spooned the rest on top. A third mixed half into the warm pasta.",
+          "tried": [1, 19, 22],
+          "change": [
+            {"step": "toss-pasta", "add": {"qty": "1/2 cup", "item": "ricotta", "note": "fresh, seasoned to taste with salt"}},
+            {"step": "toss-pasta", "replace": ["Add the pasta to the skillet and toss", "Mix half of the ricotta into the sauce. Add the pasta to the skillet right away and toss"]},
+            {"step": "serve", "item": "ricotta", "set": {"qty": "1/2 cup"}},
+            {"step": "serve", "replace": ["Dollop it with the ricotta", "Dollop it with the rest of the ricotta"]}
+          ]
+        },
+        {"says": "One reader kept the ricotta out of the warm pasta, so that it would not stick to the pan.", "tried": [2]},
+        {
+          "says": "One reader highly recommends squeezing in the lemon juice and tossing in the zest and ricotta before serving, because they need to come together with the rest first.",
+          "said": [20],
+          "change": [
+            {"step": "serve", "item": "lemon", "set": {"optional": null}},
+            {
+              "step": "serve",
+              "replace": [
+                "Divide the pasta among plates. Dollop it with the ricotta and top with the remaining corn mixture. Drizzle with olive oil. If you are using the lemon, shower the pasta with the zest, then cut the lemon into quarters for squeezing on top.",
+                "Squeeze the lemon juice into the pasta, add the zest and toss in the ricotta. Divide the pasta among plates and top with the remaining corn mixture. Drizzle with olive oil."
+              ]
+            }
+          ]
+        },
+        {"says": "A more expensive, fresh ricotta makes a huge difference, one reader says.", "said": [25]},
+        {
+          "says": "Two readers left out the ricotta. One did not miss it, and the other says the dish is fabulous even without it.",
+          "tried": [24, 26],
+          "change": [
+            {"step": "serve", "item": "ricotta", "remove": true},
+            {"step": "serve", "replace": ["Top with ricotta and corn, and serve", "Top with corn and serve"]},
+            {"step": "serve", "replace": ["Dollop it with the ricotta and top with the remaining corn mixture.", "Top it with the remaining corn mixture."]}
+          ]
+        },
+        {
+          "says": "One reader used burrata instead of ricotta, with zucchini and some kale, and it worked beautifully. Another, who made the recipe as directed, thinks burrata would be better.",
+          "tried": [15],
+          "said": [14],
+          "change": [
+            {"step": "serve", "item": "ricotta", "set": {"item": "burrata", "qty": null, "note": "amount not given"}},
+            {"step": "serve", "replace": ["Top with ricotta and corn", "Top with burrata and corn"]},
+            {"step": "serve", "replace": ["Dollop it with the ricotta", "Dollop it with the burrata"]}
+          ]
+        },
+        {"says": "One reader made it as directed and found it a bit bland. They think bacon or guanciale would help.", "tried": [14]},
+        {
+          "says": "One reader added pancetta to the corn mixture, for a little protein and a salty punch.",
+          "tried": [3],
+          "change": [
+            {"step": "caramelize-corn", "add": {"item": "pancetta", "note": "amount not given"}},
+            {"step": "caramelize-corn", "replace": ["Stir in the asparagus,", "Stir in the pancetta, the asparagus,"]}
+          ]
+        },
+        {"says": "One reader added seared steak, for protein.", "tried": [15]},
+        {
+          "says": "Two readers used zucchini in place of the asparagus, one of them because asparagus was out of season. Both found the dish delicious. Another says zucchini is great too.",
+          "tried": [15, 19],
+          "said": [30],
+          "change": [
+            {"step": "caramelize-corn", "item": "asparagus", "set": {"item": "zucchini", "qty": "8 ounces", "also": "about 2 cups", "note": "thinly sliced"}},
+            {"step": "caramelize-corn", "replace": ["Stir in the asparagus,", "Stir in the zucchini,"]},
+            {"step": "caramelize-corn", "replace": ["with the asparagus", "with the zucchini"]}
+          ]
+        },
+        {"says": "Other vegetables readers suggest are thinly sliced green beans, peas, mushrooms, or whatever is in season.", "said": [10, 25, 30]},
+        {
+          "says": "One reader wondered how anyone could have fresh corn and fresh asparagus together, since their seasons are a couple of months apart. Others found both: one in California in late April, and one at a Sprouts market in Denver. Another could still get decent asparagus in New York City in mid-September.",
+          "tried": [12],
+          "said": [5, 6, 7]
+        },
+        {"says": "One reader’s asparagus was super fine, so they cut the cooking time to suit.", "tried": [10]},
+        {
+          "says": "One reader had no scallions and used a tablespoon of freeze-dried chives. It was okay, but they think scallions are better.",
+          "tried": [10],
+          "change": [
+            {"step": "caramelize-corn", "item": "scallions", "remove": true},
+            {"step": "caramelize-corn", "add": {"qty": "1 tablespoon", "item": "dried chives", "note": "freeze-dried"}},
+            {"step": "caramelize-corn", "replace": ["the scallions or shallot,", "the chives,"]}
+          ]
+        },
+        {
+          "says": "Two readers used white wine instead of vermouth, one of them a Sauvignon Blanc, and were very happy with it. If you buy vermouth, get dry, another says, or use a dry, unoaked white wine. A fourth thinks it is worth using a good dry white that you would drink.",
+          "tried": [11, 22, 24],
+          "said": [29]
+        },
+        {
+          "says": "One reader used vodka in a pinch instead of vermouth, and it was very good.",
+          "tried": [12],
+          "change": [
+            {"step": "make-sauce", "item": "vermouth", "remove": true},
+            {"step": "make-sauce", "add": {"qty": "1/3 cup", "item": "vodka"}},
+            {"step": "make-sauce", "replace": ["Whisk in the vermouth, or whichever you are using in its place, to deglaze", "Whisk in the vodka to deglaze"]}
+          ]
+        },
+        {
+          "says": "One reader topped each serving with torn fresh basil and mint. Another also says to add both.",
+          "tried": [1],
+          "said": [25],
+          "change": [
+            {"step": "serve", "add": {"item": "fresh basil", "note": "torn, a sprinkle"}},
+            {"step": "serve", "add": {"item": "fresh mint", "note": "torn, a sprinkle"}},
+            {"step": "serve", "replace": ["Drizzle with olive oil.", "Drizzle with olive oil and sprinkle with the basil and mint."]}
+          ]
+        },
+        {"says": "One reader added a pint of cherry tomatoes, and used 4 cloves of garlic.", "tried": [1]},
+        {"says": "One reader may add Parmesan next time.", "said": [8]},
+        {"says": "Allow an hour for the preparation, one reader says.", "tried": [2]},
+        {"says": "One reader found the leftovers great the second night. They had used half of the turmeric.", "tried": [1]}
+      ]
+    }
+  ],
+  "readersSkipped": [18]
+}

@@ -2,15 +2,9 @@
   "id": "c2d1c0b5d79cc883",
   "sourceHash": "4f53cda18c2b",
   "basis": "cooking.nytimes.com, saved on 2025-05-23",
-  "incomplete": "The page is a guide to this dish and gives no amounts, no heat level and no times. It also does not say how to brown the butter for the sauce, or how to clarify butter. Those are in two separate recipes that it names, “Sole Meunière” and “Clarified Butter”.",
+  "description": "Delicate fish fillets, pan-fried in butter until crisp-edged and tender, then covered with browned butter. This is the dish that made Julia Child fall in love with French cuisine.",
+  "incomplete": "The page is a guide to this dish and gives no amounts for any ingredient, no heat level for the pan and no cooking times, and does not say how many it serves. It also does not say how to brown the butter for the sauce, or how to clarify butter. Those are in two separate recipes that it names, “Sole Meunière” and “Clarified Butter”.",
   "corrections": ["The page gives no amounts and no numbered steps. The method here is put together from what it says about the dish and from its tips."],
-  "misfits": [
-    {
-      "source": "Or you could use ghee, which is basically clarified butter in which the milk solids have been allowed to brown before being removed.",
-      "problem": "The source offers clarified butter and ghee as two choices, but the food list has \"clarified butter\" as another name for ghee.",
-      "did": "Wrote one option, \"clarified butter\", with \"or ghee\" in its note, and gave the difference in an aside."
-    }
-  ],
   "recipes": [
     {
       "name": "Sole Meunière",
@@ -26,13 +20,13 @@
         },
         {
           "title": "The butter",
-          "text": "Use good butter. European-style butter with a high fat content, at least 82 percent, works best because it contains less moisture than regular butter. It matters most if you decide not to clarify the butter.",
+          "text": "Use good butter. European-style butter with a high fat content, at least 82 percent, works best because it contains less moisture than regular butter. It is especially important if you decide not to clarify the butter.",
           "source": ["24.1", "25.3"]
         },
         {
           "title": "The fish",
-          "text": "It does not have to be Dover sole, which is very expensive and whose sustainability has become an issue. Other flat, white, flaky fish cook up nearly as well. Look for local, sustainable, flaky white fillets with a mild flavor. Other varieties of sole, including winter sole and lemon sole, work well, and so do halibut and flounder. Or try scrod, cod, hake, trout, salmon, bass, swordfish, sardines or blackfish.",
-          "source": ["8.1", "8.2", "34.1", "34.2", "34.3", "34.4"]
+          "text": "Traditionally this is made with Dover sole, which has delicate, buttery white meat that separates easily from the bones. It does not have to be, because Dover sole is very expensive and its sustainability has become an issue. Other flat, white, flaky fish cook up nearly as well. Look for local, sustainable, flaky white fillets with a mild flavor. Other varieties of sole, including winter sole and lemon sole, work well, and so do halibut and flounder. Or try scrod, cod, hake, trout, salmon, bass, swordfish, sardines or blackfish.",
+          "source": ["8.1", "8.2", "14.2", "34.1", "34.2", "34.3", "34.4"]
         }
       ],
       "steps": [
@@ -69,11 +63,12 @@
         {
           "id": "fry-fish",
           "title": "Pan-fry the fish",
-          "instruction": "Pan-fry the fish in the butter, or the oil and butter, in a 12-inch skillet, flipping it carefully, until crisp-edged and tender. Keep an eye on it. When it is done it should be opaque, tender and not too firm, and a fork plunged into the thickest part of the fillet should meet no resistance. If there is more fish to fry, put this round on a warm plate and keep it in the oven, so that dinner comes to the table at the right temperature.",
+          "instruction": "Pan-fry the fish in the clarified butter, the oil and butter, or the ghee, in a 12-inch skillet, flipping it carefully, until crisp-edged and tender. Keep an eye on it. When it is done it should be opaque, tender and not too firm, and a fork plunged into the thickest part of the fillet should meet no resistance. If there is more fish to fry, put this round on a warm plate and keep it in the oven, so that dinner comes to the table at the right temperature.",
           "ingredients": [
             {"or": [
-              {"item": "clarified butter", "note": "or ghee; amount not given"},
-              [{"item": "oil", "note": "amount not given"}, {"item": "butter", "note": "high-fat, European-style; amount not given"}]
+              {"item": "clarified butter", "note": "amount not given"},
+              [{"item": "oil", "note": "amount not given"}, {"item": "butter", "note": "high-fat, European-style; amount not given"}],
+              {"item": "ghee", "note": "amount not given"}
             ]},
             {"from": "floured fish"}
           ],
@@ -90,7 +85,7 @@
           "instruction": "Brown the butter in the pan to make the sauce.",
           "ingredients": [{"item": "butter", "note": "high-fat, European-style, for the sauce; amount not given"}],
           "asides": [
-            {"kind": "know", "text": "The page does not say how to brown the butter, or how to tell when it is ready."},
+            {"kind": "know", "text": "The page does not say how to brown the butter, how to tell when it is ready, or whether to use fresh butter or what is left in the pan from the fish."},
             {"kind": "or", "text": "While the butter is simmering, you can add a pinch or two of a minced sturdy herb, such as rosemary, thyme or savory, or of a ground spice, such as cumin, coriander, paprika or curry powder."},
             {"kind": "or", "text": "To make the dish more substantial, add cooked vegetables to the pan with the butter. Diced sautéed cucumber, shallot or onion, wilted spinach, grated zucchini, cubed eggplant or mushrooms would all do nicely."}
           ],
@@ -100,7 +95,7 @@
         {
           "id": "serve",
           "title": "Serve",
-          "instruction": "Serve the fish covered with the brown butter sauce, with a sprinkling of parsley and a wedge of lemon. You need nothing more on top.",
+          "instruction": "Serve the fish covered with the brown butter sauce, with a sprinkling of parsley and a wedge of lemon. Most French cooks today would agree that you need nothing more on top.",
           "ingredients": [
             {"from": "fried fish"},
             {"from": "brown butter sauce"},
@@ -111,6 +106,11 @@
         }
       ],
       "notes": [
+        {
+          "title": "What to expect",
+          "text": "Apart from the browned butter, the ingredients are kept very plain, yet together they make a dish of incomparable harmony and depth. Julia Child called her first bite “a morsel of perfection”.",
+          "source": ["2.2", "5.3", "5.4"]
+        },
         {
           "title": "Other garnishes",
           "text": "For a slightly more elaborate garnish that won’t overwhelm the dish, use another soft, leafy herb in place of the parsley. Basil, tarragon, cilantro and chives are good candidates. Wedges of other citrus, such as Meyer lemon, lime, grapefruit or sour orange, can stand in for the usual lemon.",
@@ -125,6 +125,11 @@
           "title": "The name",
           "text": "Meunière means “in the style of the miller’s wife”, for the flour the fish is dredged in.",
           "source": ["5.2"]
+        },
+        {
+          "title": "Older versions",
+          "text": "“Le Guide Culinaire” by Auguste Escoffier, first published in 1903, lists sole meunière with eggplant, with grapes, with cucumbers and with various kinds of mushrooms.",
+          "source": ["13.2"]
         }
       ]
     }

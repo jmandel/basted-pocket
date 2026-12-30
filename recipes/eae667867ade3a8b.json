@@ -15,7 +15,7 @@
         {
           "id": "make-dressing",
           "title": "Whisk the dressing",
-          "instruction": "In a large serving bowl, combine the lemon zest, lemon juice, lime zest and mustard. Whisk in the oil until smooth. Season with salt and pepper.",
+          "instruction": "In a large serving bowl, combine the lemon zest, lemon juice, lime zest and mustard. Whisk in {3 tablespoons} of the oil until smooth. Season with salt and pepper.",
           "ingredients": [
             {"item": "lemon zest", "note": "all of it"},
             {"item": "lemon juice", "note": "all of it"},
@@ -165,7 +165,7 @@
           "says": "One reader was out of chickpeas and used spicy black beans, along with cilantro and halved cherry tomatoes. The results were delicious.",
           "tried": [12],
           "change": [
-            {"step": "toss-salad", "item": "canned chickpeas", "set": {"item": "black beans", "note": "spicy", "unclear": true}},
+            {"step": "toss-salad", "item": "canned chickpeas", "set": {"item": "canned black beans", "note": "spicy, drained and rinsed"}},
             {"step": "toss-salad", "replace": ["Toss the chickpeas with the dressing", "Toss the beans with the dressing"]},
             {"step": "toss-salad", "replace": ["with the chickpeas, onion", "with the beans, onion"]},
             {"step": "toss-salad", "makes": ["black bean salad", "reserved parsley"]},
@@ -248,7 +248,7 @@
           "tried": [21],
           "change": [
             {"step": "cook-shrimp", "add": {"qty": "2 handfuls", "item": "fresh spinach", "note": "big ones"}},
-            {"step": "cook-shrimp", "replace": ["halfway through. Turn off", "halfway through. Add the spinach while they cook. Turn off"]}
+            {"step": "cook-shrimp", "replace": ["halfway through. Turn off", "halfway through. Add the spinach to the pan while the shrimp are still cooking. Turn off"]}
           ]
         },
         {
@@ -290,7 +290,7 @@
             {"recipe": {"buy": [
               {"qty": "1 medium", "item": "lemon", "note": "zested and juiced", "gives": ["lemon zest", "lemon juice"]},
               {"qty": "1", "item": "lime", "note": "zested", "gives": ["lime zest"]}
-            ]}}
+            ], "equipment": []}}
           ]
         },
         {
