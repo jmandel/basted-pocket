@@ -3,6 +3,7 @@
 import { useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { formatMinutes } from '../model.ts';
 import { Header } from './Header.tsx';
+import { Photo } from './Photo.tsx';
 import { find, type Card, type Found } from './search.ts';
 import { filtersFromUrl, filtersToUrl, useFilters, useLibrary, type Sort } from './store.ts';
 
@@ -104,8 +105,7 @@ function RecipeCard({ card: c, uses, photo, chosen, onTag }: Found & { photo: bo
   const tags = c.tags.filter(t => !chosen.includes(t));
   return (
     <li className="card">
-      {c.image && !photo && <div className="photo" />}
-      {c.image && photo && <img src={`img/${c.id}-400.avif`} srcSet={`img/${c.id}-400.avif 400w, img/${c.id}-600.avif 600w`} sizes="(max-width: 48rem) 100vw, 25rem" alt="" width={600} height={400} loading="lazy" decoding="async" />}
+      {c.image && (photo ? <Photo id={c.id} widths={c.image} sizes="(max-width: 48rem) calc(100vw - 2rem), 26rem" /> : <span className="photo" />)}
       <h2><a href={c.href}>{c.title}</a></h2>
       <p className="meta">{c.minutes ? <b>{formatMinutes(c.minutes)}</b> : null}<span>{c.source}</span></p>
       {uses.length > 0 ? <p className="match">Uses {uses.join('; ')}</p>

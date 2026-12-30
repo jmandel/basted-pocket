@@ -8,7 +8,8 @@ export interface Card {
   source: string;
   tags: string[];
   minutes?: number;
-  image?: boolean;
+  /** Widths of the full photo. */
+  image?: number[];
   /** False when the page could not be saved, so the card only links to it. */
   saved: boolean;
   about?: string;

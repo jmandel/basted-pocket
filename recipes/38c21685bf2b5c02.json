@@ -1,0 +1,377 @@
+{
+  "id": "38c21685bf2b5c02",
+  "sourceHash": "854c63adec53",
+  "corrections": [
+    "Galettes: the page asks for 100 ml of batter for each of six galettes, which would be 600 ml, but its ingredients come to roughly 430 ml. Both are given as written.",
+    "Galettes: the page lists 1 1/2 tablespoons of mustard. After 2 teaspoons go into the mushrooms, that leaves 2 1/2 teaspoons, a little short of the half teaspoon it asks for on each of six galettes.",
+    "Blintzes: the page lists 1 teaspoon of picked thyme leaves but no step uses them. They are listed with the last step so they are not lost."
+  ],
+  "misfits": [
+    {
+      "source": "Both the batter and cooked galettes keep well if made the day before … assemble only just before eating",
+      "problem": "This advice is in the introductions printed above each recipe. Only the description of the whole page has sentence numbers, and a note has to cite one, so it could not be a note.",
+      "did": "Put it in the steps it belongs to, without a source number."
+    },
+    {
+      "source": "Galettes are savoury crepes made from buckwheat flour (which also means they’re gluten-free) … Dorayaki (also known as mikasa) … Blintzes, which are of Ashkenazi-Jewish origin …",
+      "problem": "What each dish is stands in the same unnumbered introductions, and a page with several recipes has only one description, taken from the first.",
+      "did": "Left out the parts about the dorayaki and blintzes."
+    },
+    {
+      "source": "Repeat with the remaining batter … Meanwhile, put the mushrooms … in a large baking tray",
+      "problem": "The mushrooms roast while the galettes are cooked. The roasting is the unattended job, but it comes second in the source, and \"during\" can only point at an earlier step.",
+      "did": "Kept the source’s order and put \"during\" on the mushrooms."
+    },
+    {
+      "source": "Cook for a minute or two … then flip, cook for 10 seconds more; Cook for 30 seconds … 20 to 30 seconds on the other side; cook for three minutes … a minute more",
+      "problem": "These times are for one pancake of six, eight or ten, and \"minutes\" has no way to say that.",
+      "did": "Left \"minutes\" off those steps."
+    },
+    {
+      "source": "2tsp aleppo chilli or 1 tsp regular chilli flakes … a teaspoon of aleppo chilli … the remaining teaspoon",
+      "problem": "The steps divide only the first option. The second has to be divided by the writer.",
+      "did": "Gave half of the chile flakes to each step."
+    },
+    {
+      "source": "1tbsp lemon juice … Squeeze whatever is left of the lemons into the same bowl, to get an extra tablespoon of juice",
+      "problem": "The juice comes from the lemons already listed, but the source gives it a line of its own. As a row it is bought twice; as something an earlier step made it loses its line.",
+      "did": "Kept it as a row, with a note that it comes from the same lemons."
+    },
+    {
+      "source": "70g unsalted butter melted … 20g melted butter … brush the surface with a little butter … Keep the remaining tablespoon or so",
+      "problem": "One amount is shared between greasing a pan, as much as needed, and a leftover spoonful.",
+      "did": "Listed the other 50 g with the crepes, and made the leftover something that step makes."
+    },
+    {
+      "source": "The batter makes eight crepes, so either double up on the filling quantities or save the remaining crepes for another day",
+      "problem": "Half of what a step makes goes unused, and nothing can say that leftovers are expected.",
+      "did": "Said so in the crepe step, and used {4} crepes in the later one."
+    },
+    {
+      "source": "a minute or two; three-quarters of a teaspoon; the remaining tablespoon or so; an extra tablespoon",
+      "problem": "The checker does not read these as 1 to 2 minutes, 3/4 teaspoon and 1 tablespoon, so four right amounts fail.",
+      "did": "Wrote them in digits, as the style asks, and left the errors."
+    },
+    {
+      "source": "First make the batter … Meanwhile, [make] the tahini chocolate sauce … Set up your dorayaki station",
+      "problem": "Work on the dorayaki stops for the sauce and then goes on, so the part \"Dorayaki\" comes up twice as a heading.",
+      "did": "Kept the source’s order."
+    },
+    {
+      "source": "a 20cm nonstick crepe pan; a round shallow 26cm baking dish",
+      "problem": "Lengths have no unit switch, so a cook with inch-sized pans has to convert them.",
+      "did": "Kept the source’s centimeters."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Buckwheat galettes with creamy mushrooms and eggs",
+      "yield": "Serves 6",
+      "totalMinutes": 60,
+      "steps": [
+        {
+          "id": "heat-oven",
+          "part": "Galettes",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 475°F (240°C).",
+          "source": ["1.1"]
+        },
+        {
+          "id": "make-batter",
+          "part": "Galettes",
+          "title": "Make the batter and rest it 10 minutes",
+          "instruction": "Put the milk and egg in a medium bowl and whisk with a fork. Add the butter, buckwheat flour and salt and whisk until completely smooth. Cover the bowl with a plate and set it aside for 10 minutes. The batter keeps well if made the day before. If you do that, you may need to add a splash of water to loosen it before cooking.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "250 ml", "item": "milk"},
+            {"qty": "1", "item": "egg"},
+            {"qty": "60 g", "item": "unsalted butter", "note": "melted"},
+            {"qty": "100 g", "item": "buckwheat flour"},
+            {"qty": "3/4 teaspoon", "item": "salt"}
+          ],
+          "makes": "galette batter",
+          "source": ["1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "cook-galettes",
+          "part": "Galettes",
+          "title": "Cook the galettes",
+          "instruction": "Put a 20 cm nonstick crepe pan or frying pan over medium-high heat. Once it is hot, brush it lightly with olive oil. Don’t be tempted to add too much, or it will create holes in the galette and the filling will seep out. Ladle {=100 ml} of batter into the hot pan and swirl it so it covers the base. Cook until the edges have set and the underside is lightly golden, 1 to 2 minutes. Flip the galette, cook it for 10 seconds more on the other side, then transfer it to a tray. Repeat with the rest of the batter to make {6} galettes in total. They should be soft and pliable, not overly browned or crisp, so they are easier to shape later. You can cook them the day before: wrap them tightly, with a sheet of parchment paper between them to keep each one separate.",
+          "ingredients": [{"qty": "1 teaspoon", "item": "olive oil"}, {"from": "galette batter"}],
+          "makes": "galettes",
+          "source": ["2.1", "2.2", "3.1", "3.2", "4.1"]
+        },
+        {
+          "id": "roast-mushrooms",
+          "during": "cook-galettes",
+          "part": "Mushrooms",
+          "title": "Roast the mushrooms",
+          "instruction": "Put the mushrooms and olive oil in a large baking tray and toss to coat. Roast for 15 minutes, stirring once halfway, until lightly colored, then tip them into a medium bowl. Wipe the tray clean and set it aside for later. Turn the oven down to 390°F (200°C).",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"qty": "400 g", "item": "cremini mushrooms", "note": "thinly sliced"},
+            {"qty": "300 g", "item": "fresh shiitake mushrooms", "note": "thinly sliced"},
+            {"qty": "3 tablespoons", "item": "olive oil"}
+          ],
+          "makes": "roast mushrooms",
+          "source": ["5.1", "5.2", "5.3", "5.4"]
+        },
+        {
+          "id": "make-filling",
+          "part": "Mushrooms",
+          "title": "Make the mushroom filling",
+          "instruction": "Put the olive oil in a large sauté pan over medium-high heat. Once it is hot, stir in the garlic and thyme and cook until lightly golden and fragrant, about 2 minutes. Add the roast mushrooms with any juices from the bowl, the mustard, Aleppo pepper, soy sauce and cream, and stir to combine. Leave to cook until all the cream has been absorbed, about 10 minutes. Take the pan off the heat, stir in the scallions and set aside.",
+          "minutes": {"active": 2, "wait": 10},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "olive oil"},
+            {"qty": "3 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "1 1/2 teaspoons", "item": "fresh thyme", "note": "leaves"},
+            {"from": "roast mushrooms"},
+            {"qty": "2 teaspoons", "item": "Dijon mustard"},
+            {"or": [{"qty": "1 teaspoon", "item": "Aleppo pepper"}, {"qty": "1/2 teaspoon", "item": "chile flakes"}]},
+            {"qty": "1 tablespoon", "item": "soy sauce"},
+            {"qty": "70 ml", "item": "heavy cream"},
+            {"qty": "7", "also": "about 70 g", "item": "scallions", "note": "trimmed and thinly sliced"}
+          ],
+          "makes": "mushroom filling",
+          "source": ["6.1", "7.1", "7.2"]
+        },
+        {
+          "id": "fill-galettes",
+          "part": "To assemble",
+          "title": "Fill and fold the galettes",
+          "instruction": "Lay one galette on a cutting board with its palest side up. Spread {=1/2 teaspoon} of mustard all over the top, leaving a 3 cm gap around the edges. Spoon {=100 g} of the mushroom filling on top, still leaving the border. Fold over all four of the edges so the mushrooms are half covered and the galette is square. Press down on the edges slightly so they stay folded, using extra mustard as glue if need be. Move the galette to a large baking tray with a spatula, then repeat with the rest of the galettes and filling.",
+          "ingredients": [{"from": "galettes"}, {"qty": "2 1/2 teaspoons", "item": "Dijon mustard", "note": "plus extra if needed"}, {"from": "mushroom filling"}],
+          "makes": "filled galettes",
+          "source": ["8.1", "9.1", "9.2", "10.1"]
+        },
+        {
+          "id": "add-eggs-and-bake",
+          "part": "To assemble",
+          "title": "Add the eggs and bake",
+          "instruction": "Using a teaspoon, gently make a well in the center of the exposed mushrooms on each galette and crack an egg into each. Sprinkle with the salt and pepper. Bake until the egg whites have set but the yolks are still runny, 10 to 12 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "filled galettes"},
+            {"qty": "6 medium", "item": "eggs"},
+            {"qty": "1 pinch", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "baked galettes",
+          "source": ["11.1", "11.2"]
+        },
+        {
+          "id": "serve-galettes",
+          "part": "To assemble",
+          "title": "Serve hot",
+          "instruction": "Sprinkle the rest of the Aleppo pepper over the galettes, divide them between {6} plates and serve hot.",
+          "ingredients": [{"from": "baked galettes"}, {"or": [{"qty": "1 teaspoon", "item": "Aleppo pepper"}, {"qty": "1/2 teaspoon", "item": "chile flakes"}]}],
+          "source": ["12.1"]
+        }
+      ],
+      "notes": [{"text": "Galettes are savory crepes made from buckwheat flour. They are a soft yet robust vehicle for all sorts of fillings.", "source": ["intro.1"]}]
+    },
+    {
+      "name": "Dorayaki with coffee cream and tahini chocolate sauce",
+      "yield": "Makes 5",
+      "totalMinutes": 50,
+      "steps": [
+        {
+          "id": "make-dorayaki-batter",
+          "part": "Dorayaki",
+          "title": "Make the batter and rest it 10 minutes",
+          "instruction": "Put the flour, baking powder and sugar in a medium bowl and whisk to combine. Add the eggs, honey, mirin and vanilla and whisk until smooth, thick and glossy. Cover the bowl with a plate and set it aside for 10 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "120 g", "item": "all-purpose flour"},
+            {"qty": "3/4 teaspoon", "item": "baking powder"},
+            {"qty": "80 g", "item": "superfine sugar"},
+            {"qty": "2 large", "item": "eggs"},
+            {"qty": "1 tablespoon", "item": "honey", "note": "runny"},
+            {"or": [{"qty": "2 tablespoons", "item": "mirin"}, {"qty": "2 tablespoons", "item": "water"}]},
+            {"or": [{"qty": "1 teaspoon", "item": "vanilla bean paste"}, {"qty": "1 teaspoon", "item": "vanilla extract"}]}
+          ],
+          "makes": "dorayaki batter",
+          "source": ["13.1", "13.2", "13.3", "13.4"]
+        },
+        {
+          "id": "make-tahini-sauce",
+          "during": "make-dorayaki-batter",
+          "part": "Tahini chocolate sauce",
+          "title": "Make the tahini chocolate sauce",
+          "instruction": "Put everything in a small bowl and mix until smooth. The sauce will thicken as it sits, so add a splash more water later if need be. It needs to be pourable.",
+          "ingredients": [
+            {"qty": "90 g", "item": "tahini"},
+            {"qty": "60 ml", "item": "honey", "note": "runny"},
+            {"qty": "1 1/2 teaspoons", "item": "soy sauce"},
+            {"qty": "1 1/2 tablespoons", "item": "cocoa powder"},
+            {"qty": "1 teaspoon", "item": "vanilla bean paste"},
+            {"qty": "3 tablespoons", "item": "water"}
+          ],
+          "makes": "tahini chocolate sauce",
+          "source": ["14.1", "14.2"]
+        },
+        {
+          "id": "set-up-station",
+          "part": "Dorayaki",
+          "title": "Set up your dorayaki station",
+          "instruction": "Put the sunflower oil in a small bowl, and have a pastry brush and a cooling rack at hand.",
+          "ingredients": [{"qty": "1 teaspoon", "item": "sunflower oil"}],
+          "makes": "oil for the pan",
+          "source": ["15.1"]
+        },
+        {
+          "id": "cook-dorayaki",
+          "part": "Dorayaki",
+          "title": "Cook the dorayaki",
+          "instruction": "Put a large nonstick frying pan or large crepe pan over medium-low heat and brush it very lightly with the oil. Don’t be tempted to turn up the heat, because you don’t want the pancakes to color too quickly. Blot any excess oil off the surface of the pan, because large droplets will prevent the dorayaki’s signature smooth top from forming. Using an ice-cream scoop if you have one, or a tablespoon if not, weigh out {=40 g} of batter and drop it into the hot pan. Leave it to cook until the sides have set and small bubbles start to appear, about 3 minutes. Flip it with a spatula and cook the other side until lightly golden, about 1 minute more, then transfer it to the cooling rack. Repeat with the rest of the batter, cooking {=2 or 3} at a time once you are more confident. You should end up with {10} in total.",
+          "ingredients": [{"from": "dorayaki batter"}, {"from": "oil for the pan"}],
+          "makes": "warm dorayaki",
+          "source": ["16.1", "16.2", "16.3", "17.1", "18.1", "19.1"]
+        },
+        {
+          "id": "cool-dorayaki",
+          "part": "Dorayaki",
+          "title": "Cool the dorayaki 10 to 15 minutes",
+          "instruction": "Leave the dorayaki on the rack to cool for 10 to 15 minutes. If you would like to get ahead, make them the day before, wrap them up tightly in plastic wrap and keep them in the fridge.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"from": "warm dorayaki"}],
+          "makes": "cooled dorayaki",
+          "source": ["19.2"]
+        },
+        {
+          "id": "whip-coffee-cream",
+          "during": "cool-dorayaki",
+          "part": "Coffee cream",
+          "title": "Whip the coffee cream",
+          "instruction": "Put everything in a medium bowl and whisk to soft peaks.",
+          "ingredients": [
+            {"qty": "150 ml", "item": "heavy cream", "note": "fridge-cold"},
+            {"qty": "2 tablespoons", "item": "honey", "note": "runny"},
+            {"or": [{"qty": "1 teaspoon", "item": "vanilla bean paste"}, {"qty": "1 teaspoon", "item": "vanilla extract"}]},
+            {"qty": "2 teaspoons", "item": "instant coffee", "note": "granules"}
+          ],
+          "makes": "coffee cream",
+          "source": ["20.1"]
+        },
+        {
+          "id": "assemble-dorayaki",
+          "part": "To serve",
+          "title": "Sandwich the dorayaki and serve",
+          "instruction": "Assemble these only just before eating. Spoon {=30 g} of coffee cream onto a dorayaki, leaving a 5 mm border all around the edge, then lay a second one on top to sandwich them together. Repeat with the rest of the dorayaki and cream, so you have {5} sandwiches. Arrange them on a platter and serve with the bowl of tahini chocolate sauce alongside, for dipping.",
+          "ingredients": [{"from": "cooled dorayaki"}, {"from": "coffee cream"}, {"from": "tahini chocolate sauce"}],
+          "source": ["21.1", "22.1"]
+        }
+      ]
+    },
+    {
+      "name": "Skillet blintzes with lemon, mascarpone and thyme",
+      "yield": "Makes 4",
+      "totalMinutes": 45,
+      "steps": [
+        {
+          "id": "blend-crepe-batter",
+          "part": "Crepes",
+          "title": "Blend the crepe batter",
+          "instruction": "Put everything in a blender and blend until smooth, about 30 seconds. Pour the batter into a medium pitcher, cover it with plastic wrap and set it aside.",
+          "ingredients": [
+            {"qty": "125 g", "item": "all-purpose flour"},
+            {"qty": "2", "item": "eggs"},
+            {"qty": "300 ml", "item": "whole milk"},
+            {"qty": "20 g", "item": "unsalted butter", "note": "melted"},
+            {"qty": "1/8 teaspoon", "item": "salt"}
+          ],
+          "makes": "crepe batter",
+          "source": ["24.1", "24.2"]
+        },
+        {
+          "id": "cook-crepes",
+          "part": "Crepes",
+          "title": "Cook the crepes",
+          "instruction": "Put a 20 cm nonstick crepe pan or frying pan over medium heat. When it is hot, brush the surface with a little of the butter. As soon as the butter sizzles, pour {=60 ml} of batter into the center of the pan and swirl it around into a thin, even layer. Cook until lightly golden brown, about 30 seconds, then flip and cook the other side for 20 to 30 seconds. Transfer the crepe to a plate and repeat with the rest of the batter. Keep the {1 tablespoon} or so of melted butter that is left for later. The batter makes {8} crepes and the filling is enough for {4}, so either double the filling or save the other crepes for another day.",
+          "ingredients": [{"from": "crepe batter"}, {"qty": "50 g", "item": "unsalted butter", "note": "melted"}],
+          "makes": ["crepes", "leftover melted butter"],
+          "source": ["23.1", "25.1", "25.2", "26.1", "26.2", "26.3"]
+        },
+        {
+          "id": "segment-lemons",
+          "part": "Lemon thyme syrup",
+          "title": "Segment the lemons",
+          "instruction": "With a small, sharp knife, cut the tops and tails off the lemons. Cut off the skin and pith, working down the fruit’s natural curves. Set a sieve over a small bowl. Working over the bowl, slice in between each membrane to release the lemon segments into the sieve. Squeeze whatever is left of the lemons into the same bowl, to get an extra {1 tablespoon} of juice. Put the segments in a separate small bowl.",
+          "ingredients": [{"qty": "2", "item": "lemons"}],
+          "makes": "lemon segments",
+          "source": ["27.1", "27.2", "27.3", "28.1", "28.2"]
+        },
+        {
+          "id": "make-syrup",
+          "part": "Lemon thyme syrup",
+          "title": "Make the lemon thyme syrup",
+          "instruction": "Put the sugar in a small saucepan over medium-high heat and cook, swirling the pan gently, until it melts and turns to an amber caramel. Take the pan off the heat and add the lemon juice, water, salt and thyme sprigs. Be careful: it will splutter! Whisk until smooth and melted. Add the vanilla, then pour the syrup over the lemon segments and stir to combine.",
+          "ingredients": [
+            {"qty": "75 g", "item": "superfine sugar"},
+            {"qty": "1 tablespoon", "item": "lemon juice", "note": "squeezed from the same lemons"},
+            {"qty": "1 tablespoon", "item": "water"},
+            {"qty": "1 pinch", "item": "salt"},
+            {"qty": "3 to 4 sprigs", "item": "fresh thyme"},
+            {"qty": "1/2 teaspoon", "item": "vanilla bean paste"},
+            {"from": "lemon segments"}
+          ],
+          "makes": "lemon thyme syrup",
+          "source": ["29.1", "29.2", "30.1"]
+        },
+        {
+          "id": "make-mascarpone-base",
+          "part": "Blintzes",
+          "title": "Heat the broiler and spread the mascarpone base",
+          "instruction": "Heat the broiler to its highest setting. In a medium bowl, stir everything together until smooth, then spread it over the base of a round, shallow 26 cm baking dish.",
+          "ingredients": [
+            {"qty": "1 teaspoon", "item": "vanilla bean paste"},
+            {"qty": "100 g", "item": "mascarpone"},
+            {"qty": "50 g", "item": "heavy cream"},
+            {"qty": "50 g", "item": "lemon curd", "note": "good-quality"}
+          ],
+          "makes": "mascarpone base",
+          "source": ["31.1", "31.2"]
+        },
+        {
+          "id": "fold-crepes",
+          "part": "Blintzes",
+          "title": "Fill and fold the crepes",
+          "instruction": "Spread {=1 tablespoon} of lemon curd over one of the crepes. Fold it in half, and then in half again, so you have a triangle. Repeat until you have {4} filled crepes, then arrange them on top of the mascarpone base. Brush them with the leftover melted butter and sift the confectioners’ sugar over the top.",
+          "ingredients": [
+            {"from": "crepes", "qty": "4"},
+            {"qty": "80 g", "item": "lemon curd", "note": "good-quality"},
+            {"from": "mascarpone base"},
+            {"from": "leftover melted butter"},
+            {"qty": "1/2 teaspoon", "item": "confectioners’ sugar"}
+          ],
+          "makes": "blintzes",
+          "source": ["32.1", "32.2", "32.3"]
+        },
+        {
+          "id": "broil-blintzes",
+          "part": "Blintzes",
+          "title": "Broil the blintzes",
+          "instruction": "Broil the blintzes until they are golden and starting to catch a little around the edges, 4 to 5 minutes, then take them out.",
+          "minutes": {"active": 4},
+          "ingredients": [{"from": "blintzes"}],
+          "makes": "broiled blintzes",
+          "source": ["33.1"]
+        },
+        {
+          "id": "serve-blintzes",
+          "part": "To serve",
+          "title": "Serve hot with syrup and hazelnuts",
+          "instruction": "Drizzle the blintzes with some of the lemon thyme syrup and scatter the hazelnuts over them. Serve hot, with extra syrup alongside.",
+          "ingredients": [
+            {"from": "broiled blintzes"},
+            {"from": "lemon thyme syrup"},
+            {"qty": "1 tablespoon", "item": "hazelnuts", "note": "toasted and roughly chopped"},
+            {"qty": "1 teaspoon", "item": "fresh thyme", "note": "picked leaves; the recipe lists them but does not say when to use them"}
+          ],
+          "source": ["34.1"]
+        }
+      ]
+    }
+  ]
+}

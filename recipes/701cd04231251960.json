@@ -1,0 +1,210 @@
+{
+  "id": "701cd04231251960",
+  "sourceHash": "ab2619f89749",
+  "misfits": [
+    {
+      "source": "3/4 cup grated Gruyère cheese (about 3 ounces)",
+      "problem": "Two readers found that the two amounts disagree: 3 ounces is far more than 3/4 cup, and that much cheese stops the puff. \"also\" shows them as the same amount, and the site takes its grams from the ounces, the figure readers warn about.",
+      "did": "Kept both, as the source has them. A reader finding warns about it, and its change drops the ounces."
+    },
+    {
+      "source": "3/4 cup grated Gruyère cheese (about 3 ounces)",
+      "problem": "The checker wants \"shredded\" or \"diced\" and does not know \"grated\", though the guide lists it and the row gives its own weight.",
+      "did": "Kept \"grated\", so the file does not pass until the food table has a density for it."
+    },
+    {
+      "source": "3 tablespoons unsalted butter … eggs (readers: put the pan in the oven, let the batter rest, then add the butter)",
+      "problem": "The readers’ most repeated advice changes the order of the work across three steps. A change can only replace words and rows inside a step. It cannot add, move or split one.",
+      "did": "Put the pan in the \"Heat the oven\" step and rewrote the first words of the baking step. It works because the batter is made in between."
+    },
+    {
+      "source": "Bake until puffed and dark golden, 30 minutes (readers: 20 to 25 minutes)",
+      "problem": "A change can alter the title and the instruction but not \"minutes\", so a reader who ticks the shorter time still has 30 minutes there.",
+      "did": "Changed the words only."
+    },
+    {
+      "source": "Add a dash of tobasco and a tad of Dijon … A pinch of HDP rounds it out (reader note 2)",
+      "problem": "\"A tad\" is not an amount the site can read, and \"HDP\" has to be guessed.",
+      "did": "Used the note \"a little\", and wrote in the finding that HDP is probably herbes de Provence."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Gruyère Puff",
+      "yield": "Serves 4",
+      "totalMinutes": 45,
+      "steps": [
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 400°F.",
+          "source": ["1.1"]
+        },
+        {
+          "id": "make-batter",
+          "title": "Make the batter",
+          "instruction": "Whisk everything except the cheese together in a bowl until smooth. Stir in the cheese.",
+          "ingredients": [
+            {"qty": "3 large", "item": "eggs"},
+            {"qty": "1/2 cup", "item": "whole milk"},
+            {"qty": "1/2 cup", "item": "all-purpose flour"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt"},
+            {"item": "black pepper", "note": "freshly ground"},
+            {"qty": "3/4 cup", "also": "about 3 ounces", "item": "Gruyère", "note": "grated"}
+          ],
+          "makes": "batter",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "bake",
+          "title": "Bake the puff 30 minutes",
+          "instruction": "Melt the butter in a 9-inch ovenproof skillet and swirl it to coat all the sides. Pour in the batter and transfer the skillet to the oven. Bake until puffed and dark golden, 30 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"qty": "3 tablespoons", "item": "unsalted butter"}, {"from": "batter"}],
+          "makes": "puff",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve hot",
+          "instruction": "Sprinkle the puff with sea salt and serve it hot, straight out of the oven, when it is at its puffiest.",
+          "ingredients": [{"from": "puff"}, {"item": "coarse sea salt", "note": "for sprinkling"}],
+          "source": ["3.6", "intro.3"]
+        }
+      ],
+      "notes": [
+        {"text": "It makes an unexpected side dish to roasted meat or fish. With a green salad, it is a simple and elegant first course or light lunch.", "source": ["intro.1", "intro.2"]}
+      ],
+      "readers": [
+        {
+          "says": "The puff may not puff. It stayed flat for five readers, one of whom had followed the recipe precisely and another who had read the other comments first. Two of them say it was delicious all the same.",
+          "notes": [8, 9, 10, 14, 23]
+        },
+        {
+          "says": "Too much cheese keeps it from puffing. Two readers found that 3 ounces is far more than 3/4 cup, and theirs did not puff, so they say to measure by the cup. Another, who has made it many times, says even 3/4 cup is too much and to use less.",
+          "notes": [23, 10, 1],
+          "change": [{"step": "make-batter", "item": "Gruyère", "set": {"also": null}}]
+        },
+        {
+          "says": "Heat the skillet in the oven while the oven heats, so the batter goes into a very hot pan. Two readers call this the step the recipe leaves out, and one says it matters most for a good puff. Some melt the butter in the pan as it heats, and one of them warns not to let it burn. Two add the butter only once the pan is hot. One heated the pan on the stovetop, and that worked too.",
+          "notes": [16, 11, 15, 27, 6, 5, 2],
+          "against": [12],
+          "change": [
+            {"step": "heat-oven", "replace": ["Heat the oven to 400°F.", "Put a 9-inch ovenproof skillet in the oven and heat the oven to 400°F."]},
+            {"step": "bake", "replace": ["Melt the butter in a 9-inch ovenproof skillet and swirl it", "Take the hot skillet out of the oven. Melt the butter in it and swirl it"]}
+          ]
+        },
+        {
+          "says": "Let the batter rest at room temperature while the oven heats. Several readers do this, and one explains that it lets the flour absorb the liquid. One thinks it puffs up more.",
+          "notes": [16, 18, 27, 12, 2],
+          "change": [{"step": "make-batter", "replace": ["Stir in the cheese.", "Stir in the cheese. Let the batter rest at room temperature while the oven heats."]}]
+        },
+        {
+          "says": "Mix everything but the cheese in a blender, to get more air into the batter for a higher puff. Three readers do, and a fourth does so for a similar pancake. One whisked by hand and it turned out fine.",
+          "notes": [16, 27, 6, 5],
+          "against": [12],
+          "change": [{"step": "make-batter", "replace": ["Whisk everything except the cheese together in a bowl until smooth.", "Mix everything except the cheese in a blender until smooth and full of air."]}]
+        },
+        {
+          "says": "One reader whisks by hand in this order: first the milk and flour, briefly, until smooth, then the eggs and salt.",
+          "notes": [15],
+          "change": [{"step": "make-batter", "replace": ["Whisk everything except the cheese together in a bowl until smooth.", "Whisk the milk and flour together in a bowl, briefly, until smooth. Add the eggs, salt and pepper and whisk again."]}]
+        },
+        {
+          "says": "The same reader sprinkles the cheese over the batter in the pan, in place of stirring it in.",
+          "notes": [15],
+          "change": [
+            {"step": "make-batter", "replace": ["Stir in the cheese.", "Leave the cheese for the next step."]},
+            {"step": "make-batter", "item": "Gruyère", "remove": true},
+            {"step": "bake", "replace": ["Pour in the batter and transfer", "Pour in the batter, sprinkle it with the cheese and transfer"]},
+            {"step": "bake", "add": {"qty": "3/4 cup", "also": "about 3 ounces", "item": "Gruyère", "note": "grated"}}
+          ]
+        },
+        {
+          "says": "For a better puff, start with eggs at room temperature and milk warmed a little past it, 20 to 40 seconds in the microwave, one reader says. Another does the same for a similar pancake, and a third says to bring all the ingredients to room temperature.",
+          "notes": [6, 5, 24],
+          "change": [
+            {"step": "make-batter", "item": "eggs", "set": {"note": "at room temperature"}},
+            {"step": "make-batter", "item": "whole milk", "set": {"note": "warmed in the microwave for 20 to 40 seconds, until a bit warmer than room temperature"}}
+          ]
+        },
+        {
+          "says": "30 minutes can be too long. One reader’s edges got a bit dark, and they say 20 to 25 at most. Another found 25 minutes perfect. A third was done in about 20, in a convection oven at 400°F.",
+          "notes": [7, 11, 27],
+          "change": [
+            {"step": "bake", "replace": ["Bake the puff 30 minutes", "Bake the puff 20 to 25 minutes"]},
+            {"step": "bake", "replace": ["dark golden, 30 minutes", "dark golden, 20 to 25 minutes"]}
+          ]
+        },
+        {
+          "says": "The pan makes a difference. One reader baked two, and the one in cast iron was much quicker, puffier and browner than the one in stainless steel.",
+          "notes": [22],
+          "change": [{"step": "bake", "replace": ["9-inch ovenproof skillet", "9-inch cast-iron skillet"]}]
+        },
+        {
+          "says": "For one reader it stuck terribly to the pan, even though the butter was hot when the batter went in.",
+          "notes": [4]
+        },
+        {
+          "says": "One reader found it a bit greasy and will use less butter next time.",
+          "notes": [11]
+        },
+        {
+          "says": "One reader melts some oil along with the butter in the skillet.",
+          "notes": [27]
+        },
+        {
+          "says": "Cheddar works, says one reader who had no Gruyère. Two others say any cheese you can grate will do.",
+          "notes": [28, 12, 16],
+          "change": [{"step": "make-batter", "item": "Gruyère", "set": {"item": "cheddar", "also": null}}]
+        },
+        {
+          "says": "To make it taste cheesier, one reader adds a dash of Tabasco and a little Dijon mustard, and rounds it out with a pinch of “HDP”, probably herbes de Provence.",
+          "notes": [2],
+          "change": [
+            {"step": "make-batter", "add": {"qty": "1 dash", "item": "Tabasco"}},
+            {"step": "make-batter", "add": {"item": "Dijon mustard", "note": "a little"}},
+            {"step": "make-batter", "add": {"qty": "1 pinch", "item": "herbes de Provence"}}
+          ]
+        },
+        {
+          "says": "Two ideas readers had not tried yet: adding mushrooms, and using very sharp cheddar with roasted green chiles in place of the Gruyère.",
+          "notes": [6, 22]
+        },
+        {
+          "says": "It can also be made sweet, with or without fruit baked in, or savory with cheese and herbs, one reader says.",
+          "notes": [27]
+        },
+        {
+          "says": "For a gluten-free puff, one reader says to add 1/8 to 1/4 teaspoon of xanthan gum to gluten-free flour. They do not say whether they made this recipe that way.",
+          "notes": [26],
+          "change": [
+            {"step": "make-batter", "item": "all-purpose flour", "set": {"item": "gluten-free flour"}},
+            {"step": "make-batter", "add": {"qty": "1/8 to 1/4 teaspoon", "item": "xanthan gum"}}
+          ]
+        },
+        {
+          "says": "What to expect: flaky golden edges and a custardy, cheesy center. Readers compare it to a giant Yorkshire pudding with cheese, a cheesy Dutch baby, or quiche.",
+          "notes": [7, 8, 12, 28, 30, 6]
+        },
+        {
+          "says": "It can be made smaller. One reader made a third of the recipe for one person, in a small baking dish.",
+          "notes": [13]
+        },
+        {
+          "says": "One reader made two of these, with a light salad, for a family of four.",
+          "notes": [22]
+        },
+        {
+          "says": "Readers have served it with Guinness pie or Guinness stew, with baked salmon and green beans, and with a green salad and rosemary olives. For breakfast, one suggests mixed berries and maybe coffee cake or muffins.",
+          "notes": [20, 28, 11, 9, 3]
+        },
+        {
+          "says": "Leftovers make lunch the next day, says one reader who has made it for years.",
+          "notes": [20]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [17, 19, 21, 25, 29]
+}

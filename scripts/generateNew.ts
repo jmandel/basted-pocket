@@ -70,7 +70,7 @@ const foodsOf = (e: Entry): string[] => [...new Set(ownFoods(e).flatMap(lineage)
 
 const card = (e: Entry): Card => ({
   id: e.id, href: e.saved ? `${e.id}.html` : e.url, title: e.title, source: e.source, tags: e.tags, minutes: e.totalMinutes,
-  image: !!e.image, saved: e.saved, about: e.description.slice(0, 180) || undefined, lines: e.recipes.flatMap(searchLines), foods: foodsOf(e),
+  image: widthsOf.get(e.id), saved: e.saved, about: e.description.slice(0, 180) || undefined, lines: e.recipes.flatMap(searchLines), foods: foodsOf(e),
 });
 
 function recipeData(e: Entry, uses: Map<string, number>): RecipeData {
@@ -82,7 +82,7 @@ function recipeData(e: Entry, uses: Map<string, number>): RecipeData {
   const foods = new Set(rows.flatMap(i => ('from' in i ? [] : eachBought(i))).flatMap(b => { const key = findFood(b.item) ?? ''; return [...lineage(key), ...(FOODS[key]?.choose ?? [])]; }));
   const cited = new Set(structured.flatMap(r => [...r.steps, ...(r.notes ?? [])]).flatMap(x => x.source ?? []));
   return {
-    id: e.id, title: e.title, url: e.url, source: e.source, author: e.author, description: e.description || undefined, tags: e.tags, image: !!e.image,
+    id: e.id, title: e.title, url: e.url, source: e.source, author: e.author, description: e.description || undefined, tags: e.tags, image: widthsOf.get(e.id),
     minutes: e.totalMinutes, yield: e.yield, video: e.video, recipes: e.recipes, structured: e.structured,
     original: Object.fromEntries([...e.original].filter(([n]) => cited.has(n))),
     corrections: e.corrections, basis: e.basis,
@@ -96,25 +96,38 @@ function recipeData(e: Entry, uses: Map<string, number>): RecipeData {
   };
 }
 
-/** Small AVIF photos at three widths. Encoding is slow, so finished photos are kept between builds. */
-const PHOTO = { quality: 48, effort: 2 };
+/**
+ * A small photo to show at once, and full-quality ones up to the size of the original. Quality 70 was the lowest
+ * that looked the same as the originals side by side. Encoding is slow, so finished photos are kept between builds.
+ */
+const SMALL = { width: 400, quality: 45 };
+const FULL = { widths: [700, 1100, 1600], quality: 70 };
+const widthsOf = new Map<string, number[]>();
+
 async function images(entries: Entry[]): Promise<void> {
+  const cache = 'node_modules/.cache/pocket-photos';
+  mkdirSync(cache, { recursive: true });
   const queue = entries.filter(e => e.image);
   const worker = async () => {
     for (let e = queue.pop(); e; e = queue.pop()) {
-      const kept = `node_modules/.cache/pocket-photos/${createHash('sha256').update(readFileSync(e.image!)).digest('hex').slice(0, 16)}-q${PHOTO.quality}e${PHOTO.effort}`;
       try {
-        const photo = sharp(e.image).rotate();
-        for (const width of [400, 600, 800]) {
-          if (!existsSync(`${kept}-${width}.avif`)) {
-            mkdirSync('node_modules/.cache/pocket-photos', { recursive: true });
-            await photo.clone().resize(width, Math.round((width * 2) / 3), { fit: 'cover' }).avif(PHOTO).toFile(`${kept}-${width}.avif`);
-          }
-          copyFileSync(`${kept}-${width}.avif`, `${OUT}/img/${e.id}-${width}.avif`);
-        }
+        const file = readFileSync(e.image!);
+        const kept = `${cache}/${createHash('sha256').update(file).digest('hex').slice(0, 16)}`;
+        const make = async (width: number, quality: number, name: string) => {
+          const from = `${kept}-${width}q${quality}.avif`;
+          if (!existsSync(from)) await sharp(file).rotate().resize(width, Math.round((width * 2) / 3), { fit: 'cover' }).avif({ quality, effort: 2 }).toFile(from);
+          copyFileSync(from, `${OUT}/img/${e.id}-${name}.avif`);
+        };
+        const { width = 0, height = 0, orientation = 1 } = await sharp(file).metadata();
+        const [w, h] = orientation > 4 ? [height, width] : [width, height];
+        // The largest 3 by 2 photo the original has, so nothing is blown up.
+        const most = Math.floor(Math.min(w, h * 1.5));
+        const widths = [...FULL.widths.filter(x => x < most), Math.min(most, FULL.widths.at(-1)!)];
+        await make(Math.min(SMALL.width, most), SMALL.quality, 'small');
+        for (const x of widths) await make(x, FULL.quality, String(x));
+        widthsOf.set(e.id, [...new Set(widths)]);
       } catch (error) {
         console.warn(`No photo for ${e.title}: ${error instanceof Error ? error.message : error}`);
-        e.image = undefined;
       }
     }
   };
@@ -124,7 +137,7 @@ async function images(entries: Entry[]): Promise<void> {
 // Links whose page could not be saved have nothing to choose by, so they come last.
 // Links whose page could not be saved have nothing to choose by, so they come last.
 const entries = loadEntries().sort((a, b) => Number(b.saved) - Number(a.saved));
-rmSync(`${OUT}/assets`, { recursive: true, force: true });
+for (const dir of ['assets', 'img']) rmSync(`${OUT}/${dir}`, { recursive: true, force: true });
 for (const dir of ['assets', 'img']) mkdirSync(`${OUT}/${dir}`, { recursive: true });
 await images(entries);
 const built = await Bun.build({ entrypoints: ['scripts/new/app/client.tsx'], minify: true, define: { 'process.env.NODE_ENV': '"production"' } });

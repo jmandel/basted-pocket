@@ -20,10 +20,12 @@ function stated(p: Part) {
 export function unclearForms(b: Bought): string[] {
   const density = FOODS[findFood(b.item) ?? '']?.density;
   if (typeof density !== 'object' || !b.qty || !readAll(b.qty)?.some(a => a.parts.some(p => p.unit?.ml))) return [];
+  // A weight in the recipe itself settles it.
+  if (grams(b)?.from === 'recipe') return [];
   const forms = Object.keys(density);
   return forms.length > 1 && !forms.some(f => named(f, b)) ? forms : [];
 }
-const ALSO: Record<string, string> = { chopped: 'chopped|minced', leaves: 'leaves|torn' };
+const ALSO: Record<string, string> = { chopped: 'chopped|minced', leaves: 'leaves|torn', shredded: 'shredded|grated' };
 /** Looks at the amount too, for "1 packed cup". */
 const named = (form: string, b: Bought) => new RegExp(`\\b(?:${ALSO[form] ?? form})\\b`, 'i').test(`${b.qty ?? ''} ${b.note ?? ''} ${b.item}`);
 

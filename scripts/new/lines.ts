@@ -71,7 +71,7 @@ export function view(i: Bought | Choice): View {
     ...option.flatMap((b, k): Piece[] => [
       ...(k ? [{ text: ' and ' }] : []),
       ...(b.qty ? [{ amount: quantity([b]), also: others(b.also, b.fixed) }] : []),
-      { text: b.item + (b.note ? ` (${b.note})` : '') },
+      { text: b.item + (b.note ? ` (${plainSentence(b.note)})` : '') },
     ]),
   ]);
   return { food: shared ? FOODS[shared]!.plural ?? FOODS[shared]!.name : [...new Set(options.map(o => o.map(b => b.item).join(' and ')))].join(' or '), also: others(i.also), note, detail };
@@ -81,8 +81,8 @@ const piece = (p: Piece) => p.text ?? `${p.amount!.text}${p.also ? ` (${p.also.t
 
 export function plain(i: Bought | Choice): string {
   const v = view(i);
-  if (v.detail) return `${v.food}: ${v.detail.map(piece).join('')}${v.also ? `, ${v.also.text}` : ''}${v.note ? `, ${v.note}` : ''}`;
-  return [v.amount?.text, v.also && `(${v.also.text})`, v.food].filter(Boolean).join(' ') + (v.note ? `, ${v.note}` : '');
+  if (v.detail) return `${v.food}: ${v.detail.map(piece).join('')}${v.also ? `, ${v.also.text}` : ''}${v.note ? `, ${plainSentence(v.note)}` : ''}`;
+  return [v.amount?.text, v.also && `(${v.also.text})`, v.food].filter(Boolean).join(' ') + (v.note ? `, ${plainSentence(v.note)}` : '');
 }
 
 /** A sentence split at its marked amounts: {16} and {1 1/2 cups} scale, {=100 ml} does not. */

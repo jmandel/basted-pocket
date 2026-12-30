@@ -1,0 +1,136 @@
+{
+  "id": "46346f73850442d8",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "smittenkitchen.com, read on 2026-12-30",
+  "misfits": [
+    {
+      "source": "I definitely had a lot of leftover liquid … next time I’ll reduce the amount of liquid (comments 185, 187, 189 and 201)",
+      "problem": "The copy of the live page holds about 100 comments, with useful findings: too much liquid, frozen corn, barley, brown rice, corn stock from the cobs, an immersion blender. Findings can only cite numbered reader notes, and a page without recipe data has none. The copy also stops partway through the comments.",
+      "did": "Used only the author’s own answers, as notes, and left the other comments out."
+    },
+    {
+      "source": "3 to 4 tablespoons (45 to 60 grams) unsalted butter, divided",
+      "problem": "The grams belong to the whole amount, and there is nowhere to put them once the butter is divided between two steps.",
+      "did": "Left the grams out."
+    },
+    {
+      "source": "season this well at each stage with salt, black pepper, and red pepper flakes too",
+      "problem": "This advice is for the whole recipe. In a note it comes after the cooking, and in a step it belongs only to that step.",
+      "did": "Put it at the start of the first step."
+    },
+    {
+      "source": "3 to 4 cobs",
+      "problem": "\"Cob\" is not a unit the site can read.",
+      "did": "Wrote \"3 to 4 ears\"."
+    },
+    {
+      "source": "cook for 30 minutes [or whatever cooking time the package of farro suggests] … be it 10-minute or 60-minute farro",
+      "problem": "The time depends on the farro, but \"minutes\" and the title show one number.",
+      "did": "Used 30 in both, and explained it in the instruction."
+    },
+    {
+      "source": "Time: 15 prep, 45 minutes to cook",
+      "problem": "The page gives two times and no total, and the guide says only not to add up the steps.",
+      "did": "Added the page’s two times: 60 minutes."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Corn Butter Farro",
+      "yield": "Serves 4",
+      "totalMinutes": 60,
+      "steps": [
+        {
+          "id": "saute-corn",
+          "title": "Sauté the corn and set half aside",
+          "instruction": "The one thing to promise is that you will season this well at each stage with salt and black pepper, and red pepper flakes too if you’d like more of a kick. With so few ingredients, the right level of seasoning makes an even bigger impact. Heat a medium (3-quart) saucepan over medium-high heat for about 1 minute. Once it is hot, add the butter and olive oil and let them warm. Add the corn and salt and sauté just until the corn softens a bit, 4 to 5 minutes. Scoop half of the corn into a food processor or blender and set it aside.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "unsalted butter"},
+            {"qty": "1 tablespoon", "also": "15 g", "item": "olive oil"},
+            {"qty": "3 cups", "also": "3 to 4 ears", "item": "fresh corn", "note": "kernels cut from the cobs"},
+            {"qty": "1 teaspoon", "item": "kosher salt"}
+          ],
+          "makes": ["corn in the pot", "corn in the blender"],
+          "source": ["11.1", "11.2", "12.1", "13.1", "14.1", "15.1", "24.1", "24.2", "24.3", "24.4"]
+        },
+        {
+          "id": "start-farro",
+          "title": "Start the onion and farro",
+          "instruction": "Add everything to the corn in the pot and cook, stirring, for 1 to 2 minutes, just to start softening the ingredients.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "corn in the pot"},
+            {"qty": "1 medium", "item": "onion", "note": "halved and thinly sliced"},
+            {"qty": "2 cloves", "item": "garlic", "note": "thinly sliced"},
+            {"qty": "1 cup", "also": "205 g", "item": "farro", "note": "semi-pearled"},
+            {"item": "black pepper", "note": "freshly ground"},
+            {"item": "red pepper flakes", "note": "to taste"}
+          ],
+          "makes": "pot of corn and farro",
+          "source": ["17.1", "18.1", "19.1", "20.1", "21.1", "24.5"]
+        },
+        {
+          "id": "simmer-farro",
+          "title": "Simmer the farro 30 minutes",
+          "instruction": "Add the water, salt and more black pepper and bring to a boil. Reduce the heat to a low simmer, cover, and cook until the farro is tender with a slight chew and the water has mostly absorbed, about 30 minutes. Cooking times vary between brands, so when in doubt, use the time on the package, be it 10-minute or 60-minute farro. If you’re getting a lead on dinner, this is a great time to pause: let it sit with the lid on for 1 to 2 hours, until needed, and rewarm it before going on.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"from": "pot of corn and farro"},
+            {"or": [{"qty": "3 cups", "also": "710 g", "item": "water"}, {"qty": "3 cups", "item": "broth"}]},
+            {"qty": "1 teaspoon", "item": "kosher salt"},
+            {"item": "black pepper", "note": "freshly ground"}
+          ],
+          "makes": "cooked farro",
+          "source": ["11.4", "16.1", "24.6", "24.7", "25.1", "25.2", "25.3"]
+        },
+        {
+          "id": "blend-corn-butter",
+          "during": "simmer-farro",
+          "title": "Blend the corn butter",
+          "instruction": "Add the butter to the corn in the food processor or blender. The correct amount is whatever is in your heart that day; both levels work. Blend until absolutely smooth. Taste and add more salt, blending to mix it in. The author usually adds the amount listed here.",
+          "ingredients": [
+            {"from": "corn in the blender"},
+            {"qty": "2 to 3 tablespoons", "item": "unsalted butter"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt", "note": "or to taste"}
+          ],
+          "makes": "corn butter",
+          "source": ["12.1", "15.1", "26.1", "26.2"]
+        },
+        {
+          "id": "stir-in-corn-butter",
+          "title": "Stir in the corn butter",
+          "instruction": "When the farro is tender, taste the mixture and adjust it as needed with more salt, black pepper or red pepper flakes. If you have a lot of leftover cooking liquid, hold back the grains with a slotted spoon and pour or ladle some off. With the pan off the heat, stir in the corn butter.",
+          "ingredients": [
+            {"from": "cooked farro"},
+            {"from": "corn butter"},
+            {"item": "kosher salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"},
+            {"item": "red pepper flakes", "note": "to taste"}
+          ],
+          "makes": "corn butter farro",
+          "source": ["27.1", "27.2", "27.3"]
+        },
+        {
+          "id": "serve",
+          "title": "Top and serve",
+          "instruction": "Transfer the farro to a serving bowl and finish it with the scallions or chives, and Parmesan if you wish. You could skip the Parmesan; the farro is plenty amazing without it.",
+          "ingredients": [
+            {"from": "corn butter farro"},
+            {"or": [{"qty": "2 tablespoons", "also": "20 g", "item": "scallions", "note": "minced"}, {"qty": "2 tablespoons", "also": "20 g", "item": "chives", "note": "minced"}]},
+            {"item": "Parmesan", "note": "grated, for serving", "optional": true}
+          ],
+          "source": ["4.8", "22.1", "23.1", "27.4"]
+        }
+      ],
+      "notes": [
+        {"text": "You can use broth in place of the water, but the author used water each time and didn’t feel that any flavor was missing.", "source": ["11.3"]},
+        {"text": "The whole corn stays lightly crunchy and sweet while the farro softens. The blended corn and butter make a creamy sauce that gives the farro a risotto-like decadence, but not heaviness.", "source": ["4.6", "4.7"]},
+        {"text": "The author had this as a main dish in mind. You can also have it with grilled sausages, or with an egg on top.", "source": ["98.1", "100.1"]},
+        {"text": "Barley works in the same amount. It cooks up a little softer. Check the cooking time on the package, but it is probably similar.", "source": ["81.1", "85.1", "85.2", "85.3"]},
+        {"text": "To make it gluten-free, the author says you might use short-grain brown rice, and that quinoa or brown rice could work.", "source": ["53.1", "60.1", "141.2", "141.3", "144.1"]},
+        {"text": "Frozen corn should be fine, a reader says in the comments, and the author agrees.", "source": ["66.1", "68.1", "68.2", "70.1"]}
+      ]
+    }
+  ]
+}

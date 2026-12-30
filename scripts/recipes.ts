@@ -91,6 +91,9 @@ const NUMBER_WORDS: Record<string, number> = { one: 1, two: 2, three: 3, four: 4
 
 /** "two and a half hours" and "an hour" as digits, so times written in words are compared too. */
 const digits = (s: string) => s
+  .replace(/\ban? (minute|hour|day) or (?:so|two)\b/gi, '1 or 2 $1s')
+  .replace(/\bthree[- ]quarters of an? /gi, '3/4 ')
+  .replace(/\b(?:the|an) (?:remaining|extra|additional|other) (?=(?:teaspoon|tablespoon|cup)\b)/gi, '1 ')
   .replace(/⁄/g, '/')
   .replace(/\b(forty-five|one|two|three|four|five|six|seven|eight|nine|ten|twelve|fifteen|twenty|thirty|forty)\b/gi, w => String(NUMBER_WORDS[w.toLowerCase()]))
   .replace(/(\d+) and a half\b/gi, '$1 1/2')
@@ -156,7 +159,7 @@ function leadingAmount(line: string): string | undefined {
 const FIELDS = {
   file: ['id', 'sourceHash', 'basis', 'title', 'description', 'totalMinutes', 'yield', 'corrections', 'misfits', 'readersSkipped', 'recipes'],
   recipe: ['name', 'yield', 'totalMinutes', 'steps', 'notes', 'readers'],
-  finding: ['says', 'notes', 'against', 'change'], change: ['step', 'replace', 'item', 'set', 'remove', 'add'],
+  finding: ['says', 'notes', 'against', 'change'], change: ['step', 'recipe', 'minutes', 'addStep', 'removeStep', 'replace', 'item', 'set', 'remove', 'add'],
   step: ['id', 'part', 'title', 'instruction', 'during', 'minutes', 'ingredients', 'makes', 'source'],
   advice: ['text', 'source'],
   misfit: ['source', 'problem', 'did'], minutes: ['active', 'wait'], food: ['qty', 'also', 'fixed', 'item', 'note', 'optional', 'unclear'], choice: ['or', 'also', 'note', 'optional'], made: ['from', 'qty', 'also', 'note'],
@@ -270,6 +273,7 @@ function check(overlay: Overlay, id: string): Result {
     // Each source line has to turn up as its own food with its own amounts. A second amount in
     // brackets or after a slash may be left out, since it says the same thing again.
     for (const { item } of source.flatMap(r => r.lines!)) {
+      if (/^(?:special )?equipment\b/i.test(item)) continue;
       const line = item.toLowerCase().replace(/[’‘]/g, "'");
       // A row's own names count before those of the broader foods above it, so dried sage does not claim the fresh sage.
       const fits = (b: Bought) => Math.max(0, ...names(b.item).filter(n => line.includes(n)).map(n => n.length + (ownNames(b.item).includes(n) ? 100 : 0)));
@@ -296,7 +300,10 @@ function check(overlay: Overlay, id: string): Result {
       const inLines = numbers(lines.join(' '));
       for (const b of mine) for (const n of numbers([b.also ?? []].flat().join(' '))) if (!inLines.has(n) && mine.length <= lines.length) errors.push(`${[b.also].flat().join(', ')} of ${b.item} is not in: ${lines.map(l => `"${l}"`).join(', ')}`);
       const inChoice = rows.some(r => r.choice && mine.includes(r.b));
-      const agree = totalsAgree(lines, mine);
+      // Water or oil that only a step mentions is a row too, but not part of the listed amount.
+      const inSteps = new Set(source.flatMap(r => r.steps).flatMap(s => measured(s.instruction)).map(m => m.n));
+      const listed = [mine, ...mine.filter(b => b.qty && measured(b.qty).some(m => inSteps.has(m.n))).map(x => mine.filter(b => b !== x))];
+      const agree = totalsAgree(lines, mine) === false ? (listed.some(l => totalsAgree(lines, l) === true) ? true : false) : totalsAgree(lines, mine);
       const here = new Set(strings([mine, totals.filter(t => (findFood(t.item) ?? t.item) === food)]).flatMap(measured).map(m => m.n));
       const gone = agree === undefined && lines.length > 1 ? lines.flatMap(l => measured(leadingAmount(l) ?? '')).filter(m => !here.has(m.n)) : [];
       if (gone.length) errors.push(`${gone.map(m => m.text).join(' and ')} of ${mine[0]!.item} is missing or changed`);
@@ -364,12 +371,13 @@ function check(overlay: Overlay, id: string): Result {
     const counts = numbers(cited.join(' '));
     for (const p of sentence(words)) for (const n of p.amount ? numbers(p.amount.text) : []) if (!counts.has(n)) look.push(`${where} has {${p.amount!.text}}, a number its source sentences do not have`);
     for (const p of sentence(words)) {
-      const bare = p.text?.match(/\b(?:\d+|two|three|four|five|six|eight|ten|twelve) (?!(?:minutes?|hours?|seconds?|days?|weeks?|inch|cm|mm|to|or|more|percent|sides?|times|bowls?|and|long|inches|°F)\b)[a-z]+/i);
+      const bare = p.text?.match(/\b(?:\d+|two|three|four|five|six|eight|ten|twelve) (?!(?:minutes?|hours?|seconds?|days?|weeks?|inch|cm|mm|to|or|more|percent|months?|by|sides?|times|bowls?|and|long|inches|°F)\b)[a-z]+/i);
       if (bare) look.push(`${where}: should "${bare[0]}" scale? If so, mark it {…}`);
     }
   }
   for (const [n, sentenceText] of original) {
-    if (/^(intro|page)\./.test(n) || !carried.has(n)) continue;
+    // An ingredient line that says "divided" has its amount spread over several steps.
+    if (/^(intro|page)\./.test(n) || !carried.has(n) || /\bdivided\b/i.test(sentenceText)) continue;
     const by = units(parts.filter(x => x.source?.includes(n)).map(({ source, ...x }) => x));
     for (const m of measured(stepText(sentenceText))) if (!by.has(m.n)) errors.push(`sentence ${n} says ${m.text}, but the step that cites it does not`);
   }
@@ -390,7 +398,7 @@ function check(overlay: Overlay, id: string): Result {
       for (const c of f.change ?? []) fields(c, 'change', where);
       const { recipe: changed, failed } = applyChanges(r, f.change ?? []);
       for (const c of failed) errors.push(`${where}: this change does not fit the recipe: ${JSON.stringify(c)}`);
-      for (const s of changed.steps) {
+      for (const s of changed.steps.filter((x, k) => JSON.stringify(x) !== JSON.stringify(r.steps[k]))) {
         marked(s.instruction, where);
         for (const b of (s.ingredients ?? []).flatMap(i => (isMade(i) ? [] : eachBought(i)))) {
           amountsOf(b, where);

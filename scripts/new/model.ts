@@ -114,9 +114,17 @@ export interface Finding {
   /** What to do to the recipe if the reader wants to follow it. */
   change?: Change[];
 }
-/** One edit to one step. Ingredients are found by the name the step gives them. */
+/** One edit. Ingredients are found by the name the step gives them, or made things by theirs. */
 export interface Change {
-  step: string;
+  /** The step to edit. Left out when `recipe` is set. */
+  step?: string;
+  /** New values for the whole recipe, when a change alters how long it takes or how much it makes. */
+  recipe?: { yield?: string; totalMinutes?: number };
+  /** New times for the step. */
+  minutes?: Step['minutes'];
+  /** A new step to put after this one. */
+  addStep?: Step;
+  removeStep?: boolean;
   /** Words in the title or instruction, and what to put in their place. */
   replace?: [string, string];
   item?: string;
@@ -131,10 +139,14 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
   const copy: Recipe = JSON.parse(JSON.stringify(recipe));
   const failed: Change[] = [];
   for (const c of changes) {
+    if (c.recipe) { Object.assign(copy, c.recipe); continue; }
     const step = copy.steps.find(s => s.id === c.step);
-    const named = (i: StepIngredient) => !isMade(i) && eachBought(i).some(b => b.item === c.item);
+    const named = (i: StepIngredient) => (isMade(i) ? i.from === c.item : eachBought(i).some(b => b.item === c.item));
     const at = step?.ingredients?.findIndex(named) ?? -1;
     if (!step) failed.push(c);
+    else if (c.minutes) step.minutes = c.minutes;
+    else if (c.addStep) copy.steps.splice(copy.steps.indexOf(step) + 1, 0, c.addStep);
+    else if (c.removeStep) copy.steps.splice(copy.steps.indexOf(step), 1);
     else if (c.replace) {
       const [from, to] = c.replace;
       const field = step.instruction.includes(from) ? 'instruction' : step.title?.includes(from) ? 'title' : undefined;
@@ -143,7 +155,7 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
     } else if (c.add) (step.ingredients ??= []).push(c.add);
     else if (at < 0) failed.push(c);
     else if (c.remove) step.ingredients!.splice(at, 1);
-    else if (c.set) {
+    else if (c.set && !isMade(step.ingredients![at]!)) {
       const row = eachBought(step.ingredients![at] as Bought | Choice).find(b => b.item === c.item)! as unknown as Record<string, unknown>;
       for (const [field, value] of Object.entries(c.set)) if (value === null) delete row[field]; else row[field] = value;
     }

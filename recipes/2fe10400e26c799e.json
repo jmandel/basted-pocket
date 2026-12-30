@@ -1,0 +1,255 @@
+{
+  "id": "2fe10400e26c799e",
+  "sourceHash": "adb34cf66664",
+  "misfits": [
+    {
+      "source": "Lightly grease a 9-by-5-inch loaf pan … leaving an overhang on the longer sides to create a sling",
+      "problem": "There is no place for equipment, and doubling the recipe means two pans, which nothing says.",
+      "did": "Named the pan in the step. A reader finding says that doubling makes two loaves."
+    },
+    {
+      "source": "Used brewed coffee … for the chocolate slurry, and made that at the [beginning], so it had plenty of time to get chocolatey (reader note 25)",
+      "problem": "A change cannot move part of a step earlier.",
+      "did": "Reported it without a change."
+    },
+    {
+      "source": "I made 12 muffin with this recipe - baked it at 350 degrees for ~20 min (reader note 21)",
+      "problem": "A change would have to rewrite the pan step, the filling step and the yield. The note does not say how the tin was prepared, and a change cannot alter the yield.",
+      "did": "Reported it without a change, though the baking time alone is specific enough."
+    },
+    {
+      "source": "I too added the espresso to the chocolate mixture; I added instant coffee to my cocoa mix (reader notes 26 and 2)",
+      "problem": "Five readers did this and none gives an amount, so the most popular addition cannot be ticked.",
+      "did": "Reported it without a change."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Pumpkin Marble Loaf",
+      "yield": "Serves 8 to 10",
+      "totalMinutes": 90,
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "title": "Heat the oven and prepare the pan",
+          "instruction": "Heat the oven to 350°F. Lightly grease a 9-by-5-inch loaf pan with some melted butter. Line it with parchment paper, leaving an overhang on the longer sides to create a sling. Lightly butter the parchment too.",
+          "ingredients": [{"item": "unsalted butter", "note": "melted, for greasing the pan and parchment"}],
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "whisk-pumpkin-base",
+          "title": "Whisk the pumpkin base",
+          "instruction": "In a large bowl, whisk together the sugar, baking powder, baking soda and salt. Add the pumpkin purée, sour cream, egg and vanilla and whisk until combined. Add the melted butter and whisk until smooth.",
+          "ingredients": [
+            {"qty": "1 cup", "also": "218 g", "item": "granulated sugar"},
+            {"qty": "1 1/4 teaspoons", "item": "baking powder"},
+            {"qty": "1/2 teaspoon", "item": "baking soda"},
+            {"qty": "1/2 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"},
+            {"qty": "3/4 cup", "also": "188 g", "item": "canned pumpkin purée"},
+            {"qty": "2/3 cup", "also": "162 g", "item": "sour cream"},
+            {"qty": "1 large", "item": "egg"},
+            {"qty": "2 1/2 teaspoons", "item": "vanilla extract"},
+            {"qty": "1/2 cup", "also": "112 g", "item": "unsalted butter", "note": "melted"}
+          ],
+          "makes": "pumpkin base",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "mix-in-flour",
+          "title": "Mix in the flour",
+          "instruction": "Using a flexible spatula, mix the flour into the pumpkin base until just combined and no dry bits remain.",
+          "ingredients": [{"qty": "1 3/4 cups", "also": "228 g", "item": "all-purpose flour"}, {"from": "pumpkin base"}],
+          "makes": "plain pumpkin batter",
+          "source": ["3.1"]
+        },
+        {
+          "id": "make-chocolate-batter",
+          "title": "Make the chocolate batter",
+          "instruction": "In a separate medium bowl, whisk the cocoa powder and warm water together until the cocoa has dissolved. Add the measured part of the plain pumpkin batter and whisk until just combined. Only about a third of the batter goes into the chocolate, so that it does not overwhelm the pumpkin.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "Dutch-process cocoa powder"},
+            {"qty": "3 tablespoons", "item": "water", "note": "warm"},
+            {"from": "plain pumpkin batter", "qty": "1 1/4 cups", "also": "330 g"}
+          ],
+          "makes": "chocolate batter",
+          "source": ["4.1", "4.2", "intro.3"]
+        },
+        {
+          "id": "add-cinnamon",
+          "title": "Add the cinnamon to the pumpkin batter",
+          "instruction": "Add the cinnamon to the plain pumpkin batter left in the large bowl and mix until just incorporated.",
+          "ingredients": [{"qty": "3/4 teaspoon", "item": "ground cinnamon"}, {"from": "plain pumpkin batter", "qty": "the rest"}],
+          "makes": "cinnamon pumpkin batter",
+          "source": ["5.1"]
+        },
+        {
+          "id": "fill-and-swirl",
+          "title": "Fill the pan and swirl",
+          "instruction": "Using {=2} spoons, drop alternating scoops of the two batters into the prepared loaf pan. Drag a skewer, toothpick or thin chopstick through the batters to swirl them. Take care not to swirl too much, so the batters stay distinct.",
+          "ingredients": [{"from": "chocolate batter"}, {"from": "cinnamon pumpkin batter"}],
+          "makes": "marbled batter",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "bake",
+          "title": "Bake 50 to 60 minutes",
+          "instruction": "Bake until a toothpick inserted into the center comes out clean, 50 to 60 minutes.",
+          "minutes": {"wait": 50},
+          "ingredients": [{"from": "marbled batter"}],
+          "makes": "baked loaf",
+          "source": ["7.1"]
+        },
+        {
+          "id": "cool-and-serve",
+          "title": "Cool in the pan, then lift out and serve",
+          "instruction": "Set the pan on a wire rack and let the cake cool in it. When you are ready to serve, lift the cake out by the overhanging parchment paper and move it to a serving platter or cutting board.",
+          "ingredients": [{"from": "baked loaf"}],
+          "source": ["8.1", "8.2"]
+        }
+      ],
+      "notes": [
+        {"text": "The cooled loaf keeps for up to 4 days at room temperature, tightly wrapped in plastic wrap or in an airtight container. The butter and sour cream give it a soft, plush crumb that stays moist for days.", "source": ["8.3", "intro.2"]}
+      ],
+      "readers": [
+        {
+          "says": "Brewed coffee in place of the warm water in the chocolate batter is a favorite. Four readers did this, and all of them loved the loaf. One mixes the coffee and cocoa at the very start, to give it time to get chocolatey.",
+          "notes": [9, 11, 19, 25],
+          "change": [
+            {"step": "make-chocolate-batter", "item": "water", "set": {"item": "brewed coffee"}},
+            {"step": "make-chocolate-batter", "replace": ["cocoa powder and warm water", "cocoa powder and warm coffee"]}
+          ]
+        },
+        {
+          "says": "Several readers add espresso powder or instant coffee to the cocoa mixture, though none says how much. One of them still found the loaf a bit bland.",
+          "notes": [2, 17, 23, 26, 8]
+        },
+        {
+          "says": "Greek yogurt works in place of the sour cream. Five readers used it, one of them full-fat, and were happy with the loaf.",
+          "notes": [12, 16, 19, 25, 30, 18],
+          "change": [
+            {"step": "whisk-pumpkin-base", "item": "sour cream", "set": {"item": "Greek yogurt", "also": null}},
+            {"step": "whisk-pumpkin-base", "replace": ["sour cream", "Greek yogurt"]}
+          ]
+        },
+        {
+          "says": "Quark and skyr have also worked in place of the sour cream, for a reader who baked the loaf three times in a week.",
+          "notes": [14]
+        },
+        {
+          "says": "Ricotta can go in too. One reader added just under 80 grams to use it up and loved the cake, and may try using only ricotta next time. Another used half Greek yogurt and half ricotta for the sour cream.",
+          "notes": [27, 10],
+          "change": [
+            {"step": "whisk-pumpkin-base", "add": {"qty": "scant 80 g", "item": "ricotta"}},
+            {"step": "whisk-pumpkin-base", "replace": ["sour cream, egg", "sour cream, ricotta, egg"]}
+          ]
+        },
+        {
+          "says": "The spice is mild. Several readers would add more cinnamon or other fall spices, and one found the loaf a bit bland. One went up to a full teaspoon of cinnamon. Another says the hint of cinnamon is perfect as it is.",
+          "notes": [25, 17, 18, 30, 8],
+          "against": [2],
+          "change": [{"step": "add-cinnamon", "item": "ground cinnamon", "set": {"qty": "1 teaspoon"}}]
+        },
+        {
+          "says": "Two readers added cardamom to the pumpkin batter. One of them used 1/4 teaspoon, with 1/4 teaspoon of nutmeg, and says the result is more sophisticated and more “adult”, though their children loved it too.",
+          "notes": [19, 9],
+          "change": [
+            {"step": "add-cinnamon", "add": {"qty": "1/4 teaspoon", "item": "ground cardamom"}},
+            {"step": "add-cinnamon", "add": {"qty": "1/4 teaspoon", "item": "ground nutmeg"}},
+            {"step": "add-cinnamon", "replace": ["Add the cinnamon", "Add the cinnamon, cardamom and nutmeg"]}
+          ]
+        },
+        {
+          "says": "For Halloween, one reader added 1/4 teaspoon each of nutmeg and ginger and a handful of golden raisins to the pumpkin batter, and a handful of dark chocolate chips to the chocolate batter. They topped the loaf with 1 tablespoon of sugar mixed with 1 tablespoon of cocoa powder, and call this even better than the original.",
+          "notes": [4],
+          "change": [
+            {"step": "add-cinnamon", "add": {"qty": "1/4 teaspoon", "item": "ground nutmeg"}},
+            {"step": "add-cinnamon", "add": {"qty": "1/4 teaspoon", "item": "ground ginger"}},
+            {"step": "add-cinnamon", "add": {"qty": "1 handful", "item": "golden raisins"}},
+            {"step": "add-cinnamon", "replace": ["Add the cinnamon", "Add the cinnamon, nutmeg, ginger and raisins"]},
+            {"step": "make-chocolate-batter", "add": {"qty": "1 handful", "item": "dark chocolate chips"}},
+            {"step": "make-chocolate-batter", "replace": ["whisk until just combined.", "whisk until just combined. Mix in the chocolate chips."]}
+          ]
+        },
+        {
+          "says": "The pumpkin flavor is not strong. One reader says it takes a back seat to the chocolate, and another prefers it that way. A third used a full cup of pumpkin and found the loaf delicious.",
+          "notes": [30, 23, 25],
+          "change": [{"step": "whisk-pumpkin-base", "item": "canned pumpkin purée", "set": {"qty": "1 cup", "also": null}}]
+        },
+        {
+          "says": "One reader used fresh pumpkin, which they feel keeps any pumpkin recipe lighter, and found the loaf perfect.",
+          "notes": [13]
+        },
+        {
+          "says": "It is not a very sweet cake, several readers say with approval. One cut the sugar to 3/4 cup and called the loaf perfection. Another halved the sugar, along with several other changes.",
+          "notes": [16, 10, 19, 27, 30],
+          "change": [{"step": "whisk-pumpkin-base", "item": "granulated sugar", "set": {"qty": "3/4 cup", "also": null}}]
+        },
+        {
+          "says": "It can come out low. One reader’s loaf was only about 2 1/2 inches at its highest. Another had very little rise after cutting the sugar to 1/3 cup and the butter to 1/4 cup, and wondered whether that was why.",
+          "notes": [3, 5]
+        },
+        {
+          "says": "It may need longer in the oven. One reader’s took more than an hour, and another’s slightly longer than the recipe says. Be sure to test it, the first one says.",
+          "notes": [30, 9]
+        },
+        {
+          "says": "Readers prefer a chopstick or a skewer to a toothpick for swirling. Two readers used a chopstick, two a wooden skewer and one a metal one, and all liked the result. One says definitely not to try it with a toothpick.",
+          "notes": [17, 11, 22, 23, 26],
+          "change": [{"step": "fill-and-swirl", "replace": ["Drag a skewer, toothpick or thin chopstick", "Drag a skewer or thin chopstick"]}]
+        },
+        {
+          "says": "One reader found the batter so thick that the two were hard to swirl. Another did not find it too thick: they dropped in spoonfuls like a checkerboard and swirled them with a thin wooden skewer.",
+          "notes": [28],
+          "against": [23]
+        },
+        {
+          "says": "The cocoa and water may not turn into a liquid. One reader had hardly a slurry at all and wondered whether 3 tablespoons of water is enough.",
+          "notes": [6]
+        },
+        {
+          "says": "It was moist for one reader who made it as written, with espresso powder added, and not as moist as hoped for another who did the same.",
+          "notes": [26],
+          "against": [8]
+        },
+        {
+          "says": "Gluten-free flour works, say two readers. A third used King Arthur Gluten-Free Measure for Measure Flour.",
+          "notes": [1, 17, 24],
+          "change": [{"step": "mix-in-flour", "item": "all-purpose flour", "set": {"item": "gluten-free flour", "also": null}}]
+        },
+        {
+          "says": "One reader used up two bananas and some coconut yogurt, apparently in place of the pumpkin and the sour cream. They left out the spices and scattered some chocolate chips on top, and it came out beautifully. They think it could be made vegan.",
+          "notes": [15]
+        },
+        {
+          "says": "Browning the butter is one reader’s suggestion for more flavor. They do not say whether they tried it.",
+          "notes": [18],
+          "change": [
+            {"step": "whisk-pumpkin-base", "item": "unsalted butter", "set": {"note": "melted and browned"}},
+            {"step": "whisk-pumpkin-base", "replace": ["Add the melted butter", "Add the browned butter"]}
+          ]
+        },
+        {
+          "says": "One reader put a seed and nut crumble on top of the loaf and found it very good. Another thinks chopped pecans would be a nice addition.",
+          "notes": [7, 30]
+        },
+        {
+          "says": "It makes 12 muffins. One reader baked them at 350°F for about 20 minutes and iced some of them with Nutella.",
+          "notes": [21]
+        },
+        {
+          "says": "The recipe doubles easily for 2 loaves, and that uses almost a whole can of pumpkin, one reader says. Another doubled it, forgot to double the flour, and ended up with something like a soft, very buttery bread pudding.",
+          "notes": [30, 10]
+        },
+        {
+          "says": "Read the recipe all the way through first, one reader says. Some things seem out of order, but they are where they belong.",
+          "notes": [12]
+        },
+        {
+          "says": "Readers serve it for breakfast, with tea, or as dessert with ice cream, pumpkin ice cream in one case. One family asked for it at Thanksgiving in place of pumpkin pie.",
+          "notes": [11, 22]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [20, 29]
+}

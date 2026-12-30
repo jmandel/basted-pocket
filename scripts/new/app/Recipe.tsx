@@ -8,6 +8,7 @@ import { applyChanges, formatMinutes, isMade, madeBy, shoppingList, type Finding
 import { scaleText, scaleYield } from '../scale.ts';
 import { Header } from './Header.tsx';
 import { useBeforePaint } from './Home.tsx';
+import { Photo } from './Photo.tsx';
 import { createCooking, usePrefs } from './store.ts';
 
 /** Everything a recipe page shows, embedded in it so the page can redraw itself. */
@@ -19,7 +20,8 @@ export interface RecipeData {
   author?: string;
   description?: string;
   tags: string[];
-  image?: boolean;
+  /** Widths of the full photo. */
+  image?: number[];
   minutes?: number;
   yield?: string;
   video?: string;
@@ -68,17 +70,20 @@ export function RecipePage({ data: d }: { data: RecipeData }) {
 
   const only = d.recipes.length === 1;
   const factor = only ? cooking.scale[0] ?? 1 : 1;
+  // A change a reader ticked can alter these too.
+  const minutes = only ? recipes[0]!.recipe.totalMinutes ?? d.minutes : d.minutes;
+  const serves = only ? recipes[0]!.recipe.yield ?? d.yield : d.yield;
   return (
     <>
       <Header label="Search recipes" />
       <main className="wrap page">
         <div className={d.image ? 'lead' : 'lead bare'}>
-          {d.image && <img src={`img/${d.id}-800.avif`} srcSet={`img/${d.id}-400.avif 400w, img/${d.id}-600.avif 600w, img/${d.id}-800.avif 800w`} sizes="(max-width: 48rem) 100vw, 34rem" alt="" width={800} height={533} />}
+          {d.image && <Photo id={d.id} widths={d.image} sizes="(max-width: 48rem) calc(100vw - 2rem), 34rem" />}
           <div>
             <h1>{d.title}</h1>
             <p className="meta">
-              {d.minutes ? <b>{formatMinutes(d.minutes)}</b> : null}
-              {d.yield && <b>{scaleYield(d.yield, factor)}</b>}
+              {minutes ? <b>{formatMinutes(minutes)}</b> : null}
+              {serves && <b>{scaleYield(serves, factor)}</b>}
               <span>{d.author && `${d.author}, `}<a href={d.url}>{d.source}</a></span>
               {d.video && <a href={d.video}>Video</a>}
             </p>
@@ -164,7 +169,7 @@ const words = (text: string, how: Reading) => sentence(text).map(p => p.text ?? 
 
 function rowText(v: View, how: Reading): string {
   const also = v.also && !inGrams(v.amount, how) ? `, ${say(v.also, how)}` : '';
-  const note = v.note ? `, ${v.note}` : '';
+  const note = v.note ? `, ${words(v.note, how)}` : '';
   return v.detail ? v.detail.map(p => piece(p, how)).join('') + also + note : [v.amount && say(v.amount, how), foodName(v, how)].filter(Boolean).join(' ') + also + note;
 }
 
@@ -176,7 +181,7 @@ function Row({ v, how, changed }: { v: View; how: Reading; changed?: boolean }) 
       <span className="food">
         <b>{foodName(v, how)}</b>
         {v.also && !inGrams(v.amount, how) && `, ${say(v.also, how)}`}
-        {v.note && <span className="note">, {v.note}</span>}
+        {v.note && <span className="note">, {words(v.note, how)}</span>}
         {v.amount?.fixed && <span className="note">, the same for any number of servings</span>}
         {v.detail && <span className="detail">{v.detail.map(p => piece(p, how)).join('')}</span>}
       </span>
@@ -233,7 +238,7 @@ function RecipeSection({ n, data: d, base, recipe: r, failed, chosen, only, useC
             <Fragment key={s.id ?? k}>
               {s.part && s.part !== r.steps[k - 1]?.part && <li className="group">{s.part}</li>}
               <StepItem step={s} k={k} recipe={r} original={d.original} how={how} theirs={wording === 'theirs'} done={done(k)} next={last >= 0 && k === last + 1}
-                changed={r !== base && JSON.stringify(s) !== JSON.stringify(base.steps[k])} onTick={() => toggle('ticks', `${n}s${k}`)} />
+                changed={JSON.stringify(s) !== JSON.stringify(base.steps.find(x => x.id === s.id))} onTick={() => toggle('ticks', `${n}s${k}`)} />
             </Fragment>
           ))}</ol>
           {r.notes?.map((t, k) => <p className="keep" key={k}>{wordsOf(t.text, t.source, d.original, how, wording === 'theirs')}</p>)}
@@ -281,11 +286,11 @@ function Findings({ n, readers, chosen, failed, useCooking }: { n: number; reade
   const clash = chosen.filter(f => f.change?.some(c => failed.includes(c)));
   return (
     <details className="readers" open={chosen.length > 0 || undefined}>
-      <summary>What cooks found{chosen.length > 0 && ` (${chosen.length} used here)`}</summary>
+      <summary>What readers found{chosen.length > 0 && ` (${chosen.length} used here)`}</summary>
       {readers.some(f => f.change) && <p className="note">Tick one to change the recipe on this page.</p>}
       <ul>{readers.map((f, k) => {
-        const cooks = f.notes.length + (f.against?.length ?? 0);
-        const text = <span>{f.says} <span className="note">{cooks === 1 ? '1 cook' : `${cooks} cooks`}</span></span>;
+        const count = f.notes.length + (f.against?.length ?? 0);
+        const text = <span>{f.says} <span className="note">{count === 1 ? '1 comment' : `${count} comments`}</span></span>;
         const name = `${n}.${k}`;
         return <li key={k}>{f.change ? <label><input className="tick" type="checkbox" checked={applied.includes(name)} onChange={() => toggle('applied', name)} />{text}</label> : text}</li>;
       })}</ul>

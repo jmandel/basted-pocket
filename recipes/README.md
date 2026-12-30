@@ -118,7 +118,7 @@ Record it whenever you had to bend something: an amount left in a sentence, a no
 - **Say how sure it is** in plain words: one reader, several, most. Say when they had not tried it.
 - **Keep it theirs.** Report what they did and found. Do not turn one kitchen's result into a rule or add your own advice.
 - **Every note is accounted for,** cited by a finding or listed in `readersSkipped`, so leaving something out is a decision and not an oversight.
-- **`change`** is there when a finding could be applied to the recipe, so a reader can tick it. It names the step and says exactly what to do: `replace` words in the instruction or title, `set` fields on an ingredient (`"item": "sour cream", "set": { "item": "Greek yogurt" }`), `add` one, or `remove` one, as `true`. Only include it when the note is specific enough to follow; "less salt" is a finding without a change, "half the salt" can have one.
+- **`change`** is there when a finding could be applied to the recipe, so a reader can tick it. It names the step and says exactly what to do: `replace` words in the instruction or title, `set` fields on an ingredient (`"item": "sour cream", "set": { "item": "Greek yogurt" }`), `add` one, or `remove` one, as `true`. It can also give the step new `minutes`, put a new step after it with `addStep`, or drop it with `removeStep`, and `{ "recipe": { "yield": "...", "totalMinutes": 60 } }` changes the whole recipe's. To replace an either/or, remove it by the name of any option and add the new row. Only include it when the note is specific enough to follow; "less salt" is a finding without a change, "half the salt" can have one.
 
 ## Foods
 
