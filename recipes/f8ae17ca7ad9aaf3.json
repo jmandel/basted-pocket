@@ -1,0 +1,335 @@
+{
+  "id": "f8ae17ca7ad9aaf3",
+  "sourceHash": "609b243e3703",
+  "recipes": [
+    {
+      "name": "Miso Mushroom and Leek Pasta",
+      "yield": "Serves 4",
+      "totalMinutes": 40,
+      "equipment": [
+        {"item": "large pot", "qty": "1"},
+        {"item": "Dutch oven or deep 12-inch skillet", "qty": "1"},
+        {"item": "colander"}
+      ],
+      "steps": [
+        {
+          "id": "boil-water",
+          "title": "Boil the pasta water",
+          "instruction": "Bring a large pot of salted water to a boil.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"item": "water", "note": "for the pot"},
+            {"item": "salt", "note": "for the pasta water"}
+          ],
+          "makes": "boiling salted water",
+          "source": ["1.1"]
+        },
+        {
+          "id": "cook-leeks",
+          "during": "boil-water",
+          "title": "Soften the leeks",
+          "instruction": "Heat the oil in a Dutch oven or deep 12-inch skillet over medium-high heat until shimmering. Add the leeks, season with salt, and cook, stirring often, until softened, about 5 minutes. If they look dry at any point, add a drizzle of oil.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "2 medium", "also": "about 2 cups", "item": "leeks", "note": "trimmed, white and light green parts thinly sliced"},
+            {"item": "salt", "note": "for seasoning"},
+            {"item": "olive oil", "note": "more, as needed, if the leeks look dry"}
+          ],
+          "makes": "softened leeks",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "brown-mushrooms",
+          "title": "Brown the mushrooms",
+          "instruction": "Add the mushrooms to the leeks and season lightly with salt. Cook, stirring every 2 minutes, until the mushrooms have browned, about 10 minutes. If they are done before the pasta, turn the heat down to low.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"from": "softened leeks"},
+            {"qty": "1 1/2 pounds", "item": "fresh mushrooms", "note": "such as cremini, shiitake and/or oyster mushrooms, stemmed and sliced"},
+            {"item": "salt", "note": "for seasoning lightly"}
+          ],
+          "makes": "mushrooms and leeks",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "cook-pasta",
+          "during": "brown-mushrooms",
+          "title": "Cook the pasta, saving some of the water",
+          "instruction": "When the water is ready, add the pasta and cook until al dente. Halfway through, reserve {1 cup} of the cooking water and let it cool slightly on the counter. Drain the pasta in a colander. If it is done before the mushrooms, drizzle it with olive oil.",
+          "ingredients": [
+            {"from": "boiling salted water"},
+            {"qty": "1 pound", "item": "short pasta", "note": "such as ziti or cavatappi"},
+            {"item": "olive oil", "note": "more, for drizzling, if the pasta is done first"}
+          ],
+          "asides": [{"kind": "know", "text": "A farro, spelt or whole-wheat pasta would nicely complement the earthy flavors of this dish."}],
+          "makes": ["cooked pasta", "reserved pasta water"],
+          "source": ["4.1", "4.2", "4.3", "intro.3"]
+        },
+        {
+          "id": "make-sauce",
+          "title": "Make the sauce and coat the pasta",
+          "instruction": "When both the mushrooms and pasta are done, stir the miso into the reserved pasta water until mostly dissolved. Add it to the Dutch oven or skillet over medium-high heat, along with the pasta, cheese and vinegar. Stir vigorously until a cheesy sauce forms and coats the noodles, 1 to 2 minutes. Take the pan off the heat. Taste, and season with more vinegar if needed.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "mushrooms and leeks"},
+            {"from": "reserved pasta water"},
+            {"qty": "2 tablespoons", "item": "white miso"},
+            {"from": "cooked pasta"},
+            {"qty": "3/4 cup", "item": "Parmesan", "note": "grated"},
+            {"or": [
+              {"qty": "1 tablespoon", "item": "sherry vinegar", "note": "plus more to taste"},
+              {"qty": "1 tablespoon", "item": "red wine vinegar", "note": "plus more to taste"}
+            ]}
+          ],
+          "makes": "sauced pasta",
+          "source": ["5.1", "5.2", "5.3", "intro.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Garnish and serve",
+          "instruction": "Garnish with the parsley and more cheese, and serve with a final drizzle of oil.",
+          "ingredients": [
+            {"from": "sauced pasta"},
+            {"qty": "1 tablespoon", "item": "fresh parsley", "note": "leaves and tender stems, chopped"},
+            {"item": "Parmesan", "note": "grated, more, for garnishing"},
+            {"item": "olive oil", "note": "more, for drizzling"}
+          ],
+          "source": ["6.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is a rich, layered pasta. Leeks and mushrooms are its core flavors. The miso and the vinegar both work to amplify the savory, umami notes of the mushrooms, and the miso completes the dish: with the starchy pasta water and Parmesan, it makes a quick sauce that coats the noodles.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader says it is impossible to brown this many mushrooms at once, because they steam, and the leeks get destroyed. They would brown the mushrooms in two batches, then sauté the leeks, add the mushrooms and carry on with the recipe. Another did brown the mushrooms first, in two batches, and found the dish fantastic.",
+          "tried": [13],
+          "said": [23],
+          "change": [
+            {
+              "step": "boil-water",
+              "addStep": {
+                "id": "brown-mushrooms-first",
+                "during": "boil-water",
+                "title": "Brown the mushrooms in two batches",
+                "instruction": "Heat some oil in the Dutch oven or deep 12-inch skillet over medium-high heat until shimmering. Add half of the mushrooms and cook, stirring every 2 minutes, until browned. Take them out, and brown the other half in the same way. Take those out too, and set all the mushrooms aside.",
+                "ingredients": [
+                  {"item": "olive oil", "note": "for browning the mushrooms, amount not given"},
+                  {"qty": "1 1/2 pounds", "item": "fresh mushrooms", "note": "such as cremini, shiitake and/or oyster mushrooms, stemmed and sliced"}
+                ],
+                "makes": "browned mushrooms"
+              }
+            },
+            {"step": "brown-mushrooms", "item": "fresh mushrooms", "remove": true},
+            {"step": "brown-mushrooms", "add": {"from": "browned mushrooms"}},
+            {"step": "brown-mushrooms", "replace": ["Brown the mushrooms", "Add the browned mushrooms"]},
+            {
+              "step": "brown-mushrooms",
+              "replace": [
+                "Add the mushrooms to the leeks and season lightly with salt. Cook, stirring every 2 minutes, until the mushrooms have browned, about 10 minutes. If they are done before the pasta,",
+                "Add the browned mushrooms to the leeks and season lightly with salt. If the pasta is not done yet,"
+              ]
+            },
+            {"step": "brown-mushrooms", "minutes": null}
+          ]
+        },
+        {
+          "says": "One reader made it as written. The leeks dried out, but the mushrooms moistened them again, and the pan never got dry enough to brown anything. The sauce was gray and mushy. Next time they will take the leeks out once they are soft and dry, brown the mushrooms on their own, then put the leeks back.",
+          "tried": [30],
+          "change": [
+            {"step": "cook-leeks", "replace": ["If they look dry at any point, add a drizzle of oil.", "If they look dry at any point, add a drizzle of oil. Take the leeks out of the pan and set them aside."]},
+            {"step": "brown-mushrooms", "replace": ["Add the mushrooms to the leeks and season", "Add the mushrooms to the empty pan and season"]},
+            {"step": "brown-mushrooms", "replace": ["about 10 minutes. If", "about 10 minutes. Put the leeks back in the pan. If"]}
+          ]
+        },
+        {
+          "says": "For drier, crisper mushrooms that are not watery, one reader says to cook them first, without salt, until they are as brown as you like.",
+          "said": [16]
+        },
+        {
+          "says": "The dish tasted borderline watery to one reader, who used more mushrooms than the recipe calls for, and regular white ones in place of shiitake and oyster. They gave up a ton of water and never browned as they should have. Next time the reader will stick with meatier mushrooms.",
+          "tried": [26]
+        },
+        {
+          "says": "One reader used shiitakes in a nonstick pan. For the mushrooms to roast, they say, you must leave them alone and stir only every 2 minutes, as the recipe says.",
+          "tried": [24]
+        },
+        {
+          "says": "One reader could not get the sauce creamy enough to coat all of the pasta, and had creamy clumps of cheese, though the flavor was great. Another says that the Parmesan should not clump if you distribute it fairly evenly and toss the pasta like a salad, with a fork or spatula and a wooden spoon.",
+          "tried": [1, 24]
+        },
+        {
+          "says": "One reader avoided clumps, and got a nice creamy sauce, by adding the cheese bit by bit at the very end while stirring vigorously.",
+          "tried": [21],
+          "change": [
+            {"step": "make-sauce", "replace": ["along with the pasta, cheese and vinegar. Stir vigorously until a cheesy sauce forms", "along with the pasta and vinegar. At the very end, add the cheese bit by bit, stirring vigorously until a cheesy sauce forms"]}
+          ]
+        },
+        {
+          "says": "For a nice creamy sauce, one reader cooked the pasta in just enough water to cover it, which concentrates the starch. It is important not to salt the water too heavily, they say, because the salt concentrates too as the water boils down.",
+          "tried": [5],
+          "change": [
+            {"step": "boil-water", "replace": ["Bring a large pot of salted water to a boil.", "Bring a pot of salted water to a boil, using just enough water to cover the pasta. Do not salt it too heavily, because the salt concentrates as the water boils down."]},
+            {"step": "boil-water", "item": "water", "set": {"note": "just enough to cover the pasta"}},
+            {"step": "boil-water", "item": "salt", "set": {"note": "for the pasta water, not too much"}}
+          ]
+        },
+        {
+          "says": "The same reader finished cooking the pasta in the pan, with the mushrooms, leeks and a bit of pasta water. Then, off the heat, they stirred in only 1/2 cup of the water, mixed with the miso, cheese and parsley.",
+          "tried": [5],
+          "change": [
+            {"step": "cook-pasta", "replace": ["cook until al dente.", "cook until almost al dente."]},
+            {
+              "step": "make-sauce",
+              "replace": [
+                "When both the mushrooms and pasta are done, stir the miso into the reserved pasta water until mostly dissolved. Add it to the Dutch oven or skillet over medium-high heat, along with the pasta, cheese and vinegar. Stir vigorously until a cheesy sauce forms and coats the noodles, 1 to 2 minutes. Take the pan off the heat. Taste,",
+                "When the mushrooms are done and the pasta is almost al dente, add the pasta to the Dutch oven or skillet with a bit of the reserved pasta water, and cook until al dente. Stir the miso into {1/2 cup} of the reserved pasta water until mostly dissolved, then mix in the cheese and parsley. Take the pan off the heat, and stir in the miso mixture and the vinegar. Taste,"
+              ]
+            },
+            {"step": "make-sauce", "minutes": null},
+            {"step": "make-sauce", "add": {"qty": "1 tablespoon", "item": "fresh parsley", "note": "leaves and tender stems, chopped"}},
+            {"step": "serve", "item": "fresh parsley", "remove": true},
+            {"step": "serve", "replace": ["Garnish with the parsley and more cheese", "Garnish with more cheese"]}
+          ]
+        },
+        {
+          "says": "One reader who does not tolerate dairy well leaves out the Parmesan, and so has no trouble with clumping. They use Miso Man miso, and call the recipe restaurant quality.",
+          "tried": [4],
+          "change": [
+            {"step": "make-sauce", "item": "Parmesan", "remove": true},
+            {"step": "make-sauce", "replace": ["along with the pasta, cheese and vinegar. Stir vigorously until a cheesy sauce forms and coats", "along with the pasta and vinegar. Stir vigorously until a sauce forms and coats"]},
+            {"step": "serve", "item": "Parmesan", "remove": true},
+            {"step": "serve", "replace": ["with the parsley and more cheese, and", "with the parsley, and"]}
+          ]
+        },
+        {
+          "says": "For a creamy sauce without dairy, one reader blends the miso and pasta water with a handful of cashews and some nutritional yeast. They make it at least twice a month.",
+          "tried": [3],
+          "change": [
+            {"step": "make-sauce", "item": "Parmesan", "remove": true},
+            {"step": "make-sauce", "add": {"qty": "1 handful", "item": "cashews"}},
+            {"step": "make-sauce", "add": {"item": "nutritional yeast", "note": "amount not given"}},
+            {"step": "make-sauce", "replace": ["stir the miso into the reserved pasta water until mostly dissolved.", "blend the miso and reserved pasta water with the cashews and nutritional yeast."]},
+            {"step": "make-sauce", "replace": ["along with the pasta, cheese and vinegar. Stir vigorously until a cheesy sauce forms", "along with the pasta and vinegar. Stir vigorously until a creamy sauce forms"]},
+            {"step": "serve", "item": "Parmesan", "remove": true},
+            {"step": "serve", "replace": ["with the parsley and more cheese, and", "with the parsley, and"]}
+          ]
+        },
+        {
+          "says": "Readers disagree about the flavor. One found it pretty bland, and thinks it needed something, maybe garlic and more vinegar. Another made it exactly as written and found it underwhelming. Others say that it burst with flavor, or that the flavor is complex enough to serve to company.",
+          "tried": [9, 25, 14, 11]
+        },
+        {
+          "says": "It needed a lot more miso and a lot more vinegar to stop tasting bland, one reader says. They used a combination of sherry and rice vinegar until it tasted right, and got a million compliments.",
+          "tried": [27]
+        },
+        {
+          "says": "One reader added some anchovy paste to the sauce, and it balanced the vinegar nicely.",
+          "tried": [22],
+          "change": [
+            {"step": "make-sauce", "add": {"item": "anchovy paste", "note": "some, amount not given"}},
+            {"step": "make-sauce", "replace": ["until mostly dissolved.", "until mostly dissolved, then stir in the anchovy paste."]}
+          ]
+        },
+        {
+          "says": "One reader had no sherry vinegar and used balsamic. They found it one of the best pasta dishes they have ever had.",
+          "tried": [17],
+          "change": [
+            {"step": "make-sauce", "item": "sherry vinegar", "remove": true},
+            {"step": "make-sauce", "add": {"qty": "1 tablespoon", "item": "balsamic vinegar", "note": "plus more to taste"}}
+          ]
+        },
+        {
+          "says": "Readers used less pasta. One used half a pound and otherwise followed the recipe, and one who was cooking for one also halved the pasta. A third used way less, as they always do with vegetables.",
+          "tried": [12, 8, 14],
+          "change": [{"step": "cook-pasta", "item": "short pasta", "set": {"qty": "1/2 pound"}}]
+        },
+        {
+          "says": "One reader felt that there was too much pasta and not enough “stuff”. Next time they would use 3/4 pound of pasta and more vegetables.",
+          "said": [18],
+          "change": [{"step": "cook-pasta", "item": "short pasta", "set": {"qty": "3/4 pound"}}]
+        },
+        {
+          "says": "You could use more mushrooms than the recipe calls for, one reader says, because they cook down so much.",
+          "said": [19]
+        },
+        {
+          "says": "One reader added a pound of fresh asparagus, cut to match the length of the pasta, and cooked it with the pasta for the last 2 to 3 minutes, depending on how thick it was.",
+          "tried": [15],
+          "change": [
+            {"step": "cook-pasta", "add": {"qty": "1 pound", "item": "asparagus", "note": "cut into lengths to match the pasta"}},
+            {"step": "cook-pasta", "replace": ["Drain the pasta in a colander.", "Add the asparagus for the last 2 to 3 minutes, depending on its thickness. Drain the pasta and asparagus in a colander."]}
+          ]
+        },
+        {
+          "says": "One reader added a zucchini, and it went nicely with the mushrooms and leeks. Another adds some, thinly sliced, to get in more vegetables.",
+          "tried": [21, 3],
+          "change": [
+            {"step": "brown-mushrooms", "add": {"qty": "1", "item": "zucchini", "note": "thinly sliced"}},
+            {"step": "brown-mushrooms", "replace": ["Add the mushrooms to the leeks", "Add the mushrooms and zucchini to the leeks"]}
+          ]
+        },
+        {
+          "says": "One reader added baby spinach at the end, for more fiber, and thinks chicken would be a great addition too.",
+          "tried": [19],
+          "change": [
+            {"step": "make-sauce", "add": {"item": "baby spinach", "note": "amount not given"}},
+            {"step": "make-sauce", "replace": ["Take the pan off the heat.", "Stir in the spinach, and take the pan off the heat."]}
+          ]
+        },
+        {"says": "One reader would add another vegetable, such as kale, for more balance or to fill it out.", "said": [29]},
+        {
+          "says": "One reader had no leeks, and caramelized 2 large onions in their place. They will make it over and over.",
+          "tried": [20],
+          "change": [
+            {"step": "cook-leeks", "item": "leeks", "remove": true},
+            {"step": "cook-leeks", "add": {"qty": "2 large", "item": "onions", "note": "sliced"}},
+            {"step": "cook-leeks", "replace": ["Soften the leeks", "Caramelize the onions"]},
+            {"step": "cook-leeks", "replace": ["Add the leeks, season with salt, and cook, stirring often, until softened, about 5 minutes.", "Add the onions, season with salt, and cook, stirring often, until caramelized."]},
+            {"step": "cook-leeks", "minutes": null},
+            {"step": "cook-leeks", "item": "olive oil", "remove": true},
+            {"step": "cook-leeks", "item": "olive oil", "remove": true},
+            {"step": "cook-leeks", "add": {"qty": "2 tablespoons", "item": "olive oil", "note": "plus more, if the onions look dry"}},
+            {"step": "cook-leeks", "makes": "caramelized onions"},
+            {"step": "brown-mushrooms", "item": "softened leeks", "remove": true},
+            {"step": "brown-mushrooms", "add": {"from": "caramelized onions"}},
+            {"step": "brown-mushrooms", "replace": ["Add the mushrooms to the leeks", "Add the mushrooms to the onions"]},
+            {"step": "brown-mushrooms", "makes": "mushrooms and onions"},
+            {"step": "make-sauce", "item": "mushrooms and leeks", "remove": true},
+            {"step": "make-sauce", "add": {"from": "mushrooms and onions"}}
+          ]
+        },
+        {
+          "says": "One reader used green onions in place of the leeks, with a protein pasta shaped like cavatelli. They diced and cooked a little bacon first, then added the mushrooms, and the green onions last. It was delicious.",
+          "tried": [10]
+        },
+        {
+          "says": "One reader suggests adding onions, caramelized ahead of time with a little sugar and balsamic vinegar, once the leeks are cooked.",
+          "said": [7]
+        },
+        {
+          "says": "Three readers used Trader Joe’s frozen mixed mushrooms, one of them along with fresh ones. That reader’s results were delicious. Another of them also says yes to mushroom bouillon.",
+          "tried": [6, 8, 20]
+        },
+        {
+          "says": "One reader made it exactly as written with a mix of shiitake, oyster and cremini mushrooms, and found it easy and delicious.",
+          "tried": [28]
+        },
+        {
+          "says": "One reader used chickpea rotini, with way less pasta than the recipe calls for, and it burst with flavor. They say that the recipe can easily be tried with other vegetables.",
+          "tried": [14]
+        },
+        {
+          "says": "One reader halved the recipe, which can be tricky for a sauce, and it was the best pasta they have ever made. Another, who cooks for one, loves the leftovers.",
+          "tried": [24, 8]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [2]
+}

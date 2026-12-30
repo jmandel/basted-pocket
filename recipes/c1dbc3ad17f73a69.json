@@ -1,13 +1,6 @@
 {
   "id": "c1dbc3ad17f73a69",
   "sourceHash": "ea4b2ac0d89b",
-  "misfits": [
-    {
-      "source": "1 cup finely chopped mix of parsley, dill and mint",
-      "problem": "One amount covers a mix of three named herbs. \"or\" would say to pick one, and check says no step uses the line when the row is called fresh herbs.",
-      "did": "Wrote 1 cup of fresh herbs with the three herbs in the note, and left the check error."
-    }
-  ],
   "recipes": [
     {
       "name": "Chicken and Red Lentil Soup With Lemony Yogurt",
@@ -62,7 +55,14 @@
           "instruction": "Take the chicken out of the pot with tongs and let it cool slightly. Shred it and return it to the pot. Sprinkle in the herbs, then taste the soup and season it with salt and pepper as necessary.",
           "ingredients": [
             {"from": "simmered soup"},
-            {"qty": "1 cup", "item": "fresh herbs", "note": "a mix of parsley, dill and mint, finely chopped"},
+            {
+              "or": [
+                {"qty": "1 cup", "item": "fresh parsley", "note": "finely chopped"},
+                {"qty": "1 cup", "item": "fresh dill", "note": "finely chopped"},
+                {"qty": "1 cup", "item": "fresh mint", "note": "finely chopped"}
+              ],
+              "mix": "all"
+            },
             {"item": "salt", "note": "as needed"},
             {"item": "black pepper", "note": "freshly ground, as needed"}
           ],
@@ -107,8 +107,8 @@
       ],
       "readers": [
         {
-          "says": "Many readers used stock or broth, mostly chicken and often homemade, in place of the water. One of them calls the soup so rich and flavorful. One found the soup too bland without a good stock, and one who used broth did not really need extra salt. Two others suggest it for more flavor, one of them for all or part of the water.",
-          "tried": [1, 3, 6, 7, 8, 9, 12, 13, 26],
+          "says": "Many readers used stock or broth, mostly chicken and often homemade, in place of the water. One of them calls the soup so rich and flavorful. One found the soup too bland without a good stock, and one who used broth did not really need extra salt. Two more used broth for part of the liquid. Two others suggest it, one because it would make the soup more flavorful, and one, with good-quality broth, for all or part of the water.",
+          "tried": [1, 3, 4, 6, 7, 8, 9, 12, 13, 22, 26],
           "said": [19, 24],
           "change": [
             {"step": "simmer-soup", "item": "water", "set": {"item": "chicken stock"}},
@@ -116,8 +116,8 @@
           ]
         },
         {
-          "says": "One reader added a tablespoon of chicken bouillon to the water.",
-          "tried": [18],
+          "says": "One reader added a tablespoon of chicken bouillon to the water. Another added a small amount of Better Than Bouillon to homemade chicken stock.",
+          "tried": [7, 18],
           "change": [
             {"step": "simmer-soup", "add": {"qty": "1 tablespoon", "item": "chicken bouillon"}},
             {"step": "simmer-soup", "replace": ["Pour in the water", "Pour in the water, add the bouillon"]}
@@ -129,7 +129,7 @@
           "change": [{"step": "simmer-soup", "item": "water", "set": {"qty": "6 cups"}}]
         },
         {
-          "says": "Readers differ on whether the soup is bland. Three found it so, or a little so. One of them had used smoked paprika in place of the turmeric, and had no dill, and wonders if that was why. Another would like a little more “pop”. Others call it excellent as written, and one says it does not need many more spices, just generous salt and pepper and lots of herbs.",
+          "says": "Readers differ on whether the soup is bland. Three found it so, or a little so. One of them had used smoked paprika in place of the turmeric, and had no dill, and wonders if that was why. Another would like a little more “pop”. Others call it excellent as written, though one of them used homemade broth instead of water. Another, who changed the water for stock, says it does not need many more spices, just generous salt and pepper and lots of herbs.",
           "tried": [5, 9, 11, 12, 13, 15, 20]
         },
         {
@@ -205,7 +205,7 @@
           "tried": [4, 8, 15, 22, 26]
         },
         {
-          "says": "One reader used curry powder instead of turmeric, and found the soup simple, with lots of flavor.",
+          "says": "One reader used curry powder instead of turmeric, and found the soup simple, with lots of flavor. They had also added chicken bouillon and spinach.",
           "tried": [18],
           "change": [
             {"step": "add-chicken", "item": "ground turmeric", "set": {"item": "curry powder"}},
@@ -267,6 +267,11 @@
           ]
         },
         {"says": "Two readers wanted more lemon. One used additional juice in the yogurt, and one added two whole lemons to give the soup a bit more life.", "tried": [23, 26]},
+        {
+          "says": "Several readers single out the herbs. They say the herbs elevate the soup, brighten it, make it sing, or are perfect. One of them gives the lemon the same credit, and two call the lemony yogurt a lovely addition or a nice touch.",
+          "tried": [5, 16, 18, 26]
+        },
+        {"says": "The soup comes together at the very end, one reader says, and the taste is unbelievable.", "tried": [25]},
         {"says": "Tarragon works very well among the herbs too, one reader says.", "tried": [13]},
         {"says": "One reader forgot to put the herbs in the soup, and sprinkled them on top of each bowl after the yogurt.", "tried": [11]},
         {"says": "One reader added chile oil at the end, and calls it a nice touch. Another suspects a soft-boiled egg would really hit the spot.", "tried": [23], "said": [10]},

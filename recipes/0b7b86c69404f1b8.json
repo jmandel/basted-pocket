@@ -1,0 +1,348 @@
+{
+  "id": "0b7b86c69404f1b8",
+  "sourceHash": "4ef4950b7b7d",
+  "recipes": [
+    {
+      "name": "Lemony Greek Chicken, Spinach and Potato Stew",
+      "yield": "Serves 4 to 5",
+      "totalMinutes": 35,
+      "equipment": [{"item": "large pot or Dutch oven", "qty": "1"}],
+      "buy": [{"qty": "1 large", "item": "lemon", "note": "juiced", "gives": ["lemon juice"]}],
+      "before": [
+        {"title": "Which spinach", "text": "Mature spinach or frozen spinach works best here, because its flavor is mellow. Baby spinach is more tannic.", "source": ["intro.5"]}
+      ],
+      "steps": [
+        {
+          "id": "soften-onion",
+          "title": "Soften the onion and garlic",
+          "instruction": "In a large pot or Dutch oven, warm the oil over high heat. Add the onion, garlic and salt. Cook, stirring, until the onion and garlic are softened and just starting to brown, 5 minutes. Lower the heat to medium-high if you need to, to keep them from scorching.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "extra-virgin olive oil"},
+            {"or": [
+              {"qty": "1", "item": "red onion", "note": "finely chopped"},
+              {"qty": "1", "item": "yellow onion", "note": "finely chopped"}
+            ]},
+            {"qty": "8 large cloves", "item": "garlic", "note": "smashed and finely chopped"},
+            {"qty": "1 1/2 teaspoons", "item": "kosher salt", "note": "coarse"}
+          ],
+          "makes": "cooked aromatics",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "cook-meat",
+          "title": "Cook the ground meat with the herbs",
+          "instruction": "Lower the heat to medium-high, if you have not already. Add the ground meat, rosemary, oregano, red pepper flakes and several generous grinds of black pepper. Cook, breaking up the meat into crumbles, until it starts to lose its translucent pinkness and is turning white, about 2 minutes.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"from": "cooked aromatics"},
+            {"or": [
+              {"qty": "1 pound", "item": "ground chicken"},
+              {"item": "ground turkey", "note": "just as good, amount not given"},
+              {"item": "ground pork", "note": "just as good, amount not given"}
+            ]},
+            {"or": [
+              {"qty": "1 heaping tablespoon", "also": "about 1 large sprig", "item": "fresh rosemary", "note": "leaves, roughly chopped"},
+              {"qty": "1 1/2 teaspoons", "item": "dried rosemary"}
+            ]},
+            {"qty": "1 1/2 teaspoons", "item": "dried oregano"},
+            {"qty": "1 teaspoon", "item": "red pepper flakes"},
+            {"item": "black pepper", "note": "several generous grinds"}
+          ],
+          "makes": "cooked meat",
+          "source": ["2.1", "2.2", "intro.3"]
+        },
+        {
+          "id": "simmer-potatoes",
+          "title": "Add the potatoes and broth and simmer for 15 minutes",
+          "instruction": "Add the potatoes and stir well to combine. Add the broth and half of the lemon juice, scraping up any browned bits on the bottom. Bring to a rolling boil, then lower the heat to keep a very brisk simmer. Simmer until the potatoes are nearly tender, 15 minutes.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"from": "cooked meat"},
+            {"or": [
+              {"qty": "1 1/2 pounds", "also": "about 3 medium", "item": "Yukon gold potatoes", "note": "scrubbed and chopped into 1/2-inch chunks"},
+              {"item": "russet potatoes", "note": "more grainy and less creamy, scrubbed and chopped into 1/2-inch chunks, amount not given"}
+            ]},
+            {"qty": "6 cups", "item": "chicken broth"},
+            {"qty": "about 2 tablespoons", "item": "lemon juice", "note": "half of the juice"}
+          ],
+          "makes": "simmering stew",
+          "source": ["2.3", "2.4", "2.5", "2.6", "intro.4"]
+        },
+        {
+          "id": "add-spinach",
+          "title": "Add the spinach and herbs",
+          "instruction": "Add the spinach, and as much of the dill, parsley or mint as you like. Keep simmering briskly until the potatoes are tender, about 5 minutes more.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"from": "simmering stew"},
+            {"or": [
+              {"qty": "1 (8-ounce) bunch", "item": "mature spinach", "note": "stems included, chopped"},
+              {"qty": "1 1/2 cups", "item": "frozen leaf spinach"}
+            ]},
+            {"or": [
+              {"qty": "1/4 to 1/3 cup", "item": "fresh dill", "note": "lightly packed, roughly chopped"},
+              {"qty": "a few tablespoons", "item": "fresh parsley", "note": "if you don’t like dill"},
+              {"qty": "a few tablespoons", "item": "fresh mint", "note": "if you don’t like dill"}
+            ]}
+          ],
+          "makes": "stew",
+          "source": ["3.1", "3.2", "intro.6"]
+        },
+        {
+          "id": "serve",
+          "title": "Season and serve",
+          "instruction": "Taste, and add some or all of the remaining lemon juice, and more salt and pepper if you like. Serve in bowls, topped with the feta and pita chips.",
+          "ingredients": [
+            {"from": "stew"},
+            {"qty": "about 2 tablespoons", "item": "lemon juice", "note": "the rest of the juice, to taste"},
+            {"item": "kosher salt", "note": "more, to taste"},
+            {"item": "black pepper", "note": "more, to taste"},
+            {"item": "feta", "note": "crumbled, for topping"},
+            {"item": "pita chips", "note": "crushed, for topping"}
+          ],
+          "source": ["3.3", "3.4"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "This is a meal in a bowl, for people whose favorite Greek foods are the lively vegetable dishes. Lemon, garlic and lots of herbs enliven the potatoes and spinach, and the ground meat gives a lot of flavor in very little time.", "source": ["intro.1", "intro.2"]}
+      ],
+      "readers": [
+        {
+          "says": "The full teaspoon of red pepper flakes was too much for some. One reader calls it excessive for this amount of food. Another found the stew a little spicy, and so did their husband, who likes spice. A third found it a bit spicy, along with other complaints. One found it quite spicy, but liked that. For two others the heat was just right.",
+          "tried": [17, 20, 11, 28],
+          "against": [23, 25]
+        },
+        {
+          "says": "Two readers used half the red pepper flakes, and one of them says the stew still had a perfect little kick. Another would do the same next time.",
+          "tried": [2, 29],
+          "said": [20],
+          "change": [{"step": "cook-meat", "item": "red pepper flakes", "set": {"qty": "1/2 teaspoon"}}]
+        },
+        {
+          "says": "One reader left out the red pepper flakes, and very much enjoyed the stew.",
+          "tried": [4],
+          "change": [
+            {"step": "cook-meat", "item": "red pepper flakes", "remove": true},
+            {"step": "cook-meat", "replace": ["rosemary, oregano, red pepper flakes and several", "rosemary, oregano and several"]}
+          ]
+        },
+        {
+          "says": "One reader used Aleppo pepper instead of the red pepper flakes, because it is less hot and deepens the flavor, and was really pleased with the result.",
+          "tried": [21],
+          "change": [
+            {"step": "cook-meat", "item": "red pepper flakes", "set": {"item": "Aleppo pepper"}},
+            {"step": "cook-meat", "replace": ["oregano, red pepper flakes and", "oregano, Aleppo pepper and"]}
+          ]
+        },
+        {
+          "says": "As written it is more of a soup than a stew, one reader says. They used 5 cups of liquid. Another left out 1 cup of the broth because it would have been too soupy, but also doubled the lemon juice.",
+          "tried": [9, 29],
+          "change": [{"step": "simmer-potatoes", "item": "chicken broth", "set": {"qty": "5 cups"}}]
+        },
+        {
+          "says": "One reader used 4 cups of broth, and one started with 4 to make it more like a stew, then added another cup later. A third, who used 5, would use 4 next time.",
+          "tried": [1, 21],
+          "said": [9],
+          "change": [{"step": "simmer-potatoes", "item": "chicken broth", "set": {"qty": "4 cups"}}]
+        },
+        {
+          "says": "One reader wanted a thicker stew and used only 3 cups of broth, which they made by poaching chicken breasts. They cooked the potatoes in the lemony broth while the onion, garlic, herbs and red pepper sautéed in a separate pan, then combined everything and corrected the seasoning. The family found it delicious.",
+          "tried": [26]
+        },
+        {
+          "says": "Several readers used ground turkey instead of chicken, and liked it. One who has made both says turkey is better, and another prefers its taste. One used ground turkey breast.",
+          "tried": [1, 6, 13, 21, 23],
+          "change": [
+            {"step": "cook-meat", "item": "ground chicken", "remove": true},
+            {"step": "cook-meat", "add": {"qty": "1 pound", "item": "ground turkey"}},
+            {"step": "cook-meat", "replace": ["Cook the ground meat with the herbs", "Cook the turkey with the herbs"]},
+            {"step": "cook-meat", "replace": ["Add the ground meat,", "Add the turkey,"]}
+          ]
+        },
+        {
+          "says": "One reader highly recommends cooking the chicken until it browns before adding the potatoes and broth.",
+          "said": [10],
+          "change": [{"step": "cook-meat", "replace": ["until it starts to lose its translucent pinkness and is turning white, about 2 minutes.", "until it browns."]}, {"step": "cook-meat", "minutes": null}]
+        },
+        {
+          "says": "In dishes like this, one reader likes to use trimmed boneless, skinless chicken thighs, blitzed briefly in a food processor. They find them fresher and less expensive than bought ground chicken.",
+          "said": [16],
+          "change": [
+            {"step": "cook-meat", "item": "ground chicken", "remove": true},
+            {"step": "cook-meat", "add": {"qty": "1 pound", "item": "chicken thighs", "note": "boneless, skinless, trimmed, blitzed briefly in a food processor"}},
+            {"recipe": {"equipment": [{"item": "large pot or Dutch oven", "qty": "1"}, {"item": "food processor"}]}}
+          ]
+        },
+        {
+          "says": "One reader plans to use boneless, skinless chicken thighs instead, at least as much by weight. They will brown them separately, chop them as finely as they can, and add them to the soup with their pan juices.",
+          "said": [17]
+        },
+        {
+          "says": "One reader used shredded cooked chicken thighs instead of ground chicken, and the stew turned out delicious.",
+          "tried": [29]
+        },
+        {
+          "says": "One reader has a bit of an aversion to ground chicken, and cooked 2 bone-in, skin-on chicken breasts to make the broth as well. They filled a 5-quart Dutch oven with water, added a celery stalk, a quartered onion, a halved lemon, a few smashed cloves of garlic, a few sprigs of thyme and 2 bay leaves, and simmered it all for 30 minutes. They used the strained liquid as the broth and put the shredded chicken in at the end. It was very good.",
+          "tried": [15]
+        },
+        {
+          "says": "One reader made small chicken meatballs instead, with an egg, onion and the same seasonings as the soup. They browned them lightly in oil and took them out, then started the recipe from the beginning. They really enjoyed how it turned out.",
+          "tried": [19]
+        },
+        {
+          "says": "One reader found the stew good, but not lemony enough. They say to mix in the lemon juice and zest at the very end, so that it doesn’t turn bitter or lose its flavor in cooking.",
+          "tried": [5],
+          "change": [
+            {"recipe": {"buy": [{"qty": "1 large", "item": "lemon", "note": "zested, then juiced", "gives": ["lemon juice", "lemon zest"]}]}},
+            {"step": "simmer-potatoes", "item": "lemon juice", "remove": true},
+            {"step": "simmer-potatoes", "replace": ["Add the broth and half of the lemon juice, scraping", "Add the broth, scraping"]},
+            {"step": "serve", "item": "lemon juice", "set": {"qty": "about 1/4 cup", "note": "all of the juice"}},
+            {"step": "serve", "add": {"item": "lemon zest", "note": "from the lemon"}},
+            {"step": "serve", "replace": ["Taste, and add some or all of the remaining lemon juice, and more salt and pepper if you like.", "Mix in the lemon juice and zest. Taste, and add more salt and pepper if you like."]}
+          ]
+        },
+        {
+          "says": "One reader, who also used 1 cup less broth, doubled the lemon juice, and the stew was delicious. Another would double the lemon next time.",
+          "tried": [29],
+          "said": [27],
+          "change": [
+            {"recipe": {"buy": [{"qty": "2 large", "item": "lemons", "note": "juiced", "gives": ["lemon juice"]}]}},
+            {"step": "simmer-potatoes", "item": "lemon juice", "set": {"qty": "about 1/4 cup"}},
+            {"step": "serve", "item": "lemon juice", "set": {"qty": "about 1/4 cup"}}
+          ]
+        },
+        {
+          "says": "One reader used the full amount of lemon, and the stew was an instant hit. Another added all of the juice in the first step by accident, with no ill effect.",
+          "tried": [2, 22]
+        },
+        {
+          "says": "One reader would double the garlic next time.",
+          "said": [27],
+          "change": [{"step": "soften-onion", "item": "garlic", "set": {"qty": "16 large cloves"}}]
+        },
+        {
+          "says": "One reader cut the garlic in half because of food sensitivities, and loved the stew.",
+          "tried": [2],
+          "change": [{"step": "soften-onion", "item": "garlic", "set": {"qty": "4 large cloves"}}]
+        },
+        {
+          "says": "One reader used 5 cloves of garlic, and found the stew very tasty.",
+          "tried": [1],
+          "change": [{"step": "soften-onion", "item": "garlic", "set": {"qty": "5 large cloves"}}]
+        },
+        {
+          "says": "One reader leaves out the garlic and onion to make the stew low-FODMAP. It is still very flavorful, but they say to make sure to use fresh rosemary, which is so much better.",
+          "tried": [6],
+          "change": [
+            {"step": "soften-onion", "removeStep": true},
+            {"step": "cook-meat", "item": "cooked aromatics", "remove": true},
+            {"step": "cook-meat", "add": {"qty": "1/4 cup", "item": "extra-virgin olive oil"}},
+            {"step": "cook-meat", "add": {"qty": "1 1/2 teaspoons", "item": "kosher salt", "note": "coarse"}},
+            {"step": "cook-meat", "item": "fresh rosemary", "remove": true},
+            {"step": "cook-meat", "add": {"qty": "1 heaping tablespoon", "item": "fresh rosemary", "note": "leaves, roughly chopped"}},
+            {"step": "cook-meat", "replace": ["Lower the heat to medium-high, if you have not already. Add the ground meat, rosemary,", "In a large pot or Dutch oven, warm the oil over medium-high heat. Add the ground meat, salt, rosemary,"]}
+          ]
+        },
+        {
+          "says": "One reader’s red onion had gone bad, so they used shallots, and it tasted great.",
+          "tried": [22],
+          "change": [
+            {"step": "soften-onion", "item": "red onion", "remove": true},
+            {"step": "soften-onion", "add": {"item": "shallots", "note": "finely chopped, amount not given"}},
+            {"step": "soften-onion", "replace": ["Soften the onion and garlic", "Soften the shallots and garlic"]},
+            {"step": "soften-onion", "replace": ["Add the onion, garlic and salt.", "Add the shallots, garlic and salt."]},
+            {"step": "soften-onion", "replace": ["until the onion and garlic are", "until the shallots and garlic are"]}
+          ]
+        },
+        {
+          "says": "One reader used fresh oregano, not dried.",
+          "tried": [2],
+          "change": [{"step": "cook-meat", "item": "dried oregano", "set": {"item": "fresh oregano", "qty": null, "note": "amount not given"}}]
+        },
+        {"says": "One reader thinks fresh herbs make a difference here. Another used fresh oregano, rosemary and dill.", "tried": [22, 26]},
+        {
+          "says": "Readers used chicken bone broth. One, who has made this several times, likes it for making the stew a little richer, with more protein.",
+          "tried": [2, 10],
+          "change": [{"step": "simmer-potatoes", "item": "chicken broth", "set": {"item": "chicken bone broth"}}]
+        },
+        {
+          "says": "One reader uses kale instead of spinach because they prefer the texture, and one used a big bunch of dinosaur kale. Another also says to use kale.",
+          "tried": [6, 23],
+          "said": [17],
+          "change": [
+            {"step": "add-spinach", "item": "mature spinach", "remove": true},
+            {"step": "add-spinach", "add": {"item": "kale", "note": "a big bunch"}},
+            {"step": "add-spinach", "replace": ["Add the spinach and herbs", "Add the kale and herbs"]},
+            {"step": "add-spinach", "replace": ["Add the spinach, and as much", "Add the kale, and as much"]}
+          ]
+        },
+        {"says": "One reader used an extra 1/2 cup of spinach, which felt like the right amount. Another also used more than the recipe has.", "tried": [22, 7]},
+        {"says": "One reader had to use baby spinach because that is what they had, and still found the stew very tasty. Another snipped up some boxed salad greens.", "tried": [9, 26]},
+        {
+          "says": "The stew works well with purple potatoes, one reader says.",
+          "tried": [27],
+          "change": [
+            {"step": "simmer-potatoes", "item": "Yukon gold potatoes", "remove": true},
+            {"step": "simmer-potatoes", "add": {"qty": "1 1/2 pounds", "item": "purple potatoes", "note": "scrubbed and chopped into 1/2-inch chunks"}}
+          ]
+        },
+        {
+          "says": "One reader put in just 2 small Yukon golds, and added a large mushroom and a can of chickpeas. They liked it quite a bit.",
+          "tried": [23],
+          "change": [
+            {"step": "simmer-potatoes", "item": "Yukon gold potatoes", "remove": true},
+            {"step": "simmer-potatoes", "add": {"qty": "2 small", "item": "Yukon gold potatoes", "note": "scrubbed and chopped into 1/2-inch chunks"}},
+            {"step": "simmer-potatoes", "add": {"qty": "1 large", "item": "fresh mushroom"}},
+            {"step": "simmer-potatoes", "add": {"qty": "1 can", "item": "canned chickpeas"}},
+            {"step": "simmer-potatoes", "replace": ["Add the potatoes and stir", "Add the potatoes, mushroom and chickpeas, and stir"]}
+          ]
+        },
+        {
+          "says": "One reader added a can of cannellini beans.",
+          "tried": [29],
+          "change": [
+            {"step": "simmer-potatoes", "add": {"qty": "1 can", "item": "canned cannellini beans"}},
+            {"step": "simmer-potatoes", "replace": ["Add the potatoes and stir", "Add the potatoes and beans, and stir"]}
+          ]
+        },
+        {
+          "says": "Two readers added celery, one of them to use some up.",
+          "tried": [1, 9],
+          "change": [
+            {"step": "simmer-potatoes", "add": {"item": "celery", "note": "chopped, amount not given"}},
+            {"step": "simmer-potatoes", "replace": ["Add the potatoes and stir", "Add the potatoes and celery, and stir"]}
+          ]
+        },
+        {
+          "says": "One reader added chopped zucchini, along with celery, and found the stew very tasty.",
+          "tried": [1],
+          "change": [
+            {"step": "simmer-potatoes", "add": {"item": "zucchini", "note": "chopped, amount not given"}},
+            {"step": "simmer-potatoes", "add": {"item": "celery", "note": "chopped, amount not given"}},
+            {"step": "simmer-potatoes", "replace": ["Add the potatoes and stir", "Add the potatoes, zucchini and celery, and stir"]}
+          ]
+        },
+        {"says": "One reader might add some peas.", "said": [7]},
+        {
+          "says": "One reader, who is Greek, tempered an egg into the broth, as in avgolemono soup. It added a wonderful, velvety complexity.",
+          "tried": [18],
+          "change": [
+            {"step": "serve", "add": {"qty": "1", "item": "egg"}},
+            {"step": "serve", "replace": ["Serve in bowls,", "Temper the egg into the broth. Serve in bowls,"]}
+          ]
+        },
+        {"says": "One reader, who used ground turkey, made the stew less salty by adding tempered yogurt, and thought it really grand.", "tried": [13]},
+        {"says": "The feta is a must, one reader says. Another found it sublime on top, and a third says that the creamy feta, the pita chips and the lemon balance the spice nicely.", "tried": [27, 26, 23]},
+        {
+          "says": "Several readers say the stew is even better later: one calls it better left over, one says it improves as it sits, and one, who had doubled the recipe, froze half and found it even more delicious reheated.",
+          "tried": [25, 12, 4]
+        },
+        {"says": "Two readers were underwhelmed. One followed the recipe and found it just OK, overly spiced and lacking character, and won’t make it again. The other found it uninteresting, a bit spicy and a bit fatty.", "tried": [3, 11]},
+        {"says": "One reader found it light, yet filling, and perfect for a cold, rainy day.", "tried": [8]},
+        {"says": "One reader makes this at least once a month, and calls it hearty and vibrant, with just the right touch of acid from the lemon juice and heat from the pepper flakes.", "tried": [25]}
+      ]
+    }
+  ],
+  "readersSkipped": [14, 24]
+}

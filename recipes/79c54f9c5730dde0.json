@@ -1,0 +1,249 @@
+{
+  "id": "79c54f9c5730dde0",
+  "sourceHash": "cf8a9487ff2a",
+  "recipes": [
+    {
+      "name": "Squash and Spinach Salad With Sesame Vinaigrette",
+      "yield": "Serves 4",
+      "totalMinutes": 30,
+      "equipment": [
+        {"item": "large sheet pan", "qty": "1", "grows": true},
+        {"item": "small nonstick skillet", "qty": "1"}
+      ],
+      "steps": [
+        {
+          "id": "roast-squash",
+          "title": "Roast the squash for 25 minutes",
+          "instruction": "Heat the oven to 450°F. On a large sheet pan, combine the squash and oil, and season with salt and pepper. Toss to coat evenly, then arrange the squash in a single layer, cut sides down. Roast until golden and tender, 25 minutes, flipping the squash halfway through.",
+          "minutes": {"wait": 25},
+          "ingredients": [
+            {"or": [
+              {"qty": "2 pounds", "item": "kabocha squash", "note": "halved, seeded and cut into 1-inch-thick wedges, then 2-inch-long pieces"},
+              {"item": "delicata squash", "note": "amount not given"},
+              {"item": "acorn squash", "note": "amount not given"}
+            ]},
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"item": "kosher salt", "note": "such as Diamond Crystal, for seasoning"},
+            {"item": "black pepper", "note": "for seasoning"}
+          ],
+          "asides": [{"kind": "know", "text": "There is no need to peel the squash. Kabocha, delicata and acorn squash all have edible skins."}],
+          "makes": "roasted squash",
+          "source": ["1.1", "1.2", "1.3", "1.4", "intro.2", "intro.5"]
+        },
+        {
+          "id": "toast-seeds",
+          "during": "roast-squash",
+          "title": "Toast the sesame seeds",
+          "instruction": "In a small nonstick skillet, toast the sesame seeds over medium-low heat, stirring frequently, until deep golden, about 5 minutes. Transfer half of them to a medium bowl for the dressing, and the rest to a small bowl to reserve for garnish.",
+          "minutes": {"active": 5},
+          "ingredients": [{"qty": "2 tablespoons", "item": "white sesame seeds"}],
+          "makes": "toasted sesame seeds",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "make-dressing",
+          "during": "roast-squash",
+          "title": "Whisk the sesame dressing",
+          "instruction": "To the medium bowl of sesame seeds, add the tahini, lemon juice, sesame oil, soy sauce, garlic and water. While whisking constantly, slowly drizzle in the olive oil until smooth. Season with salt and pepper.",
+          "ingredients": [
+            {"from": "toasted sesame seeds", "qty": "half"},
+            {"qty": "2 tablespoons", "item": "tahini"},
+            {"qty": "2 tablespoons", "item": "lemon juice"},
+            {"qty": "1 teaspoon", "item": "toasted sesame oil"},
+            {"qty": "1/2 teaspoon", "item": "low-sodium soy sauce"},
+            {"qty": "1/2 teaspoon", "item": "garlic", "note": "minced"},
+            {"qty": "1 tablespoon", "item": "water"},
+            {"qty": "1/4 cup", "item": "extra-virgin olive oil"},
+            {"item": "kosher salt", "note": "for seasoning"},
+            {"item": "black pepper", "note": "for seasoning"}
+          ],
+          "makes": "sesame dressing",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "assemble",
+          "title": "Dress the spinach and serve",
+          "instruction": "In a large bowl, toss the spinach with {3 tablespoons} of the dressing, then divide it among plates. Divide the roasted squash on top and drizzle with some of the remaining dressing. Top each salad with some of the scallions and reserved sesame seeds. The salad is equally tasty warm or at room temperature.",
+          "ingredients": [
+            {"qty": "5 ounces", "item": "baby spinach"},
+            {"from": "sesame dressing"},
+            {"from": "roasted squash"},
+            {"qty": "1/4 cup", "item": "scallions", "note": "chopped"},
+            {"from": "toasted sesame seeds", "qty": "half"}
+          ],
+          "source": ["4.1", "4.2", "4.3", "intro.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The simple roast makes the kabocha supersweet and creamy. The dressing has three kinds of sesame: seeds for crunch, tahini for a smooth texture and toasted sesame oil for rich, nutty flavor.",
+          "source": ["intro.2", "intro.3"]
+        },
+        {
+          "title": "Serving",
+          "text": "The salad can be a main course, or a side for all sorts of roasted meats or fish. It also makes a terrific lunch with beans or soft-boiled eggs added for extra protein.",
+          "source": ["intro.1", "intro.6"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The dressing was too bitter for one reader. Another recommends adding 1 to 1 1/2 teaspoons of maple syrup, to counter the bitterness of the tahini and bring the dressing together with the squash.",
+          "tried": [8],
+          "said": [1],
+          "change": [
+            {"step": "make-dressing", "add": {"qty": "1 to 1 1/2 teaspoons", "item": "maple syrup"}},
+            {"step": "make-dressing", "replace": ["soy sauce, garlic and water", "soy sauce, garlic, maple syrup and water"]}
+          ]
+        },
+        {"says": "One reader thought the dressing needed a touch of sweetness.", "tried": [10]},
+        {"says": "Two readers found the dressing too rich. One calls it much too fatty, between the tahini, sesame oil and olive oil, and the other found it bland and heavy and wouldn’t make the salad again.", "tried": [5, 22]},
+        {
+          "says": "One reader left the rest of the olive oil out of the dressing. They also added quinoa, cashews, mint and cilantro, and it was great.",
+          "tried": [2],
+          "change": [
+            {"step": "make-dressing", "item": "extra-virgin olive oil", "remove": true},
+            {"step": "make-dressing", "replace": ["garlic and water. While whisking constantly, slowly drizzle in the olive oil until smooth.", "garlic and water, and whisk until smooth."]}
+          ]
+        },
+        {"says": "One reader used a little less than half of the olive oil, figuring that the sesame oil and tahini have the flavor and the olive oil doesn’t. Otherwise they found it a very good way to use winter squash.", "tried": [13]},
+        {
+          "says": "One reader thought the dressing could use a touch more acidity, and suggests a tablespoon of lemon juice or rice vinegar. Another added extra lemon.",
+          "tried": [17],
+          "said": [25],
+          "change": [
+            {"step": "make-dressing", "add": {"or": [{"qty": "1 tablespoon", "item": "lemon juice"}, {"qty": "1 tablespoon", "item": "rice vinegar"}], "note": "extra"}},
+            {"step": "make-dressing", "replace": ["Season with salt and pepper.", "Whisk in the extra lemon juice or vinegar. Season with salt and pepper."]}
+          ]
+        },
+        {
+          "says": "One reader found the dressing really salty, so they didn’t salt the squash before roasting it, and it turned out OK.",
+          "tried": [14],
+          "change": [
+            {"step": "roast-squash", "item": "kosher salt", "remove": true},
+            {"step": "roast-squash", "replace": ["season with salt and pepper", "season with pepper"]}
+          ]
+        },
+        {
+          "says": "Morton’s kosher salt is denser and saltier than Diamond Crystal, one reader explains, and takes longer to dissolve, so it is harder to taste as you go. They use about half as much Morton’s when a recipe specifies Diamond Crystal. When no amount is given, as here, they say to use a very light hand and let it dissolve before you taste and add more.",
+          "said": [19]
+        },
+        {
+          "says": "Two readers who used acorn squash enjoyed the salad. One of them, who could not find kabocha anywhere, calls the acorn excellent. Another, who also found the squash hard to find, says acorn was so-so.",
+          "tried": [16, 17],
+          "against": [10],
+          "change": [
+            {"step": "roast-squash", "item": "kabocha squash", "remove": true},
+            {"step": "roast-squash", "add": {"qty": "2 pounds", "item": "acorn squash", "note": "halved, seeded and cut into 1-inch-thick wedges, then 2-inch-long pieces"}}
+          ]
+        },
+        {
+          "says": "Two readers used butternut squash, which worked well.",
+          "tried": [3, 14],
+          "change": [
+            {"step": "roast-squash", "item": "kabocha squash", "remove": true},
+            {"step": "roast-squash", "add": {"qty": "2 pounds", "item": "butternut squash", "note": "halved, seeded and cut into 1-inch-thick wedges, then 2-inch-long pieces"}},
+            {"step": "roast-squash", "replace": ["There is no need to peel the squash. Kabocha, delicata and acorn squash all have edible skins.", ""]}
+          ]
+        },
+        {
+          "says": "Two readers used delicata squash, and liked it. Another recommends it if you find raw squash hard to cut, because it is small and easy to handle, has a thinner skin and holds its shape well when roasted.",
+          "tried": [3, 6],
+          "said": [20],
+          "change": [
+            {"step": "roast-squash", "item": "kabocha squash", "remove": true},
+            {"step": "roast-squash", "add": {"qty": "2 pounds", "item": "delicata squash", "note": "halved, seeded and cut into 1-inch-thick wedges, then 2-inch-long pieces"}}
+          ]
+        },
+        {"says": "One reader has also used sweet potatoes in place of the kabocha, and says they work great with the dressing.", "tried": [3]},
+        {"says": "One reader used a mix of butternut squash and celery root in place of the kabocha, and arugula in place of the spinach. They call the recipe splendid and flexible.", "tried": [21]},
+        {
+          "says": "One reader suggests honeynut squash, which looks like a mini butternut but is more flavorful and sweet. It is easy to prep and tastes great skin and all.",
+          "said": [23],
+          "change": [
+            {"step": "roast-squash", "item": "kabocha squash", "remove": true},
+            {"step": "roast-squash", "add": {"qty": "2 pounds", "item": "honeynut squash", "note": "halved, seeded and cut into 1-inch-thick wedges, then 2-inch-long pieces"}},
+            {"step": "roast-squash", "replace": ["Kabocha, delicata and acorn squash all have edible skins.", "Honeynut squash tastes great skin and all."]}
+          ]
+        },
+        {
+          "says": "To make a hard squash easy to cut, two readers say to microwave it whole first, one for 3 minutes and one for 4 to 5. The second says to maybe poke a hole in it, so that it doesn’t explode.",
+          "said": [15, 24],
+          "change": [
+            {
+              "step": "roast-squash",
+              "replace": [
+                "Heat the oven to 450°F.",
+                "Poke a hole in the whole squash so that it doesn’t explode, and microwave it for 3 to 5 minutes to make it easy to cut. Heat the oven to 450°F."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader cuts a hard-skinned squash in half, places it face down and roasts it for about 10 minutes. They can then slice it and put it back in the oven to finish roasting. They call it a bit fiddly, but better than losing a finger.",
+          "tried": [18]
+        },
+        {
+          "says": "Don’t bother peeling the kabocha, one reader says, because the skin is soft and doesn’t affect the flavor. They add that stores often sell kabocha before it is ripe. It may look beautifully green, but a ripe one is gray-green with yellow and orange swaths.",
+          "said": [15]
+        },
+        {
+          "says": "One reader tossed the squash with the oil in a plastic bag instead of on the pan, which was easier and coated it evenly.",
+          "tried": [14],
+          "change": [
+            {
+              "step": "roast-squash",
+              "replace": [
+                "On a large sheet pan, combine the squash and oil, and season with salt and pepper. Toss to coat evenly, then arrange the squash in a single layer",
+                "In a plastic bag, toss the squash with the oil to coat it evenly. Season with salt and pepper, then arrange the squash on a large sheet pan in a single layer"
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader used pecans and dried cranberries instead of the scallions. They dressed the squash and the spinach separately before serving.",
+          "tried": [14],
+          "change": [
+            {"step": "assemble", "item": "scallions", "remove": true},
+            {"step": "assemble", "add": {"item": "pecans", "note": "amount not given"}},
+            {"step": "assemble", "add": {"item": "dried cranberries", "note": "amount not given"}},
+            {"step": "assemble", "replace": ["on top and drizzle with some of the remaining dressing", "on top, dressed separately with some of the remaining dressing"]},
+            {"step": "assemble", "replace": ["some of the scallions and reserved sesame seeds", "some of the pecans, cranberries and reserved sesame seeds"]}
+          ]
+        },
+        {"says": "For color and crunch, one reader would add walnuts and pomegranate seeds next time. Another thinks an additional color would help the presentation, perhaps roasted red pepper.", "said": [6, 25]},
+        {
+          "says": "Readers made it a fuller meal with tofu, and liked it. Two used teriyaki tofu, one of them baked, and one used seasoned tofu from the air fryer along with chickpeas.",
+          "tried": [1, 9, 11]
+        },
+        {
+          "says": "One reader served it with a soft-boiled egg as a main course, and it was a big hit. Another followed that idea with a runny fried egg.",
+          "tried": [16, 21],
+          "change": [
+            {"step": "assemble", "add": {"item": "egg", "note": "soft-boiled or fried with a runny yolk, for serving"}},
+            {"step": "assemble", "replace": ["and reserved sesame seeds.", "and reserved sesame seeds, and serve with an egg."]}
+          ]
+        },
+        {"says": "One reader would add grilled chicken next time, and another thinks cooked shrimp would work.", "said": [6, 7]},
+        {
+          "says": "One reader built a layered grain bowl from it, with quinoa, cooked spinach, roasted acorn squash, crispy baked tofu and chickpeas, topped with the sesame dressing and garnishes. Next time they would add soft herbs, such as parsley or cilantro and perhaps a little mint.",
+          "tried": [17]
+        },
+        {
+          "says": "One reader added quinoa, cashews, mint and cilantro, and it was great. They left the rest of the olive oil out of the dressing.",
+          "tried": [2],
+          "change": [
+            {"step": "assemble", "add": {"item": "quinoa", "note": "amount not given"}},
+            {"step": "assemble", "add": {"item": "cashews", "note": "amount not given"}},
+            {"step": "assemble", "add": {"item": "fresh mint", "note": "amount not given"}},
+            {"step": "assemble", "add": {"item": "cilantro", "note": "amount not given"}},
+            {"step": "assemble", "replace": ["and reserved sesame seeds.", "and reserved sesame seeds, and add the quinoa, cashews, mint and cilantro."]}
+          ]
+        },
+        {"says": "With 1 pound of kabocha and some teriyaki tofu, it fed two people, with some left over.", "tried": [9]},
+        {"says": "One reader, who has cooked from the site for 3 years, says this was the first recipe they finished in the time given.", "tried": [6]}
+      ]
+    }
+  ],
+  "readersSkipped": [4, 12]
+}

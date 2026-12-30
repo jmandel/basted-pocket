@@ -78,7 +78,7 @@ bun run generate                     # build the site; recipe pages are in dist/
 - **`item`** is what you would buy, by a name `config/foods.json` knows. Forms you would buy separately are separate foods: dried and canned chickpeas, fresh and dried dill. What you do to it goes in `note`, and how it is cut or packed uses these words, because they change what a cup weighs: chopped, sliced, diced, grated, shredded, crumbled, mashed, packed, sifted, melted, cooked, whole, leaves. "Minced" and "diced" are read as chopped, and "torn" as leaves.
 - **`recipe`** on a row is the id of another saved link that makes it: `{ "item": "matcha shokupan dough", "recipe": "870e84c8a8c4a88c" }`. The page links to it.
 - **One thing, several rows?** When a lime gives zest, juice and wedges, or five eggs are used as two whole and three yolks, the steps list what they use, each with its own amount, and the recipe says what to buy: `"buy": [{ "qty": "2", "item": "lime", "note": "{1} juiced, {1} cut into wedges", "gives": ["lime juice", "lime"] }]`. `gives` names the rows as the steps do. The list at the top then has 2 limes in place of those rows, so notes such as "from 1 lime" are not needed. Add `"part"` when only the rows of one part come from it. Use it only when the source says how many.
-- **Split between steps?** Give each step its own amount, in the step's own unit. "Half" and "the remaining 3 tablespoons" are fine to work out.
+- **Split between steps?** Give each step its own amount, in the step's own unit. "Half" and "the remaining 3 tablespoons" are fine to work out. The words have to say it too, "half of the halvah", because someone who measured from the list at the top has all of it in front of them; "stir in everything else" would use it up.
 - **What only a step mentions** is a row too: measured water, salt and oil, flour for the board, the kimchi to serve with it.
 
 ### Either/or
@@ -88,7 +88,7 @@ bun run generate                     # build the site; recipe pages are in dist/
 - If one option takes two foods together, make that option a list: garlic paste, or garlic *and* ginger is `"or": [{...paste}, [{...garlic}, {...ginger}]]`.
 - The **same food** in another state is a `note` when the catalog has one food for it, and an `or` when it has two (fresh and frozen peas). When each state has its own amount, such as 1 cup of rice or 3 cups cooked, use `or` with the state in each option's `note`. In another size or count it is `also`.
 - **Alternatives in one ingredient line share its amount:** "1/4 cup sesame seeds (or tahini)" is 1/4 cup of either. **A fallback named somewhere else, with no amount of its own,** gets none: put "amount not given" in its `note`, never the main one's amount.
-- **"Such as" and "or other"** are not choices. `item` is the kind the source names, "neutral oil", and the examples go in `note`.
+- **"Such as" and "or other"** are not choices. `item` is the kind the source names, "neutral oil", and the examples go in `note`. "Kale or any hearty cooking greens" is kale, with "or other hearty cooking greens" in the note. When the options cannot share an amount (10 rice cakes, or pasta, or steamed rice), the others are "amount not given".
 
 ## How to split the steps
 

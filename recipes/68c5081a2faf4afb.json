@@ -260,7 +260,14 @@
               ]
             },
             {"step": "roll-dough", "replace": ["Lightly dust a clean work surface", "Let the dough rest at room temperature for 10 minutes. Lightly dust a clean work surface"]},
-            {"step": "roll-dough", "minutes": {"wait": 10}}
+            {"step": "roll-dough", "minutes": {"wait": 10}},
+            {"recipe": {"equipment": [
+              {"item": "rolling pin"},
+              {"item": "baking sheet", "qty": "1", "grows": true, "note": "lined with parchment"},
+              {"item": "pastry brush"},
+              {"item": "food processor", "qty": "1"},
+              {"item": "box grater"}
+            ]}}
           ]
         },
         {

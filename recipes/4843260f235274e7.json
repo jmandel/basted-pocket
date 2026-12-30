@@ -1,0 +1,313 @@
+{
+  "id": "4843260f235274e7",
+  "sourceHash": "79719a9117bf",
+  "misfits": [
+    {
+      "source": "3 cups cooked white beans, rinsed and drained if canned",
+      "problem": "The catalog has white beans only as dried or canned. The recipe takes them cooked, from either, and measures them cooked.",
+      "did": "Used \"white beans\" with \"unclear\": true and the note \"cooked, rinsed and drained if canned\"."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Spanish-Style Lamb Stew",
+      "yield": "Serves 6",
+      "totalMinutes": 150,
+      "equipment": [{"item": "large heavy-bottomed pot with a lid, or a Dutch oven", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "brown-lamb",
+          "title": "Brown the lamb",
+          "instruction": "Warm the oil in a large heavy-bottomed pot with a lid, or a Dutch oven, over medium-high heat. When the oil is hot, sprinkle the lamb generously with salt and pepper. Cook it in batches so that the pot is not crowded, turning the pieces once or twice, until each one is well browned all over, about 15 minutes in total. Move the pieces to a plate as they brown.",
+          "minutes": {"active": 15},
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "3 pounds", "item": "lamb stew meat", "note": "boneless, preferably shoulder, cut into 1 1/2-inch chunks"},
+            {"item": "salt", "note": "a generous sprinkle"},
+            {"item": "black pepper", "note": "a generous sprinkle"}
+          ],
+          "makes": ["browned lamb", "fat in the pot"],
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "soften-vegetables",
+          "title": "Soften the vegetables and add the pimentón",
+          "instruction": "Pour off all but {2 tablespoons} of the fat in the pot. Add the onions, bell pepper and garlic, with a generous sprinkle of salt and pepper. Cook, stirring occasionally, until the onions and peppers have softened, about 5 minutes. Add the pimentón and stir for 1 minute.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"from": "fat in the pot"},
+            {"qty": "2 medium", "item": "onions", "note": "chopped"},
+            {"qty": "1 large", "item": "red bell pepper", "note": "stemmed, seeded and chopped"},
+            {"qty": "4 cloves", "item": "garlic", "note": "minced"},
+            {"item": "salt", "note": "a generous sprinkle"},
+            {"item": "black pepper", "note": "a generous sprinkle"},
+            {"qty": "1 tablespoon", "item": "pimentón de la Vera", "note": "preferably picante or agridulce"}
+          ],
+          "makes": "cooked vegetables",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "add-liquids",
+          "title": "Add the tomatoes, wine and stock",
+          "instruction": "Stir in the tomatoes, breaking them into bite-size pieces and scraping up the browned bits from the pot. Add the wine, stock, vinegar and bay leaves, and bring everything just to a boil.",
+          "ingredients": [
+            {"from": "cooked vegetables"},
+            {"qty": "1 (28-ounce) can", "item": "whole peeled tomatoes", "note": "with their juice"},
+            {"qty": "3/4 cup", "item": "red wine", "note": "preferably Rioja"},
+            {"qty": "3 cups", "item": "chicken stock"},
+            {"or": [{"qty": "2 tablespoons", "item": "sherry vinegar"}, {"qty": "2 tablespoons", "item": "red wine vinegar"}]},
+            {"qty": "3", "item": "bay leaves", "unclear": true}
+          ],
+          "makes": "stew base",
+          "source": ["2.4", "2.5"]
+        },
+        {
+          "id": "simmer-lamb",
+          "title": "Simmer the lamb for about 2 hours",
+          "instruction": "Return the lamb to the pot, and reduce the heat so that the stew is bubbling very gently. Partly cover the pot. Cook, stirring every 20 minutes or so, until the lamb is very tender, about 2 hours. Discard the bay leaves.",
+          "minutes": {"wait": 120},
+          "ingredients": [{"from": "stew base"}, {"from": "browned lamb"}],
+          "makes": "tender lamb stew",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "add-beans",
+          "title": "Heat the beans in the stew and finish",
+          "instruction": "Stir in the beans, and cook for another 10 minutes to heat them through. Stir in the parsley, and adjust the seasoning if necessary.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "tender lamb stew"},
+            {"qty": "3 cups", "item": "white beans", "note": "cooked, rinsed and drained if canned", "unclear": true},
+            {"qty": "1/4 cup", "item": "fresh parsley", "note": "chopped"},
+            {"item": "salt", "note": "if necessary"},
+            {"item": "black pepper", "note": "if necessary"}
+          ],
+          "source": ["3.4", "3.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "John Willoughby based this on a lamb stew he met on a trip to La Vera, a region west of Madrid, where he fell in love with pimentón. He describes that one as rich with the slight gaminess of lamb, the tang of sherry and the smooth comfort of white beans, and brought to greatness by the subtle heat and almost mysterious smokiness of the pimentón.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        },
+        {"title": "Pimentón", "text": "Pimentón is a smoky Spanish paprika.", "source": ["intro.1"]}
+      ],
+      "readers": [
+        {
+          "says": "Readers think the pimentón matters most here. One calls it super important and says it adds some smoky heat, one says a good-quality hot paprika is key, and one who has made the stew many times calls hot pimentón picante essential.",
+          "tried": [3, 14, [20, 26]]
+        },
+        {
+          "says": "One reader’s picante pimentón took 3 days to settle into the stew, and when it did the stew was absolutely spectacular.",
+          "tried": [1]
+        },
+        {
+          "says": "To make it less spicy, one reader used 1 tablespoon of smoked dulce paprika and a pinch of the picante.",
+          "tried": [11],
+          "change": [
+            {"step": "soften-vegetables", "item": "pimentón de la Vera", "set": {"note": "dulce"}},
+            {"step": "soften-vegetables", "add": {"qty": "1 pinch", "item": "pimentón de la Vera", "note": "picante"}}
+          ]
+        },
+        {
+          "says": "One reader had only sweet smoked paprika, and added 1/4 teaspoon of cayenne to liven it up.",
+          "tried": [29],
+          "change": [
+            {"step": "soften-vegetables", "item": "pimentón de la Vera", "set": {"item": "sweet smoked paprika", "note": null}},
+            {"step": "soften-vegetables", "add": {"qty": "1/4 teaspoon", "item": "cayenne"}},
+            {"step": "soften-vegetables", "replace": ["Add the pimentón and stir", "Add the paprika and cayenne and stir"]},
+            {"step": "soften-vegetables", "replace": ["add the pimentón", "add the paprika"]}
+          ]
+        },
+        {"says": "One reader could not find pimentón and used a mixture of achiote, cayenne and ordinary paprika. Another used Frontier Co-op’s oak-smoked paprika. Both were very happy with the stew.", "tried": [10, 7]},
+        {
+          "says": "Two readers found the flavor plain. One made it as written and thought it was kind of bland, until they added more salt, more vinegar and a bit of piment d’Espelette, which made it really delicious. The other, who had added small potatoes, tasted only a hint of paprika and mainly salt and pepper, and found it not bad but not interesting, like a tomatoey soup.",
+          "tried": [5, 2]
+        },
+        {
+          "says": "Several readers found it had more liquid than they wanted, or used less stock. One made it with 2 cups and one with 1 1/2 cups. Another found too much liquid with the full amount and would use 2 cups. Another says you could cut back on the stock. One calls the dish really more a soup than a stew.",
+          "tried": [12, 11, 23, 21],
+          "said": [5],
+          "change": [{"step": "add-liquids", "item": "chicken stock", "set": {"qty": "2 cups"}}]
+        },
+        {
+          "says": "Two readers coated the lamb in a bit of flour before browning it. For one, the sauce had a lovely silky texture. The other still plans to thicken the sauce more next time.",
+          "tried": [29, 6],
+          "change": [
+            {"step": "brown-lamb", "add": {"item": "all-purpose flour", "note": "a little, to coat the lamb"}},
+            {"step": "brown-lamb", "replace": ["sprinkle the lamb generously with salt and pepper.", "sprinkle the lamb generously with salt and pepper, and toss it with a little flour to coat."]}
+          ]
+        },
+        {
+          "says": "To make it more of a stew, one reader might thicken the broth with a bit of cornstarch at the end.",
+          "said": [30],
+          "change": [
+            {"step": "add-beans", "add": {"item": "cornstarch", "note": "a bit, to thicken the broth"}},
+            {"step": "add-beans", "replace": ["Stir in the parsley", "Thicken the broth with the cornstarch. Stir in the parsley"]}
+          ]
+        },
+        {
+          "says": "Several readers cooked the stew in the oven instead of on the stove, and all of them were pleased with it. Between them they used 250°F for 2 hours, which made the lamb meltingly tender; 300°F for 3 hours, after browning the lamb on the stove; 300°F for a couple of hours and then 200°F for a few more, in a large tagine, which that reader thinks made it extra moist and tender; and 350°F for 2 hours.",
+          "tried": [21, 12, 14, 25]
+        },
+        {
+          "says": "One reader cooked it for 2 hours in a 350°F oven, and took the lid off for the last half hour to reduce the sauce a little. They found many layers of flavor. Another says that 2 hours at 350°F equals 2 hours on the stove, and that dishes like this come out more tender and delicious in the oven.",
+          "tried": [25],
+          "said": [16],
+          "change": [
+            {
+              "step": "simmer-lamb",
+              "replace": [
+                "Return the lamb to the pot, and reduce the heat so that the stew is bubbling very gently. Partly cover the pot. Cook, stirring every 20 minutes or so, until the lamb is very tender, about 2 hours.",
+                "Heat the oven to 350°F. Return the lamb to the pot, cover it and put it in the oven. Cook until the lamb is very tender, about 2 hours. Take the lid off for the last half hour to reduce the sauce a little."
+              ]
+            },
+            {"step": "simmer-lamb", "replace": ["Simmer the lamb for about 2 hours", "Cook the lamb in the oven for about 2 hours"]}
+          ]
+        },
+        {
+          "says": "The lamb was done sooner for two readers. One checked it every 20 minutes, and it was tender and still moist in about 1 1/2 hours. The other’s lamb was not very fatty, so they cooked it for only about 1 1/4 hours to keep it from drying out.",
+          "tried": [9, 30],
+          "change": [
+            {"step": "simmer-lamb", "replace": ["until the lamb is very tender, about 2 hours", "until the lamb is tender and still moist, about 1 1/4 to 1 1/2 hours"]},
+            {"step": "simmer-lamb", "replace": ["Simmer the lamb for about 2 hours", "Simmer the lamb for 1 1/4 to 1 1/2 hours"]},
+            {"step": "simmer-lamb", "minutes": {"wait": 75}}
+          ]
+        },
+        {
+          "says": "One reader used stew meat on the bone and cooked it an hour longer. The meat was fork-tender, and they pulled it off the bones and put it back in the pot. They left the stew in the refrigerator for two days and spooned the congealed fat off the top before adding the beans and parsley.",
+          "tried": [27],
+          "change": [
+            {"step": "brown-lamb", "item": "lamb stew meat", "set": {"note": "bone-in"}},
+            {"step": "simmer-lamb", "replace": ["until the lamb is very tender, about 2 hours. Discard the bay leaves.", "until the lamb is fork-tender, about 3 hours. Discard the bay leaves. Pull the meat off the bones and return it to the pot. Refrigerate for 2 days, then spoon off the congealed fat at the top."]},
+            {"step": "simmer-lamb", "replace": ["Simmer the lamb for about 2 hours", "Simmer the lamb for about 3 hours, then chill it for 2 days"]},
+            {"step": "simmer-lamb", "minutes": {"wait": 3060}}
+          ]
+        },
+        {
+          "says": "One reader put everything in a pressure cooker without browning the meat, and it took 40 minutes. It came out gloriously, fast and easy. They had used two lamb shanks, 2 1/4 pounds with the bone, along with 20 ounces of fresh tomatoes, about 1 1/2 cups of red wine and probably only 1 cup of broth, and forgot the beans.",
+          "tried": [10]
+        },
+        {"says": "The stew lends itself to a long simmer in a slow cooker, until you want to add the beans and eat, says one reader who made it many times over a winter.", "tried": [18]},
+        {
+          "says": "Readers used other cuts. Shoulder chops on the bone made a more elegant presentation for one, who used 4 pounds and might use 5 next time. Another used shoulder chops with two bones, browned without flour, and skimmed off the fat. One used 2 pounds of shoulder with bones, and fished them out at the end. One whose butcher had only stew meat from the leg found it good, but will use shoulder next time.",
+          "tried": [23, 8, 1, 11]
+        },
+        {
+          "says": "Several readers used 2 pounds of lamb. One found it plenty, along with more beans, and for another it was the perfect proportion with cannellini beans, though that lamb had bones. A third also added carrots and potatoes.",
+          "tried": [24, 1, 17],
+          "change": [{"step": "brown-lamb", "item": "lamb stew meat", "set": {"qty": "2 pounds"}}]
+        },
+        {"says": "It is lots of lamb, says one reader, who thinks the stew would feed 8. Another made it with a bit less lamb and a bit more beans, and it was delicious.", "tried": [30, 28]},
+        {
+          "says": "One reader would use half as much lamb next time, and half again as much tomato and beans, both for the balance of meat and vegetables and to save money.",
+          "said": [19],
+          "change": [
+            {"step": "brown-lamb", "item": "lamb stew meat", "set": {"qty": "1 1/2 pounds"}},
+            {"step": "add-liquids", "item": "whole peeled tomatoes", "set": {"qty": "1 1/2 (28-ounce) cans"}},
+            {"step": "add-beans", "item": "white beans", "set": {"qty": "4 1/2 cups"}}
+          ]
+        },
+        {
+          "says": "Sherry vinegar is worth having, several readers say. One who used red wine vinegar instead thinks it was a mistake, because the stew really needed the sherry taste. Another finds it distinctive and would not substitute red wine vinegar, and a third calls it an important flavor.",
+          "tried": [27, 25, 20]
+        },
+        {
+          "says": "Two readers used other vinegars and thought the stew was delicious or amazing. One used half balsamic and half white vinegar, and the other a balsamic cream made from Spanish sherry vinegar.",
+          "tried": [15, 7]
+        },
+        {"says": "One reader’s husband, who is sensitive to vinegar, found it too strong.", "tried": [30]},
+        {
+          "says": "The juice of half a lemon at the end really elevated the stew for one reader. Another agrees that lemon juice lifted the flavors. A third would add a bit of lemon at the end to round out the flavor.",
+          "tried": [13, 12],
+          "said": [15],
+          "change": [
+            {"step": "add-beans", "add": {"qty": "1/2", "item": "lemon", "note": "juiced"}},
+            {"step": "add-beans", "replace": ["Stir in the parsley", "Stir in the parsley and lemon juice"]}
+          ]
+        },
+        {
+          "says": "Two readers added potatoes about 45 minutes before the end. One used about half a pound of them with half a pound of carrots, and found it delicious. The other, who used small potatoes, did not find the stew interesting.",
+          "tried": [17, 2],
+          "change": [
+            {"step": "simmer-lamb", "add": {"qty": "about 1/2 pound", "item": "carrots"}},
+            {"step": "simmer-lamb", "add": {"qty": "about 1/2 pound", "item": "potatoes"}},
+            {"step": "simmer-lamb", "replace": ["until the lamb is very tender, about 2 hours.", "until the lamb is very tender, about 2 hours, adding the carrots and potatoes about 45 minutes before the end."]}
+          ]
+        },
+        {
+          "says": "One reader added small Yukon Gold potatoes and carrots in 1-inch chunks for the final hour, and snap peas for the final 10 to 20 minutes.",
+          "tried": [11],
+          "change": [
+            {"step": "simmer-lamb", "add": {"item": "Yukon Gold potatoes", "note": "small; amount not given"}},
+            {"step": "simmer-lamb", "add": {"item": "carrots", "note": "in 1-inch chunks; amount not given"}},
+            {"step": "simmer-lamb", "add": {"item": "snap peas", "note": "amount not given"}},
+            {"step": "simmer-lamb", "replace": ["until the lamb is very tender, about 2 hours.", "until the lamb is very tender, about 2 hours, adding the potatoes and carrots for the final hour and the snap peas for the final 10 to 20 minutes."]}
+          ]
+        },
+        {
+          "says": "One reader threw in a bunch of sugar snap peas with the parsley, after taking the stew off the heat. They were bright green and still firm to the bite at serving time, a perfect counterpart to the richness.",
+          "tried": [21],
+          "change": [
+            {"step": "add-beans", "add": {"item": "sugar snap peas", "note": "a bunch"}},
+            {"step": "add-beans", "replace": ["Stir in the parsley, and", "Take the stew off the heat, stir in the parsley and snap peas, and"]}
+          ]
+        },
+        {"says": "One reader used potatoes instead of the beans, and the stew is a new favorite. Another may try that next time.", "tried": [14], "said": [24]},
+        {
+          "says": "One reader browned some sliced Spanish chorizo with the lamb. They also added small yellow potatoes, used 2 cans of Great Northern beans, and had only one 14-ounce can of tomatoes, so they added a large blob of tomato paste. They loved it.",
+          "tried": [6],
+          "change": [
+            {"step": "brown-lamb", "add": {"item": "Spanish chorizo", "note": "sliced; amount not given"}},
+            {"step": "brown-lamb", "replace": ["Move the pieces to a plate as they brown.", "Brown the chorizo with the lamb. Move the pieces to a plate as they brown."]}
+          ]
+        },
+        {
+          "says": "One reader starts with dried beans. They soak them, add them an hour into the cooking, and give them another 1 hour 20 minutes in a 330°F oven. By the time the beans had the right consistency, the lamb was falling apart as it should. It was delicious both times.",
+          "tried": [22],
+          "change": [
+            {"step": "simmer-lamb", "add": {"item": "dried white beans", "note": "soaked; amount not given"}},
+            {
+              "step": "simmer-lamb",
+              "replace": [
+                "until the lamb is very tender, about 2 hours.",
+                "for 1 hour. Stir in the soaked beans and move the pot to a 330°F oven. Cook until the beans have the right consistency and the lamb is falling apart, about 1 hour 20 minutes."
+              ]
+            },
+            {"step": "simmer-lamb", "replace": ["Simmer the lamb for about 2 hours", "Cook the lamb and beans for about 2 hours 20 minutes"]},
+            {"step": "simmer-lamb", "minutes": {"wait": 140}},
+            {"step": "add-beans", "item": "white beans", "remove": true},
+            {"step": "add-beans", "replace": ["Stir in the beans, and cook for another 10 minutes to heat them through. ", ""]},
+            {"step": "add-beans", "replace": ["Heat the beans in the stew and finish", "Finish the stew"]},
+            {"step": "add-beans", "minutes": null}
+          ]
+        },
+        {"says": "When they could get them, one reader used real Spanish fabada beans, soaked overnight and cooked first.", "tried": [18]},
+        {"says": "One reader says you can leave the beans out or use fewer.", "tried": [20]},
+        {
+          "says": "One reader doubles the garlic, and says the parsley is an important flavor here, not a garnish.",
+          "tried": [20],
+          "change": [{"step": "soften-vegetables", "item": "garlic", "set": {"qty": "8 cloves"}}]
+        },
+        {
+          "says": "One reader left out the wine and used three times the peppers, in a mix of colors. They find the recipe flexible, and usually make it with wine.",
+          "tried": [8],
+          "change": [
+            {"step": "soften-vegetables", "item": "red bell pepper", "set": {"qty": "3 large", "item": "bell peppers", "note": "a mix of colors, stemmed, seeded and chopped"}},
+            {"step": "soften-vegetables", "replace": ["Add the onions, bell pepper and garlic", "Add the onions, bell peppers and garlic"]},
+            {"step": "add-liquids", "item": "red wine", "remove": true},
+            {"step": "add-liquids", "replace": ["Add the tomatoes, wine and stock", "Add the tomatoes and stock"]},
+            {"step": "add-liquids", "replace": ["Add the wine, stock, vinegar", "Add the stock, vinegar"]}
+          ]
+        },
+        {"says": "One reader is always astonished by how much better the stew is 2 or 3 days later.", "tried": [26]},
+        {
+          "says": "Readers served it with rice, one of them paella rice, with good “peasant” bread to soak up the sauce, and with polenta, the way stews are served in northern Italy. Instant polenta would do, that reader says.",
+          "tried": [[20, 26], 15, 28]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [4]
+}

@@ -239,7 +239,11 @@
             {"step": "fry-basil", "replace": ["Fry the basil leaves in the hot oil until translucent and crisp, 1 to 2 minutes,", "Spray the basil leaves thinly with olive oil. Cook them in the air fryer until translucent and crisp, 2 minutes,"]},
             {"step": "fry-basil", "item": "hot oil", "remove": true},
             {"step": "fry-basil", "add": {"item": "olive oil", "note": "to spray the basil; amount not given"}},
-            {"step": "fry-basil", "minutes": {"wait": 2}}
+            {"step": "fry-basil", "minutes": {"wait": 2}},
+            {"recipe": {"equipment": [
+              {"item": "air fryer", "qty": "1"},
+              {"item": "spice grinder, or mortar and pestle"}
+            ]}}
           ]
         },
         {"says": "Another reader made the dish in an air fryer, and says it worked out great.", "tried": [3]},
@@ -271,7 +275,11 @@
             {"step": "fry-basil", "replace": ["Fry the basil leaves in the hot oil until translucent and crisp, 1 to 2 minutes,", "Lower the oven to 275°F. Brush the basil leaves with olive oil and bake them until translucent and crisp,"]},
             {"step": "fry-basil", "item": "hot oil", "remove": true},
             {"step": "fry-basil", "add": {"item": "olive oil", "note": "to brush the basil; amount not given"}},
-            {"step": "fry-basil", "minutes": {"wait": "until ready"}}
+            {"step": "fry-basil", "minutes": {"wait": "until ready"}},
+            {"recipe": {"equipment": [
+              {"item": "baking sheet", "qty": "1", "grows": true},
+              {"item": "spice grinder, or mortar and pestle"}
+            ]}}
           ]
         },
         {

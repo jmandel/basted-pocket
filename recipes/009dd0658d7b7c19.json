@@ -1,0 +1,406 @@
+{
+  "id": "009dd0658d7b7c19",
+  "sourceHash": "6b40ec661b26",
+  "recipes": [
+    {
+      "name": "Lentil Salad With Roasted Vegetables",
+      "yield": "Serves 10 to 12",
+      "totalMinutes": 90,
+      "equipment": [
+        {"item": "large rimmed baking pan", "qty": "1 or 2", "grows": true},
+        {"item": "foil"}
+      ],
+      "before": [
+        {"title": "Beets", "text": "For the most striking look, use both golden and red beets.", "source": ["intro.3"]}
+      ],
+      "steps": [
+        {
+          "id": "roast-covered",
+          "part": "Roasted vegetables",
+          "title": "Roast the vegetables, covered, for 25 minutes",
+          "instruction": "Heat the oven to 400°F. Place the squash, carrots, celeriac and beets in one layer on one or two large rimmed baking pans, and toss them with the olive oil and salt. Place the thyme and rosemary on top. Cover the pans with foil and roast for 25 minutes.",
+          "minutes": {"wait": 25},
+          "ingredients": [
+            {"qty": "1 small", "item": "acorn squash", "note": "peeled if you like, halved, seeded and diced into 1/2-inch pieces"},
+            {"qty": "2 medium", "item": "carrots", "note": "peeled and diced into 1/2-inch pieces"},
+            {"qty": "1 medium", "item": "celeriac", "note": "peeled and diced into 1/2-inch pieces"},
+            {"qty": "3 small", "item": "beets", "note": "peeled and diced into 1/2-inch pieces"},
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"qty": "2 sprigs", "item": "fresh thyme"},
+            {"qty": "1 sprig", "item": "fresh rosemary", "note": "cut in half"}
+          ],
+          "makes": "partly roasted vegetables",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "roast-uncovered",
+          "part": "Roasted vegetables",
+          "title": "Uncover, add the bacon and roast until golden",
+          "instruction": "Remove the foil and stir in the bacon, if using. Bake until the vegetables are tender and golden all over, 30 to 40 minutes longer.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"from": "partly roasted vegetables"},
+            {"qty": "4 slices", "also": "4 ounces", "item": "bacon", "note": "cut into 1-inch pieces", "optional": true}
+          ],
+          "asides": [{"kind": "know", "text": "Vegetarians can feel free to leave out the bacon."}],
+          "makes": "roasted vegetables",
+          "source": ["1.4", "intro.4"]
+        },
+        {
+          "id": "simmer-lentils",
+          "during": "roast-uncovered",
+          "part": "Lentils",
+          "title": "Simmer the lentils",
+          "instruction": "In a large pot, combine the lentils, water, garlic, bay leaf, salt and pepper. Bring to a boil over high heat, then reduce the heat to low and simmer until the lentils are tender, 20 to 30 minutes.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"or": [
+              {"qty": "2 cups", "item": "brown lentils"},
+              {"qty": "2 cups", "item": "green lentils"}
+            ]},
+            {"qty": "6 cups", "item": "water"},
+            {"qty": "2 cloves", "item": "garlic", "note": "smashed and peeled"},
+            {"qty": "1", "item": "bay leaf", "unclear": true},
+            {"qty": "1 1/2 teaspoons", "item": "kosher salt"},
+            {"qty": "1/2 teaspoon", "item": "black pepper"}
+          ],
+          "makes": "cooked lentils",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "make-vinaigrette",
+          "during": "roast-uncovered",
+          "part": "Sherry vinaigrette",
+          "title": "Whisk the vinaigrette",
+          "instruction": "In a small bowl, whisk together the vinegar, mustard and salt. Then whisk in the olive oil.",
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "sherry vinegar"},
+            {"qty": "2 teaspoons", "item": "Dijon mustard"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"qty": "1/2 cup", "item": "extra-virgin olive oil"}
+          ],
+          "makes": "vinaigrette",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "dress-lentils",
+          "part": "Lentils",
+          "title": "Drain and dress the warm lentils",
+          "instruction": "Drain the lentils and discard the bay leaf. Keep or discard the garlic, as you like. While the lentils are still warm, toss them with half of the vinaigrette. Add more salt, olive oil and vinegar as needed.",
+          "ingredients": [
+            {"from": "cooked lentils"},
+            {"from": "vinaigrette", "qty": "half"},
+            {"item": "kosher salt", "note": "more, to taste"},
+            {"item": "extra-virgin olive oil", "note": "more, as needed"},
+            {"item": "sherry vinegar", "note": "more, to taste"}
+          ],
+          "makes": "dressed lentils",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "assemble",
+          "part": "To serve",
+          "title": "Put the salad together",
+          "instruction": "Toss the radicchio with enough of the remaining vinaigrette to coat it lightly, and arrange it on a platter. Combine the lentils and roasted vegetables, adding more of the vinaigrette to taste, and spoon the mixture on top of the radicchio. Garnish with the scallions, parsley, flaky salt and cracked pepper. Squeeze the tangerine juice over the lentils, and drizzle with more olive oil if needed.",
+          "ingredients": [
+            {"qty": "2 heads", "item": "radicchio", "note": "sliced"},
+            {"from": "vinaigrette", "qty": "the rest", "note": "as needed"},
+            {"from": "dressed lentils"},
+            {"from": "roasted vegetables"},
+            {"qty": "2", "item": "scallions", "note": "whites and greens, thinly sliced"},
+            {"item": "fresh parsley", "note": "roughly chopped, for garnish"},
+            {"item": "flaky sea salt", "note": "to taste"},
+            {"item": "black pepper", "note": "cracked, to taste"},
+            {"qty": "1", "item": "tangerine", "note": "halved and seeded"},
+            {"item": "extra-virgin olive oil", "note": "more, if needed"}
+          ],
+          "source": ["5.1", "5.2", "5.3", "5.4"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "The salad looks and tastes bright, thanks to the tangerine juice, the sherry vinegar and the colorful, caramelized roasted root vegetables.", "source": ["intro.1"]},
+        {"title": "Serving", "text": "It works either as a main course, with good bread and butter, or as a side dish with roasted meat or fish.", "source": ["intro.2"]},
+        {"title": "Storing", "text": "Leftovers will keep for at least five days. Try to pack them up without the radicchio, which gets soggy in the fridge.", "source": ["intro.5"]}
+      ],
+      "readers": [
+        {
+          "says": "It makes a lot. One reader warns of a “massive” amount, and another had quite a bit of it. A third agrees that the volume of lentils and vegetables is large, but found it perfect for a second meal of leftovers.",
+          "tried": [27, 25, 15]
+        },
+        {
+          "says": "One reader made half of the lentils with the full amount of vegetables, and was pleased with the proportion.",
+          "tried": [16],
+          "change": [
+            {"step": "simmer-lentils", "item": "brown lentils", "remove": true},
+            {"step": "simmer-lentils", "add": {"or": [{"qty": "1 cup", "item": "brown lentils"}, {"qty": "1 cup", "item": "green lentils"}]}}
+          ]
+        },
+        {
+          "says": "One reader found there were way too many lentils, and another, who thought it a great recipe, will cut down the amount next time. One who summed up the other comments also says to make more vegetables and fewer lentils.",
+          "tried": [1, 13],
+          "said": [10]
+        },
+        {"says": "One reader would probably include even more roasted vegetables next time.", "said": [23]},
+        {
+          "says": "One reader doubled the dressing, to have leftovers. Another passes on the same advice from other comments.",
+          "tried": [16],
+          "said": [10],
+          "change": [
+            {"step": "make-vinaigrette", "item": "sherry vinegar", "set": {"qty": "1/2 cup"}},
+            {"step": "make-vinaigrette", "item": "Dijon mustard", "set": {"qty": "4 teaspoons"}},
+            {"step": "make-vinaigrette", "item": "salt", "set": {"qty": "1 teaspoon"}},
+            {"step": "make-vinaigrette", "item": "extra-virgin olive oil", "set": {"qty": "1 cup"}}
+          ]
+        },
+        {"says": "The recipe did not make enough dressing for one reader. Another halved everything else but kept the full amount of dressing, and found the salad delicious.", "tried": [1, 4]},
+        {
+          "says": "Readers used balsamic vinegar in place of the sherry vinegar. One who has made the salad both ways prefers the balsamic, and one who is not a great fan of sherry vinegar uses a really good balsamic. One who used sherry vinegar found it too muddy with the lentils, and would use balsamic next time. Another passes on the same advice from other comments.",
+          "tried": [1, 12, 18, 24],
+          "said": [16, 10],
+          "change": [
+            {"step": "make-vinaigrette", "item": "sherry vinegar", "set": {"item": "balsamic vinegar"}},
+            {"step": "dress-lentils", "item": "sherry vinegar", "set": {"item": "balsamic vinegar"}}
+          ]
+        },
+        {"says": "One reader, who is not a great fan of sherry vinegar, sometimes makes a citrus vinaigrette instead.", "tried": [24]},
+        {
+          "says": "One reader added maple syrup to the dressing.",
+          "tried": [4],
+          "change": [
+            {"step": "make-vinaigrette", "add": {"item": "maple syrup", "note": "amount not given"}},
+            {"step": "make-vinaigrette", "replace": ["the vinegar, mustard and salt", "the vinegar, mustard, maple syrup and salt"]}
+          ]
+        },
+        {
+          "says": "Take care not to overcook the lentils. One reader’s were a little mushy when they followed the recipe, and they wish they had checked the cooking time on the package. Another’s also cooked too long, and they say to check sooner rather than later. A third gives the same warning.",
+          "tried": [1, 6],
+          "said": [30]
+        },
+        {"says": "One reader baked the lentils, to help them keep their shape.", "tried": [29]},
+        {
+          "says": "Two readers used French green lentils, and one of them recommends it.",
+          "tried": [14, 16],
+          "change": [
+            {"step": "simmer-lentils", "item": "brown lentils", "remove": true},
+            {"step": "simmer-lentils", "add": {"qty": "2 cups", "item": "French green lentils"}}
+          ]
+        },
+        {
+          "says": "One reader has tried several kinds of lentils, and says beluga are probably best.",
+          "tried": [19],
+          "change": [
+            {"step": "simmer-lentils", "item": "brown lentils", "remove": true},
+            {"step": "simmer-lentils", "add": {"qty": "2 cups", "item": "beluga lentils"}}
+          ]
+        },
+        {"says": "One reader made it with red beans in place of the lentils, and says it works.", "tried": [[9, 11]]},
+        {
+          "says": "One reader’s vegetables, made as written, were more steamed than roasted. They let them cook longer without the foil, then broiled them for a couple of minutes.",
+          "tried": [2],
+          "change": [{"step": "roast-uncovered", "replace": ["30 to 40 minutes longer.", "30 to 40 minutes longer, or more if they seem steamed rather than roasted. Then broil them for a couple of minutes."]}]
+        },
+        {
+          "says": "The reader whose vegetables were more steamed than roasted will not cover them with foil next time.",
+          "said": [2],
+          "change": [
+            {"step": "roast-covered", "replace": ["Roast the vegetables, covered, for 25 minutes", "Roast the vegetables for 25 minutes"]},
+            {"step": "roast-covered", "replace": ["Cover the pans with foil and roast for 25 minutes.", "Roast, uncovered, for 25 minutes."]},
+            {"step": "roast-uncovered", "replace": ["Uncover, add the bacon and roast until golden", "Add the bacon and roast until golden"]},
+            {"step": "roast-uncovered", "replace": ["Remove the foil and stir in the bacon, if using.", "Stir in the bacon, if using."]},
+            {"recipe": {"equipment": [{"item": "large rimmed baking pan", "qty": "1 or 2", "grows": true}]}}
+          ]
+        },
+        {
+          "says": "Be sure to line the roasting pan with foil, one reader says, to make cleaning up simpler.",
+          "tried": [26],
+          "change": [{"step": "roast-covered", "replace": ["Heat the oven to 400°F.", "Heat the oven to 400°F, and line the pans with foil."]}]
+        },
+        {
+          "says": "One reader did not peel the acorn squash. Another says there is no need to: once roasted, the peels of acorn, butternut and similar winter squashes are soft and delicious, like apple peels.",
+          "tried": [26],
+          "said": [17],
+          "change": [{"step": "roast-covered", "item": "acorn squash", "set": {"note": "unpeeled, halved, seeded and diced into 1/2-inch pieces"}}]
+        },
+        {
+          "says": "One reader used delicata squash, sliced 1/2 inch thick with the skin on, and it worked perfectly. Another, who found the acorn squash “such a pain to peel,” would use delicata next time.",
+          "tried": [13],
+          "said": [23],
+          "change": [{"step": "roast-covered", "item": "acorn squash", "set": {"item": "delicata squash", "qty": null, "note": "amount not given, skin on, sliced 1/2 inch thick"}}]
+        },
+        {
+          "says": "Several readers used butternut squash rather than acorn. One thinks it has a deeper flavor.",
+          "tried": [4, 14, 22],
+          "change": [{"step": "roast-covered", "item": "acorn squash", "set": {"item": "butternut squash", "qty": null, "note": "amount not given, diced into 1/2-inch pieces"}}]
+        },
+        {
+          "says": "One reader used sweet potato in place of the squash, with great results. Two others also used sweet potatoes, one along with beets and one along with fennel.",
+          "tried": [6, 1, 26],
+          "change": [
+            {"step": "roast-covered", "item": "acorn squash", "set": {"item": "sweet potatoes", "qty": null, "note": "amount not given, diced into 1/2-inch pieces"}},
+            {"step": "roast-covered", "replace": ["Place the squash, carrots", "Place the sweet potatoes, carrots"]}
+          ]
+        },
+        {
+          "says": "Readers roasted whatever vegetables they had, and liked the results. One used onion, fennel and butternut squash, with beets that were already cooked. One used parsnips, radishes, fennel and extra carrots along with the beets, in place of the celeriac and squash. One has made it many times with whatever root vegetables were on hand, and one started from a big batch of leftover roasted roots. Another passes on that any vegetable is good, such as broccoli or fennel.",
+          "tried": [4, 5, 19, 29],
+          "said": [10]
+        },
+        {"says": "One reader had no beets, only their greens, and will cheerfully eat the salad all week. Another used beet greens and arugula as the salad, and that worked well.", "tried": [20, 1]},
+        {"says": "One reader found the celeriac delicious.", "tried": [11]},
+        {
+          "says": "Several readers used arugula instead of radicchio.",
+          "tried": [4, 22, 29],
+          "change": [
+            {"step": "assemble", "item": "radicchio", "set": {"item": "arugula", "qty": null, "note": "amount not given"}},
+            {"step": "assemble", "replace": ["Toss the radicchio with", "Toss the arugula with"]},
+            {"step": "assemble", "replace": ["on top of the radicchio.", "on top of the arugula."]}
+          ]
+        },
+        {
+          "says": "One reader had no radicchio and used red cabbage, which was a great substitute.",
+          "tried": [5],
+          "change": [
+            {"step": "assemble", "item": "radicchio", "set": {"item": "red cabbage", "qty": null, "note": "amount not given, sliced"}},
+            {"step": "assemble", "replace": ["Toss the radicchio with", "Toss the cabbage with"]},
+            {"step": "assemble", "replace": ["on top of the radicchio.", "on top of the cabbage."]}
+          ]
+        },
+        {
+          "says": "One reader could not find decent radicchio, and one night used romaine instead.",
+          "tried": [22],
+          "change": [
+            {"step": "assemble", "item": "radicchio", "set": {"item": "romaine lettuce", "qty": null, "note": "amount not given"}},
+            {"step": "assemble", "replace": ["Toss the radicchio with", "Toss the romaine with"]},
+            {"step": "assemble", "replace": ["on top of the radicchio.", "on top of the romaine."]}
+          ]
+        },
+        {"says": "One reader uses whatever bitter greens are on hand, with great results. Another passes on that any bitter green is fine.", "tried": [19], "said": [10]},
+        {"says": "You can serve the salad without the radicchio, one reader says, but its bitterness counters the sweetness of the roasted vegetables and makes the salad more complex.", "tried": [14]},
+        {
+          "says": "Several readers left out the bacon and still loved the salad, or found it wonderful or a hit. Another says that without it this is a good, hearty vegan main course.",
+          "tried": [18, 21, 25, 27],
+          "said": [28],
+          "change": [
+            {"step": "roast-uncovered", "item": "bacon", "remove": true},
+            {"step": "roast-uncovered", "replace": ["Uncover, add the bacon and roast until golden", "Uncover and roast until golden"]},
+            {"step": "roast-uncovered", "replace": ["Remove the foil and stir in the bacon, if using.", "Remove the foil."]},
+            {"step": "roast-uncovered", "replace": ["Vegetarians can feel free to leave out the bacon.", ""]}
+          ]
+        },
+        {"says": "One reader used the bacon and did not regret it.", "tried": [15]},
+        {
+          "says": "Two readers left out the bacon and used smoked paprika. Another passes on the same advice. None of them says when to add it.",
+          "tried": [3, 20],
+          "said": [10],
+          "change": [
+            {"step": "roast-uncovered", "item": "bacon", "remove": true},
+            {"step": "roast-uncovered", "add": {"item": "smoked paprika", "note": "amount not given"}},
+            {"step": "roast-uncovered", "replace": ["Uncover, add the bacon and roast until golden", "Uncover, add the smoked paprika and roast until golden"]},
+            {"step": "roast-uncovered", "replace": ["stir in the bacon, if using.", "stir in the smoked paprika."]},
+            {"step": "roast-uncovered", "replace": ["Vegetarians can feel free to leave out the bacon.", ""]}
+          ]
+        },
+        {
+          "says": "If you leave out the bacon, one reader says, the salad really benefits from a little feta and some olives. They tried it the next day with cold leftovers, and the salty creaminess of the cheese and the meaty bites of olive greatly improved the dish.",
+          "tried": [3],
+          "change": [
+            {"step": "assemble", "add": {"item": "feta", "note": "a little"}},
+            {"step": "assemble", "add": {"item": "olives", "note": "some"}},
+            {"step": "assemble", "replace": ["Garnish with the scallions,", "Add the feta and olives. Garnish with the scallions,"]}
+          ]
+        },
+        {
+          "says": "One reader, who left out the bacon, added some firm feta to one version for saltiness. Another passes on that you could add some feta at the end.",
+          "tried": [21],
+          "said": [10],
+          "change": [
+            {"step": "assemble", "add": {"item": "feta", "note": "firm, amount not given"}},
+            {"step": "assemble", "replace": ["Garnish with the scallions,", "Add the feta. Garnish with the scallions,"]}
+          ]
+        },
+        {
+          "says": "One reader added goat cheese and roasted pepitas.",
+          "tried": [4],
+          "change": [
+            {"step": "assemble", "add": {"item": "goat cheese", "note": "amount not given"}},
+            {"step": "assemble", "add": {"item": "pumpkin seeds", "note": "roasted, amount not given"}},
+            {"step": "assemble", "replace": ["Garnish with the scallions,", "Add the goat cheese and pumpkin seeds. Garnish with the scallions,"]}
+          ]
+        },
+        {
+          "says": "One reader thinks the salad is missing walnuts, and suggests toasted ones in place of the bacon if you leave it out. Another passes on that some people add roasted nuts or seeds.",
+          "said": [28, 10],
+          "change": [
+            {"step": "roast-uncovered", "item": "bacon", "remove": true},
+            {"step": "roast-uncovered", "replace": ["Uncover, add the bacon and roast until golden", "Uncover and roast until golden"]},
+            {"step": "roast-uncovered", "replace": ["Remove the foil and stir in the bacon, if using.", "Remove the foil."]},
+            {"step": "roast-uncovered", "replace": ["Vegetarians can feel free to leave out the bacon.", ""]},
+            {"step": "assemble", "add": {"item": "walnuts", "note": "toasted, amount not given"}},
+            {"step": "assemble", "replace": ["Garnish with the scallions,", "Add the walnuts. Garnish with the scallions,"]}
+          ]
+        },
+        {
+          "says": "Tangerine makes the flavors pop, says one reader. Another used Meyer lemons and blood oranges instead, and recommends more citrus than the recipe has. A third used both Meyer lemon and tangerine.",
+          "tried": [18, 16, 30]
+        },
+        {
+          "says": "One reader added orange zest. Another would like to add some zest to the lentils next time.",
+          "tried": [11],
+          "said": [16],
+          "change": [
+            {"step": "assemble", "add": {"item": "orange zest", "note": "amount not given"}},
+            {"step": "assemble", "replace": ["Combine the lentils and roasted vegetables,", "Combine the lentils, roasted vegetables and orange zest,"]}
+          ]
+        },
+        {"says": "One reader says to mix the orange juice and zest into the dressing.", "said": [9]},
+        {"says": "One reader added the tangerine juice to the whole batch.", "tried": [29]},
+        {"says": "One reader passes on that pieces of citrus can be added instead of just the juice, either on top at the end or near the end of the roasting.", "said": [10]},
+        {
+          "says": "One reader used nearly 1/2 cup of parsley and mixed it with the radicchio, to make the dish more like a salad.",
+          "tried": [21],
+          "change": [
+            {"step": "assemble", "item": "fresh parsley", "set": {"qty": "1/2 cup", "note": "scant, roughly chopped"}},
+            {"step": "assemble", "replace": ["Toss the radicchio with enough", "Toss the radicchio and parsley with enough"]},
+            {"step": "assemble", "replace": ["the scallions, parsley, flaky salt", "the scallions, flaky salt"]}
+          ]
+        },
+        {
+          "says": "One reader added chopped cilantro.",
+          "tried": [4],
+          "change": [
+            {"step": "assemble", "add": {"item": "cilantro", "note": "chopped, amount not given"}},
+            {"step": "assemble", "replace": ["the scallions, parsley, flaky salt", "the scallions, parsley, cilantro, flaky salt"]}
+          ]
+        },
+        {"says": "If you can get green garlic, one reader would add that as well.", "said": [30]},
+        {
+          "says": "One reader cooked about half a cup of barley and added it, to serve the salad warm as a main course with a side salad. They think any hearty grain, such as farro, would work.",
+          "tried": [12],
+          "change": [
+            {"step": "assemble", "add": {"qty": "about 1/2 cup", "item": "barley", "note": "measured dry, then cooked"}},
+            {"step": "assemble", "replace": ["Combine the lentils and roasted vegetables,", "Combine the lentils, roasted vegetables and barley,"]}
+          ]
+        },
+        {
+          "says": "One reader served it as a composed salad, with each item separate, so that people with different food restrictions could take just what they wanted. It was gorgeous and delicious, and everyone ate.",
+          "tried": [8]
+        },
+        {
+          "says": "One reader layered everything instead of mixing it: the radicchio, then the lentils, then the roasted vegetables, with the parsley scattered over all. They found it visually appealing.",
+          "tried": [30],
+          "change": [{"step": "assemble", "replace": ["Combine the lentils and roasted vegetables, adding more of the vinaigrette to taste, and spoon the mixture on top of the radicchio.", "Lay the lentils on top of the radicchio, then the roasted vegetables, adding more of the vinaigrette to taste."]}]
+        },
+        {
+          "says": "Several readers ate it through the week, or cold the next day, and liked it. One finds it best cold the day after, when it just needs another squeeze of lemon or splash of vinegar, and one says it got more flavorful as the week went on. But for one reader the leftovers did not hold up.",
+          "tried": [12, 14, 19, 25, 27, 29],
+          "against": [7]
+        },
+        {"says": "If you are making it for a party, one reader says not to do it the day before, because the colors bleed and the lentils turn a little dull and mushy. They still call it a good choice to have on hand for lunches through the week.", "tried": [28]},
+        {"says": "To pack it for the week, one reader says to keep the radicchio separate and add it each morning with the dressing.", "said": [9]},
+        {"says": "One reader found it good in a wrap as well as a salad.", "tried": [29]},
+        {"says": "One reader made it for Thanksgiving, and everyone was happy to have something fresh and relatively light beside the rich holiday dishes.", "tried": [23]}
+      ]
+    }
+  ]
+}

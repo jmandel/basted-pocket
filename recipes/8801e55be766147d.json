@@ -1,0 +1,297 @@
+{
+  "id": "8801e55be766147d",
+  "sourceHash": "6a30749c0cb7",
+  "recipes": [
+    {
+      "name": "Corn and Miso Pasta Salad",
+      "yield": "Serves 4 to 6 (about 8 cups)",
+      "totalMinutes": 50,
+      "steps": [
+        {
+          "id": "cook-pasta",
+          "part": "Salad",
+          "title": "Cook and cool the ditalini",
+          "instruction": "Bring a medium pot of salted water to a boil over high heat. Add the ditalini and boil it according to the package instructions. Drain the pasta and rinse it under cold water until it is cool. Drain it well and set it aside.",
+          "ingredients": [
+            {"item": "kosher salt", "note": "for the pasta water"},
+            {"qty": "8 ounces", "item": "ditalini"}
+          ],
+          "makes": "cooked ditalini",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "cut-corn",
+          "part": "Salad",
+          "title": "Cut the corn off the cobs",
+          "instruction": "Set a smaller bowl upside down inside a large bowl. Hold an ear of corn upright on the center of the smaller bowl. With a sharp chef’s knife, slice downward to shave the kernels off the cob. Do the same with the other ears. Discard the cobs and take out the smaller bowl, which you will use for the dressing.",
+          "ingredients": [{"qty": "4 ears", "item": "fresh corn", "note": "shucked and washed"}],
+          "makes": "corn kernels",
+          "source": ["2.1", "2.2", "2.3", "2.4"]
+        },
+        {
+          "id": "mix-salad",
+          "part": "Salad",
+          "title": "Toss the corn with the pasta, celery and chives",
+          "instruction": "Add the cooked ditalini, celery and chives to the corn in the large bowl. Season with the salt and sugar, and toss to combine.",
+          "ingredients": [
+            {"from": "corn kernels"},
+            {"from": "cooked ditalini"},
+            {"qty": "2 large stalks", "item": "celery", "note": "peeled and finely chopped"},
+            {"qty": "2/3 cup", "item": "fresh chives", "note": "finely minced"},
+            {"qty": "1 large pinch", "item": "kosher salt"},
+            {"qty": "1 pinch", "item": "granulated sugar"}
+          ],
+          "makes": "corn and pasta mixture",
+          "source": ["2.5", "2.6"]
+        },
+        {
+          "id": "make-dressing",
+          "part": "Miso dressing",
+          "title": "Whisk the dressing",
+          "instruction": "In the smaller bowl, whisk together the miso, lemon juice and your choice of chile. Add the mayonnaise and whisk until it is fully incorporated.",
+          "ingredients": [
+            {"or": [{"qty": "4 1/2 tablespoons", "item": "white miso"}, {"qty": "4 1/2 tablespoons", "item": "yellow miso"}]},
+            {"qty": "4 1/2 tablespoons", "item": "lemon juice"},
+            {"or": [
+              {"qty": "1 1/2 tablespoons", "item": "Calabrian chiles", "note": "finely chopped"},
+              {"qty": "1 1/2 tablespoons", "item": "chipotles in adobo", "note": "minced"},
+              {"qty": "1 1/2 tablespoons", "item": "gochujang"},
+              {"qty": "1 1/2 tablespoons", "item": "sambal oelek"}
+            ]},
+            {"or": [{"qty": "1/2 cup", "item": "mayonnaise"}, {"qty": "1/2 cup", "item": "vegan mayonnaise"}]}
+          ],
+          "makes": "miso dressing",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "dress-salad",
+          "part": "To serve",
+          "title": "Dress the salad and adjust the seasoning",
+          "instruction": "Add the dressing to the corn mixture and toss. Taste, and add more lemon juice, chile, salt or sugar as needed. Keep the salad in the refrigerator until you serve it, for up to 3 days.",
+          "ingredients": [
+            {"from": "corn and pasta mixture"},
+            {"from": "miso dressing"},
+            {"item": "lemon juice", "note": "more, to taste"},
+            {"or": [
+              {"item": "Calabrian chiles"},
+              {"item": "chipotles in adobo"},
+              {"item": "gochujang"},
+              {"item": "sambal oelek"}
+            ], "note": "more, to taste"},
+            {"item": "kosher salt", "note": "as needed"},
+            {"item": "granulated sugar", "note": "as needed"}
+          ],
+          "source": ["4.1", "4.2", "4.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The pleasure here is in the textures: crunchy celery, chewy pasta and corn kernels that pop. Ditalini suits it perfectly because it is small, about the size of the fresh corn kernels, so you can easily eat the salad with a spoon. Miso gives the mayonnaise dressing savory notes and a deep umami flavor.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        },
+        {
+          "title": "The chile",
+          "text": "The recipe calls for Calabrian chile, but the mix of miso and mayonnaise is versatile. For a hit of heat you can use anything from chopped chipotles in adobo to a spoonful of gochujang.",
+          "source": ["intro.4"]
+        },
+        {"title": "Vegan", "text": "The salad can be vegan, if you use vegan mayonnaise.", "source": ["intro.1"]}
+      ],
+      "readers": [
+        {
+          "says": "Several readers found the salad too salty, or can see how it would be. One made it exactly as written and found it very salty, and another found it much too salty. Both would leave out the added salt next time, and one would cut down on the miso while the other possibly would, a bit. A third used half the miso, and cannot imagine how insanely salty the full amount would be. They think brands must differ. A fourth says not to underestimate how salty your miso is.",
+          "tried": [14, 16, 1, 3]
+        },
+        {
+          "says": "One reader used only half the miso, along with sambal, cilantro and red pepper, and it was delicious in the end.",
+          "tried": [1],
+          "change": [
+            {"step": "make-dressing", "item": "white miso", "set": {"qty": "2 1/4 tablespoons"}},
+            {"step": "make-dressing", "item": "yellow miso", "set": {"qty": "2 1/4 tablespoons"}}
+          ]
+        },
+        {
+          "says": "One reader added no salt or sugar. They had also added pancetta, and loved the salad.",
+          "tried": [7],
+          "change": [
+            {"step": "mix-salad", "item": "kosher salt", "remove": true},
+            {"step": "mix-salad", "item": "granulated sugar", "remove": true},
+            {"step": "mix-salad", "replace": ["Season with the salt and sugar, and toss to combine.", "Toss to combine."]},
+            {"step": "dress-salad", "item": "kosher salt", "remove": true},
+            {"step": "dress-salad", "item": "granulated sugar", "remove": true},
+            {"step": "dress-salad", "replace": ["add more lemon juice, chile, salt or sugar as needed", "add more lemon juice or chile as needed"]}
+          ]
+        },
+        {
+          "says": "One reader needed to add some honey to balance the saltiness of the miso.",
+          "tried": [3],
+          "change": [
+            {"step": "dress-salad", "add": {"item": "honey", "note": "some, to balance the salt; amount not given"}},
+            {"step": "dress-salad", "replace": ["add more lemon juice, chile, salt or sugar as needed.", "add more lemon juice, chile, salt or sugar as needed. If the miso makes it too salty, add some honey to balance it."]}
+          ]
+        },
+        {
+          "says": "The reader who found it very salty as written would also add another 4 ounces of pasta next time, and probably more celery.",
+          "said": [14],
+          "change": [{"step": "cook-pasta", "item": "ditalini", "set": {"qty": "12 ounces"}}]
+        },
+        {
+          "says": "For 8 ounces of ditalini, one reader’s note gives a smaller amount of dressing: 2 tablespoons each of white miso, lemon juice and mayonnaise, with 1/2 tablespoon of harissa. They do not say how it turned out.",
+          "said": [10],
+          "change": [
+            {"step": "make-dressing", "item": "white miso", "remove": true},
+            {"step": "make-dressing", "add": {"qty": "2 tablespoons", "item": "white miso"}},
+            {"step": "make-dressing", "item": "lemon juice", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-dressing", "item": "Calabrian chiles", "remove": true},
+            {"step": "make-dressing", "add": {"qty": "1/2 tablespoon", "item": "harissa"}},
+            {"step": "make-dressing", "item": "mayonnaise", "remove": true},
+            {"step": "make-dressing", "add": {"qty": "2 tablespoons", "item": "mayonnaise"}},
+            {"step": "make-dressing", "replace": ["lemon juice and your choice of chile", "lemon juice and harissa"]},
+            {"step": "dress-salad", "item": "Calabrian chiles", "remove": true},
+            {"step": "dress-salad", "add": {"item": "harissa", "note": "more, to taste"}},
+            {"step": "dress-salad", "replace": ["lemon juice, chile, salt or sugar", "lemon juice, harissa, salt or sugar"]}
+          ]
+        },
+        {
+          "says": "One reader’s amounts for the dressing were 4 tablespoons of miso, 1 tablespoon of sugar, 5 tablespoons of lemon juice and 1 1/2 tablespoons of minced chipotle, plus mayonnaise. They cooked the pasta in water salted like good chicken soup, and added no more salt to the cooked pasta. For a big upgrade, they shake on some white Alba truffle powder.",
+          "tried": [25],
+          "change": [
+            {"step": "cook-pasta", "item": "kosher salt", "set": {"note": "enough to make the pasta water taste like good chicken soup"}},
+            {"step": "mix-salad", "item": "kosher salt", "remove": true},
+            {"step": "mix-salad", "item": "granulated sugar", "remove": true},
+            {"step": "mix-salad", "replace": ["Season with the salt and sugar, and toss to combine.", "Toss to combine."]},
+            {"step": "make-dressing", "item": "white miso", "set": {"qty": "4 tablespoons"}},
+            {"step": "make-dressing", "item": "yellow miso", "set": {"qty": "4 tablespoons"}},
+            {"step": "make-dressing", "item": "lemon juice", "set": {"qty": "5 tablespoons"}},
+            {"step": "make-dressing", "item": "Calabrian chiles", "remove": true},
+            {"step": "make-dressing", "add": {"qty": "1 1/2 tablespoons", "item": "chipotles in adobo", "note": "minced"}},
+            {"step": "make-dressing", "add": {"qty": "1 tablespoon", "item": "granulated sugar"}},
+            {"step": "make-dressing", "replace": ["lemon juice and your choice of chile", "lemon juice, sugar and chipotle"]},
+            {"step": "dress-salad", "item": "Calabrian chiles", "remove": true},
+            {"step": "dress-salad", "add": {"item": "chipotles in adobo", "note": "more, to taste"}},
+            {"step": "dress-salad", "add": {"item": "white truffle powder", "note": "a shake", "optional": true}},
+            {"step": "dress-salad", "replace": ["add more lemon juice, chile, salt or sugar as needed.", "add more lemon juice, chipotle, salt or sugar as needed. Shake on some truffle powder, if you like."]}
+          ]
+        },
+        {
+          "says": "Several readers blanched the corn, and they liked the salad. One followed the rest of the recipe as is, another blanched it for a couple of minutes, and another calls it the way to go.",
+          "tried": [9, 13, 26]
+        },
+        {
+          "says": "One reader blanched the whole cobs for 2 1/2 minutes, then shocked them in an ice bath before cutting off the kernels. The corn was crunchy and not too heavy on the raw starch taste, which they wanted to avoid. They think the recipe uses raw corn for the most crunch against the pasta.",
+          "tried": [15],
+          "change": [
+            {"step": "cut-corn", "replace": ["Set a smaller bowl upside down", "Blanch the whole ears for 2 1/2 minutes, then shock them in an ice bath. Set a smaller bowl upside down"]},
+            {"step": "cut-corn", "replace": ["Cut the corn off the cobs", "Blanch the corn and cut it off the cobs"]},
+            {"step": "cut-corn", "minutes": {"active": 2}}
+          ]
+        },
+        {
+          "says": "One reader who has made this a few times with raw corn off the cob warns that it causes stomach upset. They find thawed frozen corn much easier, and it makes the salad doable all year.",
+          "tried": [2]
+        },
+        {
+          "says": "One reader used 2 cups of frozen corn. It was so easy, and still delicious.",
+          "tried": [6],
+          "change": [
+            {"step": "cut-corn", "removeStep": true},
+            {"step": "mix-salad", "item": "corn kernels", "remove": true},
+            {"step": "mix-salad", "add": {"qty": "2 cups", "item": "frozen corn"}},
+            {"step": "mix-salad", "replace": ["Add the cooked ditalini, celery and chives to the corn in the large bowl.", "Put the corn, cooked ditalini, celery and chives in a large bowl."]},
+            {"step": "make-dressing", "replace": ["In the smaller bowl", "In a smaller bowl"]}
+          ]
+        },
+        {"says": "One reader found that 3/4 cup of frozen corn equals 1 regular ear.", "tried": [22]},
+        {"says": "One reader heated a microwave-ready bag of frozen corn for 2 minutes on high, a third of its cooking time, just to thaw it. Another, making the salad in winter, quickly blanched frozen corn, and it kept its crunch.", "tried": [25, 27]},
+        {
+          "says": "Two readers used frozen fire-roasted corn, and thought the salad was excellent. One used Trader Joe’s and defrosted it by sautéing it in olive oil, which added a nice roasted flavor.",
+          "tried": [4, 8]
+        },
+        {
+          "says": "Readers browned the corn before adding it. One charred it, which they call a nice touch, one grilled it, and one caramelized the kernels in a skillet. All three also changed other things, and liked the salad.",
+          "tried": [3, 7, 23]
+        },
+        {"says": "One reader used scallions in place of the chives, and calls that a nice touch too.", "tried": [3], "change": [
+          {"step": "mix-salad", "item": "fresh chives", "set": {"item": "scallions", "note": "chopped"}},
+          {"step": "mix-salad", "replace": ["celery and chives", "celery and scallions"]},
+          {"step": "mix-salad", "replace": ["celery and chives", "celery and scallions"]}
+        ]},
+        {
+          "says": "For the heat, readers used gochujang, chipotles in adobo or sambal, and liked the salad with each. One used both chipotles in adobo and sriracha.",
+          "tried": [1, 4, 7, 12, 23, 25, 26]
+        },
+        {
+          "says": "One reader used Calabrian chile from a jar, packed in oil, and thinks the oil took the magic away. The sauce was bright orange, and no tweaking made it what they think it is supposed to be. The salad was still pretty good, easy and quick. Next time they will drain the chopped chiles, and maybe even rinse them, first.",
+          "tried": [27],
+          "change": [{"step": "make-dressing", "item": "Calabrian chiles", "set": {"note": "finely chopped; drained if packed in oil"}}]
+        },
+        {"says": "For one reader the Calabrian chiles add just enough heat to let you know they are there, without overpowering the dish.", "tried": [8]},
+        {"says": "One reader had the first roasted green chile of the season and added it. It was their only change, and they thought the salad was very good.", "tried": [21]},
+        {"says": "Two readers used preserved lemon, one of them just the juice. One could not stop eating the salad and the other found it super addictive.", "tried": [19, 23]},
+        {
+          "says": "One reader used what they had: 12 ounces of elbow macaroni, lime juice in place of the lemon, and chili crunch for the chile. They also added a can of chickpeas, and call that excellent.",
+          "tried": [28],
+          "change": [
+            {"step": "cook-pasta", "item": "ditalini", "set": {"qty": "12 ounces", "item": "elbow macaroni"}},
+            {"step": "cook-pasta", "replace": ["Cook and cool the ditalini", "Cook and cool the macaroni"]},
+            {"step": "cook-pasta", "replace": ["Add the ditalini", "Add the macaroni"]},
+            {"step": "cook-pasta", "makes": "cooked macaroni"},
+            {"step": "mix-salad", "item": "cooked ditalini", "remove": true},
+            {"step": "mix-salad", "add": {"from": "cooked macaroni"}},
+            {"step": "mix-salad", "add": {"qty": "1 can", "item": "canned chickpeas"}},
+            {"step": "mix-salad", "replace": ["Add the cooked ditalini, celery and chives", "Add the cooked macaroni, chickpeas, celery and chives"]},
+            {"step": "make-dressing", "item": "lemon juice", "set": {"item": "lime juice"}},
+            {"step": "make-dressing", "item": "Calabrian chiles", "remove": true},
+            {"step": "make-dressing", "add": {"qty": "1 1/2 tablespoons", "item": "chili crunch"}},
+            {"step": "make-dressing", "replace": ["lemon juice and your choice of chile", "lime juice and chili crunch"]},
+            {"step": "dress-salad", "item": "lemon juice", "set": {"item": "lime juice"}},
+            {"step": "dress-salad", "item": "Calabrian chiles", "remove": true},
+            {"step": "dress-salad", "add": {"item": "chili crunch", "note": "more, to taste"}},
+            {"step": "dress-salad", "replace": ["lemon juice, chile, salt or sugar", "lime juice, chili crunch, salt or sugar"]}
+          ]
+        },
+        {"says": "One reader made it with orzo because they had no ditalini, and another with bean pasta for added protein.", "tried": [17, 8]},
+        {
+          "says": "One reader used light mayonnaise, and it still tasted amazing. They are sure full-fat would be even better. Another used avocado oil mayonnaise.",
+          "tried": [24, 8]
+        },
+        {
+          "says": "One reader added a cup of edamame, and a diced orange pepper for color. They thought it was fabulous.",
+          "tried": [12],
+          "change": [
+            {"step": "mix-salad", "add": {"qty": "1 cup", "item": "edamame", "unclear": true}},
+            {"step": "mix-salad", "add": {"qty": "1", "item": "orange bell pepper", "note": "diced"}},
+            {"step": "mix-salad", "replace": ["Add the cooked ditalini, celery and chives", "Add the cooked ditalini, celery, chives, edamame and orange pepper"]}
+          ]
+        },
+        {
+          "says": "Two readers added chopped red pepper, one with cilantro and the other with parsley. The one who used parsley is curious to try lime, cilantro and red onion as well.",
+          "tried": [1, 13]
+        },
+        {
+          "says": "One reader says to add a can of white beans and 8 ounces of crumbled feta. They call it yummy. Their kids are not huge on it, but like it OK.",
+          "tried": [11],
+          "change": [
+            {"step": "mix-salad", "add": {"qty": "1 can", "item": "canned white beans"}},
+            {"step": "mix-salad", "add": {"qty": "8 ounces", "item": "feta", "note": "crumbled"}},
+            {"step": "mix-salad", "replace": ["Add the cooked ditalini, celery and chives", "Add the cooked ditalini, celery, chives, beans and feta"]}
+          ]
+        },
+        {"says": "Two readers added shrimp. One found it very good, and the other chopped it and added feta and blanched asparagus too.", "tried": [18, 23]},
+        {"says": "One reader added pancetta.", "tried": [7]},
+        {
+          "says": "One reader added diced Granny Smith apples to a salad they found much too salty, and thought the apples rounded out the flavors nicely.",
+          "tried": [16],
+          "change": [
+            {"step": "mix-salad", "add": {"item": "Granny Smith apples", "note": "diced; amount not given"}},
+            {"step": "mix-salad", "replace": ["Add the cooked ditalini, celery and chives", "Add the cooked ditalini, celery, chives and apples"]}
+          ]
+        },
+        {"says": "For one reader it tasted like watery macaroni salad, less than the sum of its ingredients.", "tried": [5]},
+        {"says": "One reader found the salad strangely addictive, but also unusual in its flavor. They prefer it at room temperature.", "tried": [13]},
+        {"says": "One reader who served it to guests as a side salad thinks it makes many more than 4 to 6 servings. Everyone went back for seconds.", "tried": [9]}
+      ]
+    }
+  ],
+  "readersSkipped": [20]
+}

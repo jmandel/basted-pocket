@@ -110,7 +110,11 @@
           "tried": [16, 27],
           "said": [6, 5, 12],
           "change": [
-            {"step": "make-batter", "replace": ["Whisk everything except the cheese together in a bowl until smooth.", "Mix everything except the cheese in a blender until smooth and full of air."]}
+            {"step": "make-batter", "replace": ["Whisk everything except the cheese together in a bowl until smooth.", "Mix everything except the cheese in a blender until smooth and full of air."]},
+            {"recipe": {"equipment": [
+              {"item": "9-inch ovenproof skillet", "qty": "1", "grows": true},
+              {"item": "blender", "qty": "1"}
+            ]}}
           ]
         },
         {

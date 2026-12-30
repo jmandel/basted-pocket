@@ -1,0 +1,393 @@
+{
+  "id": "57e1daa74dab8d5c",
+  "sourceHash": "4e8ab955f965",
+  "misfits": [
+    {
+      "source": "2 teaspoons to 1 tablespoon fine sea salt (depending on your preference)",
+      "problem": "The site cannot read a range whose two ends are in different units.",
+      "did": "Gave the low end as the amount, and put the high end in the instruction."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Chocolate Stout Cake With Coffee Glaze",
+      "yield": "1 (10-inch) Bundt cake",
+      "totalMinutes": 240,
+      "equipment": [
+        {"item": "12-cup Bundt pan", "qty": "1", "grows": true},
+        {"item": "wire rack"}
+      ],
+      "before": [
+        {
+          "title": "Cocoa powder",
+          "text": "Use natural-process cocoa powder. It reacts with the baking soda, along with the other acidic ingredients, such as the dark brown sugar, coffee, beer and sour cream, to make the cake rise. Do not substitute Dutch-process cocoa, which is chemically neutral. It may cause the cake to rise unevenly, and could produce an unpleasant flavor.",
+          "source": ["intro.4", "intro.5"]
+        },
+        {
+          "title": "Black cocoa",
+          "text": "Black cocoa powder makes the cocoa color darker and the flavor stronger. You can find it online and at specialty baking supply stores, but feel free to use more natural cocoa powder in its place.",
+          "source": ["intro.6"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "prepare-pan",
+          "part": "Cake",
+          "title": "Heat the oven and prepare the pan",
+          "instruction": "Place a rack in the lower third of the oven and heat the oven to 350°F. In a small bowl, stir together the flour and cocoa powder. Grease the inside of a 12-cup Bundt pan with butter and dust it with the flour and cocoa, taking care to coat the pan entirely.",
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "all-purpose flour", "note": "unbleached"},
+            {"qty": "1 tablespoon", "item": "natural cocoa powder"},
+            {"item": "unsalted butter", "note": "more, for greasing the pan"}
+          ],
+          "makes": "prepared pan",
+          "source": ["1.1", "2.1", "2.2"]
+        },
+        {
+          "id": "mix-dry",
+          "part": "Cake",
+          "title": "Mix the dry ingredients in two bowls",
+          "instruction": "In a medium bowl, whisk the flour with the baking soda. In a large bowl, stir together both cocoa powders, the brown sugar and the salt. Use up to {1 tablespoon} of salt, depending on your preference. The cocoa mixture will be lumpy.",
+          "ingredients": [
+            {"qty": "3 cups", "also": "384 g", "item": "all-purpose flour", "note": "unbleached"},
+            {"qty": "1 tablespoon", "item": "baking soda"},
+            {"qty": "1/2 cup", "also": "50 g", "item": "natural cocoa powder"},
+            {"or": [
+              {"qty": "1/4 cup", "also": "25 g", "item": "black cocoa powder"},
+              {"qty": "1/4 cup", "also": "25 g", "item": "natural cocoa powder", "note": "more"}
+            ]},
+            {"qty": "2 cups", "also": "440 g", "item": "dark brown sugar", "note": "packed"},
+            {"qty": "2 teaspoons", "item": "fine sea salt", "note": "or more, depending on your preference"}
+          ],
+          "makes": ["flour mixture", "cocoa mixture"],
+          "source": ["3.1", "3.2", "line.7", "3.3"]
+        },
+        {
+          "id": "add-butter",
+          "part": "Cake",
+          "title": "Melt the butter and whisk it into the cocoa",
+          "instruction": "In a small saucepan over medium heat, melt the butter with the oil, beer and coffee, whisking occasionally. When the butter is fully melted and the mixture is hot, pour it into the large bowl with the cocoa mixture, and whisk well to combine. Let it cool slightly.",
+          "ingredients": [
+            {"qty": "3/4 cup", "also": ["171 g", "1 1/2 sticks"], "item": "unsalted butter"},
+            {"qty": "1/3 cup", "also": "80 ml", "item": "neutral oil", "note": "such as grapeseed"},
+            {"qty": "1 cup", "also": "240 ml", "item": "stout"},
+            {"qty": "1/2 cup", "also": "120 ml", "item": "brewed coffee", "note": "cold-brew or strong"},
+            {"from": "cocoa mixture"}
+          ],
+          "makes": "warm chocolate mixture",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "add-eggs",
+          "part": "Cake",
+          "title": "Whisk in the sour cream and eggs",
+          "instruction": "While the chocolate mixture cools, whisk together the sour cream, eggs and whiskey in a large liquid measuring cup or a bowl. Pour this into the chocolate mixture, whisking as you go, until well combined.",
+          "ingredients": [
+            {"qty": "1 cup", "also": "240 g", "item": "sour cream"},
+            {"qty": "3 large", "item": "eggs"},
+            {"qty": "1 tablespoon", "item": "whiskey"},
+            {"from": "warm chocolate mixture"}
+          ],
+          "makes": "wet batter",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "add-flour",
+          "part": "Cake",
+          "title": "Whisk in the flour",
+          "instruction": "Add the flour mixture in two to three additions, whisking after each, until the batter is smooth and no clumps remain. The batter will be a tad thin.",
+          "ingredients": [{"from": "wet batter"}, {"from": "flour mixture"}],
+          "makes": "batter",
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "bake-cake",
+          "part": "Cake",
+          "title": "Bake the cake",
+          "instruction": "Pour the batter into the prepared pan. Bake for 40 to 50 minutes, until a skewer inserted into the center comes out clean. Rotate the pan at 30 minutes, so that the cake cooks evenly.",
+          "minutes": {"wait": 40},
+          "ingredients": [{"from": "batter"}, {"from": "prepared pan"}],
+          "makes": "baked cake",
+          "source": ["7.1"]
+        },
+        {
+          "id": "cool-in-pan",
+          "part": "Cake",
+          "title": "Cool for 10 minutes, then turn out",
+          "instruction": "Take the cake out of the oven and let it cool for 10 minutes. Then invert it and release it onto a wire rack.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"from": "baked cake"}],
+          "makes": "warm cake",
+          "source": ["8.1"]
+        },
+        {
+          "id": "cool-completely",
+          "part": "Cake",
+          "title": "Let the cake cool completely",
+          "instruction": "Leave the cake on the rack until it is completely cool.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "warm cake"}],
+          "makes": "cooled cake",
+          "source": ["8.1"]
+        },
+        {
+          "id": "make-glaze",
+          "part": "Coffee glaze",
+          "during": "cool-completely",
+          "title": "Make the glaze",
+          "instruction": "In a medium bowl, whisk together the confectioners’ sugar, sour cream, whiskey, salt and {1 tablespoon} of the coffee until smooth. The glaze should make slowly disappearing ribbons when you lift the whisk, similar to the texture of molasses or honey. Add more coffee, {=1 teaspoon} at a time, as needed. To test the glaze, drizzle some on an inverted coffee cup or bowl. It should be a little thick and travel slowly down the sides.",
+          "ingredients": [
+            {"qty": "1 3/4 cups", "also": "228 g", "item": "confectioners’ sugar"},
+            {"qty": "1 1/2 tablespoons", "item": "sour cream"},
+            {"qty": "1 tablespoon", "item": "whiskey"},
+            {"qty": "1/4 teaspoon", "item": "fine sea salt"},
+            {"qty": "1 to 2 tablespoons", "item": "brewed coffee", "note": "cold-brew or strong"}
+          ],
+          "makes": "glaze",
+          "source": ["9.1", "9.2", "9.3", "9.4"]
+        },
+        {
+          "id": "glaze-cake",
+          "part": "To finish",
+          "title": "Glaze the cake and let it set for 30 minutes",
+          "instruction": "Once the cake has cooled completely, glaze it with a piping bag, spatula or spoon. While the glaze is still wet, sprinkle the cacao nibs over the surface, pressing lightly so that they stick. Let the glaze set until firm, about 30 minutes to 1 hour.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"from": "cooled cake"},
+            {"from": "glaze"},
+            {"qty": "1 to 2 tablespoons", "item": "cacao nibs"}
+          ],
+          "source": ["10.1", "10.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is a dark chocolate cake. The stout adds malted notes, the coffee helps bring out the chocolate, and the sour cream keeps the cake moist for days. The spiked coffee glaze, studded with cacao nibs, adds crunch and a nice bitter edge.",
+          "source": ["intro.1", "intro.2", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Two readers found the cake too salty. One used the full tablespoon of sea salt, and the cake was too salty to be edible. The other used 2 teaspoons, found even that too salty, and warns against a tablespoon.",
+          "tried": [2, 18]
+        },
+        {
+          "says": "Several readers used the full tablespoon of salt, or nearly, and did not find it too salty. One used nearly a tablespoon of kosher salt, and two used a tablespoon of regular table salt. For one of those two, the cake tasted salty when it first came out of the oven, but not once it had cooled. The other left the salt out of the glaze, to be safe.",
+          "tried": [3, 6, 21, 24]
+        },
+        {
+          "says": "The salt level was perfect for one reader, who says that salt is critical for bringing out the layers of flavor in chocolate. They do not say how much they used.",
+          "tried": [29]
+        },
+        {
+          "says": "One reader used 2 teaspoons of fine sea salt, and it was great. Another, who used 2 teaspoons, found it too salty.",
+          "tried": [10],
+          "against": [2],
+          "change": [{"step": "mix-dry", "item": "fine sea salt", "set": {"qty": "2 teaspoons", "note": null}}, {"step": "mix-dry", "replace": [" Use up to {1 tablespoon} of salt, depending on your preference.", ""]}]
+        },
+        {
+          "says": "Two readers used only 1 teaspoon of salt. For one of them, it was the best chocolate cake they have ever had.",
+          "tried": [17, 19],
+          "change": [{"step": "mix-dry", "item": "fine sea salt", "set": {"qty": "1 teaspoon", "note": null}}, {"step": "mix-dry", "replace": [" Use up to {1 tablespoon} of salt, depending on your preference.", ""]}]
+        },
+        {
+          "says": "Several readers’ glaze came out too thin. For one it was very thin and had no color, one had to add a lot more confectioners’ sugar so that it did not just run off, and one could not get it as thick as the recipe describes, so that it soaked into the cake within a few hours. Another’s was good, but not as creamy or voluminous as in the picture.",
+          "tried": [10, 14, 27, 30]
+        },
+        {
+          "says": "The glaze, as written, is perfect and looks like the photo, one reader says.",
+          "tried": [1]
+        },
+        {
+          "says": "To get the glaze to look like the picture, one reader says to add more confectioners’ sugar or go easy on the coffee and whiskey. They used 1 tablespoon of whiskey and 2 of coffee, and wish they had started with half a tablespoon of each.",
+          "tried": [3],
+          "change": [
+            {"step": "make-glaze", "item": "whiskey", "set": {"qty": "1/2 tablespoon"}},
+            {"step": "make-glaze", "item": "brewed coffee", "set": {"qty": "1/2 tablespoon", "note": "cold-brew or strong, plus more as needed"}},
+            {"step": "make-glaze", "replace": ["salt and {1 tablespoon} of the coffee until smooth", "salt and coffee until smooth"]}
+          ]
+        },
+        {
+          "says": "One reader used less liquid in the glaze, because they like it rather thick and intense.",
+          "tried": [19]
+        },
+        {
+          "says": "One reader used cream cheese in place of the sour cream in the glaze, and it came out thick, like the one in the photo. They used a dairy-free kind. Another also used cream cheese in the glaze, and their guests loved the cake. A third will try it next time.",
+          "tried": [23, 12],
+          "said": [10],
+          "change": [
+            {"step": "make-glaze", "item": "sour cream", "set": {"item": "cream cheese"}},
+            {"step": "make-glaze", "replace": ["the confectioners’ sugar, sour cream, whiskey", "the confectioners’ sugar, cream cheese, whiskey"]}
+          ]
+        },
+        {
+          "says": "One reader used coffee liqueur in place of the whiskey, along with cream cheese in the glaze, and was very pleased with the changes.",
+          "tried": [23],
+          "change": [
+            {"step": "add-eggs", "item": "whiskey", "set": {"item": "coffee liqueur"}},
+            {"step": "add-eggs", "replace": ["the sour cream, eggs and whiskey", "the sour cream, eggs and coffee liqueur"]},
+            {"step": "make-glaze", "item": "whiskey", "set": {"item": "coffee liqueur"}},
+            {"step": "make-glaze", "replace": ["sour cream, whiskey, salt", "sour cream, coffee liqueur, salt"]}
+          ]
+        },
+        {
+          "says": "One reader spooned the glaze into a zip-top sandwich bag and piped it on, then topped it with the nibs and some flaky salt.",
+          "tried": [23],
+          "change": [
+            {"step": "glaze-cake", "add": {"item": "flaky salt", "note": "some, for topping"}},
+            {"step": "glaze-cake", "replace": ["glaze it with a piping bag, spatula or spoon.", "spoon the glaze into a zip-top sandwich bag and pipe it on."]},
+            {"step": "glaze-cake", "replace": ["sprinkle the cacao nibs over the surface", "sprinkle the cacao nibs and flaky salt over the surface"]}
+          ]
+        },
+        {
+          "says": "One reader did not let the cake cool completely, because they forgot to check the inside of the ring, and the glaze was a little runny.",
+          "tried": [29]
+        },
+        {
+          "says": "One reader added a bit of espresso powder to the glaze. Another used espresso powder in both the cake and the glaze, with good results.",
+          "tried": [4, 5],
+          "change": [
+            {"step": "make-glaze", "add": {"item": "espresso powder", "note": "a bit"}},
+            {"step": "make-glaze", "replace": ["sour cream, whiskey, salt", "sour cream, whiskey, espresso powder, salt"]}
+          ]
+        },
+        {"says": "Do use the cacao nibs, one reader says. The crunch and texture were great.", "tried": [6]},
+        {
+          "says": "The cake needs its glaze, two readers say. One finds it a bit meh without the flavor of the glaze, and the other says it does not taste very sweet on its own.",
+          "tried": [9, 30]
+        },
+        {
+          "says": "The cake is not very sweet, two readers found. For a third, the sweetness does not cut through the bitterness of the cocoa and stout enough.",
+          "tried": [2, 9, 24]
+        },
+        {
+          "says": "One reader would replace 1/2 cup of the brown sugar with white sugar, because the cake was not sweet enough for them against the bitter cocoa and stout.",
+          "said": [2],
+          "change": [
+            {"step": "mix-dry", "item": "dark brown sugar", "set": {"qty": "1 1/2 cups", "also": null}},
+            {"step": "mix-dry", "add": {"qty": "1/2 cup", "item": "white sugar"}},
+            {"step": "mix-dry", "replace": ["both cocoa powders, the brown sugar and the salt", "both cocoa powders, the brown sugar, the white sugar and the salt"]}
+          ]
+        },
+        {
+          "says": "Two readers used 10-cup Bundt pans, which were too small. For one, the batter spilled way over in the oven, though a tray underneath caught it. The other took out a cup and a half of batter first.",
+          "tried": [9, 21]
+        },
+        {
+          "says": "Measure your Bundt pan, one reader says. Theirs was just shy of 12 cups, so they used a larger tube pan.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader had no Bundt pan and used muffin tins. The recipe made 24 cupcakes, and 17 minutes cooked them perfectly.",
+          "tried": [26],
+          "change": [
+            {"recipe": {"yield": "24 cupcakes", "equipment": [{"item": "muffin tins", "qty": "enough for 24 cupcakes"}, {"item": "wire rack"}]}},
+            {"step": "prepare-pan", "replace": ["Heat the oven and prepare the pan", "Heat the oven and prepare the muffin tins"]},
+            {"step": "prepare-pan", "replace": ["Grease the inside of a 12-cup Bundt pan with butter and dust it with the flour and cocoa, taking care to coat the pan entirely.", "Grease the muffin tins with butter and dust them with the flour and cocoa, taking care to coat them entirely."]},
+            {"step": "bake-cake", "replace": ["Bake the cake", "Bake the cupcakes"]},
+            {"step": "bake-cake", "replace": ["Pour the batter into the prepared pan. Bake for 40 to 50 minutes, until a skewer inserted into the center comes out clean. Rotate the pan at 30 minutes, so that the cake cooks evenly.", "Pour the batter into the prepared muffin tins. Bake for 17 minutes, until a skewer inserted into the center comes out clean."]},
+            {"step": "bake-cake", "minutes": {"wait": 17}}
+          ]
+        },
+        {
+          "says": "One reader mixed half the recipe and got 13 cupcakes. They baked them for 27 minutes in a gas convection oven, to 200°F inside. They used only Hershey’s unsweetened cocoa.",
+          "tried": [28]
+        },
+        {
+          "says": "One reader thinks you may want to cool the cake for longer than 10 minutes before you invert it, because a piece of theirs broke. The rest was fine.",
+          "tried": [8],
+          "change": [
+            {"step": "cool-in-pan", "replace": ["Cool for 10 minutes, then turn out", "Cool for more than 10 minutes, then turn out"]},
+            {"step": "cool-in-pan", "replace": ["let it cool for 10 minutes.", "let it cool for more than 10 minutes."]},
+            {"step": "cool-in-pan", "minutes": {"wait": 10, "atLeast": true}}
+          ]
+        },
+        {
+          "says": "Two readers used cocoa that they believe was Dutch process, and were happy with the cake. For one it came out perfectly fine, and for the other it was pretty great, very dense, rich and flavorful.",
+          "tried": [6, 20]
+        },
+        {
+          "says": "One reader says the type of cocoa matters, because natural cocoa responds to baking soda and Dutch cocoa does not, and that decides whether the cake will rise.",
+          "said": [25]
+        },
+        {
+          "says": "Every black cocoa powder one reader could find was Dutch process. They asked whether the recipe means that kind, and no answer was saved.",
+          "said": [16]
+        },
+        {"says": "King Arthur sells black cocoa powder, one reader says.", "said": [22]},
+        {
+          "says": "Several readers made the cake without black cocoa powder, and liked it. One used Penzeys natural high-fat cocoa for both kinds, one used only one type of cocoa, and one could not wait for the black cocoa to come.",
+          "tried": [5, 7, 29],
+          "change": [
+            {"step": "mix-dry", "item": "black cocoa powder", "remove": true},
+            {"step": "mix-dry", "add": {"qty": "1/4 cup", "also": "25 g", "item": "natural cocoa powder", "note": "more"}},
+            {"step": "mix-dry", "replace": ["stir together both cocoa powders, the brown sugar", "stir together all of the cocoa powder, the brown sugar"]}
+          ]
+        },
+        {
+          "says": "One reader browned the butter instead of just melting it, before mixing in the other ingredients. They really enjoyed the flavor it added, and will keep doing it.",
+          "tried": [10],
+          "change": [{"step": "add-butter", "replace": ["In a small saucepan over medium heat, melt the butter with the oil, beer and coffee, whisking occasionally. When the butter is fully melted and the mixture is hot", "In a small saucepan over medium heat, brown the butter. Add the oil, beer and coffee, whisking occasionally. When the mixture is hot"]}, {"step": "add-butter", "replace": ["Melt the butter and whisk it into the cocoa", "Brown the butter and whisk it into the cocoa"]}]
+        },
+        {
+          "says": "One reader added about 6 tablespoons more flour, because their batter was a little too runny.",
+          "tried": [19],
+          "change": [
+            {"step": "add-flour", "add": {"qty": "about 6 tablespoons", "item": "all-purpose flour", "note": "more, if the batter is too runny"}},
+            {"step": "add-flour", "replace": ["The batter will be a tad thin.", "The batter will be a tad thin. If it is too runny, whisk in the extra flour."]}
+          ]
+        },
+        {
+          "says": "One reader used coconut cream in place of the sour cream, and the cake came out very creamy and delicious.",
+          "tried": [15],
+          "change": [
+            {"step": "add-eggs", "item": "sour cream", "set": {"item": "coconut cream"}},
+            {"step": "add-eggs", "replace": ["Whisk in the sour cream and eggs", "Whisk in the coconut cream and eggs"]},
+            {"step": "add-eggs", "replace": ["whisk together the sour cream", "whisk together the coconut cream"]},
+            {"step": "make-glaze", "item": "sour cream", "set": {"item": "coconut cream"}},
+            {"step": "make-glaze", "replace": ["the confectioners’ sugar, sour cream", "the confectioners’ sugar, coconut cream"]}
+          ]
+        },
+        {
+          "says": "One reader added vanilla to the cake and the glaze, and used only one type of cocoa. The cake was delicious and hearty.",
+          "tried": [7],
+          "change": [
+            {"step": "add-eggs", "add": {"item": "vanilla", "unclear": true, "note": "amount not given"}},
+            {"step": "add-eggs", "replace": ["the sour cream, eggs and whiskey", "the sour cream, eggs, whiskey and vanilla"]},
+            {"step": "make-glaze", "add": {"item": "vanilla", "unclear": true, "note": "amount not given"}},
+            {"step": "make-glaze", "replace": ["sour cream, whiskey, salt", "sour cream, whiskey, vanilla, salt"]}
+          ]
+        },
+        {
+          "says": "For the stout, one reader recommends Samuel Smith chocolate stout, which is also nice to sip while baking. Another used double chocolate stout.",
+          "tried": [3, 13]
+        },
+        {
+          "says": "One reader made a Mexican spiced chocolate version that they found astoundingly good. They used 2 teaspoons of ghost pepper salt and 1 teaspoon of sea salt, left out the coffee, and served the cake with coffee ice cream instead of the glaze.",
+          "tried": [13]
+        },
+        {
+          "says": "One reader changed a lot and still had a good cake. They used olive oil, salted butter with 2 teaspoons of salt, half whole wheat and half white bread flour, a mix of brown sugar, white sugar and molasses, nonfat Greek yogurt for the sour cream, and a whole 12-ounce can of a fruited sour beer with a tablespoon of instant decaf coffee dissolved in it.",
+          "tried": [11]
+        },
+        {
+          "says": "One reader had no whiskey or stout and was an egg short. They used a Belgian white beer, 1 1/2 teaspoons of salt, instant coffee and water, and cream cheese in the glaze, and left out the nibs. Their guests at a party loved it.",
+          "tried": [12]
+        },
+        {
+          "says": "One reader highly recommends a small scoop of a good, creamy vanilla ice cream with a slice of the cake.",
+          "said": [20]
+        },
+        {
+          "says": "The cake was easy to put together, one reader found, but took a surprising number of bowls.",
+          "tried": [30]
+        },
+        {
+          "says": "One reader says the cake does not age well. It came out moist, but the next day it tasted like stale beer.",
+          "tried": [9]
+        }
+      ]
+    }
+  ]
+}

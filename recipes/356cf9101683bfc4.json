@@ -1,0 +1,240 @@
+{
+  "id": "356cf9101683bfc4",
+  "sourceHash": "9e796e438677",
+  "recipes": [
+    {
+      "name": "Tofu and Tomato Egg Drop Soup",
+      "yield": "Serves 4",
+      "totalMinutes": 15,
+      "equipment": [{"item": "large pot with a lid, or a Dutch oven", "qty": "1"}],
+      "before": [
+        {"title": "Beating the eggs", "text": "If you have a liquid measuring cup with a spout, beat the eggs in that. It gives you more control when you pour them into the hot soup.", "source": ["intro.5"]}
+      ],
+      "steps": [
+        {
+          "id": "sizzle-aromatics",
+          "title": "Sizzle the scallion whites and ginger",
+          "instruction": "Place a large pot or Dutch oven over medium-high heat. When it is hot, add the neutral oil and heat for 15 seconds. Add the scallion whites and ginger, and let them sizzle until fragrant, 30 seconds.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "neutral oil"},
+            {"qty": "4", "item": "scallions", "note": "white parts only, finely sliced"},
+            {"qty": "1 (1-inch) piece", "item": "fresh ginger", "note": "peeled and finely chopped"}
+          ],
+          "makes": "sizzled aromatics",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "simmer-broth",
+          "title": "Cook the tomatoes and stock",
+          "instruction": "Pour in the crushed tomatoes and vegetable stock, and stir to combine. Cover, reduce the heat to medium and cook for 5 to 6 minutes, to let the flavors meld.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"from": "sizzled aromatics"},
+            {"qty": "1 (28-ounce) can", "item": "crushed tomatoes"},
+            {"qty": "3 cups", "item": "vegetable stock"}
+          ],
+          "makes": "tomato broth",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "season-soup",
+          "title": "Add the tofu and season the soup",
+          "instruction": "Add the tofu, ketchup, salt, sugar and sesame oil, and stir to combine. Taste, and add more sugar and salt if needed. The soup should be slightly sweet, savory and a little tart. Increase the heat to medium-high.",
+          "ingredients": [
+            {"from": "tomato broth"},
+            {"qty": "1 (14-ounce) package", "item": "firm tofu", "note": "drained, patted dry and cut into 1/2-inch cubes"},
+            {"qty": "2 tablespoons", "item": "ketchup"},
+            {"qty": "1 1/2 teaspoons", "item": "kosher salt", "note": "Diamond Crystal, plus more if needed"},
+            {"or": [
+              {"qty": "2 tablespoons", "item": "granulated sugar", "note": "plus more if needed"},
+              {"qty": "2 tablespoons", "item": "brown sugar", "note": "plus more if needed"}
+            ]},
+            {"qty": "2 teaspoons", "item": "sesame oil"}
+          ],
+          "makes": "seasoned soup",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "drop-eggs",
+          "title": "Drop in the eggs",
+          "instruction": "When the soup comes to a boil, very slowly trickle in the beaten eggs. Move in a zigzag or circular motion, so that they are spread evenly all over the surface of the soup. Leave them to set without stirring, which gives you larger chunks of egg. The eggs should take only 30 to 60 seconds to cook. Turn off the heat immediately.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "seasoned soup"},
+            {"qty": "3 large", "item": "eggs", "note": "well beaten"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "If you like longer, willowy strands, run a chopstick or wooden spoon slowly through the eggs as they set."},
+            {"kind": "or", "text": "For swirls of both white and yellow, beat the eggs only lightly."}
+          ],
+          "makes": "egg drop soup",
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5", "intro.3", "intro.4"]
+        },
+        {
+          "id": "serve",
+          "title": "Top with scallion greens and serve",
+          "instruction": "Ladle the soup into bowls and top with the scallion greens. If you want it spicy, top it with the chile oil or chile crisp too. Eat immediately.",
+          "ingredients": [
+            {"from": "egg drop soup"},
+            {"item": "scallions", "note": "green parts of the same scallions, finely sliced"},
+            {"or": [{"item": "chile oil"}, {"item": "chile crisp"}], "note": "for a spicy soup", "optional": true}
+          ],
+          "source": ["5.1", "5.2", "intro.6"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "The soup has the same sweet, tangy and savory flavors as the beloved Chinese dish of stir-fried tomato and egg. Like the stir-fry, it is on the sweet side. The sharpness comes from ketchup, which is not traditional.", "source": ["intro.1", "intro.2"]}
+      ],
+      "readers": [
+        {
+          "says": "One reader, who has made this soup several times, uses 5 eggs instead of 3 to make it thicker.",
+          "tried": [1],
+          "change": [{"step": "drop-eggs", "item": "eggs", "set": {"qty": "5 large"}}]
+        },
+        {
+          "says": "With 3 eggs, one reader found the soup a bit custardy and no longer very soupy. The second time they used 2, and the texture was perfect.",
+          "tried": [24],
+          "change": [{"step": "drop-eggs", "item": "eggs", "set": {"qty": "2 large"}}]
+        },
+        {"says": "The soup looked thin in the pot to one reader, but it was actually perfect. For another it was not too thin, and reached the perfect consistency as soon as the eggs went in.", "tried": [20, 21]},
+        {
+          "says": "One reader highly recommends soft tofu instead of firm, as much better to eat in a soup. They break it into large chunks when adding it, and it breaks up into smaller, bite-size pieces as you stir and cook. Another also used soft tofu, as a preference, and found the soup amazing and comforting.",
+          "tried": [11, 9],
+          "change": [
+            {"step": "season-soup", "item": "firm tofu", "set": {"item": "soft tofu", "note": "drained, broken into large chunks"}},
+            {"step": "season-soup", "replace": ["and stir to combine.", "and stir to combine. The tofu will break up into smaller, bite-size pieces as you stir and cook."]}
+          ]
+        },
+        {
+          "says": "One reader loves tofu, but is not sure it adds anything to this soup except protein. Next time they will try mushrooms sautéed in butter and sherry. Two others like the tofu in it, and one of them finds the tofu and egg perfect in the broth.",
+          "tried": [23],
+          "against": [5, 19]
+        },
+        {
+          "says": "Two readers used gochujang in place of the ketchup. One used a very mild one, and it was very good. The other used 2 tablespoons, with less sugar, and thinks it worked better for them.",
+          "tried": [13, 21],
+          "change": [
+            {"step": "season-soup", "item": "ketchup", "set": {"item": "gochujang"}},
+            {"step": "season-soup", "replace": ["Add the tofu, ketchup,", "Add the tofu, gochujang,"]}
+          ]
+        },
+        {
+          "says": "One reader used a tangy gochujang date sauce and skipped the sugar and ketchup. They found the soup satisfying and delicious.",
+          "tried": [17]
+        },
+        {
+          "says": "One reader added gochujang, and used soft tofu. They found the soup amazing and so comforting that they ate two bowls.",
+          "tried": [9],
+          "change": [
+            {"step": "season-soup", "add": {"item": "gochujang", "note": "amount not given"}},
+            {"step": "season-soup", "replace": ["Add the tofu, ketchup,", "Add the tofu, gochujang, ketchup,"]}
+          ]
+        },
+        {
+          "says": "One reader does not like ketchup and used tomato paste instead, and found the flavor outstanding.",
+          "tried": [6],
+          "change": [
+            {"step": "season-soup", "item": "ketchup", "set": {"item": "tomato paste"}},
+            {"step": "season-soup", "replace": ["Add the tofu, ketchup,", "Add the tofu, tomato paste,"]}
+          ]
+        },
+        {
+          "says": "One reader used 1 tablespoon of brown sugar instead of 2, with gochujang in place of the ketchup.",
+          "tried": [21],
+          "change": [
+            {"step": "season-soup", "item": "granulated sugar", "remove": true},
+            {"step": "season-soup", "add": {"qty": "1 tablespoon", "item": "brown sugar", "note": "plus more if needed"}}
+          ]
+        },
+        {
+          "says": "One reader used a bunch of late-season tomatoes instead of canned. They also halved the sugar and doubled everything else. Their wife, who is from China, said this was her style of comfort food.",
+          "tried": [8],
+          "change": [{"step": "simmer-broth", "item": "crushed tomatoes", "set": {"item": "fresh tomatoes", "qty": null, "note": "a bunch"}},
+            {"step": "simmer-broth", "replace": ["Pour in the crushed tomatoes", "Pour in the fresh tomatoes"]}]
+        },
+        {
+          "says": "One reader was not getting “sweet and savory” from the soup, and added rice vinegar.",
+          "tried": [7],
+          "change": [
+            {"step": "season-soup", "add": {"item": "rice vinegar", "note": "amount not given"}},
+            {"step": "season-soup", "replace": ["Taste, and add more sugar and salt if needed.", "Taste, and add rice vinegar, and more sugar and salt if needed."]}
+          ]
+        },
+        {
+          "says": "One reader made a double recipe with half crushed tomatoes and half diced. The diced tomatoes added a bit of texture, and they love the soup either way.",
+          "tried": [7],
+          "change": [
+            {"step": "simmer-broth", "item": "crushed tomatoes", "set": {"qty": "14 ounces"}},
+            {"step": "simmer-broth", "add": {"qty": "14 ounces", "item": "canned diced tomatoes"}},
+            {"step": "simmer-broth", "replace": ["Pour in the crushed tomatoes and vegetable stock", "Pour in the crushed tomatoes, diced tomatoes and vegetable stock"]}
+          ]
+        },
+        {
+          "says": "One reader seasoned their bowl with chile oil and black pepper. Another added a bit of chile crunch to each serving which, with the ginger, really nailed it. A third says to definitely finish the soup with chile crisp.",
+          "tried": [10, 22],
+          "said": [3]
+        },
+        {
+          "says": "One reader gives the soup four stars, but says it is worthy of five if you add some soy sauce and chile crisp at the end.",
+          "said": [18],
+          "change": [
+            {"step": "serve", "add": {"item": "soy sauce", "note": "some"}},
+            {"step": "serve", "replace": ["top with the scallion greens.", "top with the scallion greens, some soy sauce and some chile crisp."]},
+            {"step": "serve", "replace": ["If you want it spicy, top it with the chile oil or chile crisp too. ", ""]},
+            {"step": "serve", "item": "chile oil", "remove": true},
+            {"step": "serve", "add": {"item": "chile crisp", "note": "some"}}
+          ]
+        },
+        {"says": "Two readers urge you to make the soup as written before changing anything. One says gochujang and chile crisp kill the flavor of every other ingredient. The other calls the soup delicate and subtle, and the broth complex.", "tried": [16, 19]},
+        {
+          "says": "Several readers added black pepper. One adds it to the soup, one grated it on top just before serving, and one seasoned their bowl with it, along with chile oil.",
+          "tried": [1, 10, 21],
+          "change": [
+            {"step": "serve", "add": {"item": "black pepper", "note": "amount not given"}},
+            {"step": "serve", "replace": ["top with the scallion greens.", "top with the scallion greens and some black pepper."]}
+          ]
+        },
+        {"says": "Made as written, the soup really lets the ginger shine, says one reader.", "tried": [2]},
+        {
+          "says": "One reader loves the ginger, but is not sure about the crunch. Next time they will try puréed ginger from a tube.",
+          "tried": [23],
+          "change": [{"step": "sizzle-aromatics", "item": "fresh ginger", "set": {"item": "ginger paste", "qty": null, "note": "from a tube, amount not given"}}]
+        },
+        {
+          "says": "One reader had no ginger and used a jalapeño, which added extra warmth.",
+          "tried": [12],
+          "change": [
+            {"step": "sizzle-aromatics", "item": "fresh ginger", "set": {"item": "jalapeño", "qty": "1", "note": null}},
+            {"step": "sizzle-aromatics", "replace": ["Sizzle the scallion whites and ginger", "Sizzle the scallion whites and jalapeño"]},
+            {"step": "sizzle-aromatics", "replace": ["Add the scallion whites and ginger,", "Add the scallion whites and jalapeño,"]}
+          ]
+        },
+        {
+          "says": "One reader used a shallot in place of the scallions, because that is what they had.",
+          "tried": [20],
+          "change": [
+            {"step": "sizzle-aromatics", "item": "scallions", "set": {"qty": "1", "item": "shallot", "note": "finely sliced"}},
+            {"step": "sizzle-aromatics", "replace": ["Sizzle the scallion whites and ginger", "Sizzle the shallot and ginger"]},
+            {"step": "sizzle-aromatics", "replace": ["Add the scallion whites and ginger,", "Add the shallot and ginger,"]},
+            {"step": "serve", "item": "scallions", "remove": true},
+            {"step": "serve", "replace": ["Top with scallion greens and serve", "Serve"]},
+            {"step": "serve", "replace": ["Ladle the soup into bowls and top with the scallion greens. If you want it spicy, top it with the chile oil or chile crisp too.", "Ladle the soup into bowls. If you want it spicy, top it with the chile oil or chile crisp."]}
+          ]
+        },
+        {"says": "A generous amount of scallion greens adds a nice texture, says one reader.", "tried": [10]},
+        {"says": "For the stock, one reader used the vegetable Better Than Bouillon, diluted to their taste.", "tried": [20]},
+        {"says": "One reader, who has made the soup three times, used a Better Than Bouillon beef base for the stock, and it went nicely with the tang of the tomatoes.", "tried": [22]},
+        {
+          "says": "One reader changed the soup a great deal and called it “crazy amazing”. They marinated pressed extra-firm tofu in 2 tablespoons of low-sodium tamari and 1 tablespoon of rice vinegar, and used 2 shallots for the scallions, 2 teaspoons of ground ginger, and 1 teaspoon of gochugaru with 2 tablespoons of miso for the ketchup. They deglazed the pot with a bit of Shaoxing wine, and added 1 tablespoon each of oyster sauce and fish sauce to the broth. They finished it with 2 tablespoons of toasted sesame oil, 1 tablespoon of mirin for a hint of sweetness, and fresh cilantro and basil. With all this they used no added salt or sugar. Especially with the cilantro, both people eating it thought it tasted fantastic.",
+          "tried": [[14, 15]]
+        },
+        {"says": "For the longer strands of egg, one reader ran a chopstick through the eggs while pouring them in.", "tried": [14]},
+        {"says": "One reader’s husband said it tastes like the adult version of SpaghettiOs. Another finds that it tastes exactly like the tomato soup with housemade noodles at an authentic Chinese restaurant in their town.", "tried": [4, 20]},
+        {"says": "One reader added some rice, for more body. Another serves the soup with hearty whole-grain bread.", "tried": [3, 1]},
+        {"says": "One reader usually doubles the recipe, to get more than one meal from it. Another had it for dinner, then for breakfast and dinner the next day.", "tried": [1, 2]},
+        {"says": "It took one reader 20 minutes.", "tried": [13]}
+      ]
+    }
+  ]
+}

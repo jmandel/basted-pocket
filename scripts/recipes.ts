@@ -101,6 +101,7 @@ const digits = (s: string) => s
   .replace(/\bthree[- ]quarters of an? /gi, '3/4 ')
   .replace(/\b(?:the|an) (?:remaining|extra|additional|other) (?=(?:teaspoon|tablespoon|cup)\b)/gi, '1 ')
   .replace(/⁄/g, '/')
+  .replace(/\ba (?=\d[\d/ ½¼¾]*-(?:inch|cm) (?:piece|knob|stick))/gi, '1 x ')
   .replace(/\b(one|two|three|four) (?=(?:[½¼¾⅓⅔⅛]|\d\/\d)-(?:ounce|pound|inch))/gi, '$1 x ')
   .replace(/(?<!half )\ban inch\b/gi, '1 inch')
   .replace(/([\d½¼¾⅓⅔]) (?:heaping|heaped|rounded|level|scant|loosely packed|packed|loose) (?=tea|table|tsp|tbsp|cup)/gi, '$1 ')
@@ -303,6 +304,13 @@ function check(overlay: Overlay, id: string): Result {
       }
       ids.add(step.id!);
     });
+    r.steps.forEach((step, n) => {
+      if (!/\beverything\b|\ball (?:of )?the (?:ingredients|rest)\b/i.test(step.instruction)) return;
+      const later = new Set(r.steps.slice(n + 1).filter(s => s.part === step.part).flatMap(s => s.ingredients ?? []).flatMap(i => (isMade(i) ? [] : eachBought(i).filter(b => b.qty).map(b => b.item))));
+      const shared = (step.ingredients ?? []).flatMap(i => (isMade(i) ? [] : eachBought(i).filter(b => b.qty && later.has(b.item)).map(b => b.item)));
+      const said = shared.filter(b => !new RegExp(`(?:half|third|quarter|some|part|most|rest|remaining|of) (?:of )?(?:the )?[a-z ,]*${b.toLowerCase().split(' ').at(-1)!.replace(/s$/, '')}`, 'i').test(step.instruction));
+      if (said.length) look.push(`"${step.title}" says "everything", but a later step uses more ${[...new Set(said)].join(' and ')}; do the words say to keep some back?`);
+    });
     for (const [name, used] of made) if (!used) errors.push(`${at}"${name}" is made but never used`);
   }
 
@@ -451,7 +459,7 @@ function check(overlay: Overlay, id: string): Result {
   const units = (o: unknown) => new Set(strings(o).flatMap(measured).map(m => m.n));
   // Fan and gas settings can be left out of our wording; the original keeps them. So can a second amount after a slash.
   const stepText = (t: string) => t.replace(/\d+ ?[°º]?C fan\b|\bfan ?\d+ ?[°º]?C?/gi, '').replace(/\bgas(?: mark)? \d/gi, '').replace(/([a-z])\/\d[\d\s/.½¼¾⅓⅔]*(?:grams?|g|ml|milliliters?|ounces?)\b/gi, '$1');
-  const known = units([scraped, live?.recipes, live?.text, overlay.corrections, readableText(loadScraped(id)?.main_html_content ?? '')]);
+  const known = units([...[...sourceSentences(id, scraped)].filter(([n]) => n.startsWith('intro.')).map(([, t]) => t), scraped, live?.recipes, live?.text, overlay.corrections, readableText(loadScraped(id)?.main_html_content ?? '')]);
   const foodOf = (i: (typeof all)[number]) => ('item' in i ? findFood(i.item) ?? i.item : i.from);
   for (const i of all) {
     if (all.filter(x => foodOf(x) === foodOf(i)).length > 1) continue;

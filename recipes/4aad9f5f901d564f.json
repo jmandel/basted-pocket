@@ -1,0 +1,324 @@
+{
+  "id": "4aad9f5f901d564f",
+  "sourceHash": "c16add07f20e",
+  "recipes": [
+    {
+      "name": "Miso Leeks With White Beans",
+      "yield": "4 servings (about 4 heaping cups)",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "colander"},
+        {"item": "large Dutch oven or skillet with a lid", "qty": "1"},
+        {"item": "medium pot", "qty": "1"},
+        {"item": "spider ladle or slotted spoon"}
+      ],
+      "steps": [
+        {
+          "id": "rinse-leeks",
+          "part": "Leeks",
+          "title": "Rinse the leeks",
+          "instruction": "Put the sliced leeks in a colander and rinse them well, rubbing to loosen any dirt. Rinse them again and drain well. There is no need to dry them, because the water left on them is useful in cooking them.",
+          "ingredients": [
+            {"qty": "2 large", "also": "about 1 pound", "item": "leeks", "note": "roots and wrinkled tops trimmed, stalks halved lengthwise, white and green parts thinly sliced"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Make sure you use the whole leek. Many recipes recommend only the white part. The green parts are slightly tougher, with a stronger flavor, but they can be cooked until tender too, especially when they are braised."}
+          ],
+          "makes": "rinsed leeks",
+          "source": ["1.1", "1.2", "1.3", "intro.4", "intro.5"]
+        },
+        {
+          "id": "saute-leeks",
+          "part": "Leeks",
+          "title": "Sauté the leeks",
+          "instruction": "Heat a large Dutch oven or skillet over medium-high heat for 1 to 2 minutes. Add the olive oil and the leeks. Season generously with salt and black pepper. Cook, stirring occasionally, until the liquid cooks off and the leeks start to stick to the pan, 5 to 6 minutes.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"from": "rinsed leeks"},
+            {"item": "salt", "note": "for seasoning generously"},
+            {"item": "black pepper", "note": "for seasoning generously"}
+          ],
+          "makes": "sautéed leeks",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "braise-leeks",
+          "part": "Leeks",
+          "title": "Cover and cook for 20 minutes",
+          "instruction": "Stir in the garlic and thyme. Reduce the heat to low, cover, and cook for 20 minutes, stirring occasionally. Steady, gentle heat is the key to rich, jamlike leeks: it coaxes out their sweetness and keeps them silky.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"from": "sautéed leeks"},
+            {"qty": "2 cloves", "item": "garlic", "note": "thinly sliced"},
+            {"qty": "2 sprigs", "item": "fresh thyme"}
+          ],
+          "makes": "braised leeks",
+          "source": ["2.4", "2.5", "intro.2"]
+        },
+        {
+          "id": "boil-eggs",
+          "part": "Eggs",
+          "during": "braise-leeks",
+          "title": "Boil the eggs for 7 minutes, then cool them",
+          "instruction": "Bring a medium pot of water to a boil over high heat. Add the eggs and keep cooking over medium-high heat for 7 minutes. Make sure you set a timer. Set up an ice bath. With a spider ladle or slotted spoon, take the eggs out of the water and put them in the ice bath immediately. Cool for 3 to 4 minutes, then peel them and set aside.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"item": "water", "note": "for the pot"},
+            {"qty": "4", "item": "eggs"},
+            {"item": "ice water", "note": "for the ice bath"}
+          ],
+          "makes": "jammy eggs",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6"]
+        },
+        {
+          "id": "make-vinaigrette",
+          "part": "Miso vinaigrette",
+          "during": "braise-leeks",
+          "title": "Make the miso vinaigrette",
+          "instruction": "In a large bowl, whisk everything together.",
+          "ingredients": [
+            {"qty": "4 teaspoons", "item": "white miso paste"},
+            {"qty": "1 teaspoon", "item": "Dijon mustard"},
+            {"qty": "1 clove", "item": "garlic", "note": "grated"},
+            {"qty": "2 teaspoons", "item": "red-wine vinegar"},
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"}
+          ],
+          "makes": "miso vinaigrette",
+          "source": ["4.1"]
+        },
+        {
+          "id": "dress-leeks",
+          "part": "To serve",
+          "title": "Dress the leeks",
+          "instruction": "Uncover the leeks. They will have reduced to a silky, jammy consistency. Discard the thyme, then transfer the leeks to the bowl and stir to coat them in the miso vinaigrette.",
+          "ingredients": [{"from": "braised leeks"}, {"from": "miso vinaigrette"}],
+          "makes": "miso leeks",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "add-beans",
+          "part": "To serve",
+          "title": "Stir in the beans and herbs",
+          "instruction": "Stir in the white beans and leave to cool for a few minutes. Add about 3/4 of the tarragon or parsley and toss gently to combine.",
+          "ingredients": [
+            {"from": "miso leeks"},
+            {"qty": "2 (14-ounce) cans", "item": "canned white beans", "note": "such as cannellini or butter beans, drained"},
+            {"or": [
+              {"qty": "1 handful", "item": "tarragon", "note": "leaves, roughly chopped"},
+              {"qty": "1 handful", "item": "fresh parsley", "note": "leaves, roughly chopped"}
+            ]}
+          ],
+          "makes": ["leeks and beans", "remaining herbs"],
+          "source": ["6.1", "6.2"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Top with the eggs and serve",
+          "instruction": "Divide the leeks and beans among bowls and drizzle each with olive oil. Halve the jammy eggs and top each bowl with one, then finish with the remaining herbs. Serve with toast, if you like.",
+          "ingredients": [
+            {"from": "leeks and beans"},
+            {"item": "extra-virgin olive oil", "note": "for drizzling"},
+            {"from": "jammy eggs"},
+            {"from": "remaining herbs"},
+            {"item": "bread", "note": "toasted, for serving", "optional": true}
+          ],
+          "source": ["7.1", "7.2", "7.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Make ahead",
+          "text": "The miso leeks improve over time. You can make them up to 3 days ahead and store them in the fridge.",
+          "source": ["intro.6"]
+        },
+        {
+          "title": "Other ways to eat the leeks",
+          "text": "Eat the miso leeks on a slice of toast, stir them through warm potatoes or pasta, or toss them with French lentils and peppery arugula for a simple salad.",
+          "source": ["intro.3"]
+        },
+        {
+          "title": "What to expect",
+          "text": "This is a take on the classic French dish leeks vinaigrette: tender braised leeks in a punchy miso vinaigrette, with creamy white beans and an oozy soft egg. It is an easy, comforting midweek meal.",
+          "source": ["intro.1"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Three readers warmed the beans for a couple of minutes at the end, two of them in the pan with the leeks, and liked the dish. The third says that it “didn’t seem to need or benefit from 20 minutes”. Another thinks they will warm the beans a bit next time.",
+          "tried": [22, 26, 19],
+          "said": [23],
+          "change": [
+            {"step": "dress-leeks", "add": {"qty": "2 (14-ounce) cans", "item": "canned white beans", "note": "such as cannellini or butter beans, drained"}},
+            {"step": "dress-leeks", "replace": ["Dress the leeks", "Warm the beans and dress the leeks"]},
+            {"step": "dress-leeks", "replace": ["Discard the thyme, then transfer the leeks to the bowl and stir to coat them", "Discard the thyme. Add the beans to the pan and warm them with the leeks for a couple of minutes, then transfer everything to the bowl and stir to coat it"]},
+            {"step": "add-beans", "item": "canned white beans", "remove": true},
+            {"step": "add-beans", "replace": ["Stir in the beans and herbs", "Cool and add the herbs"]},
+            {"step": "add-beans", "replace": ["Stir in the white beans and leave to cool", "Leave the leeks and beans to cool"]}
+          ]
+        },
+        {
+          "says": "One reader heated the beans with the leeks for 5 minutes, and it came out very nice. They would not leave the beans cold.",
+          "tried": [17],
+          "change": [
+            {"step": "dress-leeks", "add": {"qty": "2 (14-ounce) cans", "item": "canned white beans", "note": "such as cannellini or butter beans, drained"}},
+            {"step": "dress-leeks", "replace": ["Dress the leeks", "Heat the beans and dress the leeks"]},
+            {"step": "dress-leeks", "replace": ["Discard the thyme, then transfer the leeks to the bowl and stir to coat them", "Discard the thyme. Add the beans to the pan and heat them with the leeks for 5 minutes, then transfer everything to the bowl and stir to coat it"]},
+            {"step": "dress-leeks", "minutes": {"active": 5}},
+            {"step": "add-beans", "item": "canned white beans", "remove": true},
+            {"step": "add-beans", "replace": ["Stir in the beans and herbs", "Cool and add the herbs"]},
+            {"step": "add-beans", "replace": ["Stir in the white beans and leave to cool", "Leave the leeks and beans to cool"]}
+          ]
+        },
+        {"says": "One reader would rather have the beans a little softer, but thinks the dish works well either way.", "tried": [21]},
+        {
+          "says": "One reader’s leeks stuck to the pan a bit too much, so they deglazed it with a glass of white wine before adding the beans. It added a very nice brightness.",
+          "tried": [11],
+          "change": [
+            {"step": "dress-leeks", "add": {"qty": "1 glass", "item": "white wine"}},
+            {"step": "dress-leeks", "replace": ["Discard the thyme, then transfer", "Discard the thyme. Pour in the wine to deglaze the pan, then transfer"]}
+          ]
+        },
+        {
+          "says": "The leeks were jammy but a little stringy for one reader, who will cut them even smaller next time.",
+          "tried": [30],
+          "change": [{"step": "rinse-leeks", "item": "leeks", "set": {"note": "roots and wrinkled tops trimmed, stalks halved lengthwise, white and green parts cut even smaller than thin slices"}}]
+        },
+        {"says": "One reader was skeptical about using the entire leek, but it works.", "tried": [28]},
+        {
+          "says": "One reader wished for something crunchy or crispy against the jammy leeks, and wonders about toasted panko.",
+          "tried": [4],
+          "change": [
+            {"step": "serve", "add": {"item": "panko", "note": "toasted, amount not given"}},
+            {"step": "serve", "replace": ["finish with the remaining herbs.", "finish with the remaining herbs and the toasted panko."]}
+          ]
+        },
+        {"says": "One reader found the end result quite dry and a little bland.", "tried": [8]},
+        {
+          "says": "One reader added a touch of extra vinegar, to suit their own taste.",
+          "tried": [9],
+          "change": [{"step": "make-vinaigrette", "item": "red-wine vinegar", "set": {"note": "plus a touch extra"}}]
+        },
+        {
+          "says": "The tarragon gives the dish a wonderful anise-flavored sweetness, one reader says, but they think they may have used a bit too much, and say to go easy. Another found it an interesting, tasty combination with a chile bean sauce they used in place of the miso.",
+          "tried": [6, 15]
+        },
+        {
+          "says": "One reader ran out of miso. They put 1 to 2 teaspoons of soy sauce in the vinaigrette, and added a bit of Hondashi broth while cooking the leeks. They also swapped the herbs, and it all turned out great.",
+          "tried": [1, 2],
+          "change": [
+            {"step": "make-vinaigrette", "item": "white miso paste", "set": {"item": "soy sauce", "qty": "1 to 2 teaspoons"}},
+            {"step": "make-vinaigrette", "replace": ["Make the miso vinaigrette", "Make the soy sauce vinaigrette"]},
+            {"step": "make-vinaigrette", "makes": "soy sauce vinaigrette"},
+            {"step": "dress-leeks", "item": "miso vinaigrette", "remove": true},
+            {"step": "dress-leeks", "add": {"from": "soy sauce vinaigrette"}},
+            {"step": "dress-leeks", "replace": ["in the miso vinaigrette", "in the soy sauce vinaigrette"]},
+            {"step": "braise-leeks", "add": {"item": "dashi", "note": "a bit, made with Hondashi"}},
+            {"step": "braise-leeks", "replace": ["Stir in the garlic and thyme.", "Stir in the garlic, thyme and dashi."]}
+          ]
+        },
+        {
+          "says": "One reader had no white miso, and used 2 1/2 teaspoons of toban djan, a chile bean sauce, in its place. They found it excellent, and will try it with miso next time.",
+          "tried": [15],
+          "change": [
+            {"step": "make-vinaigrette", "item": "white miso paste", "set": {"item": "toban djan", "qty": "2 1/2 teaspoons", "note": "chile bean sauce"}},
+            {"step": "make-vinaigrette", "replace": ["Make the miso vinaigrette", "Make the vinaigrette"]},
+            {"step": "make-vinaigrette", "makes": "chile bean vinaigrette"},
+            {"step": "dress-leeks", "item": "miso vinaigrette", "remove": true},
+            {"step": "dress-leeks", "add": {"from": "chile bean vinaigrette"}},
+            {"step": "dress-leeks", "replace": ["in the miso vinaigrette", "in the vinaigrette"]}
+          ]
+        },
+        {
+          "says": "One reader used doenjang in place of the white miso, and less of it because it is stronger. They ended up smearing more on the bread before eating it with the leeks, and thought that was much better.",
+          "tried": [4]
+        },
+        {"says": "Using honey mustard because there was no Dijon was a mistake, one reader says.", "tried": [4]},
+        {
+          "says": "In place of the thyme, one reader used fresh rosemary, along with dried Italian herbs, and another used Trader Joe’s Everything but the Leftovers seasoning.",
+          "tried": [[1, 2], 19]
+        },
+        {
+          "says": "One reader used 4 scallions and half a yellow onion in place of the leeks. They found it quick, easy, cheap and tasty.",
+          "tried": [19]
+        },
+        {
+          "says": "For a 10-minute version without leeks, one reader heats the can of beans with olive oil, salt, lots of black pepper and sprigs of thyme on top, covered, over medium-low heat for about as long as the eggs take. They sprinkle in green onions if they have them, and toss it all with the miso dressing.",
+          "tried": [7]
+        },
+        {
+          "says": "One reader cooked the beans down a bit before adding the vinaigrette, and it turned out great. They think it would be better with fried eggs on top.",
+          "tried": [1, 2]
+        },
+        {
+          "says": "Readers used Rancho Gordo beans, one Royal Corona and one Marcella, and another used navy beans.",
+          "tried": [10, 15, 28]
+        },
+        {
+          "says": "One reader added some asparagus along with the garlic and thyme, and it worked perfectly.",
+          "tried": [9],
+          "change": [
+            {"step": "braise-leeks", "add": {"item": "asparagus", "note": "amount not given"}},
+            {"step": "braise-leeks", "replace": ["Stir in the garlic and thyme.", "Stir in the garlic, thyme and asparagus."]}
+          ]
+        },
+        {
+          "says": "One reader wanted more vegetables, so they added another leek and tossed in a bunch of scorched dinosaur kale. They suggest scooping it up with thick slices of Marmite toast.",
+          "tried": [14],
+          "change": [
+            {"step": "rinse-leeks", "item": "leeks", "set": {"qty": "3 large", "also": null}},
+            {"step": "add-beans", "add": {"qty": "1 bunch", "item": "lacinato kale", "note": "scorched"}},
+            {"step": "add-beans", "replace": ["toss gently to combine.", "toss gently to combine. Toss in the scorched kale."]}
+          ]
+        },
+        {
+          "says": "One reader tossed it with farro, and found that the textures work well together.",
+          "tried": [5],
+          "change": [
+            {"step": "add-beans", "add": {"item": "farro", "note": "cooked, amount not given"}},
+            {"step": "add-beans", "replace": ["toss gently to combine.", "toss gently to combine. Toss in the farro."]}
+          ]
+        },
+        {
+          "says": "One reader served crispy-skinned seared salmon on top, with a pinot noir, and it was a big hit with the family.",
+          "tried": [6]
+        },
+        {
+          "says": "One reader skipped the egg and served it on toast, like bruschetta.",
+          "tried": [28],
+          "change": [
+            {"step": "boil-eggs", "removeStep": true},
+            {"step": "serve", "item": "jammy eggs", "remove": true},
+            {"step": "serve", "item": "bread", "set": {"optional": null}},
+            {"step": "serve", "replace": ["Top with the eggs and serve", "Serve on toast"]},
+            {"step": "serve", "replace": ["Divide the leeks and beans among bowls and drizzle each with olive oil. Halve the jammy eggs and top each bowl with one, then finish with the remaining herbs. Serve with toast, if you like.", "Pile the leeks and beans onto the toast, drizzle with olive oil, and finish with the remaining herbs."]}
+          ]
+        },
+        {
+          "says": "For people who like tinned fish, one reader replaces the egg with good-quality tinned mackerel in oil, and cooks the leeks in the oil from the can. They put a little scoop of the leeks and beans on a saltine, with a hunk of mackerel and some pickled onion.",
+          "tried": [18]
+        },
+        {"says": "Readers ate it with homemade sourdough, or with arugula and French bread.", "tried": [10, 26]},
+        {
+          "says": "The vinaigrette really makes the dish, one reader says, and they will save it for use on other things. Another wondered whether it would make a killer potato salad, with the tarragon.",
+          "tried": [10],
+          "said": [25]
+        },
+        {
+          "says": "One reader thinks that the beans and leeks, mashed together in a mixer until almost smooth, would make a great party dip with crackers and sliced baguette.",
+          "said": [23]
+        },
+        {
+          "says": "One reader made a big riff on it, with salmon in parchment packets. They mixed the vinaigrette, beans, garlic and scallions in place of leeks, and layered a lemon slice, the bean mixture and chunks of salmon. On top went a tablespoon each of olive oil and vermouth, salt and pepper, another lemon slice and a thyme sprig. The sealed packets baked at 450°F for about 14 minutes.",
+          "tried": [24]
+        },
+        {
+          "says": "One reader makes a Jamie Oliver recipe for leeks and white beans instead. They start the leeks in olive oil and a bit of butter, and always add a little chicken stock or white wine when braising them. Recently they added small cubes of Yukon Gold potato to the leeks before the wine and thyme, and finished it with a little cream.",
+          "tried": [16]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [3, 12, 13, 20, 27, 29]
+}

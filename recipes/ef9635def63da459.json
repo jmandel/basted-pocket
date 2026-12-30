@@ -1,0 +1,265 @@
+{
+  "id": "ef9635def63da459",
+  "sourceHash": "b1b538575388",
+  "misfits": [
+    {
+      "source": "splash on plenty of olive oil … (You can use the oil used to marinate the feta, if you like.)",
+      "problem": "The choice is between a bought ingredient and something made earlier, and an \"or\" cannot hold a \"from\" (check crashes on it).",
+      "did": "Wrote two rows, the olive oil and the feta oil, with the note \"in place of the olive oil, if you like\"."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Breakfast Salad",
+      "yield": "Serves 2",
+      "totalMinutes": 750,
+      "equipment": [{"item": "small container with a tight-fitting lid", "qty": "1"}],
+      "before": [
+        {
+          "title": "Start the day before",
+          "text": "The feta marinates overnight, though you can skip that if you must. You can prepare the vegetables the day before too.",
+          "source": ["1.1", "1.4", "intro.5"]
+        }
+      ],
+      "buy": [{"qty": "2", "item": "lemons", "note": "halved", "gives": ["lemon"]}],
+      "steps": [
+        {
+          "id": "marinate-feta",
+          "title": "Marinate the feta overnight",
+          "instruction": "A day before serving, place the feta in a small container with a tight-fitting lid. Add the garlic and peppercorns, and pour in enough olive oil to just cover the cheese. Cover and refrigerate overnight.",
+          "minutes": {"wait": "overnight"},
+          "ingredients": [
+            {"qty": "4 ounces", "item": "feta", "note": "not crumbled, preferably a creamy type made with some sheep’s milk"},
+            {"qty": "1 clove", "item": "garlic", "note": "smashed and peeled"},
+            {"qty": "1 dozen", "item": "black peppercorns", "note": "or mixed peppercorns, coarsely cracked"},
+            {"item": "extra-virgin olive oil", "note": "enough to just cover the cheese, preferably cold-pressed"}
+          ],
+          "makes": ["marinated feta", "feta oil"],
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "wash-lettuce",
+          "title": "Wash and crisp the lettuce",
+          "instruction": "Fill a deep bowl with very cold water. Hold a lettuce heart by the stem, dip it in and swish it gently to loosen any dirt. Lift it out and let it drain upside down. Repeat with the other heart. Cut off the white stem ends and gently unfurl each heart onto a large plate. Use your fingers to fluff and separate the leaves, but try to keep the natural formation intact.",
+          "ingredients": [{"qty": "2 large", "item": "romaine", "note": "hearts, outer leaves removed"}],
+          "asides": [{"kind": "know", "text": "The chef, Amanda Bechara, likes to leave the leaves whole, which makes the salad easier to eat with your fingers."}],
+          "makes": "crisp lettuce",
+          "source": ["2.1", "2.2", "2.3", "2.4", "2.5", "intro.4"]
+        },
+        {
+          "id": "build-salad",
+          "title": "Build the salad",
+          "instruction": "Squeeze half a lemon over each lettuce heart. Use a spoon to scoop chunks of avocado on top. Place tufts of sprouts among the romaine leaves, and the cucumber pieces and egg halves near the base of the lettuce. Add about 6 chunks of the cheese.",
+          "ingredients": [
+            {"from": "crisp lettuce"},
+            {"qty": "1", "item": "lemon", "note": "halved"},
+            {"qty": "1", "item": "avocado", "note": "halved, pit removed"},
+            {"qty": "about 2 ounces", "item": "sprouts", "note": "such as alfalfa, clover or rainbow"},
+            {"or": [
+              {"qty": "2", "item": "mini cucumbers", "note": "cut into spears or sliced"},
+              {"qty": "2", "item": "Kirby cucumbers", "note": "cut into spears or sliced"}
+            ]},
+            {"qty": "2 to 3", "item": "eggs", "note": "hard-boiled, at room temperature, peeled and halved"},
+            {"from": "marinated feta"}
+          ],
+          "makes": "undressed salad",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5"]
+        },
+        {
+          "id": "dress-salad",
+          "title": "Season and dress the salad",
+          "instruction": "Sprinkle the plate liberally with flaky salt and black pepper, then splash on plenty of olive oil, making sure to hit the egg, cheese and avocado. You can use the oil from the feta, if you like. Tuck the herb leaves in among the lettuce leaves, or just sprinkle them over the top. Place the remaining lemon halves near the egg halves.",
+          "ingredients": [
+            {"from": "undressed salad"},
+            {"item": "flaky salt", "note": "to sprinkle liberally"},
+            {"item": "black pepper", "note": "coarsely ground, to sprinkle liberally"},
+            {"item": "extra-virgin olive oil", "note": "more, plenty, for splashing"},
+            {"from": "feta oil", "note": "in place of the olive oil, if you like"},
+            {"qty": "2 handfuls", "item": "soft herbs", "note": "such as basil, chives, cilantro and mint"},
+            {"qty": "1", "item": "lemon", "note": "halved"}
+          ],
+          "makes": "breakfast salad",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Serve the salad with warm toast if you like. At the table, squeeze the lemon halves over it, and eat it with a knife and fork, or with your hands.",
+          "ingredients": [
+            {"from": "breakfast salad"},
+            {"item": "sourdough", "note": "toasted, for serving", "optional": true}
+          ],
+          "source": ["5.1", "5.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Chilled, crunchy greens, protein-rich cheese and eggs, and an eye-opening dressing are hugely appealing on a sunny morning. It would also make a lovely lunch.",
+          "source": ["intro.2", "intro.6"]
+        },
+        {
+          "title": "Where it comes from",
+          "text": "Breakfasts in Australian cafes often include bright vegetables arranged in eye-catching ways. This salad was created at Carthage Must Be Destroyed, an airy and slightly eccentric Australian-style cafe hidden behind an unmarked entrance in Brooklyn.",
+          "source": ["intro.1", "intro.3"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "It is perfectly okay to make this without marinating the feta first, one reader says, but they highly recommend the remaining ingredients as directed.",
+          "tried": [17],
+          "change": [
+            {"step": "marinate-feta", "removeStep": true},
+            {"step": "build-salad", "item": "marinated feta", "remove": true},
+            {"step": "build-salad", "add": {"qty": "4 ounces", "item": "feta", "note": "not crumbled, preferably a creamy type made with some sheep’s milk"}},
+            {"step": "dress-salad", "item": "feta oil", "remove": true},
+            {"step": "dress-salad", "replace": [" You can use the oil from the feta, if you like.", ""]}
+          ]
+        },
+        {
+          "says": "One reader marinated the feta for only about an hour. They are sure it wasn’t as flavorful as it could be, but found the recipe lovely.",
+          "tried": [9],
+          "change": [
+            {"step": "marinate-feta", "replace": ["Marinate the feta overnight", "Marinate the feta for about 1 hour"]},
+            {"step": "marinate-feta", "replace": ["A day before serving, place the feta", "Place the feta"]},
+            {"step": "marinate-feta", "replace": ["Cover and refrigerate overnight.", "Cover and refrigerate for about 1 hour."]},
+            {"step": "marinate-feta", "minutes": {"wait": 60}}
+          ]
+        },
+        {
+          "says": "If you marinate extra feta for more breakfasts, keep it in the refrigerator, one reader warns. Garlic in olive oil at room temperature can develop botulism, and they link to a UC Davis page about it.",
+          "said": [10]
+        },
+        {"says": "One reader calls the marinated feta, lemon and egg the core of the salad. They used egg salad they had on hand, which worked well.", "tried": [10]},
+        {
+          "says": "Readers used poached eggs instead of hard-boiled, and one of them had them warm on top. One calls the salad absolute bliss, one calls two poached eggs with salt and pepper awesome, and the third may be a convert to salad for breakfast.",
+          "tried": [16, 18, 24],
+          "change": [
+            {"step": "build-salad", "item": "eggs", "set": {"qty": "2", "note": "poached"}},
+            {"step": "build-salad", "replace": ["egg halves near the base of the lettuce. Add about 6 chunks of the cheese.", "eggs near the base of the lettuce. Add about 6 chunks of the cheese."]},
+            {"step": "dress-salad", "replace": ["near the egg halves", "near the eggs"]}
+          ]
+        },
+        {
+          "says": "One reader used 6-minute eggs and fresh tomatoes, for dinner, and found it delicious.",
+          "tried": [21],
+          "change": [
+            {"step": "build-salad", "item": "eggs", "set": {"note": "boiled for 6 minutes, peeled and halved"}},
+            {"step": "build-salad", "add": {"item": "fresh tomatoes", "note": "amount not given"}},
+            {"step": "build-salad", "replace": ["Add about 6 chunks of the cheese.", "Add the tomatoes and about 6 chunks of the cheese."]}
+          ]
+        },
+        {
+          "says": "Two readers left out the eggs. One doesn’t care for them, and one was serving the salad with pasta for dinner.",
+          "tried": [1, 14],
+          "change": [
+            {"step": "build-salad", "item": "eggs", "remove": true},
+            {"step": "build-salad", "replace": ["and the cucumber pieces and egg halves near the base", "and the cucumber pieces near the base"]},
+            {"step": "dress-salad", "replace": ["hit the egg, cheese and avocado", "hit the cheese and avocado"]},
+            {"step": "dress-salad", "replace": ["Place the remaining lemon halves near the egg halves.", "Place the remaining lemon halves on the plate."]}
+          ]
+        },
+        {"says": "One reader would add more eggs and more avocado next time.", "said": [9]},
+        {
+          "says": "One reader tasted only lemon, even though they love it, and found the herbs off balance on their first attempt. They put it down to user error.",
+          "tried": [13]
+        },
+        {"says": "One reader’s husband felt it needed more dressing, but the reader disagreed.", "tried": [9]},
+        {
+          "says": "One reader used goat cheese, having no feta. It melted with a perfectly ripe avocado into the lemon juice and olive oil, and made a luxurious, saucy dressing. They also added tomatoes.",
+          "tried": [19],
+          "change": [
+            {"step": "marinate-feta", "item": "feta", "set": {"item": "goat cheese", "note": null}},
+            {"step": "marinate-feta", "replace": ["Marinate the feta overnight", "Marinate the goat cheese overnight"]},
+            {"step": "marinate-feta", "replace": ["place the feta", "place the goat cheese"]},
+            {"step": "marinate-feta", "makes": ["marinated goat cheese", "goat cheese oil"]},
+            {"step": "build-salad", "item": "marinated feta", "set": {"from": "marinated goat cheese"}},
+            {"step": "dress-salad", "item": "feta oil", "set": {"from": "goat cheese oil"}},
+            {"step": "dress-salad", "replace": ["oil from the feta", "oil from the cheese"]}
+          ]
+        },
+        {
+          "says": "One reader, whose stomach doesn’t tolerate feta, made it with cultured cottage cheese (Good Culture), and it was perfect. They used parsley, cilantro and mint, and a little Aleppo pepper.",
+          "tried": [23]
+        },
+        {"says": "One reader skipped the feta and added just a bit of shaved Parmesan. They also used warm poached eggs, a little extra chives and cucumbers from the garden.", "tried": [16]},
+        {"says": "One reader plans to try goat’s milk brie in place of the feta, and says Treviso radicchio, shaped like a small romaine heart, would add taste and color.", "said": [28]},
+        {
+          "says": "Two readers used Thai basil. One had it with chives, and found the pair wonderful, and one calls it delicious with the other ingredients.",
+          "tried": [9, 19]
+        },
+        {
+          "says": "One reader used cilantro and chives and added mint, which they felt was transformative.",
+          "tried": [20],
+          "change": [{"step": "dress-salad", "item": "soft herbs", "set": {"note": "cilantro, chives and mint"}}]
+        },
+        {
+          "says": "One reader used cilantro and dill as the herbs, and added 1-inch pieces of raw asparagus. They call it easy and delicious.",
+          "tried": [25],
+          "change": [
+            {"step": "dress-salad", "item": "soft herbs", "set": {"note": "cilantro and dill"}},
+            {"step": "build-salad", "add": {"item": "asparagus", "note": "raw, cut into 1-inch pieces, amount not given"}},
+            {"step": "build-salad", "replace": ["Add about 6 chunks of the cheese.", "Add the asparagus and about 6 chunks of the cheese."]}
+          ]
+        },
+        {
+          "says": "One reader used daikon radish sprouts, for a sharp, peppery flavor, and it was amazing.",
+          "tried": [14],
+          "change": [{"step": "build-salad", "item": "sprouts", "set": {"note": "daikon radish"}}]
+        },
+        {
+          "says": "One reader skipped the sprouts, which they find nasty.",
+          "tried": [18],
+          "change": [
+            {"step": "build-salad", "item": "sprouts", "remove": true},
+            {"step": "build-salad", "replace": ["Place tufts of sprouts among the romaine leaves, and the cucumber pieces and egg halves", "Place the cucumber pieces and egg halves"]}
+          ]
+        },
+        {
+          "says": "One reader added crushed toasted hazelnuts, still in fairly big pieces, and says they really put it over the top. Everyone loved it.",
+          "tried": [22],
+          "change": [
+            {"step": "dress-salad", "add": {"item": "hazelnuts", "note": "toasted and crushed into fairly big pieces, amount not given"}},
+            {"step": "dress-salad", "replace": ["just sprinkle them over the top.", "just sprinkle them over the top. Add the hazelnuts."]}
+          ]
+        },
+        {
+          "says": "One reader sprinkled dry-roasted pine nuts over the salad.",
+          "tried": [27],
+          "change": [
+            {"step": "dress-salad", "add": {"item": "pine nuts", "note": "dry-roasted, amount not given"}},
+            {"step": "dress-salad", "replace": ["just sprinkle them over the top.", "just sprinkle them over the top. Sprinkle the pine nuts over the salad."]}
+          ]
+        },
+        {
+          "says": "One reader added red onion slivers for extra zip.",
+          "tried": [24],
+          "change": [
+            {"step": "build-salad", "add": {"item": "red onion", "note": "cut into slivers, amount not given"}},
+            {"step": "build-salad", "replace": ["Add about 6 chunks of the cheese.", "Add the red onion and about 6 chunks of the cheese."]}
+          ]
+        },
+        {"says": "One reader adds roasted vegetables that need using up, and is always delighted with the richness they bring.", "tried": [11]},
+        {"says": "One reader is thinking of adding chopped bacon or prosciutto.", "said": [5]},
+        {
+          "says": "One reader, who often has a salad with feta for breakfast, sprinkles it with a bit of garlic powder, which marries well with a lemon and olive oil dressing.",
+          "said": [29]
+        },
+        {
+          "says": "One reader suggests drizzling the toast with olive oil and salt, and cutting it into croutons.",
+          "said": [4],
+          "change": [
+            {"step": "serve", "add": {"item": "extra-virgin olive oil", "note": "for drizzling on the toast"}},
+            {"step": "serve", "add": {"item": "salt", "note": "for the toast"}},
+            {"step": "serve", "replace": ["Serve the salad with warm toast if you like.", "If you like, drizzle the toast with olive oil, sprinkle it with salt, cut it into croutons and serve them with the salad."]}
+          ]
+        },
+        {"says": "Extra-virgin olive oil is cold-pressed by definition, one reader points out.", "said": [12]},
+        {"says": "One reader, who calls it their new favorite salad, says everything can be put together in less than 10 minutes.", "tried": [11]},
+        {"says": "It is not only for breakfast. Readers also had it for dinner, one says it is good any time of day, and especially as a nice lunch, and another would eat it for breakfast, lunch or dinner.", "tried": [1, 16, 21, 25, 27]},
+        {"says": "Eat it with your hands, says one reader, for whom it feels “the right amount of naughty.”", "tried": [17]}
+      ]
+    }
+  ],
+  "readersSkipped": [2, 3, 6, 7, 8, 15, 26]
+}

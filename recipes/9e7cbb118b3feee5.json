@@ -117,7 +117,7 @@
             {"qty": "2 tablespoons", "item": "unsalted butter", "note": "at room temperature"},
             {"qty": "1/2 cup", "item": "mixed soft herbs", "note": "such as dill, basil and chives, chopped"}
           ],
-          "source": ["6.1", "6.2", "6.3", "intro.5"]
+          "source": ["6.1", "6.2", "6.3"]
         }
       ],
       "notes": [
@@ -130,6 +130,11 @@
           "title": "Where it comes from",
           "text": "The chef Nina Compton tosses shrimp and house-made gnocchi with a rundown sauce at her restaurant, Bywater American Bistro. The sauce is made with the shrimp shells and scented with ginger and lemongrass. Here it is served with cavatelli or shell pasta instead, and is every bit as delicious.",
           "source": ["intro.3", "intro.4"]
+        },
+        {
+          "title": "Lime and herbs",
+          "text": "The lime zest and the mixed soft herbs, such as basil, chives and dill, brighten the dish and add a hint of freshness.",
+          "source": ["intro.5"]
         }
       ],
       "readers": [
@@ -146,8 +151,8 @@
           "tried": [7]
         },
         {
-          "says": "Two readers found the sauce bland. One had followed the recipe exactly, at half size. The other thinks a large amount of salt would probably have helped. They served it over jasmine rice, and kept expecting it to taste like a Thai curry. Another was really impressed with how much flavor came out of the shells so quickly, but had used more ginger and lemongrass.",
-          "tried": [10, 12, 25]
+          "says": "Readers differ on the sauce. Two found the dish bland. One of them had followed the recipe exactly, at half size. The other simmered the sauce down to a nice creamy texture, and thinks a large amount of salt would probably have helped. They served it over jasmine rice, and kept expecting it to taste like a Thai curry. Another was really impressed with how much flavor came out of the shells so quickly, but had used more ginger and lemongrass. One calls the sauce beautiful and velvety, and one, who made some changes, calls it really delicious and elegant.",
+          "tried": [2, 3, 10, 12, 25]
         },
         {
           "says": "The shrimp can overcook, two readers warn, because the sauce, the pasta and the shrimp all have to finish in one pot at the same time. One will sauté the shrimp until just done, set them aside, and add them to rewarm once the pasta and sauce are done. The other says to take the shrimp out, or add them later.",
@@ -168,7 +173,7 @@
           ]
         },
         {
-          "says": "One reader defends the method, which is how they finish most pasta dishes. The pasta goes in a couple of minutes before it is fully al dente, along with the shrimp, a ladleful of pasta water, and butter or oil. The shrimp need about 3 to 5 minutes, and so does the pasta.",
+          "says": "One reader defends the method, which is how they finish most pasta dishes. The pasta goes in a couple of minutes before it is fully al dente, along with the shrimp, a ladleful of pasta water, and butter or oil. They say this typically gives the best results. The shrimp need about 3 to 5 minutes, and so does the pasta.",
           "said": [23]
         },
         {
@@ -177,7 +182,10 @@
           "change": [
             {"step": "peel-shrimp", "item": "shrimp", "set": {"note": "jumbo, shell-on and head-on"}},
             {"step": "peel-shrimp", "replace": ["Peel and devein the shrimp. Set the shells aside", "Take the heads off the shrimp, then peel and devein them. Set the shells and heads aside"]},
-            {"step": "cook-shells", "replace": ["Add the shrimp shells, season", "Add the shrimp shells and heads, season"]}
+            {"step": "cook-shells", "replace": ["Add the shrimp shells, season", "Add the shrimp shells and heads, season"]},
+            {"step": "peel-shrimp", "makes": ["peeled shrimp", "shrimp shells and heads"]},
+            {"step": "cook-shells", "item": "shrimp shells", "remove": true},
+            {"step": "cook-shells", "add": {"from": "shrimp shells and heads"}}
           ]
         },
         {
@@ -200,7 +208,7 @@
         },
         {"says": "One reader judged the reduction by eye, and had about 1 3/4 cups of sauce after straining.", "tried": [14]},
         {
-          "says": "Two readers used 1/2 pound of pasta instead of 1 pound. One of them made it with 1 pound of shrimp, very nice proportions for 2 people.",
+          "says": "Two readers used 1/2 pound of pasta instead of 1 pound. One of them made it with 1 pound of shrimp, very nice proportions for 2 people. The other was confused by the 1 pound, and used 2 cups of dry pasta, which weighed about 1/2 pound.",
           "tried": [7, 14],
           "change": [
             {"step": "cook-pasta", "item": "cavatelli", "remove": true},
@@ -256,7 +264,7 @@
           "tried": [12]
         },
         {
-          "says": "The lime at the end divides readers. One, usually a huge citrus fan, found it sort of distracting. For another, the zest and juice take the dish over the edge. A third only squeezed the juice over it, and was happy.",
+          "says": "The lime at the end divides readers. One, usually a huge citrus fan, found it sort of distracting. Another praises the zest and juice, and thinks they set the dish over the edge. A third only squeezed the juice over it, and was happy.",
           "tried": [4, 8, 9]
         },
         {
