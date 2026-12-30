@@ -78,7 +78,7 @@
       "notes": [
         {
           "title": "What to expect",
-          "text": "Cool-weather food can mean heavy flavors that rely on richness. This goes the other way, with sweet, caramelized vegetables, a very bright, spicy dressing, and unexpected pops of crunch and chew from the rice crisped in a skillet.",
+          "text": "Cool-weather food can mean heavy flavors, and dishes that rely on richness to wake up your palate. This goes sharply the other way, with sweet, caramelized vegetables, an ultrabright, spicy dressing, and unexpected pops of crunch and chew from the rice crisped in a skillet.",
           "source": ["intro.1", "intro.2"]
         },
         {
@@ -89,7 +89,7 @@
       ],
       "readers": [
         {
-          "says": "Several readers found the dressing too strong. For one it was a little too intense, with too much lime, until they added ground chicken, more rice and peanuts. One called it thin, with strong flavors that did not meld, and wished they had not poured it over the vegetables. One thought it was awful, and that it needed something to give a break from the fish sauce and lime. One found the dish a tad strong, more pungent than spicy, though it blended well.",
+          "says": "Several readers found the dressing too strong. For one it was a little too intense, with too much lime, until they added ground chicken, more rice and peanuts. One called it thin, with strong flavors that did not meld, and wished they had not poured it over the vegetables, which were delicious with the rice. One thought it was awful, and that it needed something to give a break from the fish sauce and lime, though they really like the idea of roasted vegetables and crispy rice. One found the dish a tad strong, more pungent than spicy, with the mint, fish sauce and raw red onion, though it blended well.",
           "tried": [1, 2, 4, 10]
         },
         {
@@ -119,21 +119,15 @@
             {"step": "make-dressing", "replace": ["and garlic.", "garlic, water and honey."]}
           ]
         },
-        {
-          "says": "One reader felt the dressing needed some palm sugar or another sweetener to balance all the lime juice. There was also so much of it that it ruined the crisp rice, and hid the taste of the green beans and peppers.",
-          "tried": [21],
-          "change": [
-            {"step": "make-dressing", "add": {"item": "palm sugar", "note": "or another sweetener, amount not given"}},
-            {"step": "make-dressing", "replace": ["and garlic.", "garlic and palm sugar."]}
-          ]
-        },
+        {"says": "There was so much dressing, one reader says, that it ruined the crisp rice and hid the taste of vegetables such as the green beans and peppers.", "tried": [21]},
+        {"says": "The same reader thinks the dressing needed some palm sugar or another sweetener to balance all the lime juice. Another, who also found it too acidic, liked the suggestion of something sweet in it.", "said": [11, 21], "change": [{"step": "make-dressing", "add": {"item": "palm sugar", "note": "or another sweetener, amount not given"}}, {"step": "make-dressing", "replace": ["and garlic.", "garlic and palm sugar."]}]},
         {
           "says": "One reader judges by eye how much dressing to pour on, and says you could also taste it, rather than tipping in the whole bowl. They would not want sugar in it.",
           "said": [20],
           "change": [{"step": "toss-serve", "replace": ["toss the roasted vegetables with the dressing and red onion.", "toss the roasted vegetables with the red onion and some of the dressing. Judge by eye, or by tasting, whether to add the rest."]}]
         },
         {
-          "says": "One reader doubled the recipe, and the lime juice made it too tangy for others in the family. Another cut the recipe in half but made all of the dressing, and it was too acidic to finish.",
+          "says": "One reader doubled the recipe, and the lime juice made it too tangy for others in the family. Another cut the recipe in half but made all of the dressing, and it was too acidic to finish. Both would make the dish again with a change to the dressing or the lime juice.",
           "tried": [11, 16]
         },
         {
@@ -150,11 +144,11 @@
           ]
         },
         {
-          "says": "One reader served the vegetables over steamed rice, with just a few pieces of the crispy rice on top, and did not feel it was overdressed. They also added slivered roasted carrots.",
+          "says": "One reader served the vegetables over steamed rice, with just a few pieces of the crispy rice on top, and did not feel it was overdressed. They also added slivered roasted carrots, and call it a very simple, hearty meal without meat.",
           "tried": [13]
         },
         {
-          "says": "The rice took longer to crisp for several readers. One needed about 10 to 15 minutes over medium-high heat, and one a lot longer than 3 minutes a side, but says not to skip it. For another it took a while to brown. Wild rice also took longer than the recipe says.",
+          "says": "The rice took longer to crisp for several readers. One needed about 10 to 15 minutes over medium-high heat, and one a lot longer than 3 minutes a side, but says not to skip it. For another it took a while to brown, and for one who used wild rice it took longer than the recipe says.",
           "tried": [7, 15, 16, 18],
           "change": [
             {"step": "crisp-rice", "replace": ["Cook until golden on the bottom, about 3 minutes.", "Cook until golden on the bottom."]},
@@ -162,17 +156,18 @@
             {"step": "crisp-rice", "minutes": {"active": 13}}
           ]
         },
+        {"says": "One reader made it with wild rice, which took longer to crisp than the recipe says.", "tried": [15], "change": [{"step": "crisp-rice", "item": "jasmine rice", "set": {"item": "wild rice"}}, {"step": "crisp-rice", "replace": ["Cook until golden on the bottom, about 3 minutes.", "Cook until golden on the bottom, which will take longer than 3 minutes."]}, {"step": "crisp-rice", "replace": ["pressing down now and then, another 3 minutes.", "pressing down now and then, which will also take longer than 3 minutes."]}, {"step": "crisp-rice", "minutes": null}]},
         {
           "says": "One reader’s rice became an enormous pancake that they could not imagine flipping, and it started to fall apart. Some of it browned on both sides, and some stayed whitish on one. Two things helped a lot: the rice was very sticky after two days in the fridge, and they turned the burner up to full high.",
           "tried": [1],
           "change": [{"step": "crisp-rice", "replace": ["over medium-high heat", "over high heat"]}]
         },
         {
-          "says": "One reader had trouble frying the rice, and does not think the oil was hot enough.",
+          "says": "One reader had trouble frying the rice, and does not think the oil was hot enough. They would try it again, or even use a different carb.",
           "tried": [9]
         },
         {
-          "says": "One reader probably used more than 2 cups of rice. It absorbed most of the dressing, so the dish did not seem overdressed, but the rice could have been much crispier, likely because there was too much in the pan.",
+          "says": "One reader probably used more than 2 cups of rice. It absorbed most of the dressing, so the dish did not seem overdressed, but the rice could have been much crispier, likely because there was too much in the pan. Next time they will fry it until it is as crisp as a cracker.",
           "tried": [8]
         },
         {
@@ -187,8 +182,7 @@
         },
         {
           "says": "Use whatever vegetables you have, two readers say. Another, who had not made it yet, would probably use a full bag of one of them for simplicity, rather than half bags of all three.",
-          "tried": [15, 19],
-          "said": [12]
+          "said": [12, 15, 19]
         },
         {
           "says": "One reader used chile-garlic sauce instead of Sriracha, and says it made the taste of the vegetables stand out.",
@@ -200,7 +194,7 @@
           ]
         },
         {
-          "says": "Two readers added ground chicken. One says it would have been just fine without, as a purely vegetarian dish.",
+          "says": "Two readers added ground chicken. One found it light and delicious, with water and honey added to the dressing. The other says it would have been just fine without the chicken, as a purely vegetarian dish, and likes the contrasts in texture.",
           "tried": [14, 17],
           "change": [
             {"step": "toss-serve", "add": {"item": "ground chicken", "note": "cooked, amount not given"}},
@@ -238,6 +232,8 @@
           "says": "One reader, who had not cooked it yet, points out that it is easily made vegan if you use something other than fish sauce.",
           "said": [12]
         },
+        {"says": "One reader says that the herbs are a nice touch at the end.", "tried": [16]},
+        {"says": "One reader loved the combination of vegetables, although they never usually cook brussels sprouts.", "tried": [11]},
         {
           "says": "One reader found it best on the first night. The leftovers, warmed the next day, did not have the same taste. Another is not sure how well it reheats, because of all the oil.",
           "tried": [5],

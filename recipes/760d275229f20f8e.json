@@ -1,13 +1,6 @@
 {
   "id": "760d275229f20f8e",
   "sourceHash": "fa811527f106",
-  "misfits": [
-    {
-      "source": "I doubled the dressing",
-      "problem": "A reader change cannot edit \"buy\", so ticking the doubled dressing leaves 1 lime in the list where it takes 2. Ticking leeks or parsnips in place of fennel meets the same limit.",
-      "did": "Changed the rows and the instruction in the steps, and left \"buy\" as it is."
-    }
-  ],
   "recipes": [
     {
       "name": "Roasted Vegetables With Creamy Coconut Dressing",
@@ -89,7 +82,8 @@
             {"step": "make-dressing", "item": "Dijon mustard", "set": {"qty": "2 teaspoons"}},
             {"step": "make-dressing", "item": "lime zest", "set": {"note": "from 2 limes"}},
             {"step": "make-dressing", "item": "lime juice", "set": {"qty": "2 tablespoons"}},
-            {"step": "make-dressing", "replace": ["Zest the lime right into the bowl.", "Zest 2 limes right into the bowl."]}
+            {"step": "make-dressing", "replace": ["Zest the lime right into the bowl.", "Zest both limes right into the bowl."]},
+            {"recipe": {"buy": [{"qty": "1 pound", "item": "fennel", "note": "bulbs with their fronds, tops trimmed and fronds saved", "gives": ["fennel", "fennel fronds"]}, {"qty": "2", "item": "lime", "note": "zested, then juiced", "gives": ["lime zest", "lime juice"]}]}}
           ]
         },
         {
@@ -101,14 +95,22 @@
           "said": [18],
           "change": [
             {
-              "step": "make-dressing",
-              "replace": ["In a small bowl, whisk together the coconut cream,", "Refrigerate a can of full-fat coconut milk for a few hours, then spoon the coconut cream off the top and leave the water at the bottom. In a small bowl, whisk together the coconut cream,"]
+              "step": "start",
+              "addStep": {
+                "id": "chill-coconut-milk",
+                "title": "Chill the coconut milk for a few hours",
+                "instruction": "Place the can of coconut milk in the refrigerator for a few hours. Open the can and spoon the coconut cream off the top, leaving the coconut water at the bottom.",
+                "minutes": {"wait": "until ready"},
+                "ingredients": [{"qty": "1 can", "item": "coconut milk", "note": "full-fat"}],
+                "makes": "chilled coconut cream"
+              }
             },
-            {"step": "make-dressing", "item": "coconut cream", "set": {"note": "spooned from 1 chilled can of full-fat coconut milk"}}
+            {"step": "make-dressing", "item": "coconut cream", "remove": true},
+            {"step": "make-dressing", "add": {"from": "chilled coconut cream", "qty": "1/3 cup"}}
           ]
         },
         {
-          "says": "For one reader the dressing was unbalanced, and too tart even with more honey. They had used coconut milk, and think that could be why. Another time they would reduce the lime zest, lime juice and vinegar, then add to taste. Two others also think the milk could be the reason: one says it does not have enough fat to soften the tartness, and the other that the cream is much thicker and sweeter.",
+          "says": "For one reader the dressing was unbalanced, and too tart even with more honey. They had used coconut milk, and think that could be why. The dish was still good, but they would not serve the dressing to company, and another time would reduce the lime zest, lime juice and vinegar, then add to taste. One other says the milk is the problem, because it does not have enough fat to soften the tartness, though they like a tart dressing to counteract greasy vegetables. Another says the cream is much thicker and sweeter, so the milk might give a different result.",
           "tried": [12],
           "said": [11, 29]
         },
@@ -126,12 +128,15 @@
           "says": "Two readers used Greek yogurt in place of the coconut cream, one 2 percent and one nonfat and plain. One did it for health reasons, and thought the dish was wonderful. The other says it is a different dish, but the rest of the dressing is still wonderful.",
           "tried": [13, 25],
           "change": [
-            {"step": "make-dressing", "item": "coconut cream", "set": {"item": "Greek yogurt", "note": "plain, 2 percent or nonfat"}},
+            {"step": "make-dressing", "item": "coconut cream", "set": {"item": "Greek yogurt", "note": "2 percent, or nonfat plain"}},
             {"step": "make-dressing", "replace": ["Whisk the coconut dressing", "Whisk the yogurt dressing"]},
-            {"step": "make-dressing", "replace": ["whisk together the coconut cream,", "whisk together the yogurt,"]}
+            {"step": "make-dressing", "replace": ["whisk together the coconut cream,", "whisk together the yogurt,"]},
+            {"step": "make-dressing", "makes": "yogurt dressing"},
+            {"step": "dress-and-serve", "item": "coconut dressing", "remove": true},
+            {"step": "dress-and-serve", "add": {"from": "yogurt dressing"}}
           ]
         },
-        {"says": "One reader could not taste the coconut.", "tried": [31]},
+        {"says": "One reader could not taste the coconut. Another found the dressing tasty, if you like the flavors of lime and coconut.", "tried": [10, 31]},
         {
           "says": "One reader felt a dressing this sweet, sour and salty needed more spice than black pepper, and added a large pinch of red-pepper flakes.",
           "tried": [8],
@@ -168,6 +173,7 @@
           "tried": [28],
           "change": [
             {"step": "roast-vegetables", "replace": ["Roast until the vegetables are tender and golden brown, about 40 minutes.", "Roast until the fennel and beets are tender and golden brown, about 40 minutes, then take them out and give the carrots about 10 minutes more."]},
+            {"step": "roast-vegetables", "replace": ["Roast the vegetables for 40 minutes", "Roast the vegetables for 40 minutes, and the carrots for 50"]},
             {"step": "roast-vegetables", "minutes": {"wait": 50}}
           ]
         },
@@ -192,7 +198,8 @@
             {"step": "roast-vegetables", "item": "fennel", "set": {"item": "leeks", "note": null}},
             {"step": "roast-vegetables", "replace": ["carrot, beet and fennel", "carrot, beet and leek"]},
             {"step": "dress-and-serve", "item": "fennel fronds", "remove": true},
-            {"step": "dress-and-serve", "replace": [" Top with the fennel fronds, which add a nice licorice flavor that ever so slightly tingles your palate.", ""]}
+            {"step": "dress-and-serve", "replace": [" Top with the fennel fronds, which add a nice licorice flavor that ever so slightly tingles your palate.", ""]},
+            {"recipe": {"buy": [{"qty": "1", "item": "lime", "note": "zested, then juiced", "gives": ["lime zest", "lime juice"]}]}}
           ]
         },
         {
@@ -202,7 +209,8 @@
             {"step": "roast-vegetables", "item": "fennel", "set": {"item": "parsnips", "note": null}},
             {"step": "roast-vegetables", "replace": ["carrot, beet and fennel", "carrot, beet and parsnip"]},
             {"step": "dress-and-serve", "item": "fennel fronds", "remove": true},
-            {"step": "dress-and-serve", "replace": [" Top with the fennel fronds, which add a nice licorice flavor that ever so slightly tingles your palate.", ""]}
+            {"step": "dress-and-serve", "replace": [" Top with the fennel fronds, which add a nice licorice flavor that ever so slightly tingles your palate.", ""]},
+            {"recipe": {"buy": [{"qty": "1", "item": "lime", "note": "zested, then juiced", "gives": ["lime zest", "lime juice"]}]}}
           ]
         },
         {
@@ -210,15 +218,15 @@
           "tried": [1, 2, 14, 19, 25, 26]
         },
         {
-          "says": "Any sturdy vegetable is delicious roasted, one reader says, including cabbage, mushrooms, sweet peppers and onions. Another suggests eggplant, or vegetables that go in a Thai curry.",
-          "said": [15, 20]
+          "says": "Any sturdy vegetable is delicious roasted, one reader says, including cabbage, mushrooms, sweet peppers and onions. Another suggests eggplant, or vegetables that go in a Thai curry. Two others say the dressing can go on whatever roasted vegetables you like, or on many different combinations.",
+          "said": [2, 15, 20, 27]
         },
         {
           "says": "One reader put some leeks on top of the vegetables for about the last 5 minutes of roasting.",
           "tried": [30],
           "change": [
             {"step": "roast-vegetables", "add": {"item": "leeks", "note": "some, amount not given"}},
-            {"step": "roast-vegetables", "replace": ["golden brown, about 40 minutes.", "golden brown, about 40 minutes. For the last 5 minutes or so, put the leeks on top of the vegetables to roast."]}
+            {"step": "roast-vegetables", "replace": ["golden brown, about 40 minutes.", "golden brown, about 40 minutes, putting the leeks on top to roast for the last 5 minutes or so."]}
           ]
         },
         {
@@ -231,7 +239,7 @@
         },
         {"says": "One reader saved the beet greens, sautéed them in neutral oil with salt and pepper, and put the roasted vegetables and dressing on top. The leftovers made a very satisfying lunch the next day.", "tried": [30]},
         {
-          "says": "Readers served it on jasmine rice, with naan, and on coconut rice, which one made with the leftover coconut cream. Another had honey and ginger coconut rice with it, and pork tenderloin rubbed with five-spice.",
+          "says": "Readers served it on jasmine rice, with naan, as a complete dinner for two, and on coconut rice, which one made with the leftover coconut cream. Another had honey and ginger coconut rice with it, and pork tenderloin rubbed with five-spice.",
           "tried": [1, 2, 5, 19]
         },
         {"says": "One reader doubled the dressing to serve sautéed shrimp with the vegetables. They tossed half with the vegetables, and reduced the rest a little in the oil they had cooked the shrimp in with garlic and ginger. They dressed the whole dish with some of that.", "tried": [7]},
@@ -239,5 +247,5 @@
       ]
     }
   ],
-  "readersSkipped": [16, 17, 21, 24, 27]
+  "readersSkipped": [16, 17, 21, 24]
 }

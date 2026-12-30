@@ -1,0 +1,216 @@
+{
+  "id": "c793913b82015e78",
+  "sourceHash": "64a699f2aad0",
+  "corrections": ["The page allows store-bought merguez, but does not say how much to use or which of the spices to leave out."],
+  "recipes": [
+    {
+      "name": "Merguez and Kale Pasta",
+      "yield": "Serves 6 to 8",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "frying pan", "qty": "1"},
+        {"item": "spice or coffee grinder, or a mortar"},
+        {"item": "large pot", "qty": "2"}
+      ],
+      "steps": [
+        {
+          "id": "toast-spices",
+          "part": "Spice mixture",
+          "title": "Toast and grind the spices",
+          "instruction": "Toast the fennel, cumin and coriander seeds in a dry frying pan over medium heat for about 3 minutes, or until fragrant. Transfer them to a plate to cool. Finely grind the seeds in a spice or coffee grinder, or in a mortar, and set aside.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "fennel seeds"},
+            {"qty": "1 tablespoon", "item": "cumin seeds"},
+            {"qty": "1 tablespoon", "item": "coriander seeds"}
+          ],
+          "asides": [{"kind": "know", "text": "You can prepare this mixture ahead and keep it in a container for up to 7 days."}],
+          "makes": "ground spice mixture",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "brown-meat",
+          "part": "Sauce",
+          "title": "Brown the meat with the spices",
+          "instruction": "Heat the oil in a large pot over medium-high heat. Add the beef or merguez, the ground spice mixture, and the garlic, cilantro, paprika, sugar, mint, salt and pepper. Cook, breaking up the meat with a wooden spoon, for about 7 minutes, or until it is no longer pink.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"qty": "5 tablespoons", "item": "olive oil"},
+            {"or": [
+              {"qty": "1 pound", "item": "ground beef", "note": "at least 20-percent fat"},
+              {"item": "merguez", "note": "store-bought, casing removed, amount not given"}
+            ]},
+            {"from": "ground spice mixture"},
+            {"qty": "3 cloves", "item": "garlic", "note": "grated"},
+            {"qty": "2 tablespoons", "item": "cilantro", "note": "finely chopped"},
+            {"qty": "2 1/2 tablespoons", "item": "sweet paprika"},
+            {"qty": "1 tablespoon", "item": "granulated sugar"},
+            {"qty": "1 tablespoon", "item": "dried mint"},
+            {"qty": "1 1/4 teaspoons", "item": "fine sea salt"},
+            {"qty": "1/4 teaspoon", "item": "black pepper", "note": "ground"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "If you use store-bought merguez, remember to remove the casing. It is often made with lamb, and can be spicy, depending on your tolerance. The page does not say which of the spices to leave out."}
+          ],
+          "makes": "spiced meat",
+          "source": ["2.1", "2.2", "2.3", "intro.3"]
+        },
+        {
+          "id": "soften-kale",
+          "part": "Sauce",
+          "title": "Soften the kale",
+          "instruction": "Add the kale and water to the meat. Cook, stirring to combine, for about 5 minutes, or until the kale begins to soften.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "spiced meat"},
+            {"qty": "5 cups", "item": "kale", "note": "leaves only, coarsely chopped"},
+            {"qty": "3 tablespoons", "item": "water"}
+          ],
+          "makes": "meat and kale",
+          "source": ["2.4", "2.5"]
+        },
+        {
+          "id": "simmer-sauce",
+          "part": "Sauce",
+          "title": "Cook the sauce for 10 minutes",
+          "instruction": "Add the marinara to the pot and leave it to cook for about 10 minutes, stirring occasionally. Reduce the heat if the sauce begins to boil.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "meat and kale"},
+            {"qty": "2 cups", "item": "marinara sauce", "note": "store-bought or homemade"}
+          ],
+          "makes": "meat sauce",
+          "source": ["2.6"]
+        },
+        {
+          "id": "cook-pasta",
+          "part": "Pasta",
+          "during": "simmer-sauce",
+          "title": "Boil the pasta",
+          "instruction": "Put a large pot of water over high heat, add the salt and bring to a boil. Cook the pasta until almost al dente. Save {1 cup} of the cooking water, and drain the pasta.",
+          "ingredients": [
+            {"item": "water", "note": "for boiling"},
+            {"qty": "1 tablespoon", "item": "fine sea salt", "note": "for the pasta water"},
+            {"qty": "1 pound", "item": "linguine", "note": "dry"}
+          ],
+          "makes": ["drained pasta", "pasta cooking water"],
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "toss-pasta",
+          "part": "To serve",
+          "title": "Toss the pasta with the sauce and serve",
+          "instruction": "Pour the pasta into the sauce. Stir to combine, adding a couple of tablespoons of the cooking water at a time, until the sauce nicely coats the pasta. Remove from the heat, then taste and season with salt. Serve right away, with Parmesan on the side.",
+          "ingredients": [
+            {"from": "meat sauce"},
+            {"from": "drained pasta"},
+            {"from": "pasta cooking water", "note": "as needed"},
+            {"item": "fine sea salt", "note": "to taste"},
+            {"item": "Parmesan", "note": "grated or shredded, for serving"}
+          ],
+          "source": ["4.1", "4.2", "4.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "The flavor",
+          "text": "Merguez is a traditional North African sausage. To get its fragrant, earthy flavors, the ground beef is browned with plenty of fennel, cumin and coriander seeds, paprika and dried mint. With the marinara stirred in, the sauce is hearty and satisfying, much like a classic Bolognese, but with an added layer of warm, aromatic spices.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Pasta shapes",
+          "text": "Ribbon-like shapes such as linguine, spaghetti or tagliatelle work best with the sauce, but feel free to use what you have.",
+          "source": ["intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Start the pasta water before anything else, one reader says, and drop the pasta in while the sauce cooks for its 10 minutes. Toasting and grinding the spices takes about as long as the water takes to boil, and the pasta and sauce finish together.",
+          "tried": [4],
+          "change": [
+            {"step": "toast-spices", "replace": ["Toast the fennel, cumin and coriander seeds", "Put a large pot of water for the pasta over high heat, add the salt and bring to a boil. Toast the fennel, cumin and coriander seeds"]},
+            {"step": "toast-spices", "add": {"item": "water", "note": "for boiling the pasta"}},
+            {"step": "toast-spices", "add": {"qty": "1 tablespoon", "item": "fine sea salt", "note": "for the pasta water"}},
+            {"step": "toast-spices", "makes": ["ground spice mixture", "boiling salted water"]},
+            {"step": "cook-pasta", "item": "water", "remove": true},
+            {"step": "cook-pasta", "item": "fine sea salt", "remove": true},
+            {"step": "cook-pasta", "add": {"from": "boiling salted water"}},
+            {"step": "cook-pasta", "replace": ["Put a large pot of water over high heat, add the salt and bring to a boil. Cook the pasta until", "Drop the pasta into the boiling water and cook until"]}
+          ]
+        },
+        {
+          "says": "One reader made this in 40 minutes, with marinara from scratch. With the marinara already made, and the pasta boiling while the sauce cooks, they think it could take 30.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader found it too salty, but otherwise delicious. Two others reduced the salt.",
+          "tried": [6, 7, 11]
+        },
+        {
+          "says": "If you use merguez, which seasonings should you leave out? One reader asked whether to omit the fennel, cumin and coriander seeds, paprika and mint, and keep the garlic and sugar. Another had the same question, and was going to try merguez with maybe some added paprika. No answer was saved.",
+          "said": [8, 9]
+        },
+        {
+          "says": "One reader used ground lamb, which they had on hand. They had no mint, so they doubled the cilantro, and found it delicious.",
+          "tried": [10],
+          "change": [
+            {"step": "brown-meat", "item": "ground beef", "remove": true},
+            {"step": "brown-meat", "add": {"qty": "1 pound", "item": "ground lamb"}},
+            {"step": "brown-meat", "item": "dried mint", "remove": true},
+            {"step": "brown-meat", "item": "cilantro", "set": {"qty": "4 tablespoons"}},
+            {"step": "brown-meat", "replace": ["Add the beef or merguez,", "Add the lamb,"]},
+            {"step": "brown-meat", "replace": ["paprika, sugar, mint, salt and pepper", "paprika, sugar, salt and pepper"]},
+            {"step": "brown-meat", "replace": ["If you use store-bought merguez, remember to remove the casing. It is often made with lamb, and can be spicy, depending on your tolerance. The page does not say which of the spices to leave out.", ""]}
+          ]
+        },
+        {
+          "says": "One reader used mushrooms in place of the meat, for a vegetarian. They cooked them first in a hot, dry sauté pan, then with a little butter, olive oil and garlic. They say the recipe has great ideas for a hearty tomato pasta sauce with a novel flavor.",
+          "tried": [5]
+        },
+        {
+          "says": "One reader used 3 cups of marinara, an extra tablespoon of sugar and a little less salt, and skipped the Parmesan. They found it a perfect match for the page’s description, a Bolognese with extra warmth.",
+          "tried": [6],
+          "change": [
+            {"step": "simmer-sauce", "item": "marinara sauce", "set": {"qty": "3 cups"}},
+            {"step": "brown-meat", "item": "granulated sugar", "set": {"qty": "2 tablespoons"}},
+            {"step": "brown-meat", "item": "fine sea salt", "set": {"note": "a little less"}},
+            {"step": "toss-pasta", "item": "Parmesan", "remove": true},
+            {"step": "toss-pasta", "replace": ["Serve right away, with Parmesan on the side.", "Serve right away."]}
+          ]
+        },
+        {
+          "says": "One reader doubled the kale, in a version with double the meat. Another says that the kale looks like a lot, but will double it next time.",
+          "tried": [11],
+          "said": [6],
+          "change": [{"step": "soften-kale", "item": "kale", "set": {"qty": "10 cups"}}]
+        },
+        {
+          "says": "One reader used 3/4 pound of kale, tomato basil sauce instead of marinara, and slightly less than a tablespoon of cumin seeds, and found it wonderful.",
+          "tried": [3],
+          "change": [
+            {"step": "soften-kale", "item": "kale", "set": {"qty": "3/4 pound"}},
+            {"step": "simmer-sauce", "item": "marinara sauce", "set": {"item": "tomato basil sauce", "note": null}},
+            {"step": "simmer-sauce", "replace": ["Add the marinara", "Add the tomato basil sauce"]},
+            {"step": "toast-spices", "item": "cumin seeds", "set": {"qty": "1 scant tablespoon"}}
+          ]
+        },
+        {"says": "One reader ground the spices in a food processor, and is now ordering a spice grinder.", "tried": [3]},
+        {
+          "says": "For a slightly healthier version, one reader doubled the meat, with 15-percent fat, and says it was not greasy. They used half again as much of the spices except the sweet paprika, added 1 tablespoon of smoked paprika and more water along the way, and left out the sugar, because there is plenty in the marinara, and the Parmesan. The family loves it.",
+          "tried": [11]
+        },
+        {
+          "says": "One reader used chickpea fusilli. It is fragile, so they say to put it in at the end and stir gently.",
+          "tried": [11],
+          "change": [
+            {"step": "cook-pasta", "item": "linguine", "set": {"item": "chickpea fusilli", "note": null}},
+            {"step": "toss-pasta", "replace": ["Stir to combine, adding", "Stir gently to combine, because it is fragile, adding"]}
+          ]
+        },
+        {"says": "One reader made it with spaghetti squash instead of pasta, and it turned out great.", "tried": [2]},
+        {"says": "The leftovers were good the next day, one reader found, reheated with some saved pasta water.", "tried": [6]}
+      ]
+    }
+  ],
+  "readersSkipped": []
+}

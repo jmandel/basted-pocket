@@ -28,7 +28,7 @@
         {
           "id": "char-cabbage",
           "title": "Char the cabbage in butter",
-          "instruction": "Add the butter to the skillet and stir until melted. Add the cabbage, season with salt and pepper, and cook, stirring occasionally, until it is crisp-tender and golden in spots, 5 minutes. The butter browns as the cabbage cooks and chars, which adds richness to the lean vegetable.",
+          "instruction": "Add the butter to the pan and stir until melted. Add the cabbage, season with salt and pepper, and cook, stirring occasionally, until it is crisp-tender and golden in spots, 5 minutes. The butter browns as the cabbage cooks and chars, which adds richness to the lean vegetable.",
           "minutes": {"active": 5},
           "ingredients": [
             {"qty": "2 tablespoons", "item": "unsalted butter"},
@@ -53,7 +53,7 @@
             {"qty": "1 tablespoon", "item": "lime juice"},
             {"or": [
               {"qty": "1/4 teaspoon", "item": "crushed red pepper"},
-              {"item": "bird’s eye chile", "note": "thinly sliced, for a jolt of heat, amount not given"}
+              {"qty": "1", "item": "bird’s eye chile", "note": "thinly sliced, for a jolt of heat"}
             ]},
             {"qty": "1 tablespoon", "item": "unsalted butter"},
             {"item": "salt", "note": "to season"},
@@ -79,7 +79,7 @@
       "notes": [
         {
           "title": "What to expect",
-          "text": "The ingredients are humble, but the stir-fry is packed with flavor from briny fish sauce, rich brown butter, ginger, garlic and red pepper. The fish sauce, lime juice and cilantro added at the end make a punchy sauce.",
+          "text": "This is a quick weeknight stir-fry. The ingredients are humble, but it is packed with flavor from briny fish sauce, rich brown butter, ginger, garlic and red pepper. The ground pork cooks fast and takes on the garlic, ginger and scallions. The salty fish sauce, bright lime juice and fresh cilantro added at the end make a punchy sauce.",
           "source": ["intro.1", "intro.3"]
         }
       ],
@@ -89,24 +89,25 @@
           "tried": [4, 18]
         },
         {
-          "says": "Salt at every stage, one reader says. A single tablespoon of fish sauce is very salty, but it is not enough for the whole dish. Another suggests some salt and pepper as you cook, and adjusting at the end.",
-          "tried": [23],
+          "says": "Salt at every stage, one reader says. A single tablespoon of fish sauce is very salty, but it is not enough for the whole dish. Another suggests some salt and pepper as you cook, and adjusting at the end. A third added more salt and pepper to the cabbage before the pork went back in, and more again after the lime juice.",
+          "tried": [21, 23],
           "said": [15]
         },
         {
-          "says": "Fish sauce varies in saltiness by brand, readers point out, and that decides how much more salt you need. One prefers to go light on the salt and check. Another says good, undiluted fish sauce brings a lot of funk and some saltiness, while most grocery store ones taste almost entirely of salt, and the best brand they have found is Red Boat.",
+          "says": "Fish sauce varies in saltiness by brand, readers point out. One says that decides how much more salt you need, and one prefers to go light on the salt and check. Another says good, undiluted fish sauce brings a lot of funk and some saltiness, while most grocery store ones taste almost entirely of salt, and the best brand they have found is Red Boat.",
           "said": [17, 20, 27]
         },
         {"says": "One reader used Squid Brand fish sauce, from H Mart.", "tried": [21]},
         {
-          "says": "One reader thinks the dish needs a great deal more seasoning. They suggest doubling the fish sauce.",
+          "says": "One reader thinks the dish needs a great deal more seasoning. They suggest doubling the fish sauce. Another calls it splendid exactly as written, and says to try it that way before you change anything.",
           "said": [4],
+          "against": [22, 28],
           "change": [{"step": "combine", "item": "fish sauce", "set": {"qty": "2 tablespoons"}}]
         },
         {"says": "The same reader suggests maybe adding a healthy dose of hoisin as well.", "said": [4]},
         {
-          "says": "Do not be shy with the lime juice and fish sauce, one reader says. They really sing here, and blend nicely with the buttery cabbage.",
-          "tried": [24]
+          "says": "Do not be shy with the lime juice and fish sauce, one reader says. They really sing here, and blend nicely with the buttery cabbage. Another says they add great flavor, and a third that you definitely want the fish sauce, for its lovely tang.",
+          "tried": [2, 15, 24]
         },
         {
           "says": "One reader used the juice of a whole lime.",
@@ -142,22 +143,25 @@
           "change": [
             {"step": "char-cabbage", "item": "unsalted butter", "set": {"item": "neutral oil"}},
             {"step": "char-cabbage", "replace": ["Char the cabbage in butter", "Char the cabbage in oil"]},
-            {"step": "char-cabbage", "replace": ["Add the butter to the skillet and stir until melted.", "Heat the oil in the skillet."]},
+            {"step": "char-cabbage", "replace": ["Add the butter to the pan and stir until melted.", "Heat the oil in the pan."]},
             {"step": "char-cabbage", "replace": [" The butter browns as the cabbage cooks and chars, which adds richness to the lean vegetable.", ""]},
-            {"step": "combine", "item": "unsalted butter", "remove": true},
-            {"step": "combine", "replace": ["lime juice, crushed red pepper or chile, and butter, and mix well.", "lime juice, and crushed red pepper or chile, and mix well."]}
+            {"step": "combine", "item": "unsalted butter", "set": {"item": "neutral oil"}},
+            {"step": "combine", "replace": ["crushed red pepper or chile, and butter, and mix well.", "crushed red pepper or chile, and oil, and mix well."]}
           ]
         },
         {
-          "says": "Several readers cooked this in a wok or a Dutch oven. Another will do that next time, because a large frying pan was a little too full to stir comfortably. The one who used a wok got a good char on the cabbage, which added another layer of flavor, and it kept the pan from being crowded. One used a large enameled Dutch oven to get the most sear and flavor.",
-          "tried": [5, 21, 26],
+          "says": "Several readers cooked this in a wok or a Dutch oven. Another will do that next time, because a large frying pan was a little too full to stir comfortably. One who used a wok got a good char on the cabbage, which added another layer of flavor, and it kept the pan from being crowded. One used a large enameled Dutch oven to get the most sear and flavor.",
+          "tried": [5, 21, 24, 26],
           "said": [16],
-          "change": [{"step": "cook-pork", "replace": ["In a 12-inch nonstick skillet,", "In a wok or a large Dutch oven,"]}]
+          "change": [
+            {"step": "cook-pork", "replace": ["In a 12-inch nonstick skillet,", "In a wok or a large Dutch oven,"]},
+            {"recipe": {"equipment": [{"item": "wok or large Dutch oven"}]}}
+          ]
         },
         {
           "says": "Cabbage needs a blazing heat, says one reader, so that its sugars char and caramelize before it gets soggy. They plan to use a wok or heavy-bottomed skillet next time.",
           "said": [11],
-          "change": [{"step": "char-cabbage", "replace": ["Add the butter to the skillet", "Raise the heat to high. Add the butter to the skillet"]}]
+          "change": [{"step": "char-cabbage", "replace": ["Add the butter to the pan", "Raise the heat to high. Add the butter to the pan"]}]
         },
         {"says": "The cabbage came out slightly firmer than one reader would like.", "tried": [12]},
         {
@@ -235,7 +239,7 @@
         },
         {"says": "The same reader added some onions as well as the scallions, and some fresh basil.", "tried": [30]},
         {
-          "says": "One reader made it a second time with ground lamb and loved it even more. They say a sprinkle of lemon zest adds extra brightness.",
+          "says": "One reader made it a second time with ground lamb and loved it even more.",
           "tried": [13],
           "change": [
             {"step": "cook-pork", "item": "ground pork", "set": {"item": "ground lamb"}},
@@ -246,13 +250,19 @@
             {"step": "combine", "item": "pork mixture", "remove": true},
             {"step": "combine", "add": {"from": "lamb mixture"}},
             {"step": "combine", "replace": ["Combine the pork, cabbage", "Combine the lamb, cabbage"]},
-            {"step": "combine", "replace": ["Stir the pork mixture", "Stir the lamb mixture"]},
+            {"step": "combine", "replace": ["Stir the pork mixture", "Stir the lamb mixture"]}
+          ]
+        },
+        {
+          "says": "The same reader says a sprinkle of lemon zest adds some extra brightness.",
+          "tried": [13],
+          "change": [
             {"step": "serve", "add": {"item": "lemon zest", "note": "a sprinkle"}},
             {"step": "serve", "replace": ["Top with more cilantro,", "Top with more cilantro and the lemon zest,"]}
           ]
         },
         {
-          "says": "One reader used ground chicken and really enjoyed it. They may use leftovers as the base for something like bibimbap.",
+          "says": "One reader used ground chicken, with gochugaru in place of the red pepper, and really enjoyed it. They may use leftovers as the base for something like bibimbap.",
           "tried": [19],
           "change": [
             {"step": "cook-pork", "item": "ground pork", "set": {"item": "ground chicken"}},
@@ -276,9 +286,9 @@
             {"step": "char-cabbage", "add": {"qty": "1 pound", "item": "napa cabbage", "note": "chopped into 1-inch pieces"}}
           ]
         },
-        {"says": "One reader used a Taiwanese cabbage, and found the dish excellent.", "tried": [23]},
+        {"says": "One reader used a Taiwanese cabbage, served the stir-fry over brown jasmine rice, and found it excellent.", "tried": [23]},
         {
-          "says": "One reader used undressed coleslaw mix that was already in the refrigerator, and added chopped red bell pepper. It made a very easy dinner.",
+          "says": "One reader used undressed coleslaw mix that was already in the refrigerator, and added chopped red bell pepper. It made a very easy, healthy and delicious dinner.",
           "tried": [25],
           "change": [
             {"step": "char-cabbage", "item": "green cabbage", "remove": true},
@@ -289,16 +299,17 @@
         },
         {
           "says": "One reader says it is also good with rice noodles.",
-          "tried": [7],
+          "said": [7],
           "change": [
             {"step": "serve", "item": "rice", "set": {"item": "rice noodles", "note": "cooked, for serving"}},
             {"step": "serve", "replace": ["Serve over rice", "Serve over rice noodles"]},
-            {"step": "serve", "replace": ["Divide the rice among", "Divide the rice noodles among"]}
+            {"step": "serve", "replace": ["Divide the rice among bowls and spoon the stir-fry over it.", "Divide the rice noodles among bowls and spoon the stir-fry over them."]}
           ]
         },
         {"says": "One reader has made something similar for years, with cabbage shredded finely on a mandoline, and noodles in place of rice. Another would love to try this with vermicelli, as a cold salad for lunch.", "said": [8, 30]},
         {"says": "For crunch, one reader suggests a sprinkle of chow mein noodles. Another will add peanuts next time.", "said": [6, 20]},
-        {"says": "There is a lot of prep before you start cooking, one reader says, but once everything is in place it comes together quickly.", "tried": [2]},
+        {"says": "There is a lot of prep before you start cooking, one reader says, but once everything is in place it comes together quickly. Several others found the dish quick or easy, and one points out how little there is to clean up.", "tried": [2, 5, 6, 9, 10, 11, 16, 21, 24, 25, 30]},
+        {"says": "One reader calls it a great recipe for a variety of proteins.", "said": [27]},
         {
           "says": "Two readers doubled the recipe, one because it is ideal for a quick reheated lunch. The other cooked the pork and aromatics in two batches, and managed the double amount of cabbage in a single wok. The first says to use a big wok.",
           "tried": [6, 24]
@@ -306,5 +317,5 @@
       ]
     }
   ],
-  "readersSkipped": [22, 28]
+  "readersSkipped": []
 }

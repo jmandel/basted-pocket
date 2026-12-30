@@ -50,7 +50,7 @@
             {"or": [{"qty": "4 tablespoons", "item": "crème fraîche"}, {"qty": "4 tablespoons", "item": "heavy cream"}]},
             {"qty": "5 sprigs", "item": "fresh thyme"}
           ],
-          "makes": "creamy sauce",
+          "makes": "finished sauce",
           "source": ["3.1", "3.2"]
         },
         {
@@ -71,7 +71,7 @@
           "title": "Lay the fish on the sauce",
           "instruction": "Place the fillets on top of the sauce, the thicker ones toward the edge of the skillet and the thinner ones toward the center. Some overlapping is fine. Spoon some of the mushroom mixture over the fillets, and dollop the rest of the crème fraîche or cream evenly over the skillet. Sprinkle with the thyme leaves.",
           "ingredients": [
-            {"from": "creamy sauce"},
+            {"from": "finished sauce"},
             {"from": "seasoned fish"},
             {"or": [{"qty": "1 tablespoon", "item": "crème fraîche"}, {"qty": "1 tablespoon", "item": "heavy cream"}]},
             {"qty": "1/2 teaspoon", "item": "fresh thyme", "note": "leaves"}
@@ -108,7 +108,7 @@
       ],
       "readers": [
         {
-          "says": "One reader found the dish salty. They had used an instant chicken broth that they think is quite salty, put a pinch of salt in the sauce and none on the fish. Next time they would leave out all the added salt.",
+          "says": "One reader liked the dish but found it salty. They had used an instant chicken broth that they think is quite salty, plus the bacon, with a pinch of salt in the sauce and none on the fish. Next time they would leave out all the added salt.",
           "said": [11],
           "change": [
             {"step": "simmer-sauce", "item": "fine sea salt", "remove": true},
@@ -128,12 +128,12 @@
           "said": [13]
         },
         {
-          "says": "Several readers used a whole can of tomatoes, about 14 to 15 ounces, instead of measuring 1 cup. One says the difference is minimal and nothing is wasted. Another says it made the perfect amount of sauce for just over 1 pound of haddock. One used diced tomatoes, and another used fire-roasted ones and calls them outstanding.",
+          "says": "Several readers used a whole can of tomatoes, about 14 to 15 ounces, instead of measuring 1 cup. One says the difference is minimal and nothing is wasted. Another says it made the perfect amount of sauce for just over 1 pound of haddock. One bought fire-roasted tomatoes and calls them outstanding. Another used diced ones, and thinks whole peeled ones would be fine, since they cook down.",
           "tried": [3, 16, 24],
           "change": [{"step": "simmer-sauce", "item": "canned peeled whole tomatoes", "set": {"qty": "1 (14.5-ounce) can"}}]
         },
         {
-          "says": "One reader used a 28-ounce can of Italian whole tomatoes, which they point out is more than a cup, along with heavy cream. People loved it.",
+          "says": "One reader used a 28-ounce can of Italian whole tomatoes, which they say is a bit more than a cup, along with heavy cream. People loved it.",
           "tried": [28],
           "change": [{"step": "simmer-sauce", "item": "canned peeled whole tomatoes", "set": {"qty": "1 (28-ounce) can"}}]
         },
@@ -167,19 +167,12 @@
           ]
         },
         {
-          "says": "Two readers found it bland. One, who used corvina, loved the idea and the ease of it, and may try a more strongly flavored fish, some red pepper, a more robust broth and smokier bacon. The other made half the recipe with 12 ounces of mahi-mahi. The sauce was bland, the bacon was lost in it and the fish dried out. They would drain the tomatoes, use more cream, use onion instead of shallot, and add the bacon and mushrooms only for the last 2 minutes of cooking.",
+          "says": "Two readers found it bland. One, who used corvina, a mild fish, found it a little bland but loved the idea and the ease of it, and may try a more strongly flavored fish, some red pepper, a more robust broth and smokier bacon. The other made half the recipe with 12 ounces of mahi-mahi. The sauce was bland, the bacon flavor was lost in it and the fish dried out, and they threw out the leftovers. If they made it again, they would drain the tomatoes, use more cream, use onion instead of shallot, and add the bacon and mushrooms only for the last 2 minutes of cooking.",
           "tried": [9, 15]
         },
+        {"says": "One reader kept the crisp bacon back and used it as a garnish at the end.", "tried": [26], "change": [{"step": "brown-bacon", "replace": ["about 5 minutes. Add the mushrooms", "about 5 minutes. Take the bacon out and set it aside. Add the mushrooms"]}, {"step": "brown-bacon", "makes": ["crisp bacon", "browned mushrooms"]}, {"step": "simmer-sauce", "item": "browned bacon and mushrooms", "remove": true}, {"step": "simmer-sauce", "add": {"from": "browned mushrooms"}}, {"step": "serve", "add": {"from": "crisp bacon"}}, {"step": "serve", "replace": ["garnished with thyme leaves", "garnished with the crisp bacon and thyme leaves"]}]},
         {
-          "says": "One reader kept the crisp bacon back and used it as a garnish at the end.",
-          "tried": [26],
-          "change": [
-            {"step": "brown-bacon", "replace": ["about 5 minutes. Add the mushrooms", "about 5 minutes. Take the bacon out and set it aside. Add the mushrooms"]},
-            {"step": "serve", "replace": ["garnished with thyme leaves", "garnished with the reserved bacon and thyme leaves"]}
-          ]
-        },
-        {
-          "says": "The mushrooms and shallot need the bacon fat to cook in, one reader says. If there seems to be too much of it, pour some out, but leave enough for them.",
+          "says": "The mushrooms and shallot need the bacon fat to cook in, one reader says. They do not expect 4 slices to give that much, but if it seems too much, pour some out, but leave enough for them.",
           "said": [30],
           "change": [{"step": "brown-bacon", "replace": ["about 5 minutes. Add the mushrooms", "about 5 minutes. If there seems to be too much fat, pour some out, but leave enough for the mushrooms and shallot. Add the mushrooms"]}]
         },
@@ -200,7 +193,7 @@
           ]
         },
         {
-          "says": "Several readers finished the fish on the stove instead of broiling it. One cooked it in the finished sauce for 5 minutes with the pan covered. Another did the same with barramundi, a thin fish, and gives no time. A third says it worked fine with haddock. One more suggests it, and thinks of covering the pan.",
+          "says": "Several readers finished the fish on the stove instead of broiling it. One cooked it in the finished sauce for 5 minutes with the pan covered, and found it quite satisfying. Another did the same with barramundi, a thin fish, and gives no time. A third says it worked fine with haddock. One more suggests it, and thinks of covering the pan.",
           "tried": [21, 22, 24],
           "said": [23],
           "change": [
@@ -243,7 +236,7 @@
           ]
         },
         {
-          "says": "Two readers say the broiler is worth using. One says it roasts the top of the dish and gives it a lovely texture that oven heat cannot duplicate. The other found it very fast and easy, and says it gives the fish and mushrooms a bit of a roasted look and taste.",
+          "says": "Two readers say the broiler is worth using. One says it roasts the top of the dish and gives it a lovely difference in texture that oven heat cannot duplicate. The other found it very fast and easy, and says it gives the fish and mushrooms a bit of a roasted look and taste. They disagree with cooking the fish on the stove, and suggest making the dish as written.",
           "tried": [10, 18]
         },
         {
@@ -275,26 +268,14 @@
           "change": [{"recipe": {"totalMinutes": 60}}]
         },
         {
-          "says": "Readers also made it with halibut and with sole, and thought it was delicious. The one who used sole cooked it in a large electric skillet, which held all the fish in a single layer. They compare the sauce to jägerschnitzel.",
+          "says": "Readers also made it with halibut and with sole, and thought it was delicious. The one who used sole cooked it in a large electric skillet, which held all the fish in a single layer. They compare the taste of the sauce to jägerschnitzel, and say it lifts the light, delicate sole the way a bacon, mushroom and caper mixture lifts veal.",
           "tried": [12, 14]
         },
         {
           "says": "One reader used Dover sole, and thought the fish got lost in the delicious sauce. They suggest a stronger white fish, or maybe thinly sliced salmon fillets, and are eager to try it with chicken.",
           "tried": [16]
         },
-        {
-          "says": "One reader’s go-to is swordfish, pan-fried for a couple of minutes on each side, then added to the finished sauce on the stove. They find it easier than other fish, and say that defrosted swordfish from Trader Joe’s is great.",
-          "tried": [25],
-          "change": [
-            {"step": "season-fish", "item": "white fish", "set": {"item": "swordfish", "note": null}},
-            {"step": "season-fish", "replace": ["Season the fish and heat the broiler", "Season and pan-fry the fish"]},
-            {"step": "season-fish", "replace": ["Place an oven rack 6 inches from the broiler, and heat the broiler on high.", "Pan-fry the fish for a couple of minutes on each side."]},
-            {"step": "add-fish", "makes": "finished fish"},
-            {"step": "broil-fish", "removeStep": true},
-            {"step": "serve", "item": "broiled fish", "remove": true},
-            {"step": "serve", "add": {"from": "finished fish"}}
-          ]
-        },
+        {"says": "One reader’s go-to is swordfish, pan-fried for a couple of minutes on each side, then added to the finished sauce on the stove. They find it easier than other fish, and their family loves it. They say that defrosted swordfish from Trader Joe’s is great.", "tried": [25], "change": [{"step": "brown-bacon", "replace": ["In a large oven-safe skillet", "In a large skillet"]}, {"step": "season-fish", "item": "white fish", "set": {"item": "swordfish", "note": null}}, {"step": "season-fish", "replace": ["Season the fish and heat the broiler", "Season and pan-fry the fish"]}, {"step": "season-fish", "replace": ["Place an oven rack 6 inches from the broiler, and heat the broiler on high.", "In another pan, fry the fish for a couple of minutes on each side."]}, {"step": "add-fish", "makes": "finished fish"}, {"step": "broil-fish", "removeStep": true}, {"step": "serve", "item": "broiled fish", "remove": true}, {"step": "serve", "add": {"from": "finished fish"}}, {"recipe": {"equipment": [{"item": "large skillet", "qty": "1", "grows": true}, {"item": "frying pan", "qty": "1", "grows": true, "note": "for the fish"}]}}]},
         {"says": "One reader might try this with crisped tofu.", "said": [6]},
         {
           "says": "One reader added red pepper flakes.",

@@ -1,0 +1,341 @@
+{
+  "id": "fb13063d0a7360a8",
+  "sourceHash": "0d1722be6518",
+  "recipes": [
+    {
+      "name": "Coconut Curry Chickpeas With Pumpkin and Lime",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 30,
+      "equipment": [{"item": "large skillet", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "cook-onion",
+          "title": "Cook the onion and jalapeño",
+          "instruction": "Heat the oil in a large skillet over medium-high heat. Stir in the onion, jalapeño and bay leaf. Cook, stirring occasionally, until the onion is golden on the edges, about 8 minutes.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "neutral oil", "note": "such as sunflower or canola"},
+            {"qty": "1 large", "item": "onion", "note": "chopped"},
+            {"qty": "2", "item": "jalapeños", "note": "seeded or not, thinly sliced"},
+            {"qty": "1", "item": "bay leaf", "unclear": true}
+          ],
+          "makes": "cooked onion",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "add-spices",
+          "title": "Add the ginger, garlic and spices",
+          "instruction": "Add the ginger and garlic and cook, stirring frequently, until fragrant, about 2 minutes. Stir in the garam masala, cumin and turmeric, and cook for another 30 seconds.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"from": "cooked onion"},
+            {"qty": "about 1 inch", "item": "fresh ginger", "note": "1 knob, minced"},
+            {"qty": "4 cloves", "item": "garlic", "note": "minced"},
+            {"qty": "1 1/2 teaspoons", "item": "garam masala"},
+            {"qty": "1 teaspoon", "item": "ground cumin"},
+            {"qty": "1/2 teaspoon", "item": "ground turmeric"}
+          ],
+          "makes": "spiced onion",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "simmer-curry",
+          "title": "Simmer the curry",
+          "instruction": "Stir in the chickpeas, coconut milk, pumpkin, water and salt. Bring to a simmer, then keep simmering for 10 minutes, stirring occasionally, to let the flavors meld. Add more water if it starts to look too thick.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"from": "spiced onion"},
+            {"qty": "2 (15-ounce) cans", "item": "canned chickpeas", "note": "rinsed"},
+            {"qty": "1 (13.5-ounce) can", "item": "coconut milk", "note": "do not use light coconut milk"},
+            {"qty": "1 (13.5-ounce) can", "item": "pumpkin purée"},
+            {"qty": "1/2 cup", "item": "water"},
+            {"qty": "1 1/2 teaspoons", "item": "fine sea salt"},
+            {"item": "water", "note": "more, if the curry looks too thick"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "If you want more vegetables, stir in some spinach, baby kale or sliced green beans during the last few minutes of cooking, and let them soften in the sauce."}
+          ],
+          "makes": "curry",
+          "source": ["3.1", "3.2", "3.3", "intro.3"]
+        },
+        {
+          "id": "season-serve",
+          "title": "Season and serve",
+          "instruction": "Stir in the cilantro, and lime juice to taste. Taste, and add more salt if necessary. Serve the curry over rice or couscous, if you like, topped with more cilantro, with lime wedges on the side.",
+          "ingredients": [
+            {"from": "curry"},
+            {"qty": "3/4 cup", "item": "cilantro", "note": "chopped"},
+            {"qty": "2 to 3 tablespoons", "item": "lime juice", "note": "fresh, to taste"},
+            {"item": "fine sea salt", "note": "more, as needed"},
+            {"or": [{"item": "rice", "note": "cooked"}, {"item": "couscous", "note": "cooked"}], "note": "for serving", "optional": true},
+            {"item": "cilantro", "note": "more, chopped, for serving"},
+            {"item": "lime", "note": "cut into wedges, for serving"}
+          ],
+          "source": ["3.4", "3.5", "4.1", "intro.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The pumpkin purée and coconut milk, heavily seasoned with curry spices and lots of fresh lime juice, make a sweet-sharp sauce for the chickpeas. It is a rich, creamy curry that you can eat on its own.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers wanted more flavor. One found the curry bland and thinks it needs more salt and spices, one found it a little bland before adding extra garam masala and turmeric, and one realized at the table that it could use more spice. Another found it very mild, and ate it with a lot of hot sauce.",
+          "tried": [2, 16, 29, 22]
+        },
+        {
+          "says": "Several readers doubled the spices, one of them to counteract a flavor that was too coconutty for them. Another doubled them and still thought the curry lacked a lot of flavor.",
+          "tried": [9, 14, 21],
+          "against": [1],
+          "change": [
+            {"step": "add-spices", "item": "garam masala", "set": {"qty": "3 teaspoons"}},
+            {"step": "add-spices", "item": "ground cumin", "set": {"qty": "2 teaspoons"}},
+            {"step": "add-spices", "item": "ground turmeric", "set": {"qty": "1 teaspoon"}}
+          ]
+        },
+        {
+          "says": "The lime is essential, one reader says. It took the curry from a little bland to super tasty. They had used sweet potato and yellow bell pepper in it.",
+          "tried": [10]
+        },
+        {
+          "says": "One reader says the key is to let the curry simmer after the cilantro and lime juice go in, to mellow them out. At first they are very strong, and do not fit well with the rest of the dish.",
+          "said": [26],
+          "change": [{"step": "season-serve", "replace": ["Stir in the cilantro, and lime juice to taste.", "Stir in the cilantro, and lime juice to taste, then let the curry simmer so that those flavors mellow."]}]
+        },
+        {
+          "says": "One reader made their own Punjabi-style garam masala, with whole spices toasted and then ground, from the book “600 Curries.” They say it has much more depth of flavor than the standard kind you can buy, and that the dish definitely needed it. They were making eight times the recipe, and after tasting it they added another tablespoon before the final simmer.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader poured very hot spiced oil, called tadka or chauk, into the finished dish, and the flavor went through it immediately. They heated a few tablespoons of oil, half of it ghee, then threw in cumin seeds, dried chile pods and some garam masala. They think black mustard seeds would be great too, but warn that those pop like popcorn.",
+          "tried": [29]
+        },
+        {
+          "says": "Mix the dry spices with hot water from the kettle to make a slurry before adding them to the pan, one reader suggests. They learned it from an Indian chef, and say it reduces the chance of scorching the spices, which can make them bitter. Another tried the slurry, and it worked a treat.",
+          "tried": [3],
+          "said": [15],
+          "change": [
+            {"step": "add-spices", "add": {"item": "water", "note": "hot, from the kettle, amount not given"}},
+            {"step": "add-spices", "replace": ["Add the ginger and garlic and cook", "In a bowl, mix the garam masala, cumin and turmeric with hot water to make a slurry. Add the ginger and garlic to the pan and cook"]},
+            {"step": "add-spices", "replace": ["Stir in the garam masala, cumin and turmeric, and cook", "Stir in the spice slurry, and cook"]}
+          ]
+        },
+        {
+          "says": "Several readers simmered the curry for much longer, to make it thick and rich. One found it very, very soupy after 10 minutes, and gave it 45 minutes to an hour, when it looked just like the picture. One simmers it for close to an hour, and one gave it nearly 30 minutes.",
+          "tried": [9, 17, 19],
+          "change": [
+            {"step": "simmer-curry", "replace": ["then keep simmering for 10 minutes, stirring occasionally, to let the flavors meld.", "then keep simmering until the curry is thick and rich, 30 minutes to 1 hour, stirring occasionally, to let the flavors meld."]},
+            {"step": "simmer-curry", "minutes": {"active": 30}}
+          ]
+        },
+        {
+          "says": "Two readers added 1/3 cup of red lentils, one of them to help thicken the curry and the other along with the chickpeas. A third also added red lentils, and they worked a treat.",
+          "tried": [3, 15, 21],
+          "change": [
+            {"step": "simmer-curry", "add": {"qty": "1/3 cup", "item": "red lentils"}},
+            {"step": "simmer-curry", "replace": ["Stir in the chickpeas, coconut milk", "Stir in the chickpeas, red lentils, coconut milk"]}
+          ]
+        },
+        {
+          "says": "One reader used 1 can of chickpeas and 1/2 cup of red lentils, with some green beans, and found it delicious.",
+          "tried": [12],
+          "change": [
+            {"step": "simmer-curry", "item": "canned chickpeas", "set": {"qty": "1 (15-ounce) can"}},
+            {"step": "simmer-curry", "add": {"qty": "1/2 cup", "item": "red lentils"}},
+            {"step": "simmer-curry", "add": {"item": "green beans", "note": "sliced, amount not given"}},
+            {"step": "simmer-curry", "replace": ["Stir in the chickpeas, coconut milk", "Stir in the chickpeas, red lentils, coconut milk"]},
+            {"step": "simmer-curry", "replace": ["If you want more vegetables, stir in some spinach, baby kale or sliced green beans during the last few minutes of cooking, and let them soften in the sauce.", "Stir in the green beans during the last few minutes of cooking, and let them soften in the sauce."]}
+          ]
+        },
+        {
+          "says": "One reader pureed the curry a bit with an immersion blender at the end. It thickened up nicely and still had a lot of whole chickpeas in it.",
+          "tried": [27],
+          "change": [{"step": "simmer-curry", "replace": ["Add more water if it starts to look too thick.", "Add more water if it starts to look too thick. At the end, purée it a bit with an immersion blender, leaving a lot of the chickpeas whole."]}]
+        },
+        {
+          "says": "One reader used light coconut milk despite the warning, and thought the curry turned out fine, though doubtless not as rich as with the full-fat kind.",
+          "tried": [22],
+          "change": [{"step": "simmer-curry", "item": "coconut milk", "set": {"item": "light coconut milk", "note": null}}]
+        },
+        {
+          "says": "Another used light coconut milk and left out the water, and the curry turned out rich and creamy with no extra simmering.",
+          "tried": [16],
+          "change": [
+            {"step": "simmer-curry", "item": "coconut milk", "set": {"item": "light coconut milk", "note": null}},
+            {"step": "simmer-curry", "item": "water", "remove": true},
+            {"step": "simmer-curry", "replace": ["coconut milk, pumpkin, water and salt", "coconut milk, pumpkin and salt"]}
+          ]
+        },
+        {
+          "says": "One reader added a 6-ounce bag of spinach at the end, and it became silky and delicious against the rest.",
+          "tried": [9],
+          "change": [
+            {"step": "simmer-curry", "add": {"qty": "6 ounces", "item": "spinach", "unclear": true}},
+            {"step": "simmer-curry", "replace": ["Add more water if it starts to look too thick.", "Add more water if it starts to look too thick. Add the spinach at the end."]}
+          ]
+        },
+        {
+          "says": "Others added spinach too: an 8-ounce bag, half a container of fresh spinach along with the cilantro and lime juice, and, in eight times the recipe, 2 pounds of fresh baby spinach.",
+          "tried": [4, 21, 23]
+        },
+        {
+          "says": "One reader likes to add a block of cubed high-protein tofu with the chickpeas, and after 10 minutes a bag of frozen spinach, then simmers the curry for 10 minutes more. Both come from Trader Joe’s. They serve it over steamed broccoli.",
+          "tried": [11],
+          "change": [
+            {"step": "simmer-curry", "add": {"qty": "1 block", "item": "tofu", "unclear": true, "note": "high-protein, cubed"}},
+            {"step": "simmer-curry", "add": {"qty": "1 bag", "item": "frozen spinach"}},
+            {"step": "simmer-curry", "replace": ["Stir in the chickpeas, coconut milk", "Stir in the chickpeas, tofu, coconut milk"]},
+            {"step": "simmer-curry", "replace": ["to let the flavors meld.", "to let the flavors meld. Add the frozen spinach and simmer for 10 minutes more."]},
+            {"step": "simmer-curry", "minutes": {"active": 20}}
+          ]
+        },
+        {
+          "says": "One reader added a container of white mushrooms, quartered, along with the chickpeas. They also doubled the spices, used 2 large jalapeños with their seeds, and added red lentils and spinach, and call it about the best thing they have ever made.",
+          "tried": [21],
+          "change": [
+            {"step": "simmer-curry", "add": {"qty": "1 container", "item": "white mushrooms", "note": "quartered"}},
+            {"step": "simmer-curry", "replace": ["Stir in the chickpeas, coconut milk", "Stir in the chickpeas, mushrooms, coconut milk"]}
+          ]
+        },
+        {"says": "One reader added mushrooms, cashews and kale, and it was fantastic.", "tried": [24]},
+        {
+          "says": "Readers have also added zucchini; carrots; and carrots, zucchini, red pepper and snap peas together.",
+          "tried": [6, 7, 16, 18]
+        },
+        {
+          "says": "One reader added cubed tofu, along with fish sauce, chicken bouillon in the water, carrots and other things. Another plans to add tofu next time.",
+          "tried": [7],
+          "said": [25]
+        },
+        {
+          "says": "For most curries, one reader adds a tablespoon of tamari for a bit more depth.",
+          "said": [15],
+          "change": [
+            {"step": "simmer-curry", "add": {"qty": "1 tablespoon", "item": "tamari"}},
+            {"step": "simmer-curry", "replace": ["pumpkin, water and salt", "pumpkin, water, tamari and salt"]}
+          ]
+        },
+        {
+          "says": "One reader used three jalapeños.",
+          "tried": [9],
+          "change": [{"step": "cook-onion", "item": "jalapeños", "set": {"qty": "3"}}]
+        },
+        {
+          "says": "One reader had no jalapeños and used dried Aleppo pepper instead.",
+          "tried": [17],
+          "change": [
+            {"step": "cook-onion", "item": "jalapeños", "set": {"item": "Aleppo pepper", "qty": null, "note": "dried, amount not given"}},
+            {"step": "cook-onion", "replace": ["Cook the onion and jalapeño", "Cook the onion and Aleppo pepper"]},
+            {"step": "cook-onion", "replace": ["Stir in the onion, jalapeño and bay leaf.", "Stir in the onion, Aleppo pepper and bay leaf."]}
+          ]
+        },
+        {
+          "says": "One reader used red pepper flakes for heat, not jalapeño.",
+          "tried": [14],
+          "change": [
+            {"step": "cook-onion", "item": "jalapeños", "set": {"item": "red pepper flakes", "qty": null, "note": "amount not given"}},
+            {"step": "cook-onion", "replace": ["Cook the onion and jalapeño", "Cook the onion and red pepper flakes"]},
+            {"step": "cook-onion", "replace": ["Stir in the onion, jalapeño and bay leaf.", "Stir in the onion, red pepper flakes and bay leaf."]}
+          ]
+        },
+        {
+          "says": "One reader had no jalapeños and used a dried guajillo chile, with the seeds and ribs removed, soaked and toasted. It added a gentle heat.",
+          "tried": [3],
+          "change": [
+            {"step": "cook-onion", "item": "jalapeños", "set": {"item": "dried guajillo chile", "qty": "1", "note": "seeds and ribs removed, soaked and toasted"}},
+            {"step": "cook-onion", "replace": ["Cook the onion and jalapeño", "Cook the onion and chile"]},
+            {"step": "cook-onion", "replace": ["Stir in the onion, jalapeño and bay leaf.", "Stir in the onion, guajillo chile and bay leaf."]}
+          ]
+        },
+        {
+          "says": "One reader added 1 teaspoon of Kashmiri chile powder, and an 8-ounce bag of spinach, and found it delicious.",
+          "tried": [23],
+          "change": [
+            {"step": "add-spices", "add": {"qty": "1 teaspoon", "item": "Kashmiri chile", "note": "powder"}},
+            {"step": "add-spices", "replace": ["Stir in the garam masala, cumin and turmeric,", "Stir in the garam masala, cumin, turmeric and chile powder,"]}
+          ]
+        },
+        {
+          "says": "One reader used Trader Joe’s frozen ginger and garlic, 5 cubes of ginger and 3 of garlic, which saves much trouble.",
+          "tried": [9],
+          "change": [
+            {"step": "add-spices", "item": "fresh ginger", "set": {"item": "frozen ginger", "qty": "5 cubes", "note": null}},
+            {"step": "add-spices", "item": "garlic", "set": {"item": "frozen garlic", "qty": "3 cubes", "note": null}}
+          ]
+        },
+        {
+          "says": "One reader used frozen kabocha squash from their garden.",
+          "tried": [6, 7],
+          "change": [
+            {"step": "simmer-curry", "item": "pumpkin purée", "set": {"item": "kabocha squash", "qty": null, "note": "frozen, amount not given"}},
+            {"step": "simmer-curry", "replace": ["coconut milk, pumpkin,", "coconut milk, squash,"]}
+          ]
+        },
+        {
+          "says": "One reader used mashed sweet potato, yellow bell pepper and a pinch of red pepper flakes, which is what they had, and it was delicious.",
+          "tried": [10]
+        },
+        {
+          "says": "One reader had no pumpkin purée and used chicken and cashews. They also added fish sauce and crushed Aleppo pepper for depth and nuttiness, and finished it with fresh red onions and a dollop of yogurt mixed with lime.",
+          "tried": [13]
+        },
+        {"says": "The pumpkin was not too strong or out of place, says one reader who followed the recipe exactly.", "tried": [25]},
+        {
+          "says": "One reader had no cilantro and used parsley and mint.",
+          "tried": [6, 7],
+          "change": [
+            {"step": "season-serve", "item": "cilantro", "remove": true},
+            {"step": "season-serve", "item": "cilantro", "remove": true},
+            {"step": "season-serve", "add": {"item": "parsley", "note": "chopped, amount not given"}},
+            {"step": "season-serve", "add": {"item": "fresh mint", "note": "chopped, amount not given"}},
+            {"step": "season-serve", "replace": ["Stir in the cilantro, and lime juice", "Stir in the parsley and mint, and lime juice"]},
+            {"step": "season-serve", "replace": ["topped with more cilantro", "topped with more parsley and mint"]}
+          ]
+        },
+        {
+          "says": "The same reader added dried makrut lime leaves, which one of their two comments calls ground.",
+          "tried": [6, 7],
+          "change": [
+            {"step": "simmer-curry", "add": {"item": "makrut lime leaves", "note": "dried, amount not given"}},
+            {"step": "simmer-curry", "replace": ["pumpkin, water and salt", "pumpkin, makrut lime leaves, water and salt"]}
+          ]
+        },
+        {
+          "says": "One reader put a little yogurt on top to cool the heat a bit, and it came out great.",
+          "tried": [5],
+          "change": [
+            {"step": "season-serve", "add": {"item": "yogurt", "note": "a little, for serving"}},
+            {"step": "season-serve", "replace": ["topped with more cilantro", "topped with more cilantro and a little yogurt"]}
+          ]
+        },
+        {
+          "says": "One reader topped it with some pepitas.",
+          "tried": [27],
+          "change": [
+            {"step": "season-serve", "add": {"item": "pepitas", "note": "for serving, amount not given"}},
+            {"step": "season-serve", "replace": ["topped with more cilantro", "topped with more cilantro and pepitas"]}
+          ]
+        },
+        {
+          "says": "One reader served it tossed with basmati rice and steamed broccoli raab, and thought it was a great combination. Another served it over basmati rice.",
+          "tried": [14, 23]
+        },
+        {
+          "says": "One reader found the volume too much for the skillet, and will use a cast-iron Dutch oven next time.",
+          "tried": [20],
+          "change": [
+            {"recipe": {"equipment": [{"item": "cast-iron Dutch oven", "qty": "1", "grows": true}]}},
+            {"step": "cook-onion", "replace": ["in a large skillet", "in a cast-iron Dutch oven"]}
+          ]
+        },
+        {"says": "One reader made eight times the recipe for about 50 people, served over rice, and it was warmly received.", "tried": [4]},
+        {"says": "One reader found it even better on the second day.", "tried": [14]},
+        {"says": "One reader suggests adding spinach and “CM” to the leftovers. We read that as coconut milk.", "said": [8]}
+      ]
+    }
+  ],
+  "readersSkipped": [28]
+}

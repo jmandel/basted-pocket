@@ -59,7 +59,7 @@
             {"item": "black pepper", "note": "to season"}
           ],
           "asides": [{"kind": "know", "text": "The coconut milk goes in at the end so that it keeps its creamy texture and fresh flavor."}],
-          "makes": "coconut stew",
+          "makes": "coconut mixture",
           "source": ["3.1", "3.2", "3.3", "3.4", "intro.4"]
         },
         {
@@ -68,7 +68,7 @@
           "instruction": "Divide the rice among bowls and spoon the coconut mixture over it. Garnish with more scallions and cilantro. Serve warm, with hot sauce on the side.",
           "ingredients": [
             {"item": "rice", "note": "cooked, such as jasmine, for serving"},
-            {"from": "coconut stew"},
+            {"from": "coconut mixture"},
             {"item": "scallions", "note": "more, thinly sliced, for garnish"},
             {"item": "cilantro", "note": "more, coarsely chopped, for garnish"},
             {"item": "hot sauce", "note": "for serving"}
@@ -79,18 +79,22 @@
       "notes": [
         {
           "title": "What to expect",
-          "text": "This is a saucy, deeply flavored skillet meal that comes together quickly, thanks to rich coconut milk and fast-cooking ground meat. Plenty of scallions, garlic and ginger give it fragrance and depth.",
+          "text": "This is a saucy, deeply flavored skillet meal that comes together quickly, thanks to rich coconut milk and fast-cooking ground meat. Plenty of scallions, garlic and ginger give it a lovely fragrance and depth.",
           "source": ["intro.1", "intro.3"]
         }
       ],
       "readers": [
         {
-          "says": "Several readers found it bland or flat, two of them even after adding garlic and ginger. One of these had doubled both, and used regular potato in place of the sweet potato. The other had used 50 percent more of both, and lots of lime and cilantro. A third says to add more sweet potatoes, garlic, ginger and lime.",
-          "tried": [7, 11, 25]
+          "says": "Several readers found it bland or flat, two of them even after adding garlic and ginger. One of these had doubled both, and used regular potato in place of the sweet potato. The other had used 50 percent more of both, and lots of lime and cilantro. A third says to definitely add more sweet potatoes, garlic, ginger and lime. Others disagree. One, who followed the instructions exactly, found it incredibly flavorful, and another would not change a thing.",
+          "tried": [7, 11, 25],
+          "against": [1, 12]
         },
         {
-          "says": "Two readers would use more garlic, ginger, scallions and lime juice. One of them would double the scallions and the spinach, and says to taste as you add more lime.",
-          "said": [13, 18],
+          "says": "Two readers would use more garlic, ginger, scallions and lime juice.", "said": [13, 18]
+        },
+        {
+          "says": "One of those two made the dish as written and thinks it has potential. They would double the spinach and scallions, increase the garlic and ginger, and add more lime juice to taste.",
+          "said": [18],
           "change": [
             {"step": "cook-meat", "item": "scallions", "set": {"qty": "1 cup"}},
             {"step": "cook-meat", "item": "garlic", "set": {"note": "minced, more than this"}},
@@ -150,15 +154,16 @@
           ]
         },
         {
-          "says": "The same reader would cook the sweet potato in an air fryer next time, for 10 to 12 minutes, while doing the other prep.",
+          "says": "The same reader would cook the sweet potato in an air fryer next time, for 10 to 12 minutes, while doing the rest of the prep.",
           "said": [25],
           "change": [
-            {"step": "cook-sweet-potato", "replace": ["In a 12-inch nonstick skillet, heat the oil over medium heat. Add the sweet potato, season with salt and pepper, and stir to coat it evenly in the oil. Cover and cook, stirring halfway through, until golden and tender, about 8 minutes. The lid speeds up the cooking. Transfer the sweet potato to a plate.", "Season the sweet potato with salt and pepper, and stir to coat it evenly in the oil. Cook it in an air fryer until golden and tender, 10 to 12 minutes, while you prepare the other ingredients."]},
+            {"step": "cook-sweet-potato", "replace": ["In a 12-inch nonstick skillet, heat the oil over medium heat. Add the sweet potato, season with salt and pepper, and stir to coat it evenly in the oil. Cover and cook, stirring halfway through, until golden and tender, about 8 minutes. The lid speeds up the cooking. Transfer the sweet potato to a plate.", "Season the sweet potato with salt and pepper, and stir to coat it evenly in the oil. Cook it in an air fryer until golden and tender, 10 to 12 minutes, while you prepare the other ingredients. Set it aside."]},
             {"step": "cook-sweet-potato", "minutes": {"wait": 10}},
+            {"recipe": {"equipment": [{"item": "12-inch nonstick skillet"}, {"item": "air fryer"}]}},
             {"step": "cook-meat", "replace": ["Add the oil, scallions, garlic and ginger to the skillet and cook,", "Heat a 12-inch nonstick skillet over medium heat. Add the oil, scallions, garlic and ginger and cook,"]}
           ]
         },
-        {"says": "The dish took one reader closer to an hour from beginning to end, with all the prep and steps.", "tried": [14]},
+        {"says": "The dish probably took one reader closer to an hour from beginning to end, with all the prep and steps. Another calls it quick, and a third found the prep and cooking painless.", "tried": [5, 14, 16]},
         {"says": "One reader’s wife said to cut the sweet potato into bigger cubes next time. Another reader agrees with cutting larger ones.", "said": [13, 16]},
         {
           "says": "One reader would use three sweet potatoes next time.",
@@ -181,24 +186,30 @@
           "tried": [29]
         },
         {
-          "says": "One reader used duck in place of the chicken, and arugula in place of the spinach, because that is what they had.",
+          "says": "One reader used duck in place of the chicken, because that is what they had, and found it super tasty. They do not say how it was cut.",
           "tried": [15],
           "change": [
             {"step": "cook-meat", "item": "ground chicken", "remove": true},
             {"step": "cook-meat", "add": {"qty": "1 pound", "item": "duck", "note": "cut not given"}},
-            {"step": "cook-meat", "replace": ["Add the chicken or pork,", "Add the duck,"]},
+            {"step": "cook-meat", "replace": ["Add the chicken or pork,", "Add the duck,"]}
+          ]
+        },
+        {
+          "says": "The same reader used arugula in place of the spinach.",
+          "tried": [15],
+          "change": [
             {"step": "simmer-sauce", "item": "baby spinach", "set": {"item": "arugula"}},
             {"step": "simmer-sauce", "replace": ["Stir in the spinach", "Stir in the arugula"]}
           ]
         },
         {
-          "says": "One reader used tempeh in place of the chicken, and loved its nuttiness. They added miso and some soy sauce for depth, and are thinking of adding a spoonful of tahini or peanut butter another time.",
+          "says": "One reader used tempeh in place of the chicken, and loved its nuttiness. They added miso and some soy sauce for depth, without saying how much or when, and are thinking of adding a spoonful of tahini or peanut butter another time.",
           "tried": [8],
           "change": [
             {"step": "cook-meat", "item": "ground chicken", "remove": true},
             {"step": "cook-meat", "add": {"qty": "1 pound", "item": "tempeh"}},
             {"step": "cook-meat", "replace": ["Cook the meat with the aromatics", "Cook the tempeh with the aromatics"]},
-            {"step": "cook-meat", "replace": ["Add the chicken or pork, season with salt and pepper, and cook, breaking up the meat, until it is no longer pink, about 5 minutes.", "Add the tempeh, season with salt and pepper, and cook about 5 minutes."]},
+            {"step": "cook-meat", "replace": ["Add the chicken or pork, season with salt and pepper, and cook, breaking up the meat, until it is no longer pink, about 5 minutes.", "Add the tempeh, season with salt and pepper, and cook, breaking it up, about 5 minutes."]},
             {"step": "cook-meat", "makes": "cooked tempeh"},
             {"step": "simmer-sauce", "item": "cooked meat", "remove": true},
             {"step": "simmer-sauce", "add": {"from": "cooked tempeh"}},
@@ -234,7 +245,7 @@
           "change": [{"step": "simmer-sauce", "item": "coconut milk", "set": {"item": "light coconut milk", "note": "unsweetened"}}]
         },
         {"says": "You could easily add more vegetables, says one reader, such as carrots or turnips.", "said": [10]},
-        {"says": "A cast-iron skillet counts as nonstick if it is properly seasoned, one reader says.", "said": [20]},
+        {"says": "One reader thought the skillet in the photo looked like cast iron, and asked whether that counts as nonstick. Another says it does if it is properly seasoned.", "said": [20, 28]},
         {
           "says": "One reader says it is extra good with black rice.",
           "tried": [5],
@@ -245,5 +256,5 @@
       ]
     }
   ],
-  "readersSkipped": [1, 12, 17, 28]
+  "readersSkipped": [17]
 }

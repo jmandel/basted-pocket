@@ -1,0 +1,280 @@
+{
+  "id": "9e7cbb118b3feee5",
+  "sourceHash": "69045d77a34e",
+  "misfits": [
+    {
+      "source": "2 tablespoons grated fresh ginger (from a 2-inch piece)",
+      "problem": "check rejects \"1 (2-inch) piece\" in \"also\", because the line says \"a\" and not \"1\".",
+      "did": "Put \"from a 2-inch piece\" in the note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Shrimp in Rundown Sauce With Cavatelli",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "large Dutch oven or skillet", "qty": "1"},
+        {"item": "pot for the pasta", "qty": "1"},
+        {"item": "sieve"},
+        {"item": "liquid measuring cup"}
+      ],
+      "steps": [
+        {
+          "id": "peel-shrimp",
+          "part": "Rundown sauce",
+          "title": "Peel the shrimp and save the shells",
+          "instruction": "Peel and devein the shrimp. Set the shells aside for the sauce, and refrigerate the shrimp.",
+          "ingredients": [{"qty": "1 1/2 pounds", "item": "shrimp", "note": "jumbo, shell-on"}],
+          "makes": ["peeled shrimp", "shrimp shells"],
+          "source": ["1.1"]
+        },
+        {
+          "id": "cook-shells",
+          "part": "Rundown sauce",
+          "title": "Cook the aromatics and shrimp shells",
+          "instruction": "Heat the oil in a large Dutch oven or skillet over medium-high heat. Add the ginger, lemongrass and garlic and cook, stirring frequently, until the lemongrass is just beginning to soften, about 2 minutes. Add the shrimp shells, season lightly with salt and cook, stirring, until the shells turn pink, 2 to 4 minutes.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "neutral oil", "note": "such as canola"},
+            {"qty": "2 tablespoons", "item": "fresh ginger", "note": "grated, from a 2-inch piece"},
+            {"qty": "2 stalks", "item": "lemongrass", "note": "trimmed, tough outer layers removed, tender centers sliced lengthwise and smashed with the back of a knife"},
+            {"qty": "2 cloves", "item": "garlic", "note": "smashed and peeled"},
+            {"from": "shrimp shells"},
+            {"item": "salt", "note": "to season lightly"}
+          ],
+          "makes": "cooked shells and aromatics",
+          "source": ["1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "add-liquids",
+          "part": "Rundown sauce",
+          "title": "Add the tomato paste, coconut milk and water",
+          "instruction": "Add the tomato paste to the shells and lower the heat to medium. Spread the paste in the Dutch oven and cook until it darkens in color, 1 to 2 minutes. Add the coconut milk, stirring to dissolve the tomato paste. Add enough water to completely submerge the shrimp shells, about {3/4 cup}.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "cooked shells and aromatics"},
+            {"qty": "1/4 cup", "item": "tomato paste"},
+            {"qty": "1 (13.5-ounce) can", "item": "coconut milk"},
+            {"qty": "about 3/4 cup", "item": "water", "note": "enough to cover the shells"}
+          ],
+          "makes": "shrimp shell stock",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "simmer-sauce",
+          "part": "Rundown sauce",
+          "title": "Simmer and strain the sauce",
+          "instruction": "Bring the liquid to a boil. Simmer, pressing down on the shells frequently, until the stock is reduced to three-quarters of its original volume, 12 to 15 minutes. Strain it through a sieve into a liquid measuring cup, pressing down on the solids to get out as much liquid as you can. Keep the Dutch oven to use again.",
+          "minutes": {"active": 12},
+          "ingredients": [{"from": "shrimp shell stock"}],
+          "makes": "rundown sauce",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "cook-pasta",
+          "part": "Pasta",
+          "during": "simmer-sauce",
+          "title": "Boil the pasta",
+          "instruction": "Bring a pot of generously salted water to a boil. Cook the pasta until al dente. Save {1 cup} of the pasta water, then drain the pasta.",
+          "ingredients": [
+            {"item": "water", "note": "for boiling"},
+            {"item": "salt", "note": "a generous amount, for the pasta water"},
+            {"or": [{"qty": "1 pound", "item": "cavatelli"}, {"qty": "1 pound", "item": "medium shell pasta"}]}
+          ],
+          "makes": ["drained pasta", "pasta water"],
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "cook-shrimp",
+          "part": "To serve",
+          "title": "Cook the shrimp and pasta in the sauce",
+          "instruction": "Set the empty Dutch oven over medium heat and heat the oil. Add the scallions, season lightly with salt and cook until softened, about 1 minute. Add the rundown sauce, raise the heat to medium-high and add the shrimp. Season lightly with salt and stir to coat the shrimp in the sauce. Add the pasta and cook, stirring, until the shrimp are cooked through, 3 to 5 minutes.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "neutral oil", "note": "such as canola"},
+            {"qty": "4", "item": "scallions", "note": "thinly sliced"},
+            {"item": "salt", "note": "to season lightly"},
+            {"from": "rundown sauce"},
+            {"from": "peeled shrimp"},
+            {"from": "drained pasta"},
+            {"from": "pasta water", "note": "if needed"}
+          ],
+          "asides": [
+            {"kind": "careful", "text": "If at any point the liquid starts to dry out before the shrimp are cooked through, add some of the pasta water, about {=1/4 cup} at a time. It loosens the sauce and keeps the pasta from burning or sticking to the bottom of the Dutch oven."}
+          ],
+          "makes": "shrimp and pasta in sauce",
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6"]
+        },
+        {
+          "id": "finish",
+          "part": "To serve",
+          "title": "Finish with lime, butter and herbs",
+          "instruction": "Take the Dutch oven off the heat. Zest the lime directly over the pasta, then slice the lime into wedges. Add the butter to the pasta and stir to coat. Serve immediately, with a shower of mixed herbs and the lime wedges for squeezing.",
+          "ingredients": [
+            {"from": "shrimp and pasta in sauce"},
+            {"qty": "1", "item": "lime", "note": "zested, then cut into wedges"},
+            {"qty": "2 tablespoons", "item": "unsalted butter", "note": "at room temperature"},
+            {"qty": "1/2 cup", "item": "mixed soft herbs", "note": "such as dill, basil and chives, chopped"}
+          ],
+          "source": ["6.1", "6.2", "6.3", "intro.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Rundown",
+          "text": "Richly flavored rundown is popular across the Caribbean. Seafood is gently simmered in coconut milk and tomatoes, with aromatics such as scallions, onion and garlic, until the flavors are concentrated and intense. Some say it gets its name from the way it lightly runs down and coats any starch or protein it touches.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Where it comes from",
+          "text": "The chef Nina Compton tosses shrimp and house-made gnocchi with a rundown sauce at her restaurant, Bywater American Bistro. The sauce is made with the shrimp shells and scented with ginger and lemongrass. Here it is served with cavatelli or shell pasta instead, and is every bit as delicious.",
+          "source": ["intro.3", "intro.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers wanted heat. Two added Cholula hot sauce, one of them at the table along with some chile flakes. One who found that it definitely needs heat will add quite a bit of red pepper flakes next time, or Scotch bonnets.",
+          "tried": [4, 9, 15],
+          "change": [
+            {"step": "finish", "add": {"item": "hot sauce", "note": "such as Cholula, for serving"}},
+            {"step": "finish", "replace": ["the lime wedges for squeezing.", "the lime wedges for squeezing, and hot sauce at the table."]}
+          ]
+        },
+        {
+          "says": "One reader added 1/4 teaspoon of homemade ghost pepper sauce, with 1 pound of shrimp and 1/2 pound of pasta. It was not noticeably hot, but after a few bites their mouth was pleasantly warm.",
+          "tried": [7]
+        },
+        {
+          "says": "Two readers found the sauce bland. One had followed the recipe exactly, at half size. The other thinks a large amount of salt would probably have helped. They served it over jasmine rice, and kept expecting it to taste like a Thai curry. Another was really impressed with how much flavor came out of the shells so quickly, but had used more ginger and lemongrass.",
+          "tried": [10, 12, 25]
+        },
+        {
+          "says": "The shrimp can overcook, two readers warn, because the sauce, the pasta and the shrimp all have to finish in one pot at the same time. One will sauté the shrimp until just done, set them aside, and add them to rewarm once the pasta and sauce are done. The other says to take the shrimp out, or add them later.",
+          "tried": [22],
+          "said": [16],
+          "change": [
+            {"step": "cook-shrimp", "replace": ["Cook the shrimp and pasta in the sauce", "Cook the shrimp, then the pasta in the sauce"]},
+            {"step": "cook-shrimp", "replace": ["and heat the oil. Add the scallions,", "and heat the oil. Sauté the shrimp until just done, then take them out and set them aside. Add the scallions,"]},
+            {
+              "step": "cook-shrimp",
+              "replace": [
+                "raise the heat to medium-high and add the shrimp. Season lightly with salt and stir to coat the shrimp in the sauce. Add the pasta and cook, stirring, until the shrimp are cooked through, 3 to 5 minutes.",
+                "raise the heat to medium-high and season lightly with salt. Add the pasta and cook, stirring, until the pasta and sauce are done. Add the shrimp to rewarm."
+              ]
+            },
+            {"step": "cook-shrimp", "replace": ["starts to dry out before the shrimp are cooked through,", "starts to dry out,"]},
+            {"step": "cook-shrimp", "minutes": null}
+          ]
+        },
+        {
+          "says": "One reader defends the method, which is how they finish most pasta dishes. The pasta goes in a couple of minutes before it is fully al dente, along with the shrimp, a ladleful of pasta water, and butter or oil. The shrimp need about 3 to 5 minutes, and so does the pasta.",
+          "said": [23]
+        },
+        {
+          "says": "One reader used shrimp with their heads on, and added the heads to the sauce. It gave so much delicious shrimpy flavor.",
+          "tried": [5],
+          "change": [
+            {"step": "peel-shrimp", "item": "shrimp", "set": {"note": "jumbo, shell-on and head-on"}},
+            {"step": "peel-shrimp", "replace": ["Peel and devein the shrimp. Set the shells aside", "Take the heads off the shrimp, then peel and devein them. Set the shells and heads aside"]},
+            {"step": "cook-shells", "replace": ["Add the shrimp shells, season", "Add the shrimp shells and heads, season"]}
+          ]
+        },
+        {
+          "says": "Quite a bit of the seafood flavor comes from the shells, one reader says. Without them the dish will be fine, but it will be shrimp in a coconut-tomato sauce.",
+          "said": [24]
+        },
+        {"says": "One reader already had seafood stock in the freezer, and used 1 cup of it instead of making the sauce with shells.", "tried": [22]},
+        {
+          "says": "To see when the sauce has reduced enough, one reader says, put the handle of a wooden spoon in the liquid at the start and note where the liquid comes to. As it reduces, put the handle in again, and see when it is at about the three-quarter mark.",
+          "said": [26],
+          "change": [
+            {
+              "step": "simmer-sauce",
+              "replace": [
+                "Bring the liquid to a boil. Simmer,",
+                "Put the handle of a wooden spoon in the liquid and note where the liquid comes to. Bring the liquid to a boil. Simmer, checking the level with the spoon handle and"
+              ]
+            }
+          ]
+        },
+        {"says": "One reader judged the reduction by eye, and had about 1 3/4 cups of sauce after straining.", "tried": [14]},
+        {
+          "says": "Two readers used 1/2 pound of pasta instead of 1 pound. One of them made it with 1 pound of shrimp, very nice proportions for 2 people.",
+          "tried": [7, 14],
+          "change": [
+            {"step": "cook-pasta", "item": "cavatelli", "remove": true},
+            {"step": "cook-pasta", "add": {"or": [{"qty": "1/2 pound", "item": "cavatelli"}, {"qty": "1/2 pound", "item": "medium shell pasta"}]}}
+          ]
+        },
+        {
+          "says": "One reader left out the butter and the pasta water, and there was plenty of sauce without them.",
+          "tried": [17],
+          "change": [
+            {"step": "cook-pasta", "replace": ["Save {1 cup} of the pasta water, then drain the pasta.", "Drain the pasta."]},
+            {"step": "cook-pasta", "makes": "drained pasta"},
+            {"step": "cook-shrimp", "item": "pasta water", "remove": true},
+            {
+              "step": "cook-shrimp",
+              "replace": [
+                "If at any point the liquid starts to dry out before the shrimp are cooked through, add some of the pasta water, about {=1/4 cup} at a time. It loosens the sauce and keeps the pasta from burning or sticking to the bottom of the Dutch oven.",
+                ""
+              ]
+            },
+            {"step": "finish", "item": "unsalted butter", "remove": true},
+            {"step": "finish", "replace": ["Finish with lime, butter and herbs", "Finish with lime and herbs"]},
+            {"step": "finish", "replace": [" Add the butter to the pasta and stir to coat.", ""]}
+          ]
+        },
+        {
+          "says": "One reader used 6 scallions, with 3 cloves of chopped garlic added to them, and basil as the herb.",
+          "tried": [4],
+          "change": [
+            {"step": "cook-shrimp", "item": "scallions", "set": {"qty": "6"}},
+            {"step": "cook-shrimp", "add": {"qty": "3 cloves", "item": "garlic", "note": "chopped"}},
+            {"step": "cook-shrimp", "replace": ["Add the scallions,", "Add the scallions and garlic,"]},
+            {"step": "finish", "item": "mixed soft herbs", "set": {"item": "basil", "note": "chopped"}},
+            {"step": "finish", "replace": ["a shower of mixed herbs", "a shower of basil"]}
+          ]
+        },
+        {
+          "says": "One reader added a little sugar as the sauce simmered, for some sweetness and balance, and it was great.",
+          "tried": [8],
+          "change": [
+            {"step": "simmer-sauce", "add": {"item": "sugar", "note": "a little"}},
+            {"step": "simmer-sauce", "replace": ["Bring the liquid to a boil.", "Bring the liquid to a boil and add the sugar."]}
+          ]
+        },
+        {
+          "says": "One reader will roughly chop the shrimp next time, so that they mix into the sauce a little better.",
+          "said": [8],
+          "change": [{"step": "peel-shrimp", "replace": ["and refrigerate the shrimp.", "then roughly chop the shrimp and refrigerate them."]}]
+        },
+        {"says": "One reader will probably use a little more coconut milk next time, and let the sauce cook down for even longer.", "said": [12]},
+        {
+          "says": "One reader added some rainbow chard.",
+          "tried": [12]
+        },
+        {
+          "says": "The lime at the end divides readers. One, usually a huge citrus fan, found it sort of distracting. For another, the zest and juice take the dish over the edge. A third only squeezed the juice over it, and was happy.",
+          "tried": [4, 8, 9]
+        },
+        {
+          "says": "One reader did not think the herbs at the end were necessary, and will probably skip them next time.",
+          "tried": [9],
+          "change": [
+            {"step": "finish", "item": "mixed soft herbs", "remove": true},
+            {"step": "finish", "replace": ["Finish with lime, butter and herbs", "Finish with lime and butter"]},
+            {"step": "finish", "replace": ["with a shower of mixed herbs and the lime wedges", "with the lime wedges"]}
+          ]
+        },
+        {"says": "One reader made it with rice and thawed cooked shrimp, and used less water.", "tried": [2]},
+        {
+          "says": "How much work is it? Two readers call it easy, and one of them says it tastes as if it took a lot more work than it did. Three found it laborious. One of those says it is well worth the effort, though not several times a month. Another is not sure they would bother again, and mentions the many dirty dishes. The third calls it far too much work for very little flavor.",
+          "tried": [1, 3, 6, 9, 10]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [11, 13, 18, 19, 20, 21]
+}

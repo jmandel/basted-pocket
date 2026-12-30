@@ -29,7 +29,7 @@
             {"item": "black pepper", "note": "to taste"}
           ],
           "asides": [
-            {"kind": "know", "text": "The oil is generous on purpose. It makes the broth silky and helps carry the flavor of the vegetables and herbs. The nutritional yeast makes the broth savory, with the soul-satisfying properties of chicken bouillon."}
+            {"kind": "know", "text": "Sizzling the vegetables in the oil with the nutritional yeast, turmeric and herbs is what makes the broth savory. The oil is generous on purpose. It makes the broth silky and helps carry the flavor of the aromatics. The nutritional yeast gives the broth the soul-satisfying properties of chicken bouillon."}
           ],
           "makes": "cooked vegetables",
           "source": ["1.1", "1.2", "1.3", "intro.2", "intro.3"]
@@ -92,13 +92,14 @@
           "said": [23, 26]
         },
         {
-          "says": "One reader used only 1 1/2 cups of water with the broth. They cooked their pasta separately.",
+          "says": "One reader used only 1 1/2 cups of water with the broth. They cooked their pasta separately, and found the soup delicious.",
           "tried": [1],
           "change": [{"step": "add-broth", "item": "water", "set": {"qty": "1 1/2 cups"}}]
         },
         {
-          "says": "One reader found the soup bland, and the most tasteless recipe they have made from this site. Added spice did not save it. They think chicken stock might have helped, but they were cooking vegetarian.",
-          "tried": [6]
+          "says": "One reader found the soup bland, and the most tasteless recipe they have made from this site. Added spice did not save it. They think chicken stock might have helped, but they were cooking vegetarian. Two others, who made it exactly as written, found it delicious.",
+          "tried": [6],
+          "against": [8, 15]
         },
         {
           "says": "Two readers used homemade chicken stock in place of the vegetable broth.",
@@ -114,16 +115,16 @@
           "tried": [3, 14, 21, 25]
         },
         {
-          "says": "One reader used 6 cups of stock, made from liquid bouillon, and found the soup really flavorful.",
+          "says": "One reader used 6 cups of stock, made from liquid bouillon, and found the soup really flavorful, with a gorgeous color. They also added a bay leaf and garlic.",
           "tried": [3],
           "change": [
             {"step": "add-broth", "item": "water", "remove": true},
-            {"step": "add-broth", "item": "vegetable broth", "set": {"qty": "6 cups"}},
+            {"step": "add-broth", "item": "vegetable broth", "set": {"qty": "6 cups", "note": "made from liquid bouillon"}},
             {"step": "add-broth", "replace": ["Add the water, broth and chickpeas", "Add the broth and chickpeas"]}
           ]
         },
         {
-          "says": "One reader makes this at least once a month with 6 cups of water and no broth, and finds it delicious.",
+          "says": "One reader makes this at least once a month with 6 cups of water and no broth, and finds it delicious. They also use both thyme and bay leaf, and a pinch of cumin.",
           "tried": [16],
           "change": [
             {"step": "add-broth", "item": "vegetable broth", "remove": true},
@@ -133,18 +134,19 @@
           ]
         },
         {
-          "says": "One reader had no nutritional yeast, and put a Parmesan rind in to simmer with the broth.",
+          "says": "One reader had no nutritional yeast, and put a Parmesan rind in to simmer with the broth. They found the soup excellent.",
           "tried": [10],
           "change": [
             {"step": "cook-vegetables", "item": "nutritional yeast", "remove": true},
             {"step": "cook-vegetables", "replace": ["onion, nutritional yeast, thyme", "onion, thyme"]},
-            {"step": "cook-vegetables", "replace": [" The nutritional yeast makes the broth savory, with the soul-satisfying properties of chicken bouillon.", ""]},
+            {"step": "cook-vegetables", "replace": [" The nutritional yeast gives the broth the soul-satisfying properties of chicken bouillon.", ""]},
+            {"step": "cook-vegetables", "replace": ["with the nutritional yeast, turmeric and herbs", "with the turmeric and herbs"]},
             {"step": "add-broth", "add": {"qty": "1", "item": "Parmesan rind"}},
             {"step": "add-broth", "replace": ["Add the water, broth and chickpeas to the pot.", "Add the water, broth, chickpeas and Parmesan rind to the pot."]}
           ]
         },
         {
-          "says": "Another reader, who is not vegetarian and has never tried nutritional yeast, used some packets of chicken broth concentrate that they really love.",
+          "says": "Another reader, who is not vegetarian and has never tried nutritional yeast, used some packets of chicken broth concentrate that they really love, and loved the soup.",
           "tried": [2]
         },
         {"says": "Nutritional yeast adds body and a savory, cheesy flavor, one reader says.", "said": [24]},
@@ -299,7 +301,7 @@
           ]
         },
         {
-          "says": "One reader topped the soup with grated vegan Parmesan (Violife) and a sprinkle more nutritional yeast, salt and pepper, and served it with fresh-baked sesame bread.",
+          "says": "One reader topped the soup with grated vegan Parmesan (Violife) and a sprinkle more nutritional yeast, salt and pepper, and served it with fresh-baked sesame bread. They call it fabulous.",
           "tried": [19]
         },
         {
@@ -311,10 +313,12 @@
           ]
         },
         {"says": "One reader made a half batch, just for themselves. Another says it would easily halve.", "tried": [2], "said": [15]},
+        {"says": "Several readers found the soup easy or quick to make. One calls it perfect for a quick, unplanned meal.", "tried": [3, 4, 10, 13, 15, 27, 29]},
+        {"says": "It hit the spot for one reader who was under the weather, and another found it especially delicious for a vegetarian with a cold.", "tried": [25, 27]},
         {"says": "One reader found the soup filling enough for a meal.", "tried": [5]},
         {"says": "One reader who wanted a nostalgic chicken noodle soup says this delivered. They made it exactly as written, but with Better Than Bouillon, and their preschooler even ate it.", "tried": [21]}
       ]
     }
   ],
-  "readersSkipped": [8, 18, 20, 22, 28]
+  "readersSkipped": [18, 20, 22, 28]
 }

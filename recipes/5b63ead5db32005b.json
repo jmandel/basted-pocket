@@ -98,14 +98,15 @@
       ],
       "readers": [
         {
-          "says": "The brown rice took much longer than the recipe says: 45 minutes for one reader, and at least twice as long for another.",
+          "says": "The brown rice took much longer than the recipe says: 45 minutes for one reader, and at least twice as long for another. Both otherwise found the recipe quite easy.",
           "tried": [12, 28],
           "change": [
             {"step": "cook-rice", "replace": ["about 20 minutes", "about 45 minutes"]},
             {"step": "cook-rice", "minutes": {"wait": 55}}
           ]
         },
-        {"says": "Two readers found the dish too salty, one of them way too salty. The other thinks that using miso in the topping and spreading it on the fish as well is overkill, and will cut back on it considerably next time.", "tried": [5, 21]},
+        {"says": "One reader has never been a big fan of brown rice, but found that it blended beautifully with the miso and the delicate crunch of the panko. The broccoli with a squeeze of lemon juice made all the flavors pop, they say.", "tried": [10]},
+        {"says": "Two readers found the dish too salty, one of them way too salty and awful. The other thought the fish was good and the meal nice overall, but thinks that using miso in the topping and spreading it on the fish as well is overkill, and will cut back on it considerably next time.", "tried": [5, 21]},
         {
           "says": "Two readers left out the layer of miso spread on the fish. One did not find the dish too salty at all, and called it “so good”. The other thought it was good, but would use that miso next time.",
           "tried": [15, 23],
@@ -139,13 +140,14 @@
           ]
         },
         {
-          "says": "How salty white miso is depends on the maker, one reader says, so check labels for a low-sodium one, or use less. Another says that shiro miso is less salty and sweeter than red or barley miso, though not everything labeled “white miso” in the US is shiro.",
+          "says": "How salty white miso is depends on the maker, one reader says, so check labels for a low-sodium one, or use less. Another says that shiro miso is less salty and sweeter than red or barley miso, though not everything labeled “white miso” in the US is shiro. They would not want 1 1/2 tablespoons of red or barley miso on their fish, but find the same amount of shiro rich without being overkill.",
           "said": [22, 24]
         },
         {"says": "One reader probably added a bit more ginger and garlic than the recipe says, and thought it brought some additional flavor. Another recommends more of both, because the dish needed a little more oomph.", "tried": [4], "said": [3]},
         {"says": "One reader found the dish bland, even with more garlic and ginger and the full amount of miso. They also used salted coconut rice in place of the plain rice, and added some of the miso crumbs to the broccoli.", "tried": [6]},
+        {"says": "One reader, who baked a cod loin, found the dish tasty but did not love it. They prefer butter, crumbs and lemon.", "tried": [8]},
         {
-          "says": "One reader baked the cod at 400°F for about 10 minutes, and called the dish excellent, with a very crunchy topping.",
+          "says": "One reader baked the cod at 400°F for about 10 minutes, and called the dish excellent, with a very crunchy topping and lots of umami, which they say cod needs.",
           "tried": [1],
           "change": [
             {"step": "cook-rice", "replace": ["Heat the oven to 375°F.", "Heat the oven to 400°F."]},
@@ -205,7 +207,7 @@
           ]
         },
         {
-          "says": "One reader says the fish is just as good without the bread crumbs, and better in their opinion. They spread a paste of the miso, butter, ginger and garlic on top, marinate it for an hour or so if there is time, bake it uncovered at 350°F, then blast it under the broiler to crunch up the paste. Another agrees that skipping the crumbs would be good, but says you would need to marinate the fish to really flavor it.",
+          "says": "One reader says the fish is just as good without the bread crumbs, and better in their opinion. They spread a paste of the miso, butter, ginger and garlic on top, marinate it for an hour or so if there is time, bake it uncovered at 350°F, then blast it under the broiler to crunch up the paste. Another, for whom the crumb crust really delivers flavor, agrees that skipping the crumbs would also be good, but says you would need to marinate the fish to really flavor it.",
           "tried": [20],
           "said": [4],
           "change": [
@@ -249,7 +251,7 @@
           ]
         },
         {
-          "says": "One reader used hake, an inexpensive fish whose texture and flavor they far prefer to cod. A thick piece needed a couple of extra minutes.",
+          "says": "One reader used hake, an inexpensive fish whose texture and flavor they far prefer to cod. A thick piece needed a couple of extra minutes. They call the dish truly exceptional, and ridiculously easy.",
           "tried": [25],
           "change": [
             {"step": "top-cod", "item": "cod", "set": {"item": "hake"}},

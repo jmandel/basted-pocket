@@ -62,7 +62,7 @@
           "id": "serve",
           "part": "To serve",
           "title": "Top the cake and eat it warm",
-          "instruction": "Dollop the cake with sour cream, vanilla ice cream or whipped cream. The cold topping is a welcome contrast to the warm cake, and helps temper the sweetness. Drizzle with the caramel sauce. If you like, add a few toasted pecans for a nice crunch. Eat warm.",
+          "instruction": "Dollop the cake with sour cream, vanilla ice cream or whipped cream, and drizzle with the caramel sauce. The cold topping is a welcome contrast to the warm cake, and helps temper the sweetness. If you like, add a few toasted pecans for a nice crunch. Eat warm.",
           "ingredients": [
             {"from": "warm cake"},
             {"or": [{"item": "sour cream"}, {"item": "vanilla ice cream"}, {"item": "whipped cream"}], "note": "for serving"},
@@ -80,6 +80,8 @@
         }
       ],
       "readers": [
+        {"says": "Readers did not find it like a quick mug cake. One says it was better than the microwave chocolate mug cakes they have tried, probably because of the toffee sauce, and another that it did not taste like one at all. A third says it tastes far more complex than it is.", "tried": [7, 17, 26]},
+        {"says": "One reader ate sticky toffee pudding from Edinburgh to Portsmouth, and says this rivals any they had in the UK.", "tried": [11]},
         {
           "says": "Several readers found it very sweet. For one the full amount of sauce was overwhelming and way too sweet. Another called it sickeningly sweet, and another says that five were made and none of them ever want it again. One who enjoyed it found it quite sweet, and liked it with crème fraîche. Another found it perfectly sweet.",
           "tried": [2, 15, 25, 26],
@@ -120,7 +122,7 @@
           "tried": [1]
         },
         {
-          "says": "One reader needed to microwave the cake for about 15 seconds longer.",
+          "says": "One reader found that they needed to microwave the cake for about 15 seconds longer.",
           "tried": [2],
           "change": [{"step": "cook-cake", "replace": ["45 seconds to 1 minute", "1 minute to 1 minute 15 seconds"]}]
         },
@@ -137,7 +139,7 @@
           ]
         },
         {
-          "says": "Three readers shared it between two people, and one of them found it just the right size, though another could have eaten it all. One more says it does not serve 2, just 1.",
+          "says": "Three readers shared it between two people, and one of them found it just the right size, though another could have eaten it all. One more says it does not serve 2, just 1, who can have a warm dessert in just five minutes.",
           "tried": [7, 17, 26],
           "against": [10]
         },
@@ -153,7 +155,7 @@
         },
         {"says": "One reader made two batches in 14-ounce mugs. The sauce thickened just right while they followed the rest of the recipe.", "tried": [19]},
         {
-          "says": "One reader had no Medjool dates, and used 4 of the smaller Deglet Noor ones.",
+          "says": "One reader had no Medjool dates, and used 4 of the smaller Deglet Noor ones. They found it perfectly sweet, with a great texture.",
           "tried": [23],
           "change": [{"step": "mash-dates", "item": "Medjool dates", "set": {"qty": "4", "item": "Deglet Noor dates"}}]
         },
@@ -194,14 +196,7 @@
           "tried": [12],
           "change": [{"step": "cook-cake", "item": "all-purpose flour", "set": {"item": "almond flour", "also": null}}]
         },
-        {
-          "says": "One reader used an unsweetened oat creamer in place of the cream, along with gluten-free flour and jaggery, and found it perfectly delicious.",
-          "tried": [29],
-          "change": [
-            {"step": "make-sauce", "item": "heavy cream", "set": {"item": "oat creamer", "note": "unsweetened"}},
-            {"step": "mash-dates", "item": "heavy cream", "set": {"item": "oat creamer", "note": "unsweetened"}}
-          ]
-        },
+        {"says": "One reader used an unsweetened oat creamer in place of the cream, along with gluten-free flour and jaggery, and found it perfectly delicious.", "tried": [29], "change": [{"step": "make-sauce", "item": "heavy cream", "set": {"item": "oat creamer", "note": "unsweetened"}}, {"step": "mash-dates", "item": "heavy cream", "set": {"item": "oat creamer", "note": "unsweetened"}}, {"step": "make-sauce", "replace": ["cream and salt", "oat creamer and salt"]}, {"step": "mash-dates", "replace": ["cream and baking soda", "oat creamer and baking soda"]}]},
         {
           "says": "One reader used coconut sugar, and the sauce turned out just fine.",
           "tried": [24],
@@ -246,7 +241,7 @@
           "tried": [19]
         },
         {
-          "says": "For leftover heavy cream, one reader suggests a splash in scrambled eggs or at the end of potato leek soup, or using it in mashed potatoes, mac and cheese, chicken pot pie, penne alla vodka, ice cream or chocolate ganache.",
+          "says": "For leftover heavy cream, one reader suggests a splash in scrambled eggs or at the end of potato leek soup, or using it in mashed potatoes, mac and cheese, chicken pot pie, penne alla vodka, ice cream or chocolate ganache. They say it lasts forever in the fridge.",
           "said": [20]
         },
         {
@@ -256,5 +251,5 @@
       ]
     }
   ],
-  "readersSkipped": [3, 4, 5, 6, 9, 11, 14, 27, 28]
+  "readersSkipped": [3, 4, 5, 6, 9, 14, 27, 28]
 }

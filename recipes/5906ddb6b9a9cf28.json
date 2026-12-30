@@ -49,7 +49,7 @@
         {
           "id": "serve",
           "title": "Serve with bread",
-          "instruction": "Serve the fish immediately, straight from the pan if you like, with the bread. Be sure to dip the bread into the flavorful scallion oil.",
+          "instruction": "Serve the fish immediately, straight from the pan if you like, with the bread. Be sure to dip the bread into the flavorful scallion oil, to enjoy with the tender fish.",
           "ingredients": [{"from": "scallion-oil fish"}, {"item": "crusty bread", "note": "for serving"}],
           "source": ["4.1", "intro.4"]
         }
@@ -64,11 +64,11 @@
       ],
       "readers": [
         {
-          "says": "The residual heat did not cook thicker fish through. One reader’s 1-inch halibut was completely raw in the center, and another’s mahi mahi did not come close to cooking all the way. A third had 1-inch cod that was only about 110°F at the end of the stated time. The one with halibut turned the heat back on, and will choose much thinner pieces in the future.",
+          "says": "The residual heat did not cook thicker fish through. One reader’s 1-inch halibut was completely raw in the center, and another’s mahi mahi did not come close to cooking all the way. A third had 1-inch cod that was only about 110°F at the end of the stated time. The one with halibut says the method as written works only for thin fillets. Turning the heat back on fixed it easily, but they will choose much thinner pieces in the future.",
           "tried": [2, 5, 15]
         },
         {
-          "says": "One reader, whose 1-inch cod was about 110°F at the end of the stated time, turned the heat back on for a minute or two until it reached 145°F. They say a thermometer is your ally here.",
+          "says": "One reader, whose 1-inch cod was about 110°F at the end of the stated time, turned the heat back on for a minute or two until it reached 145°F. They found the flavors nice, and say a thermometer is your ally here.",
           "tried": [2],
           "change": [
             {
@@ -100,7 +100,7 @@
         {
           "says": "Two readers covered the pan. One did it after flipping, to trap the heat, and 3 minutes on the second side was fine for 3/4-inch halibut, which reached 115°F.",
           "tried": [18, 19],
-          "change": [{"step": "poach-fish", "replace": ["cover it with the fried scallions.", "cover it with the fried scallions, then cover the pan to trap the heat."]}]
+          "change": [{"step": "poach-fish", "replace": ["cover it with the fried scallions.", "cover it with the fried scallions, then cover the pan to trap the heat."]}, {"recipe": {"equipment": [{"item": "small skillet with a lid", "qty": "1"}]}}]
         },
         {
           "says": "One reader forgot to turn off the heat, and the fish still turned out beautifully.",
@@ -111,7 +111,7 @@
           ]
         },
         {
-          "says": "One reader loves the scallion oil but finds the cooking method needlessly fussy, and says to cook the fish any way that does not burn it. They put defrosted tilapia in the pan and keep cooking over medium heat, which works great.",
+          "says": "One reader loves the scallion oil but finds the cooking method needlessly fussy, and says to cook the fish any way that does not burn it. They put defrosted tilapia in the pan and keep cooking over medium heat, which works great. They like the recipe because they usually have tilapia in the freezer, and often have leftover scallions or garlic chives.",
           "tried": [4],
           "change": [
             {"step": "salt-fish", "item": "white fish fillets", "set": {"item": "tilapia fillets", "note": "defrosted if frozen"}},
@@ -121,7 +121,7 @@
         },
         {"says": "One reader used plaice, because the fillets were very thin, and it cooked beautifully in the residual heat.", "tried": [24]},
         {
-          "says": "One reader used swordfish and cooked it a little longer, they think 8 minutes a side.",
+          "says": "One reader used swordfish and cooked it a little longer, they think 8 minutes a side. They do not say whether the heat was on, but will definitely cook it again.",
           "tried": [8],
           "change": [
             {"step": "salt-fish", "item": "white fish fillets", "set": {"item": "swordfish", "note": null}},
@@ -144,6 +144,7 @@
             {"step": "simmer-scallions", "replace": ["Put the olive oil and scallions in", "Put the olive oil and garlic chives in"]},
             {"step": "simmer-scallions", "replace": ["until most of the scallions are", "until most of the garlic chives are"]},
             {"step": "simmer-scallions", "replace": ["moisture out of the scallions", "moisture out of the garlic chives"]},
+            {"step": "simmer-scallions", "replace": ["savory scallion aroma", "savory garlic chive aroma"]},
             {"step": "simmer-scallions", "makes": "hot garlic chive oil with chives"},
             {"step": "poach-fish", "item": "hot scallion oil with scallions", "remove": true},
             {"step": "poach-fish", "add": {"from": "hot garlic chive oil with chives"}},
@@ -157,11 +158,11 @@
           "change": [
             {"step": "simmer-scallions", "add": {"qty": "2 tablespoons", "item": "cilantro", "note": "leaves and stems, chopped"}},
             {"step": "simmer-scallions", "add": {"qty": "1/2 teaspoon", "item": "red pepper flakes"}},
-            {"step": "simmer-scallions", "replace": ["The gentle heat draws", "When the scallions start to brown, add the cilantro and red pepper flakes. The gentle heat draws"]}
+            {"step": "simmer-scallions", "replace": ["Cook, stirring occasionally, until most", "Cook, stirring occasionally, and add the cilantro and red pepper flakes when the scallions start to brown. Keep cooking until most"]}
           ]
         },
         {
-          "says": "One reader says you can use other flavorings too: garlic, sun-dried tomatoes, capers, dukkah or other spices.",
+          "says": "One reader calls this a really good method, and says you can use other flavorings too: garlic, sun-dried tomatoes, capers, dukkah or other spices.",
           "said": [20]
         },
         {
@@ -178,8 +179,8 @@
             {
               "step": "serve",
               "replace": [
-                "Be sure to dip the bread into the flavorful scallion oil.",
-                "Be sure to dip the bread into the flavorful scallion oil. Use the extra oil to wilt the spinach, then add some lemon juice to the greens."
+                "to enjoy with the tender fish.",
+                "to enjoy with the tender fish. Use the extra oil to wilt the spinach, then add some lemon juice to the greens."
               ]
             }
           ]
@@ -190,9 +191,10 @@
           "said": [19]
         },
         {"says": "Readers served the fish over spaghetti, and on veggie rice pilaf.", "tried": [23, 24]},
+        {"says": "Several readers found this simple, easy or fast to make. One calls it high reward for low effort, and another has no changes to recommend.", "tried": [1, 9, 10, 11, 12, 21, 24]},
         {"says": "One reader finds this perfect for someone who lives alone in a small place. There is very little prep work, and it makes dinner for two, or dinner with leftovers for one more meal.", "tried": [21]}
       ]
     }
   ],
-  "readersSkipped": [1, 11, 12, 13, 14, 25, 26, 28, 29]
+  "readersSkipped": [13, 14, 25, 26, 28, 29]
 }

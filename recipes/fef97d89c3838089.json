@@ -2,13 +2,6 @@
   "id": "fef97d89c3838089",
   "sourceHash": "ae8ca906f858",
   "corrections": ["The ingredient list points to a tip about the red-pepper flakes that was not saved. The original page has it."],
-  "misfits": [
-    {
-      "source": "No ramen at the grocery store so I used fine udon noodles",
-      "problem": "A reader change can set new \"minutes\" but not take them away, and the 3 minutes given for ramen are not given for udon.",
-      "did": "Took the time out of the instruction, and left the step's \"minutes\" as they are."
-    }
-  ],
   "recipes": [
     {
       "name": "Ramen With Charred Scallions, Green Beans and Chile Oil",
@@ -125,10 +118,10 @@
         {"title": "Storing the chile oil", "text": "The chile oil keeps in an airtight jar for up to a month at room temperature, and indefinitely in the refrigerator.", "source": ["1.6"]},
         {
           "title": "Scallions as a vegetable",
-          "text": "Scallions can be much more than a garnish, and here they are treated as you would a bunch of greens. Raw, they are assertive and pungent. Cooked, they turn sweet and tender.",
+          "text": "Scallions can be much more than a garnish, and here they are treated as you would a bunch of greens. Raw, they are assertive and pungent. Cooked, they take on a sweet tenderness that is very pleasing to the palate.",
           "source": ["intro.1", "intro.2", "intro.3"]
         },
-        {"title": "Pantry ramen", "text": "The packets of ramen noodles stashed in your pantry are perfect for this quick, vegan weeknight dish.", "source": ["intro.3", "intro.5"]}
+        {"title": "Pantry ramen", "text": "The packets of ramen noodles stashed in your pantry are perfect for this vegan noodle dish, which is quick enough for a weeknight and intensely satisfying.", "source": ["intro.3", "intro.5"]}
       ],
       "readers": [
         {
@@ -136,7 +129,7 @@
           "said": [17]
         },
         {
-          "says": "Two readers found 1/2 cup of oil a bit oily or too much, and would use a scant 1/3 cup next time. One of them had cooked six blocks of ramen and 16 ounces of beans, and it was still too much. A third used 1/3 cup because they like stronger flavors, and thought it was perfect.",
+          "says": "Two readers found 1/2 cup of oil a bit oily or too much, and would use a scant 1/3 cup next time. One of them had cooked six blocks of ramen and 16 ounces of beans, and it was still too much. A third, who also doubled the green beans, used 1/3 cup because they like stronger flavors, and thought it was perfect.",
           "tried": [28],
           "said": [8, 18],
           "change": [{"step": "make-chile-oil", "item": "neutral oil", "set": {"qty": "1/3 cup"}}]
@@ -159,7 +152,7 @@
           "says": "Several readers add soy sauce or tamari, a few dashes or at the end. One says a couple of dashes of tamari was the final touch that pulled it all together.",
           "tried": [2, 3, 23],
           "change": [
-            {"step": "toss-noodles", "add": {"or": [{"item": "soy sauce", "note": "a couple of dashes"}, {"item": "tamari", "note": "a couple of dashes"}]}},
+            {"step": "toss-noodles", "add": {"or": [{"item": "soy sauce", "note": "a few dashes"}, {"item": "tamari", "note": "a couple of dashes"}]}},
             {"step": "toss-noodles", "replace": ["just until the noodles are heated through.", "just until the noodles are heated through. Add the soy sauce or tamari at the end."]}
           ]
         },
@@ -168,7 +161,7 @@
           "tried": [9, 23]
         },
         {
-          "says": "How hot the oil is depends on the chiles, says one reader, who made it with home-dried cayenne and Thai hot peppers. It was fiery, and no one else in the family could handle it. They dressed the noodles with a mix of vegetable oil and sesame instead of the 3 tablespoons of chile oil, and say to taste the oil before adding it.",
+          "says": "How hot the oil is depends on the chiles, says one reader, who made it with home-dried cayenne and Thai hot peppers. They found it fiery but delicious, and no one else in the family could handle it. They dressed the noodles with a mix of vegetable oil and sesame instead of the 3 tablespoons of chile oil, and say to taste the oil before adding it.",
           "tried": [15],
           "change": [{"step": "toss-noodles", "replace": ["Add the green beans and noodles to the scallions in the pan", "Taste the chile oil to see how hot it is. Add the green beans and noodles to the scallions in the pan"]}]
         },
@@ -182,7 +175,8 @@
             {"step": "toss-noodles", "item": "kosher salt", "remove": true},
             {"step": "toss-noodles", "add": {"item": "tamari", "note": "to season"}},
             {"step": "toss-noodles", "replace": ["Toss everything with the chile oil", "Toss everything with the chile crisp"]},
-            {"step": "toss-noodles", "replace": ["along with some of the chile oil. Keep the rest of the chile oil for serving. Season with salt and white pepper", "along with the chile crisp. Season with tamari and white pepper"]},
+            {"step": "toss-noodles", "replace": ["along with some of the chile oil. Keep the rest of the chile oil for serving. Season with salt and white pepper", "along with the chile crisp. Season with white pepper"]},
+            {"step": "toss-noodles", "replace": ["just until the noodles are heated through.", "just until the noodles are heated through. Season with tamari at the end."]},
             {"step": "serve", "item": "chile oil", "remove": true},
             {"step": "serve", "add": {"item": "chile crisp", "note": "more, for serving"}},
             {"step": "serve", "replace": ["more chile oil", "more chile crisp"]}
@@ -205,9 +199,10 @@
           ]
         },
         {
-          "says": "Several readers recommend brown rice and millet ramen, such as the Lotus Foods one that Costco sells in a bag of 12. It has no seasoning, and is made with only those two ingredients.",
+          "says": "Several readers used or recommend brown rice and millet ramen, such as the Lotus Foods one that Costco sells in a bag of 12. It has no seasoning, and is made with only those two ingredients. Two say it is delicious in this dish.",
           "tried": [8, 13, 25],
-          "said": [16]
+          "said": [16],
+          "change": [{"step": "cook-noodles", "item": "dried ramen noodles", "set": {"note": "brown rice and millet, such as Lotus Foods"}}]
         },
         {
           "says": "One reader uses precooked Thai wheat noodles from Trader Joe’s. They say it is probably the wrong type of noodle, but delicious here.",
@@ -219,15 +214,25 @@
           ]
         },
         {
-          "says": "One reader could not find ramen at the grocery store and used fine udon noodles, which were great.",
+          "says": "One reader could not find ramen at the grocery store and used fine udon noodles, which were great. They dressed them with bought chile crisp.",
           "tried": [21],
           "change": [
             {"step": "cook-noodles", "item": "dried ramen noodles", "set": {"item": "udon", "qty": "12 ounces", "note": "fine"}},
             {"step": "cook-noodles", "replace": ["Cook the ramen", "Cook the udon"]},
-            {"step": "cook-noodles", "replace": ["Add the ramen and cook according to the package instructions until the noodles are just tender, about 3 minutes.", "Add the udon and cook according to the package instructions until the noodles are just tender."]}
+            {"step": "cook-noodles", "replace": ["Add the ramen and cook according to the package instructions until the noodles are just tender, about 3 minutes.", "Add the udon and cook according to the package instructions until the noodles are just tender."]},
+            {"step": "cook-noodles", "minutes": null}
           ]
         },
-        {"says": "One reader has also made this with soba noodles.", "tried": [30]},
+        {
+          "says": "One reader has also made this with soba noodles.",
+          "tried": [30],
+          "change": [
+            {"step": "cook-noodles", "item": "dried ramen noodles", "set": {"item": "soba", "qty": "12 ounces", "note": null}},
+            {"step": "cook-noodles", "replace": ["Cook the ramen", "Cook the soba"]},
+            {"step": "cook-noodles", "replace": ["Add the ramen and cook according to the package instructions until the noodles are just tender, about 3 minutes.", "Add the soba and cook according to the package instructions until the noodles are just tender."]},
+            {"step": "cook-noodles", "minutes": null}
+          ]
+        },
         {
           "says": "For one reader there were too many noodles for the amount of beans and scallions, and the flavor of the vegetables was lost. Another needed more vegetables, but found the flavor good.",
           "tried": [6, 9]
@@ -268,8 +273,9 @@
         {"says": "Readers would like to add mushrooms. One plans on slices of shiitake next time, and another considered mushrooms or tofu.", "said": [11, 19]},
         {"says": "One reader will use ramps next spring.", "said": [20]},
         {
-          "says": "Several readers added tofu, or served some with it. One pan-fries it, and one roasts it, for a complete meal. One put sliced tofu and king oyster mushrooms in the pan after searing the pea pods they used.",
-          "tried": [8, 12, 22, 25]
+          "says": "Several readers added tofu, or served some with it. One pan-fries it, and one roasts it, for a complete meal. One put sliced tofu and king oyster mushrooms in the pan after searing the pea pods they used. Another planned to serve the leftovers with stir-fried tofu.",
+          "tried": [8, 12, 22, 25],
+          "said": [21]
         },
         {
           "says": "Several readers added shrimp. One stirred cooked shrimp in at the last step, to warm up with the noodles, beans and scallions, and one added seared shrimp.",
@@ -280,16 +286,17 @@
           ]
         },
         {
-          "says": "Two readers made it a soup. One added miso broth. The other cooked bok choy, celery, shallots, garlic, ginger and dried shiitake mushrooms, then added the mushroom broth with a little soy sauce, 1 teaspoon of bought chile crisp and 1 teaspoon of vegetable Better Than Bouillon.",
+          "says": "Two readers made it a soup. One added miso broth, and says it was delicious. The other cooked bok choy, celery, shallots, garlic, ginger and dried shiitake mushrooms, then added the mushroom broth with a little soy sauce, 1 teaspoon of bought chile crisp and 1 teaspoon of vegetable Better Than Bouillon. They call it a great, warming meal, and a way to clean out the fridge.",
           "tried": [14, 29]
         },
         {
           "says": "How many it feeds varies. Two people ate it all in one sitting. A family of four used 6 blocks of ramen and 12 ounces of beans, and added tofu, with nothing left over. For another reader, with a protein on the side, it made a huge amount, and one who cooked it for two with tofu and mushrooms had leftovers for another meal.",
           "tried": [4, 8, 25, 27]
         },
-        {"says": "One reader says this is the only way some of their family will eat green beans.", "tried": [12]}
+        {"says": "One reader says this is the only way some of their family will eat green beans.", "tried": [12]},
+        {"says": "Several readers found it quick or easy to make, and two point out how inexpensive the ingredients are.", "tried": [2, 7, 13, 14, 15, 21, 24, 26]}
       ]
     }
   ],
-  "readersSkipped": [5, 24]
+  "readersSkipped": [5]
 }

@@ -89,7 +89,7 @@
           "id": "broil-topping",
           "part": "Coconut topping",
           "title": "Top the cake and broil it",
-          "instruction": "When the cake is done, leave it in its pan and pour the coconut topping evenly over it. Place it under the broiler until the topping is bubbling and browned, 1 to 4 minutes. The brown sugar melts and turns fudgy, and the coconut toasts.",
+          "instruction": "When the cake is done, leave it in its pan and pour the coconut topping evenly over it. Place it under the broiler until the topping is bubbling and browned, 1 to 4 minutes. The brown sugar melts and turns fudgy, and the coconut toasts and singes in spots.",
           "minutes": {"active": 1},
           "ingredients": [{"from": "baked cake"}, {"from": "coconut topping"}],
           "asides": [{"kind": "careful", "text": "Watch the topping carefully so that it does not burn. A few singed shreds of coconut are nice."}],
@@ -120,7 +120,7 @@
       ],
       "readers": [
         {
-          "says": "The cake did not rise much for two readers. One, who used gluten-free flour both times, got 1 inch the first time. The second time they made sure the eggs were really at room temperature and added an extra 1/2 teaspoon of baking powder, and got 1 1/2 inches. The other says the cake would have been better light and fluffy.",
+          "says": "The cake did not rise much for two readers. One, who used gluten-free flour both times, got 1 inch the first time. The second time they made sure the eggs were really at room temperature and added an extra 1/2 teaspoon of baking powder, and got 1 1/2 inches. They think the picture is a real close-up. The other says the cake would have been better light and fluffy.",
           "tried": [1, 2],
           "change": [
             {"step": "beat-batter", "item": "baking powder", "set": {"qty": "1 1/2 teaspoons"}},
@@ -128,8 +128,8 @@
           ]
         },
         {
-          "says": "Two readers found the cake fluffy. One says it was surprisingly moist, and the other says the batter is very runny but bakes up light.",
-          "tried": [22, 24]
+          "says": "Two readers found the cake fluffy. One says it was surprisingly moist, and the other says the batter is very runny but bakes up light. A third, who followed the recipe exactly, says it melted in the mouth.",
+          "tried": [7, 22, 24]
         },
         {
           "says": "One reader’s cake came out tough and lackluster. They think there is no way to get the hot milk mixed in without overbeating. They thought the topping was fantastic, will make that part again, and say it could go on any kind of cake.",
@@ -138,10 +138,13 @@
         {
           "says": "One reader brought the melted milk and butter to 150°F, by thermometer, before pouring it into the batter. The cake came out light and fluffy.",
           "tried": [22],
-          "change": [{"step": "add-milk", "replace": ["stirring until the butter melts and the milk steams.", "stirring until the butter melts and the milk reaches 150°F on a thermometer."]}]
+          "change": [
+            {"step": "add-milk", "replace": ["stirring until the butter melts and the milk steams.", "stirring until the butter melts, the milk steams and the mixture reaches 150°F on a thermometer."]},
+            {"recipe": {"equipment": [{"item": "9-inch square or round baking pan", "qty": "1", "grows": true}, {"item": "electric mixer or beaters", "note": "or a wire whisk"}, {"item": "wire rack"}, {"item": "thermometer"}]}}
+          ]
         },
         {
-          "says": "Do not let parchment stick up out of the pan, two readers warn, because it could catch fire under the broiler. One of them had run it up the sides of the cake, and was glad of it because the topping puddled there.",
+          "says": "Parchment that sticks up out of the pan could catch fire under the broiler, two readers warn, and one of them says it is likely to. The other had run it up the sides of the cake and was glad of it, because the topping puddled there a bit, but says not to leave much poking up.",
           "tried": [24],
           "said": [28],
           "change": [{"step": "prepare-pan", "replace": ["line the bottom with parchment paper, then butter the paper.", "line the bottom with parchment paper, then butter the paper. Do not let the paper stick up out of the pan, because it could catch fire under the broiler."]}]
@@ -154,7 +157,7 @@
           ]
         },
         {
-          "says": "One reader let the cake cool in its pan on a wire rack, then sliced and served it from the pan. There is no need to take the whole cake out, they say.",
+          "says": "One reader let the cake cool in its pan on a wire rack, then sliced and served it from the pan. There is no need to take the whole cake out, they say. As it cools, the topping firms up and is almost like caramel.",
           "tried": [20],
           "change": [{"step": "cool-cake", "replace": ["Transfer the cake to a wire rack to cool before serving.", "Transfer the cake, in its pan, to a wire rack to cool. Slice it and serve it from the pan."]}]
         },
@@ -167,7 +170,15 @@
           "said": [24],
           "change": [{"step": "add-milk", "replace": ["Pour the batter into the prepared pan.", "Pour the batter into the prepared pan. Tilt the pan and roll the batter around the entire outside edge, so that the cake has something to climb as it rises."]}]
         },
-        {"says": "Under the broiler, one reader’s topping took the full 4 minutes.", "tried": [20]},
+        {
+          "says": "One reader took the baked cake out, switched the oven to broil, spread the topping on and put the cake back in. Their topping took 4 minutes.",
+          "tried": [20],
+          "change": [
+            {"step": "broil-topping", "replace": ["When the cake is done, leave it in its pan and pour", "When the cake is done, take it out of the oven and switch the oven to broil. Leave the cake in its pan and pour"]},
+            {"step": "broil-topping", "replace": ["Place it under the broiler until the topping is bubbling and browned, 1 to 4 minutes.", "Place it under the broiler until the topping is bubbling and browned, about 4 minutes."]},
+            {"step": "broil-topping", "minutes": {"active": 4}}
+          ]
+        },
         {
           "says": "One reader passes on their mother’s advice for the broiling: keep your hand on the oven handle. If you let go and walk away, you will forget the cake and torch it.",
           "said": [31],
@@ -207,21 +218,21 @@
           ]
         },
         {
-          "says": "One reader used pecans in place of the coconut, and stirred in chocolate chips.",
+          "says": "One reader used pecans in place of the coconut.",
           "tried": [3],
           "change": [
             {"step": "make-topping", "item": "shredded coconut", "set": {"item": "pecans", "note": null, "also": null}},
-            {"step": "make-topping", "add": {"item": "semisweet chocolate chips", "note": "kind and amount not given"}},
             {"step": "make-topping", "replace": ["Make the coconut topping", "Make the pecan topping"]},
             {"step": "make-topping", "makes": "pecan topping"},
             {"step": "broil-topping", "item": "coconut topping", "remove": true},
             {"step": "broil-topping", "add": {"from": "pecan topping"}},
             {"step": "broil-topping", "replace": ["pour the coconut topping evenly", "pour the pecan topping evenly"]},
-            {"step": "broil-topping", "replace": ["turns fudgy, and the coconut toasts.", "turns fudgy."]},
+            {"step": "broil-topping", "replace": ["turns fudgy, and the coconut toasts and singes in spots.", "turns fudgy."]},
             {"step": "broil-topping", "replace": [" A few singed shreds of coconut are nice.", ""]},
-            {"step": "make-topping", "replace": ["stir in the coconut.", "stir in the pecans and chocolate chips."]}
+            {"step": "make-topping", "replace": ["stir in the coconut.", "stir in the pecans."]}
           ]
         },
+        {"says": "The same reader also stirred in chocolate chips. They do not say how many, or whether they went into the batter or the topping.", "tried": [3]},
         {
           "says": "One reader remembers sometimes using flaked almonds in place of the coconut, when they made this in home economics in the 1970s and called it butter crunch cake.",
           "tried": [26],
@@ -232,7 +243,7 @@
             {"step": "broil-topping", "item": "coconut topping", "remove": true},
             {"step": "broil-topping", "add": {"from": "almond topping"}},
             {"step": "broil-topping", "replace": ["pour the coconut topping evenly", "pour the almond topping evenly"]},
-            {"step": "broil-topping", "replace": ["turns fudgy, and the coconut toasts.", "turns fudgy."]},
+            {"step": "broil-topping", "replace": ["turns fudgy, and the coconut toasts and singes in spots.", "turns fudgy."]},
             {"step": "broil-topping", "replace": [" A few singed shreds of coconut are nice.", ""]},
             {"step": "make-topping", "replace": ["stir in the coconut.", "stir in the almonds."]}
           ]
@@ -279,9 +290,11 @@
         {"says": "One reader has a family friend’s recipe from the early 1960s that is almost the same, but uses nutmeg.", "said": [21]},
         {"says": "One reader served it with blueberries and ice cream on the side, and thinks a sprinkle of orange zest on top might also work.", "tried": [12]},
         {"says": "A first-time baker asked about adding cranberries to the batter. Another reader thinks they would be a very interesting addition.", "said": [14, 15]},
-        {"says": "One reader finds the cake better on the second day, when the caramelized topping seems to sink into it. They also say it freezes great.", "tried": [6]}
+        {"says": "One reader finds the cake better on the second day, when the caramelized topping seems to sink into it. They also say it freezes great.", "tried": [6]},
+        {"says": "Several readers found the cake quick or easy to make. One adds that most of the ingredients are already on hand, apart from the coconut.", "tried": [3, 4, 5, 6, 8, 16, 22, 27]},
+        {"says": "One family of three adults and two children ate the whole cake in one go.", "tried": [13]}
       ]
     }
   ],
-  "readersSkipped": [4, 7, 8, 11, 13, 16, 17, 18, 19, 27]
+  "readersSkipped": [11, 17, 18, 19]
 }

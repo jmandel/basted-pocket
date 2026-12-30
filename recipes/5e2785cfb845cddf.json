@@ -1,0 +1,317 @@
+{
+  "id": "5e2785cfb845cddf",
+  "sourceHash": "e024758a5473",
+  "recipes": [
+    {
+      "name": "Spicy Slow-Roasted Salmon With Cucumbers and Feta",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 30,
+      "equipment": [
+        {"item": "ovenproof skillet", "qty": "1", "grows": true, "note": "large enough to hold the salmon"},
+        {"item": "instant-read thermometer", "note": "if you have one, to check the salmon"}
+      ],
+      "steps": [
+        {
+          "id": "warm-oil",
+          "title": "Heat the oven and warm the spiced oil",
+          "instruction": "Heat the oven to 300°F. In an ovenproof skillet large enough to hold the salmon, combine the olive oil, red-pepper flakes, paprika, fennel seeds, coriander seeds, salt and pepper. Cook over low heat, stirring occasionally, until fragrant and just simmering, about 5 minutes.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "3/4 cup", "item": "extra-virgin olive oil"},
+            {"qty": "2 1/2 teaspoons", "item": "red-pepper flakes"},
+            {"qty": "1/2 teaspoon", "item": "smoked paprika"},
+            {"qty": "1 tablespoon", "item": "fennel seeds", "note": "crushed"},
+            {"qty": "1 tablespoon", "item": "coriander seeds", "note": "crushed"},
+            {"qty": "1 pinch", "item": "kosher salt"},
+            {"qty": "1 pinch", "item": "black pepper"}
+          ],
+          "makes": "spiced oil",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "bake-salmon",
+          "title": "Bake the salmon in the oil",
+          "instruction": "Pat the salmon dry, then sprinkle it with salt and place it in the spiced oil, flesh side up. Spoon some of the oil over the salmon. Bake, basting occasionally, until cooked through, 15 to 25 minutes. It is done when it flakes as you cut into it with a knife or fork, or when an instant-read thermometer in the thickest part reaches 120°F.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"qty": "1 (2-pound)", "item": "salmon fillet", "note": "skinless"},
+            {"item": "kosher salt", "note": "for sprinkling"},
+            {"from": "spiced oil"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Roasting salmon low and slow in a shallow pool of oil guarantees that it won’t overcook, and that it soaks up whatever flavors are swimming in the oil."},
+            {"kind": "or", "text": "You can make the salmon in advance, and eat it at room temperature."}
+          ],
+          "makes": ["roasted salmon", "chile oil"],
+          "source": ["2.1", "2.2", "2.3", "4.2", "intro.1"]
+        },
+        {
+          "id": "cut-cucumber",
+          "during": "bake-salmon",
+          "title": "Peel and cut the cucumber",
+          "instruction": "While the salmon roasts, peel the cucumber and cut it into bite-size pieces. Sprinkle with salt.",
+          "ingredients": [
+            {"or": [{"qty": "1 large", "item": "English cucumber"}, {"qty": "3", "item": "Persian cucumbers"}]},
+            {"item": "kosher salt", "note": "for sprinkling"}
+          ],
+          "makes": "salted cucumber",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Break up the salmon and serve",
+          "instruction": "Break the salmon into large pieces on a serving platter. Scatter the cucumber around the salmon, then top with the feta and parsley. Drizzle the chile oil from the skillet over everything, to taste. You will have more oil than you need, so dip bread into any that remains.",
+          "ingredients": [
+            {"from": "roasted salmon"},
+            {"from": "salted cucumber"},
+            {"qty": "4 ounces", "also": "about 1 cup", "item": "feta", "note": "crumbled"},
+            {"qty": "1/4 cup", "item": "fresh parsley", "note": "leaves"},
+            {"from": "chile oil", "note": "to taste"},
+            {"item": "bread", "note": "for dipping into any remaining oil"}
+          ],
+          "source": ["4.1", "4.3", "4.4", "4.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The dried chile, fennel and coriander give the buttery salmon a crunchy bite and a sneaky heat, and the feta adds a little more plushness. Serve it warm or at room temperature.",
+          "source": ["intro.2", "intro.3"]
+        },
+        {"title": "Storing", "text": "Store any leftover salmon in the oil for up to 2 days, so that it doesn’t dry out.", "source": ["intro.4"]}
+      ],
+      "readers": [
+        {
+          "says": "Several readers say the dish needs some acid. One was underwhelmed by the flavors, and called a squeeze of lemon the only saving grace. Another says it really needed lime juice to bring it alive.",
+          "tried": [5, 8, 16, 18, 21, 23]
+        },
+        {
+          "says": "Readers finished the dish with lemon. One says a squeeze on top of the salmon was amazing, one put fresh juice over the fish before serving, and one squeezed it over the cucumbers.",
+          "tried": [6, 18, 20, 22],
+          "change": [
+            {"step": "serve", "add": {"item": "lemon", "note": "for squeezing"}},
+            {"step": "serve", "replace": ["over everything, to taste.", "over everything, to taste. Finish with a squeeze of lemon."]}
+          ]
+        },
+        {
+          "says": "Three readers finished the dish with a squeeze of lime, one of them on the salmon and one over everything.",
+          "tried": [8, 17, 23],
+          "change": [
+            {"step": "serve", "add": {"item": "lime", "note": "for squeezing"}},
+            {"step": "serve", "replace": ["over everything, to taste.", "over everything, to taste. Finish with a squeeze of lime."]}
+          ]
+        },
+        {
+          "says": "One reader found the dish less than the sum of its parts, with nothing adding up to anything super special, though each part was good or fine. Lemon and more salt pumped it up.",
+          "tried": [21]
+        },
+        {
+          "says": "Two readers bake the salmon at 225°F, one for 40 minutes, a method learned from Jacques Pépin, and one for 45, after Samin Nosrat. One calls it melt-in-your-mouth tender, and the other says the texture is great. The first also uses much less oil.",
+          "tried": [7, 8],
+          "change": [
+            {"step": "warm-oil", "replace": ["Heat the oven to 300°F.", "Heat the oven to 225°F."]},
+            {"step": "bake-salmon", "replace": ["15 to 25 minutes", "40 to 45 minutes"]},
+            {"step": "bake-salmon", "minutes": {"wait": 40}}
+          ]
+        },
+        {
+          "says": "A half-pound piece was overcooked at 12 minutes for one reader, who says to give that size 8 minutes at most, and 1 1/2 to 2 pounds 15 minutes.",
+          "tried": [15]
+        },
+        {"says": "Several readers found the salmon perfectly cooked, or very moist and tender.", "tried": [5, 16, 24, 25, 28]},
+        {
+          "says": "One reader says salmon is done when its fat pops out over the whole fillet, including the thickest part, like white beads of sweat. They also think that with salmon and spices less is more, unless the fish is getting fishy, and that a little basil is nice.",
+          "said": [27]
+        },
+        {
+          "says": "One reader says to simmer the spices in the oil for quite a bit longer than the recipe calls for. They gave it 35 to 40 minutes on very low heat, careful not to burn it. The flavor was exceptional, and they didn’t need to add a thing.",
+          "tried": [9],
+          "change": [
+            {
+              "step": "warm-oil",
+              "replace": [
+                "Cook over low heat, stirring occasionally, until fragrant and just simmering, about 5 minutes.",
+                "Cook over very low heat, stirring occasionally, for 35 to 40 minutes, taking care not to let the spices burn."
+              ]
+            },
+            {"step": "warm-oil", "minutes": {"active": 35}}
+          ]
+        },
+        {
+          "says": "One reader let the oil infuse for 5 hours, and the dish was fabulous. They also added cumin and lemon juice. Another, who was underwhelmed by the flavors, would infuse the oil and let it sit before using it, to blend and intensify them.",
+          "tried": [22],
+          "said": [18],
+          "change": [
+            {"step": "warm-oil", "replace": ["just simmering, about 5 minutes.", "just simmering, about 5 minutes. Let the oil infuse for 5 hours before you bake the salmon."]},
+            {"step": "warm-oil", "minutes": {"active": 5, "wait": 300}}
+          ]
+        },
+        {
+          "says": "One reader doubled the fennel and coriander seeds and added a tablespoon of cumin. They toasted the spices in a dry skillet, ground them gently in a mortar and pestle, warmed them in the oil and let it infuse for half an hour. They call it a total keeper.",
+          "tried": [17],
+          "change": [
+            {"step": "warm-oil", "item": "fennel seeds", "set": {"qty": "2 tablespoons", "note": null}},
+            {"step": "warm-oil", "item": "coriander seeds", "set": {"qty": "2 tablespoons", "note": null}},
+            {"step": "warm-oil", "add": {"qty": "1 tablespoon", "item": "cumin seeds"}},
+            {
+              "step": "warm-oil",
+              "replace": [
+                "In an ovenproof skillet large enough",
+                "Toast the spices in a dry skillet, then grind them gently in a mortar and pestle. In an ovenproof skillet large enough"
+              ]
+            },
+            {"step": "warm-oil", "replace": ["fennel seeds, coriander seeds, salt and pepper", "ground fennel, coriander and cumin, salt and pepper"]},
+            {"step": "warm-oil", "replace": ["just simmering, about 5 minutes.", "just simmering, about 5 minutes. Let the oil infuse for half an hour before you bake the salmon."]},
+            {"step": "warm-oil", "minutes": {"active": 5, "wait": 30}}
+          ]
+        },
+        {
+          "says": "Three readers added cumin to the oil. Two used a tablespoon, one of them after reading the other notes, and one used some ground cumin.",
+          "tried": [17, 22, 26],
+          "change": [
+            {"step": "warm-oil", "add": {"qty": "1 tablespoon", "item": "cumin", "unclear": true}},
+            {"step": "warm-oil", "replace": ["coriander seeds, salt and pepper", "coriander seeds, cumin, salt and pepper"]}
+          ]
+        },
+        {
+          "says": "One reader had cumin and used it in place of the coriander. It was very good.",
+          "tried": [12],
+          "change": [
+            {"step": "warm-oil", "item": "coriander seeds", "set": {"item": "cumin", "note": null, "unclear": true}},
+            {"step": "warm-oil", "replace": ["coriander seeds", "cumin"]}
+          ]
+        },
+        {
+          "says": "One reader had no coriander and used garam masala, and it was delicious.",
+          "tried": [4],
+          "change": [
+            {"step": "warm-oil", "item": "coriander seeds", "set": {"item": "garam masala", "note": null}},
+            {"step": "warm-oil", "replace": ["coriander seeds", "garam masala"]}
+          ]
+        },
+        {
+          "says": "One reader finds the texture and potency of crushed coriander seeds off-putting, and used ground coriander. Crushed fennel seeds are fine with them.",
+          "tried": [26],
+          "change": [
+            {"step": "warm-oil", "item": "coriander seeds", "set": {"item": "ground coriander", "note": null}},
+            {"step": "warm-oil", "replace": ["coriander seeds", "ground coriander"]}
+          ]
+        },
+        {"says": "One reader had no coriander seeds and used fresh cilantro. They may have been heavy on the seasonings, and found the dish absolutely delicious.", "tried": [6]},
+        {
+          "says": "One reader had no fennel and used Italian seasoning. It was very good.",
+          "tried": [1],
+          "change": [
+            {"step": "warm-oil", "item": "fennel seeds", "set": {"item": "Italian seasoning", "note": null}},
+            {"step": "warm-oil", "replace": ["fennel seeds", "Italian seasoning"]}
+          ]
+        },
+        {
+          "says": "One reader had no fennel seeds, and the dish was still tasty.",
+          "tried": [14],
+          "change": [
+            {"step": "warm-oil", "item": "fennel seeds", "remove": true},
+            {"step": "warm-oil", "replace": ["paprika, fennel seeds, coriander seeds", "paprika, coriander seeds"]}
+          ]
+        },
+        {
+          "says": "One reader added jalapeño peppers, and found the dish very good.",
+          "tried": [14],
+          "change": [
+            {"step": "warm-oil", "add": {"item": "jalapeño", "note": "amount not given"}},
+            {"step": "warm-oil", "replace": ["salt and pepper.", "jalapeño, salt and pepper."]}
+          ]
+        },
+        {"says": "One reader used slightly more red-pepper flakes and smoked paprika, for more heat.", "tried": [26]},
+        {"says": "Two readers thought the heat or the spice balance was right as it is.", "tried": [8, 24]},
+        {
+          "says": "One reader added lemon zest and chile paste to the oil, and says it won’t get too spicy. They also spooned the spices from the oil over the fish when plating.",
+          "tried": [20],
+          "change": [
+            {"step": "warm-oil", "add": {"item": "lemon zest", "note": "amount not given"}},
+            {"step": "warm-oil", "add": {"item": "chile paste", "note": "amount not given"}},
+            {"step": "warm-oil", "replace": ["salt and pepper.", "lemon zest, chile paste, salt and pepper."]},
+            {"step": "serve", "replace": ["over everything, to taste.", "over everything, to taste, and spoon the spices from the oil over the fish."]}
+          ]
+        },
+        {"says": "Be careful not to burn the crushed pepper, one reader warns.", "said": [11]},
+        {
+          "says": "One reader makes a very similar dish with touches of Indian spices, one version with onion seeds. They call paprika, red chiles and a cilantro garnish a must.",
+          "said": [19]
+        },
+        {
+          "says": "One reader, who has made this several times, uses much less oil, maybe 1/4 cup. They also bake the salmon at a lower temperature, 225°F.",
+          "tried": [7],
+          "change": [{"step": "warm-oil", "item": "extra-virgin olive oil", "set": {"qty": "1/4 cup"}}]
+        },
+        {
+          "says": "One reader saves the spiced oil in a jar in the refrigerator, for a seafood dish, toasted bread or a seafood dip. They have made the salmon weekly for 4 weeks with different herbs.",
+          "tried": [28]
+        },
+        {
+          "says": "One reader cooked the salmon sous vide with the oil mixture, at 122°F for 1 hour. They dressed a cucumber, peeled in stripes, with 3 tablespoons of the oil and 2 tablespoons of white wine vinegar for acid, and used sheep’s milk feta for a brighter flavor. It was fantastic over hot rice pilaf, for the contrast in temperature.",
+          "tried": [29]
+        },
+        {
+          "says": "One reader, who has made this “a thousand times,” uses labneh in place of the feta and adds preserved lemons.",
+          "tried": [13],
+          "change": [
+            {"step": "serve", "item": "feta", "set": {"item": "labneh", "note": null}},
+            {"step": "serve", "add": {"item": "preserved lemons", "note": "amount not given"}},
+            {"step": "serve", "replace": ["the feta and parsley", "the labneh, preserved lemons and parsley"]}
+          ]
+        },
+        {
+          "says": "One reader used diced fresh basil in place of the parsley.",
+          "tried": [20],
+          "change": [
+            {"step": "serve", "item": "fresh parsley", "set": {"item": "fresh basil", "note": "diced"}},
+            {"step": "serve", "replace": ["feta and parsley", "feta and basil"]}
+          ]
+        },
+        {
+          "says": "Two readers mixed scallions into the cucumber.",
+          "tried": [6, 20],
+          "change": [
+            {"step": "cut-cucumber", "add": {"item": "scallions", "note": "diced, amount not given"}},
+            {"step": "cut-cucumber", "replace": ["Sprinkle with salt.", "Sprinkle with salt and mix in the scallions."]}
+          ]
+        },
+        {"says": "One reader added the feta and balsamic vinegar to the cucumbers, and another added the last of the summer’s Sungold tomatoes.", "tried": [17, 24]},
+        {"says": "One reader served the salmon with a simple salad of cucumber, watermelon and feta, dressed with only lime juice.", "tried": [8]},
+        {"says": "One reader added pickled red onions, for acid. Another may pickle some red onion to go with the cucumbers next time.", "tried": [23], "said": [5],
+          "change": [
+            {"step": "serve", "add": {"item": "pickled red onions", "note": "amount not given"}},
+            {"step": "serve", "replace": ["the feta and parsley", "the feta, parsley and pickled red onions"]}
+          ]},
+        {
+          "says": "In winter, with cucumbers out of season, one reader looked for something else crunchy and settled on a mix of endive, escarole and radicchio.",
+          "tried": [3],
+          "change": [
+            {"step": "cut-cucumber", "item": "English cucumber", "remove": true},
+            {"step": "cut-cucumber", "add": {"item": "endive", "note": "amount not given"}},
+            {"step": "cut-cucumber", "add": {"item": "escarole", "note": "amount not given"}},
+            {"step": "cut-cucumber", "add": {"item": "radicchio", "note": "amount not given"}},
+            {"step": "cut-cucumber", "replace": ["Peel and cut the cucumber", "Cut the crunchy greens"]},
+            {"step": "cut-cucumber", "replace": ["peel the cucumber and cut it into bite-size pieces", "cut the endive, escarole and radicchio into bite-size pieces"]},
+            {"step": "cut-cucumber", "makes": "salted greens"},
+            {"step": "serve", "item": "salted cucumber", "set": {"from": "salted greens"}},
+            {"step": "serve", "replace": ["Scatter the cucumber", "Scatter the greens"]}
+          ]
+        },
+        {"says": "Readers served it with greens: over baby kale for a full meal, on a bed of mixed greens on each plate, and with greens on a separate dish with the feta and cucumber.", "tried": [4, 16, 23]},
+        {
+          "says": "Readers served it with couscous, one of them with pine nuts in it, over brown rice or rice pilaf, and with roasted baby potatoes. One suggests a bed of orzo with some of the spiced oil spooned over it, and cherry tomatoes on the side if you like them. The one who had potatoes says it is delicious with a glass of chilled rosé.",
+          "tried": [5, 9, 20, 24, 29],
+          "said": [2]
+        },
+        {
+          "says": "Two readers brought the extra spiced oil to the table, one to spoon over everything and one in a small bowl for dipping homemade no-knead bread with black olives. Another will include bread next time.",
+          "tried": [5, 23],
+          "said": [4]
+        },
+        {"says": "One reader ate the salmon warm, and thinks it would be equally tasty chilled in a salad. Another says it is probably best at room temperature.", "tried": [25], "said": [10]}
+      ]
+    }
+  ]
+}

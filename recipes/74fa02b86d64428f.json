@@ -88,9 +88,10 @@
       ],
       "readers": [
         {
-          "says": "Several readers who made it did not care for the flavor. Two did not like the taste of the spinach, which one of them calls an earthy, verdant tang. Reheating the soup the next day did not cut the raw spinach taste for that reader. Another found the flavors confusing, though the soup was healthy and easy. A fourth thought the mix of lentils and “mirin” was a little strange. Mirin is not in the recipe, and another reader asks whether they meant miso.",
+          "says": "Several readers who made it did not care for the flavor. One liked how the spinach looked but found its flavor off-putting. Another got an earthy, verdant tang from it that was not bad, but not particularly delicious either, and heating the soup the next day did not cut the raw spinach taste. A third found the flavors confusing, though the soup was healthy and easy. A fourth thought the mix of lentils and “mirin” was a little strange. Two readers point out that there is no mirin in the recipe, and one of them asks whether they meant miso. On the other side, one reader liked the miso and spinach together.",
           "tried": [4, 5, 8, 27],
-          "said": [17]
+          "said": [17, 21],
+          "against": [3]
         },
         {
           "says": "One reader who found the flavor of the spinach off-putting has an idea for next time. They would leave it out of the blender, blend about a cup of the soup with the lime, ginger, serrano, miso and so on instead, and have a spinach salad on the side.",
@@ -106,7 +107,7 @@
           ]
         },
         {
-          "says": "One reader followed the amounts exactly and found the soup way too watery. Another disliked the texture, with gloppy overcooked rice and watery vegetables. A third says 6 cups of water seems like too much if you plan to eat within 10 minutes, without waiting for the soup to thicken.",
+          "says": "One reader followed the amounts exactly and found the soup way too watery. Another thought the flavor was OK but the texture unpleasant, with gloppy overcooked rice and watery vegetables. A third says 6 cups of water seems like too much if you plan to eat within 10 minutes, without waiting for the soup to thicken.",
           "tried": [7, 12],
           "said": [10]
         },
@@ -115,7 +116,7 @@
           "tried": [25]
         },
         {
-          "says": "It needs a bit more umami, one reader says. They suggest adding kombu to the rice and lentils, or trying a splash of mirin or coconut oil.",
+          "says": "It needs a bit more umami, one reader says. They suggest adding kombu to the rice and lentils, or trying a splash of mirin or coconut oil. They are not sure they will make the soup again.",
           "tried": [13],
           "change": [
             {"step": "simmer-lentils", "add": {"item": "kombu", "note": "amount not given"}},
@@ -141,7 +142,7 @@
             {"step": "blend-greens", "replace": [" If it is not, blend in more chile until it is.", ""]},
             {"step": "finish-soup", "add": {"qty": "3 tablespoons", "item": "soy sauce"}},
             {"step": "finish-soup", "add": {"qty": "1 tablespoon", "item": "toasted sesame oil", "note": "to mix in"}},
-            {"step": "finish-soup", "replace": ["Stir in the blended greens.", "Stir in the blended greens, the soy sauce and the tablespoon of sesame oil."]}
+            {"step": "finish-soup", "replace": ["flavor vibrant.", "flavor vibrant. Stir in the soy sauce and the tablespoon of sesame oil."]}
           ]
         },
         {
@@ -195,12 +196,12 @@
             {"step": "finish-soup", "add": {"from": "simmered lentils and farro"}},
             {"step": "finish-soup", "add": {"qty": "1 cup", "item": "coconut milk"}},
             {"step": "finish-soup", "add": {"item": "feta", "note": "crumbled, for serving"}},
-            {"step": "finish-soup", "replace": ["Stir in the blended greens.", "Stir in the blended greens and the coconut milk."]},
+            {"step": "finish-soup", "replace": ["flavor vibrant.", "flavor vibrant. Stir in the coconut milk."]},
             {"step": "finish-soup", "replace": ["topped with the mushrooms,", "topped with the mushrooms, feta,"]}
           ]
         },
         {
-          "says": "A teaspoon of cumin as a finisher helped immensely, one reader found.",
+          "says": "A teaspoon of cumin as a finisher helped immensely, found one reader, who calls the recipe excellent.",
           "tried": [15],
           "change": [
             {"step": "finish-soup", "add": {"qty": "1 teaspoon", "item": "ground cumin"}},
@@ -216,7 +217,7 @@
           ]
         },
         {
-          "says": "One reader tried garnishes of yogurt with chopped fresh mint, and lime with mint, before landing on a spoonful of crème fraîche and a sprinkling of good feta. That perked up the flavors nicely, but it was a departure from the miso.",
+          "says": "One reader tried garnishes of yogurt with chopped fresh mint, and lime with mint, before landing on a spoonful of crème fraîche and a sprinkling of good feta. That perked up the flavors nicely, but it was a departure from the miso. Overall, they call it a good, healthy soup that did not knock their socks off.",
           "tried": [11],
           "change": [
             {"step": "finish-soup", "add": {"item": "crème fraîche", "note": "a spoonful, for serving"}},
@@ -230,15 +231,16 @@
           "change": [
             {"step": "brown-mushrooms", "removeStep": true},
             {"step": "finish-soup", "item": "browned mushrooms", "remove": true},
-            {"step": "finish-soup", "replace": ["topped with the mushrooms, a squeeze", "topped with a squeeze"]}
+            {"step": "finish-soup", "replace": ["topped with the mushrooms, a squeeze", "topped with a squeeze"]},
+            {"recipe": {"equipment": [{"item": "medium or large pot with a lid", "qty": "1"}, {"item": "blender"}]}}
           ]
         },
         {"says": "One reader added silken tofu, along with double the ginger, and found the soup really delicious.", "tried": [1], "change": [
           {"step": "finish-soup", "add": {"item": "silken tofu", "note": "amount not given"}},
-          {"step": "finish-soup", "replace": ["Stir in the blended greens.", "Stir in the blended greens and add the tofu."]}
+          {"step": "finish-soup", "replace": ["flavor vibrant.", "flavor vibrant. Add the tofu."]}
         ]},
         {
-          "says": "Readers used brown rice of several kinds. Brown basmati and the lentils cooked nicely within 20 minutes on a gas stove for one, and short-grain brown rice with green lentils turned out amazing for another. One let the brown rice cook for a bit before adding the lentils.",
+          "says": "Readers used brown rice of several kinds. Brown basmati and the lentils cooked nicely within 20 minutes on a gas stove for one, and short-grain brown rice with green lentils turned out amazing for another, though they plan to use the white rice next time. One let the brown rice cook for a bit before adding the lentils, and that turned out great.",
           "tried": [18, 23, 25, 30],
           "change": [{"step": "simmer-lentils", "item": "long-grain white rice", "set": {"item": "brown rice"}}]
         },
@@ -278,10 +280,10 @@
           "tried": [11],
           "said": [13]
         },
-        {"says": "Readers found the soup filling.", "tried": [24, 30]},
-        {"says": "One reader made it for his wife when she had a cold. It was really energizing, and cleared her nose perfectly.", "tried": [2]}
+        {"says": "Two readers found the soup very tasty and filling, and one of them also found it very easy.", "tried": [24, 30]},
+        {"says": "One reader made it for their wife when she had a cold. It was really energizing, and the nasal clearing worked perfectly.", "tried": [2]}
       ]
     }
   ],
-  "readersSkipped": [6, 14, 19, 21, 26, 29]
+  "readersSkipped": [6, 14, 19, 26, 29]
 }

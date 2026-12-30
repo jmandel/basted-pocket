@@ -151,42 +151,21 @@
         }
       ],
       "readers": [
-        {
-          "says": "It is worth seeking out the kashk and the reshteh, two readers say. One has made the soup several times and says they really make it, though it is worth making either way. The other made an identical recipe in a Persian cooking class, with a teacher born in Iran. They say these ingredients are what make it so good, and suggest trying it at least once as written.",
-          "tried": [1, 4]
-        },
-        {
-          "says": "Several readers used canned beans, or a mix of canned and dried, and liked the soup. One has used dried, canned and both together, and it always turns out great. Another says a mix of soaked and canned beans cuts down on the time.",
-          "tried": [1, 6, 8, 11]
-        },
+        {"says": "It truly is worth seeking out the kashk and the noodles, says one reader who has made the soup several times, because they really make it. It is still worth making either way.", "tried": [1]},
+        {"says": "One reader made an identical recipe in a Persian cooking class, with a teacher born in Iran, and found it one of the most interesting and delicious soups they have ever eaten. They would not improvise, because the specific elements are what make it so good, though reshteh and kashk have reasonable replacements if you cannot get them. They suggest trying it at least once as written.", "tried": [4]},
+        {"says": "Several readers used canned beans and liked the soup. One has made it with dried beans, canned beans and a mixture of the two, and it always turns out great.", "tried": [1, 8, 11]},
+        {"says": "Do not be put off by the cooking time, one reader says. To cut it down, you can use a mix of soaked and canned beans, and substitute other beans as you wish.", "said": [6]},
         {
           "says": "If you use canned beans, one reader says, you will probably want to add them at the same time as the pasta, so that they do not overcook and fall apart too much. That reader used canned beans and red lentils, and both cut down on the cooking time.",
-          "tried": [8]
+          "said": [8]
         },
-        {
-          "says": "One reader cooked the soup in an Instant Pot. They soaked the beans for 8 hours instead of overnight. After adding them to the browned onion and garlic, they put in only 6 cups of water, pressure cooked for 11 minutes and let the pressure release naturally for 10. The beans and lentils were perfectly tender but still intact.",
-          "tried": [5],
-          "change": [
-            {"step": "soak-beans", "replace": ["Soak the chickpeas and beans overnight, then drain them.", "Soak the chickpeas and beans for 8 hours, then drain them."]},
-            {"step": "soak-beans", "replace": ["Soak the chickpeas and beans overnight", "Soak the chickpeas and beans for 8 hours"]},
-            {"step": "soak-beans", "minutes": {"wait": 480}},
-            {"step": "brown-onions", "replace": ["Heat the oil in a large pot over medium heat.", "Heat the oil in an Instant Pot."]},
-            {"step": "simmer-beans", "replace": ["Simmer the lentils and beans for 35 to 45 minutes", "Pressure cook the lentils and beans"]},
-            {"step": "simmer-beans", "item": "water", "set": {"qty": "6 cups"}},
-            {"step": "simmer-beans", "replace": [
-              "and bring to a boil over high heat. Reduce the heat to medium-low and simmer gently, skimming off any foam that rises to the top, until the beans and chickpeas are almost cooked through but still have a bite to them, 35 to 45 minutes. This may take longer, depending on how old your beans are and how long they were soaked.",
-              "and pressure cook for 11 minutes. Let the pressure release naturally for 10 minutes. The beans and lentils should be tender but still intact."
-            ]},
-            {"step": "simmer-beans", "minutes": {"active": 1, "wait": 21}},
-            {"step": "simmer-beans", "replace": ["while the beans simmer", "while the beans cook"]}
-          ]
-        },
+        {"says": "One reader cooked the soup in an Instant Pot. They soaked the beans for 8 hours instead of overnight. After adding them to the browned onion and garlic, they put in only 6 cups of water, pressure cooked for 11 minutes and let the pressure release naturally for 10. The beans and lentils were perfectly tender but still intact.", "tried": [5], "change": [{"step": "soak-beans", "replace": ["Soak the chickpeas and beans overnight, then drain them.", "Soak the chickpeas and beans for 8 hours, then drain them."]}, {"step": "soak-beans", "replace": ["Soak the chickpeas and beans overnight", "Soak the chickpeas and beans for 8 hours"]}, {"step": "soak-beans", "minutes": {"wait": 480}}, {"step": "brown-onions", "replace": ["Heat the oil in a large pot over medium heat.", "Heat the oil in an Instant Pot."]}, {"step": "simmer-beans", "replace": ["Simmer the lentils and beans for 35 to 45 minutes", "Pressure cook the lentils and beans"]}, {"step": "simmer-beans", "item": "water", "set": {"qty": "6 cups"}}, {"step": "simmer-beans", "replace": ["and bring to a boil over high heat. Reduce the heat to medium-low and simmer gently, skimming off any foam that rises to the top, until the beans and chickpeas are almost cooked through but still have a bite to them, 35 to 45 minutes. This may take longer, depending on how old your beans are and how long they were soaked.", "and pressure cook for 11 minutes. Let the pressure release naturally for 10 minutes. The beans and lentils should be tender but still intact."]}, {"step": "simmer-beans", "minutes": {"active": 1, "wait": 21}}, {"step": "simmer-beans", "replace": ["while the beans simmer", "while the beans cook"]}, {"recipe": {"equipment": [{"item": "Instant Pot", "qty": "1", "grows": true}, {"item": "medium skillet", "qty": "1", "grows": true}]}}]},
         {
           "says": "One reader found the soup bland, and a lot of work for that. They say the broth really needs chicken broth or miso to push it.",
           "tried": [3]
         },
         {
-          "says": "One reader used chicken stock, along with different beans, red lentils and kale, because that was what they had. It still turned out so good.",
+          "says": "One reader used chicken stock, along with different beans, red lentils and kale, because that was what they had. They still found it very good, and call it filling, bright, comforting and healthy.",
           "tried": [8],
           "change": [
             {"step": "simmer-beans", "item": "water", "set": {"item": "chicken stock"}},
@@ -226,7 +205,7 @@
           ]
         },
         {
-          "says": "One reader threw in some cilantro that they happened to have.",
+          "says": "One reader threw in some cilantro that they happened to have, and used canned beans. They found the soup hearty and filling without being heavy.",
           "tried": [11],
           "change": [
             {"step": "add-noodles", "add": {"item": "cilantro", "note": "amount not given"}},
