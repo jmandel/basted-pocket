@@ -4,6 +4,8 @@
  *   bun run recipes todo              links with missing or odd recipe data, and links with no recipe file
  *   bun run recipes source <id>       what the scraper saved for a link (--live reads the page again)
  *   bun run recipes check [id...]     compare recipe files with their source
+ *   bun run recipes foods [--all]     saved ingredient lines that name no food in config/foods.json; --all shows every match
+ *   bun run recipes weights           which recipe amounts can be turned into grams, and how the food table compares
  *   bun run recipes misfits           what the format could not say cleanly, from every file
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs';
@@ -11,8 +13,9 @@ import {
   buildEntry, eachBought, findRecipes, hashRecipes, isChoice, isMade, loadOverlay, loadScraped, madeBy, plainText, readableText, shoppingList,
   type Bought, type Made, type Overlay, type Recipe,
 } from './new/data.ts';
-import { catalogErrors, findFood, FOODS, lineage } from './new/foods.ts';
+import { catalogErrors, findFood, FOODS, foodsIn, lineage } from './new/foods.ts';
 import { parseAmount } from './new/scale.ts';
+import { grams, ML } from './new/weights.ts';
 import { parseLinksMarkdown } from './parseLinks.ts';
 
 const links = (() => {
@@ -266,6 +269,25 @@ function check(overlay: Overlay, id: string): Result {
   return { errors: [...new Set(errors)], unknownFoods: [...unknown] };
 }
 
+/** Weights per cup in lines that give both, such as "1 cup/126 grams all-purpose flour", by the food's plain name. */
+function savedWeights(): Map<string, number[]> {
+  const both = new RegExp(`^(${AMOUNT.source})\\s*(cups?|tablespoons?|tbsp)\\s*(?:packed\\s*)?[/(]\\s*(?:about )?(\\d+(?:\\.\\d+)?)\\s*(?:grams?|g)\\)?\\s+(.+)`, 'i');
+  const state = /^(?:packed|cold|warm|hot|softened|melted|room-temperature|freshly|king arthur|unbleached) /i;
+  const weights = new Map<string, number[]>();
+  for (const l of links) {
+    for (const { item } of findRecipes(loadScraped(l.id)).flatMap(r => r.lines!)) {
+      const m = item.match(both);
+      if (!m) continue;
+      let name = m[4]!.toLowerCase().replace(/\s*[,(;].*/, '').replace(/ or .*/, '').trim();
+      while (state.test(name)) name = name.replace(state, '');
+      const cups = parseAmount(m[1]!.trim()) * (/^c/i.test(m[2]!) ? ML.cup! : ML.tablespoon!) / ML.cup!;
+      const key = findFood(name) ?? name;
+      weights.set(key, [...(weights.get(key) ?? []), Math.round(Number(m[3]) / cups)].sort((a, b) => a - b));
+    }
+  }
+  return weights;
+}
+
 const [command, ...args] = process.argv.slice(2);
 if (command === 'source' && args[0]) {
   await source(args[0], args.includes('--live'));
@@ -283,6 +305,38 @@ if (command === 'source' && args[0]) {
   if (unknown.size) console.log(`Foods to add to config/foods.json:\n  ${[...unknown].map(([food, at]) => `${food} (${at.join(', ')})`).join('\n  ')}`);
   console.log(`${ids.length - failed} of ${ids.length} recipe files pass`);
   process.exit(failed || catalogErrors.length ? 1 : 0);
+} else if (command === 'foods') {
+  const lines = new Map<string, number>();
+  for (const l of links) for (const { item } of findRecipes(loadScraped(l.id)).flatMap(r => r.lines!)) lines.set(item, (lines.get(item) ?? 0) + 1);
+  let named = 0;
+  for (const [line, times] of [...lines].sort((a, b) => a[0].localeCompare(b[0]))) {
+    const foods = foodsIn(line);
+    if (foods.length) named += times;
+    if (!foods.length || args.includes('--all')) console.log(`${line}${foods.length ? `  [${foods.join(', ')}]` : ''}`);
+  }
+  const all = [...lines.values()].reduce((a, b) => a + b, 0);
+  console.log(`${named} of ${all} saved ingredient lines name a food in the catalog (${Object.keys(FOODS).length} foods)`);
+} else if (command === 'weights') {
+  let total = 0;
+  const missing = new Map<string, Set<string>>();
+  for (const file of readdirSync('recipes').filter(f => f.endsWith('.json'))) {
+    for (const i of (loadOverlay(file.replace('.json', ''))!.recipes ?? []).flatMap(r => r.steps).flatMap(s => s.ingredients ?? [])) {
+      for (const b of isMade(i) ? [] : eachBought(i)) {
+        if (!b.qty) continue;
+        total++;
+        if (!grams(b)) missing.set(findFood(b.item) ?? b.item, (missing.get(findFood(b.item) ?? b.item) ?? new Set()).add(b.qty));
+      }
+    }
+  }
+  const lost = [...missing.values()].reduce((n, s) => n + s.size, 0);
+  if (missing.size) console.log(`Cannot be turned into grams:\n  ${[...missing].map(([food, amounts]) => `${food}: ${[...amounts].join('; ')}`).join('\n  ')}`);
+  console.log(`${total - lost} of ${total} amounts can be turned into grams`);
+  // A wide gap means a wrong entry in the table, a wrong line in a recipe, or a source that rounds a cup to 8 ounces.
+  for (const [food, cups] of savedWeights()) {
+    const table = FOODS[food] && grams({ qty: '1 cup', item: FOODS[food]!.name });
+    const saved = cups[Math.floor(cups.length / 2)]!;
+    if (table && Math.abs(saved - table.low) / table.low > 0.1) console.log(`${food}: the table says ${Math.round(table.low)} g a cup, ${cups.length} saved recipes say ${saved}`);
+  }
 } else if (command === 'misfits') {
   let count = 0;
   for (const file of readdirSync('recipes').filter(f => f.endsWith('.json'))) {
@@ -300,5 +354,5 @@ if (command === 'source' && args[0]) {
   console.log(`\n${rows.length - open.length} links have a recipe file. ${open.filter(r => r.found.length).length} of the other ${open.length} have missing or odd data.`);
   if (args.includes('--all')) console.log(open.filter(r => !r.found.length).map(r => `${r.l.id}  ${r.entry.title}`).join('\n'));
 } else {
-  console.log('Usage: bun run recipes todo | source <id> [--live] | check [id...] | misfits');
+  console.log('Usage: bun run recipes todo | source <id> [--live] | check [id...] | misfits | foods | weights');
 }

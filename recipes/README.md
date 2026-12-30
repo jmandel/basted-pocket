@@ -11,6 +11,8 @@ bun run recipes todo                 # links with missing or odd recipe data; --
 bun run recipes source <id>          # everything the scraper saved for a link
 bun run recipes source <id> --live   # also reads the page now, and keeps it in recipes/sources/
 bun run recipes check [id...]        # compare recipe files with their source
+bun run recipes foods                # saved ingredient lines that name no food in the catalog
+bun run recipes weights              # which amounts can be turned into grams
 bun run recipes misfits              # what the format could not say cleanly, from every file
 bun run generate                     # build the site; recipe pages are in dist/new
 ```
@@ -99,6 +101,14 @@ Record it whenever you had to bend something: an amount left in a sentence, a no
 
 `config/foods.json` says what each food is, apart from how a recipe words it. `kind` ties varieties together: kosher salt and fine salt are kinds of salt. `aka` holds other names, and `aisle`, `contains` (allergens) and `staple` serve shopping. Parts get their own entry with a `kind`: lemon juice is a kind of lemon, egg yolk a kind of egg. Avoid a name that means two things: "coriander" is a leaf in Britain and a seed in America.
 
+Two reference tables in the same file turn amounts into weights:
+
+- **`density`** is grams per milliliter, by form when that matters: `{ "chopped": 0.68, "sliced": 0.49 }`.
+- **`weights`** is grams for one, by size or by the unit recipes count in: `{ "medium": 110, "large": 150 }`, `{ "clove": 3 }`. Put the usual one first.
+- **`weighed`** says where they come from, such as `"USDA 170000"`, the food's number in USDA FoodData Central. A US cup is 236.588 ml.
+
+A weight the recipe itself gives always wins over the tables. Varieties use their broader food's numbers unless they have their own.
+
 ## What `check` can and cannot see
 
 It ties each source ingredient to its own food and amount, and compares every measured amount, temperature and time in both directions, so it catches things lost, changed or made up. It lists foods the catalog lacks without failing the file. It cannot see an ingredient in the wrong step, a lost warning, or a step that is hard to follow. If it is wrong about a file, leave the file true to its source and report it. Never bend a recipe to pass.
@@ -114,5 +124,5 @@ If a source cannot be read, leave the link without a file. Never fill gaps from 
 
 ## Planned
 
-- **Units:** a switch between cups and grams. It needs a weight per cup for each food in `config/foods.json`, taken from the saved recipes that give both ("1 cup/126 grams all-purpose flour"). 212 saved lines do, for 96 foods, and they agree closely.
+- **Units:** a switch between cups and grams, using the tables below. `recipes weights` shows how many amounts can be converted.
 - **Counts in sentences:** numbers that should scale but sit in the instruction, such as "divide into 16 pieces". See `recipes misfits`.

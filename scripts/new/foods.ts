@@ -11,6 +11,12 @@ export interface Food {
   contains?: string[];
   /** Usually already in the kitchen. */
   staple?: boolean;
+  /** Grams per milliliter. By form when that matters, the usual form first: { "chopped": 0.68, "sliced": 0.49 }. */
+  density?: number | Record<string, number>;
+  /** Grams of one, by size or by unit: { "medium": 110, "large": 150 }, { "clove": 3 }. The first is used when none is named. */
+  weights?: Record<string, number>;
+  /** Where density and weights come from, such as "USDA 170000". */
+  weighed?: string;
 }
 
 export const FOODS: Record<string, Food> = JSON.parse(readFileSync('config/foods.json', 'utf8'));
@@ -32,6 +38,21 @@ for (const [key, food] of Object.entries(FOODS)) {
 export function findFood(item: string): string | undefined {
   const name = plain(item);
   return byName.get(name) ?? byName.get(name.replace(/s$/, '')) ?? byName.get(name.replace(/es$/, '')) ?? byName.get(name.replace(/ies$/, 'y'));
+}
+
+const patterns = [...byName].map(([name, key]) => ({ key, name, find: new RegExp(`(?<![a-z-])${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?:e?s)?(?![a-z])`) })).sort((a, b) => b.name.length - a.name.length);
+
+/** Foods named in a scraped ingredient line, longest names first, so "cream cheese" is not cream. */
+export function foodsIn(line: string): string[] {
+  let rest = plain(line);
+  const found: Array<{ key: string; at: number }> = [];
+  for (const { key, find } of patterns) {
+    const m = rest.match(find);
+    if (!m) continue;
+    found.push({ key, at: m.index! });
+    rest = rest.replace(find, x => ' '.repeat(x.length));
+  }
+  return found.sort((a, b) => a.at - b.at).map(f => f.key);
 }
 
 /** The food's key followed by every broader food above it. */
