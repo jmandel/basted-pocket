@@ -171,7 +171,7 @@ export interface Change {
   removeStep?: boolean;
   /** A new name for what the step makes. */
   makes?: Step['makes'];
-  /** Words in the title or instruction, and what to put in their place. */
+  /** Words in the title, instruction or an aside, and what to put in their place. */
   replace?: [string, string];
   item?: string;
   /** New values for the fields of that ingredient; null takes a field away. */
@@ -201,7 +201,9 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
       const [from, to] = c.replace;
       const field = step.instruction.includes(from) ? 'instruction' : step.title?.includes(from) ? 'title' : undefined;
       if (field) step[field] = step[field]!.replace(from, to);
-      else failed.push(c);
+      const aside = field ? undefined : step.asides?.find(x => x.text.includes(from));
+      if (aside) aside.text = aside.text.replace(from, to);
+      if (!field && !aside) failed.push(c);
     } else if (c.add) (step.ingredients ??= []).push(c.add);
     else if (at < 0) failed.push(c);
     else if (c.remove) step.ingredients!.splice(at, 1);

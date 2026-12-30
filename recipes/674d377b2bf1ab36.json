@@ -1,0 +1,131 @@
+{
+  "id": "674d377b2bf1ab36",
+  "sourceHash": "fc56727f3c6c",
+  "corrections": ["The page lists 30 minutes of active time but 15 minutes in total. The total is used here, because the author also says the soup takes only about 15 minutes."],
+  "misfits": [
+    {
+      "source": "just cooked (about 30 seconds for meat or 2 minutes for fish)",
+      "problem": "The time depends on which option of the choice you take, and \"minutes\" holds one number.",
+      "did": "Gave the time for meat in \"minutes\" and both in the instruction."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "West Lake Soup",
+      "yield": "Serves 4",
+      "totalMinutes": 15,
+      "equipment": [{"item": "3-quart saucepan"}, {"item": "chopsticks", "note": "for stirring in the egg whites"}],
+      "steps": [
+        {
+          "id": "season-meat",
+          "title": "Season the meat or fish",
+          "instruction": "In a medium mixing bowl, combine the meat or fish with the salt, soy sauce and rice wine. Set aside.",
+          "ingredients": [
+            {"or": [
+              {"qty": "8 ounces", "item": "ground pork"},
+              {"qty": "8 ounces", "item": "beef tenderloin", "note": "finely minced"},
+              {"qty": "8 ounces", "item": "white fish", "note": "fillets, such as cod or flounder, roughly chopped"}
+            ]},
+            {"qty": "1 teaspoon", "item": "kosher salt"},
+            {"qty": "1 tablespoon", "item": "light soy sauce"},
+            {"qty": "2 tablespoons", "item": "Shaoxing rice wine"}
+          ],
+          "asides": [
+            {"kind": "careful", "text": "If you use beef, mince it finely; the author does not want ground beef here. It has a special heaviness, and makes the soup taste like a burger patty accidentally fell into the pot."}
+          ],
+          "makes": "seasoned meat or fish",
+          "source": ["1.1", "page.14.2", "page.14.4", "page.14.6"]
+        },
+        {
+          "id": "thicken-broth",
+          "title": "Thicken the broth",
+          "instruction": "Mix the cornstarch with the water to form a paste. Combine the broth and cornstarch paste in a 3-quart saucepan and cook over medium-high heat, stirring occasionally, until the broth comes to a boil and thickens slightly. Reduce the heat to a bare simmer.",
+          "ingredients": [
+            {"qty": "5 tablespoons", "item": "cornstarch"},
+            {"qty": "1/4 cup", "item": "water"},
+            {"qty": "6 cups", "item": "chicken broth", "note": "homemade or store-bought, low-sodium"}
+          ],
+          "asides": [{"kind": "know", "text": "The cornstarch keeps the meat, egg whites and cilantro evenly suspended throughout the soup."}],
+          "makes": "thickened broth",
+          "source": ["page.24", "2.1", "2.2", "page.9"]
+        },
+        {
+          "id": "cook-meat-eggs",
+          "title": "Cook the meat or fish, then the egg whites",
+          "instruction": "Add the seasoned meat to the simmering broth, stirring to break it up as you add it. If you are using fish, stir gently. When it is just cooked, about 30 seconds for meat or 2 minutes for fish, drizzle in the egg whites while you slowly stir the broth around with a pair of chopsticks. When the egg whites are solid, about 30 seconds longer, turn off the heat.",
+          "minutes": {"active": 1},
+          "ingredients": [{"from": "thickened broth"}, {"from": "seasoned meat or fish"}, {"qty": "4", "item": "egg whites", "note": "lightly beaten"}],
+          "asides": [{"kind": "know", "text": "The author uses only the whites for their subtler flavor. Yolks would enrich the broth and muddy the brightness of the cilantro."}],
+          "makes": "soup",
+          "source": ["3.1", "3.2", "3.3", "page.16.1", "page.16.2"]
+        },
+        {
+          "id": "finish-soup",
+          "title": "Season and serve",
+          "instruction": "Add the white pepper, and more salt to taste. Add the cilantro and stir it around to incorporate. Serve immediately.",
+          "ingredients": [
+            {"from": "soup"},
+            {"qty": "1/4 teaspoon", "item": "white pepper"},
+            {"item": "kosher salt", "note": "more, to taste"},
+            {"qty": "1 1/4 cups", "item": "cilantro", "note": "finely chopped"}
+          ],
+          "source": ["3.4", "3.5", "3.6"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Which meat",
+          "text": "Ground pork is neutral enough that you don’t mind if it diffuses into the soup, and minced beef, while meaty, is self-contained. Fish fillets make an interesting variation. The author supposes ground chicken would do as well, though it would not be as fatty as ground pork.",
+          "source": ["page.15.1", "page.15.2", "page.15.3", "page.15.4"]
+        },
+        {
+          "title": "If you don’t like cilantro",
+          "text": "You could use scallions, watercress or spinach in its place, though the author can’t separate the appeal of this soup from its typically heavy dose of cilantro.",
+          "source": ["page.12.1", "page.12.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader used ground turkey breast. It was dry, but still great.",
+          "tried": [1],
+          "change": [
+            {"step": "season-meat", "item": "ground pork", "remove": true},
+            {"step": "season-meat", "add": {"qty": "8 ounces", "item": "ground turkey", "note": "breast"}}
+          ]
+        },
+        {
+          "says": "One reader put warmed silken tofu in the bowls before ladling in the soup.",
+          "tried": [1],
+          "change": [
+            {"step": "finish-soup", "add": {"item": "silken tofu", "note": "warmed, amount not given"}},
+            {"step": "finish-soup", "replace": ["Serve immediately.", "Put the warmed tofu in the bowls, ladle the soup over it and serve immediately."]}
+          ]
+        },
+        {
+          "says": "One reader added just a touch of sesame oil at the end.",
+          "tried": [1],
+          "change": [
+            {"step": "finish-soup", "add": {"item": "sesame oil", "note": "just a touch"}},
+            {"step": "finish-soup", "replace": ["stir it around to incorporate.", "stir it around to incorporate. Add just a touch of sesame oil."]}
+          ]
+        },
+        {
+          "says": "Two readers made it with homemade chicken stock, one of them a Chinese-style stock. The other thinks their fresh stock and very high quality beef tenderloin are probably why it came out better than a favorite restaurant’s soup.",
+          "tried": [1, 4]
+        },
+        {
+          "says": "One reader was short of cilantro and used half cilantro and half curly parsley. It was so good that they will probably do it again on purpose.",
+          "tried": [4],
+          "change": [
+            {"step": "finish-soup", "item": "cilantro", "set": {"qty": "1/2 cup plus 2 tablespoons"}},
+            {"step": "finish-soup", "add": {"qty": "1/2 cup plus 2 tablespoons", "item": "fresh parsley", "note": "curly, finely chopped"}},
+            {"step": "finish-soup", "replace": ["Add the cilantro and stir it around", "Add the cilantro and parsley and stir them around"]}
+          ]
+        },
+        {"says": "One reader made it with beef, and marvels that the soup is both light and hearty.", "tried": [3]},
+        {"says": "One reader added cloud ear mushrooms, and found the soup delightful.", "tried": [2]},
+        {"says": "One reader added some kimchi dumplings to make it a meal.", "tried": [5]}
+      ]
+    }
+  ]
+}

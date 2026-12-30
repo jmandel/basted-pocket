@@ -1,0 +1,110 @@
+{
+  "id": "35bd069d01bfa9c1",
+  "sourceHash": "de96423deef9",
+  "misfits": [
+    {
+      "source": "Preheat the oven to 200C fan/gas mark 7",
+      "problem": "The page gives only a fan and a gas setting, so there is no ordinary oven temperature to write and nothing in Fahrenheit.",
+      "did": "Gave both settings as they are, and said the first is for a fan oven."
+    },
+    {
+      "source": "1 lemon zest and juice of ½",
+      "problem": "One lemon gives both, and nothing says how much of either.",
+      "did": "Used one row for the lemon, with the zest and the juice in the note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Fish pie with a rosti topping",
+      "yield": "Serves 4",
+      "equipment": [
+        {"item": "small roasting pan", "qty": "1", "grows": true},
+        {"item": "food processor"}
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "part": "Filling",
+          "title": "Heat the oven",
+          "instruction": "Heat a fan oven to 200°C, or a gas oven to gas mark 7.",
+          "source": ["1.1"]
+        },
+        {
+          "id": "bake-fish",
+          "part": "Filling",
+          "title": "Bake the fish and leek in the milk",
+          "instruction": "Put the white fish, leek and milk into a small roasting pan. Season well with salt and pepper and cover with foil. Bake for 15 minutes, until the fish is cooked and the leek has softened.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"qty": "500 g", "item": "white fish", "note": "firm fillets"},
+            {"qty": "1", "item": "leek", "note": "finely sliced, using as much of the green part as possible"},
+            {"qty": "300 ml", "item": "milk", "note": "hot"},
+            {"item": "sea salt", "note": "enough to season well"},
+            {"item": "black pepper", "note": "enough to season well"}
+          ],
+          "makes": "poached fish and leeks in milk",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "make-sauce",
+          "part": "Filling",
+          "title": "Make the herby sauce",
+          "instruction": "Strain the milk off the fish and leeks into a food processor. Add the cream cheese, spinach and herbs and whizz to make a smooth, thickish sauce.",
+          "ingredients": [
+            {"from": "poached fish and leeks in milk"},
+            {"qty": "100 g", "item": "garlic and herb cream cheese"},
+            {"qty": "100 g", "item": "baby spinach"},
+            {"qty": "1 small handful", "item": "fresh parsley", "note": "chopped"},
+            {"item": "tarragon", "note": "a few sprigs, leaves chopped", "optional": true}
+          ],
+          "makes": ["herby sauce", "poached fish and leeks"],
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "mix-filling",
+          "part": "Filling",
+          "title": "Mix the filling",
+          "instruction": "Separate the fish from the leeks, remove the skin if there is any, and flake the fish. Mix together the flaked fish, mackerel and leeks. Break up the potted shrimp as best you can and add them, too. Add the lemon juice and zest and stir in the herby sauce. Taste and adjust the seasoning. Spread the mixture evenly in the roasting pan.",
+          "ingredients": [
+            {"from": "poached fish and leeks"},
+            {"qty": "80 g", "item": "smoked mackerel", "note": "flaked"},
+            {"qty": "1 tub", "also": "about 55 g", "item": "potted shrimp"},
+            {"qty": "1", "item": "lemon", "note": "grated zest, and the juice of {1/2}"},
+            {"from": "herby sauce"}
+          ],
+          "makes": "pan of filling",
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5", "4.6"]
+        },
+        {
+          "id": "top-pie",
+          "part": "Rosti topping",
+          "title": "Add the potato topping",
+          "instruction": "Coarsely grate the potatoes and toss them with the capers, melted butter and plenty of salt and pepper. Spread the potato mixture evenly over the fish.",
+          "ingredients": [
+            {"qty": "700 g", "item": "red potatoes", "note": "large, peeled"},
+            {"qty": "2 tablespoons", "item": "capers"},
+            {"qty": "60 g", "item": "butter", "note": "melted"},
+            {"item": "sea salt", "note": "plenty"},
+            {"item": "black pepper", "note": "plenty"},
+            {"from": "pan of filling"}
+          ],
+          "makes": "unbaked pie",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "bake-pie",
+          "part": "To finish",
+          "title": "Bake for 35 minutes, then stand for 5",
+          "instruction": "Bake for 35 minutes, until the topping is golden and crisp on top and fluffy underneath. Test by piercing the potato with a sharp knife, which should slide through easily. Leave to stand for 5 minutes before serving.",
+          "minutes": {"wait": 40},
+          "ingredients": [{"from": "unbaked pie"}],
+          "source": ["6.1", "6.2", "7.1"]
+        }
+      ],
+      "notes": [
+        {"title": "No mash, no white sauce", "text": "This pie cuts out a lot of the usual work. There is no need to mash potatoes or make a white sauce.", "source": ["intro.1", "page.4"]},
+        {"title": "Serving", "text": "The author, Rosie Sykes, likes to have fish pie with peas.", "source": ["page.19.4"]}
+      ]
+    }
+  ]
+}

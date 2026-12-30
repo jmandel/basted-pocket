@@ -1,0 +1,174 @@
+{
+  "id": "0e2e020dabb426e5",
+  "sourceHash": "be32ddfcdea3",
+  "corrections": ["The ingredient list points to a note about the Stracchino that was not saved. The original page has it. What the page says elsewhere about the cheese is under \"Stracchino\"."],
+  "misfits": [
+    {
+      "source": "dollop half of the Stracchino (200g; 7 ounces) … Repeat steps 5 through 9",
+      "problem": "The steps are written once for one focaccia, but the shopping list is added up from the steps, so a row cannot hold one focaccia's share.",
+      "did": "Gave the full 400 g in the row with \"half for each focaccia\" in the note, and the share for one in the instruction."
+    },
+    {
+      "source": "Lightly oil a 15-inch round pizza tray",
+      "problem": "The source does not say which oil.",
+      "did": "Listed the olive oil, the only oil in the recipe."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Focaccia di Recco",
+      "yield": "Serves 8",
+      "totalMinutes": 95,
+      "equipment": [
+        {"item": "Baking Steel or baking stone"},
+        {"item": "15-inch round pizza tray, or a rimmed baking sheet", "qty": "1"},
+        {"item": "kitchen scale"},
+        {"item": "rolling pin"},
+        {"item": "large bowl to set the tray on"},
+        {"item": "wire rack set inside a rimmed baking sheet"}
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "part": "Dough",
+          "title": "Heat the oven as hot as it goes",
+          "instruction": "Adjust an oven rack to the lower-middle position and place a Baking Steel or stone on it. Heat the oven to its highest possible temperature, 500°F to 550°F (260°C to 290°C).",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "mix-dough",
+          "part": "Dough",
+          "title": "Mix the dough and rest it 5 minutes",
+          "instruction": "In a large bowl, whisk together the flour, sugar and salt until thoroughly combined. Add the water and olive oil and stir with a wooden spoon until no dry flour remains and a shaggy dough forms, about 2 minutes. If needed, knead with your hands to bring the dough together. Let the dough rest for 5 minutes.",
+          "minutes": {"active": 2, "wait": 5},
+          "ingredients": [
+            {"qty": "500 g", "also": ["17.5 ounces", "about 3 1/4 cups"], "item": "bread flour"},
+            {"qty": "15 g", "also": ["0.5 ounce", "1 tablespoon"], "item": "sugar"},
+            {"or": [
+              {"qty": "10 g", "also": ["0.3 ounce", "2 1/2 teaspoons"], "item": "kosher salt", "note": "such as Diamond Crystal"},
+              {"qty": "10 g", "also": ["0.3 ounce", "1 1/4 teaspoons"], "item": "table salt"}
+            ]},
+            {"qty": "300 g", "also": ["10.5 ounces", "about 1 1/4 cups"], "item": "water"},
+            {"qty": "50 g", "also": ["1.75 ounces", "3 tablespoons plus 1 teaspoon"], "item": "extra-virgin olive oil"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The large amount of olive oil makes the dough easy to stretch thin, while bread flour makes it strong enough not to tear. The little bit of sugar is not traditional. It helps the crust brown at the lower temperatures of a home oven."}
+          ],
+          "makes": "shaggy dough",
+          "source": ["2.1", "2.2", "2.3", "2.4", "page.9", "page.11", "page.16.3", "page.17.1", "page.17.2"]
+        },
+        {
+          "id": "knead-divide",
+          "part": "Dough",
+          "title": "Knead and divide the dough",
+          "instruction": "Turn the dough out onto a floured surface. With floured hands, knead until it is mostly smooth and no longer sticks to your hands, 2 to 4 minutes. Dust the work surface, the dough and your hands with more flour as needed while you knead. Weigh the dough. It should weigh about {900 g} ({2 pounds}). Divide it into {4} portions: {2} weighing {=250 g} each and {2} weighing {=200 g} each.",
+          "minutes": {"active": 2},
+          "ingredients": [{"from": "shaggy dough"}, {"item": "bread flour", "note": "for the work surface, the dough and your hands"}],
+          "makes": "portions of dough",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "rest-dough",
+          "part": "Dough",
+          "title": "Shape into balls and rest 45 minutes to 1 hour",
+          "instruction": "Work with one portion at a time. Cup the dough between the palms of your hands and work it in circular motions to form a smooth ball. Do the same with the rest. Cover the balls with a clean kitchen towel or with the overturned bowl you made the dough in, or put them in a lidded proofing container. Let them rest at room temperature for at least 45 minutes and up to 1 hour. The rest lets the dough relax, so it is easier to handle, roll out and stretch.",
+          "minutes": {"wait": 45, "atLeast": true},
+          "ingredients": [{"from": "portions of dough"}],
+          "asides": [{"kind": "or", "text": "Put the dough balls in an airtight container and refrigerate them for up to 24 hours."}],
+          "makes": ["larger dough balls", "smaller dough balls"],
+          "source": ["4.1", "4.2", "4.3", "4.4", "page.10", "page.16.5"]
+        },
+        {
+          "id": "stretch-bottom",
+          "part": "Focaccia",
+          "title": "Stretch the bottom crust over the tray",
+          "instruction": "You will make {2} focacce, one after the other. These steps are for one. Lightly oil a 15-inch round pizza tray or a rimmed baking sheet and set it on top of a large bowl, where it is stable. Flour your work surface and the surface of one of the larger ({=250 g}) balls of dough. With a rolling pin, roll the dough into a 12-inch circle for a round tray, or a 12- by 9-inch rectangle for a baking sheet. As you roll, rotate and lift the dough now and then, adding more flour as needed, so that it doesn’t stick. Drape the dough over your knuckles and gently stretch it into a 16- to 17-inch circle, or an 18- by 13-inch rectangle, about 1/16 inch thick. Transfer it to the tray, stretching it so that an even 1 to 2 inches hang over the edge all around. Gently press it so that it is flush with the pan.",
+          "ingredients": [
+            {"from": "larger dough balls", "qty": "1"},
+            {"item": "extra-virgin olive oil", "note": "for the tray"},
+            {"item": "bread flour", "note": "for rolling"}
+          ],
+          "makes": "bottom crust",
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6", "page.18.3"]
+        },
+        {
+          "id": "add-cheese",
+          "part": "Focaccia",
+          "title": "Dollop on the cheese",
+          "instruction": "Using clean hands or two spoons, dollop half of the Stracchino, {=200 g} ({=7 ounces}), over the surface of the dough in pieces of {=1 tablespoon} ({=15 g}). Don’t be shy with it.",
+          "ingredients": [{"from": "bottom crust"}, {"qty": "400 g", "also": "14 ounces", "item": "Stracchino", "note": "also called Crescenza; half for each focaccia"}],
+          "makes": "cheese-topped dough",
+          "source": ["6.1", "page.21.1"]
+        },
+        {
+          "id": "stretch-top",
+          "part": "Focaccia",
+          "title": "Stretch the top crust over the cheese",
+          "instruction": "Flour your work surface and one of the smaller ({=200 g}) balls of dough. Roll it out with a rolling pin as you did the first, into a circle or rectangle to match your tray, rotating and lifting it now and then and adding flour so that it doesn’t stick. Drape it over your knuckles and gently stretch it as thin as possible. It should be thinner than the bottom crust. Place it directly on top of the cheese-topped dough, stretching it so that it covers the whole surface and hangs over by 1 inch on all sides.",
+          "ingredients": [{"from": "smaller dough balls", "qty": "1"}, {"from": "cheese-topped dough"}, {"item": "bread flour", "note": "for rolling"}],
+          "makes": "covered focaccia",
+          "source": ["7.1", "7.2", "7.3", "page.18.4", "page.21.3"]
+        },
+        {
+          "id": "tear-and-trim",
+          "part": "Focaccia",
+          "title": "Tear holes, trim and season",
+          "instruction": "With your fingers, gently tear small openings in the top crust around the pieces of Stracchino. They let steam escape during baking, so that the crust crisps evenly and stays tender. Gently press the top crust down, working around the pieces of cheese, so that it touches the bottom crust. Hold the rolling pin at an angle, flush against the edge of the tray, and work it around the whole edge to cut off the overhanging dough. The bowl under the tray gives you the right angle for this. Save the excess dough for making more focaccia, or discard it. Drizzle the surface with olive oil and sprinkle it lightly with sea salt.",
+          "ingredients": [
+            {"from": "covered focaccia"},
+            {"item": "extra-virgin olive oil", "note": "for drizzling"},
+            {"item": "coarse sea salt", "note": "such as Maldon or fleur de sel, for sprinkling"}
+          ],
+          "asides": [{"kind": "or", "text": "Cut off the overhanging dough with a small paring knife or scissors."}],
+          "makes": "unbaked focaccia",
+          "source": ["8.1", "8.2", "8.3", "8.4", "page.12", "page.21.4", "page.22.1"]
+        },
+        {
+          "id": "bake-focaccia",
+          "part": "Focaccia",
+          "title": "Bake and serve right away",
+          "instruction": "Put the tray in the oven, on top of the Baking Steel or stone. Bake until the dough is deep golden brown and the cheese is melted and bubbling through the holes, 8 to 10 minutes, rotating the tray 180 degrees halfway through. Take it out of the oven and transfer the focaccia to a wire rack set inside a rimmed baking sheet. Let it cool for at least 30 seconds, then transfer it to a cutting board, cut it into squares and serve immediately.",
+          "minutes": {"wait": 8},
+          "ingredients": [{"from": "unbaked focaccia"}],
+          "asides": [
+            {"kind": "repeat", "text": "Once the tray is cool enough to handle, wipe it clean with a paper towel. Then make the other focaccia the same way with the rest of the dough and Stracchino, starting from \"Stretch the bottom crust over the tray\"."}
+          ],
+          "source": ["9.1", "9.2", "9.3", "9.4", "page.22.2", "page.22.3", "10.1", "10.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Stracchino",
+          "text": "Stracchino, also called Crescenza or Stracchino di Crescenza, is a creamy, soft cow’s milk cheese from Lombardy with a mild, slightly tart flavor. You can find it at plenty of cheese shops, at Italian specialty markets such as Eataly, and online. If you can’t find it, the author tested both Taleggio, a more aged and funky washed-rind cheese, and a Camembert-style cheese, and found them decent substitutes. Because they are more aged, they have a more assertive flavor and a firmer texture.",
+          "source": ["page.19.1", "page.19.3", "page.19.4", "page.19.5"]
+        },
+        {
+          "title": "Focaccia di Recco",
+          "text": "This is not the plush, yeasted focaccia of Genoa. The dough is unleavened, and closer to paratha or flour tortilla dough. It bakes into a cracker-thin, crunchy crust that still has a tender chew, with a bubbling, cheesy center.",
+          "source": ["page.15.2", "page.15.4"]
+        },
+        {"title": "Serving", "text": "Serve it as a snack with aperitivo.", "source": ["page.22.3"]}
+      ],
+      "readers": [
+        {
+          "says": "One reader baked it without a baking stone, on an oiled, darker baking sheet. After 12 minutes it was crispy and cracker-like, and the cheese was not too runny.",
+          "tried": [1],
+          "change": [
+            {"step": "heat-oven", "replace": [" and place a Baking Steel or stone on it", ""]},
+            {"step": "stretch-bottom", "replace": ["Lightly oil a 15-inch round pizza tray or a rimmed baking sheet and set it", "Lightly oil a dark rimmed baking sheet and set it"]},
+            {"step": "bake-focaccia", "replace": ["Put the tray in the oven, on top of the Baking Steel or stone.", "Put the tray in the oven."]},
+            {"step": "bake-focaccia", "replace": ["8 to 10 minutes", "about 12 minutes"]},
+            {"step": "bake-focaccia", "minutes": {"wait": 12}}
+          ]
+        },
+        {
+          "says": "One reader was nervous about getting the dough thin enough to see through. With some patience they got it there without any holes.",
+          "tried": [1]
+        },
+        {"says": "One reader found it way more work than the result is worth to them.", "tried": [3]},
+        {"says": "One reader served it with a shrimp risotto with tomato passata, another recipe from the same author.", "tried": [1]}
+      ]
+    }
+  ],
+  "readersSkipped": [2, 4, 5]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "c07626025ed28758",
+  "sourceHash": "65495690d9a9",
+  "corrections": ["The ingredient list points to a note about the tofu that was not saved. The original page has it."],
+  "misfits": [
+    {
+      "source": "2 scallions, chopped into 1/4-inch segments, greens reserved separately",
+      "problem": "One ingredient is used in two steps, by part. A second row would either have no amount or buy more scallions.",
+      "did": "Put both scallions in the stir-fry step, which \"makes\" the reserved greens for the last step."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Cantonese Slippery Eggs with Tofu and Peas",
+      "yield": "Serves 4",
+      "totalMinutes": 15,
+      "equipment": [{"item": "wok"}, {"item": "ladle or wide spatula", "note": "wood is better than sharp-edged metal"}],
+      "steps": [
+        {
+          "id": "make-slurry",
+          "title": "Mix the cornstarch slurry",
+          "instruction": "In a small bowl, combine the cornstarch with the stock, dashi or water, stirring to dissolve the starch.",
+          "ingredients": [
+            {"qty": "3 tablespoons", "also": "28 g", "item": "cornstarch"},
+            {"or": [
+              {"qty": "1/4 cup", "also": "60 ml", "item": "chicken stock", "note": "homemade or store-bought, low-sodium"},
+              {"qty": "1/4 cup", "also": "60 ml", "item": "dashi"},
+              {"qty": "1/4 cup", "also": "60 ml", "item": "water"}
+            ]}
+          ],
+          "makes": "cornstarch slurry",
+          "source": ["1.1"]
+        },
+        {
+          "id": "whisk-eggs",
+          "title": "Whisk the eggs",
+          "instruction": "In a medium bowl, whisk together the eggs, the measured cornstarch slurry, the salt and the white pepper.",
+          "ingredients": [
+            {"qty": "4 large", "item": "eggs"},
+            {"from": "cornstarch slurry", "qty": "1 tablespoon"},
+            {"qty": "1 pinch", "item": "kosher salt"},
+            {"qty": "1 pinch", "item": "white pepper", "note": "ground"}
+          ],
+          "asides": [{"kind": "know", "text": "The starch interferes with the egg proteins binding, which makes the curds more tender."}],
+          "makes": "egg mixture",
+          "source": ["2.1", "page.15.1"]
+        },
+        {
+          "id": "stir-fry-aromatics",
+          "title": "Stir-fry the aromatics",
+          "instruction": "Set the scallion greens aside for serving. Using a paper towel, rub a thin film of oil into a wok and set it over high heat until smoking. Add the measured oil and swirl to coat. Add the ginger and let it sizzle for 10 seconds. Immediately add the scallion whites and garlic and stir-fry until fragrant, about 15 seconds. Go straight on to the sauce, because these cook only very briefly.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"item": "neutral oil", "note": "for greasing the wok"},
+            {"qty": "1 tablespoon", "also": "15 ml", "item": "neutral oil", "note": "such as peanut or rice bran"},
+            {"qty": "2 slices", "item": "fresh ginger", "note": "coin-sized"},
+            {"qty": "2", "item": "scallions", "note": "chopped into 1/4-inch segments, whites and greens kept separate"},
+            {"qty": "2 medium cloves", "also": ["about 2 teaspoons", "10 g"], "item": "garlic", "note": "finely minced"}
+          ],
+          "makes": ["stir-fried aromatics", "scallion greens"],
+          "source": ["3.1", "3.2", "3.3", "3.4", "page.12.1"]
+        },
+        {
+          "id": "make-sauce",
+          "title": "Make the sauce with the tofu",
+          "instruction": "Add the wine to the wok and cook for a few seconds, swirling as it sizzles. Add the stock, dashi or water, and the peas if you are using them. Stir the rest of the cornstarch slurry to redistribute the starch, then stir it into the wok. Add the tofu and stir it in very gently, so it does not break. Bring to a simmer, stirring gently, then reduce the heat to maintain a simmer and cook until the sauce is thick enough to coat the back of a spoon, about 45 seconds. Adjust the seasoning to taste with salt, white pepper and MSG, if using.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "stir-fried aromatics"},
+            {"or": [
+              {"qty": "2 tablespoons", "also": "30 ml", "item": "Shaoxing wine"},
+              {"qty": "2 tablespoons", "also": "30 ml", "item": "dry sherry"},
+              {"qty": "2 tablespoons", "also": "30 ml", "item": "sake"}
+            ]},
+            {"or": [
+              {"qty": "1 1/4 cups", "also": "295 ml", "item": "chicken stock", "note": "homemade or store-bought, low-sodium"},
+              {"qty": "1 1/4 cups", "also": "295 ml", "item": "dashi"},
+              {"qty": "1 1/4 cups", "also": "295 ml", "item": "water"}
+            ]},
+            {"qty": "1/2 cup", "item": "frozen peas", "note": "thawed", "optional": true},
+            {"from": "cornstarch slurry", "qty": "the rest"},
+            {"qty": "1 (12-ounce) block", "item": "firm silken tofu", "note": "cut into 1/2-inch cubes"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "white pepper", "note": "to taste"},
+            {"item": "MSG", "note": "to taste", "optional": true}
+          ],
+          "asides": [
+            {"kind": "careful", "text": "The hardest part of this recipe, though none of it is difficult, is stirring without breaking up the tender tofu too much. Aim for a gentle folding motion with a wide spatula, not vigorous stirring or shaking. Wood is better than sharp-edged metal."},
+            {"kind": "know", "text": "The amount of cornstarch is surprisingly large. The goal is not a lightly thickened sauce but almost a custard sauce. It keeps the eggs silky and tender, and spreads them evenly through the sauce instead of letting them float to the top."},
+            {"kind": "or", "text": "Dry vermouth or white wine works fine too. You can also leave out the alcohol completely."}
+          ],
+          "makes": "tofu in thick sauce",
+          "source": ["1.2", "4.1", "4.2", "4.3", "4.4", "4.5", "page.12.1", "page.13.1", "page.13.2", "page.13.3", "page.14.1", "page.14.2", "page.17.1"]
+        },
+        {
+          "id": "add-eggs",
+          "title": "Drizzle in the eggs and serve",
+          "instruction": "Drizzle the egg mixture into the sauce. Then stir very slowly with a ladle or wok spatula until the eggs form tender ribbons, about 30 seconds, being careful not to break the pieces of tofu. Sprinkle with the scallion greens, and the cilantro if using. Divide evenly over bowls of steamed rice and serve immediately.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "egg mixture"},
+            {"from": "tofu in thick sauce"},
+            {"from": "scallion greens"},
+            {"qty": "1 small handful", "item": "cilantro", "note": "roughly chopped, for garnish", "optional": true},
+            {"item": "rice", "note": "steamed, for serving"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "You have a little control over the curds. Drizzle the eggs in slowly for wider ribbons, which the author typically prefers, or faster for smaller curds. The sooner and rougher you stir, the more they break up."},
+            {"kind": "know", "text": "There is a bit of a learning curve to getting the eggs exactly the way you like them, but the dish is still silky, comforting and delicious no matter how you cook them."}
+          ],
+          "source": ["5.1", "5.2", "5.3", "page.15.3", "page.15.4", "page.15.5", "page.16.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Serving",
+          "text": "You can also eat the eggs and tofu straight out of bowls, without the rice, with a scattering of cilantro and scallions and a drizzle of chile oil, if you like.",
+          "source": ["page.17.2"]
+        },
+        {"title": "Stock", "text": "Store-bought chicken stock is good, but the author also really enjoys making this with dashi.", "source": ["page.12.1"]}
+      ],
+      "readers": [
+        {
+          "says": "One reader’s eggs scrambled and did not form ribbons, and they don’t know why. They still found the dish very tasty and highly recommend it.",
+          "tried": [1]
+        },
+        {"says": "One reader added sesame oil and light soy sauce. They do not say how much of either.", "tried": [1]},
+        {"says": "One reader enjoyed it with Japanese soy sauce.", "tried": [3]},
+        {"says": "One reader finds it definitely best, and most delicate, on the first day. Leftovers heated in the microwave were fine.", "tried": [3]},
+        {
+          "says": "One reader’s family doesn’t like peas, so they used asparagus.",
+          "tried": [5],
+          "change": [
+            {"step": "make-sauce", "item": "frozen peas", "remove": true},
+            {"step": "make-sauce", "add": {"item": "asparagus", "note": "amount not given"}},
+            {"step": "make-sauce", "replace": ["Add the stock, dashi or water, and the peas if you are using them.", "Add the stock, dashi or water, and the asparagus."]}
+          ]
+        },
+        {
+          "says": "One reader used mushroom umami powder for the MSG.",
+          "tried": [5],
+          "change": [
+            {"step": "make-sauce", "item": "MSG", "set": {"item": "mushroom umami powder", "optional": null}},
+            {"step": "make-sauce", "replace": ["white pepper and MSG, if using", "white pepper and mushroom umami powder"]}
+          ]
+        },
+        {
+          "says": "One reader looks forward to trying it with other vegetables, such as slivered snow peas, chopped mushrooms or red bell pepper, and with chicken and shrimp. They had not done so yet.",
+          "said": [5]
+        },
+        {"says": "One reader finds the sauce akin to the mild white sauce from Chinese takeout.", "tried": [5]}
+      ]
+    }
+  ],
+  "readersSkipped": [2, 4]
+}

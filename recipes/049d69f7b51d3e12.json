@@ -1,0 +1,140 @@
+{
+  "id": "049d69f7b51d3e12",
+  "sourceHash": "30df344ce023",
+  "corrections": ["The Big-Batch Marinated Lentils are a separate recipe on the original site and were not saved here."],
+  "recipes": [
+    {
+      "name": "Lentil Bolognese",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 60,
+      "equipment": [
+        {"item": "large Dutch oven or other heavy pot", "qty": "1"},
+        {"item": "large pot", "qty": "1", "note": "for the pasta"},
+        {"item": "immersion blender, or a blender"},
+        {"item": "kitchen shears or paring knife", "note": "if using whole tomatoes"},
+        {"item": "spider or tongs"}
+      ],
+      "before": [
+        {
+          "title": "Marinated lentils",
+          "text": "The marinated lentils are a separate recipe, Big-Batch Marinated Lentils, and have to be made before you start. They give the dish heft, protein and a rich, earthy flavor. The secret is to use some in the sauce and save some to sprinkle over the top, for a contrast of texture and flavor.",
+          "source": ["intro.1", "intro.2", "page.9"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "cook-onion",
+          "title": "Cook the bacon, onion and garlic",
+          "instruction": "Heat the oil and the bacon or pancetta, if using, in a large Dutch oven or other heavy pot over medium heat. Stir until the bacon starts to sizzle, about 1 minute. Add the onion and garlic and cook until the onion is translucent, 5 to 8 minutes.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "extra-virgin olive oil"},
+            {"or": [
+              {"qty": "2 ounces", "item": "bacon", "note": "finely chopped"},
+              {"qty": "2 ounces", "item": "pancetta", "note": "finely chopped"}
+            ], "optional": true},
+            {"qty": "1 large", "item": "onion", "note": "finely chopped"},
+            {"qty": "4 cloves", "item": "garlic", "note": "finely chopped"}
+          ],
+          "asides": [{"kind": "know", "text": "The small amount of bacon is optional, but highly recommended."}],
+          "makes": "cooked onion and garlic",
+          "source": ["1.1", "1.2", "intro.3"]
+        },
+        {
+          "id": "cook-harissa",
+          "title": "Cook the harissa or tomato paste, then the wine",
+          "instruction": "Add the harissa paste or tomato paste to the pot and cook, stirring occasionally, until slightly darkened in color, about 5 minutes. Add the wine and cook, scraping up the browned bits and stirring occasionally, until the wine has reduced by half, about 3 minutes.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"from": "cooked onion and garlic"},
+            {"or": [{"qty": "2 tablespoons", "item": "harissa paste"}, {"qty": "2 tablespoons", "item": "tomato paste"}]},
+            {"or": [{"qty": "1/2 cup", "item": "red wine"}, {"qty": "1/2 cup", "item": "dry white wine"}]}
+          ],
+          "makes": "sauce base",
+          "source": ["1.3", "1.4"]
+        },
+        {
+          "id": "add-tomatoes",
+          "title": "Add the tomatoes and bring to a boil",
+          "instruction": "If you are using whole tomatoes, burst each one in the can with kitchen shears or a paring knife, so the juice does not squirt on your shirt when you crush them. Add them to the pot, crushing them with your hands as you go, then add any juices left in the can. If you are using diced tomatoes, add them straight to the pot along with their juices. Stir to combine. Fill the can almost to the top with water, swirl it to get all the extra tomato juices out, and pour it into the pot. Bring the sauce to a boil over medium heat.",
+          "ingredients": [
+            {"from": "sauce base"},
+            {"or": [{"qty": "1 (28-ounce) can", "item": "whole peeled tomatoes"}, {"qty": "1 (28-ounce) can", "item": "diced tomatoes"}]},
+            {"item": "water", "note": "to fill the tomato can almost to the top"}
+          ],
+          "makes": "boiling tomato sauce",
+          "source": ["2.1", "2.2", "2.3", "2.4", "2.5"]
+        },
+        {
+          "id": "simmer-lentils",
+          "title": "Add the lentils and simmer for 25 to 30 minutes",
+          "instruction": "Set aside {1/2 cup} of the lentils for serving. Add the rest to the sauce. Reduce the heat and simmer, stirring occasionally, until the sauce thickens slightly and the flavors come together, 25 to 30 minutes.",
+          "minutes": {"wait": 25},
+          "ingredients": [
+            {"from": "boiling tomato sauce"},
+            {"qty": "2 1/4 cups", "item": "marinated lentils", "note": "a separate recipe, made ahead"}
+          ],
+          "makes": ["simmered lentil sauce", "reserved lentils"],
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "blend-sauce",
+          "title": "Purée part of the sauce",
+          "instruction": "Remove the pot from the heat. Purée the sauce with an immersion blender until it is almost smooth in some places but chunky in others. Season with salt and pepper. Keep warm until ready to serve.",
+          "ingredients": [
+            {"from": "simmered lentil sauce"},
+            {"item": "kosher salt", "note": "to season"},
+            {"item": "black pepper", "note": "freshly ground, to season"}
+          ],
+          "asides": [{"kind": "or", "text": "Purée half of the sauce in a blender until almost smooth, then stir it back into the sauce in the pot."}],
+          "makes": "lentil Bolognese sauce",
+          "source": ["3.4", "3.5", "3.6", "3.7"]
+        },
+        {
+          "id": "boil-pasta",
+          "title": "Boil the pasta until not quite al dente",
+          "instruction": "Bring a large pot of salted water to a boil. Cook the pasta until not quite al dente, about 1 minute less than the package directions. Keep the cooking liquid, because some of it goes into the sauce.",
+          "ingredients": [
+            {"item": "water", "note": "for the pot"},
+            {"item": "kosher salt", "note": "for the pot"},
+            {"qty": "1 pound", "item": "dried pasta", "note": "any kind"}
+          ],
+          "makes": ["nearly cooked pasta", "pasta cooking liquid"],
+          "source": ["4.1", "5.1"]
+        },
+        {
+          "id": "finish-pasta",
+          "title": "Finish the pasta in the sauce",
+          "instruction": "Transfer the pasta to the sauce with a spider or tongs. Add the butter and the measured pasta cooking liquid. Cook, stirring constantly, until the sauce thickens enough to coat the pasta and the pasta looks glossy, about 1 minute. Add more of the cooking liquid if needed.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "nearly cooked pasta"},
+            {"from": "lentil Bolognese sauce"},
+            {"qty": "2 tablespoons", "item": "unsalted butter", "note": "cut into small pieces"},
+            {"from": "pasta cooking liquid", "qty": "1/2 cup", "note": "plus more if needed"}
+          ],
+          "makes": "sauced pasta",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Top and serve",
+          "instruction": "Divide the pasta among shallow bowls. Top with the reserved lentils and the Parmesan, if using.",
+          "ingredients": [
+            {"from": "sauced pasta"},
+            {"from": "reserved lentils"},
+            {"item": "Parmesan", "note": "finely grated, for serving", "optional": true}
+          ],
+          "source": ["6.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Make ahead",
+          "text": "You can make the sauce 5 days ahead. Let it cool, transfer it to an airtight container, cover and chill. You can also freeze it for up to 3 months. Reheat it before serving, adding a little water to thin it if needed.",
+          "source": ["7.1", "7.2", "7.3", "7.4"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "eb21d0136c456f86",
+  "sourceHash": "40b4be38a89f",
+  "corrections": [
+    "The saved copy of the article stops partway through its section on herbs. Its sections on sweetening the sauce, the cooking method and finishing the sauce were not saved. The recipe itself is complete, and the original page has the rest.",
+    "The page gives the oven temperature as 300°F (165°C), which are not the same. Both are kept."
+  ],
+  "misfits": [
+    {
+      "source": "1/2 cup minced fresh parsley or basil leaves (or a mix of the two)",
+      "problem": "\"or\" can offer one food or the other, but not a mix of them that adds up to the same amount.",
+      "did": "Wrote parsley or basil as the choice and said \"or a mix of the two\" in the step."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "The Best Italian-American Tomato Sauce",
+      "yield": "Makes 2 quarts",
+      "totalMinutes": 380,
+      "equipment": [{"item": "large Dutch oven with a lid", "qty": "1", "grows": true}],
+      "before": [
+        {
+          "title": "Choosing tomatoes",
+          "text": "Look for whole peeled plum tomatoes packed in juice or puree. Tomatoes packed whole are almost always better quality than those used for crushed or diced tomatoes, and you can break them up to whatever size you like. If you have a favorite brand you trust, use it. Of the American ones that are easy to find, the author likes Muir Glen and Cento best. You will never go wrong with D.O.P. San Marzano tomatoes imported from Italy. The seal means that they were grown, harvested and processed under strict rules that guarantee a certain base quality. There are better tomatoes if you know where to look, but these are easy to find.",
+          "source": ["page.11", "page.27.1", "page.27.2", "page.28.1", "page.28.2", "page.28.3", "page.28.4", "page.29.2", "page.29.3", "page.29.4"]
+        },
+        {
+          "title": "An all-day sauce",
+          "text": "This is not a sauce to throw together for a weeknight meal. It tastes as if it took all day to make because it did.",
+          "source": ["page.16.2", "page.20"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven",
+          "instruction": "Move an oven rack to the lower position. Heat the oven to 300°F (165°C).",
+          "asides": [{"kind": "know", "text": "The page gives 300°F and 165°C, which are not the same."}],
+          "source": ["1.1"]
+        },
+        {
+          "id": "crush-tomatoes",
+          "title": "Crush the tomatoes by hand",
+          "instruction": "Put the tomatoes in a large bowl. Crush them with your hands, squeezing them through your fingers, until no piece is larger than 1/2 inch. This rough, chunky texture cooks down into a sauce that still has plenty of body, but is fine enough to coat a strand of spaghetti or a good meatball. Transfer {3 cups} of the crushed tomatoes to a sealed container and keep it in the refrigerator until the sauce comes out of the oven.",
+          "ingredients": [
+            {"qty": "4 (28-ounce) cans", "item": "whole peeled tomatoes", "note": "preferably imported D.O.P. San Marzano"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "A food processor gives results that are close to ideal, but it is a little messy to clean up. A blender or hand blender makes a relatively smooth sauce, without the sizable chunks the author likes."}
+          ],
+          "makes": ["crushed tomatoes", "reserved crushed tomatoes"],
+          "source": ["1.2", "1.3", "1.4", "page.30.2", "page.30.3", "page.32.1", "page.32.2"]
+        },
+        {
+          "id": "cook-garlic",
+          "title": "Cook the garlic, pepper flakes and oregano",
+          "instruction": "Heat the oil and butter in a large Dutch oven over medium heat until the butter is melted. Add the garlic and cook, stirring, until it is softened and fragrant but not browned, about 2 minutes. Cook it nice and slow, so its flavor melts into the hot fat, and make sure the butter does not brown or burn. Add the pepper flakes and oregano and cook, stirring, until fragrant, about 1 minute. Cooking the oregano in the fat now spreads its flavor through the sauce and breaks it down, so that no tough bits remain at the end.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "extra-virgin olive oil"},
+            {"qty": "4 tablespoons", "item": "butter"},
+            {"qty": "8 cloves", "also": "about 3 tablespoons", "item": "garlic", "note": "minced by hand"},
+            {"qty": "1 teaspoon", "item": "red pepper flakes"},
+            {"qty": "1 tablespoon", "item": "dried oregano"}
+          ],
+          "asides": [
+            {"kind": "careful", "text": "Chop the garlic with a knife. A garlic press or a Microplane makes pieces that are too small and too moist, and they burn very rapidly instead of softening and becoming aromatic."},
+            {"kind": "careful", "text": "Do not save the oregano to stir in as the sauce simmers. Little bits of it will refuse to soften, even after hours."}
+          ],
+          "makes": "garlic and herb oil",
+          "source": ["2.1", "2.2", "2.3", "page.43.2", "page.43.4", "page.43.5", "page.43.6", "page.44", "page.51.1", "page.51.2", "page.51.3", "page.51.4"]
+        },
+        {
+          "id": "simmer-sauce",
+          "title": "Add the tomatoes and bring to a simmer",
+          "instruction": "Add the crushed tomatoes that are still in the bowl, the carrot, onion and basil stem to the Dutch oven. Stir to combine, and season lightly with salt and pepper. Bring to a simmer over high heat.",
+          "ingredients": [
+            {"from": "garlic and herb oil"},
+            {"from": "crushed tomatoes"},
+            {"qty": "1 medium", "item": "carrot", "note": "cut into large chunks"},
+            {"qty": "1 medium", "item": "onion", "note": "split in half"},
+            {"qty": "1 large stem", "item": "basil", "note": "fresh"},
+            {"item": "kosher salt", "note": "to season lightly"},
+            {"item": "black pepper", "note": "freshly ground, to season lightly"}
+          ],
+          "makes": "simmering sauce",
+          "source": ["2.4", "2.5", "2.6"]
+        },
+        {
+          "id": "bake-sauce",
+          "title": "Cook in the oven for 5 to 6 hours",
+          "instruction": "Cover the Dutch oven, leaving the lid slightly ajar, and transfer it to the oven. Cook until the sauce has reduced by about half and darkened to a deep red, 5 to 6 hours, stirring once every 1 to 2 hours. If the sauce bubbles too rapidly, or the browned bits begin to turn too dark, reduce the oven temperature. Cooking slowly in the oven gives rich caramelization without burning.",
+          "minutes": {"wait": 300},
+          "ingredients": [{"from": "simmering sauce"}],
+          "makes": "slow-cooked sauce",
+          "source": ["3.1", "3.2", "page.13"]
+        },
+        {
+          "id": "finish-sauce",
+          "title": "Finish the sauce",
+          "instruction": "Remove the Dutch oven from the oven. With tongs, take out and discard the onion halves, carrot chunks and basil stem. Add the reserved crushed tomatoes and stir to combine. Add the fish sauce, if using. Season generously with salt and pepper. Stir in the minced parsley, basil or a mix of the two, along with more olive oil as desired. Serve immediately, or cool and store it.",
+          "ingredients": [
+            {"from": "slow-cooked sauce"},
+            {"from": "reserved crushed tomatoes"},
+            {"qty": "1 tablespoon", "item": "fish sauce", "note": "such as Red Boat", "optional": true},
+            {"item": "kosher salt", "note": "to season generously"},
+            {"item": "black pepper", "note": "freshly ground, to season generously"},
+            {"or": [{"qty": "1/2 cup", "item": "fresh parsley", "note": "leaves, minced"}, {"qty": "1/2 cup", "item": "basil", "note": "fresh leaves, minced"}]},
+            {"item": "extra-virgin olive oil", "note": "for finishing, as desired"}
+          ],
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "page.36.6"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Storing",
+          "text": "Let the sauce cool at room temperature, then transfer it to airtight containers and refrigerate for up to 1 week. You can also freeze it in sealed containers for up to 6 months.",
+          "source": ["4.6", "4.7"]
+        },
+        {
+          "title": "Reheating",
+          "text": "Warm the sauce very gently in a saucepan with {1/2 cup} of water, stirring until it all melts and heats through.",
+          "source": ["4.8"]
+        },
+        {
+          "title": "What to serve with it",
+          "text": "This is a rib-sticking red sauce, not a light, fresh pomodoro. It is the kind to swim your meatballs in, to bathe your chicken parm in, and to toss with spaghetti and then spoon on in generous quantities.",
+          "source": ["page.16.1", "page.17.2", "page.17.5"]
+        },
+        {
+          "title": "Olive oil and butter",
+          "text": "Good olive oil makes a noticeably better-tasting sauce than a neutral oil such as canola or vegetable. Some of its flavors break down as it cooks, but a neutral oil has almost none to begin with. Overheated olive oil can burn and turn acrid, but in a sauce like this it is never at risk of smoking unless something is going very wrong. Butter mixes into the liquid much more easily than oil does, and makes the sauce creamy and fresh-tasting.",
+          "source": ["page.12", "page.35.5", "page.36.1", "page.36.2", "page.36.5", "page.37.1", "page.37.2", "page.38", "page.40.1", "page.40.2"]
+        },
+        {
+          "title": "Fresh and dried herbs",
+          "text": "Oregano keeps its flavor well when dried. It tastes a little different from fresh, but it is intense, and the author finds it indispensable here. Basil and parsley both taste terrible dried, like papery, bland shadows of themselves, so use them fresh.",
+          "source": ["page.47.2", "page.48.1", "page.48.2", "page.48.3", "page.48.4", "page.50"]
+        },
+        {
+          "title": "Why there is no chopped onion",
+          "text": "Some slow-cooked tomato sauces start with both onion and garlic. The author finds bits of onion distracting in the finished sauce, however finely it is chopped or slowly it is cooked. Garlic, on the other hand, is essential, and lots of it.",
+          "source": ["page.41.1", "page.41.3", "page.42"]
+        },
+        {
+          "title": "Fresh tomatoes",
+          "text": "If you can get perfect tomatoes in summer, from a farmer or your backyard, the site has a separate recipe for sauce made with fresh ones. For most people, the best bet for good tomatoes is a can.",
+          "source": ["page.25.2", "page.26"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The recipe does not say whether to drain the canned tomatoes. One reader, who has made this sauce many times over two years, never drains them, and it comes out perfect every time.",
+          "tried": [1],
+          "change": [{"step": "crush-tomatoes", "replace": ["Put the tomatoes in a large bowl.", "Put the tomatoes in a large bowl, without draining them."]}]
+        },
+        {"says": "One reader has also made it with fresh tomatoes, when their garden gave them more than they could eat.", "tried": [1]},
+        {
+          "says": "One reader’s grandmother, from Abruzzo, peeled a large onion, studded it with whole cloves and dropped it in with the tomatoes. For a recipe this size, the reader says to start with six cloves and add more if you like. In their family, the cooked onion was shared and eaten.",
+          "said": [3],
+          "change": [
+            {"step": "simmer-sauce", "item": "onion", "set": {"qty": "1 large", "note": "peeled"}},
+            {"step": "simmer-sauce", "add": {"qty": "6", "item": "whole cloves", "note": "to stud the onion, plus more if you like"}},
+            {"step": "simmer-sauce", "replace": ["Add the crushed tomatoes that are still in the bowl, the carrot, onion and basil stem to the Dutch oven.", "Stud the peeled onion with the whole cloves. Add the crushed tomatoes that are still in the bowl, the carrot, clove-studded onion and basil stem to the Dutch oven."]},
+            {"step": "finish-sauce", "replace": ["take out and discard the onion halves, carrot chunks and basil stem.", "take out the onion to share, and take out and discard the carrot chunks and basil stem."]}
+          ]
+        },
+        {"says": "The same grandmother’s Sunday gravy also had meatballs, sausage and fresh pig feet in it.", "said": [3]},
+        {
+          "says": "One reader suggests grating the onions, to get all of the flavor and none of the distracting bits. They do not say they have tried it here.",
+          "said": [5]
+        },
+        {
+          "says": "One reader made it for spaghetti night. It costs a bit more than their usual spaghetti sauce, which starts from canned tomato sauce, but they and their wife both preferred it.",
+          "tried": [4]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [2]
+}

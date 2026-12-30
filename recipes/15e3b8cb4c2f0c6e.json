@@ -1,0 +1,319 @@
+{
+  "id": "15e3b8cb4c2f0c6e",
+  "sourceHash": "1987b2fb53a5",
+  "corrections": [
+    "The saved recipe data for the shin soup leaves out boned beef shin, the page’s first choice of meat, and beef stock. The page has both, and they are used here.",
+    "The saved recipe data for the spinach soup lost how much the lemons should give. The page has it: 1 teaspoon zest and 1 tablespoon juice from one lemon, and 2 tablespoons juice from another."
+  ],
+  "recipes": [
+    {
+      "name": "Slow-Cooked Shin Soup with Pomegranate and Beet",
+      "yield": "Serves 4",
+      "totalMinutes": 215,
+      "equipment": [{"item": "food processor with a small bowl"}, {"item": "large cast-iron pot with a lid"}],
+      "before": [{"title": "Time", "text": "The meat needs 3 hours in the pot, so get it going in good time.", "source": ["intro.2", "4.1"]}],
+      "steps": [
+        {
+          "id": "make-paste",
+          "part": "Soup",
+          "title": "Make the chile paste",
+          "instruction": "Put everything for the paste in the small bowl of a food processor and blitz to a smooth paste. Scrape it into a large cast-iron pot that has a lid.",
+          "ingredients": [
+            {"qty": "2 teaspoons", "item": "chipotle flakes"},
+            {"qty": "1 teaspoon", "item": "ground cumin"},
+            {"qty": "3/4 teaspoon", "item": "chile flakes"},
+            {"qty": "100 g", "item": "tomato paste"},
+            {"qty": "5 cloves", "item": "garlic", "note": "peeled and roughly chopped"},
+            {"qty": "1/2", "item": "onion", "note": "roughly chopped"},
+            {"qty": "60 g", "item": "pancetta", "note": "cubes"},
+            {"qty": "75 ml", "item": "olive oil"},
+            {"qty": "2 1/2 teaspoons", "item": "salt"}
+          ],
+          "makes": "chile paste",
+          "source": ["1.1"]
+        },
+        {
+          "id": "fry-meat",
+          "part": "Soup",
+          "title": "Fry the meat in the paste",
+          "instruction": "Add the meat to the paste and set the pot over high heat. Fry for 7 minutes, stirring every now and then. If the meat or paste begins to catch and burn, turn the heat down to medium.",
+          "minutes": {"active": 7},
+          "ingredients": [
+            {"from": "chile paste"},
+            {"or": [
+              {"qty": "500 g", "item": "beef shin", "note": "boned, sinew removed, cut into 4 cm pieces"},
+              {"qty": "500 g", "item": "lamb shank", "note": "boned, sinew removed, cut into 4 cm pieces"},
+              {"qty": "500 g", "item": "pork osso buco", "note": "boned, sinew removed, cut into 4 cm pieces"}
+            ]}
+          ],
+          "makes": "fried meat",
+          "source": ["2.1", "page.49"]
+        },
+        {
+          "id": "add-liquid",
+          "part": "Soup",
+          "title": "Add the liquids and beets",
+          "instruction": "Pour in the pomegranate juice, stock and water, add the beets, and bring to a boil.",
+          "ingredients": [
+            {"from": "fried meat"},
+            {"qty": "500 ml", "item": "pomegranate juice", "note": "100% juice"},
+            {"or": [{"qty": "500 ml", "item": "chicken stock"}, {"qty": "500 ml", "item": "beef stock"}]},
+            {"qty": "500 ml", "item": "water"},
+            {"qty": "4", "also": "700 g", "item": "beets", "note": "peeled and cut into 4 cm chunks"}
+          ],
+          "makes": "boiling soup",
+          "source": ["3.1", "page.51"]
+        },
+        {
+          "id": "simmer-soup",
+          "part": "Soup",
+          "title": "Cook for 3 hours",
+          "instruction": "Turn the heat down to medium-low, cover the pot and leave to cook until the meat is completely tender, 3 hours.",
+          "minutes": {"wait": 180},
+          "ingredients": [{"from": "boiling soup"}],
+          "makes": "shin soup",
+          "source": ["4.1"]
+        },
+        {
+          "id": "make-herb-croutons",
+          "part": "Herb croutons",
+          "during": "simmer-soup",
+          "title": "Make the herb croutons",
+          "instruction": "In a medium bowl, mix the herbs with the oil and salt. Add the toasted bread and mix until it is completely coated in the green oil.",
+          "ingredients": [
+            {"qty": "25 g", "item": "chives", "note": "finely chopped"},
+            {"qty": "15 g", "item": "fresh dill", "note": "finely chopped"},
+            {"qty": "120 ml", "item": "olive oil"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"qty": "150 g", "item": "sourdough bread", "note": "toasted, crusts removed, cut into 3 cm pieces"}
+          ],
+          "makes": "herb croutons",
+          "source": ["5.1", "6.1"]
+        },
+        {
+          "id": "serve-shin-soup",
+          "part": "To serve",
+          "title": "Serve",
+          "instruction": "Divide the soup between {4} bowls. Top each serving with a generous spoonful of the crème fraîche or sour cream, finish with the herb croutons and their oil, and serve.",
+          "ingredients": [
+            {"from": "shin soup"},
+            {"or": [{"qty": "100 g", "item": "crème fraîche"}, {"qty": "100 g", "item": "sour cream"}]},
+            {"from": "herb croutons"}
+          ],
+          "source": ["7.1"]
+        }
+      ],
+      "notes": [
+        {"title": "What to expect", "text": "This is somewhere between goulash and borscht, with the spicy, smoky overtones of chipotle chile and the sour-sweetness of pomegranate.", "source": ["intro.1"]}
+      ]
+    },
+    {
+      "name": "Dal Pita",
+      "yield": "Serves 6",
+      "totalMinutes": 100,
+      "equipment": [
+        {"item": "very large, high-sided saucepan", "note": "if it can’t hold all the water at once, some can go in later"},
+        {"item": "griddle"},
+        {"item": "slotted spoon"},
+        {"item": "potato masher"}
+      ],
+      "steps": [
+        {
+          "id": "soak-dal",
+          "part": "Dal",
+          "title": "Wash and soak the dal and split peas",
+          "instruction": "Wash the chana dal and split peas under cold running water until the water runs clear. Transfer them to a large bowl, cover with plenty of hot water and leave to soak for 20 minutes.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"qty": "200 g", "item": "chana dal"},
+            {"qty": "200 g", "item": "yellow split peas"},
+            {"item": "water", "note": "hot, plenty for soaking"}
+          ],
+          "makes": "soaked dal and split peas",
+          "source": ["8.1", "8.2"]
+        },
+        {
+          "id": "fry-aromatics",
+          "part": "Dal",
+          "during": "soak-dal",
+          "title": "Fry the onions, herbs and spices",
+          "instruction": "Put the oil in a very large, high-sided saucepan over medium-high heat. Add the onions, garlic, thyme, curry leaves and dried chiles. Fry gently, stirring frequently, until lightly golden, 14 minutes. Add the mustard seeds, cumin seeds and turmeric and fry for another 1 minute.",
+          "minutes": {"active": 15},
+          "ingredients": [
+            {"qty": "100 ml", "item": "olive oil"},
+            {"qty": "2", "also": "300 g", "item": "onions", "note": "peeled and finely chopped, weighed after peeling"},
+            {"qty": "6 cloves", "item": "garlic", "note": "peeled and thinly sliced"},
+            {"qty": "5 g", "item": "fresh thyme", "note": "stalks and all"},
+            {"qty": "4 sprigs", "also": ["40 leaves", "5 g"], "item": "curry leaves", "note": "picked"},
+            {"qty": "2", "item": "dried chiles", "note": "hot ones"},
+            {"qty": "1 1/2 teaspoons", "item": "black mustard seeds"},
+            {"qty": "1 1/2 tablespoons", "item": "cumin seeds"},
+            {"qty": "1 1/2 teaspoons", "item": "ground turmeric"}
+          ],
+          "makes": "fried aromatics",
+          "source": ["9.1", "9.2", "10.1"]
+        },
+        {
+          "id": "simmer-dal",
+          "part": "Dal",
+          "title": "Simmer the dal for 1 hour",
+          "instruction": "Drain the dal and split peas and add them to the pan with the boiling water and salt. If your pan isn’t big enough to hold all the water at once, hold some back and add it later, once some of the water has been absorbed. Turn the heat to high; the soup should be simmering rapidly. Leave to cook for 1 hour, stirring occasionally and skimming any scum off the top with a slotted spoon.",
+          "minutes": {"wait": 60},
+          "ingredients": [
+            {"from": "fried aromatics"},
+            {"from": "soaked dal and split peas"},
+            {"qty": "2 1/2 liters", "item": "water", "note": "boiling"},
+            {"qty": "1 tablespoon", "item": "salt"}
+          ],
+          "makes": "simmered dal",
+          "source": ["10.1", "10.2", "11.1"]
+        },
+        {
+          "id": "char-tomatoes",
+          "part": "Grilled tomato salsa",
+          "during": "simmer-dal",
+          "title": "Char the tomatoes",
+          "instruction": "Heat a griddle over high heat. Add the tomatoes and char them, turning regularly, until the skins are blackened and blistered all over, 20 minutes. Set aside to cool.",
+          "minutes": {"active": 20},
+          "ingredients": [{"qty": "6", "also": "900 g", "item": "fresh tomatoes", "note": "ripe, on the vine"}],
+          "makes": "charred tomatoes",
+          "source": ["12.1", "12.2", "12.3"]
+        },
+        {
+          "id": "make-salsa",
+          "part": "Grilled tomato salsa",
+          "during": "simmer-dal",
+          "title": "Make the salsa",
+          "instruction": "Put the shallots in a medium bowl with the garlic, chiles, lemon juice and salt. Mix them with your fingers, crushing the shallots lightly in your hand. Peel off the tomato skins and discard them, then roughly chop the flesh. Add it to the shallots with the oil, a good grind of pepper and the cilantro. Mix well and transfer to a serving bowl.",
+          "ingredients": [
+            {"qty": "100 g", "item": "shallots", "note": "long banana shallots, peeled and thinly sliced"},
+            {"qty": "3 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "2", "item": "red chiles", "note": "hot ones, cut into thin rounds"},
+            {"qty": "3 tablespoons", "item": "lemon juice"},
+            {"qty": "2 1/2 teaspoons", "item": "salt"},
+            {"from": "charred tomatoes"},
+            {"qty": "50 ml", "item": "olive oil"},
+            {"item": "black pepper", "note": "a good grind"},
+            {"qty": "30 g", "item": "cilantro", "note": "roughly chopped"}
+          ],
+          "makes": "tomato salsa",
+          "source": ["13.1", "14.1", "14.2"]
+        },
+        {
+          "id": "cook-pasta",
+          "part": "Dal",
+          "title": "Crush the dal and cook the pasta in it",
+          "instruction": "Lightly crush the dal with a potato masher, taking care not to mash it completely. Pour in the boiling water, then add the broken lasagna noodles. Cook for 16 minutes, stirring often so that the pieces don’t stick to each other.",
+          "minutes": {"active": 16},
+          "ingredients": [
+            {"from": "simmered dal"},
+            {"qty": "500 ml", "item": "water", "note": "boiling"},
+            {"qty": "200 g", "item": "lasagna noodles", "note": "dried, roughly broken into bite-sized pieces; any dried pasta you need to use up works too"}
+          ],
+          "makes": "dal pita",
+          "source": ["15.1", "15.2", "page.22.4"]
+        },
+        {
+          "id": "serve-dal-pita",
+          "part": "To serve",
+          "title": "Serve",
+          "instruction": "Ladle into bowls and spoon some of the salsa over. Serve the rest alongside.",
+          "ingredients": [{"from": "dal pita"}, {"from": "tomato salsa"}],
+          "source": ["16.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Pita",
+          "text": "Across parts of Asia, pitha refers to a dough. In Mauritius, where this recipe is from, the h is dropped to make it pita. Traditionally the noodle dough is freshly made while the dal is cooking. Dried lasagna noodles, or any dried pasta, work really well as an easy substitute.",
+          "source": ["page.22.1", "page.22.2", "page.22.3", "page.22.4"]
+        }
+      ]
+    },
+    {
+      "name": "Spinach and Dulse Soup",
+      "yield": "Serves 4",
+      "totalMinutes": 50,
+      "equipment": [{"item": "large oven tray", "qty": "1", "grows": true}, {"item": "parchment paper"}, {"item": "large saucepan with a lid"}],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "part": "Croutons",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 475°F (240°C).",
+          "source": ["17.1"]
+        },
+        {
+          "id": "bake-croutons",
+          "part": "Croutons",
+          "title": "Bake the croutons",
+          "instruction": "Line a large oven tray with parchment paper. In a large bowl, mix the oil, lemon zest, lemon juice and garlic, then toss the pieces of sourdough through the mix to coat. Spread the bread out on the tray and bake until golden brown, about 12 minutes. Some of the edges may be darker than others, which is fine. Take the croutons out of the oven, sprinkle with flaky salt and set aside.",
+          "minutes": {"wait": 12},
+          "ingredients": [
+            {"qty": "110 ml", "item": "olive oil"},
+            {"qty": "1 teaspoon", "item": "lemon zest", "note": "finely grated, from 1 lemon"},
+            {"qty": "1 tablespoon", "item": "lemon juice", "note": "from the same lemon"},
+            {"qty": "4 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "1 loaf", "also": "500 g", "item": "sourdough bread", "note": "crusts removed, torn into bite-sized pieces"},
+            {"item": "flaky sea salt", "note": "to sprinkle"}
+          ],
+          "asides": [{"kind": "know", "text": "Without its crusts, the bread should weigh {300 g}."}],
+          "makes": "croutons",
+          "source": ["18.1", "18.2", "18.3", "18.4", "page.8"]
+        },
+        {
+          "id": "fry-onions",
+          "part": "Soup",
+          "title": "Fry the onions and spices",
+          "instruction": "Put the oil, onions, ginger and garlic in a large saucepan that has a lid and set it over medium-high heat. Fry, stirring frequently, until the onions have softened, 10 minutes. Add the chile, tomato paste, turmeric and cumin seeds and fry for 3 minutes more, scraping the bottom of the pan to stop the tomato paste from sticking and burning.",
+          "minutes": {"active": 13},
+          "ingredients": [
+            {"qty": "100 ml", "item": "olive oil"},
+            {"qty": "2 to 3", "also": "300 g", "item": "onions", "note": "peeled and thinly sliced, weighed after peeling"},
+            {"qty": "10 g", "item": "fresh ginger", "note": "in one piece, peeled and julienned"},
+            {"qty": "5 cloves", "item": "garlic", "note": "peeled and thinly sliced"},
+            {"qty": "1", "item": "dried chile", "note": "a hot one, roughly chopped"},
+            {"qty": "2 tablespoons", "item": "tomato paste"},
+            {"qty": "1 teaspoon", "item": "ground turmeric"},
+            {"qty": "1 tablespoon", "item": "cumin seeds"}
+          ],
+          "makes": "spiced onions",
+          "source": ["19.1", "19.2", "19.3", "19.4"]
+        },
+        {
+          "id": "simmer-base",
+          "part": "Soup",
+          "title": "Simmer the soup",
+          "instruction": "Add the hot water, salt and a good grind of pepper to the onions. Cover and leave to simmer for 10 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "spiced onions"},
+            {"qty": "1 liter", "item": "water", "note": "hot"},
+            {"qty": "2 1/2 teaspoons", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "soup base",
+          "source": ["20.1"]
+        },
+        {
+          "id": "wilt-greens",
+          "part": "Soup",
+          "title": "Wilt the greens and serve",
+          "instruction": "Add the cilantro, dill, spinach and dulse. Cook, stirring, until all the greens have wilted, 3 minutes more. Take the pan off the heat and stir in the lemon juice. Serve hot, with the croutons and the lemon wedges.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "soup base"},
+            {"qty": "50 g", "item": "cilantro", "note": "leaves, roughly chopped"},
+            {"qty": "15 g", "item": "fresh dill", "note": "roughly chopped"},
+            {"qty": "400 g", "item": "baby spinach"},
+            {"qty": "15 g", "item": "dried dulse", "note": "or any other dried seaweed, such as wakame or torn nori sheets"},
+            {"qty": "2 tablespoons", "item": "lemon juice", "note": "from 1 lemon"},
+            {"from": "croutons"},
+            {"qty": "1", "item": "lemon", "note": "cut into wedges, to serve"}
+          ],
+          "source": ["20.2", "20.3", "page.17", "page.5.3"]
+        }
+      ]
+    }
+  ]
+}

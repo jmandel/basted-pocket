@@ -45,7 +45,7 @@
         {
           "id": "cook-whole-corn",
           "title": "Cook the whole corn and add the purée",
-          "instruction": "Heat the same sauté pan over high heat. Add the butter and let it melt. Add the whole corn kernels and cook until tender, 1 to 2 minutes. It is fine if the butter browns, and it deepens the flavor. Add the corn purée and cook for 30 seconds, to heat it and combine the flavors.",
+          "instruction": "Heat the same sauté pan over high heat. Add the butter and let it melt. Add the whole corn kernels and cook until tender, 1 to 2 minutes. It is fine if the butter browns, because that deepens the flavor. Add the corn purée and cook for 30 seconds, to heat it and combine the flavors.",
           "minutes": {"active": 1},
           "ingredients": [
             {"qty": "3 tablespoons", "item": "unsalted butter"},
@@ -92,8 +92,8 @@
       "notes": [
         {
           "title": "Corn",
-          "text": "This is best made at the height of corn season. It is still quite good with supermarket ears out of season, or with frozen corn.",
-          "source": ["intro.3"]
+          "text": "There is no cream here. The luscious sauce is made from puréed corn and sweet sautéed scallions. This is best made at the height of corn season. It is still quite good with supermarket ears out of season, or with frozen corn.",
+          "source": ["intro.1", "intro.3"]
         }
       ],
       "readers": [
@@ -118,7 +118,7 @@
           ]
         },
         {
-          "says": "One reader used 3 ears of corn and kept back 1/2 cup of whole kernels for the sauce, and would do it again.",
+          "says": "One reader used 3 ears of corn and kept back 1/2 cup of whole kernels for the sauce, and would do it again. It served 2.",
           "tried": [14],
           "change": [
             {"step": "make-corn-puree", "item": "fresh corn", "set": {"qty": "3 ears", "also": null}},
@@ -148,12 +148,12 @@
         },
         {"says": "One reader needed closer to 1/2 cup of extra water in the blender to get a pourable texture.", "tried": [26]},
         {
-          "says": "One reader found the purée still a little fibrous after a powerful blender, and strained it through a fine-mesh sieve. They would do it again.",
+          "says": "One reader found the purée still a little fibrous even after a Vitamix, and strained it through a fine-mesh sieve. They would do it again.",
           "tried": [14],
           "change": [{"step": "make-corn-puree", "replace": ["to get a thick but pourable texture.", "to get a thick but pourable texture. Strain the purée through a fine-mesh sieve."]}]
         },
         {
-          "says": "You don’t need a standing blender. One reader puréed the corn in a bowl with a stick blender, which worked beautifully and was easy to clean.",
+          "says": "One reader puréed the corn in a bowl with a stick blender instead, which worked beautifully and was very easy to clean up.",
           "tried": [24],
           "change": [{"step": "make-corn-puree", "replace": ["Transfer to a blender and purée until smooth", "Transfer to a bowl and purée with a stick blender until smooth"]}]
         },
@@ -166,10 +166,13 @@
           "says": "Readers’ need for pasta water varied. One used more than 1 cup, to keep the pasta glossy and have more sauce, and recommends reserving more than that. Another needed none.",
           "tried": [8],
           "against": [3],
-          "change": [{"step": "cook-pasta", "replace": ["reserving {1/2 cup}", "reserving more than {1 cup}"]}]
+          "change": [
+            {"step": "cook-pasta", "replace": ["reserving {1/2 cup}", "reserving more than {1 cup}"]},
+            {"step": "toss-pasta", "replace": ["then add a little more of the pasta water if the mixture seems too thick", "then add more of the pasta water if the mixture seems too thick, or to keep the pasta glossy and saucier"]}
+          ]
         },
         {
-          "says": "The sauce is spread thin over this much pasta, one reader found. They put in about 2/3 of it, and think close to half would make it saucier still. They strongly suggest that or more sauce.",
+          "says": "One reader could tell that all of the pasta would spread the sauce too thin. They put in about 2/3 of it, and think close to half would make it saucier still. They strongly suggest using less pasta or making more sauce.",
           "tried": [29],
           "change": [
             {"step": "cook-pasta", "item": "orecchiette", "set": {"qty": "8 ounces"}},
@@ -177,7 +180,7 @@
           ]
         },
         {
-          "says": "Some readers found the pasta too sweet, and one of them called it cloying even with the cheese, lemon juice and basil.",
+          "says": "Three readers found the pasta too sweet. For one it was only a little too sweet, and for another a bit cloying even with the cheese, lemon juice and basil.",
           "tried": [7, 23, 27]
         },
         {
@@ -202,15 +205,15 @@
           "says": "One reader put the pepper flakes in with the purée, which gave the dish a nice low heat.",
           "tried": [10],
           "change": [
-            {"step": "make-corn-puree", "add": {"qty": "1/4 teaspoon", "item": "red pepper flakes", "note": "or to taste"}},
-            {"step": "make-corn-puree", "replace": ["Add the pepper and the rest of the salt.", "Add the pepper, the pepper flakes and the rest of the salt."]},
+            {"step": "cook-whole-corn", "add": {"qty": "1/4 teaspoon", "item": "red pepper flakes", "note": "or to taste"}},
+            {"step": "cook-whole-corn", "replace": ["Add the corn purée and cook", "Add the corn purée and the red pepper flakes and cook"]},
             {"step": "finish", "item": "red pepper flakes", "remove": true},
             {"step": "finish", "replace": ["the red pepper flakes, the salt", "the salt"]},
             {"step": "finish", "replace": ["The Parmesan gives depth and the pepper flakes a contrasting bite.", "The Parmesan gives depth."]}
           ]
         },
         {
-          "says": "For more kick, one reader would toss the pepper flakes in with the butter and whole corn. Another would put them in at the start, with the scallions.",
+          "says": "For more kick, one reader would toss the pepper flakes in with the butter and whole corn. Another would put them in at the start, with the scallions, and add some garlic there too.",
           "said": [24, 23]
         },
         {
@@ -295,7 +298,7 @@
           "says": "Readers served it with a spinach salad and fresh bread, or with salmon roasted in a pan for 4 minutes on each side.",
           "tried": [3, 5]
         },
-        {"says": "One reader found corn purée on pasta not especially satisfying.", "tried": [24]}
+        {"says": "One reader found corn purée on pasta not especially toothsome.", "tried": [24]}
       ]
     }
   ],

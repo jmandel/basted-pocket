@@ -1,0 +1,189 @@
+{
+  "id": "f93112d4760c83c9",
+  "sourceHash": "de696d68f12c",
+  "misfits": [
+    {
+      "source": "500g young broad beans in their pods … (if your beans aren’t especially young and tender, use french or helda beans instead)",
+      "problem": "The other beans are only for when the first are not good enough, but \"or\" makes every option equal. The source gives no amount for them.",
+      "did": "Used \"or\" with the same 500 g for each, and said when in the note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Chicken and rice with scallion oil",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 85,
+      "equipment": [
+        {"item": "23 cm round cast-iron dish, or 30 cm x 26 cm high-sided roasting pan", "qty": "1", "grows": true}
+      ],
+      "before": [
+        {"title": "The chicken", "text": "The chicken needs to be spatchcocked. Look online for how to do it, or ask the butcher to do it for you.", "source": ["intro.3"]}
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "part": "Chicken and rice",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 425°F (220°C).",
+          "source": ["1.1"]
+        },
+        {
+          "id": "layer-rice",
+          "part": "Chicken and rice",
+          "title": "Layer the scallions and rice",
+          "instruction": "Slice the scallions in half lengthwise, then cut each half in half lengthwise again. Lay them in the base of a 23 cm round cast-iron dish or a 30 cm x 26 cm high-sided roasting pan. Top with the rice, garlic and salt, mix well and spread out in an even layer. There is no need to rinse the rice first, because you need all its starch for stickiness.",
+          "ingredients": [
+            {"qty": "100 g", "item": "scallions", "note": "trimmed"},
+            {"or": [
+              {"qty": "300 g", "item": "paella rice"},
+              {"qty": "300 g", "item": "arborio rice"}
+            ]},
+            {"qty": "2 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "1/2 teaspoon", "item": "fine sea salt"}
+          ],
+          "makes": "pan of rice",
+          "source": ["2.2", "3.1", "page.5.3"]
+        },
+        {
+          "id": "season-chicken",
+          "part": "Chicken and rice",
+          "title": "Season the chicken",
+          "instruction": "In a small bowl, mix the garlic, oil and ginger with the salt for the mixture. Using your fingers, loosen the skin of the chicken from the breast and legs. Spoon half of the garlic and ginger mixture under the skin, then rub the rest and the other salt all over the outside of the bird.",
+          "ingredients": [
+            {"qty": "2 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "2 tablespoons", "item": "olive oil"},
+            {"qty": "30 g", "item": "fresh ginger", "note": "peeled and roughly grated"},
+            {"qty": "1 teaspoon", "item": "fine sea salt", "note": "for the mixture"},
+            {"qty": "1", "also": "2.3 kg", "item": "whole chicken", "note": "spatchcocked"},
+            {"qty": "1 teaspoon", "item": "fine sea salt", "note": "for the outside of the bird"}
+          ],
+          "makes": "seasoned chicken",
+          "source": ["4.1", "5.1"]
+        },
+        {
+          "id": "bake-covered",
+          "part": "Chicken and rice",
+          "title": "Bake the chicken and rice, covered, for 45 minutes",
+          "instruction": "Pour the water over the rice and shake the pan a bit to distribute it evenly, then put the chicken on top. Cover tightly with foil and bake for 45 minutes, or until the juices run clear. Test by piercing the thickest part of a thigh with the tip of a sharp knife.",
+          "minutes": {"wait": 45},
+          "ingredients": [
+            {"from": "pan of rice"},
+            {"qty": "600 ml", "item": "water"},
+            {"from": "seasoned chicken"}
+          ],
+          "makes": "baked chicken and rice",
+          "source": ["6.1", "7.1"]
+        },
+        {
+          "id": "roast-uncovered",
+          "part": "Chicken and rice",
+          "title": "Roast uncovered for 15 minutes, then rest for 10",
+          "instruction": "Lift off the foil and turn the oven up to 475°F (240°C). Roast for another 15 minutes, until the skin of the chicken is lightly golden and the rice slightly crisp at the edges. Take the pan out of the oven, cover it loosely with foil and leave to rest for 10 minutes.",
+          "minutes": {"wait": 25},
+          "ingredients": [{"from": "baked chicken and rice"}],
+          "makes": "roast chicken and rice",
+          "source": ["8.1", "9.1"]
+        },
+        {
+          "id": "make-scallion-oil",
+          "part": "Scallion oil",
+          "during": "roast-uncovered",
+          "title": "Make the scallion oil",
+          "instruction": "Finely chop the scallions and put them to one side. Heat the oil in a small saucepan over medium-high heat until smoking, 2 to 3 minutes. Add the ginger and cook, stirring, for a minute or two, just until softened. Stir in the chopped scallions and salt, then take the pan off the heat.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "70 g", "item": "scallions", "note": "trimmed"},
+            {"qty": "90 ml", "item": "olive oil"},
+            {"qty": "30 g", "item": "fresh ginger", "note": "peeled and roughly grated"},
+            {"qty": "1/4 teaspoon", "item": "fine sea salt"}
+          ],
+          "makes": "scallion oil",
+          "source": ["2.1", "10.1", "11.1", "12.1"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve",
+          "instruction": "Spoon half of the scallion oil over the chicken. Serve with the rest in a bowl on the side, along with the kecap manis or soy sauce, the chile oil, or both, if you are using them.",
+          "ingredients": [
+            {"from": "roast chicken and rice"},
+            {"from": "scallion oil", "note": "half over the chicken, the rest on the side"},
+            {"or": [{"item": "kecap manis"}, {"item": "soy sauce"}], "note": "to serve", "optional": true},
+            {"item": "chile oil", "note": "to serve", "optional": true}
+          ],
+          "source": ["13.1"]
+        }
+      ],
+      "notes": [
+        {"title": "What it is", "text": "This is a sort of cheat’s one-pan version of Hainanese chicken rice, only without the broth. It is easy on the prep and the washing-up.", "source": ["intro.1", "intro.2"]},
+        {"title": "Serving", "text": "Serve with steamed or sautéed greens, such as choy sum or bok choy.", "source": ["intro.4"]}
+      ]
+    },
+    {
+      "name": "Braised fava beans in their pods with chile and garlic",
+      "yield": "Serves 4 as a meze or side",
+      "totalMinutes": 65,
+      "equipment": [{"item": "large sauté pan with a lid", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "trim-beans",
+          "title": "Trim the beans",
+          "instruction": "Cut off both ends of the bean pods. Pull off and discard the fibrous thread that runs along each side of the pods, then chop the pods into 5 cm pieces.",
+          "ingredients": [
+            {"or": [
+              {"qty": "500 g", "item": "fresh fava beans", "note": "young, in their pods"},
+              {"qty": "500 g", "item": "green beans", "note": "French beans, if your fava beans aren’t especially young and tender"},
+              {"qty": "500 g", "item": "helda beans", "note": "if your fava beans aren’t especially young and tender"}
+            ]}
+          ],
+          "makes": "trimmed beans",
+          "source": ["14.1", "page.19.1"]
+        },
+        {
+          "id": "fry-garlic",
+          "title": "Fry the chile and garlic",
+          "instruction": "Put the oil in a large sauté pan that has a lid and set it over medium-high heat. Once it is hot, add the chile and garlic and fry until the garlic starts to turn golden, 2 to 3 minutes.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"qty": "80 ml", "item": "olive oil"},
+            {"qty": "1", "also": "10 g", "item": "red chile", "note": "stem, pith and seeds discarded, flesh finely chopped"},
+            {"qty": "10 cloves", "item": "garlic", "note": "peeled and crushed"}
+          ],
+          "makes": "garlic and chile oil",
+          "source": ["15.1", "15.2"]
+        },
+        {
+          "id": "simmer-beans",
+          "title": "Simmer the beans for 45 minutes",
+          "instruction": "Add the beans, salt and pepper to the pan and cook, stirring, for 1 minute longer. Add the water, turn the heat down to low and cover the pan. Leave to simmer slowly, stirring occasionally, for 45 minutes.",
+          "minutes": {"active": 1, "wait": 45},
+          "ingredients": [
+            {"from": "garlic and chile oil"},
+            {"from": "trimmed beans"},
+            {"qty": "1/2 teaspoon", "item": "fine sea salt"},
+            {"item": "black pepper", "note": "a good grind"},
+            {"qty": "60 ml", "item": "water"}
+          ],
+          "makes": "braised beans",
+          "source": ["16.1"]
+        },
+        {
+          "id": "finish-beans",
+          "title": "Finish and serve",
+          "instruction": "Take the pan off the heat. Stir in the lemon juice, cumin and cilantro, if using. Serve warm or at room temperature.",
+          "ingredients": [
+            {"from": "braised beans"},
+            {"qty": "1 teaspoon", "item": "lemon juice"},
+            {"qty": "1 teaspoon", "item": "cumin seeds", "note": "toasted and roughly crushed"},
+            {"item": "cilantro", "note": "leaves, chopped", "optional": true}
+          ],
+          "source": ["17.1"]
+        }
+      ],
+      "notes": [
+        {"title": "The beans", "text": "When you slow-cook beans in their pods and shells, they turn super-soft and very delicious.", "source": ["page.19.1"]},
+        {"title": "Serving", "text": "Serve with a lemony tahini sauce, if you like, or a good spoonful of Greek yogurt.", "source": ["page.19.2"]}
+      ]
+    }
+  ]
+}

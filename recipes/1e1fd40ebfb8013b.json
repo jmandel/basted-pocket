@@ -1,0 +1,380 @@
+{
+  "id": "1e1fd40ebfb8013b",
+  "sourceHash": "a6ab92e484ff",
+  "corrections": [
+    "The saved recipe data makes cutting off the thinner parts of the salmon the first step. The page says it in the introduction, without saying whether to do it before or after curing, so it is given here as advice to read first.",
+    "The lamb’s ingredient list says the tortillas are warmed through, and the method says they are toasted. Both are kept.",
+    "The lamb’s ingredient list keeps extra olive oil to serve, but the method never uses it. It is given here when serving."
+  ],
+  "misfits": [
+    {
+      "source": "4 spring onions – you need just the green ends here (about 40g)",
+      "problem": "The weight is of the part that is used, not of the whole scallions, and \"also\" cannot say which.",
+      "did": "Put \"about 40 g\" in \"also\"."
+    },
+    {
+      "source": "1 side salmon (about 900g)",
+      "problem": "\"side\" is not a unit the site can read.",
+      "did": "Wrote \"1\" salmon and put \"a whole side\" in the note."
+    },
+    {
+      "source": "16 green cardamom pods … this will give you 1 tsp in total, half of which goes into the glaze and the rest into the filling; ½ tsp freshly ground cardamom powder (see glaze above)",
+      "problem": "One bought food becomes a measured amount of another, used in two places.",
+      "did": "Gave the grinding its own step that makes \"crushed cardamom\", and took 1/2 teaspoon of that in each place."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Lime-Leaf-Cured “Gravadlax”",
+      "yield": "Serves 8",
+      "totalMinutes": 5770,
+      "equipment": [
+        {"item": "food processor"},
+        {"item": "rack"},
+        {"item": "trays that fit in your fridge", "qty": "2", "note": "one under the rack, one on top of the salmon"},
+        {"item": "weights to go in the top tray"}
+      ],
+      "before": [
+        {
+          "title": "Thin parts",
+          "text": "Any thinner parts of the salmon will probably be too salty to eat, so cut them off. Cook them with hot water and vegetable scraps to make a quick fish stock, or blitz them with some cream cheese and herbs to make a fish pâté.",
+          "source": ["1.1"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "make-cure",
+          "title": "Make the cure",
+          "instruction": "Put all the ingredients for the cure in a food processor and pulse to a coarse green paste.",
+          "ingredients": [
+            {"qty": "60 g", "item": "flaky sea salt"},
+            {"qty": "70 g", "item": "superfine sugar"},
+            {"qty": "4 tablespoons", "also": "about 15 g", "item": "cilantro", "note": "leaves, stalks and all"},
+            {"qty": "4", "also": "about 40 g", "item": "scallions", "note": "green ends only; save the whites for another recipe"},
+            {"qty": "20", "also": "about 10 g", "item": "makrut lime leaves", "note": "fresh"},
+            {"qty": "1", "item": "green chile", "note": "roughly chopped"},
+            {"qty": "4 teaspoons", "item": "lime zest"},
+            {"or": [
+              {"qty": "2 teaspoons", "item": "green peppercorns", "note": "roughly crushed in a mortar"},
+              {"qty": "2 teaspoons", "item": "black peppercorns", "note": "roughly crushed in a mortar"}
+            ]}
+          ],
+          "makes": "cure",
+          "source": ["2.1", "page.7"]
+        },
+        {
+          "id": "coat-salmon",
+          "title": "Pack the cure on the salmon",
+          "instruction": "Pat the salmon dry and lay it skin side down on a rack set over a tray that will fit in your fridge. Cover the exposed flesh with the cure, packing it on well, then cover it with parchment paper.",
+          "ingredients": [
+            {"qty": "1", "also": "about 900 g", "item": "salmon", "note": "a whole side, skin on"},
+            {"from": "cure"}
+          ],
+          "makes": "coated salmon",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "cure-salmon",
+          "title": "Cure in the fridge for 4 days",
+          "instruction": "Wrap the whole side of salmon in food wrap; the author uses a reusable one. Put it back on the rack on the tray and put it in the fridge. Lay a second tray on top of the salmon and place some weights in it, then leave untouched to cure for 4 days.",
+          "minutes": {"wait": 5760},
+          "ingredients": [{"from": "coated salmon"}],
+          "makes": "cured salmon",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "slice-and-serve",
+          "title": "Slice and serve",
+          "instruction": "After the 4 days, scrape off and discard most of the cure, then thinly slice the fish. Serve it on toasted rye bread, with crème fraîche and a squeeze of lime alongside, if you wish.",
+          "ingredients": [
+            {"from": "cured salmon"},
+            {"item": "rye bread", "note": "toasted, to serve", "optional": true},
+            {"item": "crème fraîche", "note": "to serve", "optional": true},
+            {"item": "lime", "note": "cut into wedges, to serve", "optional": true}
+          ],
+          "source": ["5.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "Keep any leftover fish in a sealed container in the fridge. It will keep for up to a week once cured.", "source": ["6.1", "page.5.4"]},
+        {"title": "Ways to eat it", "text": "Enjoy it as you would regular gravadlax, on toast or blinis, or with eggs. It is a twist on the classic, with fragrant lime leaf, cilantro and lime zest in place of the traditional dill.", "source": ["intro.1", "intro.2"]}
+      ]
+    },
+    {
+      "name": "Pulled Lamb with Orange and Spices",
+      "yield": "Serves 4",
+      "totalMinutes": 210,
+      "equipment": [{"item": "large, heavy-based pan with a lid"}, {"item": "tray that can go under the broiler"}],
+      "steps": [
+        {
+          "id": "char-peppers",
+          "title": "Char the peppers, chiles and garlic",
+          "instruction": "Heat the broiler to its highest setting. Lay the peppers, chiles and garlic halves cut side up on a tray. Broil near the top of the oven, turning occasionally, until nicely charred in places, about 12 minutes.",
+          "minutes": {"wait": 12},
+          "ingredients": [
+            {"qty": "2", "also": "360 g", "item": "red bell peppers", "note": "quartered and deseeded, weighed after trimming"},
+            {"qty": "2", "item": "red chiles", "note": "stalks removed; take out the pith and seeds too if you prefer less heat"},
+            {"qty": "1 head", "item": "garlic", "note": "cut in half across the middle"}
+          ],
+          "makes": "charred peppers, chiles and garlic",
+          "source": ["7.1", "7.2", "page.18"]
+        },
+        {
+          "id": "sear-lamb",
+          "during": "char-peppers",
+          "title": "Sear the lamb",
+          "instruction": "Put a large, heavy-based pan that has a lid over high heat. In a bowl, mix the lamb with the oil, salt and plenty of pepper. Lay the meat in the hot pan, all the pieces spaced apart, and sear until nicely browned, 8 to 10 minutes, turning once halfway.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"qty": "800 g", "item": "lamb shoulder", "note": "boneless, cut into 5 equal pieces"},
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "1 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "plenty"}
+          ],
+          "makes": "seared lamb",
+          "source": ["8.1", "8.2", "9.1"]
+        },
+        {
+          "id": "build-braise",
+          "title": "Add the spices, orange, peppers and stock",
+          "instruction": "Add the tomato paste, cumin, cinnamon, coriander seeds and bay leaves to the lamb and stir to coat it. Add the orange half, skin and all, and the charred peppers and chiles. Squeeze in the flesh from the garlic cloves and discard their papery skins. Pour in the stock and season with the salt and plenty of pepper. Push the meat below the surface of the liquid and bring to a simmer.",
+          "ingredients": [
+            {"from": "seared lamb"},
+            {"qty": "3 tablespoons", "item": "tomato paste"},
+            {"qty": "2 tablespoons", "item": "ground cumin"},
+            {"qty": "1 1/4 teaspoons", "item": "ground cinnamon"},
+            {"qty": "1/2 tablespoon", "item": "coriander seeds", "note": "roughly crushed"},
+            {"qty": "4", "item": "bay leaves", "unclear": true},
+            {"qty": "1/2", "item": "orange", "note": "in one piece, with its skin"},
+            {"from": "charred peppers, chiles and garlic"},
+            {"qty": "500 ml", "item": "chicken stock"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "plenty"}
+          ],
+          "makes": "lamb in its liquid",
+          "source": ["9.2", "10.1", "10.2"]
+        },
+        {
+          "id": "simmer-lamb",
+          "title": "Simmer for 2 1/2 hours",
+          "instruction": "Turn the heat down to low, cover the pan and simmer for 2 1/2 hours, or until the lamb is very soft and can easily be pulled apart.",
+          "minutes": {"wait": 150},
+          "ingredients": [{"from": "lamb in its liquid"}],
+          "makes": "soft braised lamb",
+          "source": ["11.1"]
+        },
+        {
+          "id": "reduce-sauce",
+          "title": "Reduce and finish the sauce",
+          "instruction": "Take off the lid and lift out the orange. Scoop its flesh back into the pan and discard the skin. Turn the heat up to medium-high and let it bubble, uncovered, until the liquid has reduced significantly, about 15 minutes. Stir in the lime juice, cilantro and maple syrup, then set aside to rest.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"from": "soft braised lamb"},
+            {"qty": "1 1/2 tablespoons", "item": "lime juice"},
+            {"qty": "1 1/2 tablespoons", "also": "about 5 g", "item": "cilantro", "note": "roughly chopped"},
+            {"qty": "1 1/2 tablespoons", "item": "maple syrup"}
+          ],
+          "makes": "lamb in reduced sauce",
+          "source": ["12.1", "12.2", "12.3"]
+        },
+        {
+          "id": "pull-and-serve",
+          "title": "Pull the lamb and serve",
+          "instruction": "Pull the meat apart into strips with two forks, then stir it back into the sauce. The author prefers larger, chunkier strips to shreds here. Serve on toasted corn tortillas, topped with the scallion strips, if you like, and with extra olive oil.",
+          "ingredients": [
+            {"from": "lamb in reduced sauce"},
+            {"qty": "8", "item": "corn tortillas", "note": "soft ones, warmed through or toasted, to serve", "optional": true},
+            {"qty": "2", "item": "scallions", "note": "trimmed and cut into fine julienne strips, to top it if you like"},
+            {"item": "olive oil", "note": "extra, to serve"}
+          ],
+          "source": ["13.1", "13.2", "page.21"]
+        }
+      ],
+      "notes": [
+        {"title": "Ways to serve it", "text": "Serve it with soft corn tortillas or rice, or use it as the base for a spiced shepherd’s pie.", "source": ["page.16"]}
+      ]
+    },
+    {
+      "name": "Saffron and Cardamom Celebration Brioche Cake",
+      "yield": "Serves 6 to 8",
+      "totalMinutes": 1155,
+      "equipment": [
+        {"item": "stand mixer with a dough hook"},
+        {"item": "22 cm springform cake pan", "qty": "1", "grows": true},
+        {"item": "wire rack"},
+        {"item": "bread knife"}
+      ],
+      "before": [
+        {"title": "Time", "text": "This takes a lot of time, but much of it is entirely hands off, while the dough is mixing or rising. The dough spends a night in the fridge.", "source": ["page.34.2", "17.2"]},
+        {"title": "Saffron and cardamom", "text": "Together they give the cake a really distinct flavor, but the recipe also works without them, if you want to leave out either or both.", "source": ["page.34.3"]}
+      ],
+      "steps": [
+        {
+          "id": "wake-yeast",
+          "part": "Brioche",
+          "title": "Dissolve the yeast",
+          "instruction": "In a small bowl, mix the yeast and saffron with the warm milk. Set aside until the yeast dissolves, 10 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"qty": "1 teaspoon", "item": "active dry yeast"},
+            {"qty": "1/4 teaspoon", "item": "saffron"},
+            {"qty": "2 tablespoons", "item": "milk", "note": "warm"}
+          ],
+          "makes": "yeast mixture",
+          "source": ["14.1"]
+        },
+        {
+          "id": "mix-dough",
+          "part": "Brioche",
+          "title": "Mix the dough",
+          "instruction": "Put the flour, sugar and salt in the bowl of a stand mixer fitted with the dough hook and mix them. Add the yeast mixture and the eggs, then mix on medium-high speed until they are all incorporated.",
+          "ingredients": [
+            {"qty": "250 g", "item": "bread flour"},
+            {"qty": "50 g", "item": "superfine sugar"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"from": "yeast mixture"},
+            {"qty": "3 large", "also": "about 180 g", "item": "eggs", "note": "lightly beaten"}
+          ],
+          "makes": "brioche dough without butter",
+          "source": ["15.1", "15.2"]
+        },
+        {
+          "id": "add-butter",
+          "part": "Brioche",
+          "title": "Work in the butter",
+          "instruction": "Slowly add the butter, piece by piece, and keep mixing for 15 minutes, until all of it has been mixed into the dough. The long mixing gives the dough a good texture, so don’t be tempted to increase the speed or cut the time. For the best results, this needs to be a slow and steady process.",
+          "minutes": {"active": 15},
+          "ingredients": [
+            {"from": "brioche dough without butter"},
+            {"qty": "125 g", "item": "unsalted butter", "note": "cold from the fridge, cut into 1 cm cubes"}
+          ],
+          "makes": "brioche dough",
+          "source": ["16.1", "16.2"]
+        },
+        {
+          "id": "first-rise",
+          "part": "Brioche",
+          "title": "Let the dough rise for 3 hours",
+          "instruction": "Cover the bowl; the author uses reusable wrap. Put it in a warm spot and leave the dough to rise for 3 hours, until it has doubled in size.",
+          "minutes": {"wait": 180},
+          "ingredients": [{"from": "brioche dough"}],
+          "makes": "risen dough",
+          "source": ["17.1", "17.2"]
+        },
+        {
+          "id": "chill-dough",
+          "part": "Brioche",
+          "title": "Refrigerate overnight",
+          "instruction": "Leave the dough covered and refrigerate it overnight, or for at least 12 hours. It will carry on rising in the fridge.",
+          "minutes": {"wait": 720, "atLeast": true},
+          "ingredients": [{"from": "risen dough"}],
+          "makes": "chilled dough",
+          "source": ["17.2"]
+        },
+        {
+          "id": "fill-pan",
+          "part": "Brioche",
+          "title": "Put the dough in the pan",
+          "instruction": "Line and grease a 22 cm springform cake pan. Take the dough out of the fridge and, with it still in the bowl, press down with your hands to force out all the air. Scoop out the dough with your hands and gently place it in the pan. Spread it evenly, pushing it out to the sides.",
+          "ingredients": [{"from": "chilled dough"}],
+          "makes": "dough in its pan",
+          "source": ["18.1", "18.2", "18.3", "19.1"]
+        },
+        {
+          "id": "second-rise",
+          "part": "Brioche",
+          "title": "Let it rise again for 2 to 3 hours",
+          "instruction": "Cover the pan tightly and leave the dough to rise until it has doubled in size again, 2 to 3 hours.",
+          "minutes": {"wait": 120},
+          "ingredients": [{"from": "dough in its pan"}],
+          "makes": "twice-risen dough",
+          "source": ["19.2"]
+        },
+        {
+          "id": "bake-brioche",
+          "part": "Brioche",
+          "title": "Bake the brioche",
+          "instruction": "Heat the oven to 390°F (200°C). Bake the brioche until golden brown, 20 minutes. When it is done, it should spring back when pressed.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"from": "twice-risen dough"}],
+          "makes": "baked brioche",
+          "source": ["20.1", "20.2"]
+        },
+        {
+          "id": "cool-brioche",
+          "part": "Brioche",
+          "title": "Cool completely",
+          "instruction": "Take the brioche out of the pan as soon as the pan is cool enough to handle. Put it on a wire rack and leave it to cool completely.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "baked brioche"}],
+          "makes": "cooled brioche",
+          "source": ["20.3"]
+        },
+        {
+          "id": "crush-cardamom",
+          "part": "Glaze and filling",
+          "during": "cool-brioche",
+          "title": "Crush the cardamom",
+          "instruction": "Crack the cardamom pods to release the seeds and discard the pods. Crush the seeds finely in a mortar. This gives you {1 teaspoon} in total. Half goes into the glaze and the rest into the filling.",
+          "ingredients": [{"qty": "16", "also": "1 teaspoon", "item": "green cardamom pods", "note": "seeds only, finely crushed"}],
+          "makes": "crushed cardamom",
+          "source": ["page.41"]
+        },
+        {
+          "id": "make-glaze",
+          "part": "Glaze and filling",
+          "during": "cool-brioche",
+          "title": "Make the glaze",
+          "instruction": "In a small bowl, mix the cream cheese with the confectioners’ sugar, milk and half of the crushed cardamom until smooth. Set aside.",
+          "ingredients": [
+            {"qty": "90 g", "item": "cream cheese"},
+            {"qty": "90 g", "item": "confectioners’ sugar", "note": "sifted"},
+            {"qty": "2 tablespoons", "item": "milk"},
+            {"from": "crushed cardamom", "qty": "1/2 teaspoon"}
+          ],
+          "makes": "glaze",
+          "source": ["21.1", "21.2"]
+        },
+        {
+          "id": "make-filling",
+          "part": "Glaze and filling",
+          "during": "cool-brioche",
+          "title": "Make the filling",
+          "instruction": "In a second bowl, mix the cream cheese with the confectioners’ sugar and the rest of the crushed cardamom. Set aside.",
+          "ingredients": [
+            {"qty": "270 g", "item": "cream cheese"},
+            {"qty": "180 g", "item": "confectioners’ sugar", "note": "sifted"},
+            {"from": "crushed cardamom", "qty": "1/2 teaspoon"}
+          ],
+          "makes": "filling",
+          "source": ["21.1", "22.1"]
+        },
+        {
+          "id": "fill-cake",
+          "part": "To assemble",
+          "title": "Fill the brioche",
+          "instruction": "When the brioche is completely cool, cut it in half horizontally with a bread knife, so you end up with two equal halves. Spread three-quarters of the filling over the lower half and top it neatly with the raspberries. Spread the remaining filling on the cut side of the top half, then place it filling side down on the raspberries.",
+          "ingredients": [
+            {"from": "cooled brioche"},
+            {"from": "filling"},
+            {"qty": "150 g", "item": "raspberries", "note": "fresh"}
+          ],
+          "makes": "filled cake",
+          "source": ["23.1", "23.2", "24.1"]
+        },
+        {
+          "id": "glaze-cake",
+          "part": "To assemble",
+          "title": "Glaze and serve",
+          "instruction": "Spread the glaze all over the top of the cake, letting it run down the sides, then sprinkle the pistachios evenly over the top. Transfer the cake to a cake stand, if you have one, or a large platter, and serve.",
+          "ingredients": [
+            {"from": "filled cake"},
+            {"from": "glaze"},
+            {"qty": "30 g", "item": "pistachios", "note": "shelled and very finely chopped; use green Iranian ones if you can find them"}
+          ],
+          "source": ["25.1", "25.2"]
+        }
+      ]
+    }
+  ]
+}

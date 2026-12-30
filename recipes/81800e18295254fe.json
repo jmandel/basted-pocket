@@ -1,13 +1,6 @@
 {
   "id": "81800e18295254fe",
   "sourceHash": "b551f6f09eb1",
-  "misfits": [
-    {
-      "source": "very aromatic, about 20 seconds … just set but still runny, about 45 seconds … aromatic, about 15 seconds",
-      "problem": "\"minutes\" has no seconds.",
-      "did": "Left \"minutes\" off the egg step, and counted only the 2 minutes of the tomatoes."
-    }
-  ],
   "recipes": [
     {
       "name": "Chinese Stir-Fried Tomatoes and Eggs",
@@ -65,6 +58,7 @@
           "id": "scramble-eggs",
           "title": "Scramble the eggs until just set",
           "instruction": "Heat the oil in a wide nonstick skillet over high heat. When it shimmers, add most of the scallions, saving some for the top. Cook, stirring, until very aromatic, about 20 seconds. Add the beaten eggs and cook, stirring well with a spatula or chopsticks, until just set but still runny, about 45 seconds. Pour the eggs back into the mixing bowl and wipe out the pan.",
+          "minutes": {"active": 1},
           "ingredients": [
             {"qty": "3 tablespoons", "item": "vegetable oil"},
             {"qty": "3", "item": "scallions", "note": "sliced"},
@@ -128,8 +122,8 @@
           ]
         },
         {
-          "says": "Ketchup is a matter of taste. One reader says that without it, the dish would not be much like the one their Hong Kong-born mother made. Another, used to the Taiwanese style, which has no ketchup or cornstarch, likes it both ways.",
-          "said": [27],
+          "says": "Ketchup is a matter of taste. One reader says that without it, the dish won’t taste as much like the one their Hong Kong-born mother made. Another wondered at first why all the eggs in Beijing had ketchup, then got used to it, and now has fond memories of it. A third, used to the Taiwanese style, which has no ketchup or cornstarch, likes it both ways.",
+          "said": [27, 2],
           "tried": [29]
         },
         {
@@ -145,7 +139,7 @@
           "tried": [14],
           "change": [
             {"step": "cut-tomatoes", "item": "fresh tomatoes", "remove": true},
-            {"step": "cut-tomatoes", "add": {"qty": "1 can", "item": "San Marzano tomatoes"}},
+            {"step": "cut-tomatoes", "add": {"qty": "1 can", "item": "San Marzano tomatoes", "note": "size not given"}},
             {"step": "cut-tomatoes", "replace": ["If you are using fresh tomatoes, core them and cut them into 1/2-inch-wide wedges. If you are using canned tomatoes, keep the juice", "Open the can of tomatoes and keep the juice"]},
             {"step": "mix-ketchup-sauce", "item": "sugar", "remove": true},
             {"step": "mix-ketchup-sauce", "replace": ["Stir in the sugar and ketchup", "Stir in the ketchup"]}
@@ -160,7 +154,7 @@
           "tried": [10]
         },
         {
-          "says": "One reader learned the dish from two students from Shanghai, who always skin the tomatoes, use oyster sauce in place of the wine, and have never had to thicken it with cornstarch. The reader prefers it with the oyster sauce.",
+          "says": "One reader learned the dish from two students from Shanghai, who use only oyster sauce and never wine. They always skin the tomatoes, and have never had to thicken the sauce with cornstarch. The reader prefers it with the oyster sauce.",
           "tried": [7]
         },
         {
@@ -189,7 +183,7 @@
           ]
         },
         {
-          "says": "One reader adds garlic to the pan with the ginger. Their partner, whose parents made this dish often in China, loves this version.",
+          "says": "One reader adds some garlic to the pan with the ginger, just because they and their partner love garlic. The partner is from China, his parents made this dish often, and he loves this recipe.",
           "tried": [3],
           "change": [
             {"step": "cook-tomatoes", "add": {"item": "garlic", "note": "to taste"}},
@@ -226,12 +220,13 @@
           ]
         },
         {
-          "says": "Two readers add leftover rice at the end, to heat up with the eggs and sauce. One uses about 1 cup of day-old cold rice, which makes a nice, eggy fried rice, and tops it with scallions and a dash of hot sauce or soy sauce.",
+          "says": "Two readers add leftover rice at the end, to heat up with the eggs and sauce. One uses about 1 cup of day-old cold rice, which makes a nice, eggy fried rice, and tops it with scallions, or a dash of hot sauce or soy sauce.",
           "tried": [4, 8],
           "change": [
             {"step": "combine", "item": "rice", "set": {"qty": "about 1 cup", "note": "cooked, day-old, cold"}},
             {"step": "combine", "replace": ["Cook, stirring, for a few seconds, to finish cooking the eggs and combine everything.", "Cook, stirring, for a few seconds, to finish cooking the eggs. Add the rice and stir until it is hot and everything is combined."]},
-            {"step": "combine", "replace": [", and serve with lots of steamed rice", " and a dash of hot sauce or soy sauce, if you like"]}
+            {"step": "combine", "replace": [", and serve with lots of steamed rice", ", or with a dash of hot sauce or soy sauce"]},
+            {"step": "combine", "add": {"or": [{"qty": "1 dash", "item": "hot sauce"}, {"qty": "1 dash", "item": "soy sauce"}], "optional": true}}
           ]
         },
         {"says": "One reader tossed in a few fresh holy basil leaves.", "tried": [12]},
@@ -246,7 +241,7 @@
           "said": [23]
         },
         {
-          "says": "Readers know close relatives of this dish from many places. In Greece, eggs are scrambled with tomatoes, olive oil, oregano and sometimes cheese. In northern India, a tomato omelet has cilantro, onion and green chiles, and is served over stuffed flatbread. In southern India it has curry leaves and chiles. In France, the eggs are gently scrambled in tomatoes cooked slowly with shallots or garlic, and topped with fresh herbs. In the former Yugoslavia it was served over boiled potatoes.",
+          "says": "Readers know close relatives of this dish from many places. In Greece it is kayiana: eggs scrambled with tomatoes, olive oil, oregano and sometimes cheese. In northern India, a tomato omelet has cilantro, onion and green chiles, and is served over aloo paratha, a stuffed flatbread. It is breakfast all over South Asia: the Parsi version is called akoori, and one from the south has curry leaves, chiles and cilantro. In France, for œufs brouillés à la tomate, the eggs are gently scrambled in tomatoes cooked slowly in butter and olive oil with shallots, garlic or both, and topped with fresh herbs. In the former Yugoslavia it was sataras, usually served over boiled potatoes.",
           "said": [21, 20, 18, 29, 30]
         },
         {

@@ -1,0 +1,181 @@
+{
+  "id": "e964cbdb322912e5",
+  "sourceHash": "ac50b2381295",
+  "recipes": [
+    {
+      "name": "Labaniyeh bil Ruz (Garlicky Yogurt and Rice Porridge)",
+      "yield": "Serves 4",
+      "totalMinutes": 40,
+      "equipment": [
+        {"item": "stainless-steel saucepan or enameled Dutch oven, 3- to 4-quart"},
+        {"item": "small skillet"}
+      ],
+      "steps": [
+        {
+          "id": "boil-yogurt",
+          "title": "Bring the yogurt to a boil, whisking",
+          "instruction": "Combine the yogurt, water and cornstarch in a 3- to 4-quart stainless-steel saucepan or enameled Dutch oven. Bring to a boil over medium-high heat, whisking constantly to prevent curdling.",
+          "ingredients": [
+            {"or": [
+              {"qty": "1 pound", "also": "450 g", "item": "plain yogurt", "note": "full-fat"},
+              {"qty": "1 pound", "also": "450 g", "item": "Greek yogurt", "note": "full-fat"}
+            ]},
+            {"qty": "2 cups", "also": "475 ml", "item": "water"},
+            {"qty": "1 teaspoon", "item": "cornstarch"}
+          ],
+          "asides": [{"kind": "careful", "text": "You do not want the yogurt to break into curds, so constant whisking until it boils is absolutely essential."}],
+          "makes": "boiling yogurt",
+          "source": ["1.1"]
+        },
+        {
+          "id": "simmer-yogurt",
+          "title": "Simmer and season the yogurt",
+          "instruction": "Reduce the heat to a bare simmer, whisking occasionally to prevent scorching. Season with salt.",
+          "ingredients": [
+            {"from": "boiling yogurt"},
+            {"or": [{"item": "kosher salt", "note": "to taste"}, {"item": "sea salt", "note": "to taste"}]}
+          ],
+          "asides": [{"kind": "know", "text": "As the yogurt cooks and its whey evaporates, its acidity becomes more pronounced."}],
+          "makes": "simmering yogurt",
+          "source": ["1.2", "1.3", "page.12.1"]
+        },
+        {
+          "id": "fry-garlic",
+          "during": "simmer-yogurt",
+          "title": "Fry the garlic",
+          "instruction": "Combine the olive oil and garlic in a small skillet and set it over medium heat. Cook, stirring and swirling the skillet often, until the garlic is fragrant but not browned, 1 to 2 minutes.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "1 tablespoon", "also": "15 ml", "item": "extra-virgin olive oil"},
+            {"qty": "4 cloves", "item": "garlic", "note": "minced"}
+          ],
+          "makes": "garlic and its oil",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "flavor-yogurt",
+          "title": "Add the garlic to the yogurt",
+          "instruction": "Pour the garlic and its oil into the yogurt and stir. The sauce should be quite sour, but how sour depends on the yogurt you used. Taste it, and add the lemon juice if it needs it.",
+          "ingredients": [
+            {"from": "garlic and its oil"},
+            {"from": "simmering yogurt"},
+            {"qty": "1 teaspoon", "also": "5 ml", "item": "lemon juice", "note": "fresh", "optional": true}
+          ],
+          "asides": [{"kind": "know", "text": "The page’s introduction says the garlic is added off the heat. The recipe itself does not mention taking the pan off."}],
+          "makes": "garlicky yogurt sauce",
+          "source": ["3.1", "3.2", "page.12.2"]
+        },
+        {
+          "id": "cook-porridge",
+          "title": "Stir in the rice and cook to a porridge",
+          "instruction": "Stir the rice into the yogurt until well combined, and season with salt if needed. Increase the heat slightly and bring to a simmer. Cook, stirring often, until you have a porridge-like consistency, similar to a thin risotto or rice pudding, about 15 minutes. You may need to add more water, depending on the rice you are using, but keep in mind that the porridge will also thicken as it cools.",
+          "minutes": {"active": 15},
+          "ingredients": [
+            {"from": "garlicky yogurt sauce"},
+            {"or": [
+              {"qty": "2 cups", "also": ["about 11 ounces", "310 g"], "item": "medium-grain rice", "note": "plain white rice, cooked"},
+              {"qty": "2 cups", "also": ["about 11 ounces", "310 g"], "item": "short-grain rice", "note": "plain white rice, cooked"}
+            ]},
+            {"or": [{"item": "kosher salt", "note": "to taste"}, {"item": "sea salt", "note": "to taste"}]},
+            {"item": "water", "note": "more, if needed to thin the porridge"}
+          ],
+          "asides": [{"kind": "know", "text": "Adding rice that is already cooked, instead of cooking it in the yogurt from the beginning, lets you control the consistency."}],
+          "makes": "porridge",
+          "source": ["4.1", "4.2", "page.9"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Ladle the porridge into shallow bowls. If you like, top it with the nuts, the dried mint, or both.",
+          "ingredients": [
+            {"from": "porridge"},
+            {
+              "or": [
+                {"qty": "1/4 cup", "also": ["1 ounce", "25 g"], "item": "pine nuts", "note": "toasted or fried"},
+                {"qty": "1/4 cup", "also": ["1 ounce", "25 g"], "item": "slivered almonds", "note": "toasted or fried"}
+              ],
+              "note": "for garnish",
+              "optional": true
+            },
+            {"item": "dried mint", "note": "crushed, for garnish", "optional": true}
+          ],
+          "source": ["5.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Storing and reheating",
+          "text": "Refrigerate in an airtight container for up to 5 days. Reheat slowly on the stovetop, thinning with water and adjusting the seasoning as needed.",
+          "source": ["page.30", "page.32.1", "page.32.2"]
+        },
+        {
+          "title": "Which rice",
+          "text": "The rice used most often in Arab countries is Egyptian, a medium-grain rice closest to Calrose in the US. Any other medium-grain rice (the author gives jasmine as an example) or short-grain rice is perfectly acceptable, and the flavor would be almost identical, but you might need to adjust the water slightly to get the right consistency. Basmati is not ideal. Its grain is quite thin, so it would not absorb as much flavor.",
+          "source": ["page.13.2", "page.13.3", "page.13.4", "page.13.5"]
+        },
+        {"title": "Leftovers", "text": "This dish is most often made with leftover rice or leftover cooked yogurt sauce, but it is simple enough to make from scratch.", "source": ["page.13.1"]},
+        {
+          "title": "Serving",
+          "text": "The mint and nuts add some contrasting crunch. In the summer, the author likes to serve this with dagga, a Gazan relish that is essentially a salsa of very finely chopped tomatoes and green chiles dressed with lemon, olive oil, salt and crushed dill seeds.",
+          "source": ["page.14.3", "page.14.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader followed the recipe exactly the first time, then found a way that was much easier for them: simmer the rice and water first, reduce the heat, add the yogurt and simmer on low. This avoids the risk of curdling and the constant watching. It also needs no cornstarch, whose texture they dislike, because much of the water has evaporated before the yogurt goes in and the consistency is easier to judge. They say the taste does not change.",
+          "tried": [1],
+          "change": [
+            {"step": "boil-yogurt", "replace": ["Bring the yogurt to a boil, whisking", "Simmer the rice and water"]},
+            {
+              "step": "boil-yogurt",
+              "replace": [
+                "Combine the yogurt, water and cornstarch in a 3- to 4-quart stainless-steel saucepan or enameled Dutch oven. Bring to a boil over medium-high heat, whisking constantly to prevent curdling.",
+                "Combine the rice and water in a 3- to 4-quart stainless-steel saucepan or enameled Dutch oven. Simmer until much of the water has evaporated."
+              ]
+            },
+            {"step": "boil-yogurt", "item": "plain yogurt", "remove": true},
+            {"step": "boil-yogurt", "item": "cornstarch", "remove": true},
+            {
+              "step": "boil-yogurt",
+              "add": {"or": [
+                {"qty": "2 cups", "also": ["about 11 ounces", "310 g"], "item": "medium-grain rice", "note": "plain white rice, cooked"},
+                {"qty": "2 cups", "also": ["about 11 ounces", "310 g"], "item": "short-grain rice", "note": "plain white rice, cooked"}
+              ]}
+            },
+            {"step": "simmer-yogurt", "replace": ["Simmer and season the yogurt", "Add the yogurt and season"]},
+            {
+              "step": "simmer-yogurt",
+              "replace": ["Reduce the heat to a bare simmer, whisking occasionally to prevent scorching.", "Reduce the heat to low, stir in the yogurt and simmer on low heat, stirring occasionally to prevent scorching."]
+            },
+            {
+              "step": "simmer-yogurt",
+              "add": {"or": [
+                {"qty": "1 pound", "also": "450 g", "item": "plain yogurt", "note": "full-fat"},
+                {"qty": "1 pound", "also": "450 g", "item": "Greek yogurt", "note": "full-fat"}
+              ]}
+            },
+            {"step": "cook-porridge", "item": "medium-grain rice", "remove": true},
+            {"step": "cook-porridge", "replace": ["Stir in the rice and cook to a porridge", "Cook to a porridge"]},
+            {
+              "step": "cook-porridge",
+              "replace": [
+                "Stir the rice into the yogurt until well combined, and season with salt if needed. Increase the heat slightly and bring to a simmer. Cook, stirring often, until you have a porridge-like consistency, similar to a thin risotto or rice pudding, about 15 minutes.",
+                "Season with salt if needed. Keep simmering on low heat, stirring often, until you have a porridge-like consistency, similar to a thin risotto or rice pudding."
+              ]
+            },
+            {"step": "cook-porridge", "minutes": {}}
+          ]
+        },
+        {
+          "says": "One reader recommends topping it with sumac.",
+          "tried": [1],
+          "change": [
+            {"step": "serve", "add": {"item": "sumac", "note": "for topping, amount not given"}},
+            {"step": "serve", "replace": ["Ladle the porridge into shallow bowls.", "Ladle the porridge into shallow bowls and top it with sumac."]}
+          ]
+        },
+        {"says": "The same reader advises going sparingly on the mint, which can quickly overpower the dish.", "tried": [1]}
+      ]
+    }
+  ]
+}

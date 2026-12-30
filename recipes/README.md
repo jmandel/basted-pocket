@@ -80,7 +80,7 @@ bun run generate                     # build the site; recipe pages are in dist/
 
 - Use `or` when the source offers **different foods**. Write out every option in full, in the source's order; none of them is the main one. The page names the row after what the options have in common, and shows the amount once if they agree.
 - If one option takes two foods together, make that option a list: garlic paste, or garlic *and* ginger is `"or": [{...paste}, [{...garlic}, {...ginger}]]`.
-- The **same food** in another state is a `note`: "fresh or frozen". When each state has its own amount, such as 1 cup of rice or 3 cups cooked, use `or` with the state in each option's `note`. In another size or count it is `also`.
+- The **same food** in another state is a `note` when the catalog has one food for it, and an `or` when it has two (fresh and frozen peas). When each state has its own amount, such as 1 cup of rice or 3 cups cooked, use `or` with the state in each option's `note`. In another size or count it is `also`.
 - **"Such as" and "or other"** are not choices. `item` is the kind the source names, "neutral oil", and the examples go in `note`.
 
 ## How to split the steps
@@ -120,19 +120,19 @@ Record it whenever you had to bend something: an amount left in a sentence, a no
 "readersSkipped": [5, 10]
 ```
 
-- **`tried`** is people who did it, **`said`** people who only suggested, planned or asked about it, or passed on a fact, and **`against`** people who did it and disagree. The page counts the people, by name, so two comments by one person count once. Do not write counts in `says` that these lists do not bear out: "would try it" is not "tried it".
+- **`tried`** is people who did it, **`said`** people who only suggested, planned or asked about it, or passed on a fact, and **`against`** people who did it and disagree. Doing it another way is not disagreeing. The page counts the people, by name, so two comments by one person count once. Someone belongs in a list only if their own comment says what the finding says. "A bit high in sodium but tasty" is not "very salty", and asking a question is not saying anything. The page adds the number of people itself, so write "readers" or "several" and not "five readers"; naming one, two or three to tell them apart is fine.
 - On most pages read live, comments have no numbers of their own (use the numbers when `source` prints them). Cite their lines, one line for each person, because each line is counted as one: `"tried": ["212.1"]`.
 
 - **Worth passing on:** what went wrong and why; timing and doneness that differed; a technique that helped; a swap that worked or failed; amounts people changed and how it turned out; where to find or how to replace something hard to buy; what the recipe leaves unclear; make-ahead, storage and doubling; what to serve with it.
 - **Not worth passing on:** praise or dislike with no reason, jokes, questions nobody answered. A reason makes a dislike useful: "too sweet" is a finding.
 - **Disagreement is a finding.** Say both sides and cite both. Never average them or pick the winner.
-- **Say how sure it is** in plain words: one reader, several, most. Say when they had not tried it.
+- **Say how sure it is** in plain words: one reader, several. Say when they had not tried it.
 - **Keep it theirs.** Report what they did and found, in words as strong or as mild as their own, with the reason they gave. "Fun to follow" is not "easy to follow", "varies" is not "different every time", and "didn't have any" is not "ran short". Do not turn one kitchen's result into a rule, promise an outcome, or add your own advice or reason. If someone was answering a question, say what was asked. If they changed something else that could explain the result, say that too.
 - **Whoever is cited is in the words.** If a comment adds nothing the finding says, do not cite it there.
-- **One finding, one change.** If two readers did different things, write two findings. A change has to do everything its finding says, and keep the signs and warnings of the sentence it replaces.
+- **One finding, one change.** If two readers did different things, write two findings. A change has to do everything its finding says, in every step it touches, and keep the signs and warnings of the sentence it replaces.
 - **The same thing at many settings** (eight readers baking at five temperatures) is one finding that sets them out together, with who found what. Give a separate, tickable finding only to a setting that several people used or that comes with a clear result.
 - **Every note is accounted for,** cited by a finding or listed in `readersSkipped`, so leaving something out is a decision and not an oversight.
-- **`change`** is there when a finding could be applied to the recipe, so a reader can tick it. It names the step and says exactly what to do: `replace` words in the instruction or title, `set` fields on an ingredient (`"item": "sour cream", "set": { "item": "Greek yogurt" }`), `add` one, or `remove` one, as `true`. It can also give the step new `minutes` or a new name for what it `makes` (then `replace` or re-add the row that uses it), put a new step after it with `addStep`, or drop it with `removeStep`, and `{ "recipe": { "yield": "...", "totalMinutes": 60 } }` changes the whole recipe's. To replace an either/or, remove it by the name of any option and add the new row. Only include it when the note is specific enough to follow; "less salt" is a finding without a change, "half the salt" can have one. If a reader added a food without saying how much, the change can add it with the note "amount not given".
+- **`change`** is there when a finding could be applied to the recipe, so a reader can tick it. It names the step and says exactly what to do: `replace` words in the instruction, title or an aside, `set` fields on an ingredient (`"item": "sour cream", "set": { "item": "Greek yogurt" }`), `add` one, or `remove` one, as `true`. It can also give the step new `minutes` or a new name for what it `makes` (then `replace` or re-add the row that uses it), put a new step after it with `addStep`, or drop it with `removeStep`, and `{ "recipe": { "yield": "...", "totalMinutes": 60 } }` changes the whole recipe's. To replace an either/or, remove it by the name of any option and add the new row. Only include it when the note is specific enough to follow; "less salt" is a finding without a change, "half the salt" can have one. If a reader added a food without saying how much, the change can add it with the note "amount not given".
 
 ## Foods
 

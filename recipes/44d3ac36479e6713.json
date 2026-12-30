@@ -1,0 +1,131 @@
+{
+  "id": "44d3ac36479e6713",
+  "sourceHash": "7f9bbb5e5533",
+  "corrections": [
+    "The saved recipe data says it serves 6. The page itself says 4 to 6 servings, which is used here.",
+    "The ingredient list points to notes about the meat, the farro and the Aleppo pepper that were not saved. The original page has them. What the page says elsewhere about the meat and the farro is in the notes here."
+  ],
+  "misfits": [
+    {
+      "source": "For the Stovetop: … 2 cups (480 ml) water … For a Pressure Cooker: … 1 cup (240 ml) water",
+      "problem": "Two whole methods for one step, with different amounts of water and different times. An \"or\" aside has no ingredient rows or minutes.",
+      "did": "Wrote the stovetop as the step and the pressure cooker as an \"or\" aside, with its water marked in the text."
+    },
+    {
+      "source": "Place broth, 1 cup (240 ml) water, chicken (or lamb or beef)",
+      "problem": "Beef appears only in the pressure cooker method and in the page's story, not in the ingredient list, so it has no cut or amount and cannot be an option of the choice.",
+      "did": "Named it in the aside only."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Harissa (Armenian Wheat and Chicken Porridge)",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 140,
+      "equipment": [
+        {"item": "Dutch oven with a lid, or a pressure cooker"},
+        {"item": "potato masher"},
+        {"item": "immersion blender", "note": "optional, speeds up the mashing"},
+        {"item": "small saucepan"}
+      ],
+      "steps": [
+        {
+          "id": "cook-grain-meat",
+          "part": "Harissa",
+          "title": "Simmer the farro and meat 1 1/2 to 2 hours",
+          "instruction": "Combine the stock, water, meat, farro and salt in a Dutch oven and bring to a boil over high heat. Cover the pot and reduce the heat to maintain a gentle simmer. Cook, stirring occasionally, until the mixture is creamy and thick and the grains compress easily under a spatula, 1 1/2 to 2 hours. You will need to stir more often toward the end.",
+          "minutes": {"wait": 90},
+          "ingredients": [
+            {"qty": "4 cups", "also": "960 ml", "item": "chicken stock", "note": "homemade or store-bought"},
+            {"qty": "2 cups", "also": "480 ml", "item": "water", "note": "less in a pressure cooker"},
+            {"or": [
+              {"qty": "1 pound", "item": "chicken thighs", "note": "boneless and skinless, cut in half crosswise"},
+              {"qty": "1 pound", "item": "lamb stew meat", "note": "boneless, cut into 1-inch cubes"}
+            ]},
+            {"qty": "1 1/2 cups", "also": "276 g", "item": "pearled farro"},
+            {"qty": "1 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"}
+          ],
+          "asides": [
+            {
+              "kind": "or",
+              "text": "To use a pressure cooker, put the stock, only {1 cup} ({240 ml}) water, the chicken, lamb or beef, the farro and the salt in the cooker. Seal it and bring it to high pressure, over medium-high heat for a stovetop model, or by setting an electric multi-cooker to pressure-cooker mode. Cook at high pressure for 40 minutes. On a stovetop model, adjust the heat as needed to maintain high pressure; an electric one regulates itself. Let the cooker depressurize naturally, about 15 minutes, then carefully remove the lid, letting the steam escape away from you."
+            },
+            {"kind": "careful", "text": "The starches released by the wheat start threatening to stick to the bottom of the pot at about the halfway mark. The author finds you needn’t worry too much about stirring until then."},
+            {"kind": "know", "text": "You are deliberately cooking the meat long past the point of overcooked. The point is to break it down until it is pure flavor."}
+          ],
+          "makes": "cooked farro and meat",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7", "1.8", "2.1", "page.18.2", "page.18.3", "page.23.3"]
+        },
+        {
+          "id": "mash-porridge",
+          "part": "Harissa",
+          "title": "Mash to a thick porridge",
+          "instruction": "With a potato masher, vigorously mash the mixture until most of the meat is reduced to fine shreds and the harissa is very thick and starchy, about 2 minutes. You are looking for a thick, oatmeal-like consistency that just barely stands on its own. Don’t worry if it seems a little loose at first. It will thicken further as it sits. Season with more salt to taste.",
+          "minutes": {"active": 2},
+          "ingredients": [{"from": "cooked farro and meat"}, {"item": "kosher salt", "note": "more, to taste"}],
+          "asides": [{"kind": "or", "text": "To speed things along, blend the mixture with an immersion blender for about 30 seconds, then finish with the potato masher."}],
+          "makes": "harissa",
+          "source": ["3.1", "3.2", "3.3", "page.24.1", "page.24.3", "page.24.4"]
+        },
+        {
+          "id": "brown-butter",
+          "part": "Spiced brown butter",
+          "title": "Make the spiced brown butter",
+          "instruction": "In a small saucepan, heat the butter and oil over medium-high heat until foamy. Keep cooking, swirling the pan, until the milk solids in the butter turn a deep hazelnut brown, 1 to 2 minutes. Take the pan off the heat and add the Aleppo pepper, swirling to coat. Don’t be alarmed when the butter foams and fizzles as the pepper goes in.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "6 tablespoons", "also": "85 g", "item": "butter"},
+            {"qty": "4 tablespoons", "also": "60 g", "item": "olive oil"},
+            {"qty": "2 tablespoons", "also": "16 g", "item": "Aleppo pepper"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The olive oil stretches the topping so there is enough to go around without an excess of butter, and adds some floral notes."},
+            {"kind": "or", "text": "Many recipes skip the browning. You form a well in the center of the porridge and put a pat of butter in it to melt. The author prefers the brown butter."}
+          ],
+          "makes": "spiced brown butter",
+          "source": ["4.1", "4.2", "4.3", "page.12", "page.25.2", "page.25.3", "page.25.4"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Serve",
+          "instruction": "Spoon the harissa into bowls and drizzle it with the spiced brown butter. Serve with lavash on the side, if you like.",
+          "ingredients": [{"from": "harissa"}, {"from": "spiced brown butter"}, {"item": "lavash", "note": "for serving", "optional": true}],
+          "source": ["5.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Which grain",
+          "text": "Harissa is usually made with korkot, or \"shelled\" wheat: wheat berries with their tough hulls removed, so that they cook somewhat faster. If you can find korkot, at an Armenian or Middle Eastern grocery store or online, you should definitely use it. Pearled farro is a very good, easily available alternative with a similar flavor, and pearled barley is an excellent backup if you can’t find that. The harissa looks slightly different with farro, whose hulls are red-hued, than with korkot, whose hulls are white.",
+          "source": ["page.14.2", "page.21.1", "page.21.2", "page.21.3", "page.21.4", "page.21.5", "page.21.6"]
+        },
+        {
+          "title": "Which meat",
+          "text": "The recipe was tested with both boneless chicken thighs and lamb stew meat, and both are delicious. Chicken is definitely milder. Leave the bits of fat on the thighs, because they add richness here. Cutting the meat into smaller pieces speeds up the cooking and helps the meat blend into the porridge at the end.",
+          "source": ["page.9", "page.19.3", "page.19.4", "page.19.5", "page.20.2"]
+        },
+        {
+          "title": "What to serve with it",
+          "text": "Harissa is traditionally served with sheets of lavash to scoop it up, and with crisp vinegar-pickled vegetables, which cleanse the palate between bites. Without either, it is equally nice eaten with a spoon or fork, alongside a brightly dressed green salad.",
+          "source": ["page.15.1", "page.15.2", "page.15.3", "page.15.4"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader found korkot at an international market and made harissa from an Instant Pot recipe that they scaled up. They used 2 cups of korkot, 8 cups of water mixed with Better Than Bouillon, and the meat from most of a rotisserie chicken. After they blended it with a stick blender it was a little thick, so they added another half cup of boiling water. They really enjoyed it.",
+          "tried": [4]
+        },
+        {
+          "says": "The same reader thinks the amount of liquid here might work for farro, but would err toward adding more rather than risk scorching the pot.",
+          "said": [4]
+        },
+        {
+          "says": "One reader served harissa with braised green beans with olives, tomatoes and garlic, and planned to dress the leftovers with other braised vegetables.",
+          "tried": [4]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 2, 3, 5]
+}

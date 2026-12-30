@@ -1,0 +1,129 @@
+{
+  "id": "3283160b7bb777b7",
+  "sourceHash": "e29fa3c6237e",
+  "misfits": [
+    {
+      "source": "If using masa harina, combine … Cover with a plate or plastic wrap and let cool, about 30 minutes; If using fresh masa, crumble into a medium bowl",
+      "problem": "The work and the 30-minute wait depend on which option of an either/or the cook picks. The step, its time and its title cannot follow the choice.",
+      "did": "Wrote both ways into one step, gave it the 30-minute wait, and said in the title that the wait is for masa harina."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Masa Pancakes",
+      "yield": "Makes about 12 (4-inch) pancakes",
+      "totalMinutes": 60,
+      "equipment": [
+        {"item": "large griddle, or 2 cast-iron or nonstick skillets"},
+        {"item": "small saucepan", "qty": "1"},
+        {"item": "rubber bowl scraper", "note": "if using masa harina"}
+      ],
+      "before": [
+        {
+          "title": "Choosing the flour",
+          "text": "Make sure to buy a gluten-free flour that lists xanthan gum as one of its ingredients. These are usually labeled cup-for-cup or one-to-one. The xanthan gum helps bind everything and gives the pancakes structure, so they come out light and fluffy.",
+          "source": ["page.1.4", "page.1.5", "page.1.6"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "prepare-masa",
+          "title": "Prepare the masa (masa harina cools for 30 minutes)",
+          "instruction": "If you are using fresh masa, crumble it into a medium bowl. If you are using masa harina, combine it with the hot water in a medium bowl. Stir and mash them together with a rubber bowl scraper until no dry spots remain. Cover with a plate or plastic wrap and let cool, about 30 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"or": [
+              {"qty": "3/4 cup", "also": "193 g", "item": "fresh masa"},
+              [
+                {"qty": "2/3 cup", "also": "76 g", "item": "masa harina"},
+                {"qty": "1/2 cup", "item": "water", "note": "hot"}
+              ]
+            ]}
+          ],
+          "makes": "prepared masa",
+          "source": ["1.1", "1.2", "2.1"]
+        },
+        {
+          "id": "melt-butter",
+          "during": "prepare-masa",
+          "title": "Melt the butter and add the buttermilk",
+          "instruction": "Melt the butter in a small saucepan over medium heat. Pour in the buttermilk and remove the pan from the heat. Set aside.",
+          "ingredients": [
+            {"qty": "5 tablespoons", "item": "unsalted butter"},
+            {"qty": "1 1/4 cups", "item": "buttermilk"}
+          ],
+          "makes": "buttermilk mixture",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "whisk-dry",
+          "during": "prepare-masa",
+          "title": "Whisk the dry ingredients",
+          "instruction": "Whisk everything together in a large bowl to combine.",
+          "ingredients": [
+            {"qty": "3/4 cup", "also": "111 g", "item": "gluten-free cup-for-cup flour", "note": "such as King Arthur Measure-for-Measure Flour"},
+            {"qty": "2 tablespoons", "item": "cornmeal", "note": "fine grind"},
+            {"qty": "1/2 teaspoon", "item": "baking powder"},
+            {"qty": "1/2 teaspoon", "item": "baking soda"},
+            {"or": [
+              {"qty": "1/2 teaspoon", "item": "kosher salt", "note": "Diamond Crystal"},
+              {"qty": "1/4 teaspoon", "item": "kosher salt", "note": "Morton"}
+            ]}
+          ],
+          "makes": "dry ingredients",
+          "source": ["4.1"]
+        },
+        {
+          "id": "mix-batter",
+          "title": "Mix the batter",
+          "instruction": "Add the eggs and sugar to the masa and whisk until only a few lumps remain. Add half of the buttermilk mixture and whisk until homogeneous. Add the rest of the buttermilk mixture and whisk again to combine. Pour this into the bowl of dry ingredients and mix until no dry streaks remain.",
+          "ingredients": [
+            {"from": "prepared masa"},
+            {"qty": "2 large", "item": "eggs"},
+            {"qty": "2 tablespoons", "item": "sugar"},
+            {"from": "buttermilk mixture", "note": "added in two halves"},
+            {"from": "dry ingredients"}
+          ],
+          "makes": "pancake batter",
+          "source": ["5.1", "5.2", "5.3", "5.4"]
+        },
+        {
+          "id": "cook-pancakes",
+          "title": "Cook the pancakes in batches",
+          "instruction": "Heat a large griddle, or 2 cast-iron or nonstick skillets, over medium heat and brush with butter. Working in batches, scoop {=1/4}-cupfuls of batter onto the griddle. Cook until bubbles form on the surface and the undersides are golden brown, about 3 minutes. If the undersides are browning too quickly, reduce the heat to low. Flip the pancakes and cook until the other sides are golden brown, about 2 minutes. Transfer them to individual plates or a platter.",
+          "minutes": {"active": 5, "per": "batch"},
+          "ingredients": [
+            {"from": "pancake batter"},
+            {"item": "unsalted butter", "note": "for the griddle"}
+          ],
+          "asides": [{"kind": "repeat", "text": "Cook the rest of the batter in batches the same way, until you have about {12} pancakes."}],
+          "makes": "masa pancakes",
+          "source": ["6.1", "6.2", "6.3", "6.4", "6.5", "page.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve",
+          "instruction": "Serve the pancakes with butter and maple syrup.",
+          "ingredients": [
+            {"from": "masa pancakes"},
+            {"item": "unsalted butter", "note": "for serving"},
+            {"item": "pure maple syrup", "note": "for serving"}
+          ],
+          "source": ["6.6"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Make ahead",
+          "text": "You can make the masa harina dough 3 days ahead. Once it is cool enough to handle, wrap it tightly in plastic and chill it.",
+          "source": ["6.7", "6.8"]
+        },
+        {
+          "title": "Fresh masa or masa harina",
+          "text": "The author loves the floral notes that fresh masa adds to these rich corn pancakes. You can also make them with masa harina, for breakfast or brunch.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ]
+    }
+  ]
+}

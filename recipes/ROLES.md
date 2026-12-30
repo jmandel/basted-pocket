@@ -11,8 +11,9 @@ Work one recipe at a time, start to finish, before opening the next.
 3. Decide each ingredient's form from this recipe. Decide what belongs in `equipment`, `before`, `asides` and `notes`.
 4. Write `recipes/<id>.json`.
 5. Work through the reader notes. One finding, one change. Separate those who tried it from those who said it.
-6. `bun scripts/recipes.ts check <id>`. Fix every error and answer every question it prints. Read what it says each reader change makes.
-7. Record misfits.
+6. `bun scripts/recipes.ts findings <id>` prints each finding above the full comments it cites. Take out anyone who does not say it, and anything nobody said.
+7. `bun scripts/recipes.ts check <id>`. Fix every error and answer every question it prints. Read what it says each reader change makes.
+8. Record misfits.
 
 If the source has lost a main amount or a step, still write what there is and set `incomplete`. If the page holds no recipe at all, write no file and report why.
 
@@ -25,7 +26,8 @@ You did not write these. Trust nothing.
 1. Read the source as the writer did, then our version as a cook would.
 2. Compare every step with the sentences it cites, every amount with its line, and every finding with the comments it cites, by name.
 3. Look for what `check` cannot see: a lost cue, reason or warning; a changed meaning; an added claim; an amount or food in the wrong step or form; a step that cannot be followed alone; an option of a choice left out; advice around the recipe that nobody used; a comment wrongly skipped, miscounted or overstated; a change that does less or more than its finding says.
-4. Fix it in the file. Run `check <id>` and answer its questions.
+4. Run `bun scripts/recipes.ts findings <id>`, which prints each reader finding above the full comments it cites. For each one ask: does every person cited say this, as strongly as this? Did they change anything else that could explain it? Is it one person's result told as a fact? Does the change do exactly this, in every step it touches? Then look through the skipped comments.
+5. Fix it in the file. Run `check <id>` and answer its questions.
 
 Report, in under 400 words: what you changed that altered meaning, with the source's words; mistakes that recur; anything you could not settle; and, for each file, the word "finished" or what stops it.
 

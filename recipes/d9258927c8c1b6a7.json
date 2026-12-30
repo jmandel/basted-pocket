@@ -1,0 +1,179 @@
+{
+  "id": "d9258927c8c1b6a7",
+  "sourceHash": "4fbf1a6fdaf3",
+  "misfits": [
+    {
+      "source": "Whether or not you're using a vanilla bean … toss it in while you're melting the butter",
+      "problem": "An optional extra the page's story mentions, but the ingredient list does not. A row would put it on the shopping list, and nothing says how many.",
+      "did": "Left it in an aside, with no ingredient row."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Brown Butter Shortbread Cookies",
+      "yield": "Makes 24 cookies",
+      "totalMinutes": 300,
+      "equipment": [
+        {"item": "10-inch stainless steel skillet"},
+        {"item": "2-quart stainless steel saucier"},
+        {"item": "2-quart glass baking dish, or similar dish"},
+        {"item": "stand mixer with a paddle attachment"},
+        {"item": "bench scraper"},
+        {"item": "parchment paper, tape and kitchen twine"},
+        {"item": "half-sheet pan", "qty": "1", "grows": true}
+      ],
+      "before": [
+        {
+          "title": "Plan ahead",
+          "text": "The dough needs at least 4 hours in the refrigerator to become firm enough to slice. Its flavor improves with age, so the author usually leaves it at least overnight, if not over a whole weekend. It keeps for up to 1 week, which makes these good cookies to start ahead.",
+          "source": ["5.5", "page.26.1", "page.26.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "toast-sugar",
+          "title": "Toast the sugar",
+          "instruction": "Put the sugar in a 10-inch stainless steel skillet and place it in a cold oven. Set the oven to 350°F (180°C), and brown the butter while the sugar is in there. By the time the butter is finished, the sugar should be lightly toasted and beginning to smell of caramel.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"qty": "5 ounces", "also": ["shy 3/4 cup", "140 g"], "item": "granulated sugar"}],
+          "asides": [
+            {"kind": "know", "text": "Lightly caramelized sugar makes the dough less sweet than plain white sugar does. That in turn makes it seem richer, and adds a bit of caramel complexity."},
+            {"kind": "or", "text": "If you have fully toasted sugar on hand, or the lightly toasted sugar left over from blind-baking a pie, either works well too. It is a sliding scale of caramel flavor, so use what you have or toast what you need."}
+          ],
+          "makes": "toasted sugar",
+          "source": ["1.1", "1.2", "page.18.1", "page.18.2", "page.19.1", "page.19.2"]
+        },
+        {
+          "id": "brown-butter",
+          "during": "toast-sugar",
+          "title": "Brown the butter",
+          "instruction": "Melt the butter in a 2-quart stainless steel saucier over medium-low heat. Increase the heat to medium and simmer, stirring with a heat-resistant spatula while the butter hisses and pops. Keep an eye on the heat and adjust it as needed, so that the dairy solids do not scorch before all the water has boiled away. Keep cooking and stirring, scraping up any brown bits that form along the way, until the butter is golden yellow and perfectly silent. The silence tells you the water has completely boiled away. Pour the butter into the bowl of a stand mixer, along with all the toasty brown bits.",
+          "ingredients": [{"qty": "5 ounces", "also": ["about 10 tablespoons", "140 g"], "item": "unsalted butter"}],
+          "asides": [
+            {"kind": "know", "text": "If you haven’t browned butter before, don’t worry. It is super easy."},
+            {"kind": "careful", "text": "Pay close attention to the butter as it cooks. If the heat is too high, the solids may brown, or even burn, before the water is gone, and water left in the butter can derail the texture of the cookies."},
+            {"kind": "know", "text": "If you have a leftover vanilla bean from another project, toss it in while the butter melts, to give the butter a deeper flavor. Don’t use up a fresh one here."}
+          ],
+          "makes": "brown butter",
+          "source": ["2.1", "2.2", "2.3", "2.4", "2.5", "page.14.1", "page.15.1", "page.15.2", "page.16.1", "page.16.2", "page.16.3", "page.17.1"]
+        },
+        {
+          "id": "cool-sugar-butter",
+          "title": "Cool the sugar and butter to 75°F",
+          "instruction": "Pour the warm sugar into a 2-quart glass baking dish, or a similar dish, to speed its cooling. Let it cool to about 75°F (24°C). Let the brown butter cool in the mixer bowl until it is thick, creamy and opaque, and no warmer than 75°F (24°C).",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "toasted sugar"}, {"from": "brown butter"}],
+          "asides": [
+            {"kind": "or", "text": "To cool the butter faster, set the bowl in a cold water bath. The author does not like to use ice, which can make the butter too cold and hard to cream."},
+            {"kind": "or", "text": "To work ahead, refrigerate the brown butter for up to 3 weeks, then soften it to the same temperature before you use it. The toasted sugar keeps indefinitely in an airtight container."}
+          ],
+          "makes": ["cooled toasted sugar", "cooled brown butter"],
+          "source": ["1.3", "1.4", "2.5", "2.6", "page.17.2", "page.17.3"]
+        },
+        {
+          "id": "make-dough",
+          "title": "Make the dough",
+          "instruction": "Add everything except the flour to the brown butter in the mixer bowl. With the paddle attachment, mix on low until combined, then increase the speed to medium and beat until fluffy and light. Reduce the speed to low, add the flour and keep mixing only until well combined. Scrape the bowl and beater with a flexible spatula to make sure there are no streaks of unmixed dough, then knead the dough lightly against the sides of the bowl.",
+          "ingredients": [
+            {"from": "cooled brown butter"},
+            {"from": "cooled toasted sugar"},
+            {"qty": "1/2 ounce", "also": ["about 1 tablespoon", "15 g"], "item": "malted milk powder", "note": "such as Carnation or Hoosier Hill Farm"},
+            {"qty": "1/4 ounce", "also": ["about 1 1/2 teaspoons", "7 g"], "item": "vanilla extract"},
+            {"or": [{"qty": "1 teaspoon", "also": "4 g", "item": "kosher salt", "note": "such as Diamond Crystal"}, {"qty": "about 1/2 teaspoon", "also": "4 g", "item": "table salt"}]},
+            {"qty": "1/4 teaspoon", "item": "baking soda"},
+            {"qty": "1/4 teaspoon", "item": "baking powder"},
+            {"qty": "5 ounces", "also": ["about 1 cup plus 1 tablespoon", "140 g"], "item": "all-purpose flour", "note": "such as Gold Medal, spooned into the cup"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "The author’s own description holds the vanilla back until everything else has been mixed in on low, to moisten the dough before the speed goes up."}
+          ],
+          "makes": "shortbread dough",
+          "source": ["3.1", "3.2", "3.3", "4.1", "page.22.1"]
+        },
+        {
+          "id": "shape-log",
+          "title": "Shape and wrap the log",
+          "instruction": "Transfer the dough to a large sheet of parchment paper and shape it by hand into a rough log about 12 inches long. Fold the parchment over the dough, then use a bench scraper to tuck the parchment under the dough. Gently pull on the top sheet of parchment to tighten the log. Move the bench scraper down a few inches and repeat, until the log is smooth and tight all around. Roll the dough so that it wraps up in the parchment, cut away the excess and secure it with a piece of tape. Tie off the ends with pieces of twine.",
+          "ingredients": [{"from": "shortbread dough"}],
+          "makes": "dough log",
+          "source": ["4.2", "5.1", "5.2", "5.3", "5.4", "page.23.2", "page.24.1"]
+        },
+        {
+          "id": "chill-dough",
+          "title": "Chill about 4 hours",
+          "instruction": "Refrigerate the log until the dough is chilled to about 40°F (4°C), about 4 hours. You can also keep it in the refrigerator for up to 1 week.",
+          "minutes": {"wait": 240, "atLeast": true},
+          "ingredients": [{"from": "dough log"}],
+          "makes": "chilled dough log",
+          "source": ["5.5", "page.26.1"]
+        },
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven and soften the dough 10 minutes",
+          "instruction": "Adjust an oven rack to the lower-middle position and heat the oven to 350°F (180°C). Set the chilled dough out at room temperature for about 10 minutes to soften, however long it has chilled.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"from": "chilled dough log"}],
+          "asides": [
+            {"kind": "careful", "text": "Don’t rush this. Straight from the refrigerator, the brown butter makes the dough slightly brittle and prone to cracking and crumbling as you slice it. Once softened, it slices without any fuss."}
+          ],
+          "makes": "softened dough log",
+          "source": ["6.1", "page.27.1", "page.27.2", "page.27.3"]
+        },
+        {
+          "id": "slice-and-bake",
+          "title": "Slice, bake and cool",
+          "instruction": "Line a half-sheet pan with parchment. Using a sharp chef’s knife, cut the log into rounds just shy of 1/2 inch thick and arrange them on the pan. Bake until golden brown, about 15 minutes. Let the cookies cool completely, right on the pan, before serving. While they are warm they are hopelessly delicate and crumbly.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "softened dough log"}],
+          "asides": [
+            {"kind": "know", "text": "Once cool, the shortbread has a crisp bite that gives way to a shower of sandy crumbs that all but melt in your mouth."}
+          ],
+          "source": ["6.2", "6.3", "6.4", "page.28.1", "page.28.2", "page.29.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Storing",
+          "text": "The cookies keep in an airtight container at cool room temperature for several weeks. Elsewhere the page says well over a month.",
+          "source": ["6.5", "page.30"]
+        },
+        {
+          "title": "Malted milk powder",
+          "text": "Malted milk powder improves the browning and the depth of flavor. The author calls it basically the umami bomb of dessert. Look for it at any supermarket, next to the hot cocoa mix, or buy it in bulk online. The author’s favorite brand is Hoosier Hill Farm.",
+          "source": ["page.9", "page.20.2", "page.21.1", "page.21.2"]
+        },
+        {
+          "title": "Brown butter",
+          "text": "Brown butter has more flavor and less water than plain butter, which makes the shortbread extra buttery and tender.",
+          "source": ["page.7"]
+        },
+        {"title": "Serving", "text": "The cookies are good on their own, crumbled over ice cream, or alongside a mug of tea.", "source": ["page.29.2"]}
+      ],
+      "readers": [
+        {
+          "says": "One reader urges you not to speed up the process at all. The first time, they cooled the butter to 75°F but did not wait for it to turn opaque. The second time, they chilled the dough for only 2 hours. Both batches failed and ended up as ice cream topping. Every batch made exactly as written has been a great success.",
+          "tried": [1]
+        },
+        {
+          "says": "One reader, who bakes in Canada, found no appreciable difference between all-purpose flour and cake or pastry flour.",
+          "tried": [1],
+          "change": [{"step": "make-dough", "item": "all-purpose flour", "set": {"item": "cake flour", "also": "140 g", "note": "or pastry flour"}}]
+        },
+        {"says": "One reader adds Skor toffee bits. They do not say how much, or when.", "tried": [1]},
+        {
+          "says": "One reader was missing several ingredients. They used Italian 00 flour, light brown sugar in place of the toasted sugar, homemade malted milk powder and European butter, all in the same batch. The cookies turned out great, though a tad too sweet for their taste.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader’s cookies turned out flat, greasy and salty, even though they did not add all of the salt.",
+          "tried": [4]
+        },
+        {
+          "says": "One reader followed the recipe to a T and it turned out perfect. They put dried cranberries on top of the cookies, feeling that they could do with a slight tartness.",
+          "tried": [5]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [2]
+}

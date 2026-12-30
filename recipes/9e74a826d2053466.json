@@ -1,0 +1,197 @@
+{
+  "id": "9e74a826d2053466",
+  "sourceHash": "4671ea9e7e43",
+  "recipes": [
+    {
+      "name": "Quejadas de leite (milk tarts) with “preserved” berries",
+      "yield": "Makes 12",
+      "totalMinutes": 85,
+      "equipment": [{"item": "12-hole muffin tin", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "warm-milk",
+          "part": "Tarts",
+          "title": "Warm the milk and butter",
+          "instruction": "Put the cubed butter in a saucepan with the milk and vanilla. Set it over medium heat, so that the milk warms up and the butter melts.",
+          "ingredients": [
+            {"qty": "70 g", "item": "unsalted butter", "note": "cut into small cubes"},
+            {"qty": "440 ml", "item": "milk"},
+            {"qty": "1/2 teaspoon", "item": "vanilla bean paste"}
+          ],
+          "makes": "warm milk mixture",
+          "source": ["1.1"]
+        },
+        {
+          "id": "make-batter",
+          "part": "Tarts",
+          "title": "Make the batter and rest it for 30 minutes",
+          "instruction": "Put the flour, sugar, eggs and salt in a mixing bowl and whisk to a smooth batter. Whisking constantly, slowly pour in the warm milk mixture to make a very runny batter. Set aside to rest for 30 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "70 g", "item": "all-purpose flour"},
+            {"qty": "150 g", "item": "superfine sugar"},
+            {"qty": "2", "item": "eggs"},
+            {"qty": "1/8 teaspoon", "item": "salt"},
+            {"from": "warm milk mixture"}
+          ],
+          "makes": "batter",
+          "source": ["2.1", "3.1"]
+        },
+        {
+          "id": "cook-berries",
+          "part": "Preserved berries",
+          "during": "make-batter",
+          "title": "Cook the berries",
+          "instruction": "Put half of the berries in a medium saucepan with the sugar and vinegar. Bring to a boil over medium-high heat, then turn down to a simmer and cook, stirring occasionally, for 10 minutes, until the fruit collapses into a syrupy compote. Stir in the rest of the berries, take the pan off the heat and leave to cool.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"qty": "400 g", "item": "summer berries", "note": "frozen, defrosted"},
+            {"qty": "75 g", "item": "superfine sugar"},
+            {"qty": "75 ml", "item": "white wine vinegar"}
+          ],
+          "makes": "preserved berries",
+          "source": ["4.1", "5.1"]
+        },
+        {
+          "id": "whip-cream",
+          "part": "Whipped cream",
+          "during": "make-batter",
+          "title": "Whip the cream",
+          "instruction": "In another bowl, whisk the cream, cream cheese and sugar to soft peaks. Cover and chill until needed.",
+          "ingredients": [
+            {"qty": "75 ml", "item": "heavy cream"},
+            {"qty": "45 g", "item": "cream cheese"},
+            {"qty": "3/4 teaspoon", "item": "superfine sugar"}
+          ],
+          "makes": "whipped cream",
+          "source": ["6.1"]
+        },
+        {
+          "id": "heat-oven",
+          "part": "Tarts",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 475°F (240°C).",
+          "source": ["7.1"]
+        },
+        {
+          "id": "fill-tin",
+          "part": "Tarts",
+          "title": "Coat and fill the muffin tin",
+          "instruction": "Brush a 12-hole muffin tin with the melted butter, then sprinkle the semolina or polenta into each hole, so that it lightly coats the insides. Pour in the batter to fill each hole.",
+          "ingredients": [
+            {"qty": "15 g", "item": "unsalted butter", "note": "melted"},
+            {"or": [
+              {"qty": "1/2 tablespoon", "item": "semolina", "note": "coarse"},
+              {"qty": "1/2 tablespoon", "item": "polenta"}
+            ]},
+            {"from": "batter"}
+          ],
+          "makes": "filled muffin tin",
+          "source": ["8.1", "9.1"]
+        },
+        {
+          "id": "bake-tarts",
+          "part": "Tarts",
+          "title": "Bake the tarts, then cool them for 20 minutes",
+          "instruction": "Carefully lift the tin into the hot oven and immediately turn the heat down to 425°F (220°C). Bake for 20 to 22 minutes, until the sponge is caramelized around the edges and yellow in the center. Take the tin out and leave the tarts to cool in it for 20 minutes.",
+          "minutes": {"wait": 40},
+          "ingredients": [{"from": "filled muffin tin"}],
+          "makes": "baked tarts",
+          "source": ["9.1", "10.1"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Take out the tarts and serve",
+          "instruction": "Run a palette knife or butter knife all around the edges and bases of the tarts and carefully take them out of the tin. Serve them warm or cool, each topped with a dollop of the whipped cream and {=1 tablespoon} of the berries.",
+          "ingredients": [
+            {"from": "baked tarts"},
+            {"from": "whipped cream"},
+            {"from": "preserved berries", "note": "you will have some left over"}
+          ],
+          "source": ["11.1", "intro.2"]
+        }
+      ],
+      "notes": [
+        {"title": "What they are like", "text": "These are like baked custards set within the lightest of sponge casings, with a flavor reminiscent of pastéis de nata.", "source": ["page.5.1"]},
+        {"title": "Leftover berries", "text": "The recipe makes more of the preserved berries than you need here. They keep really well in the fridge, ready to jazz up breakfast.", "source": ["intro.2"]}
+      ]
+    },
+    {
+      "name": "“Strange flavor” spinach and peas",
+      "yield": "Serves 4 as a side",
+      "totalMinutes": 60,
+      "equipment": [{"item": "large frying pan", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "cook-scallions",
+          "part": "Spinach and peas",
+          "title": "Soften the scallions, garlic and ginger",
+          "instruction": "Put the oil in a large frying pan over medium heat. Once it is hot, add the scallions, garlic and ginger and cook, stirring regularly, for 5 minutes, until soft but not colored.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "140 g", "item": "scallions", "note": "trimmed and finely sliced"},
+            {"qty": "3 cloves", "item": "garlic", "note": "peeled and finely chopped"},
+            {"qty": "2 cm", "item": "fresh ginger", "note": "peeled and finely chopped"}
+          ],
+          "makes": "softened scallions",
+          "source": ["12.1", "13.1"]
+        },
+        {
+          "id": "cook-spinach",
+          "part": "Spinach and peas",
+          "title": "Cook the spinach and peas",
+          "instruction": "Add the frozen spinach and salt to the pan, turn the heat up to high and cook, stirring from time to time, for 15 minutes. Turn the heat down to medium and carry on cooking, still stirring occasionally, until most of the moisture evaporates. Stir in the peas and cook for another 10 minutes. Take the pan off the heat and leave to cool slightly.",
+          "minutes": {"active": 25},
+          "ingredients": [
+            {"from": "softened scallions"},
+            {"qty": "900 g", "item": "frozen spinach"},
+            {"qty": "1 teaspoon", "item": "fine sea salt"},
+            {"qty": "200 g", "item": "frozen peas"}
+          ],
+          "makes": "spinach and peas",
+          "source": ["14.1", "15.1", "16.1"]
+        },
+        {
+          "id": "make-sauce",
+          "part": "Strange flavor sauce",
+          "during": "cook-spinach",
+          "title": "Make the sauce",
+          "instruction": "Put everything for the sauce in a medium bowl and whisk until smooth and loose. Set aside.",
+          "ingredients": [
+            {"qty": "60 g", "item": "tahini"},
+            {"qty": "20 g", "item": "superfine sugar"},
+            {"qty": "10 g", "item": "chile oil"},
+            {"qty": "20 g", "item": "soy sauce"},
+            {"or": [
+              {"qty": "10 g", "item": "black vinegar", "note": "Chinkiang black rice vinegar"},
+              {"qty": "10 g", "item": "balsamic vinegar"}
+            ]},
+            {"qty": "20 ml", "item": "water"}
+          ],
+          "makes": "strange flavor sauce",
+          "source": ["17.1"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Dress the spinach and serve",
+          "instruction": "Stir the cilantro through the spinach and peas, then transfer to a platter. Drizzle over the sauce, followed by the crispy shallots. If you have some Sichuan peppercorns, toasted and ground, sprinkle a little on top at the end for their uniquely tingly kick. Serve at once.",
+          "ingredients": [
+            {"from": "spinach and peas"},
+            {"qty": "20 g", "item": "cilantro", "note": "leaves, roughly chopped"},
+            {"from": "strange flavor sauce"},
+            {"qty": "50 g", "item": "crispy fried shallots", "note": "store-bought or homemade"},
+            {"item": "Sichuan peppercorns", "note": "a little, toasted and then ground", "optional": true}
+          ],
+          "source": ["18.1", "19.1", "page.20.3"]
+        }
+      ],
+      "notes": [
+        {"title": "The name", "text": "“Strange flavor” is the name of a Sichuan sauce. In the words of Fuchsia Dunlop, who knows all things Sichuan, the name refers to the “unusual yet artful combination of a wide variety of ingredients to make a perfectly balanced sauce”.", "source": ["page.20.1"]},
+        {"title": "More sauce", "text": "The sauce keeps very well in the fridge, so make more of it if you like. It is uncommonly good over all sorts of things, from poached chicken and steamed eggplant to simply cooked noodles and vegetables from the freezer.", "source": ["page.20.2"]}
+      ]
+    }
+  ]
+}

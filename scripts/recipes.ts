@@ -4,6 +4,7 @@
  *   bun run recipes todo              links with missing or odd recipe data, and links with no recipe file
  *   bun run recipes source <id>       what the scraper saved for a link (--live reads the page again)
  *   bun run recipes check [id...]     compare recipe files with their source
+ *   bun run recipes findings <id>     each reader finding beside the comments it cites, in full, and the comments skipped
  *   bun run recipes foods [--all]     saved ingredient lines that name no food in config/foods.json; --all shows every match
  *   bun run recipes weights           which recipe amounts can be turned into grams, and how the food table compares
  *   bun run recipes progress          every link: finished, held with a reason, or still to do
@@ -439,6 +440,13 @@ function check(overlay: Overlay, id: string): Result {
     for (const [n, t] of order.slice(used[0] ?? 0, (used.at(-1) ?? -1) + 1)) if (!/^(intro|page)\./.test(n) && !carried.has(n) && t.split(/\s+/).length > 4 && !findings.some(({ f }) => citedNotes(f).includes(n))) look.push(`not used: ${n} "${t.slice(0, 160)}"`);
   }
 
+  if (!scraped.length && !buildEntry(links.find(l => l.id === id)!, 0).notes.length) {
+    const after = [...original].slice([...original].findLastIndex(([n]) => carried.has(n)) + 1).filter(([, t]) => t.split(/\s+/).length > 5).map(([n]) => n);
+    const cited = new Set<unknown>([...findings.flatMap(({ f }) => citedNotes(f)), ...(overlay.readersSkipped ?? [])]);
+    const left = after.filter(n => !cited.has(n));
+    if (left.length) look.push(`${left.length} of the ${after.length} longer lines after the recipe are not cited, the last cited being ${after.findLast(n => cited.has(n)) ?? 'none'} and the last on the page ${after.at(-1)}; were the comments read to the end?`);
+  }
+
   // Every reader note is cited or deliberately skipped, and every change can be made and leaves a recipe the site can read.
   const comments = buildEntry(links.find(l => l.id === id)!, 0).notes;
   const count = comments.length;
@@ -451,6 +459,8 @@ function check(overlay: Overlay, id: string): Result {
       const where = `reader finding "${f.says.slice(0, 50)}"`;
       fields(f, 'finding', where);
       if (!citedNotes(f).length) errors.push(`${where} cites no comment`);
+      const claimed = Math.max(0, ...[...digits(f.says).matchAll(/(?<!\bfor )\b(\d+) (?:(?:other|more|further) )?(?:readers|people|commenters)\b/gi)].map(m => Number(m[1])));
+      if (claimed > citedNotes(f).length) errors.push(`${where} says ${claimed} readers but cites ${citedNotes(f).length}`);
       for (const list of ['tried', 'said', 'against'] as const) {
         const names = (f[list] ?? []).flatMap(n => (typeof n === 'number' ? comments[n - 1]?.author ?? [] : []));
         const twice = names.find((x, k) => names.indexOf(x) !== k);
@@ -513,6 +523,20 @@ if (command === 'source' && args[0]) {
   if (unknown.size) console.log(`Foods to add to config/foods.json:\n  ${[...unknown].map(([food, at]) => `${food} (${at.join(', ')})`).join('\n  ')}`);
   console.log(`${ids.length - failed} of ${ids.length} recipe files pass`);
   process.exit(failed || catalogErrors.length ? 1 : 0);
+} else if (command === 'findings') {
+  for (const id of args) {
+    const overlay = loadOverlay(id);
+    const comments = buildEntry(links.find(l => l.id === id)!, 0).notes;
+    const original = sourceSentences(id, findRecipes(loadScraped(id)));
+    // On a page read live, the whole paragraph is shown for the line cited, since the rest of the comment often qualifies it.
+    const comment = (n: number | string) => (typeof n === 'number' ? `${n} ${comments[n - 1]?.author ?? ''}: ${comments[n - 1]?.text}` : `${n}: ${[...original].filter(([k]) => k.split('.')[0] === n.split('.')[0]).map(([, t]) => t).join(' ')}`);
+    for (const f of (overlay?.recipes ?? []).flatMap(r => r.readers ?? [])) {
+      console.log(`\n## ${f.says}`);
+      if (f.change) console.log(`   change: ${JSON.stringify(f.change)}`);
+      for (const list of ['tried', 'said', 'against'] as const) for (const n of f[list] ?? []) console.log(`   ${list} ${comment(n)}`);
+    }
+    if (overlay?.readersSkipped?.length) console.log(`\n## Skipped\n${overlay.readersSkipped.map(n => `   ${comment(n)}`).join('\n')}`);
+  }
 } else if (command === 'foods') {
   const lines = new Map<string, number>();
   for (const l of links) for (const { item } of findRecipes(loadScraped(l.id)).flatMap(r => r.lines!)) lines.set(item, (lines.get(item) ?? 0) + 1);
