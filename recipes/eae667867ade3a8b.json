@@ -107,7 +107,7 @@
           ]
         },
         {
-          "says": "Readers also mixed the herbs. Two used cilantro and parsley together with some mint, one an assortment from the garden, and one added a bit of dill.",
+          "says": "Readers also mixed the herbs. Two used cilantro and parsley together with some mint, one an assortment from the garden along with scallions, and one added a bit of dill.",
           "tried": [11, 16, 23, 25]
         },
         {
@@ -116,7 +116,7 @@
           "change": [{"step": "toss-salad", "item": "canned chickpeas", "set": {"qty": "1 (15-ounce) can"}}]
         },
         {
-          "says": "Give the chickpeas longer in the dressing, several readers say. One marinated them for about an hour, and it was fantastic. Others say to allow plenty of time, to let them absorb more of the dressing, or to make the salad in advance so that the flavors blend.",
+          "says": "Several readers give the chickpeas longer in the dressing, or say to. One marinated them for about an hour, and it was fantastic. Others say to allow plenty of time, to let them absorb more of the dressing, or to make the salad in advance so that the flavors blend.",
           "tried": [3],
           "said": [16, 22, 27],
           "change": [
@@ -192,7 +192,11 @@
           "change": [
             {"step": "cook-shrimp", "item": "lime juice", "remove": true},
             {"step": "cook-shrimp", "add": {"item": "white wine", "note": "a splash"}},
-            {"step": "cook-shrimp", "replace": ["Squeeze the lime juice over the shrimp in the pan", "Add the white wine to the shrimp in the pan"]}
+            {"step": "cook-shrimp", "replace": ["Squeeze the lime juice over the shrimp in the pan", "Add the white wine to the shrimp in the pan"]},
+            {"recipe": {"buy": [
+              {"qty": "1 medium", "item": "lemon", "note": "zested and juiced", "gives": ["lemon zest", "lemon juice"]},
+              {"qty": "1", "item": "lime", "note": "zested", "gives": ["lime zest"]}
+            ]}}
           ]
         },
         {
@@ -229,7 +233,7 @@
         },
         {"says": "One reader had no jalapeño, and added a bit of cumin.", "tried": [26]},
         {"says": "One reader used more red-pepper flakes than the recipe calls for.", "tried": [11]},
-        {"says": "White onion worked for one reader in place of red, and another used it because it was all they had. Another used scallions.", "tried": [1, 16, 26]},
+        {"says": "White onion worked for one reader in place of red, and another used it because it was all they had.", "tried": [1, 26]},
         {
           "says": "One reader stirred in about 2 cups of baby arugula just before serving.",
           "tried": [5],
@@ -282,7 +286,11 @@
             {"step": "serve", "item": "garlicky shrimp", "remove": true},
             {"step": "serve", "add": {"qty": "6 ounces", "item": "feta", "note": "crumbled"}},
             {"step": "serve", "replace": ["Top the salad with the shrimp", "Top the salad with the feta"]},
-            {"step": "serve", "replace": ["Put the shrimp on top of the salad, garnish with the reserved parsley, and serve warm,", "Put the feta on top of the salad, garnish with the reserved parsley, and serve,"]}
+            {"step": "serve", "replace": ["Put the shrimp on top of the salad, garnish with the reserved parsley, and serve warm,", "Put the feta on top of the salad, garnish with the reserved parsley, and serve,"]},
+            {"recipe": {"buy": [
+              {"qty": "1 medium", "item": "lemon", "note": "zested and juiced", "gives": ["lemon zest", "lemon juice"]},
+              {"qty": "1", "item": "lime", "note": "zested", "gives": ["lime zest"]}
+            ]}}
           ]
         },
         {

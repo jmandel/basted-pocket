@@ -31,6 +31,9 @@ const ALSO: Record<string, string> = { chopped: 'chopped|minced|diced', leaves: 
 /** Looks at the amount too, for "1 packed cup". */
 const named = (form: string, b: Bought) => new RegExp(`\\b(?:${ALSO[form] ?? form})\\b`, 'i').test(`${b.qty ?? ''} ${b.note ?? ''} ${b.item}`);
 
+/** The usual kitchen reckoning, in milliliters: a pinch is 1/16 teaspoon, a dash 1/8, and 20 drops a milliliter. */
+const TINY: Record<string, number> = { pinch: 0.31, dash: 0.62, drop: 0.05 };
+
 export function grams(b: Bought): Grams | undefined {
   // What the recipe says it weighs is better than any table.
   for (const text of [b.qty ?? [], b.also ?? []].flat()) {
@@ -48,6 +51,8 @@ export function grams(b: Bought): Grams | undefined {
   const perMl = forms ? forms[form ?? Object.keys(forms)[0]!] : (density as number | undefined);
 
   const weigh = (p: Part) => {
+    const tiny = p.unit && TINY[p.unit.one];
+    if (tiny && !weights?.[p.unit!.one]) return times(p, perMl && perMl * tiny);
     if (p.unit?.ml) return times(p, perMl && perMl * p.unit.ml);
     if (stated(p)) return stated(p);
     // "2 large", "3 cloves", "1 small clove", "4".

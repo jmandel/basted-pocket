@@ -8,7 +8,7 @@
     "Chocolate cookie crust, as listed there: ½ cup all-purpose flour, ½ cup rye flour, ½ cup TCHO Super Powder, 1 cup brown sugar, ⅛ teaspoon salt, ¼ cup butter, melted.",
     "Ube pie filling, as listed there: 1 pound (454 g) purple ube sweet potato, ½ cup butter, softened, 1 cup (200 g) granulated sugar, 1 teaspoon (2 g) cinnamon, ¼ teaspoon (1 g) ground nutmeg, ¼ teaspoon (1 g) ground cloves, 1½ teaspoons (6 g) vanilla, 2 eggs, ½ cup (125 g) evaporated milk.",
     "Italian meringue, as listed there: 4 egg whites (120 g), ¼ teaspoon cream of tartar, 1 cup (200) granulated sugar, ¾ cup water. The 200 has no unit. It is taken as grams, as for the same cup of sugar in the filling.",
-    "TCHO Super Powder is the maker’s unsweetened natural cocoa powder. The recipe does not say so, but another page on tcho.com does.",
+    "TCHO Super Powder is listed here as natural cocoa powder. The recipe does not say what it is, but TCHO’s own article about it calls it natural, or non-alkalized, and unsweetened (tcho.com, read on 2026-12-30).",
     "The page does not give the size of the springform pan."
   ],
   "misfits": [
@@ -29,9 +29,16 @@
         {"item": "masher"},
         {"item": "stand mixer with paddle and whisk attachments"},
         {"item": "medium saucepan"},
-        {"item": "candy or instant-read thermometer", "note": "not on the page’s list, but the syrup is cooked to 240°F"},
+        {"item": "thermometer", "note": "not on the page’s list, but the syrup is cooked to 240°F"},
         {"item": "pastry bag", "note": "if you want to pipe the meringue"},
         {"item": "handheld kitchen torch", "note": "or use the broiler"}
+      ],
+      "before": [
+        {
+          "title": "Make ahead",
+          "text": "You can boil and mash the ube and set it aside to cool ahead of time, before you make the crust.",
+          "source": ["31.3", "31.4"]
+        }
       ],
       "steps": [
         {
@@ -51,7 +58,7 @@
           "ingredients": [
             {"qty": "1/2 cup", "item": "all-purpose flour"},
             {"qty": "1/2 cup", "item": "rye flour"},
-            {"qty": "1/2 cup", "item": "natural cocoa powder", "note": "the page uses TCHO Super Powder"},
+            {"qty": "1/2 cup", "item": "natural cocoa powder", "note": "unsweetened; the page uses TCHO Super Powder"},
             {"qty": "1 cup", "item": "brown sugar"},
             {"qty": "1/8 teaspoon", "item": "salt"},
             {"qty": "1/4 cup", "item": "butter", "note": "melted"},
@@ -64,7 +71,7 @@
           "id": "bake-crust",
           "part": "Chocolate cookie crust",
           "title": "Bake the crust 8 to 10 minutes",
-          "instruction": "Bake the crust for about 8 to 10 minutes, then let it cool.",
+          "instruction": "Put the crust in the oven and bake for about 8 to 10 minutes, then let it cool.",
           "minutes": {"wait": 8},
           "ingredients": [{"from": "unbaked crust"}],
           "makes": "cooled crust",
@@ -80,7 +87,6 @@
             {"qty": "1 pound", "also": "454 g", "item": "purple ube sweet potato"},
             {"item": "water", "note": "for boiling"}
           ],
-          "asides": [{"kind": "know", "text": "You can do this ahead of time, before you make the crust."}],
           "makes": "ube mash",
           "source": ["31.1", "31.2", "31.3", "31.4"]
         },
@@ -107,7 +113,7 @@
           "id": "bake-pie",
           "part": "Ube pie filling",
           "title": "Bake the pie 50 to 60 minutes, then cool",
-          "instruction": "Pour the filling into the cooled crust. Bake at 350°F for about 50 to 60 minutes. The pie is done when you can insert a paring knife straight up and down into the center and it comes out clean. Let cool completely.",
+          "instruction": "Pour the filling into the cooled crust and put the pie in the oven. Bake at 350°F for about 50 to 60 minutes. The pie is done when you can insert a paring knife straight up and down into the center and it comes out clean. Let cool completely.",
           "minutes": {"wait": 50},
           "ingredients": [{"from": "ube filling"}, {"from": "cooled crust"}],
           "makes": "cooled pie",
@@ -126,13 +132,12 @@
           "id": "cook-syrup",
           "part": "Italian meringue",
           "title": "Cook the syrup to 240°F while the whites whip",
-          "instruction": "Combine the sugar and water in a medium saucepan, making sure the sugar is fully saturated. Heat over medium until the syrup reaches 240°F. Meanwhile, when it is at about 220°F, start whipping the egg whites on the second-lowest speed. At 230°F you can go a little faster. The whites should be foamy, with tight small bubbles, when it is time to add the syrup. At 240°F, take the syrup off the heat and let the bubbles settle.",
+          "instruction": "Combine the sugar and water in a medium saucepan, making sure the sugar is fully saturated. Try not to stir too much here, since that could make the syrup crystallize. Heat over medium until the syrup reaches 240°F. Meanwhile, when it is at about 220°F, start whipping the egg whites on the second-lowest speed. At 230°F you can go a little faster. The whites should be foamy, with tight small bubbles, when it is time to add the syrup. At 240°F, take the syrup off the heat and let the bubbles settle.",
           "ingredients": [
             {"qty": "1 cup", "also": "200 g", "item": "granulated sugar"},
             {"qty": "3/4 cup", "item": "water"},
             {"from": "egg whites in the mixer"}
           ],
-          "asides": [{"kind": "careful", "text": "Try not to stir the sugar and water too much, since that could make the syrup crystallize."}],
           "makes": ["hot sugar syrup", "foamy egg whites"],
           "source": ["40.1", "40.2", "41.1", "41.2", "41.3", "42.1"]
         },

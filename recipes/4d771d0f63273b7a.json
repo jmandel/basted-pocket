@@ -1,0 +1,425 @@
+{
+  "id": "4d771d0f63273b7a",
+  "sourceHash": "9042fb2ba4e0",
+  "recipes": [
+    {
+      "name": "Cock-a-Leekie Soup (Scottish Chicken and Leek Soup)",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 150,
+      "equipment": [
+        {"item": "large Dutch oven or soup pot with a lid", "qty": "1", "grows": true},
+        {"item": "strainer"}
+      ],
+      "steps": [
+        {
+          "id": "season-chicken",
+          "title": "Season the chicken",
+          "instruction": "Season the chicken with the salt and pepper. Set it aside while you prepare the other ingredients.",
+          "ingredients": [
+            {"or": [
+              {"qty": "3 1/2 pounds", "item": "chicken thighs", "note": "bone-in, skin-on"},
+              {"qty": "3 1/2 pounds", "item": "chicken drumsticks", "note": "bone-in, skin-on"}
+            ], "mix": "all"},
+            {"qty": "2 teaspoons", "item": "kosher salt", "note": "Diamond Crystal"},
+            {"qty": "1/2 teaspoon", "item": "black pepper", "note": "freshly ground"}
+          ],
+          "makes": "seasoned chicken",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "prepare-vegetables",
+          "title": "Prepare the vegetables",
+          "instruction": "Clean the leeks and separate the greens from the whites. Peel the carrots, saving the peels, and cut them into 1/4-inch-thick coins. Thinly slice the celery, saving any leaves. Separate the parsley stems from the leaves.",
+          "ingredients": [
+            {"qty": "4 large", "item": "leeks", "note": "cleaned, greens and whites separated"},
+            {"qty": "3 medium", "item": "carrots", "note": "peeled, cut into 1/4-inch-thick coins, peels reserved"},
+            {"qty": "2 stalks", "item": "celery", "note": "thinly sliced, any leaves reserved"},
+            {"qty": "1 bunch", "item": "fresh parsley", "note": "stems and leaves separated"}
+          ],
+          "makes": ["leek greens", "leek whites", "carrot peels", "sliced carrots", "celery leaves", "sliced celery", "parsley stems", "parsley leaves"],
+          "source": ["line.4", "line.5", "line.6", "line.8"]
+        },
+        {
+          "id": "fill-pot",
+          "title": "Put the chicken and aromatics in the pot",
+          "instruction": "Put the leek greens, carrot peels, celery leaves, garlic, parsley stems, thyme, bay leaf, and star anise or clove in the bottom of a large Dutch oven or soup pot. Place the chicken on top of them. Add the salt and peppercorns, then pour in the cold water, or enough to just submerge the chicken.",
+          "ingredients": [
+            {"from": "leek greens"},
+            {"from": "carrot peels"},
+            {"from": "celery leaves"},
+            {"qty": "1 head", "item": "garlic", "note": "halved crosswise"},
+            {"from": "parsley stems"},
+            {"qty": "3 to 5 sprigs", "item": "fresh thyme"},
+            {"or": [{"qty": "1", "item": "fresh bay leaf"}, {"qty": "1", "item": "dried bay leaf"}]},
+            {"or": [{"qty": "1", "item": "whole star anise"}, {"qty": "1", "item": "whole clove"}]},
+            {"from": "seasoned chicken"},
+            {"qty": "1 teaspoon", "item": "kosher salt", "note": "Diamond Crystal"},
+            {"qty": "1 teaspoon", "item": "black peppercorns", "note": "whole"},
+            {"qty": "8 cups", "item": "water", "note": "cold, or enough to just submerge the chicken"}
+          ],
+          "makes": "filled soup pot",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "simmer-chicken",
+          "title": "Simmer the chicken for 45 to 55 minutes",
+          "instruction": "Bring the pot to a boil over high heat, then reduce the heat to a simmer and partly cover the pot. Cook until the chicken is cooked through and very tender, 45 to 55 minutes.",
+          "minutes": {"wait": 45},
+          "ingredients": [{"from": "filled soup pot"}],
+          "makes": "chicken in broth",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "slice-leeks",
+          "during": "simmer-chicken",
+          "title": "Slice the leek whites",
+          "instruction": "Slice {3} of the leek whites into thick, 1/2-inch coins. Slice the remaining leek white thinly. Set the thick and thin slices aside separately.",
+          "ingredients": [{"from": "leek whites"}],
+          "makes": ["thick leek coins", "thinly sliced leek"],
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "strain-broth",
+          "title": "Take out the chicken and strain the broth",
+          "instruction": "Use tongs to transfer the tender chicken to a large bowl or plate to cool. Strain the broth into a large bowl, discarding the vegetables and herbs.",
+          "ingredients": [{"from": "chicken in broth"}],
+          "makes": ["cooked chicken", "strained broth"],
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "saute-leeks",
+          "title": "Sauté the thick leek coins",
+          "instruction": "Wipe out the Dutch oven and return it to medium-high heat. Add the butter and let it melt. Add the thick leek coins, saving the thin slices for the garnish, and the pinch of salt and pepper. Sauté until tender and golden brown, about 5 minutes. Transfer the leeks to a bowl, or put them on top of the chicken if there is room.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "unsalted butter"},
+            {"from": "thick leek coins"},
+            {"qty": "1 pinch", "item": "kosher salt"},
+            {"qty": "1 pinch", "item": "black pepper"}
+          ],
+          "makes": "sautéed leeks",
+          "source": ["6.1", "6.2", "6.3", "6.4"]
+        },
+        {
+          "id": "simmer-broth",
+          "title": "Simmer the barley and vegetables for 40 to 50 minutes",
+          "instruction": "Pour the broth back into the pot and bring it to a brisk simmer. Stir in the barley, or the rice or oats, with the carrots and celery. Simmer uncovered until the liquid is reduced by a third and the barley and vegetables are tender, 40 to 50 minutes.",
+          "minutes": {"wait": 40},
+          "ingredients": [
+            {"from": "strained broth"},
+            {"or": [
+              {"qty": "1/2 cup", "item": "pearl barley"},
+              {"item": "brown rice", "note": "amount not given"},
+              {"item": "white rice", "note": "amount not given"},
+              {"qty": "1/2 cup", "item": "steel-cut oats", "note": "not rolled"}
+            ]},
+            {"from": "sliced carrots"},
+            {"from": "sliced celery"}
+          ],
+          "asides": [{"kind": "or", "text": "For a heartier, more stewlike soup, use {3/4 cup} of barley."}],
+          "makes": "simmered soup",
+          "source": ["7.1", "7.2", "7.3", "intro.3", "intro.4"]
+        },
+        {
+          "id": "shred-chicken",
+          "during": "simmer-broth",
+          "title": "Shred the chicken",
+          "instruction": "Use a fork or your fingers to shred the chicken into bite-size pieces, discarding the skin and bones.",
+          "ingredients": [{"from": "cooked chicken"}],
+          "makes": "shredded chicken",
+          "source": ["8.1"]
+        },
+        {
+          "id": "add-prunes",
+          "title": "Add the chicken, leeks and prunes",
+          "instruction": "Stir the shredded chicken, sautéed leeks and prunes into the soup. Simmer for another 5 minutes to let the prunes soften. Some might disintegrate. Taste, and add salt if needed.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "simmered soup"},
+            {"from": "shredded chicken"},
+            {"from": "sautéed leeks"},
+            {"qty": "1/2 cup", "item": "prunes", "note": "pitted, chopped"},
+            {"item": "kosher salt", "note": "more, if needed"}
+          ],
+          "makes": "finished soup",
+          "source": ["9.1", "9.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Garnish and serve",
+          "instruction": "Serve the soup garnished with the thinly sliced leek and the parsley leaves.",
+          "ingredients": [{"from": "finished soup"}, {"from": "thinly sliced leek"}, {"from": "parsley leaves"}],
+          "source": ["9.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Leeks star in this classic Scottish chicken soup, adding their sweet, oniony flavor to the meaty, fragrant broth. Some versions leave out the prunes, but their rich fruitiness is what sets this dish apart from other chicken soups.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Let the liquid reduce by a third, or by at least that much, say two readers. One says it is really important for deepening the flavor, and not to skip it.",
+          "tried": [5, 29]
+        },
+        {"says": "If it feels like too much leek, one reader says, you are wrong.", "tried": [5]},
+        {
+          "says": "One reader used the whites of 3 leeks, but the stiff green tops of just two.",
+          "tried": [6]
+        },
+        {
+          "says": "The next day, one reader’s barley had soaked up all of the broth, and the soup was quite solid. They will cook the barley separately next time.",
+          "tried": [27]
+        },
+        {
+          "says": "One reader cooked the barley in a separate pot with chicken broth, then mixed it with the soup in each bowl, so that it would not absorb the broth they had made. Another plans to do the same, and a third did it with farro, made separately and added to order.",
+          "tried": [4, 22],
+          "said": [27],
+          "change": [
+            {"step": "simmer-broth", "item": "pearl barley", "remove": true},
+            {
+              "step": "simmer-broth",
+              "replace": ["Stir in the barley, or the rice or oats, with the carrots and celery.", "Stir in the carrots and celery."]
+            },
+            {"step": "simmer-broth", "replace": ["the barley and vegetables are tender", "the vegetables are tender"]},
+            {"step": "simmer-broth", "replace": ["Simmer the barley and vegetables for 40 to 50 minutes", "Simmer the vegetables for 40 to 50 minutes"]},
+            {"step": "simmer-broth", "replace": ["For a heartier, more stewlike soup, use {3/4 cup} of barley.", ""]},
+            {
+              "step": "simmer-broth",
+              "addStep": {
+                "id": "cook-barley",
+                "during": "simmer-broth",
+                "title": "Cook the barley separately",
+                "instruction": "In a separate pot, cook the barley in chicken broth until tender.",
+                "ingredients": [
+                  {"qty": "1/2 cup", "item": "pearl barley"},
+                  {"item": "chicken broth", "note": "for cooking the barley, amount not given"}
+                ],
+                "makes": "cooked barley"
+              }
+            },
+            {"step": "serve", "add": {"from": "cooked barley"}},
+            {"step": "serve", "replace": ["Serve the soup garnished", "Put the barley in the serving bowls and mix the soup into it. Serve garnished"]}
+          ]
+        },
+        {
+          "says": "Pearl or giant couscous in place of the barley turned out great for one reader. Another’s absorbed a lot of water, and expanded a lot before disintegrating. They would use rice next time, though the broth that was left was rich and meaty.",
+          "tried": [2, 21],
+          "change": [
+            {"step": "simmer-broth", "item": "pearl barley", "remove": true},
+            {"step": "simmer-broth", "add": {"qty": "1/2 cup", "item": "pearl couscous"}},
+            {"step": "simmer-broth", "replace": ["Stir in the barley, or the rice or oats,", "Stir in the couscous"]},
+            {"step": "simmer-broth", "replace": ["the barley and vegetables", "the couscous and vegetables"]},
+            {"step": "simmer-broth", "replace": ["For a heartier, more stewlike soup, use {3/4 cup} of barley.", ""]}
+          ]
+        },
+        {
+          "says": "One reader, whose soup was made with couscous, calls it wonderful but advises using a little less, perhaps half a cup at most. It is like a sponge, and sucks up the liquid if there is too much.",
+          "tried": [23]
+        },
+        {
+          "says": "Readers have used rice in place of the barley. One used brown rice, and one who grew up in Scotland usually makes it with rice, and has also used Scottish porridge oats.",
+          "tried": [10, 17]
+        },
+        {
+          "says": "One reader used steel-cut oats in a half recipe, and it was super yummy.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader, who calls this a wonderful soup, says to make it with black barley.",
+          "said": [13],
+          "change": [
+            {"step": "simmer-broth", "item": "pearl barley", "remove": true},
+            {"step": "simmer-broth", "add": {"qty": "1/2 cup", "item": "black barley"}},
+            {"step": "simmer-broth", "replace": ["Stir in the barley, or the rice or oats,", "Stir in the barley"]}
+          ]
+        },
+        {
+          "says": "One reader used dates for the prunes and bulgur for the barley, because that is what they had. It was so good, like the inside of a chicken pot pie but with a little less guilt.",
+          "tried": [9],
+          "change": [
+            {"step": "simmer-broth", "item": "pearl barley", "remove": true},
+            {"step": "simmer-broth", "add": {"qty": "1/2 cup", "item": "bulgur"}},
+            {"step": "simmer-broth", "replace": ["Stir in the barley, or the rice or oats,", "Stir in the bulgur"]},
+            {"step": "simmer-broth", "replace": ["the barley and vegetables", "the bulgur and vegetables"]},
+            {"step": "simmer-broth", "replace": ["For a heartier, more stewlike soup, use {3/4 cup} of barley.", ""]},
+            {"step": "add-prunes", "item": "prunes", "set": {"item": "dates"}},
+            {"step": "add-prunes", "replace": ["leeks and prunes", "leeks and dates"]},
+            {"step": "add-prunes", "replace": ["to let the prunes soften. Some might disintegrate.", "to let the dates soften."]}
+          ]
+        },
+        {
+          "says": "For oats, one reader who cooks with them often says that whole groats take the same time as barley, and steel-cut oats a little less. They were answering someone who asked about cooking for a person with gluten issues.",
+          "said": [19]
+        },
+        {
+          "says": "One reader has a family member with celiac disease who swears by sorghum berries in place of barley. The reader thinks the cooking times are similar.",
+          "said": [20]
+        },
+        {
+          "says": "If you do not have barley, one reader suggests a mini pasta or mini potatoes, to make the soup more hearty.",
+          "said": [15]
+        },
+        {
+          "says": "The prunes were a welcome addition for one reader. Another credits them, with the anise, garlic, pepper and thyme, for making the dish delicious. A third calls them a lovely innovation that you do not notice unless you made the soup yourself.",
+          "tried": [4, 8, 12]
+        },
+        {
+          "says": "Three readers left out the prunes and liked the soup. One could not find any, one had a broth that was already sweet from a maple-roasted chicken, and one was afraid of not liking the sweet taste after all the work and expense.",
+          "tried": [2, 3, 6],
+          "change": [
+            {"step": "add-prunes", "item": "prunes", "remove": true},
+            {"step": "add-prunes", "replace": ["Add the chicken, leeks and prunes", "Add the chicken and leeks"]},
+            {
+              "step": "add-prunes",
+              "replace": [
+                "Stir the shredded chicken, sautéed leeks and prunes into the soup. Simmer for another 5 minutes to let the prunes soften. Some might disintegrate.",
+                "Stir the shredded chicken and sautéed leeks into the soup. Simmer for another 5 minutes."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Cut the prunes very small, two readers say. One minces them, about 20 pieces from one prune, because they grow as they soak up the broth and are a little slimy, but are delightful when tiny. The other would dice them very small to make the flavor and texture more consistent.",
+          "tried": [26],
+          "said": [22],
+          "change": [{"step": "add-prunes", "item": "prunes", "set": {"note": "pitted, minced, about 20 pieces from each prune"}}]
+        },
+        {
+          "says": "One reader used raisins instead of prunes, because that is what they had, and put them in at the start, when the chicken simmers.",
+          "tried": [10],
+          "change": [
+            {"step": "add-prunes", "item": "prunes", "remove": true},
+            {"step": "add-prunes", "replace": ["Add the chicken, leeks and prunes", "Add the chicken and leeks"]},
+            {
+              "step": "add-prunes",
+              "replace": [
+                "Stir the shredded chicken, sautéed leeks and prunes into the soup. Simmer for another 5 minutes to let the prunes soften. Some might disintegrate.",
+                "Stir the shredded chicken and sautéed leeks into the soup. Simmer for another 5 minutes."
+              ]
+            },
+            {"step": "fill-pot", "add": {"qty": "1/2 cup", "item": "raisins"}},
+            {"step": "fill-pot", "replace": ["Add the salt and peppercorns,", "Add the raisins, salt and peppercorns,"]}
+          ]
+        },
+        {
+          "says": "One reader tossed the skin and bones back into the pot after shredding the chicken, simmered everything for another 30 to 60 minutes, and strained it again before adding the chicken. It makes an extra rich broth.",
+          "tried": [10]
+        },
+        {
+          "says": "One reader usually makes this with the leftover meat and carcass of a roast chicken, and cooks the broth for a lot longer. The flavor is more complex, and it is not as greasy. Another used leftover roast chicken and a broth already made from its carcass.",
+          "tried": [1, 3]
+        },
+        {
+          "says": "One reader used leftover Thanksgiving turkey, with a bone broth made from its bones in an Instant Pot, parboiled farro, which cooked much more quickly, and dried apricots in place of the prunes. They say it is not the traditional version, but it was super tasty.",
+          "tried": [11]
+        },
+        {
+          "says": "One reader poached the chicken, with the aromatics, in a basic chicken stock they had already made, and the broth was unbelievably complex. Another used low-sodium or unsalted bone broth instead of water, and the flavor was rich and robust.",
+          "tried": [4, 23],
+          "change": [
+            {"step": "fill-pot", "item": "water", "set": {"item": "chicken stock"}},
+            {"step": "fill-pot", "replace": ["pour in the cold water", "pour in the cold stock"]}
+          ]
+        },
+        {
+          "says": "One reader was tempted to use homemade chicken stock, but followed the recipe precisely and was so glad. They decided the broth had to be light, to support all those leeks and carrots.",
+          "tried": [24]
+        },
+        {
+          "says": "With 8 chicken legs, one reader needed a large Dutch oven to hold almost 10 cups of liquid and everything else.",
+          "tried": [23]
+        },
+        {
+          "says": "One reader says this has over 1,000 mg of sodium per serving, and asks about a version with less salt. Another made it with low-sodium or unsalted bone broth in place of the water, and thought it was fantastic.",
+          "said": [16],
+          "tried": [23]
+        },
+        {
+          "says": "The star anise made the recipe special for one reader, along with the slight sweetness. Another found it a delightful addition and a wonderful aromatic.",
+          "tried": [3, 24]
+        },
+        {
+          "says": "Two readers leave out the celery. One grew up in Scotland, where they never really used it, and never has it in their cock-a-leekie. The other left it out after reading the comments.",
+          "tried": [4, 17],
+          "change": [
+            {"step": "prepare-vegetables", "item": "celery", "remove": true},
+            {"step": "prepare-vegetables", "replace": ["Thinly slice the celery, saving any leaves. ", ""]},
+            {"step": "prepare-vegetables", "makes": ["leek greens", "leek whites", "carrot peels", "sliced carrots", "parsley stems", "parsley leaves"]},
+            {"step": "fill-pot", "item": "celery leaves", "remove": true},
+            {"step": "fill-pot", "replace": ["carrot peels, celery leaves, garlic", "carrot peels, garlic"]},
+            {"step": "simmer-broth", "item": "sliced celery", "remove": true},
+            {"step": "simmer-broth", "replace": ["with the carrots and celery", "with the carrots"]}
+          ]
+        },
+        {
+          "says": "In Germany, one reader says, they never use celery but always the bulb, celeriac, which gives the broth an intense and slightly sweet note.",
+          "said": [25]
+        },
+        {
+          "says": "One reader added a diced yellow onion to the leeks and butter.",
+          "tried": [22],
+          "change": [
+            {"step": "saute-leeks", "add": {"qty": "1", "item": "yellow onion", "note": "diced"}},
+            {"step": "saute-leeks", "replace": ["Add the thick leek coins,", "Add the onion and the thick leek coins,"]},
+            {"step": "saute-leeks", "replace": ["Transfer the leeks to a bowl", "Transfer the leeks and onion to a bowl"]}
+          ]
+        },
+        {
+          "says": "One reader passes on a tip from Mary Berry: cook the chicken only until it is just done, 165°F, because it is more delightful when very tender. The reader agrees.",
+          "said": [26],
+          "change": [
+            {"step": "simmer-chicken", "replace": ["until the chicken is cooked through and very tender, 45 to 55 minutes", "until the chicken is just done, 165°F"]},
+            {"step": "simmer-chicken", "replace": ["Simmer the chicken for 45 to 55 minutes", "Simmer the chicken until just done"]},
+            {"step": "simmer-chicken", "minutes": null}
+          ]
+        },
+        {
+          "says": "One reader did part of the recipe in an Instant Pot, which cut the time from 2 1/2 hours to 1 3/4 hours. They simmered the chicken as written, sautéed the leeks in the Instant Pot, then pressure cooked the barley, vegetables and strained broth in it.",
+          "tried": [28],
+          "change": [
+            {"step": "saute-leeks", "replace": ["Wipe out the Dutch oven and return it to medium-high heat. Add the butter and let it melt.", "Melt the butter in an Instant Pot."]},
+            {
+              "step": "simmer-broth",
+              "replace": [
+                "Pour the broth back into the pot and bring it to a brisk simmer. Stir in the barley, or the rice or oats, with the carrots and celery. Simmer uncovered until the liquid is reduced by a third and the barley and vegetables are tender, 40 to 50 minutes.",
+                "Put the barley, or the rice or oats, in the Instant Pot with the carrots and celery. Add the strained broth. Cook for 30 minutes on high, then release the pressure manually."
+              ]
+            },
+            {"step": "simmer-broth", "replace": ["Simmer the barley and vegetables for 40 to 50 minutes", "Pressure cook the barley and vegetables for 30 minutes"]},
+            {"step": "simmer-broth", "minutes": {"wait": 30}},
+            {"step": "add-prunes", "replace": ["Simmer for another 5 minutes to let the prunes soften.", "Let the soup sit for 5 minutes to let the prunes soften."]},
+            {"recipe": {"totalMinutes": 105, "equipment": [
+              {"item": "large Dutch oven or soup pot with a lid", "qty": "1", "grows": true},
+              {"item": "strainer"},
+              {"item": "Instant Pot", "qty": "1"}
+            ]}}
+          ]
+        },
+        {
+          "says": "An Instant Pot also leaves less of the coagulated protein that makes soup cloudy, one reader says. They add that if you pressure cook a little longer than normal, you get everything that is in a bone broth too.",
+          "said": [30]
+        },
+        {
+          "says": "Readers disagree about the work. One loved the flavors but found too many steps and too many dirty dishes. Another counted only 2 bowls, or a bowl and a plate, and calls it a straightforward, user-friendly recipe for one that includes making fresh chicken stock.",
+          "tried": [8],
+          "said": [7]
+        },
+        {
+          "says": "To simplify it next time, one reader will use just one pot, boneless, skinless chicken thighs and ready-made chicken broth, with no vegetable peelings and no leeks saved for the top.",
+          "said": [8]
+        },
+        {
+          "says": "Two readers also love another Scottish soup, cullen skink. One makes it with finnan haddie, and the other with smoked salmon, which is easier for them to find.",
+          "said": [17, 27]
+        },
+        {"says": "One reader thinks it tastes even better the next day.", "tried": [6]},
+        {"says": "One reader topped the soup with garlic butter rye croutons.", "tried": [22]},
+        {"says": "One reader says this is the best fast version of chicken soup they have ever had, and everyone at their Christmas skating party loved it.", "tried": [12]}
+      ]
+    }
+  ],
+  "readersSkipped": [14, 18]
+}

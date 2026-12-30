@@ -1,0 +1,214 @@
+{
+  "id": "a6fb1b88879f4655",
+  "sourceHash": "6066849bd08a",
+  "recipes": [
+    {
+      "name": "San Francisco-Style Vietnamese American Garlic Noodles",
+      "yield": "Serves 4",
+      "totalMinutes": 15,
+      "equipment": [
+        {"item": "wok or saucepan", "qty": "1"},
+        {"item": "12-inch skillet or sauté pan", "qty": "1", "note": "or a large Dutch oven or saucepan"},
+        {"item": "tongs"}
+      ],
+      "before": [
+        {
+          "title": "Fancy them up",
+          "text": "These noodles are extraordinarily simple and delicious on their own, but they also go very well with seafood. Raw, shell-on shrimp, stir-fried along with the garlic right from the start, would be an excellent addition. You could also add a few spoonfuls of tarako or mentaiko, which are Japanese salted pollock roe. Sushi-style flying fish roe (tobiko) or salmon roe (ikura) would be great too, as would chunks of crab or lobster meat, or even Western-style caviar, if you’re feeling flush.",
+          "source": ["intro.2", "intro.3", "intro.4", "intro.5"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "make-sauce",
+          "title": "Make the garlic sauce",
+          "instruction": "Melt the butter in a wok or saucepan over medium heat. Add the garlic and cook, stirring, until fragrant but not browned, about 2 minutes. Add the oyster sauce, the soy sauce or shoyu, and the fish sauce, and stir to combine. Remove from the heat.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"qty": "4 tablespoons", "item": "unsalted butter"},
+            {"qty": "20 medium cloves", "item": "garlic", "note": "minced, or smashed in a mortar and pestle"},
+            {"qty": "4 teaspoons", "item": "oyster sauce"},
+            {"or": [{"qty": "2 teaspoons", "item": "light soy sauce"}, {"qty": "2 teaspoons", "item": "shoyu"}]},
+            {"qty": "2 teaspoons", "item": "fish sauce"}
+          ],
+          "makes": "garlic sauce",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "cook-spaghetti",
+          "title": "Cook the spaghetti in shallow water",
+          "instruction": "Meanwhile, bring 1 1/2 inches of water to a boil in a 12-inch skillet or sauté pan over high heat. Add the spaghetti and stir a few times to make sure it is not clumping. Cook, stirring occasionally, until just shy of al dente, about 2 minutes short of the time on the package. Keep the pasta water.",
+          "ingredients": [
+            {"item": "water", "note": "for cooking the pasta"},
+            {"qty": "1 pound", "item": "spaghetti", "note": "dry"}
+          ],
+          "asides": [{"kind": "or", "text": "Heat just enough water to cover the spaghetti in a large Dutch oven or saucepan."}],
+          "makes": ["cooked spaghetti", "pasta water"],
+          "source": ["2.1", "2.2", "2.3", "3.2"]
+        },
+        {
+          "id": "toss-noodles",
+          "title": "Toss the noodles in the sauce",
+          "instruction": "Using tongs, transfer the spaghetti to the garlic sauce, along with whatever water clings to it. Leave the rest of the pasta water in the skillet. Increase the heat under the wok to high and add the cheese. Stir with a wooden spatula or spoon and toss vigorously until the sauce is creamy and emulsified, about 30 seconds. If the sauce looks too watery, let it keep reducing. If it looks greasy, splash in some more pasta water and let it re-emulsify. Stir in the scallions, if using, and serve immediately.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "garlic sauce"},
+            {"from": "cooked spaghetti"},
+            {"or": [
+              {"qty": "1 ounce", "also": "heaping 1/4 cup", "item": "Parmesan", "note": "grated"},
+              {"qty": "1 ounce", "also": "heaping 1/4 cup", "item": "pecorino Romano", "note": "grated"}
+            ]},
+            {"from": "pasta water", "note": "a splash, if needed"},
+            {"qty": "1 small handful", "item": "scallions", "note": "thinly sliced", "optional": true}
+          ],
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Where it comes from",
+          "text": "The recipe is adapted from “The Wok” by J. Kenji López-Alt. It is based on the noodle dish originally created and served by Helene An at Thanh Long restaurant in San Francisco.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The shallow-water method won readers over. One will never cook pasta in a pot again. Another says to trust it and follow it, but to stir so that the pasta does not stick to the pan, and did not even need to drain the pasta.",
+          "tried": [23, 30]
+        },
+        {
+          "says": "One reader followed the instructions closely and had no pasta water left when the spaghetti went into the sauce, and thinks you need more water.",
+          "tried": [5]
+        },
+        {
+          "says": "One reader, who has cooked pasta in a skillet for years, uses about 3 cups of water for 12 ounces of pasta in a 12-inch skillet. They turn the heat to high and cook for about 10 minutes, stirring frequently, and add more water toward the end if needed, as the noodles absorb it.",
+          "tried": [20]
+        },
+        {"says": "One reader added a fair amount of the pasta water at the end, and it tasted as if they had a cream sauce.", "tried": [23]},
+        {
+          "says": "One reader has made this dozens of times, and says the sauce needs to be at least doubled. Another says to add a bit more of each of the sauces.",
+          "tried": [25, 30]
+        },
+        {
+          "says": "One reader keeps the butter and garlic on a very low flame, so that the garlic does not burn.",
+          "tried": [25],
+          "change": [{"step": "make-sauce", "replace": ["over medium heat", "over very low heat, so that the garlic does not burn"]}, {"step": "make-sauce", "replace": ["not browned, about 2 minutes.", "not browned."]}, {"step": "make-sauce", "minutes": null}]
+        },
+        {"says": "Turn the heat off before adding the cheese, says a reader who has made this dozens of times.", "tried": [25]},
+        {
+          "says": "One reader says to use more like 1/2 cup of cheese. Theirs was perfectly creamy, and not greasy in the slightest.",
+          "tried": [30],
+          "change": [
+            {"step": "toss-noodles", "item": "Parmesan", "remove": true},
+            {"step": "toss-noodles", "add": {"or": [{"qty": "1/2 cup", "item": "Parmesan", "note": "grated"}, {"qty": "1/2 cup", "item": "pecorino Romano", "note": "grated"}]}}
+          ]
+        },
+        {
+          "says": "One reader added lots of black pepper, and told their husband the dish was like Vietnamese carbonara.",
+          "tried": [30],
+          "change": [
+            {"step": "toss-noodles", "add": {"item": "black pepper", "note": "lots"}},
+            {"step": "toss-noodles", "replace": ["Stir in the scallions, if using,", "Stir in the black pepper and the scallions, if using,"]}
+          ]
+        },
+        {"says": "Use all the garlic, one reader says, even if it seems like too much.", "tried": [30]},
+        {
+          "says": "Readers disagree about how much the way you cut the garlic matters. One says a mortar and pestle releases its flavor and oils, while a food processor only cuts it into small, still-intact pieces. Without a mortar, they would crush it with the flat side of a heavy knife and then mince it. Two others say to prepare it however you want, though one of them agrees that there is science behind the difference.",
+          "tried": [23],
+          "said": [19, 21]
+        },
+        {
+          "says": "To mince garlic fast, one reader first smashes the cloves with the flat side of a chef’s knife, on a well-supported cutting board. Hold the handle over the edge of the board, center the blade over the clove so that it does not fly across the kitchen, and give the blade a hard whack. Then gather the pulp and mince it.",
+          "said": [24]
+        },
+        {
+          "says": "One reader smashes garlic with a meat-tenderizing mallet, which turns it into a creamy paste, and will do that for this recipe. Another uses a garlic rocker, a bent bar with small holes that you press and rock over the clove. They like its intense flavor, and it cleans up in about 15 seconds.",
+          "said": [16, 26]
+        },
+        {
+          "says": "Do not buy crushed garlic in a jar, one reader says. Whole peeled garlic will do in a pinch, or you can peel a few bulbs and keep the cloves whole in the fridge. Another agrees that fresh is surely better, but says that the little jars of minced garlic really do make life easier.",
+          "said": [22, 27]
+        },
+        {
+          "says": "One reader made the noodles with shell-on shrimp, as the recipe suggests, and thinks this might be their favorite recipe on the site so far.",
+          "tried": [7]
+        },
+        {
+          "says": "One reader cooked bacon with the garlic, and highly recommends it. Add the garlic when the bacon is halfway done, they say. They burned both by accident.",
+          "tried": [4],
+          "change": [
+            {"step": "make-sauce", "add": {"item": "bacon", "note": "amount not given"}},
+            {"step": "make-sauce", "replace": ["Add the garlic and cook,", "Add the bacon. When it is halfway done, add the garlic and cook,"]}
+          ]
+        },
+        {"says": "One reader recommends five-spice chicken on top. They call it the perfect combination, and one of their favorite meals at the Perilla restaurant in San Francisco.", "said": [9]},
+        {
+          "says": "One reader’s family, Vietnamese immigrants who ran a restaurant in Denver for decades, makes this dish with Maggi seasoning instead of fish sauce. Maggi is made from wheat protein, not soy, and has the tangy saltiness often found in Vietnamese sandwiches.",
+          "tried": [17],
+          "change": [
+            {"step": "make-sauce", "item": "fish sauce", "set": {"item": "Maggi seasoning"}},
+            {"step": "make-sauce", "replace": ["and the fish sauce,", "and the Maggi,"]}
+          ]
+        },
+        {
+          "says": "For a vegetarian version, one reader left out the fish sauce and the oyster sauce, which they call clam sauce. They used white wine and the juice from a jar of garlic-stuffed green olives instead, kept the soy sauce, and found it delicious.",
+          "tried": [11],
+          "change": [
+            {"step": "make-sauce", "item": "oyster sauce", "remove": true},
+            {"step": "make-sauce", "item": "fish sauce", "remove": true},
+            {"step": "make-sauce", "add": {"item": "white wine", "note": "amount not given"}},
+            {"step": "make-sauce", "add": {"item": "olive brine", "note": "from a jar of garlic-stuffed green olives, amount not given"}},
+            {"step": "make-sauce", "replace": ["Add the oyster sauce, the soy sauce or shoyu, and the fish sauce,", "Add the white wine, the olive brine, and the soy sauce or shoyu,"]}
+          ]
+        },
+        {
+          "says": "There are lots of vegan fish sauces and oyster sauces, one reader says, and they taste great. They buy them at H Mart, and you can also find them online. They prefer Kikkoman’s oyster sauce, whose bottle says vegetarian, though they see nothing in the ingredients that is not vegan.",
+          "tried": [29]
+        },
+        {
+          "says": "One reader replaced the cheese with cannellini beans and added freshly grated carrots and spinach, to make it more nutritious. It came out great.",
+          "tried": [10],
+          "change": [
+            {"step": "toss-noodles", "item": "Parmesan", "remove": true},
+            {"step": "toss-noodles", "add": {"item": "cannellini beans", "note": "amount not given", "unclear": true}},
+            {"step": "toss-noodles", "add": {"item": "carrots", "note": "freshly grated, amount not given"}},
+            {"step": "toss-noodles", "add": {"item": "spinach", "note": "amount not given", "unclear": true}},
+            {"step": "toss-noodles", "replace": ["and add the cheese.", "and add the beans, carrots and spinach."]}
+          ]
+        },
+        {
+          "says": "One reader used what they had, udon noodles, cotija cheese, and chopped broccolini for the green stuff at the end, and calls the result excellent.",
+          "tried": [15],
+          "change": [
+            {"step": "cook-spaghetti", "item": "spaghetti", "set": {"item": "udon noodles", "note": null}},
+            {"step": "cook-spaghetti", "replace": ["Cook the spaghetti in shallow water", "Cook the udon in shallow water"]},
+            {"step": "cook-spaghetti", "replace": ["Add the spaghetti and stir", "Add the udon and stir"]},
+            {"step": "cook-spaghetti", "replace": ["to cover the spaghetti", "to cover the udon"]},
+            {"step": "cook-spaghetti", "makes": ["cooked udon", "pasta water"]},
+            {"step": "toss-noodles", "item": "cooked spaghetti", "remove": true},
+            {"step": "toss-noodles", "add": {"from": "cooked udon"}},
+            {"step": "toss-noodles", "replace": ["transfer the spaghetti", "transfer the udon"]},
+            {"step": "toss-noodles", "item": "Parmesan", "remove": true},
+            {"step": "toss-noodles", "add": {"qty": "1 ounce", "item": "cotija"}},
+            {"step": "toss-noodles", "item": "scallions", "remove": true},
+            {"step": "toss-noodles", "add": {"item": "broccolini", "note": "chopped, amount not given"}},
+            {"step": "toss-noodles", "replace": ["Stir in the scallions, if using,", "Stir in the broccolini,"]}
+          ]
+        },
+        {"says": "One reader replaces a quarter of the noodles with stringy zucchini.", "tried": [14]},
+        {
+          "says": "One reader likes to pan-fry the cooked pasta in some hot oil, with a heavy iron skillet pressing down on the noodles as they fry. They also add peas, and sometimes Asian fried-chile oil in the sauce.",
+          "tried": [12]
+        },
+        {
+          "says": "One reader keeps a bulb of garlic with its roots in water in a small vase, and uses the tall green shoots instead of scallions in any number of dishes. The bulb goes on producing them for weeks.",
+          "said": [18]
+        },
+        {"says": "One reader now uses the garlic and all the liquids as a marinade for tuna steaks.", "tried": [6]},
+        {"says": "One reader thinks the restaurant’s noodles also have a little tangerine juice, to counter the garlic, as its roast crabs do.", "said": [28]},
+        {"says": "One reader wonders about using bottarga instead of the cheese.", "said": [30]}
+      ]
+    }
+  ],
+  "readersSkipped": [1, 2, 3, 8, 13]
+}

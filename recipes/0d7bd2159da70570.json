@@ -1,0 +1,299 @@
+{
+  "id": "0d7bd2159da70570",
+  "sourceHash": "69442520a7ba",
+  "recipes": [
+    {
+      "name": "Velvet Fish With Mushrooms",
+      "yield": "Serves 4",
+      "totalMinutes": 90,
+      "equipment": [
+        {"item": "wok", "qty": "1", "note": "or a large pot for the first cooking, and a large skillet for the second"},
+        {"item": "skimmer or spider"}
+      ],
+      "before": [
+        {
+          "title": "Cooked twice, gently",
+          "text": "This is “two-passes” cooking, as the authors of the classic 1969 cookbook “Chinese Gastronomy” call it. The fish is cooked twice, first to velvet it, then to cover it with sauce. It’s important, the chef Jonathan Wu notes, not to think of it as stir-frying with high heat, but as gentle, careful cooking that does not break up the fish.",
+          "source": ["intro.2", "intro.3", "intro.4"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "marinate-fish",
+          "part": "Fish",
+          "title": "Slice the fish and marinate it for 30 to 45 minutes",
+          "instruction": "Pour the egg white into a medium-size bowl. Add the cornstarch, the rice wine or sake, and the salt, and whisk until all the cornstarch has dissolved. Hold a chef’s knife at a 45-degree angle to the cutting surface, and slice the fish fillets crosswise into 1/2-inch slices. Add the fish to the cornstarch mixture and carefully toss to coat it. Set aside to marinate for 30 to 45 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "egg white", "note": "lightly beaten"},
+            {"qty": "1 tablespoon plus 1 teaspoon", "item": "cornstarch"},
+            {"or": [{"qty": "1 tablespoon plus 1 teaspoon", "item": "Chinese rice wine"}, {"qty": "1 tablespoon plus 1 teaspoon", "item": "sake"}]},
+            {"qty": "1/2 teaspoon", "item": "kosher salt"},
+            {"or": [
+              {"qty": "1 pound", "item": "white fish fillets", "note": "firm-fleshed and thick, such as flounder, cod or halibut"},
+              {"item": "firm tofu", "note": "amount not given; use it in place of the fish, or go half and half"}
+            ]}
+          ],
+          "makes": "marinated fish",
+          "source": ["1.1", "1.2", "1.3", "intro.6"]
+        },
+        {
+          "id": "soak-mushrooms",
+          "part": "Mushrooms",
+          "during": "marinate-fish",
+          "title": "Soak and slice the mushrooms",
+          "instruction": "Place the mushrooms in a small bowl and pour hot water over them. Let them soak until they are very soft, 20 minutes or so. Take them out of the water, dry them, and slice each one thinly. Save the soaking liquid.",
+          "minutes": {"wait": 20},
+          "ingredients": [
+            {"or": [{"qty": "6", "item": "dried wood-ear mushrooms"}, {"qty": "6", "item": "dried shiitake mushrooms"}]},
+            {"item": "water", "note": "hot, for soaking"}
+          ],
+          "makes": ["sliced mushrooms", "mushroom-soaking liquid"],
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "make-sauce",
+          "part": "Sauce",
+          "during": "marinate-fish",
+          "title": "Make the sauce",
+          "instruction": "Whisk together the oyster sauce, the rice wine or sake, both soy sauces, both vinegars and the sugar in a bowl. Sprinkle in the cornstarch, and whisk to dissolve it into the sauce. Add the mushroom-soaking liquid or water, and set aside.",
+          "ingredients": [
+            {"qty": "1 teaspoon", "item": "oyster sauce"},
+            {"or": [{"qty": "1 tablespoon", "item": "Chinese rice wine"}, {"qty": "1 tablespoon", "item": "sake"}]},
+            {"qty": "1 tablespoon", "item": "dark soy sauce"},
+            {"qty": "1 tablespoon", "item": "low-sodium soy sauce"},
+            {"qty": "1/4 teaspoon", "item": "Chinese black vinegar"},
+            {"qty": "1/2 teaspoon", "item": "white vinegar"},
+            {"qty": "3/4 teaspoon", "item": "white sugar"},
+            {"qty": "1 tablespoon", "item": "cornstarch"},
+            {"from": "mushroom-soaking liquid", "qty": "1 tablespoon", "note": "or water"}
+          ],
+          "makes": "sauce mixture",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "velvet-fish",
+          "part": "Fish",
+          "title": "Velvet the fish",
+          "instruction": "Fill a wok or large pot with water, and bring it to a boil over high heat. Add the oil to the boiling water. Carefully add the fish, piece by piece, working in batches so that the pieces are not crowded. Cook until the fish has turned opaque, about 1 to 2 minutes, depending on the thickness of the fillets. With a skimmer or spider, carefully transfer the fish to a platter to rest. Do the same with the rest of the fish.",
+          "minutes": {"active": 1, "per": "batch"},
+          "ingredients": [
+            {"item": "water", "note": "to fill the wok or pot"},
+            {"qty": "1 teaspoon", "item": "neutral oil"},
+            {"from": "marinated fish"}
+          ],
+          "makes": "velveted fish",
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5", "4.6"]
+        },
+        {
+          "id": "finish-dish",
+          "part": "To finish",
+          "title": "Cook the sauce and coat the fish",
+          "instruction": "Heat the oil in a wok or large skillet over high heat. When it shimmers and is about to smoke, add the scallions, garlic and ginger, and stir-fry until fragrant, or for 30 seconds. Add the mushrooms and stir-fry for another 30 seconds. Stir the sauce mixture, add it to the wok, and cook until it has thickened slightly, 2 to 3 minutes. If it is too thick, thin it out with some of the mushroom-soaking liquid. Add the fish and carefully toss until the flesh is coated. Transfer everything to a warm platter and serve immediately.",
+          "ingredients": [
+            {"qty": "2 tablespoons", "item": "neutral oil"},
+            {"qty": "1 tablespoon", "item": "scallions", "note": "white part only, sliced"},
+            {"qty": "1 tablespoon", "item": "garlic", "note": "minced"},
+            {"qty": "1 tablespoon", "item": "fresh ginger", "note": "minced"},
+            {"from": "sliced mushrooms"},
+            {"from": "sauce mixture"},
+            {"from": "mushroom-soaking liquid", "note": "if the sauce is too thick"},
+            {"from": "velveted fish"}
+          ],
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6", "5.7"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Choosing the fish",
+          "text": "It’s great with flounder, but also with tilapia, halibut or whatever firm-fleshed white fish you can find at the market.",
+          "source": ["intro.5"]
+        },
+        {
+          "title": "What to expect",
+          "text": "This is velveted fish in a sweet-salty rice wine sauce. The flavor is inspired by a dish at Nancy Xiao’s restaurant China Xiang, in the theater district of Manhattan. It’s a dish to fall in love with, and to make your own.",
+          "source": ["intro.1", "intro.7"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "The sauce thickened almost at once for several readers, and turned to a paste or became unusable without a lot of thinning. One had to add about 7 tablespoons of the mushroom-soaking liquid, and another around 1/2 cup of water. For one, who had doubled the sauce, the soaking liquid smoothed it out right away and it was perfect. Another thinned it, but it still came out salty and uninteresting.",
+          "tried": [12, 13, 14, 16]
+        },
+        {
+          "says": "There is too much cornstarch in the sauce, say several readers who made it. One says there is no way they would add a full tablespoon again, and another will use less next time.",
+          "tried": [4, 12, 14, 16]
+        },
+        {
+          "says": "Two readers doubled the sauce, and loved the dish. One had 12 ounces of fish for two people. Another reader found the sauce skimpy and will double it next time, and one more says to definitely double it.",
+          "tried": [13, 21],
+          "said": [6, 16],
+          "change": [
+            {"step": "make-sauce", "item": "oyster sauce", "set": {"qty": "2 teaspoons"}},
+            {"step": "make-sauce", "item": "Chinese rice wine", "remove": true},
+            {"step": "make-sauce", "add": {"or": [{"qty": "2 tablespoons", "item": "Chinese rice wine"}, {"qty": "2 tablespoons", "item": "sake"}]}},
+            {"step": "make-sauce", "item": "dark soy sauce", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-sauce", "item": "low-sodium soy sauce", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-sauce", "item": "Chinese black vinegar", "set": {"qty": "1/2 teaspoon"}},
+            {"step": "make-sauce", "item": "white vinegar", "set": {"qty": "1 teaspoon"}},
+            {"step": "make-sauce", "item": "white sugar", "set": {"qty": "1 1/2 teaspoons"}},
+            {"step": "make-sauce", "item": "cornstarch", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-sauce", "item": "mushroom-soaking liquid", "set": {"qty": "2 tablespoons"}}
+          ]
+        },
+        {
+          "says": "One reader made it for two, with half the fish and the full amount of sauce, and it was perfect.",
+          "tried": [29],
+          "change": [
+            {"step": "marinate-fish", "item": "white fish fillets", "remove": true},
+            {"step": "marinate-fish", "add": {"qty": "1/2 pound", "item": "white fish fillets", "note": "firm-fleshed and thick, such as flounder, cod or halibut"}},
+            {"recipe": {"yield": "Serves 2"}}
+          ]
+        },
+        {
+          "says": "This is not 4 servings in one reader’s family. They say it is for one large hungry person, or two moderately hungry people.",
+          "said": [23],
+          "change": [{"recipe": {"yield": "Serves 1 to 2"}}]
+        },
+        {
+          "says": "Two readers did not see the need for velveting the fish. For one it was entirely unnecessary, and a simple poach would have been enough. The other, who used thick fresh cod loin and was not thrilled with the dish, says that fish is already supple and tender as long as you don’t overcook it.",
+          "tried": [4, 9, 10]
+        },
+        {
+          "says": "Other readers liked what the velveting did. One found the texture of the fish particularly nice, one called the method perfect, and one says it makes the fish firm and slightly chewy. Another found the process oddly very relaxing.",
+          "tried": [3, 13, 11, 8]
+        },
+        {
+          "says": "One reader’s fish broke up with the gentlest of handling, and they think 1/2-inch slices are too thin. For them it was a terrible way to use an expensive fish.",
+          "tried": [14]
+        },
+        {
+          "says": "One reader’s Florida snapper held up beautifully. Two others used tilapia, one of them frozen, and one used halibut together with tofu. All of them liked the dish.",
+          "tried": [13, 11, 21, 16]
+        },
+        {
+          "says": "To keep tofu from falling apart, one reader steamed it with the fish instead of velveting. They carefully sliced silken tofu, fanned it out on a deep dish, put the fish in the middle, and steamed it until the fish was opaque, about 5 minutes. They stir-fried the garlic and ginger until almost crispy before adding the sauce, and poured the searing hot sauce over the fish and tofu. They also left out the cornstarch, because their family isn’t fond of thickened sauces.",
+          "tried": [5],
+          "change": [
+            {"step": "marinate-fish", "removeStep": true},
+            {"step": "make-sauce", "item": "cornstarch", "remove": true},
+            {"step": "make-sauce", "replace": [" Sprinkle in the cornstarch, and whisk to dissolve it into the sauce.", ""]},
+            {"step": "velvet-fish", "item": "water", "set": {"note": "for steaming"}},
+            {"step": "velvet-fish", "item": "neutral oil", "remove": true},
+            {"step": "velvet-fish", "item": "marinated fish", "remove": true},
+            {"step": "velvet-fish", "add": {"qty": "1 pound", "item": "white fish fillets", "note": "firm-fleshed and thick, such as flounder, cod or halibut"}},
+            {"step": "velvet-fish", "add": {"item": "silken tofu", "note": "amount not given"}},
+            {"step": "velvet-fish", "replace": ["Velvet the fish", "Steam the fish and tofu"]},
+            {"step": "velvet-fish", "replace": ["Fill a wok or large pot with water, and bring it to a boil over high heat. Add the oil to the boiling water. Carefully add the fish, piece by piece, working in batches so that the pieces are not crowded. Cook until the fish has turned opaque, about 1 to 2 minutes, depending on the thickness of the fillets. With a skimmer or spider, carefully transfer the fish to a platter to rest. Do the same with the rest of the fish.", "Carefully slice the tofu and fan it out on a deep dish. Place the fish in the middle. Steam until the fish is opaque, about 5 minutes."]},
+            {"step": "velvet-fish", "minutes": {"active": 5}},
+            {"step": "velvet-fish", "makes": "steamed fish and tofu"},
+            {"step": "finish-dish", "item": "velveted fish", "remove": true},
+            {"step": "finish-dish", "add": {"from": "steamed fish and tofu"}},
+            {"step": "finish-dish", "replace": ["and stir-fry until fragrant, or for 30 seconds.", "and stir-fry until the garlic and ginger are almost crispy."]},
+            {"step": "finish-dish", "replace": ["and cook until it has thickened slightly, 2 to 3 minutes. If it is too thick, thin it out with some of the mushroom-soaking liquid. Add the fish and carefully toss until the flesh is coated. Transfer everything to a warm platter and serve immediately.", "and cook until it is searing hot. Pour the sauce over the fish and tofu, and serve immediately."]},
+            {"step": "finish-dish", "item": "mushroom-soaking liquid", "remove": true},
+            {"step": "finish-dish", "replace": ["Cook the sauce and coat the fish", "Cook the sauce and pour it over the fish"]}
+          ]
+        },
+        {
+          "says": "Soft tofu is the traditional choice and will make this a delightful dish, one reader says, but it breaks easily when stir-fried. Gently boiling it firms it up a little, though it will still be fragile. If you are not used to stir-frying soft tofu, they suggest medium-firm, which will not have the same effect. Another points out that the page itself says to use firm tofu.",
+          "said": [26, 28]
+        },
+        {
+          "says": "Dark soy sauce is much sweeter and thicker than regular soy sauce, one reader explains, and too rich by itself. The two together give you something in between.",
+          "said": [18]
+        },
+        {
+          "says": "Three readers used one ordinary soy sauce in place of both. One found the dish yummy but would have used a dark soy sauce after reading the notes. One said the swap worked fine, along with their other swaps. The third thought the sauce was only okay, though that may be because it had turned to paste and needed a lot of thinning.",
+          "tried": [8, 11, 12],
+          "change": [
+            {"step": "make-sauce", "item": "dark soy sauce", "remove": true},
+            {"step": "make-sauce", "item": "low-sodium soy sauce", "set": {"qty": "2 tablespoons", "item": "regular soy sauce"}},
+            {"step": "make-sauce", "replace": ["both soy sauces, both vinegars", "the soy sauce, both vinegars"]}
+          ]
+        },
+        {
+          "says": "Balsamic vinegar can stand in for the Chinese black vinegar, two readers say. One found the dish really delicious with it. The other’s Chinese mother uses it when she is low on black vinegar, and you can’t really tell the difference in cooking.",
+          "tried": [3],
+          "said": [2],
+          "change": [
+            {"step": "make-sauce", "item": "Chinese black vinegar", "set": {"item": "balsamic vinegar"}}
+          ]
+        },
+        {
+          "says": "One reader who could not find dark soy sauce or black vinegar, and used a high-quality balsamic, was underwhelmed by the dish and wonders if that was why. They followed the rest to the letter. Another reader calls balsamic the closest Western vinegar, but would hesitate to substitute it here, where they say the black vinegar gives most of the sauce’s flavor. Good balsamic also costs more.",
+          "tried": [9],
+          "said": [25]
+        },
+        {
+          "says": "Chinese black vinegar, also called Chinkiang vinegar, is sold at any Asian food store and is cheap, readers say. It tastes a bit like a good balsamic. They use up the bottle in stir-fries, soups, stews and salads, with tofu, on scrambled eggs, and as a dip for dumplings, sometimes with a little soy sauce or chile oil.",
+          "said": [19, 20, 25, 27]
+        },
+        {"says": "It was worth finding all the odd ingredients at the local Asian market, says one reader who thought the dish was amazing.", "tried": [29]},
+        {
+          "says": "One reader used fish sauce for the oyster sauce, rice wine vinegar for the rice wine, regular soy sauce for both kinds, and fresh mushrooms for dried. The substitutions worked fine, and the flavor was mild and savory.",
+          "tried": [11],
+          "change": [
+            {"step": "marinate-fish", "item": "Chinese rice wine", "remove": true},
+            {"step": "marinate-fish", "add": {"qty": "1 tablespoon plus 1 teaspoon", "item": "rice wine vinegar"}},
+            {"step": "marinate-fish", "replace": ["the rice wine or sake,", "the rice wine vinegar,"]},
+            {"step": "soak-mushrooms", "item": "dried wood-ear mushrooms", "remove": true},
+            {"step": "soak-mushrooms", "item": "water", "remove": true},
+            {"step": "soak-mushrooms", "add": {"item": "fresh mushrooms", "note": "amount not given"}},
+            {"step": "soak-mushrooms", "replace": ["Soak and slice the mushrooms", "Slice the mushrooms"]},
+            {"step": "soak-mushrooms", "replace": ["Place the mushrooms in a small bowl and pour hot water over them. Let them soak until they are very soft, 20 minutes or so. Take them out of the water, dry them, and slice each one thinly. Save the soaking liquid.", "Slice each mushroom thinly."]},
+            {"step": "soak-mushrooms", "minutes": null},
+            {"step": "soak-mushrooms", "makes": "sliced mushrooms"},
+            {"step": "make-sauce", "item": "oyster sauce", "set": {"item": "fish sauce"}},
+            {"step": "make-sauce", "item": "Chinese rice wine", "remove": true},
+            {"step": "make-sauce", "add": {"qty": "1 tablespoon", "item": "rice wine vinegar"}},
+            {"step": "make-sauce", "item": "dark soy sauce", "remove": true},
+            {"step": "make-sauce", "item": "low-sodium soy sauce", "set": {"qty": "2 tablespoons", "item": "regular soy sauce"}},
+            {"step": "make-sauce", "item": "mushroom-soaking liquid", "remove": true},
+            {"step": "make-sauce", "add": {"qty": "1 tablespoon", "item": "water"}},
+            {"step": "make-sauce", "replace": ["the oyster sauce, the rice wine or sake, both soy sauces, both vinegars and the sugar", "the fish sauce, the soy sauce, all the vinegars and the sugar"]},
+            {"step": "make-sauce", "replace": ["Add the mushroom-soaking liquid or water, and set aside.", "Add the water, and set aside."]},
+            {"step": "finish-dish", "item": "mushroom-soaking liquid", "remove": true},
+            {"step": "finish-dish", "add": {"item": "water", "note": "if the sauce is too thick"}},
+            {"step": "finish-dish", "replace": ["thin it out with some of the mushroom-soaking liquid", "thin it out with some water"]}
+          ]
+        },
+        {
+          "says": "One reader used fresh shiitakes instead of dried. They sautéed them in oil until they began to brown, and then added the garlic, ginger and scallions. They thought the dish was incredible.",
+          "tried": [16],
+          "change": [
+            {"step": "soak-mushrooms", "item": "dried wood-ear mushrooms", "remove": true},
+            {"step": "soak-mushrooms", "item": "water", "remove": true},
+            {"step": "soak-mushrooms", "add": {"item": "fresh shiitake mushrooms", "note": "amount not given"}},
+            {"step": "soak-mushrooms", "replace": ["Soak and slice the mushrooms", "Slice the mushrooms"]},
+            {"step": "soak-mushrooms", "replace": ["Place the mushrooms in a small bowl and pour hot water over them. Let them soak until they are very soft, 20 minutes or so. Take them out of the water, dry them, and slice each one thinly. Save the soaking liquid.", "Slice each mushroom thinly."]},
+            {"step": "soak-mushrooms", "minutes": null},
+            {"step": "soak-mushrooms", "makes": "sliced mushrooms"},
+            {"step": "make-sauce", "item": "mushroom-soaking liquid", "remove": true},
+            {"step": "make-sauce", "add": {"qty": "1 tablespoon", "item": "water"}},
+            {"step": "make-sauce", "replace": ["Add the mushroom-soaking liquid or water, and set aside.", "Add the water, and set aside."]},
+            {"step": "finish-dish", "replace": ["When it shimmers and is about to smoke, add the scallions, garlic and ginger, and stir-fry until fragrant, or for 30 seconds. Add the mushrooms and stir-fry for another 30 seconds.", "When it shimmers and is about to smoke, add the mushrooms and sauté until they begin to brown. Add the scallions, garlic and ginger, and stir-fry until fragrant, or for 30 seconds."]},
+            {"step": "finish-dish", "item": "mushroom-soaking liquid", "remove": true},
+            {"step": "finish-dish", "add": {"item": "water", "note": "if the sauce is too thick"}},
+            {"step": "finish-dish", "replace": ["thin it out with some of the mushroom-soaking liquid", "thin it out with some water"]}
+          ]
+        },
+        {
+          "says": "One reader who has cooked it twice calls it restaurant quality. They used cremini mushrooms, more garlic and ginger, and more scallions, along with frozen tilapia and a double amount of sauce, and garnished it with sliced scallions and cilantro.",
+          "tried": [21]
+        },
+        {
+          "says": "You don’t need a wok, one reader says. Their Chinese parents cooked Cantonese food for every meal in cast-iron frying pans.",
+          "said": [24]
+        },
+        {"says": "One reader who had not heard of velveting found a good explanation of it on Serious Eats, in an article called “Chinese Velveting 101”.", "said": [17]},
+        {"says": "One reader made this on a Sunday night, and found it not as complicated as it seems.", "tried": [11]},
+        {
+          "says": "Readers served it with bok choy and white or sticky rice, and over longevity noodles. One had zucchini noodles and bean sprouts, sautéed in peanut oil with garlic, onions, red bell pepper and soy sauce. One who had bok choy stir-fried it in the hot pan before starting the sauce, and held it in a warm oven.",
+          "tried": [11, 12, 13, 21]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 7, 15, 22]
+}
