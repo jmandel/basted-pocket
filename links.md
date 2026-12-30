@@ -63,7 +63,7 @@
 - https://cooking.nytimes.com/recipes/1026826-baked-red-bean-nian-gao-mochi-cake #dessert #potluck
 - https://www.recipetineats.com/basque-cheesecake/ #dessert
 - https://cooking.nytimes.com/recipes/1026928-pistachio-halvah-rice-krispies-treats #dessert #nuts
-- https://cooking.nytimes.com/recipes/1021769-herbed-chicken-and-spinach-meatballs #dinner
+- https://cooking.nytimes.com/recipes/1021769-herbed-chicken-and-spinach-meatballs #dinner #tried-and-true
 - https://cooking.nytimes.com/recipes/1021902-braised-white-beans-and-greens-with-parmesan #dinner #veg
 - https://cooking.nytimes.com/recipes/1018180-perfect-buttermilk-pancakes #brunch
 - https://cooking.nytimes.com/recipes/1025743-chickpea-noodle-soup #dinner #soup #veg
@@ -110,7 +110,6 @@
 - [https://www.patagoniaprovisions.com/blogs/recipes/easy-skillet-mac-and-cheese](https://www.patagoniaprovisions.com/blogs/recipes/easy-skillet-mac-and-cheese) #dinner #noodles #veg @note:Added_to_Pocket_on_2024-11-10
 - [Spicy Slow-Roasted Salmon With Cucumbers and Feta Recipe](https://cooking.nytimes.com/recipes/1019789-spicy-slow-roasted-salmon-with-cucumbers-and-feta) #dinner #fish @note:Added_to_Pocket_on_2024-11-05
 - [Lemony Chicken-Feta Meatball Soup With Spinach Recipe](https://cooking.nytimes.com/recipes/1021943-lemony-chicken-feta-meatball-soup-with-spinach) #dinner #soup @note:Added_to_Pocket_on_2024-11-05
-- [Scallion-Oil Fish Recipe](https://cooking.nytimes.com/recipes/1026167-scallion-oil-fish) #asian #dinner #fish @note:Added_to_Pocket_on_2024-11-05
 - [Bánh Bò Nướng (Honeycomb Cake) Recipe](https://cooking.nytimes.com/recipes/1025655-banh-bo-n-ng-honeycomb-cake) #cake #dessert @note:Added_to_Pocket_on_2024-11-04
 - [Squash and Spinach Salad With Sesame Vinaigrette Recipe](https://cooking.nytimes.com/recipes/1023809-squash-and-spinach-salad-with-sesame-vinaigrette) #dinner #salad #side #veg @note:Added_to_Pocket_on_2024-10-21
 - [Breakfast Salad](https://cooking.nytimes.com/recipes/1019419-breakfast-salad) #brunch #egg #gf #salad #veg @note:Added_to_Pocket_on_2024-10-20
@@ -149,7 +148,6 @@
 - [Broccoli Rabe, Shakshuka Style Recipe - NYT Cooking](https://cooking.nytimes.com/recipes/1018252-broccoli-rabe-shakshuka-style) #brunch #dinner #egg @note:Added_to_Pocket_on_2024-04-18
 - [Green Shakshuka With Avocado and Lime Recipe - NYT Cooking](https://cooking.nytimes.com/recipes/1019468-green-shakshuka-with-avocado-and-lime) #brunch #dinner #egg #veg @note:Added_to_Pocket_on_2024-04-18
 - [Lemony Pearl Barley Soup Recipe - NYT Cooking](https://cooking.nytimes.com/recipes/1025017-lemony-pearl-barley-soup) #dinner #soup #veg @note:Added_to_Pocket_on_2024-02-29
-- [Braised White Beans and Greens With Parmesan](https://cooking.nytimes.com/recipes/1021902-braised-white-beans-and-greens-with-parmesan) #dinner #veg @note:Added_to_Pocket_on_2024-01-28
 
 ## 2023
 
@@ -267,7 +265,6 @@
 - [https://www.theguardian.com/food/2021/feb/13/from-lime-gravadlax-to-pulled-lamb-yotam-ottolenghi-slow-cooked-recipes](https://www.theguardian.com/food/2021/feb/13/from-lime-gravadlax-to-pulled-lamb-yotam-ottolenghi-slow-cooked-recipes) #cake #dessert #dinner @note:Added_to_Pocket_on_2021-02-13
 - [https://cooking.nytimes.com/recipes/1021789-fried-tagliatelle-with-chickpeas-and-smoky-tomatoes](https://cooking.nytimes.com/recipes/1021789-fried-tagliatelle-with-chickpeas-and-smoky-tomatoes) #dinner #noodles #pantry #veg @note:Added_to_Pocket_on_2021-01-23
 - [https://www.theguardian.com/food/2021/jan/09/yotam-ottolenghis-recipes-warming-winter-soups-spinach-dulse-dal-pita-noodle-meat-broth-pomegranate-beetroot](https://www.theguardian.com/food/2021/jan/09/yotam-ottolenghis-recipes-warming-winter-soups-spinach-dulse-dal-pita-noodle-meat-broth-pomegranate-beetroot) #noodles #soup #veg @note:Added_to_Pocket_on_2021-01-10
-- [https://cooking.nytimes.com/recipes/1021769-herbed-chicken-and-spinach-meatballs](https://cooking.nytimes.com/recipes/1021769-herbed-chicken-and-spinach-meatballs) #tried-and-true @note:Added_to_Pocket_on_2021-01-07
 
 ## 2020
 

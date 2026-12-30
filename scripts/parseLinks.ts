@@ -64,8 +64,8 @@ export function parseLinksMarkdown(): ParsedLink[] {
 
       if (!url) continue;
 
-      // Extract tags (#tag) - fixed to include hyphens
-      const tagMatches = trimmed.matchAll(/#([\w-]+)/g);
+      // Extract tags (#tag), but not a #fragment inside the URL
+      const tagMatches = trimmed.matchAll(/(?<=\s)#([\w-]+)/g);
       for (const match of tagMatches) {
         if (match[1] !== undefined) {
           tags.push(match[1]);
