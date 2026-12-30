@@ -32,6 +32,7 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v7
       with:
+        ref: main # A queued build must start from what the build before it committed, not from the push that queued it
         fetch-depth: 0 # Full history for git log timestamps
     
     - name: Setup Bun
