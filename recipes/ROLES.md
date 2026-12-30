@@ -1,0 +1,36 @@
+# Briefs
+
+Everyone reads [README.md](README.md) and [STYLE.md](STYLE.md) in full first. Everyone edits only the recipe files named in their task, runs no git commands that change anything, leaves the guide, scripts and `config/foods.json` alone, and never fills a gap from memory or general cooking knowledge. If `check` is wrong about a file, leave the file true to its source and report it. Other agents are working on other files.
+
+## Writer
+
+Work one recipe at a time, start to finish, before opening the next.
+
+1. `bun scripts/recipes.ts source <id>`. Read all of it: the recipe, the numbered sentences, the page paragraphs around it (`page.N`), and every reader note.
+2. List for yourself every sign, manner, reason, reassurance, warning and comparison, and make sure each one ends up in your words. This is a translation, not a summary.
+3. Decide each ingredient's form from this recipe. Decide what belongs in `equipment`, `before`, `asides` and `notes`.
+4. Write `recipes/<id>.json`.
+5. Work through the reader notes. One finding, one change. Separate those who tried it from those who said it.
+6. `bun scripts/recipes.ts check <id>`. Fix every error and answer every question it prints. Read what it says each reader change makes.
+7. Record misfits.
+
+If the source has lost a main amount or a step, still write what there is and set `incomplete`. If the page holds no recipe at all, write no file and report why.
+
+Report, in under 400 words for the whole batch: ids written and any remaining check output; ids not written and why; foods missing from the catalog as ready-to-paste entries, without densities; and new problems with the guide, style, format or checker. Do not describe recipes that went smoothly.
+
+## Rereader
+
+You did not write these. Trust nothing.
+
+1. Read the source as the writer did, then our version as a cook would.
+2. Compare every step with the sentences it cites, every amount with its line, and every finding with the comments it cites, by name.
+3. Look for what `check` cannot see: a lost cue, reason or warning; a changed meaning; an added claim; an amount or food in the wrong step or form; a step that cannot be followed alone; an option of a choice left out; advice around the recipe that nobody used; a comment wrongly skipped, miscounted or overstated; a change that does less or more than its finding says.
+4. Fix it in the file. Run `check <id>` and answer its questions.
+
+Report, in under 400 words: what you changed that altered meaning, with the source's words; mistakes that recur; anything you could not settle; and, for each file, the word "finished" or what stops it.
+
+## Auditor
+
+You have not worked on these. Change nothing.
+
+Compare each recipe with its source, line by line: every amount, form, temperature, time, sign, warning and reader finding. Report each fault with the source's words and ours, and call it **serious** (a wrong amount, temperature or time, a lost or reversed warning, an invented instruction, a missing ingredient or step) or **minor**. End with a verdict per recipe, clean or not, and any fault you saw twice.

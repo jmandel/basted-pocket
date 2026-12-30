@@ -221,10 +221,15 @@ export function sourceSentences(id: string, scraped: Recipe[]): Map<string, stri
   let intro = '';
   walk(loadScraped(id)?.json_ld_objects, o => { if (!intro && isType(o, 'Recipe')) intro = plainText(o.description); });
   const first = sentences([{ name: '', steps: [{ instruction: intro }] }]);
+  // Recipe files cite these numbers, so how paragraphs are chosen and counted must not change.
   // Tips, questions and storage advice around a recipe card: "page.12" is the twelfth paragraph saved from the page.
   const saved = loadScraped(id);
   const page = scraped.length && saved?.main_html_content ? readableText(saved.main_html_content).filter(t => t.length > 20).slice(0, 250) : [];
-  return new Map([...steps, ...[...first].map(([n, s]) => [n.replace(/^1\./, 'intro.'), s] as const), ...page.map((t, k) => [`page.${k + 1}`, t] as const)]);
+  return new Map([...steps, ...[...first].map(([n, s]) => [n.replace(/^1\./, 'intro.'), s] as const), ...page.flatMap((t, k) => {
+    // A whole paragraph, or one sentence of it: "page.12" and "page.12.2".
+    const parts = [...sentences([{ name: '', steps: [{ instruction: t }] }]).values()];
+    return [[`page.${k + 1}`, t] as const, ...(parts.length > 1 ? parts.map((p, m) => [`page.${k + 1}.${m + 1}`, p] as const) : [])];
+  })]);
 }
 
 export const hashRecipes = (recipes: Recipe[]) =>

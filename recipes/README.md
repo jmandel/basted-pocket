@@ -39,11 +39,12 @@ bun run generate                     # build the site; recipe pages are in dist/
           { "or": [{ "qty": "1 cup", "item": "<food>" }, { "qty": "2 cups", "item": "<other food>" }] },
           { "from": "<something made earlier>", "qty": "half" }
         ],
+        "asides": [{ "kind": "careful", "text": "<a danger or common mistake>" }],
         "makes": "<what this leaves you with>",
         "source": ["2.1", "2.2"] },
       { "id": "<id>", "during": "<id of an earlier step>", "title": "...", "instruction": "..." }
     ],
-    "notes": [{ "text": "<storage or make-ahead advice from the source>", "source": ["6.2"] }]
+    "notes": [{ "title": "Storing", "text": "<storage or make-ahead advice from the source>", "source": ["6.2"] }]
   }]
 }
 ```
@@ -54,8 +55,10 @@ bun run generate                     # build the site; recipe pages are in dist/
 - **`equipment`** lists what a cook needs to know about before starting: particular pans, a thermometer, a stand mixer, racks. Leave out bowls, knives and spoons. `{ "item": "9-inch springform pan", "qty": "1", "grows": true }` says that a double recipe takes two; leave `grows` out for things you need one of regardless.
 - **`before`** is advice for the whole recipe that is no use afterwards: how far ahead to start, which ingredient makes or breaks it, a tip that covers several steps. It has the same shape as `notes`, and is shown first. Keep it to what changes how someone would go about it.
 - **`part`** names a component with its own ingredients, such as a sauce, or the putting together at the end: "To serve". It is never a time of day. Every step after the first `part` needs one, or it falls under the heading above it.
+- **`asides`** hold what is not simply the next thing to do, and each kind has its own look: `or` is another way to do this step (boil them, or fry them), `repeat` is work that goes round until something runs out (roll a few, fold a few), `careful` is a danger or a mistake people make, and `know` is anything else worth knowing right here. Ordinary signs and reasons stay in the instruction. Use an aside when it would otherwise interrupt the action or be missed. Everything on the page has a place: nothing is left as loose text.
 - **`makes`** names what a later step will use, and can be a list: `["cooked chicken", "chicken stock"]`. `from` uses those names.
 - **`source`** lists the source sentences a step carries, by the numbers `recipes source` prints under `sentences`: `"3.2"` is the second sentence of step 3. Every sentence belongs to a step or a note, and one that covers two jobs can belong to both. The page's introduction is numbered `"intro.2"`, and the paragraphs around the recipe, such as tips, questions and storage advice, `"page.12"`. Use both where they hold advice. The page shows these words when a reader switches to the original, so list them in reading order. `check` compares every amount, time and temperature in the step with the sentences it cites. On a page read live, ingredient lines are numbered too: cite them in the step that uses them.
+- **`title`** on `before` and `notes` is a word or three: "Make ahead", "Storing", "Black limes". Give every entry one.
 - **`notes`** holds what helps but is not a step: storage, make-ahead, what something is and where to buy it, another way to do it, and what to serve with it. An answer the author gave in the comments is a reader finding that names the author.
 - **`basis`** is the site and date, when the content came from the live page, which `source --live` has to keep: `"maangchi.com, read on 2026-12-30"`. If the live page has changed, use it and say so in `corrections`.
 - **`description`** is only for a page whose own description is missing or broken.
@@ -110,15 +113,18 @@ Record it whenever you had to bend something: an amount left in a sentence, a no
 
 ```json
 "readers": [
-  { "says": "<what they found, in house style>", "notes": [11, 9], "against": [22],
+  { "says": "<what they found, in house style>", "tried": [11, 9], "said": [4], "against": [22],
     "change": [{ "step": "<step id>", "replace": ["<words in our instruction>", "<new words>"] }] }
 ],
 "readersSkipped": [5, 10]
 ```
 
+- **`tried`** is people who did it, **`said`** people who only suggested, planned or asked about it, or passed on a fact, and **`against`** people who did it and disagree. The page counts the people, by name, so two comments by one person count once. Do not write counts in `says` that these lists do not bear out: "would try it" is not "tried it".
+- On a page read live, comments have no numbers of their own. Cite their lines: `"tried": ["212.1"]`.
+
 - **Worth passing on:** what went wrong and why; timing and doneness that differed; a technique that helped; a swap that worked or failed; amounts people changed and how it turned out; where to find or how to replace something hard to buy; what the recipe leaves unclear; make-ahead, storage and doubling; what to serve with it.
 - **Not worth passing on:** praise or dislike with no reason, jokes, questions nobody answered. A reason makes a dislike useful: "too sweet" is a finding.
-- **Disagreement is a finding.** Say both sides and cite both: `notes` agree, `against` do not. Never average them or pick the winner.
+- **Disagreement is a finding.** Say both sides and cite both. Never average them or pick the winner.
 - **Say how sure it is** in plain words: one reader, several, most. Say when they had not tried it.
 - **Keep it theirs.** Report what they did and found. Do not turn one kitchen's result into a rule or add your own advice.
 - **One finding, one change.** If two readers did different things, write two findings. A change has to do everything its finding says, and keep the signs and warnings of the sentence it replaces.
@@ -160,7 +166,7 @@ Either way:
 2. **Reread.** A different agent reads each finished page beside its source, looking for what `check` cannot see. It fixes the file and adds any misfit the writer did not record.
 3. **Look.** A person reads two or three pages from each batch. If the same thing is wrong in more than one, fix the rule here and redo the batch.
 
-If a source cannot be read, leave the link without a file. Never fill gaps from memory.
+If a source cannot be read, or the page holds no recipe, list the link in `recipes/held.json` with the reason. Never fill gaps from memory. `recipes progress` accounts for every link, and [PLAN.md](PLAN.md) records the rounds, audits and decisions.
 
 ## Planned
 

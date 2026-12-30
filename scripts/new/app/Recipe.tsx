@@ -4,7 +4,7 @@ import { Fragment, useEffect, useMemo, useState } from 'react';
 import { readAmount, scaleAmount, writeGrams } from '../amount.ts';
 import type { Food } from '../foods.ts';
 import { others, sentence, tidy, view, type Piece, type Quantity, type View } from '../lines.ts';
-import { applyChanges, formatMinutes, isMade, madeBy, shoppingList, type Finding, type Note, type Recipe, type Step } from '../model.ts';
+import { applyChanges, formatMinutes, isMade, madeBy, shoppingList, type Advice, type Aside, type Finding, type Note, type Recipe, type Step } from '../model.ts';
 import { scaleText, scaleYield } from '../scale.ts';
 import { Header } from './Header.tsx';
 import { useBeforePaint } from './Home.tsx';
@@ -138,7 +138,7 @@ function Origin({ data: d }: { data: RecipeData }) {
     <>
       <div className="origin">
         {d.structured && <p>An AI rewrote these steps from {d.basis ?? d.source} so that each one lists its own ingredients.</p>}
-        {d.corrections.map((c, k) => <p key={k}>{c}</p>)}
+        {d.corrections.length > 0 && <><h3>About this version</h3><ul>{d.corrections.map((c, k) => <li key={k}>{c}</li>)}</ul></>}
       </div>
       {d.sourceLines.length > 0 && (
         <details>
@@ -216,7 +216,7 @@ function RecipeSection({ n, data: d, base, recipe: r, failed, chosen, only, useC
     <section className="recipe" id={`r${n}`}>
       {!only && <><h2>{r.name}</h2><p className="meta">{r.totalMinutes ? <b>{formatMinutes(r.totalMinutes)}</b> : null}{r.yield && <b>{scaleYield(r.yield, factor)}</b>}</p></>}
       {base.readers && base.readers.length > 0 && <Findings n={n} readers={base.readers} chosen={chosen} failed={failed} useCooking={useCooking} />}
-      {r.before && r.before.length > 0 && <div className="before"><h3>Before you start</h3>{r.before.map((t, k) => <p key={k}>{wordsOf(t.text, t.source, d.original, how, wording === 'theirs')}</p>)}</div>}
+      {r.before && r.before.length > 0 && <div className="before"><h3>Before you start</h3><AdviceList list={r.before} say={t => wordsOf(t.text, t.source, d.original, how, wording === 'theirs')} /></div>}
       {r.equipment && r.equipment.length > 0 && (
         <div className="before"><h3>Equipment</h3><ul>{r.equipment.map((t, k) => (
           <li key={k}>{t.qty && `${scaleAmount(t.qty, t.grows ? Math.max(1, factor) : 1)} `}{t.item}{t.note && <span className="note">, {t.note}</span>}</li>
@@ -249,12 +249,18 @@ function RecipeSection({ n, data: d, base, recipe: r, failed, chosen, only, useC
                 changed={JSON.stringify(s) !== JSON.stringify(base.steps.find(x => x.id === s.id))} onTick={() => toggle('ticks', `${n}s${k}`)} />
             </Fragment>
           ))}</ol>
-          {r.notes?.map((t, k) => <p className="keep" key={k}>{wordsOf(t.text, t.source, d.original, how, wording === 'theirs')}</p>)}
+          {r.notes && r.notes.length > 0 && <div className="keep"><h3>Good to know</h3><AdviceList list={r.notes} say={t => wordsOf(t.text, t.source, d.original, how, wording === 'theirs')} /></div>}
         </div>
       </div>
     </section>
   );
 }
+
+function AdviceList({ list, say }: { list: Advice[]; say: (t: Advice) => string }) {
+  return <ul className="advice">{list.map((t, k) => <li key={k}>{t.title && <b>{t.title}</b>}<span>{say(t)}</span></li>)}</ul>;
+}
+
+const ASIDES: Record<Aside['kind'], string> = { or: 'Another way', repeat: 'Repeat', careful: 'Careful', know: 'Good to know' };
 
 function wordsOf(ours: string, source: string[] | undefined, original: Record<string, string>, how: Reading, theirs: boolean): string {
   const said = theirs && source?.map(n => original[n]).filter(Boolean).join(' ');
@@ -282,6 +288,7 @@ function StepItem({ step: s, k, recipe: r, original, how, theirs, done, next, ch
           {changed && <p className="note">Changed by a note you ticked.</p>}
           <p>{wordsOf(s.instruction, s.source, original, how, theirs && !changed)}</p>
           {rows.length > 0 && <ul className="uses">{rows}</ul>}
+          {!(theirs && !changed && s.source) && s.asides?.map((a, m) => <p key={m} className={`aside ${a.kind}`}><b>{ASIDES[a.kind]}</b> {words(a.text, how)}</p>)}
           {meanwhile.length > 0 && <p className="meanwhile">While you wait, do step {meanwhile.join(' and step ')}.</p>}
         </div>
       )}
@@ -297,8 +304,7 @@ function Findings({ n, readers, chosen, failed, useCooking }: { n: number; reade
       <summary>What readers found{chosen.length > 0 && ` (${chosen.length} used here)`}</summary>
       {readers.some(f => f.change) && <p className="note">Tick one to change the recipe on this page.</p>}
       <ul>{readers.map((f, k) => {
-        const count = f.notes.length + (f.against?.length ?? 0);
-        const text = <span>{f.says} <span className="note">{count === 1 ? '1 comment' : `${count} comments`}</span></span>;
+        const text = <span>{f.says} <span className="note">{f.people ?? ''}</span></span>;
         const name = `${n}.${k}`;
         return <li key={k}>{f.change ? <label><input className="tick" type="checkbox" checked={applied.includes(name)} onChange={() => toggle('applied', name)} />{text}</label> : text}</li>;
       })}</ul>

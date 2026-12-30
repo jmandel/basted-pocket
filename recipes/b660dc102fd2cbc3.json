@@ -49,7 +49,7 @@
             ]}
           ],
           "makes": "dressing",
-          "source": ["1.1", "page.28"]
+          "source": ["1.1", "page.34"]
         },
         {
           "id": "add-aromatics",
@@ -66,7 +66,7 @@
             {"qty": "1", "also": "about 5 g", "item": "scallion", "note": "green part only, sliced into 1/8-inch-thick rings"}
           ],
           "makes": "dressed aromatics",
-          "source": ["2.1", "2.2", "2.3", "page.9", "page.29", "page.30"]
+          "source": ["2.1", "2.2", "2.3", "page.11", "page.29", "page.30"]
         },
         {
           "id": "crack-eggs",
@@ -88,7 +88,7 @@
             {"qty": "5 tablespoons", "also": "75 ml", "fixed": true, "item": "vegetable oil"}
           ],
           "makes": "fried eggs",
-          "source": ["3.3", "3.4", "3.5", "3.6", "3.7", "3.8", "page.7", "page.31"]
+          "source": ["3.3", "3.4", "3.5", "3.6", "3.7", "3.8", "page.9", "page.31"]
         },
         {
           "id": "serve",
@@ -101,28 +101,28 @@
             {"item": "cilantro", "note": "leaves, for garnish"},
             {"item": "jasmine rice", "note": "cooked, for serving"}
           ],
-          "source": ["4.1", "4.2", "4.3", "page.8", "page.32"]
+          "source": ["4.1", "4.2", "4.3", "page.10", "page.32"]
         }
       ],
       "notes": [
-        {"text": "Look for palm sugar in Thai markets, in some nationwide supermarkets such as HMart, or online.", "source": ["page.28"]},
-        {"text": "You can save the leftover oil for frying more eggs. Let it cool, strain it through a fine-mesh strainer and refrigerate it in an airtight container.", "source": ["page.31"]},
-        {"text": "Raw lemongrass is not often found in yam khai dao, but it is common in many Thai salads. It adds a tender crispness and a floral aroma.", "source": ["page.11"]},
-        {"text": "You will also often find a rather different version, with eggs fried until well done, cut into pieces and mixed with ingredients such as tomatoes, white onion and Chinese celery.", "source": ["page.12"]}
+        {"text": "Look for palm sugar in Thai markets, in some nationwide supermarkets such as HMart, or online.", "source": ["page.34"]},
+        {"text": "You can save the leftover oil for frying more eggs. Let it cool, strain it through a fine-mesh strainer and refrigerate it in an airtight container.", "source": ["page.37"]},
+        {"text": "Raw lemongrass is not often found in yam khai dao, but it is common in many Thai salads. It adds a tender crispness and a floral aroma.", "source": ["page.13"]},
+        {"text": "You will also often find a rather different version, with eggs fried until well done, cut into pieces and mixed with ingredients such as tomatoes, white onion and Chinese celery.", "source": ["page.14"]}
       ],
       "readers": [
         {
           "says": "One reader used three chiles. The topping was very spicy, and they loved it that way.",
-          "notes": [3],
+          "said": [3],
           "change": [{"step": "add-aromatics", "item": "Thai chiles", "set": {"qty": "3", "also": null, "note": "fresh, stemmed and thinly sliced into rounds"}}]
         },
         {
           "says": "One reader had never fried eggs this way or in this much oil. They found the directions easy to follow, and the eggs came out perfectly, puffed and crisp around the edges.",
-          "notes": [3]
+          "said": [3]
         },
         {
           "says": "One reader had no lemongrass or scallion and left both out. It still turned out superb.",
-          "notes": [4],
+          "said": [4],
           "change": [
             {"step": "add-aromatics", "item": "lemongrass", "remove": true},
             {"step": "add-aromatics", "item": "scallion", "remove": true},
@@ -131,7 +131,7 @@
         },
         {
           "says": "One reader found the rice just right with it, because the dressing is so intensely flavored.",
-          "notes": [1]
+          "said": [1]
         }
       ]
     }

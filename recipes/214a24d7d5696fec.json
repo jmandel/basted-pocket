@@ -66,7 +66,7 @@
             {"from": "hot infused cream"}
           ],
           "makes": "custard",
-          "source": ["3.1", "3.2", "3.3", "page.6"]
+          "source": ["3.1", "3.2", "3.3", "page.8"]
         },
         {
           "id": "fill-ramekins",
@@ -74,7 +74,7 @@
           "instruction": "Strain the custard through a fine-mesh strainer, then divide it among {4} (4- or 6-ounce) ramekins. Set the ramekins in a baking dish. Cover the dish with aluminum foil, leaving a small opening in the foil.",
           "ingredients": [{"from": "custard"}],
           "makes": "filled ramekins",
-          "source": ["4.1", "4.2", "page.18"]
+          "source": ["4.1", "4.2", "page.24"]
         },
         {
           "id": "bake-custards",
@@ -104,23 +104,23 @@
       ],
       "notes": [
         {"text": "The custards can be refrigerated for up to 5 days.", "source": ["6.1"]},
-        {"text": "Soba-cha is Japanese roasted buckwheat, typically used for making tea. Look for it in well-stocked tea shops or online.", "source": ["page.19"]}
+        {"text": "Soba-cha is Japanese roasted buckwheat, typically used for making tea. Look for it in well-stocked tea shops or online.", "source": ["page.25"]}
       ],
       "readers": [
         {
           "says": "One reader cut the sugar to 2 tablespoons. They also roasted their own buckwheat and cooked the custards sous vide, and called it the best dessert they had ever eaten.",
-          "notes": [5],
+          "said": [5],
           "change": [{"step": "cook-custard", "item": "sugar", "set": {"qty": "2 tablespoons", "also": null}}]
         },
         {
           "says": "One reader left out 1 tablespoon of the sugar and still wanted it less sweet. They thought half the sugar might suit them, but had not tried it. Another used all of it and did not find the custards too sweet.",
-          "notes": [4],
+          "said": [4],
           "against": [1],
           "change": [{"step": "cook-custard", "item": "sugar", "set": {"qty": "6 tablespoons", "also": null}}]
         },
         {
           "says": "Two readers used more salt than the recipe calls for. One of them tasted the custard before baking, found it a little flat, and added extra salt and a few drops of vanilla extract.",
-          "notes": [1, 4],
+          "said": [1, 4],
           "change": [
             {"step": "cook-custard", "add": {"item": "kosher salt", "note": "a little extra"}},
             {"step": "cook-custard", "add": {"item": "vanilla extract", "note": "a few drops"}},
@@ -129,15 +129,15 @@
         },
         {
           "says": "Two readers found the custards very rich. One was happy with half a ramekin at a time. The other would replace some of the cream with a little milk, as they usually do for pots de crème, but had not tried it here.",
-          "notes": [1, 4]
+          "said": [1, 4]
         },
         {
           "says": "One reader made this with boricha, a Korean tea, in place of the soba-cha. They did not say how much they used.",
-          "notes": [1]
+          "said": [1]
         },
         {
           "says": "One reader asked whether these can be turned out onto a plate, or would be firm enough if baked at 350°F. Another says that custards like this can’t be taken out of their molds and that a hotter oven would only overcook them. A custard that unmolds, such as flan, needs more whole eggs and less cream.",
-          "notes": [2, 3]
+          "said": [2, 3]
         }
       ]
     }

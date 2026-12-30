@@ -63,6 +63,7 @@ export interface Step {
   during?: string;
   minutes?: Minutes;
   ingredients?: StepIngredient[];
+  asides?: Aside[];
   makes?: string | string[];
   /** The source sentences this step carries, as numbered by `recipes source`: "3.2" is the second sentence of step 3. */
   source?: string[];
@@ -71,7 +72,18 @@ export interface Step {
 export interface Note { author?: string; text: string }
 
 /** Storage, make-ahead and general advice, with the sentences it comes from. */
-export interface Advice { text: string; source?: string[] }
+export interface Advice {
+  /** A few words saying what it is about: "Make ahead", "Storing", "Dorayaki". */
+  title?: string;
+  text: string;
+  source?: string[];
+}
+/** Something in a step that is not simply the next thing to do. Each kind has its own look on the page. */
+export interface Aside {
+  /** or: another way to do this step. repeat: work that goes round until something runs out. careful: a danger or a common mistake. know: anything else worth knowing here. */
+  kind: 'or' | 'repeat' | 'careful' | 'know';
+  text: string;
+}
 export const madeBy = (s: Step): string[] => [s.makes ?? []].flat();
 
 export interface Recipe {
@@ -130,11 +142,17 @@ export function shoppingList(recipe: Recipe): Needed[] {
   return list;
 }
 
-/** What people who cooked it found. `notes` and `against` are the numbers of the reader notes that say so. */
+/** What the comments add. The lists are the numbers of the comments; on pages read live, the numbers of their lines. */
 export interface Finding {
   says: string;
-  notes: number[];
-  against?: number[];
+  /** People who did it. */
+  tried?: Array<number | string>;
+  /** People who only suggested it, planned it, asked, or passed on a fact. */
+  said?: Array<number | string>;
+  /** People who did it and disagree. */
+  against?: Array<number | string>;
+  /** Who that is, in words, worked out when the site is built: "3 tried it, 1 disagrees". */
+  people?: string;
   /** What to do to the recipe if the reader wants to follow it. */
   change?: Change[];
 }
@@ -157,6 +175,9 @@ export interface Change {
   remove?: boolean;
   add?: StepIngredient;
 }
+
+/** Every comment a finding rests on. */
+export const citedNotes = (f: Finding) => [...(f.tried ?? []), ...(f.said ?? []), ...(f.against ?? [])];
 
 /** The recipe with the changes made, and any that no longer fit because another change got there first. */
 export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recipe; failed: Change[] } {

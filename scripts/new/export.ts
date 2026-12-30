@@ -60,7 +60,7 @@ function recipeMarkdown(r: Recipe, showName: boolean): string {
   const out: string[] = [];
   const facts = [r.totalMinutes && formatMinutes(r.totalMinutes), r.yield].filter(Boolean).join(', ');
   if (showName) out.push(`## ${r.name}`, '', ...(facts ? [facts, ''] : []));
-  if (r.before?.length) out.push(`${showName ? '###' : '##'} Before you start`, '', ...r.before.map(n => `${plainSentence(n.text)}\n`));
+  if (r.before?.length) out.push(`${showName ? '###' : '##'} Before you start`, '', ...r.before.map(n => `${n.title ? `**${n.title}.** ` : ''}${plainSentence(n.text)}\n`));
   if (r.equipment?.length) out.push(`${showName ? '###' : '##'} Equipment`, '', ...r.equipment.map(t => `- ${[t.qty, t.item].filter(Boolean).join(' ')}${t.note ? `, ${t.note}` : ''}`), '');
   let part: string | undefined;
   out.push(`${showName ? '###' : '##'} Ingredients`, '');
@@ -77,9 +77,10 @@ function recipeMarkdown(r: Recipe, showName: boolean): string {
     if (s.part && s.part !== part) out.push(...(n ? [''] : []), `**${s.part}**`, '');
     part = s.part;
     out.push(`${n + 1}. ${s.title ? `**${plainSentence(s.title)}.** ` : ''}${s.during ? `(During step ${number(s.during)}.) ` : ''}${plainSentence(s.instruction)}`);
+    for (const a of s.asides ?? []) out.push(`   - ${{ or: 'Another way', repeat: 'Repeat', careful: 'Careful', know: 'Good to know' }[a.kind]}: ${plainSentence(a.text)}`);
     for (const i of s.ingredients ?? []) out.push(`   - ${isMade(i) ? `${[i.qty, i.from].filter(Boolean).join(' ')}, from step ${r.steps.findIndex(x => madeBy(x).includes(i.from)) + 1}${i.note ? `, ${i.note}` : ''}` : plain(i)}`);
   });
-  if (r.notes?.length) out.push('', ...r.notes.map(n => plainSentence(n.text)));
+  if (r.notes?.length) out.push('', ...r.notes.flatMap(n => [`${n.title ? `**${n.title}.** ` : ''}${plainSentence(n.text)}`, '']));
   if (r.readers?.length) out.push('', `${showName ? '###' : '##'} What readers found`, '', ...r.readers.map(f => `- ${f.says}`));
   return out.join('\n') + '\n';
 }

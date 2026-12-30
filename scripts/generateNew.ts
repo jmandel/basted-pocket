@@ -8,7 +8,7 @@ import { byAisle } from './new/app/Ingredients.tsx';
 import type { RecipeData } from './new/app/Recipe.tsx';
 import type { Card, FoodRow } from './new/app/search.ts';
 import { draw } from './new/app/server.tsx';
-import { eachBought, loadEntries, shoppingList, type Entry, type Recipe } from './new/data.ts';
+import { eachBought, loadEntries, shoppingList, type Entry, type Finding, type Note, type Recipe } from './new/data.ts';
 import { writeExports } from './new/export.ts';
 import { findFood, FOODS, foodsIn, lineage } from './new/foods.ts';
 import { view } from './new/lines.ts';
@@ -73,8 +73,16 @@ const card = (e: Entry): Card => ({
   image: widthsOf.get(e.id), saved: e.saved, about: e.description.slice(0, 180) || undefined, lines: e.recipes.flatMap(searchLines), foods: foodsOf(e),
 });
 
+/** Counts people, not comments, since some comment more than once. */
+function people(f: Finding, notes: Note[]): string {
+  const count = (list: Finding['tried']) => new Set((list ?? []).map(n => (typeof n === 'number' ? notes[n - 1]?.author ?? n : n))).size;
+  const [tried, said, against] = [count(f.tried), count(f.said), count(f.against)];
+  return [tried && `${tried} tried it`, said && `${said} ${tried ? 'more ' : ''}mentioned it`, against && `${against} ${against === 1 ? 'disagrees' : 'disagree'}`].filter(Boolean).join(', ');
+}
+
 function recipeData(e: Entry, uses: Map<string, number>): RecipeData {
-  const structured = e.structured ? e.recipes : [];
+  const recipes = e.structured ? e.recipes.map(r => ({ ...r, readers: r.readers?.map(f => ({ ...f, people: people(f, e.notes) })) })) : e.recipes;
+  const structured = e.structured ? recipes : [];
   const rows = structured.flatMap(r => [
     ...r.steps.flatMap(s => s.ingredients ?? []),
     ...(r.readers ?? []).flatMap(f => f.change ?? []).flatMap(c => [...(c.add ? [c.add] : []), ...(c.set?.item ? [{ item: String(c.set.item) }] : [])]),
@@ -83,7 +91,7 @@ function recipeData(e: Entry, uses: Map<string, number>): RecipeData {
   const cited = new Set(structured.flatMap(r => [...r.steps, ...(r.notes ?? []), ...(r.before ?? [])]).flatMap(x => x.source ?? []));
   return {
     id: e.id, title: e.title, url: e.url, source: e.source, author: e.author, description: e.description || undefined, tags: e.tags, image: widthsOf.get(e.id),
-    minutes: e.totalMinutes, yield: e.yield, video: e.video, recipes: e.recipes, structured: e.structured,
+    minutes: e.totalMinutes, yield: e.yield, video: e.video, recipes, structured: e.structured,
     original: Object.fromEntries([...e.original].filter(([n]) => cited.has(n))),
     corrections: e.corrections, incomplete: e.incomplete, basis: e.basis,
     sourceLines: e.structured ? e.scraped.map(r => ({ name: r.name, lines: (r.lines ?? []).map(l => l.item) })) : [],

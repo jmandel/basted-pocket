@@ -33,6 +33,11 @@ A calm friend who has made this before, standing beside you. Plain words, whole 
 - Pans, bowls and tools keep the size the source gives.
 - "Set aside" only when it comes back later.
 
+## Amounts and counts in our words
+
+- "Just a third" is not "about a third". Keep the source's own hedge, or its lack of one.
+- When an ingredient is a choice, name both options in the instruction, or a word that covers them: "the chile oil or crisp".
+
 ## Never
 
 - Add a tip, amount, time, substitution or reason the source does not give.
