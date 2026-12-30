@@ -1,0 +1,225 @@
+{
+  "id": "161800b2c4815eb2",
+  "sourceHash": "e3f355dc12a3",
+  "corrections": [
+    "The page gives the baking time as 7 to 10 minutes in the recipe and about 8 to 10 minutes above it. The step uses the recipe’s, and says so.",
+    "The recipe uses oil, cilantro, harissa and yogurt without listing them. The amounts of harissa and yogurt come from the page’s notes. It gives none for the oil or the cilantro."
+  ],
+  "recipes": [
+    {
+      "name": "Moroccan Eggs with Lamb and Harissa Yogurt",
+      "yield": "Serves 6",
+      "totalMinutes": 40,
+      "equipment": [{"item": "skillet with a lid that can go in the oven"}],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "part": "Lamb stew and eggs",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 375°F.",
+          "source": ["1.1"]
+        },
+        {
+          "id": "toast-spices",
+          "part": "Lamb stew and eggs",
+          "title": "Toast the whole spices",
+          "instruction": "Toast the fennel, cumin and caraway seeds in a dry skillet over medium heat until fragrant and golden, 1 to 2 minutes. Set aside.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "1/2 teaspoon", "item": "fennel seeds"},
+            {"qty": "1/2 teaspoon", "item": "cumin seeds"},
+            {"qty": "1/2 teaspoon", "item": "caraway seeds"}
+          ],
+          "makes": "toasted whole spices",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "cook-lamb",
+          "part": "Lamb stew and eggs",
+          "title": "Cook the lamb with the onion and spices",
+          "instruction": "Heat the oil in the skillet over medium heat. Add the onion, garlic and lamb and sauté, breaking up the meat, until it is cooked through, about 8 minutes. While it is cooking, add the salt, smoked paprika, ground cumin, Aleppo pepper or chile flakes, cinnamon and toasted whole spices.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"item": "oil", "note": "for the skillet"},
+            {"qty": "1/2", "item": "onion", "note": "diced"},
+            {"qty": "4 cloves", "item": "garlic", "note": "roughly chopped"},
+            {"qty": "1 pound", "item": "ground lamb"},
+            {"qty": "1 teaspoon", "item": "salt"},
+            {"qty": "2 teaspoons", "item": "smoked paprika"},
+            {"qty": "2 teaspoons", "item": "ground cumin"},
+            {"or": [{"qty": "1/2 teaspoon", "item": "Aleppo pepper"}, {"qty": "1/2 teaspoon", "item": "chile flakes"}]},
+            {"qty": "1/2 teaspoon", "item": "ground cinnamon"},
+            {"from": "toasted whole spices"}
+          ],
+          "makes": "stew base",
+          "source": ["3.1"]
+        },
+        {
+          "id": "simmer-stew",
+          "part": "Lamb stew and eggs",
+          "title": "Simmer the stew",
+          "instruction": "Add the tomatoes with their juices, the spinach and the water. Cover and simmer over low heat for 10 minutes. Taste the stew and adjust the salt or spices to your liking. If it seems dry, add a little more water. It should be a little juicy, and still warm when the eggs go in.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "stew base"},
+            {"qty": "1 (14-ounce) can", "item": "fire-roasted tomatoes", "note": "diced, with their juices"},
+            {"or": [{"qty": "2 cups", "item": "fresh spinach", "note": "chopped"}, {"qty": "1 cup", "item": "frozen spinach"}]},
+            {"qty": "1/4 cup", "item": "water"},
+            {"item": "water", "note": "more, as needed"},
+            {"item": "salt", "note": "to taste"}
+          ],
+          "makes": "stew",
+          "source": ["3.2", "4.1", "4.2"]
+        },
+        {
+          "id": "add-eggs",
+          "part": "Lamb stew and eggs",
+          "title": "Add the eggs",
+          "instruction": "Make {6} wells in the stew with the back of a spoon and crack an egg into each one. Sprinkle the eggs with salt and pepper.",
+          "ingredients": [
+            {"from": "stew"},
+            {"qty": "6", "item": "eggs"},
+            {"item": "salt", "note": "to taste"},
+            {"item": "black pepper", "note": "to taste"}
+          ],
+          "makes": "stew with eggs",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "bake-eggs",
+          "part": "Lamb stew and eggs",
+          "title": "Bake until the whites are set",
+          "instruction": "Put the skillet in the oven and bake for 7 to 10 minutes, or until the egg whites are cooked through and opaque but the yolks are still soft.",
+          "minutes": {"wait": 7},
+          "ingredients": [{"from": "stew with eggs"}],
+          "asides": [{"kind": "know", "text": "Elsewhere, the page gives about 8 to 10 minutes. Take the eggs out when they are done to your liking."}],
+          "makes": "baked eggs",
+          "source": ["5.2", "6.1", "page.10", "page.11"]
+        },
+        {
+          "id": "make-harissa-yogurt",
+          "part": "Harissa yogurt",
+          "during": "bake-eggs",
+          "title": "Make the harissa yogurt",
+          "instruction": "Mix the harissa into the yogurt. Start conservatively, and add more to taste.",
+          "ingredients": [{"qty": "a few tablespoons", "item": "harissa paste", "note": "store-bought or homemade"}, {"qty": "1/2 cup", "item": "plain yogurt"}],
+          "makes": "harissa yogurt",
+          "source": ["7.1", "7.2", "page.13", "page.40"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Garnish and serve",
+          "instruction": "Scatter the eggs with the cilantro and sprinkle with Aleppo pepper or chile flakes. Serve the harissa yogurt on the side, or spoon it over the top.",
+          "ingredients": [
+            {"from": "baked eggs"},
+            {"item": "cilantro", "note": "leaves, for garnish"},
+            {"or": [{"item": "Aleppo pepper", "note": "for garnish"}, {"item": "chile flakes", "note": "for garnish"}]},
+            {"from": "harissa yogurt"}
+          ],
+          "asides": [{"kind": "or", "text": "Spoon a little plain harissa paste over the top instead of making the yogurt."}],
+          "source": ["7.1", "8.1", "page.11", "page.12"]
+        }
+      ],
+      "notes": [
+        {"title": "Harissa", "text": "Harissa paste can be bought at most grocery stores.", "source": ["page.39"]},
+        {
+          "title": "The dish",
+          "text": "This is based on a dish the author ate in Morocco. It is similar to shakshuka, with ground lamb and a whisper of cinnamon. Serve it as a hearty brunch, or for dinner.",
+          "source": ["intro.2", "intro.3", "page.1", "page.2", "page.3"]
+        },
+        {
+          "title": "American lamb",
+          "text": "The author uses American lamb, in a post sponsored by American Lamb. She says that it is fresher because it travels less, that it is available all year, and that buying it supports local producers.",
+          "source": ["page.5", "page.6"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader used beef, because their father refuses to eat lamb, and it was really delicious too.",
+          "tried": [1],
+          "change": [
+            {"step": "cook-lamb", "item": "ground lamb", "set": {"item": "ground beef"}},
+            {"step": "cook-lamb", "replace": ["Cook the lamb with", "Cook the beef with"]},
+            {"step": "cook-lamb", "replace": ["garlic and lamb", "garlic and beef"]}
+          ]
+        },
+        {
+          "says": "One reader trying to eat less meat used Impossible Burger in place of the lamb. They found the flavors outstanding.",
+          "tried": [4],
+          "change": [
+            {"step": "cook-lamb", "item": "ground lamb", "set": {"item": "plant-based ground meat", "note": "Impossible Burger"}},
+            {"step": "cook-lamb", "replace": ["Cook the lamb with", "Cook the plant-based meat with"]},
+            {"step": "cook-lamb", "replace": ["garlic and lamb", "garlic and plant-based meat"]}
+          ]
+        },
+        {
+          "says": "One vegetarian reader replaced the lamb with “soy curls/TVP”, and the result was beyond their expectations. Asked for a vegetarian version, the author also suggested something like soy crumble.",
+          "tried": [3],
+          "said": ["live.12"],
+          "change": [
+            {"step": "cook-lamb", "item": "ground lamb", "remove": true},
+            {
+              "step": "cook-lamb",
+              "add": {"or": [{"item": "soy curls", "note": "amount not given"}, {"item": "textured vegetable protein", "note": "TVP, amount not given"}]}
+            },
+            {"step": "cook-lamb", "replace": ["Cook the lamb with", "Cook the soy curls or TVP with"]},
+            {
+              "step": "cook-lamb",
+              "replace": [
+                "Add the onion, garlic and lamb and sauté, breaking up the meat, until it is cooked through, about 8 minutes.",
+                "Add the onion, garlic and soy curls or TVP and sauté for about 8 minutes."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "One reader left out the lamb and doubled the spinach and onion, and it was amazing.",
+          "tried": [2],
+          "change": [
+            {"step": "cook-lamb", "item": "ground lamb", "remove": true},
+            {"step": "cook-lamb", "item": "onion", "set": {"qty": "1"}},
+            {"step": "cook-lamb", "replace": ["Cook the lamb with the onion and spices", "Cook the onion with the spices"]},
+            {
+              "step": "cook-lamb",
+              "replace": [
+                "Add the onion, garlic and lamb and sauté, breaking up the meat, until it is cooked through, about 8 minutes. While it is cooking,",
+                "Add the onion and garlic and sauté for about 8 minutes. While they are cooking,"
+              ]
+            },
+            {"step": "simmer-stew", "item": "fresh spinach", "remove": true},
+            {"step": "simmer-stew", "add": {"or": [{"qty": "4 cups", "item": "fresh spinach", "note": "chopped"}, {"qty": "2 cups", "item": "frozen spinach"}]}}
+          ]
+        },
+        {
+          "says": "One reader who had no spinach used homegrown kale, and it was so good.",
+          "tried": ["live.6"],
+          "change": [
+            {"step": "simmer-stew", "item": "fresh spinach", "remove": true},
+            {"step": "simmer-stew", "add": {"qty": "2 cups", "item": "kale", "note": "chopped"}},
+            {"step": "simmer-stew", "replace": ["the spinach and the water", "the kale and the water"]}
+          ]
+        },
+        {
+          "says": "Two readers used more of the spices, and both liked the result. One nearly doubled the toasted whole spices. The other added a little more of the warming spices, and it smelled so good while it cooked.",
+          "tried": [5, "live.6"]
+        },
+        {
+          "says": "One reader used dry vermouth in place of the water, and found the flavors deep. They also nearly doubled the whole spices.",
+          "tried": [5],
+          "change": [
+            {"step": "simmer-stew", "item": "water", "set": {"item": "dry vermouth"}},
+            {"step": "simmer-stew", "replace": ["the spinach and the water", "the spinach and the vermouth"]}
+          ]
+        },
+        {
+          "says": "One reader, who made this after roasting some of their own overabundant tomatoes, is not a huge lamb fan, but found it an excellent dish. It was a big hit at a family dinner.",
+          "tried": [5]
+        },
+        {"says": "Two readers thought the harissa yogurt was a perfect fit or an excellent side.", "tried": [1, 5]},
+        {"says": "One reader ate it with bread.", "tried": [1]}
+      ]
+    }
+  ],
+  "readersSkipped": ["live.5", "live.7", "live.11", "live.14", "live.20", "live.21"]
+}

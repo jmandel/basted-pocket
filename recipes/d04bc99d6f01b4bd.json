@@ -1,0 +1,86 @@
+{
+  "id": "d04bc99d6f01b4bd",
+  "sourceHash": "21f14d58be51",
+  "corrections": [
+    "The ingredient list says \"passion fruit extract\" and the steps say \"passion fruit juice\". At 1 cup, both are taken to mean the juice.",
+    "The steps never say when to add the 2 extra yolks. They are listed here with the whole eggs."
+  ],
+  "recipes": [
+    {
+      "name": "Passion Fruit Curd",
+      "yield": "2 1/2 cups (520 g)",
+      "equipment": [
+        {"item": "electric kettle"},
+        {"item": "medium saucepan"},
+        {"item": "large heatproof bowl that fits over the saucepan"},
+        {"item": "electric whisk"},
+        {"item": "silicone spatula"},
+        {"item": "thermometer"},
+        {"item": "fine-mesh sieve and cheesecloth", "note": "only if you strain the curd"}
+      ],
+      "before": [
+        {"title": "Plan ahead", "text": "The curd needs at least 4 hours in the refrigerator to chill.", "source": ["3.9"]}
+      ],
+      "steps": [
+        {
+          "id": "set-up-water-bath",
+          "title": "Set a bowl over simmering water",
+          "instruction": "Fill an electric kettle with water and set it to boil. Fill a medium saucepan with about 1 inch (2.5 cm) of water and bring it to a simmer over low heat. Place a large heatproof bowl over the saucepan. The water should not touch the base of the bowl.",
+          "ingredients": [{"item": "water", "note": "for the kettle and saucepan"}],
+          "makes": ["hot water", "bowl over simmering water"],
+          "source": ["1.1", "2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "whisk-eggs",
+          "title": "Whisk the eggs and sugar until thick and pale",
+          "instruction": "Put the eggs, egg yolks and sugar in the bowl. Whisk with an electric whisk until the mixture thickens and turns pale yellow, at about 151°F (66°C), 6 to 8 minutes.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"from": "bowl over simmering water"},
+            {"qty": "2 large", "item": "eggs"},
+            {"qty": "2", "item": "egg yolks"},
+            {"qty": "1 cup", "also": "200 g", "item": "sugar"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page lists the extra yolks but never says when to add them."}
+          ],
+          "makes": "thickened eggs",
+          "source": ["2.4"]
+        },
+        {
+          "id": "cook-curd",
+          "title": "Add the juice and butter and cook until thick",
+          "instruction": "Keep heating the mixture as you whisk in the passion fruit juice, butter and salt on low speed. When everything is combined, switch to a silicone spatula. Stir constantly, scraping the sides of the bowl, until the curd thickens at about 165°F to 170°F (74°C to 77°C), about 10 to 12 minutes. The liquid curd should be very thick, like a custard. To check, coat the back of a spoon with it and draw a line with your finger. The line should stay.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"from": "thickened eggs"},
+            {"qty": "1 cup", "also": "240 ml", "item": "passion fruit juice"},
+            {"qty": "1/2 cup", "also": "110 g", "item": "unsalted butter", "note": "cubed and softened to room temperature"},
+            {"qty": "1/4 teaspoon", "item": "fine sea salt"},
+            {"from": "hot water", "qty": "some"}
+          ],
+          "asides": [
+            {"kind": "careful", "text": "If the water in the saucepan gets low at any time, add a bit of hot water from the kettle."}
+          ],
+          "makes": "hot curd",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6"]
+        },
+        {
+          "id": "chill-curd",
+          "title": "Chill at least 4 hours",
+          "instruction": "Take the curd off the heat and transfer it to a container. Press a piece of plastic wrap onto the surface and refrigerate until chilled, at least 4 hours.",
+          "minutes": {"wait": 240, "atLeast": true},
+          "ingredients": [{"from": "hot curd"}],
+          "asides": [
+            {"kind": "or", "text": "You can also strain the hot curd through a fine-mesh sieve lined with cheesecloth to remove any bits."}
+          ],
+          "source": ["3.7", "3.8", "3.9"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "The curd can be made ahead and refrigerated for up to 1 week, or frozen for 3 months.", "source": ["3.10"]},
+        {"title": "Serving", "text": "Eat it by the spoon, fold it into ice cream, use it as a filling for cakes and cookies, or serve it over fresh fruit on a hot summer day.", "source": ["intro.2"]}
+      ]
+    }
+  ]
+}

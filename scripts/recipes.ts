@@ -389,7 +389,7 @@ function check(overlay: Overlay, id: string): Result {
       const optional = (i: Bought | { optional?: boolean }) => !!i.optional;
       if (lines.length === 1 && /\boptional\b/i.test(lines[0]!) !== rows.filter(r => mine.includes(r.b)).some(r => optional(r.b) || r.choice?.optional)) {
         // The word can be in a heading, which the saved lines lose.
-        const headed = !/\boptional\b/i.test(lines[0]!) && /\(optional\)|\boptional\b[\w ]*:/i.test([...sourceSentences(id, scraped).values()].join(' '));
+        const headed = !/\boptional\b/i.test(lines[0]!) && /\boptional\b/i.test([...sourceSentences(id, scraped).values()].join(' '));
         (headed ? look : errors).push(`"optional" does not match the source: "${lines[0]}"`);
       }
     }
@@ -433,7 +433,7 @@ function check(overlay: Overlay, id: string): Result {
   const totals = overlay.recipes.flatMap(shoppingList).flatMap(eachBought);
   const units = (o: unknown) => new Set(strings(o).flatMap(measured).map(m => m.n));
   // Fan and gas settings can be left out of our wording; the original keeps them. So can a second amount after a slash.
-  const stepText = (t: string) => t.replace(/\d+ ?[°º]?C fan\b/gi, '').replace(/\bgas(?: mark)? \d/gi, '').replace(/([a-z])\/\d[\d\s/.½¼¾⅓⅔]*(?:grams?|g|ml|milliliters?|ounces?)\b/gi, '$1');
+  const stepText = (t: string) => t.replace(/\d+ ?[°º]?C fan\b|\bfan ?\d+ ?[°º]?C?/gi, '').replace(/\bgas(?: mark)? \d/gi, '').replace(/([a-z])\/\d[\d\s/.½¼¾⅓⅔]*(?:grams?|g|ml|milliliters?|ounces?)\b/gi, '$1');
   const known = units([scraped, live?.recipes, live?.text, overlay.corrections, readableText(loadScraped(id)?.main_html_content ?? '')]);
   const foodOf = (i: (typeof all)[number]) => ('item' in i ? findFood(i.item) ?? i.item : i.from);
   for (const i of all) {
@@ -518,16 +518,17 @@ function check(overlay: Overlay, id: string): Result {
       fields(f, 'finding', where);
       if (!citedNotes(f).length) errors.push(`${where} cites no comment`);
       const claimed = Math.max(0, ...[...digits(f.says).matchAll(/(?<!\bfor )\b(\d+) (?:(?:other|more|further) )?(?:readers|people|commenters)\b/gi)].map(m => Number(m[1])));
-      if (claimed > citedNotes(f).length) errors.push(`${where} says ${claimed} readers but cites ${citedNotes(f).length}`);
+      const cites = [f.tried, f.said, f.against].flatMap(l => l ?? []).length;
+      if (claimed > cites) errors.push(`${where} says ${claimed} readers but cites ${cites}`);
       for (const list of ['tried', 'said', 'against'] as const) {
-        const names = (f[list] ?? []).flatMap(n => (typeof n === 'number' ? comments[n - 1]?.author ?? [] : []));
+        const names = (f[list] ?? []).map(c => [c].flat()[0]!).flatMap(n => (typeof n === 'number' ? comments[n - 1]?.author ?? [] : []));
         const twice = names.find((x, k) => names.indexOf(x) !== k);
         if (twice) look.push(`${where}: two of these comments are by ${twice}, so that is one person`);
       }
       if (f.change?.some(c => c.replace && [...measured(c.replace[1])].some(m => /minute|hour/.test(m.n) && !measured(c.replace![0]).some(x => x.n === m.n))) && !f.change.some(c => c.minutes || c.recipe)) look.push(`${where} changes a time in the words but not "minutes"`);
       for (const c of f.change ?? []) fields(c, 'change', where);
       const quoted = (n: number | string) => (typeof n === 'number' ? comments[n - 1]?.text : original.get(n)) ?? '';
-      for (const n of f.tried ?? []) if (typeof n === 'number' && !/\b(?:I|we|my|our|I['’]\w+|we['’]\w+|made|used|added|was|were|turned|came|did|didn['’]?t|subbed|substituted|swapped|doubled|cooked|baked|tried|skipped|loved|served|tasted|took|had|got|threw|went|put|cut|left|omitted|replaced|roasted|worked|needed|followed)\b/i.test(quoted(n))) look.push(`comment ${n} is counted as having tried it; does it say so, or only tell others what to do? "${quoted(n).slice(0, 120)}"`);
+      for (const n of (f.tried ?? []).flat()) if (typeof n === 'number' && !/\b(?:I|we|my|our|I['’]\w+|we['’]\w+|made|used|added|was|were|turned|came|did|didn['’]?t|subbed|substituted|swapped|doubled|cooked|baked|tried|skipped|loved|served|tasted|took|had|got|threw|went|put|cut|left|omitted|replaced|roasted|worked|needed|followed)\b/i.test(quoted(n))) look.push(`comment ${n} is counted as having tried it; does it say so, or only tell others what to do? "${quoted(n).slice(0, 120)}"`);
       // An amount in a change has to be the reader's own, or come from the row it changes.
       const spoken = citedNotes(f).map(quoted).join(' ');
       // A straight swap keeps the amount of a row in that step, and half or double is worked out from it.
@@ -605,7 +606,7 @@ if (command === 'source' && args[0]) {
     for (const f of (overlay?.recipes ?? []).flatMap(r => r.readers ?? [])) {
       console.log(`\n## ${f.says}`);
       if (f.change) console.log(`   change: ${JSON.stringify(f.change)}`);
-      for (const list of ['tried', 'said', 'against'] as const) for (const n of f[list] ?? []) console.log(`   ${list} ${comment(n)}`);
+      for (const list of ['tried', 'said', 'against'] as const) for (const c of f[list] ?? []) console.log(`   ${list} ${[c].flat().map(comment).join(' … ')}`);
     }
     if (overlay?.readersSkipped?.length) console.log(`\n## Skipped\n${overlay.readersSkipped.map(n => `   ${comment(n)}`).join('\n')}`);
   }

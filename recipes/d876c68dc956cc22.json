@@ -1,0 +1,374 @@
+{
+  "id": "d876c68dc956cc22",
+  "sourceHash": "665ed18c94b4",
+  "corrections": [
+    "The page gives a total of 2 hours 20 minutes, which cannot include the 4 hours or more that the dough has to chill."
+  ],
+  "recipes": [
+    {
+      "name": "Apple and Cream Pie",
+      "yield": "Serves 8",
+      "totalMinutes": 140,
+      "equipment": [
+        {"item": "food processor", "note": "or make the dough by hand"},
+        {"item": "large saucepan", "qty": "1"},
+        {"item": "9-inch pie plate", "qty": "1", "grows": true},
+        {"item": "rolling pin"},
+        {"item": "baking sheet", "qty": "1", "grows": true, "note": "lined with foil"},
+        {"item": "pastry brush"}
+      ],
+      "before": [
+        {
+          "title": "Plan ahead",
+          "text": "The dough has to chill for at least 4 hours, and preferably overnight. You can also cook the apples up to 48 hours ahead. Keep the cooked apples plain until you are ready to put the pie together, because the other filling ingredients break them down too quickly.",
+          "source": ["2.2", "3.4", "3.5", "intro.5"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "make-dough",
+          "part": "Dough",
+          "title": "Make the dough",
+          "instruction": "Put the flour, butter, sugar and salt in the bowl of a food processor and pulse until pea-size clumps form. Add the ice water and pulse a few times to help the dough come together. It should start to form clumps.",
+          "ingredients": [
+            {"qty": "3 cups", "also": "384 g", "item": "all-purpose flour"},
+            {"qty": "1 1/4 cups", "also": "283 g", "item": "unsalted butter", "note": "cold, cut into 1/2-inch cubes"},
+            {"qty": "2 tablespoons", "item": "granulated sugar"},
+            {"qty": "1 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"},
+            {"qty": "6 tablespoons", "item": "ice water"}
+          ],
+          "asides": [
+            {
+              "kind": "or",
+              "text": "To make the dough by hand, combine the flour, butter, sugar and salt in a large mixing bowl and toss to coat the butter with flour. Pinch the butter with your hands until it is in pea-size pieces in the flour mixture. Drizzle in the ice water and mix with your hands or a wooden spoon to combine."
+            }
+          ],
+          "makes": "clumpy dough",
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5", "1.6"]
+        },
+        {
+          "id": "chill-dough",
+          "part": "Dough",
+          "title": "Chill the dough for at least 4 hours",
+          "instruction": "Divide the dough evenly between two pieces of plastic wrap. Wrap it tightly and flatten it into disks. Refrigerate for at least 4 hours, or preferably overnight.",
+          "minutes": {"wait": 240, "atLeast": true},
+          "ingredients": [{"from": "clumpy dough"}],
+          "makes": "dough disks",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "cook-apples",
+          "part": "Apple filling",
+          "title": "Cook the apples",
+          "instruction": "Melt the butter in a large saucepan over medium heat. Once it is foamy, add the apple slices and salt. Cook, stirring occasionally, until the apples are softened and lightly translucent on the edges, 10 to 12 minutes.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"qty": "4 tablespoons", "also": "56 g", "item": "unsalted butter"},
+            {"qty": "4 pounds", "also": "about 8 large", "item": "Honeycrisp apples", "note": "peeled, cored and cut into 1/4- to 1/2-inch-thick slices"},
+            {"qty": "1 teaspoon", "item": "kosher salt", "note": "such as Diamond Crystal"}
+          ],
+          "makes": "hot cooked apples",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "cool-apples",
+          "part": "Apple filling",
+          "title": "Cool the apples for 30 minutes",
+          "instruction": "Scrape the apples into a large mixing bowl and let them cool at room temperature, about 30 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "hot cooked apples"}],
+          "asides": [{"kind": "know", "text": "You can cook the apples ahead of time and chill them in the refrigerator until you are ready to bake the pie. They will hold for up to 48 hours."}],
+          "makes": "cooled apples",
+          "source": ["3.3", "3.4", "3.5"]
+        },
+        {
+          "id": "roll-bottom",
+          "during": "cool-apples",
+          "part": "Pie",
+          "title": "Roll out the bottom crust",
+          "instruction": "Take the dough out of the refrigerator and let it sit at room temperature for 10 to 15 minutes to soften slightly. On a lightly floured surface, roll one disk into a 12-inch circle, then transfer it to a 9-inch pie plate. Gently press the dough so that it adheres, and tuck in any excess that overhangs the edges.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "dough disks", "qty": "half"},
+            {"item": "all-purpose flour", "note": "more, for rolling out the dough"}
+          ],
+          "makes": "bottom crust",
+          "source": ["4.1", "4.2", "4.3"]
+        },
+        {
+          "id": "fill-pie",
+          "part": "Pie",
+          "title": "Mix the filling and fill the crust",
+          "instruction": "Stir the sugars, cornstarch, cinnamon, nutmeg and cream into the cooled apples, then scrape the filling into the bottom crust. Put the pie in the fridge while you work on the top crust.",
+          "ingredients": [
+            {"from": "cooled apples"},
+            {"qty": "3/4 cup", "also": "150 g", "item": "granulated sugar"},
+            {"qty": "1/2 cup", "also": "100 g", "item": "light brown sugar"},
+            {"qty": "1 tablespoon", "item": "cornstarch"},
+            {"qty": "1 teaspoon", "item": "ground cinnamon"},
+            {"qty": "1/4 teaspoon", "item": "ground nutmeg"},
+            {"qty": "1/2 cup", "also": "123 g", "item": "heavy cream"},
+            {"from": "bottom crust"}
+          ],
+          "asides": [{"kind": "careful", "text": "Mix the filling right before you put the pie together. If you add the other ingredients too early, the apples break down too quickly."}],
+          "makes": "filled bottom crust",
+          "source": ["5.1", "5.2", "intro.5"]
+        },
+        {
+          "id": "top-pie",
+          "part": "Pie",
+          "title": "Cut the top crust and cover the pie",
+          "instruction": "Roll the other disk of dough into a 12-inch square, then use a knife or pizza cutter to cut it into {=16} (3-inch) squares, or any shape you like. Do not worry if the squares are not precise. Shingle them over the apples, slightly overlapping, to cover. There is no need to crimp the crust or press the squares to seal. The edges will drape naturally as the pie bakes.",
+          "ingredients": [{"from": "dough disks", "qty": "half"}, {"from": "filled bottom crust"}],
+          "makes": "assembled pie",
+          "source": ["6.1", "6.2", "6.3", "6.4", "intro.3", "intro.4"]
+        },
+        {
+          "id": "chill-pie",
+          "part": "Pie",
+          "title": "Chill the pie for 30 minutes",
+          "instruction": "Put the pie in the refrigerator and chill it for about 30 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "assembled pie"}],
+          "makes": "chilled pie",
+          "source": ["6.5"]
+        },
+        {
+          "id": "heat-oven",
+          "during": "chill-pie",
+          "part": "Pie",
+          "title": "Heat the oven and a baking sheet",
+          "instruction": "Arrange a rack in the middle of the oven and heat the oven to 375°F. Line a baking sheet with foil and put it in the oven while it heats.",
+          "makes": "hot baking sheet",
+          "source": ["7.1", "7.2"]
+        },
+        {
+          "id": "glaze-pie",
+          "part": "Pie",
+          "title": "Brush the pie with egg wash and sugar",
+          "instruction": "Whisk together the egg and cream, and brush this egg wash all over the top of the pie. Sprinkle the sugar over it in an even layer.",
+          "ingredients": [
+            {"from": "chilled pie"},
+            {"qty": "1 large", "item": "egg"},
+            {"qty": "1 tablespoon", "item": "heavy cream"},
+            {"qty": "2 tablespoons", "item": "granulated sugar"}
+          ],
+          "makes": "glazed pie",
+          "source": ["8.1", "8.2"]
+        },
+        {
+          "id": "bake-pie",
+          "part": "Pie",
+          "title": "Bake the pie",
+          "instruction": "Set the pie on the hot baking sheet and bake until it is deeply golden brown on top, 80 to 90 minutes. Rotate it halfway through.",
+          "minutes": {"wait": 80},
+          "ingredients": [{"from": "glazed pie"}, {"from": "hot baking sheet"}],
+          "makes": "baked pie",
+          "source": ["8.3"]
+        },
+        {
+          "id": "cool-pie",
+          "part": "Pie",
+          "title": "Cool the pie for at least 1 hour",
+          "instruction": "Take the pie out of the oven and let it cool for at least 1 hour before serving.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [{"from": "baked pie"}],
+          "source": ["8.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "About this pie",
+          "text": "Apple pie is best in the fall, when apples are in season. Here sweet Honeycrisps are cooked down in butter and tossed with rich heavy cream, in a crust that needs no crimping.",
+          "source": ["intro.1", "intro.2"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Juice spilled out of the pie in the oven for several readers. One called it the messiest mess ever, and served the pie on aluminum foil. For another it ran over the foil and around the pie pan, which was sticky all over, and burned on the foil. One of them used a different crust, and one had moved the pie to a 10-inch pan.",
+          "tried": [7, 8, 11, 15]
+        },
+        {
+          "says": "Do not skip the foil on the baking sheet, one reader says. A pie with uncrimped edges can leak a great deal, but that is only a problem if you have not prepared for it. The pie was a big hit.",
+          "tried": [2]
+        },
+        {
+          "says": "After juice ran all over the foil, one reader says it is important to seal the edges, and to wrap the foil around the sides of the baking sheet. Another does not see how an unsealed crust could avoid leaking.",
+          "said": [8, 7],
+          "change": [
+            {"step": "top-pie", "replace": ["There is no need to crimp the crust or press the squares to seal.", "Seal the edges."]},
+            {"step": "heat-oven", "replace": ["Line a baking sheet with foil and", "Line a baking sheet with foil, wrapping it around the sides, and"]}
+          ]
+        },
+        {
+          "says": "Next time, one reader would drain off most of the liquid from the cooked apples before adding the cream, because far too much spilled out in the oven.",
+          "said": [15],
+          "change": [{"step": "fill-pie", "replace": ["Stir the sugars,", "Drain off most of the cooking liquid from the apples. Stir the sugars,"]}]
+        },
+        {
+          "says": "One reader’s filling was totally soupy, though the flavor was good. They used a different crust, and had reduced the apple juices twice, once after cooking and again after adding the sugar.",
+          "tried": [5]
+        },
+        {
+          "says": "One reader’s filling was compact, stayed put and was easy to cut. They put that down to the large quantity of apples and the small amount of cornstarch.",
+          "tried": [9]
+        },
+        {
+          "says": "One reader went by the weight of the apples, and 4 pounds was far more than 8 of them. They think that was part of why the pie overflowed.",
+          "tried": [7]
+        },
+        {
+          "says": "A 9-inch pan was a disaster for one reader, who had to move the crust and filling into a 10-inch one. It still oozed and bubbled over a lot.",
+          "tried": [11],
+          "change": [{"step": "roll-bottom", "replace": ["a 9-inch pie plate", "a 10-inch pie plate"]}]
+        },
+        {
+          "says": "The filling looked like far too much for one reader’s pie pan, so they baked the pie in a cast-iron pan that was slightly larger and deeper. It needed more dough, and the crust came out even flakier and crunchier.",
+          "tried": [12]
+        },
+        {
+          "says": "In the video, the author uses 1 cup of cream, but the recipe says 1/2 cup. One reader passes on that the author, Sue Li, was asked on Instagram and said to follow the written recipe. Another, who had not made it, had guessed that 1 cup might be enough extra liquid to make a mess.",
+          "said": [19, 28, 24, 23]
+        },
+        {
+          "says": "One reader used the recipe’s 1/2 cup of cream. The pie was delicious, and even better the next day.",
+          "tried": [22]
+        },
+        {
+          "says": "One reader used 1 cup of cream, as in the video, and forgot the cornstarch. The pie was a hit and had no soggy bottom. They baked it in cast iron.",
+          "tried": [12],
+          "change": [
+            {"step": "fill-pie", "item": "heavy cream", "set": {"qty": "1 cup", "also": null}},
+            {"step": "fill-pie", "item": "cornstarch", "remove": true},
+            {"step": "fill-pie", "replace": ["Stir the sugars, cornstarch, cinnamon,", "Stir the sugars, cinnamon,"]}
+          ]
+        },
+        {
+          "says": "The dough was too dry for two readers. One, who thinks it may also have needed longer in the refrigerator, ended up with a crumbled mess. The other chilled it for 24 hours and found it hard to roll out, though the pie was delicious. They think they should have added at least 1 more tablespoon of water.",
+          "tried": [6, 22],
+          "change": [{"step": "make-dough", "item": "ice water", "set": {"qty": "7 tablespoons"}}]
+        },
+        {
+          "says": "One reader made the dough twice and used both batches, one better than the other. Both were forgiving.",
+          "tried": [12]
+        },
+        {
+          "says": "All the chilling was essential to a flaky crust that was easy to handle, says one reader who has made apple pies for a long time.",
+          "tried": [9]
+        },
+        {
+          "says": "The bottom crust was not soggy for several readers. One credits the preheated baking sheet and sautéing the apples first. Another thinks the preheated pan and their cast-iron pan may have helped, along with cooking off most of the moisture.",
+          "tried": [4, 12, 13]
+        },
+        {
+          "says": "Several readers found the apples cooked through, or juicy, and not mushy. One had cooked theirs a little too long, and says to watch the time closely: they were not mushy, but a little too done when the pie was finished.",
+          "tried": [4, 13, 22, 15]
+        },
+        {
+          "says": "When you cook the apples, one reader who always does so for pies says to stop as soon as they release their juices. The flavor is deeper, and the apples shrink less, so there is no big air gap under the top crust.",
+          "said": [25]
+        },
+        {
+          "says": "One reader questions the baking time, and says that an hour to 70 minutes is enough, depending on the oven.",
+          "said": [25],
+          "change": [
+            {"step": "bake-pie", "replace": ["80 to 90 minutes", "60 to 70 minutes"]},
+            {"step": "bake-pie", "minutes": {"wait": 60}}
+          ]
+        },
+        {
+          "says": "One reader makes a French apple pie another way. They cook the apples with sugar, covered, for about 10 minutes, then uncovered until the liquid has evaporated. Once cooled and covered with a top crust, the pie bakes for 20 minutes at 425°F and another 20 minutes at 325°F. They have had no trouble with mush, and say to be gentle with the apples as they cook.",
+          "said": [17]
+        },
+        {
+          "says": "Mix kinds of apples, several readers suggest from other pies. One mixes tart Granny Smith with sweeter ones such as Pink Lady, Braeburn or Cortland. Two mix Honeycrisp and Granny Smith, and one of those also says to think about how thick the slices are.",
+          "said": [16, 25, 29, 30]
+        },
+        {
+          "says": "One reader tried the technique in hand pies, with small cubes of Granny Smith, which hold their shape, and they turned out great. They think the key is to cook the apples lightly, until they lose a bit of water but do not break down.",
+          "tried": [18]
+        },
+        {
+          "says": "Two readers added the spices while the apples cooked. One was making hand pies, and wanted the heat to wake the spices up. The other wrote “slices”, which we read as spices.",
+          "tried": [12, 18],
+          "change": [
+            {"step": "fill-pie", "item": "ground cinnamon", "remove": true},
+            {"step": "fill-pie", "item": "ground nutmeg", "remove": true},
+            {"step": "fill-pie", "replace": ["cornstarch, cinnamon, nutmeg and cream", "cornstarch and cream"]},
+            {"step": "cook-apples", "add": {"qty": "1 teaspoon", "item": "ground cinnamon"}},
+            {"step": "cook-apples", "add": {"qty": "1/4 teaspoon", "item": "ground nutmeg"}},
+            {"step": "cook-apples", "replace": ["add the apple slices and salt.", "add the apple slices, salt, cinnamon and nutmeg."]}
+          ]
+        },
+        {
+          "says": "One reader used more cinnamon and added a bit of cardamom.",
+          "tried": [12],
+          "change": [
+            {"step": "fill-pie", "item": "ground cinnamon", "set": {"note": "the reader used more; amount not given"}},
+            {"step": "fill-pie", "add": {"item": "ground cardamom", "note": "a bit"}},
+            {"step": "fill-pie", "replace": ["cinnamon, nutmeg and cream", "cinnamon, nutmeg, cardamom and cream"]}
+          ]
+        },
+        {
+          "says": "One reader put no sugar in the filling, and the pie came out great.",
+          "tried": [1],
+          "change": [
+            {"step": "fill-pie", "item": "granulated sugar", "remove": true},
+            {"step": "fill-pie", "item": "light brown sugar", "remove": true},
+            {"step": "fill-pie", "replace": ["Stir the sugars, cornstarch,", "Stir the cornstarch,"]}
+          ]
+        },
+        {
+          "says": "One reader cut the sugar by about a third.",
+          "tried": [15],
+          "change": [
+            {"step": "fill-pie", "item": "granulated sugar", "set": {"qty": "1/2 cup", "also": null}},
+            {"step": "fill-pie", "item": "light brown sugar", "set": {"qty": "1/3 cup", "also": null}}
+          ]
+        },
+        {
+          "says": "One reader found the pie too sweet. Another found it not overly sweet.",
+          "tried": [11],
+          "against": [4]
+        },
+        {
+          "says": "One reader cut the top crust into rounds with a 3-inch biscuit cutter and laid them in a spiral. It was pretty, and a great way to vent the pie.",
+          "tried": [9],
+          "change": [
+            {"step": "top-pie", "replace": ["Roll the other disk of dough into a 12-inch square, then use a knife or pizza cutter to cut it into {=16} (3-inch) squares, or any shape you like. Do not worry if the squares are not precise. Shingle them over the apples, slightly overlapping, to cover.", "Roll out the other disk of dough, then cut it into rounds with a 3-inch biscuit cutter. Shingle them over the apples in a spiral, slightly overlapping, to cover."]},
+            {"step": "top-pie", "replace": ["press the squares to seal", "press the rounds to seal"]}
+          ]
+        },
+        {
+          "says": "One reader cut the top crust with Christmas cookie cutters, and loved how easy it was.",
+          "tried": [4],
+          "change": [
+            {"step": "top-pie", "replace": ["Roll the other disk of dough into a 12-inch square, then use a knife or pizza cutter to cut it into {=16} (3-inch) squares, or any shape you like. Do not worry if the squares are not precise. Shingle them", "Roll out the other disk of dough, then cut out shapes with cookie cutters. Shingle them"]},
+            {"step": "top-pie", "replace": ["press the squares to seal", "press the shapes to seal"]}
+          ]
+        },
+        {
+          "says": "One reader made the crust from their grandmother’s recipe, with shortening instead of butter, and it was very flaky.",
+          "tried": [15]
+        },
+        {
+          "says": "A classically trained chef made it as written except for their own crust, and then twice as a crisp, in a baking dish with a crumb topping, and almost likes it better that way. With no crust, the filling does not have to cool, and with topping from the freezer it took about 30 minutes. They used Cosmic Crisp apples once and Sugar Bee the other time.",
+          "tried": [14]
+        },
+        {
+          "says": "One reader’s crisp had a little extra cream in it. The cream, sugar, apple juices and cornstarch turned into the most amazing caramel.",
+          "tried": [14]
+        },
+        {
+          "says": "The pie took one reader a long time in one evening, even with the crust made the night before. They recommend making the apples and the crust the day before you want to serve it.",
+          "tried": [8]
+        },
+        {
+          "says": "This was the first homemade pie for two readers, and both were delighted. One watched the video, followed the instructions closely, and says not to stress about the crust.",
+          "tried": [3, 22]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [10, 20, 21, 26, 27]
+}

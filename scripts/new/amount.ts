@@ -61,14 +61,14 @@ export interface Part {
 }
 export interface Amount { about: boolean; before?: string; parts: Part[] }
 
-const WORDS = 'small|medium|large|extra-large|whole|scant|heaping|generous|thick|thin|packed|big|little';
+const WORDS = 'small|medium|large|extra-large|whole|scant|heaping|heaped|rounded|generous|thick|thin|packed|big|little';
 const UNIT_PATTERN = [...unitByName.keys()].sort((a, b) => b.length - a.length).join('|');
 const PART = new RegExp(`^(${NUMBER})(?: ?(to|or|-|–) ?(${NUMBER}))?(?: \\(([^()]+)\\))?((?: (?:${WORDS}))*)(?: ?(${UNIT_PATTERN})(?![a-z]))?`, 'i');
 
 /** Undefined when the text is not an amount the site can work with, such as "to taste" or "half". */
 export function readAmount(text: string): Amount | undefined {
   let rest = text.trim();
-  const lead = rest.match(/^(?:(about) )?(?:(scant|heaping|generous|a few) ?)?/i)!;
+  const lead = rest.match(/^(?:(about) )?(?:(scant|heaping|heaped|rounded|generous|a few) ?)?/i)!;
   const few = lead[2]?.toLowerCase() === 'a few';
   rest = rest.slice(lead[0].length);
   if (few) {

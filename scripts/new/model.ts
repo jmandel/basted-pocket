@@ -38,7 +38,7 @@ export interface Minutes {
   /** Hands-on. */
   active?: number;
   /** Time you can walk away. "until ready" when the source gives a sign but no time. */
-  wait?: number | 'until ready';
+  wait?: number | 'until ready' | 'overnight';
   /** The source says at least this long. */
   atLeast?: boolean;
   /** What the time is for when it is not the whole step: "side", "batch", "pancake". */
@@ -164,14 +164,16 @@ export function shoppingList(recipe: Recipe): Needed[] {
 }
 
 /** What the comments add. The lists are the numbers of the comments; on pages read live, the numbers of their lines. */
+/** A comment's number, or on a page read live its line, or all the lines of one person's comment. */
+export type Cited = number | string | Array<number | string>;
 export interface Finding {
   says: string;
   /** People who did it. */
-  tried?: Array<number | string>;
+  tried?: Cited[];
   /** People who only suggested it, planned it, asked, or passed on a fact. */
-  said?: Array<number | string>;
+  said?: Cited[];
   /** People who did it and disagree. */
-  against?: Array<number | string>;
+  against?: Cited[];
   /** Who that is, in words, worked out when the site is built: "3 tried it, 1 disagrees". */
   people?: string;
   /** What to do to the recipe if the reader wants to follow it. */
@@ -200,7 +202,7 @@ export interface Change {
 }
 
 /** Every comment a finding rests on. */
-export const citedNotes = (f: Finding) => [...(f.tried ?? []), ...(f.said ?? []), ...(f.against ?? [])];
+export const citedNotes = (f: Finding) => [...(f.tried ?? []), ...(f.said ?? []), ...(f.against ?? [])].flat();
 
 /** The recipe with the changes made, and any that no longer fit because another change got there first. */
 export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recipe; failed: Change[] } {

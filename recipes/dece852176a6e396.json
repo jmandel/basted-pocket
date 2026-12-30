@@ -1,0 +1,150 @@
+{
+  "id": "dece852176a6e396",
+  "sourceHash": "f669b641c196",
+  "corrections": [
+    "The page disagrees with itself about chilling the base. The recipe says it can be refrigerated, for up to 1 day. The advice above the recipe says a chocolate base will very likely turn grainy in the fridge, and to chill it over an ice bath and churn it the same day. Both are given here.",
+    "The saved copy of the page is cut off. It promises a secret ingredient for smoother, softer ice cream, but ends before naming it."
+  ],
+  "recipes": [
+    {
+      "name": "The Best Homemade Chocolate Ice Cream",
+      "yield": "1 quart",
+      "totalMinutes": 25,
+      "equipment": [
+        {"item": "ice cream maker"},
+        {"item": "medium heatproof metal or glass bowl"},
+        {"item": "large skillet, for melting the chocolate"},
+        {"item": "fine-mesh strainer (optional)"},
+        {"item": "large bowl, for an ice bath"},
+        {"item": "freezer container"}
+      ],
+      "before": [
+        {
+          "title": "Freeze the bowl",
+          "text": "If your ice cream machine has a bowl that needs to be frozen before churning, put it in the freezer the night before, or 24 hours before you start. Make sure it is fully frozen before you go on. If you forget, you can make the base and refrigerate it overnight while the bowl freezes, then churn the next day. The page also warns that a chocolate base can turn grainy in the fridge.",
+          "source": ["1.1", "1.2", "1.3", "page.25"]
+        },
+        {
+          "title": "Chocolate",
+          "text": "Use the best chocolate you can find. Skip chocolate chips and mass-market bars, and choose a dark bar and a milk bar with the fewest ingredients. Bars like Hershey’s have more additives like sugar and cocoa butter. With too much sugar the ice cream won’t freeze well, and too much cocoa butter makes it grainy.",
+          "source": ["page.20", "page.21"]
+        },
+        {"title": "Time to harden", "text": "The churned ice cream needs at least 4 hours in the freezer.", "source": ["8.4"]}
+      ],
+      "steps": [
+        {
+          "id": "set-up",
+          "title": "Set up an ice bath and a strainer",
+          "instruction": "Fill a large bowl halfway with ice and water, and set it aside. Set a fine-mesh strainer over a medium bowl, and set that aside too. Straining is optional, but makes for a super-smooth finished ice cream.",
+          "ingredients": [{"item": "ice", "note": "for the ice bath"}, {"item": "water", "note": "for the ice bath"}],
+          "makes": "ice bath",
+          "source": ["1.4", "1.5", "1.6"]
+        },
+        {
+          "id": "melt-chocolate",
+          "title": "Melt the chocolates",
+          "instruction": "Put both chocolates in a medium heatproof metal or glass bowl. Bring a large skillet of water to a boil. Turn off the heat and set the bowl in the water. Leave the chocolate to melt gently, stirring occasionally, while you prepare the dairy.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"qty": "4 ounces", "item": "dark chocolate", "note": "good quality, coarsely chopped"},
+            {"qty": "2 ounces", "item": "milk chocolate", "note": "good quality, coarsely chopped"},
+            {"item": "water", "note": "for the skillet"}
+          ],
+          "makes": "melted chocolate",
+          "source": ["2.1", "2.2", "2.3", "2.4", "2.5"]
+        },
+        {
+          "id": "heat-dairy",
+          "during": "melt-chocolate",
+          "title": "Heat the dairy, cocoa and sugar",
+          "instruction": "Put the milk, cream, sugar, condensed milk and cocoa powder in a large saucepan. Bring to a simmer over medium-high heat, whisking occasionally, until smooth. Simmer for 2 minutes, then remove from the heat.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"qty": "2 cups", "item": "whole milk"},
+            {"qty": "1 cup", "item": "heavy cream"},
+            {"qty": "3/4 cup", "item": "granulated sugar"},
+            {"qty": "1/4 cup", "item": "sweetened condensed milk"},
+            {"qty": "3 tablespoons", "item": "Dutch-process cocoa powder"}
+          ],
+          "makes": "hot dairy mixture",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "combine",
+          "title": "Whisk the dairy into the chocolate",
+          "instruction": "Check that the chocolate is fully melted. Pour a ladleful of the hot dairy mixture into it and whisk until thoroughly combined. Keep adding a ladleful at a time and whisking, until you have added about half of the dairy mixture. Add the rest and whisk to combine.",
+          "ingredients": [{"from": "melted chocolate"}, {"from": "hot dairy mixture"}],
+          "makes": "ice cream base",
+          "source": ["3.5", "4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "chill-base",
+          "title": "Strain and chill the base",
+          "instruction": "Strain the base through the strainer into the medium bowl, if you like. Set the bowl of base in the ice bath, but make sure no water gets into the base. Leave it there, stirring occasionally, until completely chilled, about 20 minutes.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"from": "ice cream base"}, {"from": "ice bath"}],
+          "asides": [
+            {"kind": "or", "text": "Skip the ice bath. After the base cools slightly, cover it and refrigerate until chilled, for up to 1 day."},
+            {
+              "kind": "know",
+              "text": "Elsewhere, the page advises against the fridge. It says there is a very likely risk of the chocolate in the base becoming grainy as it cools there, and to chill it over an ice bath and churn it the same day you make it."
+            }
+          ],
+          "makes": "chilled base",
+          "source": ["5.1", "5.2", "5.3", "6.1", "6.2", "6.3", "6.4", "page.25"]
+        },
+        {
+          "id": "churn",
+          "title": "Churn the ice cream",
+          "instruction": "Transfer the base to the bowl of the ice cream machine. Churn until it has thickened to somewhere between a very thick milkshake and soft-serve ice cream, 20 to 35 minutes in most machines. Check the instructions for yours.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"from": "chilled base"}],
+          "makes": "churned ice cream",
+          "source": ["7.1", "7.2", "7.3", "7.4"]
+        },
+        {
+          "id": "freeze",
+          "title": "Freeze for at least 4 hours",
+          "instruction": "Transfer the ice cream to a freezer container. Press a piece of wax paper, parchment paper or plastic wrap against the surface, to prevent ice crystals from forming. Freeze until solid, at least 4 hours.",
+          "minutes": {"wait": 240, "atLeast": true},
+          "ingredients": [{"from": "churned ice cream"}],
+          "source": ["8.1", "8.2", "8.3", "8.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Flavor",
+          "text": "This falls almost right in the middle between dark and milk chocolate. It is sweet and malty, with the tiniest bitter tones to balance the sweetness.",
+          "source": ["page.8"]
+        },
+        {
+          "title": "No eggs",
+          "text": "This is a Philadelphia-style, or American-style, ice cream, made from cream, sugar and flavoring and not thickened with eggs. It is easier to make, because there are no eggs to temper with hot cream. It also has a lighter, cleaner flavor that lets the chocolate come through.",
+          "source": ["page.9", "page.18"]
+        },
+        {
+          "title": "Cocoa powder",
+          "text": "Dutch-process is the best cocoa for ice cream. It has a darker, richer color and less acid.",
+          "source": ["page.23"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader made this in a Ninja Creami. They found it so much creamier than store-bought, and so much simpler than a traditional recipe with egg yolks. Another also found the ice cream wonderfully creamy.",
+          "tried": [1, 2]
+        },
+        {"says": "One reader liked the taste, but their ice cream was grainy, even though they strained it.", "tried": [3]},
+        {
+          "says": "The reader whose ice cream was grainy is also going to strain it twice through cheesecloth next time.",
+          "said": [3],
+          "change": [
+            {
+              "step": "chill-base",
+              "replace": ["Strain the base through the strainer into the medium bowl, if you like.", "Strain the base through the strainer into the medium bowl, then strain it twice through cheesecloth."]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

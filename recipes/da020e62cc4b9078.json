@@ -1,0 +1,120 @@
+{
+  "id": "da020e62cc4b9078",
+  "sourceHash": "3e4735c5f9e7",
+  "description": "Nuggets of soaked chickpeas blended with garlic, five spice and white pepper, fried like falafel but with the flavor of Taiwanese popcorn chicken.",
+  "misfits": [
+    {
+      "source": "you can make a big patty and then break up the patty in the hot oil once it’s a little solid",
+      "problem": "This other way of shaping the nuggets happens in the frying step, so it replaces words in two steps, but an \"or\" aside belongs to one.",
+      "did": "Put it at the shaping step, where the cook has to choose, and described the frying there."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Vegan Taiwanese Popcorn Chickpea Chicken",
+      "yield": "Serves 2",
+      "totalMinutes": 10,
+      "equipment": [{"item": "food processor"}, {"item": "small, deep pot for deep-frying"}, {"item": "spider or slotted spoon"}],
+      "before": [
+        {
+          "title": "Plan ahead",
+          "text": "Soak the chickpeas the night before. The paste also needs 1 to 2 hours in the refrigerator before you fry it.",
+          "source": ["1.1", "3.1", "page.6"]
+        },
+        {
+          "title": "Use dried chickpeas",
+          "text": "Canned chickpeas won’t work, because they are already cooked and turn into hummus when you blend them.",
+          "source": ["page.5"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soak-chickpeas",
+          "title": "Soak the chickpeas overnight",
+          "instruction": "Soak the chickpeas overnight in the water. The next day, drain them well and dry them with a kitchen towel.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"qty": "1 cup", "item": "dried chickpeas"}, {"qty": "2 to 3 cups", "item": "water"}],
+          "makes": "soaked chickpeas",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "blitz-paste",
+          "title": "Blitz into a crumbly paste",
+          "instruction": "Combine the chickpeas, shallot, garlic, five spice and white peppercorns in a food processor. Blitz them into a crumbly paste.",
+          "ingredients": [
+            {"from": "soaked chickpeas"},
+            {"qty": "1 large", "item": "shallot", "note": "quartered"},
+            {"qty": "8 cloves", "item": "garlic", "note": "crushed"},
+            {"qty": "1 tablespoon", "item": "five spice"},
+            {"qty": "1 tablespoon", "item": "white peppercorns", "note": "ground or crushed"}
+          ],
+          "makes": "chickpea paste",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "chill-paste",
+          "title": "Refrigerate the paste 1 to 2 hours",
+          "instruction": "Refrigerate the paste for 1 to 2 hours.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "chickpea paste"}],
+          "makes": "chilled paste",
+          "source": ["3.1"]
+        },
+        {
+          "id": "shape-nuggets",
+          "title": "Shape the nuggets",
+          "instruction": "When you are ready to fry, squish the paste into small, irregular shapes, like falafel. Small shapes are easier to deep-fry, and keep the oil nice and free of crumbs.",
+          "ingredients": [{"from": "chilled paste"}],
+          "asides": [
+            {
+              "kind": "or",
+              "text": "If you are more comfortable with hot oil, make a big patty instead, and break it up in the hot oil once it is a little solid. This gives you more interesting, craggy, crunchy bites, but leaves more crumbs in the oil. Go with whichever is most comfortable."
+            }
+          ],
+          "makes": "chickpea nuggets",
+          "source": ["3.2", "page.7", "page.8"]
+        },
+        {
+          "id": "mix-dusting-powder",
+          "optional": true,
+          "title": "Mix a dusting powder",
+          "instruction": "Before frying, combine the extra five spice and white pepper to use as a dusting powder.",
+          "ingredients": [{"qty": "1 teaspoon", "item": "five spice", "optional": true}, {"qty": "1 teaspoon", "item": "white pepper", "optional": true}],
+          "makes": "dusting powder",
+          "source": ["3.3"]
+        },
+        {
+          "id": "fry-nuggets",
+          "title": "Fry the nuggets a few at a time",
+          "instruction": "Heat the oil to 300°F in a small, deep pot. Drop in the nuggets a few at a time, making sure not to crowd the pot. Fry for 1 to 2 minutes, depending on how brown you like them. Take them out with a spider or slotted spoon. If you are using the dusting powder, dust them as soon as they come out. Enjoy immediately.",
+          "minutes": {"active": 1, "per": "batch"},
+          "ingredients": [{"item": "oil", "note": "for deep-frying"}, {"from": "chickpea nuggets"}, {"from": "dusting powder", "optional": true}],
+          "asides": [{"kind": "repeat", "text": "Fry the rest of the nuggets in the same way."}],
+          "source": ["4.1", "4.2", "4.3", "4.4", "4.5", "page.12", "page.13"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to serve with it",
+          "text": "Taiwanese popcorn chicken is usually served as a snack on its own, or with noodles or rice. The author suggests sesame noodles, broccoli soy salad, rice, or miso smashed cucumbers and green beans, or even a coffee jelly bubble tea.",
+          "source": ["page.15"]
+        },
+        {
+          "title": "Fried herbs",
+          "text": "Taiwanese popcorn chicken is traditionally served with fried Thai basil, but finish it with any herbs you have on hand. The authors had no basil, so they deep-fried some cilantro, and it was perfect.",
+          "source": ["page.16"]
+        },
+        {
+          "title": "Five spice",
+          "text": "Five spice is a common Chinese mix of star anise, cloves, cinnamon, Sichuan peppercorns and fennel, sold in most grocery stores and online, so there is no need to make your own. It has a hint of licorice, a warm undertone and a slightly peppery note. Blends differ by brand, so if you don’t like it, it might just be that brand. When buying online, the authors like Simply Organic.",
+          "source": ["page.9", "page.10"]
+        },
+        {
+          "title": "Taiwanese fried chicken",
+          "text": "The original is little juicy pieces of chicken, marinated in soy sauce, garlic, sesame oil, five spice, white pepper and a touch of sugar, then coated in sweet potato flour and deep-fried. The chickpeas get its flavor from the generous amount of five spice and white pepper. The texture is not like chicken, but the author almost preferred this version, which held up well beside a takeout one.",
+          "source": ["page.1", "page.3", "page.4", "page.9"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "id": "fd72bfa36ed461ef",
+  "sourceHash": "310c99bf225b",
+  "corrections": [
+    "The total time of 60 minutes leaves out at least 2 hours of cooling and 8 hours of chilling.",
+    "The page gives the recipe twice, once in shorthand for experienced bakers and once in full. This is the full one. It has the same amounts and times.",
+    "The recipe says to bang the pan and pop the bubbles 3 to 5 times, and the text above it says 2 or 3 times.",
+    "The page gives the eggs as 220 g and as 200 ml, and says that this is because eggs are slightly lighter than water. That would make 220 g more than 200 ml, not less, so the reason is left out. Both amounts are kept.",
+    "The numbered notes were not in the saved copy. They come from the page as read on 2026-12-30."
+  ],
+  "misfits": [
+    {
+      "source": "3/4 cups + 1 tbsp lightly whisked eggs (… ~4-5 large eggs …)",
+      "problem": "\"item\" is what you would buy, but the amount that matters is the measured volume, not the count.",
+      "did": "Led with the volume, put the count in \"also\", and said why in \"before\"."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Basque Cheesecake",
+      "yield": "Serves 12",
+      "totalMinutes": 60,
+      "equipment": [
+        {"item": "8-inch springform pan, 2.5 inches tall", "qty": "1", "grows": true},
+        {"item": "parchment paper"},
+        {"item": "handheld electric beater, or a stand mixer with the paddle attachment"}
+      ],
+      "before": [
+        {
+          "title": "Plan ahead",
+          "text": "The cake cools for at least 2 hours, then chills for at least 8 hours, preferably overnight. Have the cream cheese and eggs at room temperature, and take the cream out of the refrigerator 15 minutes before you use it, so it mixes in better.",
+          "source": ["page.17", "page.42", "12.1", "12.2", "live.4", "live.7"]
+        },
+        {
+          "title": "Measure the eggs",
+          "text": "Crack, whisk and measure the eggs, because eggs are not all the same size and the right amount really matters here. With too little the cheesecake won’t set, and with too much it gets denser.",
+          "source": ["page.14", "page.15"]
+        },
+        {
+          "title": "Nothing low-fat",
+          "text": "Do not use low-fat cream cheese, or the cake won’t set properly. Do not use low-fat cream either. Check the label to be sure that the cream can be whipped, because some are made only for pouring or dolloping.",
+          "source": ["page.13", "page.16", "live.22"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 425°F (220°C) with the shelf in the middle.",
+          "source": ["2.1", "5.1"]
+        },
+        {
+          "id": "line-pan",
+          "title": "Line the pan with scrunched parchment",
+          "instruction": "Scrunch up two 16-inch (40 cm) sheets of parchment paper in your hands, which makes them easier to press into the pan. Arrange them in an X in an 8-inch (20 cm) springform pan, 2.5 inches (6 cm) tall, and press them into the corners. Scrunch and pleat the paper to fit, which creates the signature rustic sides. Fold it down over the rim to hold it in place. Don’t worry if it doesn’t stay in, because the batter will weigh it down.",
+          "asides": [
+            {"kind": "careful", "text": "Do not line the pan with flat strips of paper to make the sides smooth. Crumpled paper does not press fully against the pan, which keeps the sides from overcooking. Flat paper gives a thicker band of dry cheesecake."},
+            {"kind": "careful", "text": "Do not grease the pan. Grease conducts heat, and the sides will get too brown."},
+            {"kind": "or", "text": "Without a springform pan, use a regular cake pan of the same size, with slightly larger paper so you can lift the cake out."},
+            {"kind": "know", "text": "The author sometimes sets cans in the pan to mold the paper while she makes the filling."}
+          ],
+          "makes": "lined pan",
+          "source": ["2.2", "6.1", "6.2", "6.3", "page.23", "page.24", "page.25", "live.24", "live.25"]
+        },
+        {
+          "id": "beat-cream-cheese",
+          "title": "Beat the cream cheese and sugar",
+          "instruction": "Beat the cream cheese in a large bowl on medium speed for 2 minutes, scraping down the sides as needed, until smooth and free of lumps. Add the sugar and beat on low speed for 10 seconds, just until incorporated.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"qty": "750 g", "also": ["1.5 pounds", "3 (8-ounce) blocks"], "item": "cream cheese", "note": "at room temperature"},
+            {"or": [
+              {"qty": "1 cup", "item": "superfine sugar"},
+              {"qty": "1 cup", "item": "sugar", "note": "regular white"}
+            ]}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Low is the lowest speed of the beater, and medium is halfway, such as speed 5 of 10."},
+            {"kind": "know", "text": "The author prefers a handheld beater because the beating times are short, and you can move it around, so there is less scraping down."},
+            {"kind": "know", "text": "Superfine sugar is best because its finer grains dissolve more easily, but regular sugar is fine too."}
+          ],
+          "makes": "beaten cream cheese",
+          "source": ["3.1", "3.2", "7.1", "7.2", "page.20", "page.28", "page.29", "live.21", "live.26"]
+        },
+        {
+          "id": "whisk-cream",
+          "title": "Whisk the flour, cream and vanilla",
+          "instruction": "Put about a quarter of the cream and all the flour in a medium bowl. Whisk by hand until free of lumps. It will be like a paste. Slowly pour in the remaining cream while you whisk. Once the flour is incorporated, whisk in the vanilla until just mixed in. You are not making whipped cream here, and the mixture should be pourable.",
+          "ingredients": [
+            {"qty": "1 1/4 cups", "item": "whipping cream", "note": "out of the refrigerator for 15 minutes"},
+            {"qty": "1/4 cup", "item": "all-purpose flour"},
+            {"or": [
+              {"qty": "1 teaspoon", "item": "vanilla extract"},
+              {"qty": "1 teaspoon", "item": "vanilla bean paste"}
+            ]}
+          ],
+          "asides": [
+            {"kind": "careful", "text": "Don’t add too much cream at the beginning, or it is impossible to whisk in the flour without lumps. The page’s shorthand recipe says {1/4 cup}."},
+            {"kind": "know", "text": "The flour stabilizes the filling, so it stays aerated and fluffy once baked. This is the least that works, because too much makes the filling drier."}
+          ],
+          "makes": "cream mixture",
+          "source": ["3.3", "3.4", "8.1", "8.2", "8.3", "8.4", "8.5", "page.18", "page.30", "page.31", "live.27"]
+        },
+        {
+          "id": "combine-batter",
+          "title": "Combine the batter",
+          "instruction": "With the beater on low speed, slowly pour the cream mixture into the cream cheese. Beat just until combined. With the beater still on low, slowly pour in the eggs. Stop beating as soon as the eggs are incorporated, to keep bubbles out of the batter. It should be pourable, but thick and silky.",
+          "ingredients": [
+            {"from": "beaten cream cheese"},
+            {"from": "cream mixture"},
+            {"qty": "3/4 cup plus 1 tablespoon", "also": ["220 g", "200 ml", "about 4 to 5 large"], "item": "eggs", "note": "lightly whisked, at room temperature"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Bubbles in the batter make browned lumps on the surface of the cake. That is only a matter of looks, and there are almost always some."}
+          ],
+          "makes": "cheesecake batter",
+          "source": ["3.5", "9.1", "9.2", "9.3", "9.4", "page.14", "page.32", "page.33", "page.34", "live.28"]
+        },
+        {
+          "id": "fill-pan",
+          "title": "Fill the pan and pop the bubbles",
+          "instruction": "Pour the batter into the lined pan. Bang the pan on the counter, then pop the bubbles that rise to the surface with a small sharp knife. The author does this 3 to 5 times.",
+          "ingredients": [{"from": "cheesecake batter"}, {"from": "lined pan"}],
+          "asides": [
+            {"kind": "know", "text": "Elsewhere the page says to repeat this 2 or 3 times. It is only for looks, and not a big deal."}
+          ],
+          "makes": "filled pan",
+          "source": ["4.1", "10.1", "10.2", "10.3", "10.4", "page.36"]
+        },
+        {
+          "id": "bake-cake",
+          "title": "Bake 45 to 65 minutes",
+          "instruction": "Bake until the surface is a very deep golden brown, a little paler in the middle, and not actually burnt at the edges. This takes 45 minutes in most ovens, but can take up to 65 minutes, and that’s fine. Go by the color. Keep a close eye on it for the last 15 minutes, because there is a fine line between deeply caramelized and burnt. The center should still wobble like soft jelly, and the cake will rise like a soufflé, even above the rim of the pan.",
+          "minutes": {"wait": 45},
+          "ingredients": [{"from": "filled pan"}],
+          "asides": [
+            {"kind": "careful", "text": "If the center does not wobble, the cake is overcooked and will be dry. The center firms up in the refrigerator."},
+            {"kind": "know", "text": "The time varies wildly between ovens. The author’s takes 45 minutes and a colleague’s takes 65, and the inside comes out just as light and creamy."}
+          ],
+          "makes": "baked cheesecake",
+          "source": ["4.2", "11.1", "11.2", "11.3", "11.4", "page.35", "page.37", "page.38", "page.39", "page.40", "live.29"]
+        },
+        {
+          "id": "cool-cake",
+          "title": "Cool at least 2 hours",
+          "instruction": "Let the cake cool in its pan on the counter for at least 2 hours. It will sink and leave a crater, which is totally normal.",
+          "minutes": {"wait": 120, "atLeast": true},
+          "ingredients": [{"from": "baked cheesecake"}],
+          "makes": "cooled cheesecake",
+          "source": ["4.3", "12.1", "page.41"]
+        },
+        {
+          "id": "chill-cake",
+          "title": "Chill uncovered at least 8 hours",
+          "instruction": "Refrigerate the cake, uncovered, for at least 8 hours, preferably overnight. Even the smallest amount of heat left in the center will cause condensation under a cover, which drips and blemishes the bronzed surface.",
+          "minutes": {"wait": 480, "atLeast": true},
+          "ingredients": [{"from": "cooled cheesecake"}],
+          "makes": "chilled cheesecake",
+          "source": ["4.3", "12.2", "page.42", "page.43"]
+        },
+        {
+          "id": "serve",
+          "title": "Unmold and serve",
+          "instruction": "Release the sides of the springform pan. Hold the overhanging paper and lift the cake off the base onto a cutting board or plate. Fold down the sides of the paper. Let the cake come to room temperature for 30 minutes if you have time, though it is also great chilled. Cut it into slices like a cake, wiping the knife clean between cuts for neat slices.",
+          "ingredients": [{"from": "chilled cheesecake"}],
+          "asides": [
+            {"kind": "know", "text": "The author loves serving it on the paper, which is the classic rustic look. For a neater presentation, transfer it to a platter without the paper. After a night in the refrigerator it is easy to handle."},
+            {"kind": "or", "text": "You can dip the knife into warm water, but that smears the cut face. The author just wipes it, because she likes the sponge-like look."}
+          ],
+          "source": ["4.4", "13.1", "13.2", "13.3", "13.4", "13.5", "page.45", "page.46", "page.47"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "Leftovers will keep for 5 days in the refrigerator, and the flavor gets even better from day 2. The cake is not suitable for freezing.", "source": ["live.30"]},
+        {"title": "Serving", "text": "Eat it as it is. The author says it doesn’t need cream, berries or sauce.", "source": ["13.6", "page.48"]},
+        {"title": "Cream cheese", "text": "Philadelphia is the author’s usual choice, but it worked great with a variety of brands, including the cheapest. Spreadable cream cheese from a tub also works, and makes the inside marginally creamier.", "source": ["page.13", "live.21"]},
+        {"title": "Vanilla", "text": "Use vanilla extract or bean paste. Imitation vanilla is not as good.", "source": ["page.19"]},
+        {"title": "Shorthand recipe", "text": "The original page also has a shorthand version of the steps, for experienced bakers.", "source": ["1.1", "1.2"]},
+        {"title": "What makes it Basque", "text": "Basque cheesecake comes from San Sebastián in Spain. It has no crust, and it is much lighter than most cheesecakes. The “burnt” surface tastes like caramel, and comes from baking at 425°F (220°C) rather than the 320°F (160°C) of classic baked cheesecakes.", "source": ["page.7", "page.8", "page.9", "intro.2", "intro.3"]}
+      ],
+      "readers": [
+        {
+          "says": "Baking times varied. One reader got a perfectly golden top and a creamy middle at 40 minutes, after a couple of sad flops, and thinks the timing is the secret. Two were happy at 45 minutes, and one found 50 minutes perfect.",
+          "tried": ["live.41", "live.40", "live.66", "live.42"]
+        },
+        {
+          "says": "One reader in South Florida has made it 3 times and found that the cake was already browning well at 25 minutes. They then lower the oven to 385°F, and it is done 10 minutes later, 35 minutes in all.",
+          "tried": ["live.65"],
+          "change": [
+            {"step": "bake-cake", "replace": ["Bake 45 to 65 minutes", "Bake 35 minutes, lowering the heat"]},
+            {"step": "bake-cake", "replace": ["Bake until the surface is a very deep golden brown, a little paler in the middle, and not actually burnt at the edges. This takes 45 minutes in most ovens, but can take up to 65 minutes, and that’s fine. Go by the color. Keep a close eye on it for the last 15 minutes,", "Bake until the cake is browning well, about 25 minutes. Lower the oven to 385°F and bake about 10 minutes longer, until the surface is a very deep golden brown, a little paler in the middle, and not actually burnt at the edges. Go by the color, and keep a close eye on it,"]},
+            {"step": "bake-cake", "minutes": {"wait": 35}}
+          ]
+        },
+        {
+          "says": "One reader made 1.5 times the recipe in a 10-inch springform pan. They possibly could have doubled it, but are not sure. At 425°F it got a little overly browned in their oven, though it still tasted amazing, and they would bake it at 400°F next time.",
+          "tried": [2]
+        },
+        {
+          "says": "One reader says you definitely do not need to chill it for 8 hours, and that an hour and a half on the counter is perfect.",
+          "tried": ["live.64"],
+          "change": [
+            {"step": "cool-cake", "replace": ["Cool at least 2 hours", "Cool 1 1/2 hours"]},
+            {"step": "cool-cake", "replace": ["on the counter for at least 2 hours.", "on the counter for 1 1/2 hours."]},
+            {"step": "cool-cake", "minutes": {"wait": 90}},
+            {"step": "chill-cake", "removeStep": true},
+            {"step": "serve", "ingredient": "chilled cheesecake", "remove": true},
+            {"step": "serve", "add": {"from": "cooled cheesecake"}}
+          ]
+        },
+        {
+          "says": "One reader liked the taste, but found the texture not like the cheesecake from La Viña, which they call the original, with its gooey center. They were trying a shorter baking time.",
+          "tried": ["live.52"]
+        },
+        {
+          "says": "One reader made it gluten-free by replacing all the flour with 22 g of cornstarch. It turned out great, and several people said it was one of the best cheesecakes they had eaten.",
+          "tried": ["live.60"],
+          "change": [
+            {"step": "whisk-cream", "item": "all-purpose flour", "set": {"item": "cornstarch", "qty": "22 g"}},
+            {"step": "whisk-cream", "replace": ["Whisk the flour, cream and vanilla", "Whisk the cornstarch, cream and vanilla"]},
+            {"step": "whisk-cream", "replace": ["all the flour in a medium bowl", "all the cornstarch in a medium bowl"]},
+            {"step": "whisk-cream", "replace": ["Once the flour is incorporated", "Once the cornstarch is incorporated"]}
+          ]
+        },
+        {
+          "says": "One reader made it with gluten-free flour for a niece with celiac disease, but had not yet tasted it when they wrote.",
+          "tried": ["live.50"],
+          "change": [{"step": "whisk-cream", "item": "all-purpose flour", "set": {"item": "gluten-free flour"}}]
+        },
+        {
+          "says": "One reader made a chocolate version, with half flour and half Dutch cocoa, and called it lovely. They planned to serve it with fresh berries and whipped cream.",
+          "tried": ["live.43"],
+          "change": [
+            {"step": "whisk-cream", "item": "all-purpose flour", "set": {"qty": "2 tablespoons"}},
+            {"step": "whisk-cream", "add": {"qty": "2 tablespoons", "item": "Dutch-process cocoa powder"}},
+            {"step": "whisk-cream", "replace": ["all the flour in a medium bowl", "all the flour and cocoa in a medium bowl"]},
+            {"step": "whisk-cream", "replace": ["Once the flour is incorporated", "Once the flour and cocoa are incorporated"]}
+          ]
+        },
+        {
+          "says": "One reader replaced the sugar one for one with powdered monk fruit sweetener, for friends with diabetes. No one could tell the difference, and the top still turned gorgeously golden, which had worried them.",
+          "tried": [6],
+          "change": [
+            {"step": "beat-cream-cheese", "item": "superfine sugar", "remove": true},
+            {"step": "beat-cream-cheese", "add": {"qty": "1 cup", "item": "powdered monk fruit sweetener"}},
+            {"step": "beat-cream-cheese", "replace": ["Beat the cream cheese and sugar", "Beat the cream cheese and sweetener"]},
+            {"step": "beat-cream-cheese", "replace": ["Add the sugar and beat", "Add the sweetener and beat"]},
+            {"step": "beat-cream-cheese", "replace": ["Superfine sugar is best because its finer grains dissolve more easily, but regular sugar is fine too.", ""]}
+          ]
+        },
+        {
+          "says": "One reader used 3/4 cup of xylitol instead of 1 cup of sugar, and it was perfect for their taste.",
+          "tried": ["live.66"],
+          "change": [
+            {"step": "beat-cream-cheese", "item": "superfine sugar", "remove": true},
+            {"step": "beat-cream-cheese", "add": {"qty": "3/4 cup", "item": "xylitol"}},
+            {"step": "beat-cream-cheese", "replace": ["Beat the cream cheese and sugar", "Beat the cream cheese and xylitol"]},
+            {"step": "beat-cream-cheese", "replace": ["Add the sugar and beat", "Add the xylitol and beat"]},
+            {"step": "beat-cream-cheese", "replace": ["Superfine sugar is best because its finer grains dissolve more easily, but regular sugar is fine too.", ""]}
+          ]
+        },
+        {"says": "Two readers found it not too sweet, and liked that.", "tried": [11, "live.42"]},
+        {
+          "says": "One reader highly recommends Pedro Ximénez sherry with it. A few of their guests drank it with the cheesecake, but most drizzled it on top.",
+          "tried": [9],
+          "change": [
+            {"step": "serve", "add": {"item": "Pedro Ximénez sherry", "note": "for drizzling; amount not given"}},
+            {"step": "serve", "replace": ["between cuts for neat slices.", "between cuts for neat slices. Drizzle the slices with the sherry."]}
+          ]
+        },
+        {"says": "One reader serves it with a morello cherry compote, for extra zing.", "tried": ["live.59"]},
+        {"says": "One reader served it from its burnt parchment in the middle of the table, and everyone was astonished at how good it was.", "tried": [8]},
+        {"says": "One reader pointed out that if eggs are lighter than water, 220 g of eggs should be more than 200 ml, and asked how many grams to use. There was no answer.", "said": ["live.49"]}
+      ]
+    }
+  ],
+  "readersSkipped": [1, 3, 4, 5, 7, 10, "live.44", "live.45", "live.46", "live.47", "live.48", "live.51", "live.53", "live.54", "live.55", "live.56", "live.57", "live.58", "live.61", "live.62", "live.63", "live.67", "live.68", "live.81"]
+}

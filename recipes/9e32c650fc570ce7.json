@@ -1,0 +1,105 @@
+{
+  "id": "9e32c650fc570ce7",
+  "sourceHash": "23ef7fa3b3c6",
+  "recipes": [
+    {
+      "name": "Easy Seeded Rye Bread",
+      "yield": "2 9-inch loaves",
+      "totalMinutes": 480,
+      "equipment": [
+        {"item": "stand mixer with a dough hook"},
+        {"item": "9-by-4-inch loaf pans", "qty": "2", "grows": true},
+        {"item": "instant-read thermometer"},
+        {"item": "wire rack"}
+      ],
+      "before": [
+        {
+          "title": "Plan ahead",
+          "text": "The dough rests in the refrigerator for at least 12 hours, or up to 6 days. On the day you bake, allow about 3 hours for it to warm up, 2 hours to bake, then 30 minutes in the pans and about 2 hours out of them to cool.",
+          "source": ["3.3", "4.1", "4.3", "5.1", "5.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "mix-dry",
+          "title": "Whisk the flours and seeds",
+          "instruction": "In a large bowl, whisk both flours with the cracked rye and the flaxseeds, sunflower seeds and sesame seeds.",
+          "ingredients": [
+            {"qty": "3 cups", "item": "rye flour", "note": "preferably organic"},
+            {"qty": "2 cups", "item": "whole-wheat flour"},
+            {"qty": "1 3/4 cups", "item": "cracked rye"},
+            {"qty": "1 1/2 cups", "item": "flaxseeds"},
+            {"qty": "1 cup", "item": "sunflower seeds", "note": "roasted and salted"},
+            {"qty": "3/4 cup", "item": "toasted sesame seeds"}
+          ],
+          "makes": "flour and seeds",
+          "source": ["1.1"]
+        },
+        {
+          "id": "mix-dough",
+          "title": "Mix the dough",
+          "instruction": "In the bowl of a stand mixer fitted with the dough hook, mix the water, buttermilk, beer, salt and yeast at low speed until combined. Add the flour and seeds and mix at medium-low speed until they are incorporated and the dough is the consistency of a thick cake batter, about 10 minutes.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"qty": "2 1/2 cups", "item": "water", "note": "cold"},
+            {"qty": "1 cup", "item": "buttermilk"},
+            {"qty": "2/3 cup", "item": "dubbel-style Belgian beer", "note": "such as Chimay Première"},
+            {"qty": "1 tablespoon", "item": "flaky sea salt"},
+            {"qty": "1 1/2 teaspoons", "item": "active dry yeast"},
+            {"from": "flour and seeds"}
+          ],
+          "makes": "rye dough",
+          "source": ["2.1", "2.2"]
+        },
+        {
+          "id": "chill-dough",
+          "title": "Fill the pans and refrigerate overnight",
+          "instruction": "Lightly grease {2} (9-by-4-inch) loaf pans with the oil or cooking spray. Divide the dough between the pans, about {=2 1/2 pounds} in each, and smooth the tops with a spatula. Cover loosely with plastic wrap and refrigerate overnight, at least 12 hours or up to 6 days.",
+          "minutes": {"wait": 720, "atLeast": true},
+          "ingredients": [
+            {"or": [{"item": "canola oil", "note": "for greasing"}, {"item": "nonstick cooking spray", "note": "for greasing"}]},
+            {"from": "rye dough"}
+          ],
+          "makes": "chilled loaves",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "warm-dough",
+          "title": "Warm the dough to 73°F, about 3 hours",
+          "instruction": "Take the loaf pans out of the refrigerator and let them stand at room temperature in a warm place until an instant-read thermometer inserted in the center of the dough reads 73°F, about 3 hours.",
+          "minutes": {"wait": 180},
+          "ingredients": [{"from": "chilled loaves"}],
+          "makes": "warmed loaves",
+          "source": ["4.1"]
+        },
+        {
+          "id": "bake-bread",
+          "title": "Bake 2 hours",
+          "instruction": "Heat the oven to 350°F. Unwrap the dough and bake for 2 hours, until the crust is a deep brown and an instant-read thermometer inserted in the center reads 200°F.",
+          "minutes": {"wait": 120},
+          "ingredients": [{"from": "warmed loaves"}],
+          "makes": "baked bread",
+          "source": ["4.2", "4.3"]
+        },
+        {
+          "id": "cool-bread",
+          "title": "Cool 30 minutes in the pans, then about 2 hours",
+          "instruction": "Transfer the loaf pans to a wire rack and let cool for 30 minutes. Carefully take the bread out of the pans and let it cool completely, about 2 hours.",
+          "minutes": {"wait": 150},
+          "ingredients": [{"from": "baked bread"}],
+          "source": ["5.1", "5.2"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "The bread sits beautifully at room temperature for a few days. Wrapped in foil, it can be kept for up to 1 week.", "source": ["page.2.2", "page.20"]},
+        {"title": "Cracked rye", "text": "Cracked rye can be found at some health food stores and online.", "source": ["page.21"]},
+        {
+          "title": "The bread",
+          "text": "This dense, extra-seedy rye bread comes from the Danish chef Claus Meyer. It is incredibly moist, and a thick, crusty slice is perfect for avocado toast.",
+          "source": ["intro.1", "page.2"]
+        }
+      ],
+      "readers": [{"says": "One reader found the bread very easy to make.", "tried": [1]}, {"says": "One reader loved how moist the bread is.", "tried": [2]}]
+    }
+  ]
+}

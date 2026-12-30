@@ -1,0 +1,111 @@
+{
+  "id": "e30fa34758e4622f",
+  "sourceHash": "9c297f1e0330",
+  "misfits": [
+    {
+      "source": "Add 2 tablespoons of the oil, then add 1/2 of the chorizo … 1/2 cup of the water … Repeat with the remaining ingredients.",
+      "problem": "A row cannot hold both the total and the share for one batch.",
+      "did": "Gave the total in each row with \"half for each batch\" in the note, and the share for one batch in the instruction. The sauce row says half, because \"about half\" cannot be read there."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Quicker Spicy Rice Cakes",
+      "yield": "Serves 4",
+      "equipment": [{"item": "large skillet or wok, or two to cook both batches at once"}],
+      "steps": [
+        {
+          "id": "soak-rice-cakes",
+          "part": "Rice cakes",
+          "title": "Soak the rice cakes for about 1 hour",
+          "instruction": "Put the rice cakes in a large bowl, breaking them up as you go if they seem stuck together. Add water to cover and let them sit for about 1 hour, then drain.",
+          "minutes": {"wait": 60},
+          "ingredients": [
+            {"qty": "1 package", "also": ["about 1 pound", "4 cups"], "item": "Korean rice cakes", "note": "refrigerated, coin-shaped"},
+            {"item": "water", "note": "to cover"}
+          ],
+          "makes": "soaked rice cakes",
+          "source": ["1.1", "1.2", "3.1"]
+        },
+        {
+          "id": "make-sauce",
+          "during": "soak-rice-cakes",
+          "part": "Sweet and spicy sauce",
+          "title": "Make the sauce",
+          "instruction": "In a medium bowl, whisk the gochujang, mirin and sake to combine. Add the tamari or soy sauce, ginger and garlic, and whisk again until smooth. Keep it covered in the refrigerator until you are ready to use it.",
+          "ingredients": [
+            {"qty": "1/2 cup", "item": "gochujang", "note": "Korean chile paste"},
+            {"qty": "1/2 cup", "item": "mirin"},
+            {"qty": "1/2 cup", "item": "sake"},
+            {"or": [{"qty": "3 tablespoons", "item": "tamari"}, {"qty": "3 tablespoons", "item": "soy sauce"}]},
+            {"qty": "1 teaspoon", "item": "fresh ginger", "note": "peeled and finely grated"},
+            {"qty": "1 teaspoon", "item": "garlic", "note": "finely grated"}
+          ],
+          "makes": "sauce",
+          "source": ["1.3", "2.1", "2.2", "2.3", "page.20"]
+        },
+        {
+          "id": "brown-batch",
+          "part": "Rice cakes",
+          "title": "Brown the first of two batches",
+          "instruction": "Heat a large skillet or wok over medium-high heat. Add {=2 tablespoons} of the oil, then put half of the chorizo on one side of the pan and press it into a 3/4-inch-thick patty. Add half of the rice cakes to the rest of the pan, breaking them up with your hands as you drop them in. There should be enough oil that you see it bubbling around the edges of the ingredients, so you may need a bit more, depending on the size of your pan. Cook undisturbed until the chorizo is cooked on the bottom and the rice cakes have begun to brown lightly, about 3 minutes. Toss everything, breaking up the rice cakes and chorizo a little with a wooden spoon, and adding more oil if necessary to keep a thin layer across the bottom of the pan. Cook 3 minutes more.",
+          "minutes": {"active": 6, "per": "batch"},
+          "ingredients": [
+            {"qty": "4 tablespoons", "item": "canola oil", "note": "half for each batch, plus more as needed"},
+            {"qty": "1 pound", "item": "fresh Mexican chorizo", "note": "casings removed; half for each batch"},
+            {"from": "soaked rice cakes", "qty": "half"}
+          ],
+          "asides": [{"kind": "or", "text": "To cook both batches at once, use two pans and follow the same directions in each."}],
+          "makes": "browned rice cakes and chorizo",
+          "source": ["3.2", "4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7", "4.8", "6.1"]
+        },
+        {
+          "id": "sauce-and-serve",
+          "part": "Rice cakes",
+          "title": "Add the sauce and serve",
+          "instruction": "Add half of the mustard greens, about half of the sauce and {=1/2 cup} of the water, and stir to combine. Cook until the sauce has thickened, the chorizo is cooked through and the rice cakes begin to separate from each other, another 3 to 5 minutes. Divide between two Asian-style noodle bowls, garnish with half of the scallions and serve immediately.",
+          "minutes": {"active": 3, "per": "batch"},
+          "ingredients": [
+            {"from": "browned rice cakes and chorizo"},
+            {"qty": "1 cup", "item": "fermented Chinese mustard greens", "note": "finely chopped; half for each batch"},
+            {"from": "sauce", "qty": "half"},
+            {"qty": "1 cup", "item": "water", "note": "half for each batch"},
+            {"qty": "4 medium", "item": "scallions", "note": "green parts only, thinly sliced; half for each batch"}
+          ],
+          "asides": [
+            {
+              "kind": "repeat",
+              "text": "If you are using one pan, clean it out quickly. Then cook the second batch the same way with the rest of the ingredients, starting from “Brown the first of two batches”."
+            }
+          ],
+          "source": ["5.1", "5.2", "5.3", "3.2"]
+        }
+      ],
+      "notes": [
+        {"title": "Make ahead", "text": "The sauce can be made ahead and stored in the refrigerator for up to 1 month.", "source": ["page.30"]},
+        {
+          "title": "Extra sauce",
+          "text": "The author suggests making double the sauce you need and using it as a condiment. Mix it into mayo for sandwiches or burgers, drizzle it over eggs, or serve it as a dip with fried chicken or chicken fingers. Or keep it in the back of the fridge for a few days, to make this dish again.",
+          "source": ["page.9"]
+        },
+        {"title": "Storing", "text": "Leftovers keep in an airtight container in the refrigerator for up to 4 days.", "source": ["page.32"]},
+        {
+          "title": "Korean rice cakes",
+          "text": "These oblong coins made from rice come in vacuum-sealed packages, in the refrigerated noodle section of Asian grocery stores. They are symbols of money in Korea.",
+          "source": ["page.29"]
+        },
+        {
+          "title": "Chorizo and mustard greens",
+          "text": "If you can’t find bulk chorizo, take links out of their casings. Fermented mustard greens, which give the rice cakes a bit of sour funk, are in the refrigerated section of Asian grocery stores, often under their Japanese name, takana zuke. The author keeps rice cakes and mustard greens in the fridge and chorizo in the freezer, so this is as easy to make as spaghetti.",
+          "source": ["page.8"]
+        },
+        {"title": "Gluten-free", "text": "To make this gluten-free, make sure the sake is gluten-free, and use tamari.", "source": ["page.31"]},
+        {
+          "title": "Where it comes from",
+          "text": "This is a quicker version of a dish from Joule, in Seattle, where the rice cakes are served a little crunchy instead of soft, with an extra-spicy sauce. The original, in Rachel Yang’s book “My Rice Bowl”, uses homemade chorizo and mustard greens that take a week to ferment.",
+          "source": ["page.6", "page.7", "page.8"]
+        }
+      ]
+    }
+  ]
+}

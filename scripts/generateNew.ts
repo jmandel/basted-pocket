@@ -75,7 +75,7 @@ const card = (e: Entry): Card => ({
 
 /** Counts people, not comments, since some comment more than once. */
 function people(f: Finding, notes: Note[]): string {
-  const count = (list: Finding['tried']) => new Set((list ?? []).map(n => (typeof n === 'number' ? notes[n - 1]?.author ?? n : n))).size;
+  const count = (list: Finding['tried']) => new Set((list ?? []).map(c => [c].flat()[0]!).map(n => (typeof n === 'number' ? notes[n - 1]?.author ?? n : n))).size;
   const [tried, said, against] = [count(f.tried), count(f.said), count(f.against)];
   return [tried && `${tried} tried it`, said && `${said} ${tried ? 'more ' : ''}mentioned it`, against && `${against} ${against === 1 ? 'disagrees' : 'disagree'}`].filter(Boolean).join(', ');
 }

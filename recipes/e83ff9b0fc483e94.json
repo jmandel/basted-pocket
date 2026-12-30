@@ -1,0 +1,178 @@
+{
+  "id": "e83ff9b0fc483e94",
+  "sourceHash": "dd8d875d62a3",
+  "misfits": [
+    {
+      "source": "1 batch Matcha Shokupan dough … Make the Matcha Shokupan dough according to the recipe.",
+      "problem": "An ingredient that is another recipe on the same site. It is also in this collection (870e84c8a8c4a88c), but nothing can link to it, and its ingredients are missing from the shopping list.",
+      "did": "Listed \"matcha shokupan dough\" and said that it is a separate recipe."
+    },
+    {
+      "source": "You can make larger or smaller buns, by dividing the dough into 4's or 8's.",
+      "problem": "Another way to do one step, away from the step. No baking time is given for the other sizes.",
+      "did": "Put it in an \"or\" aside at the cutting step."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Matcha Black Sesame Rolls",
+      "yield": "Serves 6",
+      "totalMinutes": 145,
+      "equipment": [
+        {"item": "rolling pin"},
+        {"item": "offset spatula"},
+        {"item": "sharp serrated knife"},
+        {"item": "baking pan, lined with parchment paper", "qty": "1", "grows": true},
+        {"item": "wire cooling rack"}
+      ],
+      "before": [
+        {"title": "Make the dough first", "text": "The matcha shokupan dough is a separate recipe, also from Sift & Simmer. It is made with tangzhong, which gives the buns a tender, light texture that keeps well for a few days.", "source": ["1.1", "page.11", "page.14"]},
+        {"title": "Weigh the ingredients", "text": "For accuracy, use the metric weights when they are given.", "source": ["page.53"]}
+      ],
+      "steps": [
+        {
+          "id": "make-dough",
+          "part": "Dough",
+          "title": "Make the matcha shokupan dough",
+          "instruction": "Make the matcha shokupan dough according to its own recipe, and let it rise.",
+          "ingredients": [{"qty": "1 batch", "item": "matcha shokupan dough", "note": "a separate recipe"}],
+          "makes": "risen matcha dough",
+          "source": ["1.1", "3.1"]
+        },
+        {
+          "id": "make-filling",
+          "part": "Black sesame filling",
+          "title": "Make the black sesame filling",
+          "instruction": "In a small bowl, combine the sesame paste or tahini, the sugar and the black sesame powder. The mixture will be quite thick. If it is too thick, loosen it with a little of the natural oil from the sesame paste. Set aside.",
+          "ingredients": [
+            {"or": [{"qty": "50 ml", "item": "Chinese sesame paste"}, {"qty": "50 ml", "item": "tahini"}]},
+            {"qty": "50 g", "item": "granulated sugar"},
+            {"qty": "30 g", "item": "black sesame powder"}
+          ],
+          "asides": [{"kind": "or", "text": "To make your own black sesame powder, grind black sesame seeds in a coffee grinder until powdery. Be careful not to grind them too far."}],
+          "makes": "black sesame filling",
+          "source": ["2.1", "2.2", "2.3", "2.4", "page.17"]
+        },
+        {
+          "id": "roll-out-dough",
+          "part": "Buns",
+          "title": "Roll out the dough",
+          "instruction": "Once the dough has risen, deflate it and transfer it to a work surface. Use a rolling pin to roll it into a rectangle, approximately 13 by 9 inches.",
+          "ingredients": [{"from": "risen matcha dough"}],
+          "makes": "rectangle of dough",
+          "source": ["3.1", "3.2"]
+        },
+        {
+          "id": "fill-and-roll",
+          "part": "Buns",
+          "title": "Spread the filling and roll up",
+          "instruction": "Turn the dough so that a long edge faces you. Spread the black sesame filling evenly over it with an offset spatula. Starting from one end, roll the dough up into a long log.",
+          "ingredients": [{"from": "rectangle of dough"}, {"from": "black sesame filling"}],
+          "makes": "filled log",
+          "source": ["4.1", "5.1", "page.24"]
+        },
+        {
+          "id": "cut-buns",
+          "part": "Buns",
+          "title": "Cut into {6} buns",
+          "instruction": "With a sharp serrated knife, cut the log into {6} even pieces. Place them cut side up, with the swirl showing, on a baking pan lined with parchment paper.",
+          "ingredients": [{"from": "filled log"}],
+          "asides": [{"kind": "or", "text": "For larger or smaller buns, divide the dough into {4} or {8}."}],
+          "makes": "shaped buns",
+          "source": ["6.1", "7.1", "page.36"]
+        },
+        {
+          "id": "proof-buns",
+          "part": "Buns",
+          "title": "Let the buns rise until almost doubled",
+          "instruction": "Cover the buns loosely with plastic wrap. Leave them in a warm place until they have almost doubled in size.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "shaped buns"}],
+          "asides": [{"kind": "know", "text": "To test whether the dough has risen enough, make a small indentation in it. If it bounces back quickly, it needs a little more time. If it fills back in slowly, it is ready for the oven. If the indentation stays, it might be overproofed, so get it into the oven right away."}],
+          "makes": "puffy buns",
+          "source": ["7.2", "page.38", "page.39", "page.40", "page.41"]
+        },
+        {
+          "id": "heat-oven",
+          "during": "proof-buns",
+          "part": "Buns",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 350°F (177°C).",
+          "source": ["8.1"]
+        },
+        {
+          "id": "bake-buns",
+          "part": "Buns",
+          "title": "Bake 20 to 22 minutes",
+          "instruction": "Once the buns are puffy, take off the plastic wrap and bake them at 350°F (177°C) for 20 to 22 minutes. If the tops are browning too quickly, cover them with foil halfway through.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"from": "puffy buns"}],
+          "makes": "baked buns",
+          "source": ["9.1", "9.2"]
+        },
+        {
+          "id": "cool-buns",
+          "part": "Buns",
+          "title": "Cool the buns completely",
+          "instruction": "Take the buns out of the oven and let them cool on a wire rack. Make sure they are completely cool before you add the glaze.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "baked buns"}],
+          "makes": "cooled buns",
+          "source": ["10.1", "11.1"]
+        },
+        {
+          "id": "make-glaze",
+          "part": "Matcha glaze",
+          "title": "Make the matcha glaze",
+          "instruction": "In a bowl, combine the matcha, confectioners’ sugar and milk, and stir well. Adjust the milk, the sugar or both until the glaze is as thick or thin as you like. For even more flavor, stir in a little vanilla.",
+          "ingredients": [
+            {"qty": "1 teaspoon", "item": "matcha", "note": "sifted"},
+            {"qty": "2 to 3 tablespoons", "item": "confectioners’ sugar"},
+            {"qty": "1 to 2 teaspoons", "item": "whole milk", "note": "or to your desired consistency"},
+            {"item": "vanilla extract", "note": "a little, for even more flavor", "optional": true}
+          ],
+          "makes": "matcha glaze",
+          "source": ["12.1", "12.2", "12.3", "page.37"]
+        },
+        {
+          "id": "glaze-buns",
+          "part": "Matcha glaze",
+          "title": "Drizzle the glaze over the buns",
+          "instruction": "Drizzle the matcha glaze over the top of the cooled buns.",
+          "ingredients": [{"from": "matcha glaze"}, {"from": "cooled buns"}],
+          "source": ["13.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "Store unglazed rolls in an airtight container at room temperature for up to 3 days. Glazed rolls can also be kept at room temperature, but the glaze may begin to weep the following day.", "source": ["page.32", "page.33"]},
+        {"title": "Freezing", "text": "Freeze unglazed rolls in a freezer-safe bag for up to 1 month. Warm them up before serving, then add the glaze if you like.", "source": ["page.34", "page.35"]},
+        {"title": "Reheating", "text": "Microwave the rolls for 15 to 20 seconds, or until lightly warmed through. If they are glazed, the icing will melt a little.", "source": ["page.31"]},
+        {"title": "Serving", "text": "Pair the rolls with a black sesame latte, a matcha latte or a hojicha latte.", "source": ["page.30"]},
+        {
+          "title": "Sesame paste and powder",
+          "text": "Chinese sesame paste is made from toasted white sesame seeds. It is darker and browner than tahini, with a nuttier flavor. You can find it and black sesame powder at Asian supermarkets or large grocery stores.",
+          "source": ["page.16", "page.18"]
+        },
+        {"title": "The flavor", "text": "These are a twist on cinnamon buns. The filling tastes like Chinese black sesame soup, and the dough is flavored with matcha.", "source": ["intro.1", "intro.2", "page.10", "page.12"]}
+      ],
+      "readers": [
+        {
+          "says": "Asked how to make the filling with just the black sesame powder, the author, Michelle, says you could leave out the tahini. She found, though, that the paste really helps the powder stick to the buns and not leak all over.",
+          "said": ["live.13"]
+        },
+        {
+          "says": "To make the filling without tahini, the author, Michelle, says you can use honey in its place and leave out the granulated sugar.",
+          "said": ["live.13"],
+          "change": [
+            {"step": "make-filling", "item": "tahini", "remove": true},
+            {"step": "make-filling", "add": {"item": "honey", "note": "in place of the sesame paste, amount not given"}},
+            {"step": "make-filling", "item": "granulated sugar", "remove": true},
+            {"step": "make-filling", "replace": ["combine the sesame paste or tahini, the sugar and the black sesame powder.", "combine the honey and the black sesame powder."]},
+            {"step": "make-filling", "replace": [" If it is too thick, loosen it with a little of the natural oil from the sesame paste.", ""]}
+          ]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 2, 3, 4]
+}

@@ -1,0 +1,355 @@
+{
+  "id": "010d4e3eefd281b8",
+  "sourceHash": "9aa6690e9abe",
+  "misfits": [
+    {
+      "source": "1kg swiss chard, stalks removed … (480g) / 3 preserved lemons (80g), inner parts discarded and skin finely sliced (45g) / 2 large vine tomatoes (220g), roughly grated and skins discarded (120g)",
+      "problem": "A weight before preparation and a much smaller one after it. \"also\" is for the same amount said another way, and no amount may go in a note.",
+      "did": "Put both weights in \"also\", and said in the note which one is after preparation. Did the same for the drained kidney beans and butter beans."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Tamarind Greens and Mung Beans with Turmeric Oil",
+      "yield": "Serves 4",
+      "totalMinutes": 110,
+      "equipment": [{"item": "large sauté pan with a lid", "qty": "1"}, {"item": "small frying pan", "qty": "1"}, {"item": "mortar and pestle"}],
+      "steps": [
+        {
+          "id": "soak-mung-beans",
+          "title": "Soak the mung beans at least 1 hour",
+          "instruction": "Soak the mung beans in cold water for at least 1 hour, then drain them.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [{"qty": "120 g", "item": "mung beans", "note": "to soak for at least 1 hour"}, {"item": "water", "note": "cold, for soaking"}],
+          "makes": "soaked mung beans",
+          "source": ["page.11"]
+        },
+        {
+          "id": "brown-onions",
+          "title": "Brown the onions",
+          "instruction": "Put a large sauté pan that has a lid over medium-high heat and add the oil. Once it is hot, add the onions. Cook, stirring occasionally, until soft and browned, 15 to 18 minutes. Transfer a third of the onions to a bowl and set them aside for serving.",
+          "minutes": {"active": 15},
+          "ingredients": [
+            {"qty": "4 tablespoons", "item": "olive oil"},
+            {"qty": "2 large", "also": "420 g", "item": "onions", "note": "peeled and thinly sliced, weighed after peeling"}
+          ],
+          "makes": ["onions in the pan", "reserved onions"],
+          "source": ["1.1", "1.2", "2.1", "page.6"]
+        },
+        {
+          "id": "fry-spices",
+          "title": "Fry the garlic, chile and spices",
+          "instruction": "Add the crushed garlic, chiles, cumin, curry powder and tomato paste to the onions in the pan. Cook, stirring, until fragrant, about a minute more.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "onions in the pan"},
+            {"qty": "5 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "2", "also": "about 25 g", "item": "green chiles", "note": "finely chopped, seeds and all"},
+            {"qty": "2 teaspoons", "item": "cumin seeds", "note": "roughly crushed in a mortar"},
+            {"qty": "1 teaspoon", "item": "curry powder", "note": "mild"},
+            {"qty": "1 tablespoon", "item": "tomato paste"}
+          ],
+          "makes": "spiced onions",
+          "source": ["2.1"]
+        },
+        {
+          "id": "simmer-mung-beans",
+          "title": "Simmer the mung beans 30 to 35 minutes",
+          "instruction": "Add the drained mung beans and the water and bring to a boil. Turn the heat down to medium, cover and simmer gently, stirring occasionally, until the beans have softened but still hold their shape, 30 to 35 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "spiced onions"}, {"from": "soaked mung beans"}, {"qty": "800 ml", "item": "water"}],
+          "makes": "simmered mung beans",
+          "source": ["3.1"]
+        },
+        {
+          "id": "cook-chard",
+          "title": "Add the chard and cook, covered, 10 minutes",
+          "instruction": "Add the shredded chard leaves, sugar, salt and a good grind of pepper. Put the lid back on and cook for another 10 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "simmered mung beans"},
+            {"qty": "1 kg", "also": "about 480 g", "item": "Swiss chard", "note": "stalks removed and saved for another use, leaves roughly shredded; the second weight is the leaves alone"},
+            {"qty": "1 teaspoon", "item": "superfine sugar"},
+            {"qty": "1 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "beans and chard",
+          "source": ["4.1", "page.12"]
+        },
+        {
+          "id": "thicken",
+          "title": "Uncover and thicken 10 minutes more",
+          "instruction": "Take off the lid and cook until the chard has softened and the liquid has thickened, 10 minutes more. Stir in the tamarind and the chopped cilantro, and keep warm over low heat until you are ready to serve.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"from": "beans and chard"},
+            {"qty": "3 tablespoons", "item": "tamarind paste"},
+            {"qty": "40 g", "item": "cilantro", "note": "roughly chopped"}
+          ],
+          "makes": "tamarind beans and greens",
+          "source": ["4.2", "4.3"]
+        },
+        {
+          "id": "make-turmeric-oil",
+          "during": "thicken",
+          "title": "Make the garlic and turmeric oil",
+          "instruction": "In the last 10 or so minutes of cooking, put the oil and the sliced garlic in a small frying pan over medium heat. Cook, stirring occasionally, until the garlic is lightly golden, about 12 minutes. Stir in the turmeric and the chile flakes, if using, and turn off the heat.",
+          "minutes": {"active": 12},
+          "ingredients": [
+            {"qty": "3 tablespoons", "item": "olive oil"},
+            {"qty": "5 cloves", "item": "garlic", "note": "peeled and thinly sliced"},
+            {"qty": "1/2 teaspoon", "item": "ground turmeric"},
+            {"qty": "1/2 teaspoon", "item": "chile flakes", "optional": true}
+          ],
+          "makes": "crisp garlic in turmeric oil",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Top and serve warm",
+          "instruction": "Transfer the bean mixture to a large, shallow bowl and squeeze the lemon half over it. Top with spoonfuls of yogurt, then the reserved onions, then spoon over the crisp garlic slices and their oil. Garnish with the cilantro leaves and serve warm.",
+          "ingredients": [
+            {"from": "tamarind beans and greens"},
+            {"qty": "1/2", "item": "lemon"},
+            {"qty": "130 g", "item": "Greek yogurt"},
+            {"from": "reserved onions"},
+            {"from": "crisp garlic in turmeric oil"},
+            {"qty": "1 handful", "item": "cilantro", "note": "picked leaves"}
+          ],
+          "source": ["6.1", "6.2", "6.3"]
+        }
+      ],
+      "notes": [
+        {"title": "Serving", "text": "Serve it as a vegetarian main with fluffy white rice or flatbread, or as a side to all sorts of things, such as pan-fried tofu or grilled shrimp.", "source": ["intro.2", "page.5"]},
+        {"title": "The flavors", "text": "The dish echoes the flavors of southern Iran, with a few additions and tweaks.", "source": ["intro.1"]}
+      ]
+    },
+    {
+      "name": "Lamb Shanks with Beluga Lentils and Apricots",
+      "yield": "Serves 4",
+      "totalMinutes": 240,
+      "buy": [{"qty": "3", "item": "lime", "note": "zest finely grated, then juiced", "gives": ["lime zest", "lime juice"]}],
+      "equipment": [{"item": "large ovenproof cast-iron pot with a lid", "qty": "1"}, {"item": "tongs"}],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "part": "Lamb and lentils",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven to 390°F (200°C).",
+          "source": ["7.1"]
+        },
+        {
+          "id": "sear-shanks",
+          "part": "Lamb and lentils",
+          "title": "Sear the lamb shanks",
+          "instruction": "Season the lamb shanks with the salt. Melt the ghee over high heat in a large, ovenproof cast-iron pot that has a lid. Sear the shanks in the hot fat, turning them as necessary, until golden all around, about 6 minutes. Transfer them to a plate and leave the pot to cool slightly.",
+          "minutes": {"active": 6},
+          "ingredients": [
+            {"qty": "2", "also": "800 g", "item": "lamb shanks"},
+            {"qty": "1/2 teaspoon", "item": "salt"},
+            {"qty": "2 tablespoons", "item": "ghee"}
+          ],
+          "makes": ["seared shanks", "fat in the pot"],
+          "source": ["7.2", "8.1", "8.2"]
+        },
+        {
+          "id": "cook-aromatics",
+          "part": "Lamb and lentils",
+          "title": "Sauté the ginger, garlic and chiles",
+          "instruction": "Put the pot back over medium heat and add the ginger, garlic and chiles. Sauté, stirring occasionally, until fragrant, about 3 minutes.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "fat in the pot"},
+            {"qty": "30 g", "item": "fresh ginger", "note": "peeled and finely grated"},
+            {"qty": "6 cloves", "item": "garlic", "note": "peeled and crushed"},
+            {"qty": "2", "also": "about 20 g", "item": "green chiles", "note": "finely chopped, seeds and all"}
+          ],
+          "makes": "sautéed aromatics",
+          "source": ["9.1"]
+        },
+        {
+          "id": "cook-onion-and-spices",
+          "part": "Lamb and lentils",
+          "title": "Add the onion, then the spices",
+          "instruction": "Add the onion and cook, stirring, for 3 minutes more. Add the garam masala, cumin and tomato paste, and cook until the oil separates, another 5 minutes.",
+          "minutes": {"active": 8},
+          "ingredients": [
+            {"from": "sautéed aromatics"},
+            {"qty": "1", "also": "about 180 g", "item": "onion", "note": "peeled and finely chopped"},
+            {"qty": "2 teaspoons", "item": "garam masala"},
+            {"qty": "1 teaspoon", "item": "ground cumin"},
+            {"qty": "50 g", "item": "tomato paste"}
+          ],
+          "makes": "spice base",
+          "source": ["10.1"]
+        },
+        {
+          "id": "bake-shanks",
+          "part": "Lamb and lentils",
+          "title": "Bake the shanks, covered, 90 minutes",
+          "instruction": "Return the shanks to the pot, add the quartered apricots and the water, and bring to a boil. Cover the pot, transfer it to the oven and bake for 90 minutes.",
+          "minutes": {"wait": 90},
+          "ingredients": [
+            {"from": "spice base"},
+            {"from": "seared shanks"},
+            {"qty": "100 g", "item": "dried apricots", "note": "soft-dried, quartered"},
+            {"qty": "1 1/4 liters", "item": "water"}
+          ],
+          "makes": "half-cooked shanks",
+          "source": ["11.1", "11.2"]
+        },
+        {
+          "id": "add-lentils",
+          "part": "Lamb and lentils",
+          "title": "Stir in the lentils and beans",
+          "instruction": "Take the pot out of the oven. Use tongs to gently lift out the shanks and put them on a plate. Stir the lentils, beans, cream, sugar, salt and a good grind of pepper into the pot, then return the shanks to it.",
+          "ingredients": [
+            {"from": "half-cooked shanks"},
+            {"qty": "220 g", "item": "beluga lentils", "note": "dried"},
+            {"qty": "1 (400 g) can", "also": "about 240 g", "item": "canned kidney beans", "note": "in water, drained; the second weight is after draining"},
+            {"qty": "50 ml", "item": "heavy cream"},
+            {"qty": "1 teaspoon", "item": "superfine sugar"},
+            {"qty": "3/4 teaspoon", "item": "salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "shanks with lentils",
+          "source": ["12.1", "12.2", "page.33"]
+        },
+        {
+          "id": "bake-with-lentils",
+          "part": "Lamb and lentils",
+          "title": "Bake, covered, 90 minutes more",
+          "instruction": "Cover the pot again and bake until the lamb is fork-tender and the lentils are soft, another 90 minutes. Give it all a good stir halfway through, and add a splash more water if the sauce is too thick. Stir in the ghee and set aside.",
+          "minutes": {"wait": 90},
+          "ingredients": [
+            {"from": "shanks with lentils"},
+            {"item": "water", "note": "a splash more, if the sauce is too thick"},
+            {"qty": "1 tablespoon", "item": "ghee"}
+          ],
+          "makes": "lamb and lentils",
+          "source": ["13.1", "13.2"]
+        },
+        {
+          "id": "soak-apricots",
+          "during": "bake-with-lentils",
+          "part": "Apricot salsa",
+          "title": "Soak the apricots 20 minutes",
+          "instruction": "Soak the chopped apricots in hot water for 20 minutes.",
+          "minutes": {"wait": 20},
+          "ingredients": [{"qty": "80 g", "item": "dried apricots", "note": "soft-dried, roughly chopped"}, {"item": "water", "note": "hot, for soaking"}],
+          "makes": "soaked apricots",
+          "source": ["page.36"]
+        },
+        {
+          "id": "make-salsa",
+          "during": "bake-with-lentils",
+          "part": "Apricot salsa",
+          "title": "Mix the apricot salsa",
+          "instruction": "Drain the apricots and put them in a medium bowl. Add the cilantro, lime juice, lime zest and oil, and toss to combine. Set aside.",
+          "ingredients": [
+            {"from": "soaked apricots"},
+            {"qty": "4 tablespoons", "also": "about 15 g", "item": "cilantro", "note": "roughly chopped"},
+            {"qty": "1 1/2 tablespoons", "item": "lime zest", "note": "finely grated"},
+            {"qty": "2 tablespoons", "item": "lime juice"},
+            {"qty": "3 tablespoons", "item": "olive oil"}
+          ],
+          "makes": "apricot salsa",
+          "source": ["14.1", "14.2"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Top with the salsa and serve",
+          "instruction": "Gently transfer the shanks to a plate. Spoon the lentil mixture onto a large, shallow platter, sprinkle it with the cumin and drizzle with the cream. Top with the shanks, spoon over the salsa and serve.",
+          "ingredients": [
+            {"from": "lamb and lentils"},
+            {"qty": "1 teaspoon", "item": "ground cumin"},
+            {"qty": "1 1/2 tablespoons", "item": "heavy cream"},
+            {"from": "apricot salsa"}
+          ],
+          "source": ["15.1", "15.2", "15.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Dal makhani",
+          "text": "This is inspired by dal makhani, a buttery Indian dish of black lentils and red kidney beans, made rich by the sheer amount of cream or ghee they are cooked in. This version is simpler and less rich, with added sweetness from the apricots.",
+          "source": ["page.24"]
+        }
+      ]
+    },
+    {
+      "name": "Butter Beans with Preserved Lemon, Chile and Herb Oil",
+      "yield": "Serves 4",
+      "totalMinutes": 540,
+      "equipment": [{"item": "medium sauté pan", "qty": "1"}, {"item": "mortar and pestle"}],
+      "before": [
+        {"title": "Make ahead", "text": "The flavors intensify with time, so ideally make the beans a day ahead, so that everything sits together overnight.", "source": ["page.46.2"]},
+        {"title": "The beans", "text": "Try to use good-quality jarred butter beans. They make a world of difference. The author likes the El Navarrico brand.", "source": ["page.46.4", "page.53"]}
+      ],
+      "steps": [
+        {
+          "id": "warm-aromatics",
+          "title": "Warm the oil gently for 25 minutes",
+          "instruction": "Put the garlic, chiles, coriander seeds, preserved lemon skin, thyme, rosemary, tomato paste, oil and flaky salt in a medium sauté pan over medium-low heat. Stir everything together and heat gently until very fragrant but not at all colored, 25 minutes. If the oil gets too hot, turn the heat down to low.",
+          "minutes": {"wait": 25},
+          "ingredients": [
+            {"qty": "5 cloves", "item": "garlic", "note": "peeled and finely chopped"},
+            {"qty": "2", "also": "30 g", "item": "red chiles", "note": "mild, finely chopped, seeds and all"},
+            {"qty": "1 tablespoon", "item": "coriander seeds", "note": "finely crushed in a mortar"},
+            {"qty": "3", "also": ["80 g", "about 45 g"], "item": "preserved lemons", "note": "inner parts discarded, skin finely sliced; the second weight is the skin alone"},
+            {"qty": "1 1/2 tablespoons", "item": "fresh thyme", "note": "leaves picked, then roughly chopped"},
+            {"qty": "4 sprigs", "item": "fresh rosemary"},
+            {"qty": "1 tablespoon", "item": "tomato paste"},
+            {"qty": "175 ml", "item": "olive oil"},
+            {"qty": "1/4 teaspoon", "item": "flaky sea salt"}
+          ],
+          "makes": "herb oil",
+          "source": ["16.1", "17.1", "page.50"]
+        },
+        {
+          "id": "heat-beans",
+          "title": "Heat the beans in the oil",
+          "instruction": "Stir in the butter beans, turn the heat up to medium and cook until the oil just starts to bubble, about 10 minutes. Turn off the heat.",
+          "minutes": {"active": 10},
+          "ingredients": [{"from": "herb oil"}, {"qty": "1 (700 g) jar", "also": "550 g", "item": "canned butter beans", "note": "large, good-quality ones from a jar, drained; the second weight is after draining"}],
+          "makes": "hot beans in oil",
+          "source": ["18.1", "18.2", "page.53"]
+        },
+        {
+          "id": "infuse-beans",
+          "title": "Infuse at least 1 hour, preferably overnight",
+          "instruction": "Leave the beans to infuse in the oil for at least 1 hour, and preferably overnight.",
+          "minutes": {"wait": 60, "atLeast": true},
+          "ingredients": [{"from": "hot beans in oil"}],
+          "makes": "infused beans",
+          "source": ["18.2"]
+        },
+        {
+          "id": "season-tomato",
+          "during": "infuse-beans",
+          "title": "Grate and season the tomatoes",
+          "instruction": "Roughly grate the tomatoes and discard the skins. Mix the grated tomato with the flaky salt and a good grind of pepper.",
+          "ingredients": [
+            {"qty": "2 large", "also": ["220 g", "about 120 g"], "item": "fresh tomatoes", "note": "on the vine, roughly grated, skins discarded; the second weight is after grating"},
+            {"qty": "1/2 teaspoon", "item": "flaky sea salt"},
+            {"item": "black pepper", "note": "a good grind"}
+          ],
+          "makes": "grated tomato",
+          "source": ["19.1", "page.54"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve at room temperature",
+          "instruction": "Pour the bean mixture into a shallow bowl. Spoon over the grated tomato, mixing it in a little in places. Serve at room temperature, with crusty bread to mop it all up.",
+          "ingredients": [{"from": "infused beans"}, {"from": "grated tomato"}, {"item": "bread", "note": "crusty, for serving"}],
+          "source": ["20.1", "page.46.5"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "Once made, the beans will keep in a sealed container in the fridge for up to 3 days.", "source": ["page.46.3"]},
+        {"title": "The flavors", "text": "The dish is inspired by the flavors of the Mediterranean.", "source": ["page.46.1"]}
+      ]
+    }
+  ]
+}

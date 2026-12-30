@@ -1,0 +1,258 @@
+{
+  "id": "989ea42eb590a78b",
+  "sourceHash": "9893a2d72fd7",
+  "recipes": [
+    {
+      "name": "Egg-in-a-Hole With Asparagus",
+      "yield": "Serves 2",
+      "totalMinutes": 30,
+      "equipment": [
+        {"item": "rimmed sheet pan", "qty": "1", "grows": true},
+        {"item": "2 1/2-inch cookie cutter", "note": "or a knife"}
+      ],
+      "before": [
+        {
+          "title": "The bread",
+          "text": "The key here is to use wide slices of bread, large enough to hold two eggs each. Choose slices from the middle of the loaf. If your slices are smaller, just use one egg in each.",
+          "source": ["intro.3", "intro.4"]
+        },
+        {
+          "title": "Doubling",
+          "text": "If you want to double the recipe, use two sheet pans, with the bread on one and the asparagus on the other.",
+          "source": ["intro.7"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "title": "Heat the oven and grease the pan",
+          "instruction": "Heat the oven to 425°F. Grease a rimmed sheet pan with the melted butter.",
+          "ingredients": [{"qty": "1 tablespoon", "item": "unsalted butter", "note": "melted and cooled"}],
+          "makes": "greased sheet pan",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "soak-bread",
+          "title": "Soak the bread",
+          "instruction": "In a large, shallow dish, whisk together the egg, milk, Parmesan, salt, pepper and melted butter. Add the bread and let it soak for about 2 minutes per side. It should be soft and soaked through, but not falling apart.",
+          "minutes": {"wait": 2, "per": "side"},
+          "ingredients": [
+            {"qty": "1 large", "item": "egg"},
+            {"qty": "1/3 cup", "item": "whole milk"},
+            {"qty": "1/4 cup", "item": "Parmesan", "note": "grated"},
+            {"qty": "1 large pinch", "item": "salt"},
+            {"qty": "1 large pinch", "item": "black pepper", "note": "freshly ground"},
+            {"qty": "1 tablespoon", "item": "unsalted butter", "note": "melted and cooled"},
+            {"qty": "2 slices", "item": "country white bread", "note": "wide and sturdy, such as sourdough or peasant bread, preferably from the middle of the loaf"}
+          ],
+          "makes": "soaked bread",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "cut-holes",
+          "title": "Cut the holes in the bread",
+          "instruction": "Arrange the soaked bread on one side of the greased sheet pan. Pour any soaking mixture left in the dish onto the slices. Using a cookie cutter or a knife, carefully cut {=2} holes, each 2 1/2 inches wide, in each slice, making {4} holes in total. Place the cut-out rounds on the pan alongside the slices.",
+          "ingredients": [{"from": "greased sheet pan"}, {"from": "soaked bread"}],
+          "makes": "bread on the pan",
+          "source": ["3.1", "3.2", "3.3", "3.4"]
+        },
+        {
+          "id": "add-asparagus",
+          "title": "Add the asparagus to the pan",
+          "instruction": "Put the asparagus, scallions, thyme, salt and pepper on the other side of the sheet pan. Drizzle the asparagus with the olive oil, toss well, and spread it into an even single layer.",
+          "ingredients": [
+            {"from": "bread on the pan"},
+            {"qty": "8 ounces", "item": "asparagus", "note": "trimmed"},
+            {"qty": "1 1/2", "item": "scallions", "note": "thinly sliced"},
+            {"qty": "3 sprigs", "item": "fresh thyme"},
+            {"qty": "1 large pinch", "item": "salt"},
+            {"qty": "1 large pinch", "item": "black pepper", "note": "freshly ground"},
+            {"qty": "1 tablespoon", "item": "extra-virgin olive oil"}
+          ],
+          "makes": "bread and asparagus on the pan",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "bake-bread",
+          "title": "Bake for 10 minutes",
+          "instruction": "Bake until the bread is golden on top, 10 minutes. If the asparagus is tender and browned by then, use tongs to move the stalks to a plate, and tent them with foil to keep them warm. Thick asparagus may need more time. If it does, leave it in the pan for the next bake.",
+          "minutes": {"wait": 10},
+          "ingredients": [{"from": "bread and asparagus on the pan"}],
+          "makes": "half-baked bread and asparagus",
+          "source": ["5.1", "5.2", "5.3"]
+        },
+        {
+          "id": "add-eggs",
+          "title": "Flip the bread and add the eggs",
+          "instruction": "Using a spatula, flip the bread slices and the cut-out rounds. Crack the eggs into the holes, one in each. They may overflow a bit, and that is OK. Season the eggs lightly with salt and pepper, then sprinkle the Parmesan on top of the eggs and bread.",
+          "ingredients": [
+            {"from": "half-baked bread and asparagus"},
+            {"qty": "4 large", "item": "eggs"},
+            {"item": "salt", "note": "to season the eggs lightly"},
+            {"item": "black pepper", "note": "freshly ground, to season the eggs lightly"},
+            {"qty": "2 tablespoons", "item": "Parmesan", "note": "grated"}
+          ],
+          "makes": "egg toasts, ready to bake",
+          "source": ["6.1", "6.2", "6.3", "6.4"]
+        },
+        {
+          "id": "bake-eggs",
+          "title": "Bake the eggs",
+          "instruction": "Return the pan to the oven and bake until the eggs are barely set, about 5 to 7 minutes. The yolks, and even some of the whites, should jiggle slightly. If the whites are still translucent, bake for another minute or two.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"from": "egg toasts, ready to bake"}],
+          "asides": [
+            {"kind": "careful", "text": "The eggs keep cooking on the sheet pan once it is out of the oven. If you like runny yolks, err on the side of taking them out early."}
+          ],
+          "makes": "egg toasts and asparagus",
+          "source": ["7.1", "7.2", "7.3", "7.4"]
+        },
+        {
+          "id": "serve",
+          "title": "Top the toasts and serve",
+          "instruction": "Put the egg toasts on plates. Discard the thyme sprigs, and top each toast with half of the asparagus. Garnish with the scallions.",
+          "ingredients": [
+            {"from": "egg toasts and asparagus"},
+            {"qty": "1 1/2", "item": "scallions", "note": "thinly sliced"}
+          ],
+          "source": ["8.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What it is",
+          "text": "This is a cross between savory Parmesan French toast and egg-in-a-hole, under a pile of roasted asparagus. It makes an easy, vegetable-focused brunch or light dinner, on a single sheet pan.",
+          "source": ["intro.1", "intro.2"]
+        },
+        {
+          "title": "Other vegetables",
+          "text": "Feel free to use other quick-roasting vegetables in place of the asparagus. Broccoli florets, halved cherry tomatoes, halved brussels sprouts or sliced mushrooms will all work equally well.",
+          "source": ["intro.5", "intro.6"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader’s eggs were way overcooked after 6 minutes. The yolks were hard, even though they took each piece of bread off the pan right away. The bread was also slightly scorched at the edges. They had used the upper middle rack.",
+          "tried": [10]
+        },
+        {
+          "says": "Next time, the reader whose eggs overcooked will set the oven to a slightly lower temperature and take the eggs out at 3 minutes.",
+          "said": [10],
+          "change": [
+            {"step": "heat-oven", "replace": ["Heat the oven to 425°F.", "Heat the oven to slightly lower than 425°F."]},
+            {"step": "bake-eggs", "replace": ["about 5 to 7 minutes", "about 3 minutes"]},
+            {"step": "bake-eggs", "minutes": {"wait": 3}}
+          ]
+        },
+        {
+          "says": "One reader forgot to bake and flip the bread before adding the eggs. They baked it for 20 minutes, and the egg was not runny, which was perfect for a fussy teenager.",
+          "tried": [2]
+        },
+        {
+          "says": "The bread stuck for two readers. One had covered the pan with foil, and the butter was not enough to stand up to the batter, though it did slightly better with the eggs. The other used parchment paper, and some plain slices were stuck to it when they were flipped at 10 minutes.",
+          "tried": [2, 4]
+        },
+        {
+          "says": "One reader baked it on parchment paper and skipped the butter, and there was essentially no cleanup. They might add some butter next time for flavor.",
+          "tried": [22],
+          "change": [
+            {"step": "heat-oven", "item": "unsalted butter", "remove": true},
+            {"step": "heat-oven", "replace": ["Heat the oven and grease the pan", "Heat the oven and line the pan"]},
+            {"step": "heat-oven", "replace": ["Grease a rimmed sheet pan with the melted butter.", "Line a rimmed sheet pan with parchment paper."]},
+            {"step": "heat-oven", "makes": "lined sheet pan"},
+            {"step": "cut-holes", "replace": ["the greased sheet pan", "the lined sheet pan"]},
+            {"step": "cut-holes", "item": "greased sheet pan", "remove": true},
+            {"step": "cut-holes", "add": {"from": "lined sheet pan"}}
+          ]
+        },
+        {
+          "says": "To make cleanup a breeze, one reader says to cover the pan with parchment paper, and then grease the paper with butter or olive oil.",
+          "said": [16],
+          "change": [
+            {"step": "heat-oven", "replace": ["Grease a rimmed sheet pan with the melted butter.", "Cover a rimmed sheet pan with parchment paper, then grease the paper with the melted butter."]}
+          ]
+        },
+        {
+          "says": "Readers made it with crusty rosemary bread, which was perfect, with leftover kalamata bread, and with a shelf-stable sourdough from Costco, bought so that the slices could be cut thicker. Dave’s Killer Bread, a multigrain bread with seeds, only had room for one hole.",
+          "tried": [2, 7, 10, 22]
+        },
+        {
+          "says": "You do not need a cookie cutter for the holes. Two readers used a juice glass, one of them for a fried version of their own. Another uses any glass or cup that fits the shape of the bread.",
+          "tried": [14, 25, 26]
+        },
+        {
+          "says": "One reader made this for one in an 8-inch cast-iron pan, using a little butter and a little olive oil. They put one egg in each slice, and reheated asparagus that was already roasted, sprinkled with thyme, in the toaster oven. It was a tight fit, but it worked.",
+          "tried": [14]
+        },
+        {
+          "says": "Several readers would make this on the stovetop instead. Some already fry eggs in bread that way, and one finds it delicious without all the extra effort. One, who has made Nigella’s toast in a nonstick pan, is sure this would work too and use a lot less energy. Another guesses it could be adapted, because they do not want the oven at 425°F in hot weather. None of them had tried it with this recipe.",
+          "said": [11, 13, 21, 27]
+        },
+        {
+          "says": "One reader has made their own version for years in a well-seasoned cast-iron pan. They add a generous amount of olive oil to the hot pan, then the bread, and crack in the egg. They grate Parmesan over it, flip it when the cheese has melted, and put Parmesan on the other side. It comes out when the eggs are fully set, with a slightly browned Parmesan crust and velvety eggs.",
+          "tried": [17]
+        },
+        {
+          "says": "One reader draped prosciutto over the asparagus when they flipped everything. It made a nice crisp, salty addition.",
+          "tried": [28],
+          "change": [
+            {"step": "add-eggs", "add": {"item": "prosciutto", "note": "amount not given"}},
+            {"step": "add-eggs", "replace": ["flip the bread slices and the cut-out rounds.", "flip the bread slices and the cut-out rounds. Drape the prosciutto over the asparagus."]}
+          ]
+        },
+        {
+          "says": "One reader would put more Parmesan in the soaking mixture next time, and perhaps mustard, though they are not sure about that. They think a plain green salad with a mustard vinaigrette on the side might do instead.",
+          "said": [28]
+        },
+        {
+          "says": "One reader used ramps in place of the scallions, because they were in season, and really enjoyed the dish.",
+          "tried": [4],
+          "change": [
+            {"step": "add-asparagus", "item": "scallions", "set": {"item": "ramps", "qty": null, "note": "amount not given"}},
+            {"step": "add-asparagus", "replace": ["the asparagus, scallions, thyme", "the asparagus, ramps, thyme"]},
+            {"step": "serve", "item": "scallions", "set": {"item": "ramps", "qty": null, "note": "amount not given"}},
+            {"step": "serve", "replace": ["Garnish with the scallions.", "Garnish with the ramps."]}
+          ]
+        },
+        {
+          "says": "Oven-roasted asparagus comes out crunchier than one reader likes, so they think they would parboil it first.",
+          "said": [18]
+        },
+        {
+          "says": "Another reader who does not like crunchy asparagus puts it on a piece of foil, and folds a couple of inches of the foil over the tips. That keeps the tips from charring while the uncovered stalks cook until tender.",
+          "tried": [19],
+          "change": [
+            {"step": "add-asparagus", "replace": ["Put the asparagus, scallions, thyme, salt and pepper on the other side of the sheet pan.", "Lay a piece of foil on the other side of the sheet pan, and put the asparagus, scallions, thyme, salt and pepper on it."]},
+            {"step": "add-asparagus", "replace": ["spread it into an even single layer.", "spread it into an even single layer. Fold a couple of inches of the foil over the asparagus tips."]}
+          ]
+        },
+        {
+          "says": "One reader prefers very skinny stalks of spring asparagus, with the tough bottoms trimmed off, because they cook very quickly in the oven. They find the fat stalks too stringy.",
+          "tried": [24]
+        },
+        {
+          "says": "One reader drizzled hollandaise sauce all over it, and it was amazing.",
+          "tried": [6],
+          "change": [
+            {"step": "serve", "add": {"item": "hollandaise sauce", "note": "amount not given"}},
+            {"step": "serve", "replace": ["Garnish with the scallions.", "Drizzle the hollandaise sauce all over, and garnish with the scallions."]}
+          ]
+        },
+        {
+          "says": "One reader suggests spreading the cut-out rounds with cream cheese and topping them with berries or marmalade, as a contrast to the savory eggs and asparagus.",
+          "said": [3]
+        },
+        {"says": "One reader served it for brunch on rice, with a soft poached egg.", "tried": [8]},
+        {
+          "says": "To save the hassle, one reader says, you could make soft-boiled eggs instead. Very cold eggs in a pot of boiling water for 7 1/2 to 8 minutes have a runny center and a firm white, and peel easily.",
+          "said": [9]
+        },
+        {
+          "says": "One reader found it a lot of work for an OK light supper, even with farm eggs, just-picked local asparagus and very good bread.",
+          "tried": [29]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [1, 5, 12, 15, 20, 23]
+}

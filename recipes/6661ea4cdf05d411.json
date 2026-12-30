@@ -7,22 +7,14 @@
       "problem": "The amount is a level in a jug that already holds the mushrooms, not a measure of water, so it cannot be a \"qty\".",
       "did": "Gave the mark in the instruction and listed the water without an amount."
     },
-    {
-      "source": "1 glass white wine",
-      "problem": "The site has no unit called a glass.",
-      "did": "Left out \"qty\" and put \"a glass\" in the note."
-    }
+    {"source": "1 glass white wine", "problem": "The site has no unit called a glass.", "did": "Left out \"qty\" and put \"a glass\" in the note."}
   ],
   "recipes": [
     {
       "name": "Walkers’ Wild Mushroom, Bacon and Barley Broth",
       "yield": "Serves 6",
       "totalMinutes": 95,
-      "equipment": [
-        {"item": "large saucepan with a lid"},
-        {"item": "measuring jug, at least 600 ml"},
-        {"item": "slotted spoon"}
-      ],
+      "equipment": [{"item": "large saucepan with a lid"}, {"item": "measuring jug, at least 600 ml"}, {"item": "slotted spoon"}],
       "steps": [
         {
           "id": "fry-bacon",
@@ -38,11 +30,7 @@
           "during": "fry-bacon",
           "title": "Chop the vegetables",
           "instruction": "While the bacon cooks, chop the onions, carrots and celery into smallish pieces.",
-          "ingredients": [
-            {"qty": "2", "item": "onions"},
-            {"qty": "4 medium", "item": "carrots"},
-            {"qty": "3 sticks", "item": "celery"}
-          ],
+          "ingredients": [{"qty": "2", "item": "onions"}, {"qty": "4 medium", "item": "carrots"}, {"qty": "3 sticks", "item": "celery"}],
           "makes": "chopped vegetables",
           "source": ["1.3"]
         },

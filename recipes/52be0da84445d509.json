@@ -1,0 +1,287 @@
+{
+  "id": "52be0da84445d509",
+  "sourceHash": "bfb8d7fe7bdd",
+  "misfits": [
+    {
+      "source": "1 cup cilantro sprigs, for serving",
+      "problem": "check wants chopped or leaves for a cup of cilantro. Sprigs are neither, and the catalog has no density for a cup of them.",
+      "did": "Kept \"sprigs\", so check fails."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Coconut Chicken Curry",
+      "yield": "Serves 4",
+      "totalMinutes": 60,
+      "equipment": [{"item": "large pot", "qty": "1"}],
+      "before": [
+        {
+          "title": "Planning",
+          "text": "The curry needs time on the stove, but not much attention. It gets even better after resting in the fridge, so one pot can give you weeknight meals for days.",
+          "source": ["intro.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "season-chicken",
+          "title": "Cut and season the chicken",
+          "instruction": "Trim the excess fat from the chicken thighs, cut them into 1/2- to 1-inch pieces and put them in a bowl. Add the paprika, turmeric and salt, and mix well with your hands. Let the chicken marinate at room temperature while you prepare the other ingredients.",
+          "ingredients": [
+            {"qty": "2 1/2 pounds", "item": "chicken thighs", "note": "boneless, skinless"},
+            {"qty": "1 tablespoon", "item": "paprika", "note": "ground"},
+            {"qty": "1/2 teaspoon", "item": "ground turmeric"},
+            {"qty": "2 teaspoons", "item": "kosher salt"}
+          ],
+          "asides": [{"kind": "or", "text": "Cover the chicken and marinate it in the refrigerator overnight."}],
+          "makes": "marinated chicken",
+          "source": ["1.1", "1.2", "1.3"]
+        },
+        {
+          "id": "cook-onions",
+          "title": "Cook the onions and garlic",
+          "instruction": "In a large pot, heat the oil over medium-high heat. Stir in the onions and lower the heat to medium-low. Cook them gently, stirring often so that they do not scorch, until tender and translucent, 8 to 10 minutes. Add the garlic and keep cooking, stirring often, until most of the water from the onions has cooked out and a glossy layer of oil has risen to the surface, about 5 minutes more.",
+          "minutes": {"active": 13},
+          "ingredients": [
+            {"qty": "1/3 cup", "item": "canola oil"},
+            {"qty": "2", "item": "yellow onions", "note": "finely diced"},
+            {"qty": "4 cloves", "item": "garlic", "note": "minced"}
+          ],
+          "makes": "cooked onions",
+          "source": ["2.1", "2.2", "2.3"]
+        },
+        {
+          "id": "add-coconut-milk",
+          "title": "Add the chicken and coconut milk",
+          "instruction": "Add the chicken to the onions and stir, so that the spices are released into the onions. Pour in the coconut milk and bring it to a near boil. Let it simmer briskly for about 4 minutes, to thicken a bit. Lower the heat to medium-low and add the fish sauce. Stir in the water and bring it to a near boil. The broth will thin out as the chicken starts to release its juices.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"from": "cooked onions"},
+            {"from": "marinated chicken"},
+            {"qty": "1 (13-ounce) can", "item": "coconut milk", "note": "unsweetened"},
+            {"qty": "1 1/2 tablespoons", "item": "fish sauce"},
+            {"qty": "1 1/2 cups", "item": "water"}
+          ],
+          "makes": "chicken in coconut broth",
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6"]
+        },
+        {
+          "id": "simmer",
+          "title": "Simmer gently for 30 to 45 minutes",
+          "instruction": "Lower the heat to a gentle simmer and cook, stirring occasionally, until the chicken is tender, 30 to 45 minutes. Droplets of oil, red from the paprika, will rise to the surface.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "chicken in coconut broth"}],
+          "makes": "tender chicken in broth",
+          "source": ["4.1", "4.2"]
+        },
+        {
+          "id": "add-curry-powder",
+          "title": "Finish with the last spices",
+          "instruction": "Stir in the curry powder and cayenne, simmer briefly, then take the pot off the heat. The curry powder goes in only for the last minute of cooking, to give a bright hit of spice on top of the paprika and turmeric, which have mellowed into the chicken.",
+          "ingredients": [
+            {"from": "tender chicken in broth"},
+            {"qty": "1 teaspoon", "item": "Madras curry powder"},
+            {"qty": "1/2 teaspoon", "item": "cayenne", "note": "ground"}
+          ],
+          "makes": "chicken curry",
+          "source": ["4.3", "intro.1"]
+        },
+        {
+          "id": "rest",
+          "optional": true,
+          "title": "Let the curry sit for at least 20 minutes",
+          "instruction": "If you have time, let the curry sit for at least 20 minutes before you serve it. The chicken soaks in more flavor as the curry cools.",
+          "minutes": {"wait": 20, "atLeast": true},
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Reheat, season and serve",
+          "instruction": "Right before serving, bring the curry to a simmer again. Taste it, and add more salt or fish sauce if you like. Serve it over the rice or noodles, with the cilantro and the lime or lemon wedges in bowls. There is plenty of coconut milk broth to spoon over.",
+          "ingredients": [
+            {"from": "chicken curry"},
+            {"item": "kosher salt", "note": "more, as needed"},
+            {"item": "fish sauce", "note": "more, as needed"},
+            {"or": [{"item": "rice", "note": "cooked"}, {"item": "noodles", "note": "cooked"}], "note": "for serving"},
+            {"qty": "1 cup", "item": "cilantro", "note": "sprigs, for serving"},
+            {"or": [{"qty": "1", "item": "lime"}, {"qty": "1", "item": "lemon"}], "note": "cut into wedges, for serving"}
+          ],
+          "source": ["5.3", "5.4", "intro.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "At the restaurant",
+          "text": "The recipe is from the book “Burma Superstar” by Desmond Tan and Kate Leahy. At his restaurant, Burma Superstar in Oakland, California, Mr. Tan also serves the curry with platha, a buttery, flaky Burmese flatbread, for dipping.",
+          "source": ["intro.2", "intro.4", "intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "Several readers found the curry much too thin with the full 1 1/2 cups of liquid. One of them had used chicken stock in place of the water, and said it was overkill. One said the dominant flavor was onion and the coconut did not come through, and one siphoned off some of the broth to make rice.",
+          "tried": [4, 9, 12, 13, 14]
+        },
+        {
+          "says": "One reader added only 1/2 cup of water. After 45 minutes of simmering there was still a lot of broth, which was delicious over leftover rice, and they were glad they had not added it all. Another, who found the dish boring, also says to add only 1/2 cup.",
+          "tried": [23],
+          "said": [11],
+          "change": [{"step": "add-coconut-milk", "item": "water", "set": {"qty": "1/2 cup"}}]
+        },
+        {
+          "says": "One reader used about 1/4 cup less water, and it was delicious.",
+          "tried": [15],
+          "change": [{"step": "add-coconut-milk", "item": "water", "set": {"qty": "about 1 1/4 cups"}}]
+        },
+        {
+          "says": "One reader, whose curry was very watery, would add no water at all next time, because the coconut milk is more than enough.",
+          "said": [13],
+          "change": [
+            {"step": "add-coconut-milk", "item": "water", "remove": true},
+            {"step": "add-coconut-milk", "replace": ["add the fish sauce. Stir in the water and bring it to a near boil.", "add the fish sauce. Bring it to a near boil."]}
+          ]
+        },
+        {
+          "says": "Three readers used stock in place of the water, and two of them say it was chicken stock. One, who also added extra spices and rice noodles, says the family raved. One found that much liquid far too watery, and one used only 1 cup.",
+          "tried": [6, 13, 18],
+          "change": [
+            {"step": "add-coconut-milk", "item": "water", "set": {"item": "chicken stock"}},
+            {"step": "add-coconut-milk", "replace": ["Stir in the water", "Stir in the stock"]}
+          ]
+        },
+        {
+          "says": "The coconut milk curdled for two readers, and neither liked how it looked. One of them still found the dish delicious.",
+          "tried": [8, 14]
+        },
+        {
+          "says": "Another reader, who has also had coconut milk curdle, says it comes from thermal shock, rapid boiling or acidic ingredients, and guesses at one of the first two here. They suggest letting the pan cool a bit before the coconut milk goes in, perhaps off the heat if your stove is electric, then bringing it slowly to a simmer without letting it reach a fast boil.",
+          "said": [7],
+          "change": [
+            {
+              "step": "add-coconut-milk",
+              "replace": [
+                "Pour in the coconut milk and bring it to a near boil. Let it simmer briskly for about 4 minutes, to thicken a bit.",
+                "Lower the heat and let the pan cool down a bit, maybe even off the heat if your stove is electric. Stir in the coconut milk and bring it slowly up to a simmer, without letting it reach a fast boil. Let it simmer for about 4 minutes, to thicken a bit."
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Some readers found it bland or boring. For one of them, no amount of added curry, garam masala or lemongrass could rescue it.",
+          "tried": [11, 12, 14]
+        },
+        {
+          "says": "One reader calls the original very good but very bland, and made a version with more of everything: double the garlic, pounded, plus fresh ginger, twice the turmeric and fish sauce, red curry paste in place of the cayenne, lime zest, coconut oil, and 1 cup of chicken stock in place of the water. It was delicious. Another did the same, and it turned out very well. The reader does not say when the ginger, curry paste and zest go in; ticking this puts the ginger in with the garlic, and the curry paste and zest in at the end.",
+          "tried": [18, 26],
+          "change": [
+            {"step": "season-chicken", "item": "ground turmeric", "set": {"qty": "1 teaspoon"}},
+            {"step": "cook-onions", "item": "canola oil", "set": {"item": "coconut oil"}},
+            {"step": "cook-onions", "item": "garlic", "set": {"qty": "8 cloves", "note": "pounded"}},
+            {"step": "add-coconut-milk", "item": "fish sauce", "set": {"qty": "3 tablespoons"}},
+            {"step": "add-coconut-milk", "item": "water", "set": {"item": "chicken stock", "qty": "1 cup"}},
+            {"step": "add-coconut-milk", "replace": ["Stir in the water", "Stir in the stock"]},
+            {"step": "add-curry-powder", "item": "cayenne", "remove": true},
+            {"step": "add-curry-powder", "add": {"qty": "2 tablespoons", "item": "red curry paste"}},
+            {"step": "cook-onions", "add": {"qty": "1 (1 1/2-inch) piece", "item": "fresh ginger", "note": "grated"}},
+            {"step": "cook-onions", "replace": ["Add the garlic and keep cooking", "Add the garlic and ginger and keep cooking"]},
+            {"step": "add-curry-powder", "add": {"item": "lime zest", "note": "from 1 lime"}},
+            {"step": "add-curry-powder", "replace": ["Stir in the curry powder and cayenne", "Stir in the curry powder, curry paste and lime zest"]}
+          ]
+        },
+        {
+          "says": "One reader found another version of the Burma Superstar recipe, which they call the original, with 1 tablespoon of grated ginger in it. They added the ginger along with the garlic, and the curry was delicious.",
+          "tried": [21],
+          "change": [
+            {"step": "cook-onions", "add": {"qty": "1 tablespoon", "item": "fresh ginger", "note": "grated"}},
+            {"step": "cook-onions", "replace": ["Add the garlic and keep cooking", "Add the garlic and ginger and keep cooking"]}
+          ]
+        },
+        {
+          "says": "Another reader took up that idea and added 1 tablespoon of grated ginger along with the coconut milk. It was great.",
+          "tried": [29],
+          "change": [
+            {"step": "add-coconut-milk", "add": {"qty": "1 tablespoon", "item": "fresh ginger", "note": "grated"}},
+            {"step": "add-coconut-milk", "replace": ["Pour in the coconut milk and bring", "Pour in the coconut milk, add the ginger and bring"]}
+          ]
+        },
+        {
+          "says": "One reader used a generous amount of Thai Kitchen green curry paste for the curry seasoning, and kept the turmeric, paprika and salt on the chicken. It was delicious.",
+          "tried": [4],
+          "change": [
+            {"step": "add-curry-powder", "item": "Madras curry powder", "set": {"item": "green curry paste", "qty": null, "note": "a generous amount"}},
+            {"step": "add-curry-powder", "item": "cayenne", "remove": true},
+            {"step": "add-curry-powder", "replace": ["Stir in the curry powder and cayenne", "Stir in the curry paste"]},
+            {"step": "add-curry-powder", "replace": ["The curry powder goes in", "The curry paste goes in"]}
+          ]
+        },
+        {
+          "says": "One reader used regular curry powder instead of Madras, and maybe a little extra salt, and found it really delicious.",
+          "tried": [1],
+          "change": [{"step": "add-curry-powder", "item": "Madras curry powder", "set": {"item": "curry powder"}}]
+        },
+        {
+          "says": "One reader, who makes this almost every week, left out the cayenne the first time because of a wobbly stomach. They loved it then, and love it even more now with the full amount.",
+          "tried": [27],
+          "change": [
+            {"step": "add-curry-powder", "item": "cayenne", "remove": true},
+            {"step": "add-curry-powder", "replace": ["Stir in the curry powder and cayenne", "Stir in the curry powder"]}
+          ]
+        },
+        {"says": "One reader always adds extra spices, and their family raved about it.", "tried": [6]},
+        {"says": "The natural sweetness of the coconut milk balances the cayenne and curry perfectly, one reader found.", "tried": [23]},
+        {
+          "says": "One reader felt there was way too much oil, and suggests maybe half the amount.",
+          "tried": [4],
+          "change": [{"step": "cook-onions", "item": "canola oil", "set": {"qty": "2 2/3 tablespoons"}}]
+        },
+        {
+          "says": "One reader had only sweetened coconut milk, and also put 1 tablespoon of turmeric in the marinade by mistake. Their fussy daughter said it was the best thing she ever ate.",
+          "tried": [3]
+        },
+        {
+          "says": "One reader added broccoli florets when the curry powder went in.",
+          "tried": [3],
+          "change": [
+            {"step": "add-curry-powder", "add": {"item": "broccoli", "note": "cut into florets, amount not given"}},
+            {"step": "add-curry-powder", "replace": ["Stir in the curry powder and cayenne", "Stir in the curry powder, cayenne and broccoli"]}
+          ]
+        },
+        {
+          "says": "One reader likes the idea of adding ginger, potato, okra and fresh chiles, and of using leeks or shallots in place of some of the onion.",
+          "said": [9]
+        },
+        {
+          "says": "The rest at the end is worth the wait, says one reader, for whom those 20 minutes are key to the flavors melding. Another marinated the chicken overnight and let the curry rest for 20 minutes, and found great depth and complexity in the sauce, with a pleasant bite and sweetness.",
+          "tried": [2, 22]
+        },
+        {
+          "says": "Do not leave out the lime and cilantro, two readers say. One finds the curry definitely lacking without the lime juice, and the other calls both key.",
+          "tried": [4, 22]
+        },
+        {
+          "says": "One reader just stirred the cilantro and lime into the curry at the end.",
+          "tried": [10],
+          "change": [
+            {"step": "serve", "item": "lime", "remove": true},
+            {"step": "serve", "add": {"qty": "1", "item": "lime"}},
+            {"step": "serve", "item": "cilantro", "set": {"note": "sprigs"}},
+            {"step": "serve", "replace": ["Serve it over the rice or noodles, with the cilantro and the lime or lemon wedges in bowls.", "Stir in the cilantro and lime. Serve the curry over the rice or noodles."]}
+          ]
+        },
+        {
+          "says": "One reader wishes the recipe gave a measure for the onions, since yellow onions vary so much in size, and another agrees. A third, who makes it almost every week, says the size could not matter less, and neither does the exact amount of chicken. A fourth also says to use whatever size feels right.",
+          "tried": [27],
+          "said": [19, 28, 31]
+        },
+        {"says": "The recipe does not say what kind of paprika to use, one reader points out. They have five, from sharp to sweet to smoky.", "said": [31]},
+        {"says": "Two readers found that trimming and cutting up the chicken took too much work or time for the result.", "tried": [11, 14]},
+        {"says": "One reader cooks rice noodles directly in the liquid.", "tried": [6]},
+        {"says": "One reader served it over sweet potato glass noodles, but thinks rice might be a better fit.", "tried": [4]},
+        {
+          "says": "One reader serves it with homemade naan. Another suggests steamed broccoli, or any bright green vegetable such as peas, green beans or asparagus, or a big green salad for contrast.",
+          "tried": [22],
+          "said": [30]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [5, 16, 17, 20, 24, 25]
+}

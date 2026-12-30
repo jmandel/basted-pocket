@@ -1,0 +1,148 @@
+{
+  "id": "f700e15fe6b3cb11",
+  "sourceHash": "2a692ebae5d7",
+  "corrections": [
+    "The total time of 30 minutes leaves out the marinating, which takes 12 to 24 hours.",
+    "The page says to add the marinade to the bag \"along with the dry ingredients\", without saying which. A commenter asked and got no answer on the saved page. The spices simmered in the marinade are the only dry ingredients left, so that is how it is written here.",
+    "The page gives two times for peeled eggs, 12 hours and overnight. Both are kept."
+  ],
+  "recipes": [
+    {
+      "name": "Chinese Tea Eggs",
+      "yield": "Serves 12",
+      "totalMinutes": 30,
+      "equipment": [
+        {"item": "small pot", "note": "for the marinade"},
+        {"item": "pot that holds all the eggs"},
+        {"item": "ladle"},
+        {"item": "quart-size zip-top bag", "qty": "1", "grows": true}
+      ],
+      "before": [
+        {
+          "title": "Plan ahead",
+          "text": "Eggs marinated in their cracked shells need 24 hours. If you’re in a hurry, peeled eggs are ready in 12 hours.",
+          "source": ["6.3", "6.4", "7.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "simmer-marinade",
+          "part": "Marinade",
+          "title": "Simmer the marinade 10 minutes",
+          "instruction": "Mix everything for the marinade in a small pot. Bring to a boil over medium heat, then turn the heat to medium-low and simmer for 10 minutes.",
+          "minutes": {"wait": 10},
+          "ingredients": [
+            {"or": [
+              {"qty": "4 tablespoons", "item": "light soy sauce"},
+              {"qty": "4 tablespoons", "item": "soy sauce"}
+            ]},
+            {"or": [
+              {"qty": "2 tablespoons", "item": "dark soy sauce"},
+              {"qty": "2 tablespoons", "item": "soy sauce"}
+            ]},
+            {"qty": "2", "item": "bay leaves", "unclear": true},
+            {"qty": "1 teaspoon", "item": "Sichuan peppercorns"},
+            {"qty": "1", "item": "whole star anise"},
+            {"qty": "1 small", "item": "cinnamon stick"},
+            {"qty": "2 teaspoons", "item": "sugar"},
+            {"qty": "1 teaspoon", "item": "salt"},
+            {"qty": "2 bags", "also": "2 tablespoons", "item": "black tea", "note": "tea bags or loose leaves"},
+            {"qty": "2 1/2 cups", "item": "water"}
+          ],
+          "makes": "hot marinade",
+          "source": ["1.1", "1.2", "1.3", "1.4"]
+        },
+        {
+          "id": "cool-marinade",
+          "part": "Marinade",
+          "title": "Cool the marinade completely",
+          "instruction": "Take the pot off the heat and let the marinade cool completely. Then remove and discard the tea bags.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "hot marinade"}],
+          "makes": "cooled marinade",
+          "source": ["1.5", "1.6"]
+        },
+        {
+          "id": "boil-eggs",
+          "during": "cool-marinade",
+          "part": "Eggs",
+          "title": "Boil the eggs",
+          "instruction": "Bring a pot of water, enough to cover all the eggs, to a boil over high heat. Turn the heat to low. Lower the eggs in carefully with a ladle, so they do not crack. Boil 5 minutes for soft-boiled eggs, 7 minutes for medium or 10 minutes for hard-boiled.",
+          "minutes": {"wait": 5},
+          "ingredients": [
+            {"item": "water", "note": "enough to cover the eggs"},
+            {"qty": "12 large", "item": "eggs"}
+          ],
+          "makes": "boiled eggs",
+          "source": ["2.1", "2.2", "2.3", "3.1"]
+        },
+        {
+          "id": "make-ice-bath",
+          "during": "boil-eggs",
+          "part": "Eggs",
+          "title": "Make an ice bath",
+          "instruction": "While the eggs cook, combine ice and tap water in a big bowl.",
+          "ingredients": [{"item": "ice"}, {"item": "water", "note": "from the tap"}],
+          "makes": "ice bath",
+          "source": ["4.1"]
+        },
+        {
+          "id": "cool-eggs",
+          "part": "Eggs",
+          "title": "Cool the eggs 2 to 3 minutes",
+          "instruction": "As soon as the eggs are cooked, transfer them to the ice bath and let them cool for 2 to 3 minutes.",
+          "minutes": {"wait": 2},
+          "ingredients": [{"from": "boiled eggs"}, {"from": "ice bath"}],
+          "asides": [
+            {"kind": "or", "text": "If you don’t have ice, simply run cool tap water over the eggs for a couple of minutes until they cool down."}
+          ],
+          "makes": "cooled eggs",
+          "source": ["5.1", "5.2"]
+        },
+        {
+          "id": "crack-shells",
+          "part": "Eggs",
+          "title": "Crack the shells",
+          "instruction": "Gently crack the eggshells with the back of a spoon. Crack them enough for the marinade to reach the inside, but without breaking the eggs apart, especially if they are soft-boiled.",
+          "ingredients": [{"from": "cooled eggs"}],
+          "asides": [
+            {"kind": "or", "text": "If you’re in a hurry, peel the eggs and marinate them peeled. They will be ready in 12 hours."}
+          ],
+          "makes": "cracked eggs",
+          "source": ["6.1", "6.2", "6.3", "6.4"]
+        },
+        {
+          "id": "marinate-eggs",
+          "part": "Eggs",
+          "title": "Marinate 24 hours",
+          "instruction": "Put the eggs in a quart-size zip-top bag. Carefully pour in the marinade, along with its spices. Marinate cracked “marble” eggs for 24 hours, or peeled eggs overnight.",
+          "minutes": {"wait": 1440},
+          "ingredients": [{"from": "cracked eggs"}, {"from": "cooled marinade"}],
+          "makes": "tea eggs",
+          "source": ["7.1", "7.2"]
+        },
+        {
+          "id": "serve",
+          "part": "Eggs",
+          "title": "Peel and serve",
+          "instruction": "Peel the eggs and enjoy them cold or at room temperature.",
+          "ingredients": [{"from": "tea eggs"}],
+          "source": ["8.1"]
+        }
+      ],
+      "notes": [
+        {"title": "Storing", "text": "Keep leftover eggs in the marinade in the refrigerator for 4 to 5 days. The marinade helps to preserve them. They will become more flavorful and saltier over time.", "source": ["9.1", "9.2", "9.3"]},
+        {"title": "Without gluten", "text": "Use tamari instead of soy sauce.", "source": ["intro.1"]}
+      ],
+      "readers": [
+        {
+          "says": "One reader found they had no plain black tea bags and used oolong. It was still really great.",
+          "tried": [4],
+          "change": [{"step": "simmer-marinade", "item": "black tea", "set": {"item": "oolong tea", "also": null, "note": "tea bags"}}]
+        },
+        {"says": "One reader found these even better than the ones from a local Chinese restaurant. They can’t wait to use them for Asian-inspired deviled eggs.", "tried": [1]}
+      ]
+    }
+  ],
+  "readersSkipped": [2, 3, 5, "page.1"]
+}
