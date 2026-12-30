@@ -178,7 +178,11 @@
           "says": "One reader had only canned corn, and the dish still turned out nicely.",
           "tried": [13],
           "change": [
-            {"step": "boil-water", "item": "fresh corn", "set": {"item": "canned corn", "qty": null, "note": "amount not given"}},
+            {"step": "boil-water", "item": "fresh corn", "remove": true},
+            {"step": "boil-water", "makes": "boiling water"},
+            {"step": "caramelize-corn", "item": "corn kernels", "remove": true},
+            {"step": "caramelize-corn", "add": {"item": "canned corn", "note": "amount not given"}},
+            {"step": "caramelize-corn", "replace": ["Add the corn kernels and sugar", "Add the canned corn and sugar"]},
             {"step": "boil-water", "replace": ["Boil the water and cut the corn", "Boil the water"]},
             {"step": "boil-water", "replace": [" Meanwhile, slice the corn kernels off the cobs, and add the cobs to the pot of water. They lend a hint of sweetness.", ""]},
             {"step": "cook-pasta", "replace": ["drain the pasta and discard the corn cobs", "drain the pasta"]}

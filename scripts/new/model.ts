@@ -215,7 +215,7 @@ function merged<T>(before: T[] = [], now: T[] = [], next: T[]): T[] {
 }
 
 /** The recipe with the changes made, and any that no longer fit because another change got there first. */
-export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recipe; failed: Change[] } {
+export function applyChanges(recipe: Recipe, changes: Change[], base = recipe): { recipe: Recipe; failed: Change[] } {
   const copy: Recipe = JSON.parse(JSON.stringify(recipe));
   const failed: Change[] = [];
   const swapped = new Set<string>();
@@ -223,8 +223,8 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
     if (c.recipe) {
       const { equipment, buy, ...rest } = c.recipe;
       Object.assign(copy, rest);
-      if (equipment) copy.equipment = merged(recipe.equipment, copy.equipment, equipment);
-      if (buy) copy.buy = merged(recipe.buy, copy.buy, buy);
+      if (equipment) copy.equipment = merged(base.equipment, copy.equipment, equipment);
+      if (buy) copy.buy = merged(base.buy, copy.buy, buy);
       continue;
     }
     if (c.addStep && c.step === 'start') { copy.steps.unshift(c.addStep); continue; }
@@ -262,6 +262,18 @@ export function applyChanges(recipe: Recipe, changes: Change[]): { recipe: Recip
     }
   }
   return { recipe: copy, failed };
+}
+
+/** The recipe with every finding a reader ticked. One that clashes with an earlier one is left out whole, never half applied. */
+export function applyFindings(recipe: Recipe, chosen: Finding[]): { recipe: Recipe; failed: Finding[] } {
+  const failed: Finding[] = [];
+  let now = recipe;
+  for (const f of chosen) {
+    const next = applyChanges(now, f.change ?? [], recipe);
+    if (next.failed.length) failed.push(f);
+    else now = next.recipe;
+  }
+  return { recipe: now, failed };
 }
 
 export function formatMinutes(total: number): string {

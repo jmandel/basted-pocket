@@ -4,7 +4,7 @@ import { Fragment, useEffect, useMemo, useState } from 'react';
 import { readAmount, scaleAmount, writeGrams } from '../amount.ts';
 import type { Food } from '../foods.ts';
 import { severalOf, others, sentence, tidy, view, type Piece, type Quantity, type View } from '../lines.ts';
-import { applyChanges, formatMinutes, isMade, madeBy, shoppingList, type Advice, type Aside, type Finding, type Note, type Recipe, type Step } from '../model.ts';
+import { applyFindings, formatMinutes, isMade, madeBy, shoppingList, type Advice, type Aside, type Finding, type Note, type Recipe, type Step } from '../model.ts';
 import { scaleText, scaleYield } from '../scale.ts';
 import { Header } from './Header.tsx';
 import { useBeforePaint } from './Home.tsx';
@@ -62,7 +62,7 @@ export function RecipePage({ data: d }: { data: RecipeData }) {
 
   const recipes = useMemo(() => d.recipes.map((r, n) => {
     const chosen = (r.readers ?? []).filter((_, k) => cooking.applied.includes(`${n}.${k}`));
-    return { ...applyChanges(r, chosen.flatMap(f => f.change ?? [])), chosen };
+    return { ...applyFindings(r, chosen), chosen };
   }), [d, cooking.applied]);
   const stepTicks = recipes.flatMap(({ recipe }, n) => recipe.steps.map((_, k) => cooking.ticks.includes(`${n}s${k}`)));
   // Ticking a step means someone is cooking, from then until the last step.
@@ -203,7 +203,7 @@ function Row({ v, how, changed }: { v: View; how: Reading; changed?: boolean }) 
 const SCALED: Record<number, string> = { 0.5: 'halved', 2: 'doubled', 3: 'tripled' };
 
 function RecipeSection({ n, data: d, base, recipe: r, failed, chosen, only, useCooking }: {
-  n: number; data: RecipeData; base: Recipe; recipe: Recipe; failed: unknown[]; chosen: Finding[]; only: boolean; useCooking: Cooking;
+  n: number; data: RecipeData; base: Recipe; recipe: Recipe; failed: Finding[]; chosen: Finding[]; only: boolean; useCooking: Cooking;
 }) {
   const { scale, ticks, setScale, toggle } = useCooking();
   const { units, wording, set } = usePrefs();
@@ -305,9 +305,9 @@ function StepItem({ step: s, k, recipe: r, original, how, theirs, done, next, ch
   );
 }
 
-function Findings({ n, readers, chosen, failed, useCooking }: { n: number; readers: Finding[]; chosen: Finding[]; failed: unknown[]; useCooking: Cooking }) {
+function Findings({ n, readers, chosen, failed, useCooking }: { n: number; readers: Finding[]; chosen: Finding[]; failed: Finding[]; useCooking: Cooking }) {
   const { applied, toggle } = useCooking();
-  const clash = chosen.filter(f => f.change?.some(c => failed.includes(c)));
+  const clash = chosen.filter(f => failed.includes(f));
   return (
     <details className="readers" open={chosen.length > 0 || undefined}>
       <summary>What readers found{chosen.length > 0 && ` (${chosen.length} used here)`}</summary>

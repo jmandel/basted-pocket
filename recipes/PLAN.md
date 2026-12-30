@@ -16,7 +16,10 @@ Finished means it passes `check`, and an agent that did not write it has compare
 | 5 | the first 25 from New York Times Cooking | 3 of 25: steps clean. Part of a long comment, such as its verdict or its “but”, was missing from findings in all three, so `findings --by-comment` was added and rounds 1 and 5 were gone over with it. | |
 | 6 | the next 25 from New York Times Cooking | 3 of 25: every amount, temperature and time right. One step said “stir in everything else” where only half goes in, so `check` now asks about that, and every finished file was gone over for it. | |
 | 7 | the next 25 from New York Times Cooking | 3 of 25: no serious fault. Small losses remain in reader findings, such as a verdict or an “if”. | |
-| 8 | the next 25 from New York Times Cooking | | |
+| 8 | the next 25 from New York Times Cooking | 3 of 25: clean, with small losses in reader findings, all fixed. | |
+| 9 | the last 43 from New York Times Cooking | 3 of 43: every amount, temperature and time right. Two reader changes brought in a food and never used it, so `check` now asks about that, and every file was gone over for it. | |
+| 10 | 43 pages that had been saved without recipe data | 3 of 37: clean, and nothing filled in from general knowledge. The correction said the saved copy held nothing, which was not always so; reworded in 22 files. | Read again where the site allows it, and otherwise written from the text that was saved. |
+| Final | 20 drawn at random from the 278 no audit had looked at | No wrong amount, temperature or time, and no lost warning. About 40 small points, all fixed. | |
 
 ## Decisions, for later review
 
@@ -32,3 +35,7 @@ Finished means it passes `check`, and an agent that did not write it has compare
 - **A page revised since it was saved:** the saved recipe is kept whole, and an entry called "The page has changed" says what the page now does differently.
 - **A site that refuses is left alone.** Maangchi's seafood soft tofu stew was refused twice, and Food52 and The Kitchn answered with refusals, so those rest on the saved copies.
 - **When an audit finds only shades of a reader's comment missing,** the files it looked at are fixed and the writing goes on. A wrong fact, amount, time, warning or attribution still stops it. Set after round 7, when steps had been clean for four audits and each further pass over the comments found only smaller things.
+- **15 links are held,** with the reason in `held.json` and on their pages: two are articles about something else, five describe dishes or list links without a recipe of their own, three are videos with nothing written, and five could not be read at all.
+- **Four recipes stay marked incomplete,** because their pages never gave the amounts or the saved copy lost them and the site refuses to be read again. One of them links to the whole recipe, which is also saved.
+- **Ticked reader changes that clash:** the later one is left out whole, and the page says so.
+- **Not done, because nobody asked:** replacing the old site at `/`, and a timeline view of the steps.

@@ -13,7 +13,7 @@
         {
           "id": "roast-potatoes",
           "title": "Roast the potatoes and shallots 15 minutes",
-          "instruction": "Heat the oven to 425°F. On a large rimmed baking sheet, toss all of the potatoes and shallots or red onions with {3 tablespoons} of olive oil, the salt, and a lot of black pepper, or red pepper flakes to taste. Roast for 15 minutes. They will be barely beginning to color.",
+          "instruction": "Heat the oven to 425°F. On a large rimmed baking sheet, toss all of the potatoes and the shallots or red onions with {3 tablespoons} of olive oil, the salt, and a lot of black pepper, or red pepper flakes to taste. Roast for 15 minutes. They will be barely beginning to color.",
           "minutes": {"wait": 15},
           "ingredients": [
             {"mix": "any", "or": [
@@ -81,17 +81,10 @@
       ],
       "readers": [
         {
-          "says": "What do you do with the shallot skins? You don’t eat them, the author says. The shallots roast nicely inside them, like garlic cloves, and the skins come off easily on the plate. Several readers had wondered or doubted, and agree that they slip off easily. One calls that so much easier than peeling before cooking, and another found it neither hard nor time-consuming. Two who seem to have peeled theirs will leave the skins on next time.",
+          "says": "What do you do with the shallot skins? You don’t eat them, the author says. The shallots roast nicely inside them, like garlic cloves, and the skins come off easily on the plate. Several readers had wondered or doubted, and agree that they slip off easily. One calls that so much easier than peeling before cooking. Two who seem to have peeled theirs will leave the skins on next time. You can also peel them first if you wish, the author says.",
           "tried": ["368.1", ["433.2", "433.3"], ["412.7", "412.8"], ["452.3", "452.4"], ["472.2", "472.3"]],
-          "said": [["32.2", "137.1", "137.3"], "81.1"],
-          "change": [
-            {"step": "toss-arugula", "replace": ["Serve right away.", "Serve right away, and slip the shallots out of their skins as you eat."]}
-          ]
-        },
-        {
-          "says": "You can also peel the shallots before roasting them, if you wish, the author says.",
-          "said": [["32.3", "137.2"]],
-          "change": [{"step": "roast-potatoes", "item": "shallots", "set": {"note": "peeled and halved"}}]
+          "said": [["32.2", "32.3", "137.1", "137.2", "137.3"], "81.1"],
+          "change": [{"step": "toss-arugula", "replace": ["Serve right away.", "Serve right away, and slip the shallots out of their skins as you eat."]}]
         },
         {
           "says": "Several readers want more shallots. They cook down to a savory, jammy consistency, one says. For another, half a pound was only three shallots, and one used four, which was almost a whole pound, and it wasn’t too much.",
@@ -103,9 +96,9 @@
           "tried": [["198.2", "198.3"], ["246.1", "246.2"], "262.3", ["266.2", "266.4"], "302.1", "402.2", ["428.3", "428.4"], "443.4", "430.3", "364.5", "268.3"]
         },
         {
-          "says": "Check the sausage early. One reader cooked it for 30 minutes, the shortest time given, and it was a bit overcooked, so they recommend checking after 20 to 23 minutes. Another’s, cut into 2-inch chunks, was completely done in 20 minutes. That reader looked up the original recipe, which says 20 to 25. Raw turkey sausages were done closer to 25 minutes for one. Others needed longer: one about 8 minutes more than expected, and one 55 minutes in all, with cauliflower on the pan too.",
+          "says": "Check the sausage early. One reader cooked it for 30 minutes, the shortest time given, and it was a bit overcooked, so they recommend checking after 20 to 23 minutes. Another’s, cut into 2-inch chunks, was completely done in 20 minutes. That reader looked up the original recipe, which says 20 to 25. Raw turkey sausages were done closer to 25 minutes for one. Others needed longer: one about 8 minutes more than expected, and one 55 minutes in all, with cauliflower on the pan too. In casserole dishes without lids, in place of the baking sheet, it took slightly longer for another.",
           "tried": [["387.2", "387.3"], ["278.1", "278.2", "278.3"], "282.2"],
-          "against": ["402.3", ["248.4", "248.6"]],
+          "against": ["402.3", ["248.4", "248.6"], "246.4"],
           "change": [
             {"step": "add-sausage", "replace": ["another 30 to 40 minutes.", "another 30 to 40 minutes. Start checking the sausage after 20 to 23 minutes."]},
             {"step": "add-sausage", "minutes": {"wait": 20}}
@@ -137,12 +130,17 @@
           "tried": [["203.3", "203.4"]],
           "change": [
             {"step": "roast-potatoes", "replace": ["Heat the oven to 425°F.", "Heat the oven to 450°F."]},
-            {"step": "roast-potatoes", "replace": ["Roast for 15 minutes.", "Lower the oven to 435°F and roast for 15 minutes."]}
+            {"step": "roast-potatoes", "replace": ["Roast for 15 minutes.", "Lower the oven to 435°F and roast for 15 minutes."]},
+            {"step": "roast-potatoes", "replace": ["On a large rimmed baking sheet, toss", "On a cast-iron platter, toss"]},
+            {"step": "add-sausage", "replace": ["add the sausage to the baking sheet", "add the sausage to the platter"]},
+            {"step": "add-sausage", "replace": ["Return the sheet to the oven", "Return the platter to the oven"]},
+            {"step": "toss-arugula", "replace": ["everything on the baking sheet", "everything on the platter"]},
+            {"recipe": {"equipment": [{"item": "cast-iron platter", "qty": "1", "grows": true}]}}
           ]
         },
         {
-          "says": "Many readers used chicken sausage, and most of them loved it. One likes it best, buys it raw, and cooks it for the same time. Another’s had none of the extra oiliness you might expect from Italian sausage. One found it a little dry, and one uses an air fryer because the oven tends to dry things out.",
-          "tried": [["51.2", "55.1", "55.2"], "248.3", "268.2", "286.3", "302.1", ["311.2", "311.3"], "315.1", "342.1", "402.2", "412.3", "430.2", ["450.2", "450.5"]],
+          "says": "Many readers used chicken sausage, and most of them loved it. One likes it best, buys it raw, and cooks it for the same time. Another’s had none of the extra oiliness you might expect from Italian sausage. One found it a little dry.",
+          "tried": [["51.2", "55.1", "55.2"], "248.3", "268.2", "286.3", "302.1", ["311.2", "311.3"], "315.1", "342.1", "402.2", "412.3", "430.2", "450.2"],
           "change": [{"step": "add-sausage", "item": "Italian sausage", "set": {"item": "chicken sausage", "note": "cut into 3-inch lengths"}}]
         },
         {
@@ -152,7 +150,7 @@
         },
         {
           "says": "Several readers used hot or spicy Italian sausage and liked it. One of them left out the red pepper flakes because of it. Mild sausage works as well, the author says.",
-          "tried": [["370.3"], ["389.1", "389.2"], "400.2", ["432.3", "432.4"]],
+          "tried": ["370.3", ["389.1", "389.2"], "400.2", ["432.3", "432.4"]],
           "said": ["488.1"],
           "change": [{"step": "add-sausage", "item": "Italian sausage", "set": {"note": "hot, cut into 3-inch lengths"}}]
         },
@@ -178,7 +176,7 @@
           "tried": [["107.1", "107.2", "107.3", "107.4", "107.5", "169.1", "169.2", "171.1", "171.2"]],
           "change": [
             {"step": "roast-potatoes", "add": {"item": "chickpeas", "note": "amount not given", "unclear": true}},
-            {"step": "roast-potatoes", "replace": ["toss all of the potatoes and shallots or red onions with", "toss all of the potatoes, the shallots or red onions and the chickpeas with"]},
+            {"step": "roast-potatoes", "replace": ["toss all of the potatoes and the shallots or red onions with", "toss all of the potatoes, the shallots or red onions and the chickpeas with"]},
             {"step": "add-sausage", "item": "Italian sausage", "set": {"item": "vegetarian andouille sausage", "qty": null, "note": "amount not given; quartered lengthwise and cut to the length of the potatoes"}},
             {"step": "add-sausage", "replace": ["Add the sausage and roast 30 to 40 minutes", "Finish the potatoes and add the vegetarian sausage"]},
             {"step": "add-sausage", "replace": ["Give the potatoes and shallots a toss and add the sausage to the baking sheet. Brush the tops with a little olive oil. Return the sheet to the oven until the potatoes are tender and the sausage is cooked through, another 30 to 40 minutes.", "Give the potatoes, shallots and chickpeas a toss and brush the tops with a little olive oil. Return the sheet to the oven until the potatoes are basically done. Add the sausage, lower the oven to 350°F and cook until it is warmed through and a little crisp, 5 to 10 minutes."]},
@@ -196,27 +194,18 @@
           "said": [["105.1", "105.3"], "315.2", "103.1"]
         },
         {
-          "says": "One reader, whose family doesn’t like vegetables, adds chickpeas and skips the greens. They use spicy sausage, and make this often.",
-          "tried": [["432.1", "432.2", "432.3", "432.4"]]
-        },
-        {
           "says": "For family members who don’t like sausage, one reader uses seasoned chicken cutlets or tenders, added nearer the end of the cooking. It works great.",
           "tried": [["490.2", "490.3"]]
         },
         {
-          "says": "Several readers used spinach, most of them baby spinach, in place of the arugula, and liked it. The author would use baby spinach for children who won’t eat arugula.",
-          "tried": ["262.3", "364.4", ["466.1"], "400.2"],
-          "said": ["179.3"],
+          "says": "Several readers used spinach, most of them baby spinach, in place of the arugula, and liked it. The author would use baby spinach for children who won’t eat arugula. Two others bought a mix of the two. One calls it the perfect compromise for children, and the other and their husband loved it.",
+          "tried": ["262.3", "364.4", "466.1", "400.2", ["428.2", "428.4"]],
+          "said": ["179.3", ["181.1", "181.2"]],
           "change": [
             {"step": "toss-arugula", "item": "arugula", "remove": true},
             {"step": "toss-arugula", "add": {"qty": "1 package", "item": "baby spinach"}},
             {"step": "toss-arugula", "replace": ["arugula", "baby spinach"]}
           ]
-        },
-        {
-          "says": "Others used a mix of spinach and arugula. One calls it the perfect compromise for children who find arugula too much, and another and their husband loved it.",
-          "tried": [["428.2", "428.4"], "456.4"],
-          "said": [["181.1", "181.2"]]
         },
         {
           "says": "One reader used a mix of baby kale, chard and spinach, sold as Power Greens, and it was fabulous.",
@@ -240,23 +229,15 @@
           "tried": ["51.3", "277.4", "290.3", "298.4", "412.3", "428.8", "433.5", "447.3"]
         },
         {
-          "says": "Some readers want more lemon. One will use much more next time, maybe the juice of a whole lemon. One used two Meyer lemons, zest and juice, in a version with sweet potatoes and apples.",
-          "tried": ["402.4", "190.4"]
+          "says": "Some readers want more lemon. One will use much more next time, maybe the juice of a whole lemon. One used two Meyer lemons, zest and juice, in a version with sweet potatoes and apples. Another cuts a lemon in half and roasts it in the pan too.",
+          "tried": ["402.4", "190.4", "460.2"]
         },
         {
-          "says": "One reader added lemon zest along with the juice, and used less arugula. It was delicious.",
+          "says": "One reader added lemon zest along with the juice. It was delicious. They also used less arugula, but don’t say how much of either.",
           "tried": [["233.1", "233.2"]],
           "change": [
             {"step": "toss-arugula", "add": {"item": "lemon zest", "note": "amount not given"}},
             {"step": "toss-arugula", "replace": ["the lemon juice or vinegar,", "the lemon zest, the lemon juice or vinegar,"]}
-          ]
-        },
-        {
-          "says": "The reader who turns the times around also puts a halved lemon in the pan.",
-          "tried": ["460.2"],
-          "change": [
-            {"step": "roast-potatoes", "add": {"qty": "1", "item": "lemon", "note": "halved"}},
-            {"step": "roast-potatoes", "replace": ["Roast for 15 minutes.", "Put the lemon halves on the sheet. Roast for 15 minutes."]}
           ]
         },
         {
@@ -284,9 +265,9 @@
           ]
         },
         {
-          "says": "One reader roasted a head of garlic in foil, putting it in with the sausage, and mixed the garlic with the white wine vinegar. They call the recipe amazing, and perfect for a weeknight. Another reader had a similar idea, and the author says the recipe is very flexible.",
+          "says": "One reader roasted a head of garlic in foil, putting it in with the sausage, and mixed the garlic with the white wine vinegar. They call the recipe amazing. Another reader had the idea of putting a head of garlic in olive oil and foil on the pan, to spread on the potatoes and sausage.",
           "tried": [["83.1", "83.2", "83.3", "83.4"]],
-          "said": ["183.1", "185.2"],
+          "said": ["183.1"],
           "change": [
             {"step": "add-sausage", "add": {"qty": "1 head", "item": "garlic", "note": "wrapped in foil"}},
             {"step": "add-sausage", "replace": ["add the sausage to the baking sheet.", "add the sausage and the wrapped garlic to the baking sheet."]},
@@ -308,7 +289,7 @@
           "tried": [["190.1", "190.2", "190.3"], "262.3", "364.5", "378.2", "418.2", "430.1", "468.1"],
           "change": [
             {"step": "roast-potatoes", "add": {"qty": "1", "item": "sweet potato", "note": "chopped"}},
-            {"step": "roast-potatoes", "replace": ["toss all of the potatoes and shallots or red onions with", "toss all of the potatoes, the sweet potato and the shallots or red onions with"]}
+            {"step": "roast-potatoes", "replace": ["toss all of the potatoes and the shallots or red onions with", "toss all of the potatoes, the sweet potato and the shallots or red onions with"]}
           ]
         },
         {
@@ -357,12 +338,8 @@
           "tried": [["380.2", "380.3", "380.4"], "450.2"]
         },
         {
-          "says": "Other vegetables and fruit that readers added and liked: carrots, parsnips, zucchini, green chiles, and apples with delicata squash, which was “autumn on a plate.” One used fewer potatoes and added fennel, apple and Brussels sprouts.",
-          "tried": ["219.2", "430.2", "378.2", "226.2", ["286.3", "286.4"], "456.3"]
-        },
-        {
-          "says": "One reader planned to add halved grape tomatoes for the last 15 minutes. Others think of butternut squash, asparagus, fennel or red pepper, or torn bread to toast alongside.",
-          "said": ["242.5", "338.3", "428.7", ["412.4", "412.5"], "402.6"]
+          "says": "Other things readers added and liked: carrots, parsnips, zucchini, green chiles, chickpeas, and apples with delicata squash, which was “autumn on a plate.” One used fewer potatoes and added fennel, apple and Brussels sprouts. Two used fresh herbs, sage at the end or oregano.",
+          "tried": ["219.2", "430.2", "378.2", "226.2", ["286.3", "286.4"], "456.3", "432.2", "352.4", "400.3"]
         },
         {
           "says": "Several readers finished it with grated Parmesan.",
@@ -389,16 +366,8 @@
           ]
         },
         {
-          "says": "Two readers added fresh herbs: sage at the end, for another dimension, and oregano.",
-          "tried": ["352.4", "400.3"]
-        },
-        {
           "says": "Small potatoes suit this. One reader tosses a whole 1 1/2-pound bag of little ones on the sheet, one used marble-sized ones whole, and others used fingerlings or small red ones.",
           "tried": [["452.1", "452.2"], "338.1", "298.2", "356.3"]
-        },
-        {
-          "says": "How big should the sausage pieces be? One reader was not sure whether to add the sausage whole, sliced or out of its casing, and sliced it to make it easier to eat. Another cuts the links in half.",
-          "tried": [["384.1", "384.2"], "372.2"]
         },
         {
           "says": "One reader sped things up. They steamed baby red potatoes in the microwave for 3 1/2 minutes, halved them, and put them on the sheet with quartered red onions and pre-cooked chicken sausage. They broiled it all on low for about 7 minutes, then on high for 5, flipping everything halfway through the high broil. It made an awesome light lunch.",
@@ -407,10 +376,6 @@
         {
           "says": "One reader now makes everything in the air fryer. It cooks faster, needs less oil, and keeps things from drying out, as they do in the oven.",
           "tried": ["450.5"]
-        },
-        {
-          "says": "The reader who used koubasa had a couple of uncovered casserole dishes in place of the baking sheet, and the cooking took slightly longer.",
-          "tried": ["246.4"]
         },
         {
           "says": "The author uses Diamond kosher salt, which is on the light side. A teaspoon of Morton or David’s kosher salt would be saltier, and a teaspoon of fine sea or table salt will seriously oversalt a recipe meant for kosher salt.",
@@ -433,25 +398,17 @@
           "tried": ["203.5", "282.4", ["312.1", "312.2"], "302.3", "358.1", "466.2", "324.3"]
         },
         {
-          "says": "One reader says this could easily have fed six in their house. Next time they will put a scoop of sausage and vegetables on top of the arugula on each plate and squeeze the lemon over that, so the rest will keep for leftovers. Another, who adds sweet potatoes, rarely has any leftovers.",
-          "tried": [["346.1", "346.3"], "418.2"]
+          "says": "One reader says this could easily have fed six in their house. Next time they will put a scoop of sausage and vegetables on top of the arugula on each plate and squeeze the lemon over that, so the rest will keep for leftovers. Another would raise the amount of sausage to potato next time.",
+          "tried": [["346.1", "346.3"], "389.3"]
         },
         {
-          "says": "One reader will use more sausage for the amount of potato next time, and wouldn’t change anything else.",
-          "tried": [["389.3", "389.4"]]
-        },
-        {
-          "says": "Many readers say children and picky eaters liked it, though some left the arugula out. One 4-year-old agreed to the arugula because it came with sausage, and an 8-year-old asked for the dish as a birthday dinner. A 7-year-old who will not eat anything leafy had grape tomatoes on the side.",
-          "tried": ["190.1", "213.1", "235.2", "282.3", "346.2", "364.4", "376.2", ["398.3", "398.4"], "447.3", "460.1", ["410.2", "410.3"]]
+          "says": "Many readers say children and picky eaters liked it. Some of them left the arugula out, and one family that doesn’t like vegetables skips the greens. A 4-year-old agreed to the arugula because it came with sausage. A 7-year-old who will not eat anything leafy had grape tomatoes on the side.",
+          "tried": ["190.1", "213.1", "235.2", "282.3", "346.2", "364.4", "376.2", ["398.3", "398.4"], "447.3", "460.1", ["410.2", "410.3"], "432.2"]
         },
         {
           "says": "One reader was less impressed, and found it fine, but no more than the sum of its parts, though it came together quickly and left little to clean up. The potatoes browned but didn’t get crispy, and the sausage was a little dry, as they always find it when roasted like this. They had used red onions for the shallots. Halved cherry tomatoes and balsamic vinegar made the leftovers better. Another reader finds the potatoes so crispy, and the shallots delicious and sweet.",
           "tried": [["443.1", "443.2", "443.3", "443.4", "443.5", "443.6"]],
           "against": ["416.1"]
-        },
-        {
-          "says": "It is easy, with little to clean up, and good for guests. One reader likes that you can enjoy appetizers and a glass of wine with friends while it cooks.",
-          "tried": ["213.1", "428.5", "433.7"]
         }
       ]
     }

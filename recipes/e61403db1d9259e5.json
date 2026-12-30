@@ -140,7 +140,7 @@
           "against": [12]
         },
         {
-          "says": "For weeknight dinners, one reader leaves out the citrus salad. They bake the salmon with the dill and ginger mixture, then squeeze whatever citrus they have over it just before serving, usually lime and orange.",
+          "says": "For weeknight dinners, one reader leaves out the citrus salad. They bake the salmon with the dill and ginger mixture, then squeeze whatever citrus they have over it just before serving, usually lime and orange. They do not say whether all of the mixture went on the salmon or half of it; ticking this puts it all on.",
           "tried": [1],
           "change": [
             {"step": "bake-salmon", "item": "dill-ginger mixture", "set": {"qty": null}},
@@ -188,12 +188,15 @@
           ]
         },
         {
-          "says": "One reader used about 6 kumquats, thinly sliced, in place of the grapefruit, and found it a very nice substitution. They sautéed them for a few minutes, then added them to the oven about 10 minutes before serving. If you eat grapefruit, they say, the kumquats could be an addition.",
+          "says": "One reader used about 6 kumquats, thinly sliced, in place of the grapefruit, and found it a very nice substitution. They sautéed them for a few minutes, then added them to the oven about 10 minutes before serving. They do not say how they served them; ticking this puts them on the plates with the citrus salad. If you eat grapefruit, they say, the kumquats could be an addition.",
           "tried": [7],
           "change": [
             {"step": "make-salad", "item": "grapefruit", "remove": true},
             {"step": "bake-salmon", "add": {"qty": "about 6", "item": "kumquats", "note": "thinly sliced"}},
             {"step": "bake-salmon", "replace": ["Put the pan in the oven and bake the salmon until cooked through, 15 to 20 minutes.", "Sauté the kumquats for a few minutes. Put the pan in the oven and bake the salmon until cooked through, 15 to 20 minutes, adding the kumquats to the oven about 10 minutes before serving."]},
+            {"step": "bake-salmon", "makes": ["baked salmon", "baked kumquats"]},
+            {"step": "serve", "add": {"from": "baked kumquats"}},
+            {"step": "serve", "replace": ["with the citrus salad.", "with the citrus salad and the kumquats."]},
             {
               "step": "make-salad",
               "replace": [
@@ -218,7 +221,7 @@
           "tried": [12]
         },
         {
-          "says": "For anyone avoiding grapefruit because of a statin, one reader points to a Harvard Health article, “Grapefruit juice and statins,” that they think might ease the worry for some.",
+          "says": "For anyone avoiding grapefruit because of a statin, one reader passes on a Harvard Health web address that they think might help ease the anxiety for some: https://www.health.harvard.edu/heart-health/grapefruit-juice-and-statins",
           "said": [20]
         },
         {
@@ -230,7 +233,7 @@
           ]
         },
         {
-          "says": "One reader had no radishes or grapefruit. They mixed 2 clementines and the juice of another into the dill-ginger mixture, tossed that and a little extra olive oil with Castelfranco radicchio cut into a thin slaw, and served it over brown rice. The substitutions were great.",
+          "says": "One reader had no radishes or grapefruit. They mixed 2 clementines and the juice of another into the dill-ginger mixture, tossed that and a little extra olive oil with Castelfranco radicchio cut into a thin slaw, and served it over brown rice. The substitutions were great. They do not say how they cut up the clementines; ticking this peels, slices and seeds them the way the recipe does the grapefruit.",
           "tried": [27],
           "change": [
             {"step": "make-salad", "item": "grapefruit", "remove": true},
@@ -241,7 +244,7 @@
               "step": "make-salad",
               "replace": [
                 "As the salmon cooks, cut off the top and bottom of the grapefruit and set it down on one of the cut sides. Follow the curve of the fruit to cut away the peel and pith. Squeeze the peels into the bowl with the rest of the dill-ginger mixture, to get out any juice. Cut the fruit in half from top to bottom, then slice it into 1/4-inch-thick half-moons and remove the seeds. If the pieces are especially large, halve them again. Add the fruit to the bowl, along with any juice on the cutting board. Do the same with the oranges: cut away the peel and pith, squeeze the peels into the bowl, halve and slice the fruit, remove the seeds, and add the fruit and its juice. Add the radishes, season generously with salt, and stir gently to combine.",
-                "As the salmon cooks, mix {2} of the clementines and the juice of the other into the rest of the dill-ginger mixture. Add the radicchio and olive oil, season generously with salt, and toss to combine."
+                "As the salmon cooks, cut off the top and bottom of {2} of the clementines, and set each one down on one of its cut sides. Follow the curve of the fruit to cut away the peel and pith. Squeeze the peels into the bowl with the rest of the dill-ginger mixture, to get out any juice. Cut the fruit in half from top to bottom, then slice it into 1/4-inch-thick half-moons and remove the seeds. Add the fruit to the bowl, along with any juice on the cutting board and the juice of the other clementine. Add the radicchio and olive oil, season generously with salt, and toss to combine."
               ]
             },
             {"step": "serve", "add": {"item": "brown rice", "note": "cooked, for serving"}},
@@ -302,7 +305,7 @@
           ]
         },
         {
-          "says": "It is great for company, one reader says. Another plans to make it their summer lunch for guests, because it is easy to increase. They will use a large center cut or a whole fillet of salmon, and let guests cut their own servings.",
+          "says": "It is great for company, one reader says. Another plans to make it their summer lunch for guests, because it is easy to increase. For presentation’s sake, they will use a large center cut or a whole fillet of salmon, and let guests cut their own servings.",
           "tried": [1],
           "said": [23]
         }
