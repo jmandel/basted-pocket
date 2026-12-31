@@ -143,8 +143,7 @@ async function images(entries: Entry[]): Promise<void> {
 }
 
 // Links whose page could not be saved have nothing to choose by, so they come last.
-// Links whose page could not be saved have nothing to choose by, so they come last.
-const entries = loadEntries().sort((a, b) => Number(b.saved) - Number(a.saved));
+const entries = loadEntries();
 for (const dir of ['assets', 'img']) rmSync(`${OUT}/${dir}`, { recursive: true, force: true });
 for (const dir of ['assets', 'img']) mkdirSync(`${OUT}/${dir}`, { recursive: true });
 await images(entries);
