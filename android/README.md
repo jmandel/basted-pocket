@@ -21,6 +21,10 @@ The app can be on several phones. Every save starts from the newest commit on Gi
 
 If the page cannot be read, the link is saved alone, and the site build tries to fetch it.
 
+## Suggested tags
+
+The site build learns from the tags in `links.md` and publishes `new/tag-model.json`. When the app has read a recipe, it offers the likely tags and ticks those that would be right about nine times in ten. It does not tick any for a link that already has tags. `scripts/shared/suggest.js` does the guessing, in the build and in the app.
+
 ## Set up
 
 The app needs a GitHub key: a [fine-grained token](https://github.com/settings/personal-access-tokens/new) for this repository only, with "Contents" set to read and write. It gets one in one of three ways:

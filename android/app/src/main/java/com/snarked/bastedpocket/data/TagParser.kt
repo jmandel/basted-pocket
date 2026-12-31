@@ -26,6 +26,9 @@ data class Tag(
     fun toHashtag(): String = "#$name"
 }
 
+/** A tag the recipe looks like it should have. [sure] ones are ticked without asking. */
+data class Suggestion(val tag: String, val likely: Double, val sure: Boolean)
+
 /**
  * Parser for extracting and managing tags from markdown content
  */

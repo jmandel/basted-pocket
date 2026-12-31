@@ -70,6 +70,7 @@ class ShareActivity : ComponentActivity() {
                         }
                     }
                     
+                    LaunchedEffect(page.suggested) { viewModel.suggest(page.suggested) }
                     BackHandler(enabled = page.showing) { if (page.webView.canGoBack()) page.webView.goBack() else page.hide() }
                     
                     // The page stays in place under the tags, because it only loads and draws while it is on the screen.

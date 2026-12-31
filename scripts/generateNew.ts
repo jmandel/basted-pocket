@@ -12,6 +12,7 @@ import { eachBought, loadEntries, shoppingList, type Entry, type Finding, type N
 import { writeExports } from './new/export.ts';
 import { findFood, FOODS, foodsIn, lineage } from './new/foods.ts';
 import { view } from './new/lines.ts';
+import { learnTags } from './new/tagModel.ts';
 
 const OUT = 'dist/new';
 const REPO = 'https://github.com/jmandel/basted-pocket';
@@ -188,4 +189,6 @@ for (const e of pages) {
   }));
 }
 writeExports(entries, OUT);
+// The phone app offers tags for a new recipe with this.
+writeFileSync(`${OUT}/tag-model.json`, JSON.stringify(learnTags(entries).model));
 console.log(`Built ${OUT}: ${entries.length} links, ${pages.length} pages, ${pages.filter(e => e.structured).length} with step-by-step ingredients`);

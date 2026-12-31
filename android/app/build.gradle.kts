@@ -15,8 +15,8 @@ android {
         applicationId = "com.joshuamandel.bastedpocket"
         minSdk = 26
         targetSdk = 36
-        versionCode = 4
-        versionName = "2.2"
+        versionCode = 5
+        versionName = "2.3"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         
@@ -33,6 +33,7 @@ android {
         
         buildConfigField("String", "BASTED_REPO_OWNER", "\"${ghOwner}\"")
         buildConfigField("String", "BASTED_REPO_NAME", "\"${ghRepo}\"")
+        buildConfigField("String", "SITE", "\"${localProperties.getProperty("site") ?: "https://joshuamandel.com/basted-pocket"}\"")
         buildConfigField("String", "LINK_PATH", "\"${ghPath}\"")
     }
 
@@ -45,6 +46,9 @@ android {
             )
         }
     }
+    
+    // suggest.js, which the site build uses too
+    sourceSets.getByName("main").assets.srcDir("../../scripts/shared")
     
     buildFeatures {
         buildConfig = true

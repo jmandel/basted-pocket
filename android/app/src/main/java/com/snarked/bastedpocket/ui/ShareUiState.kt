@@ -9,6 +9,8 @@ data class ShareUiState(
     val url: String = "",
     val allTags: List<Tag> = emptyList(),
     val filteredTags: List<Tag> = emptyList(),
+    /** Likely tags for this recipe, as they are in allTags */
+    val suggestedTags: List<Tag> = emptyList(),
     val searchQuery: String = "",
     val needsToken: Boolean = false,
     val isLoading: Boolean = false,

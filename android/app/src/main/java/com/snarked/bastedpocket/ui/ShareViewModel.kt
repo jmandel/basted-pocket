@@ -9,6 +9,7 @@ import com.snarked.bastedpocket.BuildConfig
 import com.snarked.bastedpocket.data.GitHubClient
 import com.snarked.bastedpocket.data.GitHubException
 import com.snarked.bastedpocket.data.Settings
+import com.snarked.bastedpocket.data.Suggestion
 import com.snarked.bastedpocket.data.Tag
 import com.snarked.bastedpocket.data.TagParser
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -29,6 +30,9 @@ class ShareViewModel(app: Application) : AndroidViewModel(app) {
     
     /** What was ticked (true) and unticked (false) on this phone since the link was shared */
     private val changed = mutableMapOf<String, Boolean>()
+    /** The tags the link has on GitHub, or none for a new one */
+    private var existing = emptyList<String>()
+    private var suggested = emptyList<Suggestion>()
     private var loadedAt = 0L
     
     private val _uiState = MutableStateFlow(ShareUiState(needsToken = settings.key.isEmpty()))
@@ -40,6 +44,8 @@ class ShareViewModel(app: Application) : AndroidViewModel(app) {
     fun initializeWithUrl(url: String) {
         Log.d(TAG, "Initializing with URL: $url")
         changed.clear()
+        existing = emptyList()
+        suggested = emptyList()
         _uiState.value = ShareUiState(url = url, needsToken = settings.key.isEmpty())
         loadTags()
     }
@@ -84,8 +90,25 @@ class ShareViewModel(app: Application) : AndroidViewModel(app) {
     }
     
     private fun updateFilteredTags() {
-        val filteredTags = tagParser.filterTags(_uiState.value.allTags, _uiState.value.searchQuery)
-        _uiState.value = _uiState.value.copy(filteredTags = filteredTags)
+        val all = _uiState.value.allTags
+        val filteredTags = tagParser.filterTags(all, _uiState.value.searchQuery)
+        val likely = suggested.filter { it.sure || it.likely >= 0.15 }.take(6).mapNotNull { s -> all.find { it.name == s.tag } }
+        _uiState.value = _uiState.value.copy(filteredTags = filteredTags, suggestedTags = likely)
+    }
+    
+    /**
+     * Tags the recipe looks like it should have. The likeliest are ticked, unless you have already tagged this link.
+     */
+    fun suggest(suggestions: List<Suggestion>) {
+        suggested = suggestions
+        showTags(_uiState.value.allTags.map { it.name })
+    }
+    
+    /** Your own changes count most, then the tags the link has, then the suggestions */
+    private fun showTags(names: List<String>) {
+        val sure = if (existing.isEmpty()) suggested.filter { it.sure }.map { it.tag } else emptyList()
+        _uiState.value = _uiState.value.copy(allTags = names.map { Tag(it, isSelected = changed[it] ?: (it in existing || it in sure)) })
+        updateFilteredTags()
     }
     
     private fun client() = GitHubClient(settings.key, settings.repo, BuildConfig.LINK_PATH)
@@ -111,12 +134,11 @@ class ShareViewModel(app: Application) : AndroidViewModel(app) {
             try {
                 val links = client().readLinks()
                 // A link saved before starts with the tags it has, and then with what was changed here
-                val existing = tagParser.findExistingBookmark(links, _uiState.value.url)?.tags.orEmpty()
+                existing = tagParser.findExistingBookmark(links, _uiState.value.url)?.tags.orEmpty()
                 val names = (tagParser.extractTags(links).map { it.name } + changed.keys).distinct().sortedBy { it.lowercase() }
-                val tags = names.map { Tag(it, isSelected = changed[it] ?: (it in existing)) }
                 loadedAt = SystemClock.elapsedRealtime()
-                _uiState.value = _uiState.value.copy(isLoading = false, allTags = tags)
-                updateFilteredTags()
+                _uiState.value = _uiState.value.copy(isLoading = false)
+                showTags(names)
             } catch (e: IOException) {
                 failed(e)
             }

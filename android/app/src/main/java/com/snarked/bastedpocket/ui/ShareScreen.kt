@@ -97,6 +97,11 @@ fun ShareScreen(
                     EmptyTagsList()
                 }
                 else -> {
+                    if (uiState.searchQuery.isBlank() && uiState.suggestedTags.isNotEmpty()) {
+                        Text("Suggested for this recipe", style = MaterialTheme.typography.titleSmall)
+                        TagList(tags = uiState.suggestedTags, onTagToggle = { onEvent(ShareUiEvent.ToggleTag(it)) })
+                        Text("All tags", style = MaterialTheme.typography.titleSmall)
+                    }
                     TagList(
                         tags = uiState.filteredTags,
                         onTagToggle = { onEvent(ShareUiEvent.ToggleTag(it)) }

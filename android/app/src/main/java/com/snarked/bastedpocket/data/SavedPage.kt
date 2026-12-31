@@ -13,6 +13,7 @@ class CapturedPage(private val json: JsonObject) {
     val image: String? get() = text("image")
     val recipeName: String? get() = json.getAsJsonObject("recipe")?.get("name")?.asString
     val ingredients: Int get() = json.getAsJsonObject("recipe")?.get("ingredients")?.asInt ?: 0
+    val ingredientLines: List<String> get() = json.getAsJsonObject("recipe")?.getAsJsonArray("lines")?.map { it.asString }.orEmpty()
     val hasRecipe: Boolean get() = json.has("recipe")
     val paragraphs: List<String> get() = json.getAsJsonArray("text").map { it.asString }
     /** The first 16 characters of the hash, as generateId in scripts/parseLinks.ts makes it. */

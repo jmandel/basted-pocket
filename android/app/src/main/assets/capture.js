@@ -18,8 +18,8 @@
   const look = o => {
     if (Array.isArray(o)) return o.forEach(look);
     if (!o || typeof o !== 'object') return;
-    const lines = [o.recipeIngredient || []].flat().length;
-    if ([o['@type']].flat().includes('Recipe') && lines > (recipe ? recipe.ingredients : 0)) recipe = { name: String(o.name || ''), ingredients: lines };
+    const lines = [o.recipeIngredient || []].flat().map(String);
+    if ([o['@type']].flat().includes('Recipe') && lines.length > (recipe ? recipe.ingredients : 0)) recipe = { name: String(o.name || ''), ingredients: lines.length, lines };
     Object.values(o).forEach(look);
   };
   look(data);
