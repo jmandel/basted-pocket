@@ -10,6 +10,8 @@
   const link = new URL(SHARED_URL);
   ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(p => link.searchParams.delete(p));
 
+  link.hash = '';
+
   const data = [];
   for (const s of document.querySelectorAll('script[type="application/ld+json"]')) {
     try { data.push(JSON.parse(s.textContent)); } catch { /* A block the site wrote wrongly. */ }

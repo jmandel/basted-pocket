@@ -15,6 +15,9 @@ Basted Pocket is an AI-enhanced recipe collection system - a GitOps-powered read
 - `bun run serve` - Serve site locally on port 8000-8002
 - `bun run add <url> [options]` - Add new link to collection
 
+### Tags
+- "Edit tags" on a recipe page proposes a small file in `tag-changes/`, which someone commits on GitHub. The build applies it to `links.md` and deletes it (`scripts/applyTagChanges.ts`)
+
 ### Recipes on /new
 - New links need a recipe file written by an agent: follow `.agents/skills/write-recipes/SKILL.md`
 - `bun run recipes progress --left` - What still needs one

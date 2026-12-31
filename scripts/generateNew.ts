@@ -98,7 +98,7 @@ function recipeData(e: Entry, uses: Map<string, number>): RecipeData {
     // The rarer foods say more about a recipe than onions do.
     more: ownFoods(e).filter(k => !FOODS[k]!.staple && uses.get(k)! > 1).sort((a, b) => uses.get(a)! - uses.get(b)!).slice(0, 8).map(k => ({ key: k, name: FOODS[k]!.name, count: uses.get(k)! })),
     text: e.recipes.length ? [] : e.text,
-    edit: `${REPO}/blob/main/links.md?plain=1#L${e.linksLine}`,
+    edit: `${REPO}/blob/main/links.md?plain=1#L${e.linksLine}`, repo: REPO, allTags, otherTags: learned.others.get(e.id) ?? [],
     foods: Object.fromEntries([...foods].map(k => [k, FOODS[k]!])),
   };
 }
@@ -141,8 +141,11 @@ async function images(entries: Entry[]): Promise<void> {
   await Promise.all(Array.from({ length: 8 }, worker));
 }
 
-// Links whose page could not be saved have nothing to choose by, so they come last.
 const entries = loadEntries();
+const learned = learnTags(entries);
+const tagCounts = new Map<string, number>();
+for (const e of entries) for (const t of e.tags) tagCounts.set(t, (tagCounts.get(t) ?? 0) + 1);
+const allTags = [...tagCounts].sort((a, b) => b[1] - a[1]);
 for (const dir of ['assets', 'img']) rmSync(`${OUT}/${dir}`, { recursive: true, force: true });
 for (const dir of ['assets', 'img']) mkdirSync(`${OUT}/${dir}`, { recursive: true });
 await images(entries);
@@ -154,8 +157,6 @@ const uses = new Map<string, number>();
 for (const c of cards) for (const k of c.foods) uses.set(k, (uses.get(k) ?? 0) + 1);
 const foods: FoodRow[] = [...uses.keys()].map(key => ({ key, name: FOODS[key]!.plural ?? FOODS[key]!.name, aisle: FOODS[key]!.aisle, staple: FOODS[key]!.staple, under: lineage(key).slice(1).find(k => uses.has(k)), aka: FOODS[key]!.aka?.join(' ') }));
 const place = new Map(foods.map((f, n) => [f.key, n]));
-const tagCounts = new Map<string, number>();
-for (const c of cards) for (const t of c.tags) tagCounts.set(t, (tagCounts.get(t) ?? 0) + 1);
 
 const font = asset('font.woff2', readFileSync(`node_modules/@fontsource-variable/atkinson-hyperlegible-next/files/${FONT}`));
 // "optional" uses the font only if it is there at once, so text never waits for it or jumps when it arrives.
@@ -172,7 +173,7 @@ copyFileSync('scripts/new/app/sw.js', `${OUT}/sw.js`);
 
 writeFileSync(`${OUT}/index.html`, page(assets, {
   title: 'Basted Pocket', className: 'home',
-  data: { home: { cards: cards.slice(0, 24).map(c => ({ ...c, lines: [], foods: [] })), total: cards.length, tags: [...tagCounts].sort((a, b) => b[1] - a[1]) } },
+  data: { home: { cards: cards.slice(0, 24).map(c => ({ ...c, lines: [], foods: [] })), total: cards.length, tags: allTags } },
   head: '<link rel="alternate" type="application/json" href="index.json">\n<link rel="alternate" type="text/plain" title="For AI agents" href="llms.txt">\n',
 }));
 writeFileSync(`${OUT}/ingredients.html`, page(assets, {
@@ -188,5 +189,5 @@ for (const e of pages) {
 }
 writeExports(entries, OUT);
 // The phone app offers tags for a new recipe with this.
-writeFileSync(`${OUT}/tag-model.json`, JSON.stringify(learnTags(entries).model));
+writeFileSync(`${OUT}/tag-model.json`, JSON.stringify(learned.model));
 console.log(`Built ${OUT}: ${entries.length} links, ${pages.length} pages, ${pages.filter(e => e.structured).length} with step-by-step ingredients`);

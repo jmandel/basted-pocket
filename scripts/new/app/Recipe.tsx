@@ -10,6 +10,7 @@ import { Header } from './Header.tsx';
 import { useBeforePaint } from './Home.tsx';
 import { Photo } from './Photo.tsx';
 import { createCooking, usePrefs } from './store.ts';
+import { TagEditor } from './TagEditor.tsx';
 
 /** Everything a recipe page shows, embedded in it so the page can redraw itself. */
 export interface RecipeData {
@@ -44,7 +45,11 @@ export interface RecipeData {
   /** Foods worth finding more recipes with, and how many there are. */
   more: Array<{ key: string; name: string; count: number }>;
   text: string[];
+  /** Its line in links.md, for a browser without scripts. */
   edit: string;
+  repo: string;
+  allTags: Array<[string, number]>;
+  otherTags: string[];
   foods: Record<string, Food>;
 }
 
@@ -54,6 +59,7 @@ export function RecipePage({ data: d }: { data: RecipeData }) {
   const [useCooking] = useState(() => createCooking(d.id));
   const cooking = useCooking();
   const [restored, setRestored] = useState(false);
+  const [editing, setEditing] = useState(false);
   useBeforePaint(() => {
     void usePrefs.persist.rehydrate();
     void useCooking.persist.rehydrate();
@@ -93,7 +99,7 @@ export function RecipePage({ data: d }: { data: RecipeData }) {
               {d.video && <a href={d.video}>Video</a>}
             </p>
             {d.description && !(d.text.length && !d.recipes.length) && <Description text={d.description} />}
-            {d.tags.length > 0 && <p className="in">{d.tags.map(t => <a key={t} href={`./?tag=${encodeURIComponent(t)}`}>{t}</a>)}</p>}
+            <p className="in">{d.tags.map(t => <a key={t} href={`./?tag=${encodeURIComponent(t)}`}>{t}</a>)}<a className="edit" href={d.edit} onClick={e => { e.preventDefault(); setEditing(true); }}>Edit tags</a></p>
             {!only && d.recipes.length > 0 && (
               <ul className="jump">{d.recipes.map((r, n) => <li key={n}><a href={`#r${n}`}>{r.name}</a>{r.totalMinutes ? ` ${formatMinutes(r.totalMinutes)}` : ''}</li>)}</ul>
             )}
@@ -106,8 +112,8 @@ export function RecipePage({ data: d }: { data: RecipeData }) {
         {!d.recipes.length && d.text.length > 0 && <section className="saved"><h2>Text saved from the page</h2>{d.text.map((t, k) => <p key={k}>{t}</p>)}</section>}
         {d.notes > 0 && <ReaderNotes id={d.id} count={d.notes} />}
         {d.more.length > 0 && <p className="with">More recipes with {d.more.map((m, k) => <Fragment key={m.key}>{k > 0 && ', '}<a href={`./?food=${m.key}`}>{m.name}</a> ({m.count})</Fragment>)}</p>}
-        <p className="foot"><a href={d.edit}>Edit tags</a></p>
       </main>
+      {editing && <TagEditor data={d} onClose={() => setEditing(false)} />}
     </>
   );
 }

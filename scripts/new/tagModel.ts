@@ -75,7 +75,7 @@ function learn(examples: Example[], size: number, tag: string): { base: number; 
 
 export interface TagScore { tag: string; count: number; right: number; wrong: number; sure: number; /** Recipes without the tag that a model which had not seen them would tick it for. */ missing: Entry[] }
 
-export function learnTags(entries: Entry[]): { model: TagModel; scores: TagScore[] } {
+export function learnTags(entries: Entry[]): { model: TagModel; scores: TagScore[]; /** For each recipe, the likely tags it does not have, judged without having seen it. */ others: Map<string, string[]> } {
   const foods = foodGroups();
   const known = entries.filter(e => e.recipes.length && e.tags.length);
   const features = known.map(e => tagFeatures(foods, asked(e)));
@@ -92,6 +92,7 @@ export function learnTags(entries: Entry[]): { model: TagModel; scores: TagScore
   for (const e of known) for (const t of e.tags) counts.set(t, (counts.get(t) ?? 0) + 1);
   const model: TagModel = { foods, tags: {} };
   const scores: TagScore[] = [];
+  const offers = new Map<string, Array<{ tag: string; likely: number }>>();
   const learnable = [...counts].filter(([t, n]) => n >= FEWEST && !PERSONAL.has(t)).sort((a, b) => b[1] - a[1]);
   for (const [tag, count] of learnable) {
     const never = NEVER[tag];
@@ -102,6 +103,7 @@ export function learnTags(entries: Entry[]): { model: TagModel; scores: TagScore
       for (const g of guesses) if (g.n % FOLDS === fold) g.likely = 1 / (1 + Math.exp(-examples[g.n]!.at.reduce((sum, j, q) => sum + weights[j]! * examples[g.n]!.value[q]!, base)));
     }
     guesses.sort((a, b) => b.likely - a.likely);
+    for (const g of guesses) if (!g.tagged && g.likely >= 0.15) offers.set(known[g.n]!.id, [...(offers.get(known[g.n]!.id) ?? []), { tag, likely: g.likely }]);
     let best = { right: 0, wrong: 0, sure: 2 };
     let right = 0;
     guesses.forEach((g, n) => {
@@ -122,7 +124,8 @@ export function learnTags(entries: Entry[]): { model: TagModel; scores: TagScore
   // Only what the weights use has to travel to the phone.
   const used = new Set(Object.values(model.tags).flatMap(t => [...Object.keys(t.words), `f:${t.never}`]));
   model.foods = Object.fromEntries(Object.entries(foods).map(([name, groups]) => [name, groups.filter(g => used.has(`f:${g}`))] as const));
-  return { model, scores };
+  const others = new Map([...offers].map(([id, list]) => [id, list.sort((a, b) => b.likely - a.likely).slice(0, 5).map(o => o.tag)] as const));
+  return { model, scores, others };
 }
 
 const round = (n: number) => Math.round(n * 1000) / 1000;
