@@ -23,7 +23,13 @@ If the page cannot be read, the link is saved alone, and the site build tries to
 
 ## Set up
 
-The app asks for a GitHub token the first time. Make a [fine-grained token](https://github.com/settings/personal-access-tokens/new) for this repository only, with "Contents" set to read and write. The token stays on the phone: it is not in the app file, the log or a backup.
+The app needs a GitHub key: a [fine-grained token](https://github.com/settings/personal-access-tokens/new) for this repository only, with "Contents" set to read and write. It gets one in one of three ways:
+
+- From version 1 of the app, which had the key built in, while that is still installed. This happens by itself.
+- From another phone: open Basted Pocket there, tap "Send the app", then "Show the setup code", and scan the code from the new phone.
+- By pasting one.
+
+The key stays on the phone: it is not in the app file, the log or a backup.
 
 ## Build
 

@@ -90,8 +90,8 @@ class GitHubClient(
         http.newCall(request).execute().use { response ->
             val text = response.body?.string().orEmpty()
             if (!response.isSuccessful) throw GitHubException(response.code, when (response.code) {
-                401 -> "GitHub did not accept the token."
-                403, 404 -> "The token cannot write to $repo."
+                401 -> "GitHub did not accept the key."
+                403, 404 -> "The key cannot write to $repo."
                 else -> "GitHub answered with error ${response.code}."
             })
             return text

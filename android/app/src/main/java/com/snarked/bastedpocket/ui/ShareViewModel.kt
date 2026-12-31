@@ -1,7 +1,6 @@
 package com.snarked.bastedpocket.ui
 
 import android.app.Application
-import android.content.Context
 import android.os.SystemClock
 import android.util.Log
 import androidx.lifecycle.AndroidViewModel
@@ -9,6 +8,7 @@ import androidx.lifecycle.viewModelScope
 import com.snarked.bastedpocket.BuildConfig
 import com.snarked.bastedpocket.data.GitHubClient
 import com.snarked.bastedpocket.data.GitHubException
+import com.snarked.bastedpocket.data.Settings
 import com.snarked.bastedpocket.data.Tag
 import com.snarked.bastedpocket.data.TagParser
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -25,15 +25,13 @@ class ShareViewModel(app: Application) : AndroidViewModel(app) {
     
     private val tagParser = TagParser()
     
-    // Kept on the phone only: never in the app file, the log or a backup
-    private val prefs = app.getSharedPreferences("github", Context.MODE_PRIVATE)
-    private var token = prefs.getString("token", "").orEmpty()
+    private val settings = Settings(app).also { it.takeFromOldApp() }
     
     /** What was ticked (true) and unticked (false) on this phone since the link was shared */
     private val changed = mutableMapOf<String, Boolean>()
     private var loadedAt = 0L
     
-    private val _uiState = MutableStateFlow(ShareUiState(needsToken = token.isBlank()))
+    private val _uiState = MutableStateFlow(ShareUiState(needsToken = settings.key.isEmpty()))
     val uiState: StateFlow<ShareUiState> = _uiState.asStateFlow()
     
     /**
@@ -42,7 +40,7 @@ class ShareViewModel(app: Application) : AndroidViewModel(app) {
     fun initializeWithUrl(url: String) {
         Log.d(TAG, "Initializing with URL: $url")
         changed.clear()
-        _uiState.value = ShareUiState(url = url, needsToken = token.isBlank())
+        _uiState.value = ShareUiState(url = url, needsToken = settings.key.isEmpty())
         loadTags()
     }
     
@@ -90,13 +88,12 @@ class ShareViewModel(app: Application) : AndroidViewModel(app) {
         _uiState.value = _uiState.value.copy(filteredTags = filteredTags)
     }
     
-    private fun client() = GitHubClient(token, "${BuildConfig.BASTED_REPO_OWNER}/${BuildConfig.BASTED_REPO_NAME}", BuildConfig.LINK_PATH)
+    private fun client() = GitHubClient(settings.key, settings.repo, BuildConfig.LINK_PATH)
     
     private fun setToken(value: String) {
-        token = value.trim()
-        prefs.edit().putString("token", token).apply()
-        _uiState.value = _uiState.value.copy(needsToken = token.isBlank())
-        if (token.isNotBlank()) loadTags()
+        settings.key = value
+        _uiState.value = _uiState.value.copy(needsToken = settings.key.isEmpty())
+        if (settings.key.isNotEmpty()) loadTags()
     }
     
     /**
@@ -108,7 +105,7 @@ class ShareViewModel(app: Application) : AndroidViewModel(app) {
     }
     
     private fun loadTags() {
-        if (token.isBlank()) return
+        if (settings.key.isEmpty()) return
         viewModelScope.launch {
             _uiState.value = _uiState.value.copy(isLoading = true, errorMessage = null)
             try {

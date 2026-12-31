@@ -53,7 +53,10 @@ fun ShareScreen(
             UrlHeader(url = uiState.url)
         
             if (uiState.needsToken) {
-                TokenField(onSetToken = { onEvent(ShareUiEvent.SetToken(it)) })
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text("This phone needs a GitHub key that can save to your repository. If another phone has one, open Basted Pocket from the home screen to scan its setup code.")
+                KeyField { onEvent(ShareUiEvent.SetToken(it)) }
+            }
             }
         
             PageStatus(page = page, onOpenPage = onOpenPage)
@@ -165,23 +168,23 @@ private fun PageStatus(page: PageReader, onOpenPage: () -> Unit) {
     }
 }
 
+/** Pasting a key, for the first phone. */
 @Composable
-private fun TokenField(onSetToken: (String) -> Unit) {
-    var token by remember { mutableStateOf("") }
+fun KeyField(onSet: (String) -> Unit) {
+    var key by remember { mutableStateOf("") }
     val browser = LocalUriHandler.current
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Text("Basted Pocket needs a GitHub token that can write to ${BuildConfig.BASTED_REPO_OWNER}/${BuildConfig.BASTED_REPO_NAME}. It stays on this phone.")
         OutlinedTextField(
-            value = token,
-            onValueChange = { token = it },
+            value = key,
+            onValueChange = { key = it },
             modifier = Modifier.fillMaxWidth(),
-            label = { Text("GitHub token") },
+            label = { Text("Or paste a GitHub key") },
             visualTransformation = PasswordVisualTransformation(),
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password),
             singleLine = true
         )
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Button(onClick = { onSetToken(token) }, enabled = token.isNotBlank()) { Text("Use this token") }
+            Button(onClick = { onSet(key) }, enabled = key.isNotBlank()) { Text("Use this key") }
             TextButton(onClick = { browser.openUri("https://github.com/settings/personal-access-tokens/new?name=Basted+Pocket+phone&target_name=${BuildConfig.BASTED_REPO_OWNER}&contents=write") }) { Text("Make one on GitHub") }
         }
     }

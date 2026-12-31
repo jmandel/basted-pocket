@@ -11,11 +11,12 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.snarked.bastedpocket"
+        // Not the id of version 1, so that both can be installed while the key moves over
+        applicationId = "com.joshuamandel.bastedpocket"
         minSdk = 26
         targetSdk = 36
-        versionCode = 3
-        versionName = "2.1"
+        versionCode = 4
+        versionName = "2.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         
@@ -75,6 +76,10 @@ dependencies {
     // Networking
     implementation(libs.gson)
     implementation(libs.okhttp)
+    
+    // The setup code: drawing it, and scanning it without needing the camera permission
+    implementation(libs.zxing.core)
+    implementation(libs.play.services.code.scanner)
     
     // WorkManager
     implementation(libs.androidx.work.runtime.ktx)
