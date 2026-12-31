@@ -35,7 +35,7 @@ Nothing listed means you are done. Say so.
 |---|---|
 | Ingredients and steps | Write it. |
 | Text, but no recipe data, or data with parts missing | `source <id> --live` reads the page again and keeps it in `recipes/sources/`. If the site refuses, `source <id> --saved` numbers the text that was saved. |
-| Nothing, or an error in `archive/<id>/data.json` | Hold it, with the reason. If the site refused (New York Times Cooking answers the build with 403), ask the user to share the link again from the Android app, which reads the page on the phone. |
+| Nothing, or an error in `archive/<id>/data.json` | Hold it, with the reason. If the site refused (New York Times Cooking answers the build with 403), ask the user to share the link from the Android app, which reads the page on the phone, or for a copy of the page saved in Chrome as `.mht`: `bun run from-copy <file>` takes the recipe out of it. Never commit such a file; it also shows the person's account and what they looked at. |
 | No recipe on the page: an article, a list of links, a video | Hold it, with the reason. |
 | A main amount or step is missing | Write what there is and set `incomplete`. |
 

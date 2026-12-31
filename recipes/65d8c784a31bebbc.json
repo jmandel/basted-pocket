@@ -1,0 +1,202 @@
+{
+  "id": "65d8c784a31bebbc",
+  "sourceHash": "19ec70ded6fc",
+  "recipes": [
+    {
+      "name": "Pear Pancake Cake",
+      "yield": "Makes 1 to 2 servings",
+      "totalMinutes": 35,
+      "equipment": [{"item": "8-inch ovenproof skillet, nonstick or well-seasoned cast-iron", "qty": "1", "grows": true}],
+      "steps": [
+        {
+          "id": "heat-oven",
+          "part": "Pancake batter",
+          "title": "Heat the oven",
+          "instruction": "Heat the oven, or the bake function on a toaster oven, to 425°F.",
+          "source": ["1.1"]
+        },
+        {
+          "id": "mix-dry",
+          "part": "Pancake batter",
+          "title": "Whisk the dry ingredients",
+          "instruction": "Whisk the flour, sugar, baking powder and salt in a medium bowl.",
+          "ingredients": [
+            {"qty": "2/3 cup", "also": "83 g", "item": "all-purpose flour"},
+            {"qty": "3 tablespoons", "also": "38 g", "item": "sugar"},
+            {"qty": "2 teaspoons", "item": "baking powder"},
+            {"qty": "1/2 teaspoon", "item": "fine sea salt"}
+          ],
+          "makes": "dry ingredients",
+          "source": ["2.1"]
+        },
+        {
+          "id": "mix-wet",
+          "part": "Pancake batter",
+          "title": "Whisk the egg, milk and melted butter",
+          "instruction": "In another bowl, whisk the egg until smooth, then whisk in the milk and vanilla until frothy. Heat the butter in the 8-inch skillet over medium heat until almost completely melted, and turn off the heat. While whisking the milk mixture, stream in the melted butter until incorporated. Save the skillet without washing it, because the pear goes in it next.",
+          "ingredients": [
+            {"qty": "1 large", "item": "egg"},
+            {"qty": "1/3 cup", "also": "83 g", "item": "whole milk"},
+            {"qty": "1 teaspoon", "item": "vanilla extract", "note": "pure"},
+            {"qty": "3 tablespoons", "item": "unsalted butter"}
+          ],
+          "makes": ["wet ingredients", "buttery skillet"],
+          "source": ["2.2", "2.3", "2.4", "2.5", "2.6"]
+        },
+        {
+          "id": "make-batter",
+          "part": "Pancake batter",
+          "title": "Stir the batter, and let it stand 5 to 10 minutes",
+          "instruction": "Pour the wet ingredients into the dry and stir gently, just until no streaks of flour remain. It’s OK if the batter is a little lumpy. Let it stand for 5 to 10 minutes. It will thicken.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"from": "wet ingredients"}, {"from": "dry ingredients"}],
+          "makes": "pancake batter",
+          "source": ["3.1", "3.2", "3.3"]
+        },
+        {
+          "id": "cut-pear",
+          "during": "make-batter",
+          "part": "Pear",
+          "title": "Cut the pear and mix the cardamom sugar",
+          "instruction": "Mix the sugar and cardamom in a small bowl. Cut the pear into {8} wedges, then slice out the seeds and stem. It doesn’t need to be peeled, because its skin is thin.",
+          "ingredients": [
+            {"qty": "2 teaspoons", "item": "sugar"},
+            {"qty": "1/4 teaspoon", "item": "ground cardamom"},
+            {"qty": "1 large", "item": "pear", "note": "ripe, preferably Bartlett"}
+          ],
+          "asides": [{"kind": "or", "text": "Use an apple instead of the pear. Choose a variety that’s not very crisp, such as Opal or Golden Delicious, which will soften quickly like a pear, and peel it."}],
+          "makes": ["cardamom sugar", "pear wedges"],
+          "source": ["4.1", "4.2", "page.3"]
+        },
+        {
+          "id": "brown-pear",
+          "part": "Pear",
+          "title": "Brown the pear in the same skillet",
+          "instruction": "Melt the butter in the same skillet over medium heat, swirling to coat the bottom and sides of the pan. Add the pear wedges in a single layer. After the bottoms brown lightly, sprinkle the pear with the cardamom sugar and stir gently to coat it evenly. Arrange the wedges in a single layer again and sizzle until the bottoms brown more deeply, another 2 minutes.",
+          "ingredients": [
+            {"from": "buttery skillet"},
+            {"qty": "1 tablespoon", "item": "unsalted butter"},
+            {"from": "pear wedges"},
+            {"from": "cardamom sugar"}
+          ],
+          "makes": "browned pear",
+          "source": ["5.1", "5.2", "5.3"]
+        },
+        {
+          "id": "add-batter",
+          "part": "Cake",
+          "title": "Spread the batter over the pear",
+          "instruction": "Spread the batter evenly over the pear and let it bubble gently until the edges look set, about 2 minutes. Reduce the heat to medium-low if the batter is sizzling too hard. Starting the batter on the stovetop speeds up the cooking and gives the cake a crackly dome.",
+          "minutes": {"active": 2},
+          "ingredients": [{"from": "browned pear"}, {"from": "pancake batter"}],
+          "makes": "cake with set edges",
+          "source": ["6.1", "intro.3"]
+        },
+        {
+          "id": "bake",
+          "part": "Cake",
+          "title": "Bake for 5 to 7 minutes",
+          "instruction": "Transfer the skillet to the oven and bake until the top springs back when lightly pressed and a toothpick inserted in the center comes out clean, 5 to 7 minutes. Finishing in the oven keeps the crumb light.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"from": "cake with set edges"}],
+          "makes": "baked cake",
+          "source": ["6.2", "intro.3"]
+        },
+        {
+          "id": "flip",
+          "part": "Cake",
+          "title": "Flip onto a plate and serve",
+          "instruction": "Wearing oven mitts, jiggle the pan a little to make sure the edges aren’t sticking to the sides. If they are, nudge them loose with a spatula. Invert a serving plate over the skillet, then flip the plate and pan together. The cake is tasty enough on its own, but you can zest a lemon directly over it, or serve it with syrup or cream, or both, if you like.",
+          "ingredients": [
+            {"from": "baked cake"},
+            {"item": "lemon zest", "note": "for serving", "optional": true},
+            {"item": "maple syrup", "note": "for serving", "optional": true},
+            {"or": [{"item": "whipped cream"}, {"item": "crème fraîche"}], "note": "for serving", "optional": true}
+          ],
+          "asides": [{"kind": "careful", "text": "The pan is hot! Wear oven mitts to hold it."}],
+          "source": ["7.1", "7.2", "7.3", "7.4", "7.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is a breakfast for one, or two. It has the caramelized fruit of an upside-down cake, and the fluffy center and butter-crisp edges of a not-too-sweet pancake. It smells of cardamom and buttery pears, with a splash of vanilla. It is just sweet enough to enjoy on its own and still eats like breakfast, not dessert, and it’s so airy that finishing the whole thing is a delight, like cotton candy.",
+          "source": ["intro.1", "intro.2", "intro.4", "intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader is trying to eat less refined white flour, and used rye and spelt flour in equal parts instead. It was very delicious. They also cut the sugar, used oat milk and an Asian pear, and added cinnamon.",
+          "tried": [1],
+          "change": [
+            {"step": "mix-dry", "item": "all-purpose flour", "remove": true},
+            {"step": "mix-dry", "add": {"qty": "1/3 cup", "item": "rye flour"}},
+            {"step": "mix-dry", "add": {"qty": "1/3 cup", "item": "spelt flour"}}
+          ]
+        },
+        {
+          "says": "The same reader, who is also trying to eat fewer sweets, put 1 tablespoon and 1 teaspoon of sugar in the batter instead of 3 tablespoons.",
+          "tried": [1],
+          "change": [{"step": "mix-dry", "item": "sugar", "set": {"qty": "1 tablespoon plus 1 teaspoon", "also": null}}]
+        },
+        {
+          "says": "The same reader used oat milk in place of the dairy milk, but kept all the melted butter.",
+          "tried": [1],
+          "change": [{"step": "mix-wet", "item": "whole milk", "set": {"item": "oat milk", "also": null}}]
+        },
+        {
+          "says": "The same reader cooked one large Asian pear for the fruit.",
+          "tried": [1],
+          "change": [
+            {"step": "cut-pear", "item": "pear", "set": {"item": "Asian pear", "note": null}},
+            {"step": "cut-pear", "replace": ["slice out the seeds and stem. It doesn’t need to be peeled, because its skin is thin.", "slice out the seeds and stem."]}
+          ]
+        },
+        {
+          "says": "One reader used half heavy cream and half water for the milk, and ground vanilla beans for the extract. They called the cake fabulous. They also added cinnamon and other fruit.",
+          "tried": [5],
+          "change": [
+            {"step": "mix-wet", "item": "whole milk", "remove": true},
+            {"step": "mix-wet", "add": {"qty": "2 tablespoons plus 2 teaspoons", "item": "heavy cream"}},
+            {"step": "mix-wet", "add": {"qty": "2 tablespoons plus 2 teaspoons", "item": "water"}},
+            {"step": "mix-wet", "item": "vanilla extract", "remove": true},
+            {"step": "mix-wet", "add": {"item": "ground vanilla", "note": "amount not given"}},
+            {"step": "mix-wet", "replace": ["whisk in the milk and vanilla", "whisk in the cream, water and vanilla"]},
+            {"step": "mix-wet", "replace": ["While whisking the milk mixture", "While whisking the cream mixture"]},
+            {"step": "mix-wet", "replace": ["Whisk the egg, milk and melted butter", "Whisk the egg, cream and melted butter"]}
+          ]
+        },
+        {
+          "says": "Two readers added cinnamon to the cardamom. One gives the amount as “1/4”, without saying of what.",
+          "tried": [1, 5],
+          "change": [
+            {"step": "cut-pear", "add": {"item": "ground cinnamon", "note": "amount not given"}},
+            {"step": "cut-pear", "replace": ["Mix the sugar and cardamom", "Mix the sugar, cardamom and cinnamon"]}
+          ]
+        },
+        {
+          "says": "One reader put a persimmon and candied yuzu rind on top of the pears, and sprinkled the cake with pomegranate seeds to serve.",
+          "tried": [5]
+        },
+        {
+          "says": "One reader found it light, fluffy and easy to make, but would have liked more pear, maybe 2 medium ones instead of 1 large.",
+          "tried": [4],
+          "change": [
+            {"step": "cut-pear", "item": "pear", "set": {"qty": "2 medium"}},
+            {"step": "cut-pear", "replace": ["Cut the pear into {8} wedges, then slice out the seeds and stem. It doesn’t need to be peeled, because its skin is thin.", "Cut each pear into {=8} wedges, then slice out the seeds and stems. They don’t need to be peeled, because their skin is thin."]},
+            {"step": "cut-pear", "replace": ["Cut the pear and mix", "Cut the pears and mix"]}
+          ]
+        },
+        {
+          "says": "One reader used a bit of extra cardamom and did everything else as written, and could not praise it enough.",
+          "tried": [6]
+        },
+        {
+          "says": "How many it feeds varies. One reader says it could easily serve 4, though two of them gobbled it up. Another ate all of it, and was not hungry for hours.",
+          "tried": [6, 1]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [2, 3]
+}

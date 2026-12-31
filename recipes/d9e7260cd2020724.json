@@ -1,0 +1,176 @@
+{
+  "id": "d9e7260cd2020724",
+  "sourceHash": "b31853ef7a1c",
+  "recipes": [
+    {
+      "name": "Smashed Chicken Meatballs with Suya and Charred Corn",
+      "yield": "Serves 4 to 6",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "large, well-seasoned cast-iron skillet, or other large heavy-bottomed pan", "qty": "1"},
+        {"item": "spice grinder", "note": "only if you make the suya spice"}
+      ],
+      "buy": [{"qty": "1", "item": "lime", "note": "zested and juiced", "gives": ["lime zest", "lime juice"]}],
+      "steps": [
+        {
+          "id": "make-suya",
+          "part": "Suya spice",
+          "optional": true,
+          "title": "Make suya spice, if you don’t have any",
+          "instruction": "Combine everything in a spice grinder and pulse to blend into a fine powder. This makes about {1/4 cup}. It keeps in an airtight container for up to a month.",
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "peanuts", "note": "toasted", "optional": true},
+            {"qty": "1 tablespoon", "item": "ground ginger", "optional": true},
+            {"qty": "2 teaspoons", "item": "smoked paprika", "optional": true},
+            {"qty": "2 teaspoons", "item": "onion powder", "optional": true},
+            {"qty": "1 teaspoon", "item": "garlic powder", "optional": true},
+            {"qty": "1 teaspoon", "item": "fine sea salt", "optional": true}
+          ],
+          "makes": "homemade suya spice",
+          "source": ["page.1"]
+        },
+        {
+          "id": "whisk-peanut-base",
+          "part": "Peanut sauce",
+          "title": "Whisk the peanut base, and set some aside for the meat",
+          "instruction": "In a small bowl, whisk the peanut butter and water with a third of the suya spice and half of the miso until smooth. Taste, and season with salt if necessary. Transfer {2 tablespoons} to a medium bowl for the meatballs.",
+          "ingredients": [
+            {"qty": "1/2 cup", "item": "peanut butter", "note": "unsweetened, creamy"},
+            {"qty": "1 tablespoon", "item": "suya spice"},
+            {"from": "homemade suya spice", "note": "if you made it, here and wherever suya spice is listed", "optional": true},
+            {"or": [{"qty": "1 teaspoon", "item": "white miso"}, {"qty": "1 teaspoon", "item": "red miso"}]},
+            {"qty": "1/2 cup", "item": "water"},
+            {"item": "salt", "note": "to taste"}
+          ],
+          "makes": ["peanut base for the meat", "rest of the peanut base"],
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "id": "finish-sauce",
+          "part": "Peanut sauce",
+          "title": "Finish the sauce with honey and lime",
+          "instruction": "To the peanut base left in the small bowl, add the honey, lime zest and lime juice, and whisk until smooth. The finished sauce should run easily off a spoon. Add the water if it needs it, and season to taste with salt.",
+          "ingredients": [
+            {"from": "rest of the peanut base"},
+            {"qty": "1 tablespoon", "item": "honey"},
+            {"item": "lime zest", "note": "all of it from the lime"},
+            {"item": "lime juice", "note": "all of it from the lime"},
+            {"qty": "1 to 2 tablespoons", "item": "water", "note": "if needed"},
+            {"item": "salt", "note": "to taste"}
+          ],
+          "makes": "peanut sauce",
+          "source": ["1.3", "1.4", "1.5"]
+        },
+        {
+          "id": "mix-meat",
+          "part": "Meatballs and corn",
+          "title": "Mix the meat by hand",
+          "instruction": "Add everything to the medium bowl with the peanut base, including the rest of the suya spice and miso. Using your hands, mix well to combine. The miso and spinach keep the lean meat juicy while it cooks.",
+          "ingredients": [
+            {"from": "peanut base for the meat"},
+            {"or": [{"qty": "1 pound", "item": "ground chicken"}, {"qty": "1 pound", "item": "ground turkey"}]},
+            {"qty": "1 (10-ounce) package", "item": "frozen spinach", "note": "chopped, defrosted, excess liquid squeezed out"},
+            {"or": [{"qty": "1", "item": "Scotch bonnet"}, {"qty": "1", "item": "habanero chile"}], "note": "chopped, seeded for mild if you like"},
+            {"qty": "1 (1-inch) piece", "item": "fresh ginger", "note": "finely grated"},
+            {"qty": "2 cloves", "item": "garlic", "note": "finely grated"},
+            {"qty": "2 tablespoons", "item": "suya spice"},
+            {"or": [{"qty": "1 teaspoon", "item": "white miso"}, {"qty": "1 teaspoon", "item": "red miso"}]},
+            {"qty": "1 teaspoon", "item": "salt"}
+          ],
+          "makes": "seasoned meat",
+          "source": ["2.1", "2.2", "intro.3"]
+        },
+        {
+          "id": "sear-meat",
+          "part": "Meatballs and corn",
+          "title": "Sear chunks of the meat",
+          "instruction": "Heat half of the oil in the skillet over medium-high heat. Once the oil is very hot, scoop up the meat with a large spoon or your hands in heaping, irregular chunks, and carefully drop them into the skillet. Cook, undisturbed, until dark brown underneath and crisp around the edges, about 5 minutes.",
+          "minutes": {"active": 5},
+          "ingredients": [{"qty": "2 tablespoons", "item": "vegetable oil"}, {"from": "seasoned meat"}],
+          "makes": "meatballs browned on one side",
+          "source": ["3.1", "3.2", "3.3", "intro.3"]
+        },
+        {
+          "id": "smash-and-char",
+          "part": "Meatballs and corn",
+          "title": "Flip and smash the meatballs, and char the corn",
+          "instruction": "Flip the meatballs and use a wooden spoon to smash the meat, breaking up any very large pieces. Move the meatballs to one side of the skillet. Add the rest of the oil to the other side, then the corn. Cook without stirring until the corn is light brown in spots and the meat is fully cooked, about 3 minutes. Taste, and season with salt if necessary.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "meatballs browned on one side"},
+            {"qty": "2 tablespoons", "item": "vegetable oil"},
+            {"or": [{"qty": "2 cups", "also": "2 to 3 ears", "item": "fresh corn", "note": "kernels"}, {"qty": "2 cups", "item": "frozen corn", "note": "kernels, thawed"}]},
+            {"item": "salt", "note": "to taste"}
+          ],
+          "makes": "smashed meatballs and charred corn",
+          "source": ["4.1", "4.2", "4.3", "4.4"]
+        },
+        {
+          "id": "serve",
+          "part": "To serve",
+          "title": "Pile onto the greens and serve right away",
+          "instruction": "Spread the kale on a large serving platter and top with the crispy meat and corn. Sprinkle generously with more suya spice. Drizzle with the peanut sauce and top with the herbs. Serve immediately, with lime wedges and rice.",
+          "ingredients": [
+            {"qty": "1 (5-ounce) box", "item": "baby kale"},
+            {"from": "smashed meatballs and charred corn"},
+            {"item": "suya spice", "note": "more, for sprinkling"},
+            {"from": "peanut sauce"},
+            {"mix": "all", "or": [{"qty": "1/2 cup", "item": "cilantro", "note": "leaves, chopped"}, {"qty": "1/2 cup", "item": "fresh mint", "note": "leaves, chopped"}]},
+            {"item": "lime", "note": "cut into wedges, for serving"},
+            {"item": "rice", "note": "for serving"}
+          ],
+          "source": ["5.1", "5.2", "5.3", "5.4"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Suya spice is earthy and robust, and tastes best with meat that is seared over high heat. Here it seasons both the meat, along with fresh chile, ginger and garlic, and the peanut sauce drizzled on top. The deeply seared, smashed meatballs and the charred corn give the dish a lovely brown hue. The herbs add freshness to a hearty meal.",
+          "source": ["intro.1", "intro.2", "intro.4", "intro.5"]
+        }
+      ],
+      "readers": [
+        {
+          "says": "One reader left out the corn and served the dish over roasted butternut squash instead. With the peanut sauce, they found it out of this world. Another, who had squash from the garden and no corn, was glad of the idea but does not say they tried it.",
+          "tried": [1],
+          "said": [2]
+        },
+        {
+          "says": "One reader cooked the meatballs in the air fryer, which is less messy, and found the dish delicious. Another asked them how they did the smashing there. No answer was saved.",
+          "tried": [1],
+          "said": [3]
+        },
+        {
+          "says": "One reader found no room in the skillet for the corn and the meat together. Next time, they would cook the meat until charred, take it out, char the corn in the same skillet, and then nestle the meat into the corn to reheat.",
+          "tried": [6],
+          "change": [
+            {"step": "smash-and-char", "replace": ["Move the meatballs to one side of the skillet. Add the rest of the oil to the other side, then the corn. Cook without stirring until the corn is light brown in spots and the meat is fully cooked, about 3 minutes.", "Cook until the meat is charred and fully cooked, then take it out of the skillet. Add the rest of the oil, then the corn, and cook without stirring until the corn is charred in spots. Nestle the meat into the corn to reheat."]},
+            {"step": "smash-and-char", "minutes": null}
+          ]
+        },
+        {
+          "says": "The same reader used boiling water for the sauce, and would make half as much sauce next time.",
+          "tried": [6]
+        },
+        {
+          "says": "For the same reader, squeezing out the spinach took the longest.",
+          "tried": [6]
+        },
+        {
+          "says": "The same reader likes the miso in a squeeze pouch from Trader Joe’s for when you don’t need it to thicken anything. Natural peanut butter, they say, is plenty thick.",
+          "tried": [6]
+        },
+        {
+          "says": "The same reader served it with baked brown rice, and called the dish fabulous.",
+          "tried": [6],
+          "change": [{"step": "serve", "item": "rice", "set": {"item": "brown rice", "note": "baked, for serving"}}]
+        },
+        {
+          "says": "One reader bought the suya spice blend at a small market. They found the dish really flavorful and not hard to make, and think the peanut sauce could be used on a variety of dishes.",
+          "tried": [4]
+        }
+      ]
+    }
+  ],
+  "readersSkipped": [5]
+}

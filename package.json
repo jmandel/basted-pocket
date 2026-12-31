@@ -15,6 +15,7 @@
     "deploy": "bun run build && echo 'Site built! Deploy dist/ folder to your hosting service.'",
     "clean": "rm -rf dist *.tar.gz",
     "resurrect": "bun run scripts/resurrect.ts",
+    "from-copy": "bun run scripts/fromCopy.ts",
     "recipes": "bun run scripts/recipes.ts"
   },
   "dependencies": {
