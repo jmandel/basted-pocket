@@ -205,6 +205,28 @@ class TagParser {
     }
     
     /**
+     * Save a link into the newest links.md, which may have changed since the tags were shown
+     * @param content links.md as it is on GitHub now
+     * @param url The URL to save
+     * @param shown The tags as shown on this phone
+     * @param changed The tags changed on this phone: true for ticked, false for unticked
+     * @return Updated markdown content
+     */
+    fun saveLink(
+        content: String,
+        url: String,
+        shown: List<Tag>,
+        changed: Map<String, Boolean>,
+        year: Int = Calendar.getInstance().get(Calendar.YEAR)
+    ): String {
+        // For a link that is there now, only the changes count, so tags another phone gave it stay
+        val now = findExistingBookmark(content, url)?.tags.orEmpty()
+        val merged = (now + changed.filterValues { it }.keys).distinct().filter { changed[it] != false }
+        val tags = if (now.isEmpty() || merged.isEmpty()) getSelectedTags(shown) else merged.map { Tag(it, true) }
+        return appendBookmark(content, url, null, tags, year)
+    }
+    
+    /**
      * Get all currently selected tags
      * @param tags The list of tags
      * @return List of selected tags

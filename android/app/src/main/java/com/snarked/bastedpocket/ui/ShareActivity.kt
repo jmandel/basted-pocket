@@ -112,6 +112,11 @@ class ShareActivity : ComponentActivity() {
         }
     }
     
+    override fun onStart() {
+        super.onStart()
+        viewModel.refresh()
+    }
+    
     override fun onDestroy() {
         if (::page.isInitialized) page.close()
         super.onDestroy()

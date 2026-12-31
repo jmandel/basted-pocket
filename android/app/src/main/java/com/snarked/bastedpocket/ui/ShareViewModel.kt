@@ -2,12 +2,14 @@ package com.snarked.bastedpocket.ui
 
 import android.app.Application
 import android.content.Context
+import android.os.SystemClock
 import android.util.Log
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.snarked.bastedpocket.BuildConfig
 import com.snarked.bastedpocket.data.GitHubClient
 import com.snarked.bastedpocket.data.GitHubException
+import com.snarked.bastedpocket.data.Tag
 import com.snarked.bastedpocket.data.TagParser
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -27,6 +29,10 @@ class ShareViewModel(app: Application) : AndroidViewModel(app) {
     private val prefs = app.getSharedPreferences("github", Context.MODE_PRIVATE)
     private var token = prefs.getString("token", "").orEmpty()
     
+    /** What was ticked (true) and unticked (false) on this phone since the link was shared */
+    private val changed = mutableMapOf<String, Boolean>()
+    private var loadedAt = 0L
+    
     private val _uiState = MutableStateFlow(ShareUiState(needsToken = token.isBlank()))
     val uiState: StateFlow<ShareUiState> = _uiState.asStateFlow()
     
@@ -35,6 +41,7 @@ class ShareViewModel(app: Application) : AndroidViewModel(app) {
      */
     fun initializeWithUrl(url: String) {
         Log.d(TAG, "Initializing with URL: $url")
+        changed.clear()
         _uiState.value = ShareUiState(url = url, needsToken = token.isBlank())
         loadTags()
     }
@@ -61,6 +68,7 @@ class ShareViewModel(app: Application) : AndroidViewModel(app) {
     
     private fun toggleTag(tagName: String) {
         val updatedTags = tagParser.toggleTag(_uiState.value.allTags, tagName)
+        updatedTags.find { it.name.equals(tagName, ignoreCase = true) }?.let { changed[it.name] = it.isSelected }
         _uiState.value = _uiState.value.copy(allTags = updatedTags)
         updateFilteredTags()
     }
@@ -69,6 +77,7 @@ class ShareViewModel(app: Application) : AndroidViewModel(app) {
         if (tagName.isBlank()) return
         
         val updatedTags = tagParser.addNewTag(_uiState.value.allTags, tagName)
+        updatedTags.find { it.name.equals(tagName.trim().removePrefix("#"), ignoreCase = true) }?.let { changed[it.name] = true }
         _uiState.value = _uiState.value.copy(
             allTags = updatedTags,
             searchQuery = "" // Clear search after adding
@@ -90,16 +99,27 @@ class ShareViewModel(app: Application) : AndroidViewModel(app) {
         if (token.isNotBlank()) loadTags()
     }
     
+    /**
+     * The screen came back. Another phone may have saved something meanwhile.
+     */
+    fun refresh() {
+        val state = _uiState.value
+        if (loadedAt > 0 && SystemClock.elapsedRealtime() - loadedAt > 30_000 && !state.isLoading && !state.isSaving) loadTags()
+    }
+    
     private fun loadTags() {
         if (token.isBlank()) return
         viewModelScope.launch {
             _uiState.value = _uiState.value.copy(isLoading = true, errorMessage = null)
             try {
                 val links = client().readLinks()
-                // A link saved before starts with the tags it has
-                val existing = tagParser.findExistingBookmark(links, _uiState.value.url)
-                val tags = tagParser.extractTags(links).map { it.copy(isSelected = existing?.tags?.contains(it.name) == true) }
-                _uiState.value = _uiState.value.copy(isLoading = false, allTags = tags, filteredTags = tags)
+                // A link saved before starts with the tags it has, and then with what was changed here
+                val existing = tagParser.findExistingBookmark(links, _uiState.value.url)?.tags.orEmpty()
+                val names = (tagParser.extractTags(links).map { it.name } + changed.keys).distinct().sortedBy { it.lowercase() }
+                val tags = names.map { Tag(it, isSelected = changed[it] ?: (it in existing)) }
+                loadedAt = SystemClock.elapsedRealtime()
+                _uiState.value = _uiState.value.copy(isLoading = false, allTags = tags)
+                updateFilteredTags()
             } catch (e: IOException) {
                 failed(e)
             }
@@ -111,15 +131,15 @@ class ShareViewModel(app: Application) : AndroidViewModel(app) {
      */
     fun save(files: suspend () -> Map<String, ByteArray>, leftOut: () -> String?) {
         val state = _uiState.value
-        val tags = tagParser.getSelectedTags(state.allTags)
-        if (tags.isEmpty() || state.isSaving) return
+        if (state.selectedTags.isEmpty() || state.isSaving) return
+        val changes = changed.toMap()
         
         viewModelScope.launch {
             _uiState.value = state.copy(isSaving = true, errorMessage = null)
             try {
                 val saved = files()
-                client().commit("Add ${state.url} via Basted Pocket", client().withoutSaved(saved)) { links ->
-                    tagParser.appendBookmark(existingContent = links, url = state.url, title = null, selectedTags = tags)
+                client().commit("Add ${state.url} via Basted Pocket", saved) { links ->
+                    tagParser.saveLink(links, state.url, state.allTags, changes)
                 }
                 val message = if (saved.isEmpty()) "Saved the link, but not its page" else "Saved to Basted Pocket"
                 _uiState.value = _uiState.value.copy(isSaving = false, successMessage = listOfNotNull(message, leftOut()).joinToString(". "))

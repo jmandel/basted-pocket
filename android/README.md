@@ -17,6 +17,8 @@ This repository is public. So once you have opened a site's page in the app, ful
 
 A page that was saved before is not replaced, because recipe files cite its paragraphs by number. It only gains a full copy if it had none.
 
+The app can be on several phones. Every save starts from the newest commit on GitHub and applies only what you changed on that phone, so links, tags and pages saved elsewhere in the meantime are kept.
+
 If the page cannot be read, the link is saved alone, and the site build tries to fetch it.
 
 ## Set up

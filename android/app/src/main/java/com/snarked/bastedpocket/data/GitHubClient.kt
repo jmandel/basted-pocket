@@ -31,43 +31,48 @@ class GitHubClient(
     suspend fun readLinks(): String = withContext(Dispatchers.IO) { linksAt(branch) }
 
     /**
-     * The files that may be added without replacing a page saved before. Recipe files cite its paragraphs by number,
-     * so it stays as it is and only gains a full copy if it has none.
-     */
-    suspend fun withoutSaved(files: Map<String, ByteArray>): Map<String, ByteArray> = withContext(Dispatchers.IO) {
-        val data = files.keys.find { it.endsWith("/data.json") } ?: return@withContext files
-        val folder = data.removeSuffix("/data.json")
-        val there = try {
-            get("contents/$folder?ref=$branch", "application/vnd.github.object+json").getAsJsonArray("entries").map { it.asJsonObject["path"].asString }
-        } catch (e: GitHubException) {
-            if (e.code == 404) return@withContext files else throw e
-        }
-        val saved = data in there && JsonParser.parseString(raw("contents/$data?ref=$branch")).asJsonObject["scraping_status"]?.asString == "scraped"
-        if (saved) files.filterKeys { it.endsWith("/snapshot.mht") && it !in there } else files
-    }
-
-    /**
      * One commit, so the site is built once and never sees a link without its page.
-     * [editLinks] is given the newest links.md each time, so a link added elsewhere in the meantime is kept.
+     * Other phones and the site build push too, so each try starts from the newest commit: [editLinks] is given links.md
+     * as it is there, and a page that is already saved there is not replaced.
      */
     suspend fun commit(message: String, files: Map<String, ByteArray>, editLinks: (String) -> String) = withContext(Dispatchers.IO) {
-        val blobs = files.mapValues { (_, bytes) -> post("git/blobs", mapOf("content" to Base64.getEncoder().encodeToString(bytes), "encoding" to "base64"))["sha"].asString }
+        val blobs = mutableMapOf<String, String>()
         for (attempt in 0 until ATTEMPTS) {
             val head = get("git/ref/heads/$branch").getAsJsonObject("object")["sha"].asString
             val baseTree = get("git/commits/$head").getAsJsonObject("tree")["sha"].asString
-            val entries = blobs.map { (path, sha) -> mapOf("path" to path, "mode" to "100644", "type" to "blob", "sha" to sha) } +
-                mapOf("path" to linksPath, "mode" to "100644", "type" to "blob", "content" to editLinks(linksAt(head)))
+            val entries = withoutSaved(files, head).map { (path, bytes) ->
+                val sha = blobs.getOrPut(path) { post("git/blobs", mapOf("content" to Base64.getEncoder().encodeToString(bytes), "encoding" to "base64"))["sha"].asString }
+                mapOf("path" to path, "mode" to "100644", "type" to "blob", "sha" to sha)
+            } + mapOf("path" to linksPath, "mode" to "100644", "type" to "blob", "content" to editLinks(linksAt(head)))
             val tree = post("git/trees", mapOf("base_tree" to baseTree, "tree" to entries))["sha"].asString
+            // Everything is there already, for example from a try whose answer was lost.
+            if (tree == baseTree) return@withContext
             val commit = post("git/commits", mapOf("message" to message, "tree" to tree, "parents" to listOf(head)))["sha"].asString
             try {
                 call("PATCH", "git/refs/heads/$branch", mapOf("sha" to commit, "force" to false))
                 return@withContext
             } catch (e: GitHubException) {
-                // Someone else pushed first. Start again from their commit.
+                // Someone else pushed first.
                 if (e.code != 422 && e.code != 409 || attempt == ATTEMPTS - 1) throw e
                 delay(retryDelayMs shl attempt)
             }
         }
+    }
+
+    /**
+     * The files that can be added without replacing a page saved before. Recipe files cite its paragraphs by number,
+     * so it stays as it is and only gains a full copy if it has none.
+     */
+    private fun withoutSaved(files: Map<String, ByteArray>, ref: String): Map<String, ByteArray> {
+        val data = files.keys.find { it.endsWith("/data.json") } ?: return files
+        val folder = data.removeSuffix("/data.json")
+        val there = try {
+            get("contents/$folder?ref=$ref", "application/vnd.github.object+json").getAsJsonArray("entries").map { it.asJsonObject["path"].asString }
+        } catch (e: GitHubException) {
+            if (e.code == 404) return files else throw e
+        }
+        val saved = data in there && JsonParser.parseString(raw("contents/$data?ref=$ref")).asJsonObject["scraping_status"]?.asString == "scraped"
+        return if (saved) files.filterKeys { it.endsWith("/snapshot.mht") && it !in there } else files
     }
 
     private fun linksAt(ref: String): String =
@@ -93,5 +98,5 @@ class GitHubClient(
         }
     }
 
-    private companion object { const val ATTEMPTS = 4; const val JSON = "application/vnd.github+json" }
+    private companion object { const val ATTEMPTS = 6; const val JSON = "application/vnd.github+json" }
 }
