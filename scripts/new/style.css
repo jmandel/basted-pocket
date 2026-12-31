@@ -73,7 +73,7 @@ button, select, label, summary { cursor: pointer; }
 .pantry { padding-block: 1rem 4rem; }
 .pantry h2 { margin: 1.5rem 0 .25rem; font-size: 1.1875rem; font-weight: 750; }
 .pantry section > ul { columns: 21rem; column-gap: 2.5rem; }
-.pantry li { break-inside: avoid; }
+.pantry section li { break-inside: avoid; }
 .food-row { display: grid; grid-template-columns: minmax(0, 1fr) 5rem 2.25rem; align-items: center; gap: .75rem; width: 100%; min-height: 2.5rem; padding: .25rem 0; border: 0; border-bottom: 1px solid #e5e7eb; background: none; text-align: left; }
 .food-row:hover span:first-child { text-decoration: underline; }
 .food-row .n { text-align: right; font-variant-numeric: tabular-nums; }
@@ -81,7 +81,10 @@ button, select, label, summary { cursor: pointer; }
 .bar-track span { display: block; height: 100%; min-width: 2px; border-radius: .25rem; background: var(--green); }
 .chosen { position: sticky; top: 4rem; z-index: 1; margin-inline: -1rem; padding: .25rem 1rem .5rem; background: var(--paper); border-bottom: 1px solid var(--line); }
 .chosen .tags { padding-block: .5rem; }
-.chosen a { font-weight: 650; }
+.chosen .count { font-weight: 650; }
+.pantry .grid { padding-top: 1rem; }
+.pantry .grid h2 { margin-top: .625rem; }
+.pantry .grid h2 + p { margin-top: .125rem; }
 .with { margin-top: 1.5rem; max-width: 46rem; }
 .none { padding: 2rem 0 6rem; max-width: 36rem; }
 

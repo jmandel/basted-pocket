@@ -33,7 +33,7 @@
           "id": "mix-wet",
           "part": "Pancake batter",
           "title": "Whisk the egg, milk and melted butter",
-          "instruction": "In another bowl, whisk the egg until smooth, then whisk in the milk and vanilla until frothy. Heat the butter in the 8-inch skillet over medium heat until almost completely melted, and turn off the heat. While whisking the milk mixture, stream in the melted butter until incorporated. Save the skillet without washing it, because the pear goes in it next.",
+          "instruction": "In another bowl, whisk the egg until smooth, then whisk in the milk and vanilla until frothy. Heat the butter in the 8-inch skillet over medium heat until almost completely melted, and turn off the heat. While whisking the milk mixture, stream in the melted butter until incorporated. Save the skillet, without washing it, for the fruit.",
           "ingredients": [
             {"qty": "1 large", "item": "egg"},
             {"qty": "1/3 cup", "also": "83 g", "item": "whole milk"},
@@ -56,39 +56,40 @@
         {
           "id": "cut-pear",
           "during": "make-batter",
-          "part": "Pear",
-          "title": "Cut the pear and mix the cardamom sugar",
-          "instruction": "Mix the sugar and cardamom in a small bowl. Cut the pear into {8} wedges, then slice out the seeds and stem. It doesn’t need to be peeled, because its skin is thin.",
+          "part": "Fruit",
+          "title": "Cut the fruit and mix the cardamom sugar",
+          "instruction": "Mix the sugar and cardamom in a small bowl. If you are using an apple, peel it. A pear doesn’t need to be peeled, because its skin is thinner. Cut the fruit into {8} wedges, then slice out the seeds and stem.",
           "ingredients": [
             {"qty": "2 teaspoons", "item": "sugar"},
             {"qty": "1/4 teaspoon", "item": "ground cardamom"},
-            {"qty": "1 large", "item": "pear", "note": "ripe, preferably Bartlett"}
+            {"or": [{"qty": "1 large", "item": "pear", "note": "ripe, preferably Bartlett"}, {"item": "apple", "note": "a variety that’s not very crisp, amount not given"}]}
           ],
-          "asides": [{"kind": "or", "text": "Use an apple instead of the pear. Choose a variety that’s not very crisp, such as Opal or Golden Delicious, which will soften quickly like a pear, and peel it."}],
-          "makes": ["cardamom sugar", "pear wedges"],
+          "asides": [{"kind": "know", "text": "For an apple, use a variety that’s not very crisp, such as Opal or Golden Delicious, which will soften quickly like a pear."}],
+          "makes": ["cardamom sugar", "fruit wedges"],
           "source": ["4.1", "4.2", "page.3"]
         },
         {
           "id": "brown-pear",
-          "part": "Pear",
-          "title": "Brown the pear in the same skillet",
-          "instruction": "Melt the butter in the same skillet over medium heat, swirling to coat the bottom and sides of the pan. Add the pear wedges in a single layer. After the bottoms brown lightly, sprinkle the pear with the cardamom sugar and stir gently to coat it evenly. Arrange the wedges in a single layer again and sizzle until the bottoms brown more deeply, another 2 minutes.",
+          "during": "make-batter",
+          "part": "Fruit",
+          "title": "Brown the fruit in the same skillet",
+          "instruction": "Melt the butter in the same skillet over medium heat, swirling to coat the bottom and sides of the pan. Add the fruit wedges in a single layer. After the bottoms brown lightly, sprinkle the fruit with the cardamom sugar and stir gently to coat it evenly. Arrange the wedges in a single layer again and sizzle until the bottoms brown more deeply, another 2 minutes.",
           "ingredients": [
             {"from": "buttery skillet"},
             {"qty": "1 tablespoon", "item": "unsalted butter"},
-            {"from": "pear wedges"},
+            {"from": "fruit wedges"},
             {"from": "cardamom sugar"}
           ],
-          "makes": "browned pear",
+          "makes": "browned fruit",
           "source": ["5.1", "5.2", "5.3"]
         },
         {
           "id": "add-batter",
           "part": "Cake",
-          "title": "Spread the batter over the pear",
-          "instruction": "Spread the batter evenly over the pear and let it bubble gently until the edges look set, about 2 minutes. Reduce the heat to medium-low if the batter is sizzling too hard. Starting the batter on the stovetop speeds up the cooking and gives the cake a crackly dome.",
+          "title": "Spread the batter over the fruit",
+          "instruction": "Spread the batter evenly over the fruit and let it bubble gently until the edges look set, about 2 minutes. Reduce the heat to medium-low if the batter is sizzling too hard. Starting the batter on the stovetop speeds up the cooking and gives the cake a crackly dome.",
           "minutes": {"active": 2},
-          "ingredients": [{"from": "browned pear"}, {"from": "pancake batter"}],
+          "ingredients": [{"from": "browned fruit"}, {"from": "pancake batter"}],
           "makes": "cake with set edges",
           "source": ["6.1", "intro.3"]
         },
@@ -120,13 +121,13 @@
       "notes": [
         {
           "title": "What to expect",
-          "text": "This is a breakfast for one, or two. It has the caramelized fruit of an upside-down cake, and the fluffy center and butter-crisp edges of a not-too-sweet pancake. It smells of cardamom and buttery pears, with a splash of vanilla. It is just sweet enough to enjoy on its own and still eats like breakfast, not dessert, and it’s so airy that finishing the whole thing is a delight, like cotton candy.",
+          "text": "This is a breakfast for one, or two. It has the caramelized fruit of an upside-down cake, and the fluffy center and butter-crisp edges of a not-too-sweet pancake. The scent of cardamom with buttery pears brings to mind soft pajamas and a hot cup of coffee, and there is a splash of vanilla in the cake. It is just sweet enough to enjoy on its own and still eats like breakfast, not dessert, and it’s so airy that finishing the whole thing is a delight, like cotton candy.",
           "source": ["intro.1", "intro.2", "intro.4", "intro.5"]
         }
       ],
       "readers": [
         {
-          "says": "One reader is trying to eat less refined white flour, and used rye and spelt flour in equal parts instead. It was very delicious. They also cut the sugar, used oat milk and an Asian pear, and added cinnamon.",
+          "says": "One reader is trying to eat less refined white flour, and used rye and spelt flour in equal parts instead. It was very delicious, and their house still smelled amazing afterwards. They also cut the sugar, used oat milk and an Asian pear, and added cinnamon.",
           "tried": [1],
           "change": [
             {"step": "mix-dry", "item": "all-purpose flour", "remove": true},
@@ -148,22 +149,30 @@
           "says": "The same reader cooked one large Asian pear for the fruit.",
           "tried": [1],
           "change": [
-            {"step": "cut-pear", "item": "pear", "set": {"item": "Asian pear", "note": null}},
-            {"step": "cut-pear", "replace": ["slice out the seeds and stem. It doesn’t need to be peeled, because its skin is thin.", "slice out the seeds and stem."]}
+            {"step": "cut-pear", "item": "pear", "remove": true},
+            {"step": "cut-pear", "add": {"qty": "1 large", "item": "Asian pear"}},
+            {"step": "cut-pear", "replace": ["If you are using an apple, peel it. A pear doesn’t need to be peeled, because its skin is thinner. Cut the fruit into", "Cut the Asian pear into"]},
+            {"step": "cut-pear", "replace": ["For an apple, use a variety that’s not very crisp, such as Opal or Golden Delicious, which will soften quickly like a pear.", ""]}
           ]
         },
         {
-          "says": "One reader used half heavy cream and half water for the milk, and ground vanilla beans for the extract. They called the cake fabulous. They also added cinnamon and other fruit.",
+          "says": "One reader used half heavy cream and half water in place of the milk, and called the cake fabulous. They also used ground vanilla beans for the extract, and added cinnamon and other fruit.",
           "tried": [5],
           "change": [
             {"step": "mix-wet", "item": "whole milk", "remove": true},
             {"step": "mix-wet", "add": {"qty": "2 tablespoons plus 2 teaspoons", "item": "heavy cream"}},
             {"step": "mix-wet", "add": {"qty": "2 tablespoons plus 2 teaspoons", "item": "water"}},
-            {"step": "mix-wet", "item": "vanilla extract", "remove": true},
-            {"step": "mix-wet", "add": {"item": "ground vanilla", "note": "amount not given"}},
             {"step": "mix-wet", "replace": ["whisk in the milk and vanilla", "whisk in the cream, water and vanilla"]},
             {"step": "mix-wet", "replace": ["While whisking the milk mixture", "While whisking the cream mixture"]},
             {"step": "mix-wet", "replace": ["Whisk the egg, milk and melted butter", "Whisk the egg, cream and melted butter"]}
+          ]
+        },
+        {
+          "says": "The same reader used ground vanilla beans in place of the vanilla extract.",
+          "tried": [5],
+          "change": [
+            {"step": "mix-wet", "item": "vanilla extract", "remove": true},
+            {"step": "mix-wet", "add": {"item": "ground vanilla", "note": "amount not given"}}
           ]
         },
         {
@@ -175,16 +184,17 @@
           ]
         },
         {
-          "says": "One reader put a persimmon and candied yuzu rind on top of the pears, and sprinkled the cake with pomegranate seeds to serve.",
+          "says": "The reader who used cream and water also put a persimmon and candied yuzu rind on top of the pears, and sprinkled the cake with pomegranate seeds to serve.",
           "tried": [5]
         },
         {
           "says": "One reader found it light, fluffy and easy to make, but would have liked more pear, maybe 2 medium ones instead of 1 large.",
           "tried": [4],
           "change": [
-            {"step": "cut-pear", "item": "pear", "set": {"qty": "2 medium"}},
-            {"step": "cut-pear", "replace": ["Cut the pear into {8} wedges, then slice out the seeds and stem. It doesn’t need to be peeled, because its skin is thin.", "Cut each pear into {=8} wedges, then slice out the seeds and stems. They don’t need to be peeled, because their skin is thin."]},
-            {"step": "cut-pear", "replace": ["Cut the pear and mix", "Cut the pears and mix"]}
+            {"step": "cut-pear", "item": "pear", "remove": true},
+            {"step": "cut-pear", "add": {"qty": "2 medium", "item": "pear", "note": "ripe, preferably Bartlett"}},
+            {"step": "cut-pear", "replace": ["If you are using an apple, peel it. A pear doesn’t need to be peeled, because its skin is thinner. Cut the fruit into {8} wedges, then slice out the seeds and stem.", "The pears don’t need to be peeled, because their skin is thin. Cut each pear into {=8} wedges, then slice out the seeds and stems."]},
+            {"step": "cut-pear", "replace": ["For an apple, use a variety that’s not very crisp, such as Opal or Golden Delicious, which will soften quickly like a pear.", ""]}
           ]
         },
         {

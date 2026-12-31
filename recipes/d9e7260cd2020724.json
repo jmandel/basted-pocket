@@ -65,7 +65,7 @@
           "id": "mix-meat",
           "part": "Meatballs and corn",
           "title": "Mix the meat by hand",
-          "instruction": "Add everything to the medium bowl with the peanut base, including the rest of the suya spice and miso. Using your hands, mix well to combine. The miso and spinach keep the lean meat juicy while it cooks.",
+          "instruction": "Add everything to the medium bowl with the peanut base, including the rest of the miso and the rest of the measured suya spice, but not the extra for sprinkling. Using your hands, mix well to combine. The miso and spinach keep the lean meat juicy while it cooks.",
           "ingredients": [
             {"from": "peanut base for the meat"},
             {"or": [{"qty": "1 pound", "item": "ground chicken"}, {"qty": "1 pound", "item": "ground turkey"}]},
@@ -84,7 +84,7 @@
           "id": "sear-meat",
           "part": "Meatballs and corn",
           "title": "Sear chunks of the meat",
-          "instruction": "Heat half of the oil in the skillet over medium-high heat. Once the oil is very hot, scoop up the meat with a large spoon or your hands in heaping, irregular chunks, and carefully drop them into the skillet. Cook, undisturbed, until dark brown underneath and crisp around the edges, about 5 minutes.",
+          "instruction": "Heat half of the oil in the skillet over medium-high heat. Once the oil is very hot, scoop up the meat with a large spoon or your hands in heaping, irregular, loosely formed chunks, and carefully drop them into the skillet. Cook, undisturbed, until dark brown underneath and crisp around the edges, about 5 minutes.",
           "minutes": {"active": 5},
           "ingredients": [{"qty": "2 tablespoons", "item": "vegetable oil"}, {"from": "seasoned meat"}],
           "makes": "meatballs browned on one side",
@@ -131,17 +131,17 @@
       ],
       "readers": [
         {
-          "says": "One reader left out the corn and served the dish over roasted butternut squash instead. With the peanut sauce, they found it out of this world. Another, who had squash from the garden and no corn, was glad of the idea but does not say they tried it.",
+          "says": "One reader left out the corn and served the dish over roasted butternut squash instead. With the peanut sauce, they found it out of this world, super flavorful and unlike anything they’d had before. Another, who had squash from the garden and no corn, was glad of the idea but does not say they tried it.",
           "tried": [1],
           "said": [2]
         },
         {
-          "says": "One reader cooked the meatballs in the air fryer, which is less messy, and found the dish delicious. Another asked them how they did the smashing there. No answer was saved.",
+          "says": "The reader who served it over squash cooked the meatballs in the air fryer, which was less messy, and found the dish delicious. Another asked them how they did the smashing there, and whether it was halfway through. No answer was saved.",
           "tried": [1],
           "said": [3]
         },
         {
-          "says": "One reader found no room in the skillet for the corn and the meat together. Next time, they would cook the meat until charred, take it out, char the corn in the same skillet, and then nestle the meat into the corn to reheat.",
+          "says": "One reader found no room in the skillet for the corn and the meat together. Next time, they would cook the meat until charred, take it out, “deglaze” the skillet with the corn until that is charred, and then nestle the meat into the corn to reheat.",
           "tried": [6],
           "change": [
             {"step": "smash-and-char", "replace": ["Move the meatballs to one side of the skillet. Add the rest of the oil to the other side, then the corn. Cook without stirring until the corn is light brown in spots and the meat is fully cooked, about 3 minutes.", "Cook until the meat is charred and fully cooked, then take it out of the skillet. Add the rest of the oil, then the corn, and cook without stirring until the corn is charred in spots. Nestle the meat into the corn to reheat."]},
@@ -149,7 +149,15 @@
           ]
         },
         {
-          "says": "The same reader used boiling water for the sauce, and would make half as much sauce next time.",
+          "says": "The same reader used boiling water for the sauce.",
+          "tried": [6],
+          "change": [
+            {"step": "whisk-peanut-base", "item": "water", "set": {"note": "boiling"}},
+            {"step": "finish-sauce", "item": "water", "set": {"note": "boiling, if needed"}}
+          ]
+        },
+        {
+          "says": "The same reader would make half as much sauce next time.",
           "tried": [6]
         },
         {
@@ -161,7 +169,7 @@
           "tried": [6]
         },
         {
-          "says": "The same reader served it with baked brown rice, and called the dish fabulous.",
+          "says": "The same reader served it with Alton Brown’s baked brown rice, and called the dish fabulous.",
           "tried": [6],
           "change": [{"step": "serve", "item": "rice", "set": {"item": "brown rice", "note": "baked, for serving"}}]
         },

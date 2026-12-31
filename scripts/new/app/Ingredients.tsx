@@ -2,7 +2,7 @@
 /// <reference lib="dom.iterable" />
 import { useEffect, useMemo, useState } from 'react';
 import { Header } from './Header.tsx';
-import { useBeforePaint } from './Home.tsx';
+import { RecipeCard, useBeforePaint, useMoreRoom } from './Home.tsx';
 import { findFoods, type FoodRow } from './search.ts';
 import { filtersFromUrl, filtersToUrl, useFilters, useLibrary } from './store.ts';
 
@@ -12,12 +12,13 @@ export interface IngredientsData { aisles: AisleData[]; total: number }
 
 const SHOWN = 12;
 
-/** Every food by aisle with the number of recipes that use it. Choosing some narrows the rest to what goes with them. */
+/** Every food by aisle with the number of recipes that use it. Choosing some shows those recipes. */
 export function Ingredients({ data }: { data: IngredientsData }) {
   const { foods: chosen, set } = useFilters();
   const { all, load } = useLibrary();
   const [q, setQ] = useState('');
   const [open, setOpen] = useState<string[]>([]);
+  const [room, end] = useMoreRoom(chosen);
   useBeforePaint(() => { set(filtersFromUrl(location.search)); }, []);
   useEffect(() => { void load(); }, []);
 
@@ -26,6 +27,8 @@ export function Ingredients({ data }: { data: IngredientsData }) {
     if (!all || !recipes) return data.aisles;
     const counts = new Map<string, number>();
     for (const c of recipes) for (const k of c.foods) counts.set(k, (counts.get(k) ?? 0) + 1);
+    // A food all of them use would narrow nothing.
+    if (chosen.length && !q) for (const [k, n] of counts) if (n === recipes.length) counts.delete(k);
     // Each food appears once, under its broadest name. Its kinds show once it is chosen, or when searching.
     const listed = findFoods(all.foods, q).filter(f => !chosen.includes(f.key) && (q || !f.under));
     return byAisle(listed, counts, a => (q || open.includes(a) ? Infinity : SHOWN));
@@ -38,8 +41,21 @@ export function Ingredients({ data }: { data: IngredientsData }) {
     set({ foods });
     setQ('');
     const query = new URLSearchParams(foods.map(f => ['food', f])).toString();
+    scrollTo(0, 0);
     history.replaceState(null, '', query ? `?${query}` : location.pathname);
   };
+
+  const list = aisles.map(a => (
+    <section key={a.name}>
+      <h2>{a.name}</h2>
+      <ul>{a.rows.map(r => (
+        <li key={r.key}><button type="button" className="food-row" onClick={() => choose([...chosen, r.key])}>
+          <span>{r.name}</span><span className="bar-track"><span style={{ width: `${(r.count / most) * 100}%` }} /></span><span className="n">{r.count}</span>
+        </button></li>
+      ))}</ul>
+      {a.more > 0 && <button className="plain" type="button" onClick={() => setOpen([...open, a.name])}>Show {a.more} more</button>}
+    </section>
+  ));
 
   return (
     <>
@@ -48,23 +64,19 @@ export function Ingredients({ data }: { data: IngredientsData }) {
         {chosen.length > 0 ? (
           <div className="chosen">
             <div className="tags">{chosen.map(k => <button key={k} className="chip" type="button" aria-pressed="true" onClick={() => choose(chosen.filter(f => f !== k))}>{nameOf(k)}</button>)}</div>
-            <p>{recipes ? <a href={`./?${filtersToUrl({ q: '', tags: [], foods: chosen, time: 0, sort: '' })}`}>{recipes.length === 1 ? 'See the 1 recipe' : `See the ${recipes.length} recipes`} with {chosen.map(nameOf).join(' and ')}</a> : 'Loading recipes'}</p>
+            <p className="count"><output>{recipes ? (recipes.length === 1 ? '1 recipe' : `${recipes.length} recipes`) : 'Loading recipes'}</output></p>
             {kinds.length > 0 && <p>Only {kinds.map((k, n) => <span key={k.key}>{n > 0 && ', '}<button className="plain" type="button" onClick={() => choose([...chosen.filter(c => c !== k.under), k.key])}>{k.name}</button> ({k.count})</span>)}</p>}
-            <p className="note">Below is what else those recipes use. Choose more to narrow them down.</p>
           </div>
         ) : <p className="intro">Choose what you have or want to use. The number is how many recipes use it.</p>}
-        {aisles.map(a => (
-          <section key={a.name}>
-            <h2>{a.name}</h2>
-            <ul>{a.rows.map(r => (
-              <li key={r.key}><button type="button" className="food-row" onClick={() => choose([...chosen, r.key])}>
-                <span>{r.name}</span><span className="bar-track"><span style={{ width: `${(r.count / most) * 100}%` }} /></span><span className="n">{r.count}</span>
-              </button></li>
-            ))}</ul>
-            {a.more > 0 && <button className="plain" type="button" onClick={() => setOpen([...open, a.name])}>Show {a.more} more</button>}
-          </section>
-        ))}
-        {all && !aisles.length && <p className="none">No ingredient matches.</p>}
+        {!chosen.length || q ? list : recipes && recipes.length > 1 && aisles.length > 0 && (
+          // Closed again by each choice, so the recipes it leaves are in view.
+          <details key={chosen.join()}><summary>Narrow down by another ingredient</summary>{list}</details>
+        )}
+        {all && !aisles.length && (q || !chosen.length) && <p className="none">No ingredient matches.</p>}
+        {chosen.length > 0 && !q && recipes && <ul className="grid">{recipes.slice(0, room).map(c => (
+          <RecipeCard key={c.id} card={c} uses={[]} photo chosen={[]} onTag={tag => { location.href = `./?${filtersToUrl({ q: '', tags: [tag], foods: chosen, time: 0, sort: '' })}`; }} />
+        ))}</ul>}
+        {chosen.length > 0 && !q && recipes && room < recipes.length && <div ref={end} className="more" />}
       </main>
     </>
   );

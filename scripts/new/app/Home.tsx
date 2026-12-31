@@ -82,7 +82,7 @@ export function Home({ data }: { data: HomeData }) {
 }
 
 /** Draws more of the list as its end comes near, so a slow phone never draws hundreds of cards at once. */
-function useMoreRoom(resetOn: unknown): [number, (el: HTMLElement | null) => void] {
+export function useMoreRoom(resetOn: unknown): [number, (el: HTMLElement | null) => void] {
   const [room, setRoom] = useState(PAGE);
   const watcher = useRef<IntersectionObserver>(undefined);
   useEffect(() => setRoom(PAGE), [resetOn]);
@@ -101,7 +101,7 @@ function count(cards: Card[]): Map<string, number> {
 }
 
 /** Photos below the first two wait for the script, which would otherwise wait for them on a slow connection. */
-function RecipeCard({ card: c, uses, photo, chosen, onTag }: Found & { photo: boolean; chosen: string[]; onTag: (tag: string) => void }) {
+export function RecipeCard({ card: c, uses, photo, chosen, onTag }: Found & { photo: boolean; chosen: string[]; onTag: (tag: string) => void }) {
   const tags = c.tags.filter(t => !chosen.includes(t));
   return (
     <li className="card">
