@@ -18,12 +18,12 @@ Basted Pocket is an AI-enhanced recipe collection system - a GitOps-powered read
 ### Tags
 - "Edit tags" on a recipe page proposes a small file in `tag-changes/`, which someone commits on GitHub. The build applies it to `links.md` and deletes it (`scripts/applyTagChanges.ts`)
 
-### Recipes on /new
+### Recipes
 - New links need a recipe file written by an agent: follow `.agents/skills/write-recipes/SKILL.md`
 - `bun run recipes progress --left` - What still needs one
 - `bun run recipes check` - Compare recipe files with their sources
 - `bun run tags` - How well tags are guessed from ingredients; `bun run tags missing` lists recipes where one may be forgotten
-- `bun test scripts/new` - Tests for the /new site
+- `bun test scripts/new` - Tests for the site
 - Never replace `archive/<id>/data.json` of a link that has a file in `recipes/`; the file cites its paragraphs by number
 
 ### Data Management
@@ -45,7 +45,8 @@ Basted Pocket is an AI-enhanced recipe collection system - a GitOps-powered read
 ### Core Scripts
 - `scripts/parseLinks.ts` - Parses links.md markdown format into structured data
 - `scripts/scrapeContent.ts` - Web scraping with Playwright for content extraction
-- `scripts/generateSite.ts` - Static site generation from scraped data
+- `scripts/generateNew.ts` - Builds the site into `dist`
+- `scripts/generateSite.ts` - Builds the old site into `dist/old`
 - `scripts/addLink.ts` - CLI for adding new links to collection
 
 ### Data Flow
@@ -75,7 +76,7 @@ Basted Pocket is an AI-enhanced recipe collection system - a GitOps-powered read
 - Notes format: `@note:text` (spaces become underscores)
 
 ### Testing & Deployment
-- `bun test scripts/new` covers /new; check the older site by hand with `bun run serve`
+- `bun test scripts/new` covers the site; check the old one, in `dist/old`, by hand with `bun run serve`
 - GitHub Actions workflow handles automated deployment to GitHub Pages
 - Site builds are atomic and preserve data integrity
 

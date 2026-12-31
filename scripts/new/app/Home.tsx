@@ -48,6 +48,7 @@ export function Home({ data }: { data: HomeData }) {
   return (
     <>
       <Header label="Search dishes and ingredients" here="recipes" value={q} onChange={value => change({ q: value })} />
+      <OldSiteNote />
       <main className="wrap">
         <div className="tags" role="group" aria-label="Tags">
           {foods.map(k => <button key={k} className="chip" type="button" aria-pressed="true" onClick={() => change({ foods: foods.filter(f => f !== k) })}>uses {nameOf(k)}</button>)}
@@ -78,6 +79,19 @@ export function Home({ data }: { data: HomeData }) {
         <noscript><p>These are the {data.cards.length} newest. <a href="index.md">See all {data.total} as a list.</a></p></noscript>
       </main>
     </>
+  );
+}
+
+/** Shown until someone closes it, once for each browser. The page's first script hides it before anything is drawn. */
+function OldSiteNote() {
+  const close = () => {
+    document.documentElement.classList.add('noted');
+    try { localStorage.setItem('old-site-note', 'closed'); } catch { /* Private browsing: it is back next time. */ }
+  };
+  return (
+    <aside className="old-site-note">
+      <div className="wrap"><p>Basted Pocket has a new look. The old site is still at <a href="old/">/old</a>.</p><button className="plain" type="button" onClick={close}>Dismiss</button></div>
+    </aside>
   );
 }
 

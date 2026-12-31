@@ -5,7 +5,7 @@ import { findFood, FOODS, lineage } from './foods.ts';
 import { plain, plainSentence } from './lines.ts';
 import { writeSqlite } from './sqlite.ts';
 
-const SITE = 'https://joshuamandel.com/basted-pocket/new/';
+const SITE = 'https://joshuamandel.com/basted-pocket/';
 
 const foods = (e: Entry) => [...new Set(e.recipes.flatMap(shoppingList).flatMap(eachBought).map(b => findFood(b.item)).filter(k => k !== undefined))];
 
@@ -208,8 +208,5 @@ export function writeExports(entries: Entry[], out: string): void {
     writeFileSync(`${out}/${e.id}.md`, markdown(e));
   }
   writeSqlite(entries, `${out}/llms.sqlite`, SITE);
-  const guide = llmsTxt(entries, statSync(`${out}/llms.sqlite`).size);
-  writeFileSync(`${out}/llms.txt`, guide);
-  // Agents look for llms.txt at the top of a site, so the same file is there too.
-  writeFileSync(`${out}/../llms.txt`, guide);
+  writeFileSync(`${out}/llms.txt`, llmsTxt(entries, statSync(`${out}/llms.sqlite`).size));
 }

@@ -17,9 +17,11 @@ self.addEventListener('fetch', event => {
   const { request } = event;
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== location.origin) return;
-  if (/\/(assets|img)\//.test(url.pathname)) {
+  // Only this site, not the old one below it.
+  const path = url.href.slice(registration.scope.length).split(/[?#]/)[0];
+  if (/^(assets|img)\//.test(path)) {
     event.respondWith(caches.match(request).then(saved => saved ?? fetch(request).then(r => keep(request, r))));
-  } else if (request.mode === 'navigate') {
+  } else if (request.mode === 'navigate' && !path.includes('/')) {
     const page = new Request(url.origin + url.pathname);
     event.respondWith((async () => {
       const saved = await caches.match(page);

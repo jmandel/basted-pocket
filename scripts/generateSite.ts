@@ -76,7 +76,7 @@ interface TemplateData {
 class BastesPocketSiteGenerator {
   private outputDir: string;
 
-  constructor(outputDir: string = 'dist') {
+  constructor(outputDir: string = 'dist/old') {
     this.outputDir = outputDir;
   }
 
@@ -531,6 +531,7 @@ class BastesPocketSiteGenerator {
     <meta name="description" content="${article.main_text_content?.substring(0, 200) || 'Recipe from Basted Pocket'}">
 </head>
 <body>
+    ${this.newSiteNote(`../../${article.id}.html`)}
     <header class="header">
         <div class="container">
             <a href="../index.html" class="logo">👨‍🍳 Basted Pocket</a>
@@ -1520,9 +1521,13 @@ class BastesPocketSiteGenerator {
 </html>`;
   }
 
+  private newSiteNote(to: string): string {
+    return `<p style="margin:0;padding:.5rem 1rem;text-align:center;background:#fff7ed;color:#7c2d12">This is the old site. <a href="${to}" style="color:inherit;font-weight:600">Go to the new one</a></p>`;
+  }
+
   private generatePageHeader(config: PageConfig): string {
     return `
-    <header class="header">
+    ${this.newSiteNote(`${config.relativePath}../`)}    <header class="header">
         <div class="container">
             <a href="${config.relativePath}index.html" class="logo">👨‍🍳 Basted Pocket</a>
             <p class="tagline">Your Recipe Collection</p>

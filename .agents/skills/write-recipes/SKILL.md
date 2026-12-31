@@ -1,11 +1,11 @@
 ---
 name: write-recipes
-description: Catch up on Basted Pocket links that have no finished recipe file yet. Finds what is new, writes each recipe by reading its source, has a second agent compare it, and publishes it on /new. Use when links were added, when asked to abstract, structure, write or finish recipes, or when `bun run recipes progress` shows links to do.
+description: Catch up on Basted Pocket links that have no finished recipe file yet. Finds what is new, writes each recipe by reading its source, has a second agent compare it, and publishes it. Use when links were added, when asked to abstract, structure, write or finish recipes, or when `bun run recipes progress` shows links to do.
 ---
 
 # Write recipes for new links
 
-Every link that holds a recipe gets a file, `recipes/<id>.json`, written by an agent that read the source. A script never writes one. Until it has a file, a link shows its page's own text on `/new`, so nothing is broken by waiting, and nothing is worth hurrying.
+Every link that holds a recipe gets a file, `recipes/<id>.json`, written by an agent that read the source. A script never writes one. Until it has a file, a link shows its page's own text on the site, so nothing is broken by waiting, and nothing is worth hurrying.
 
 This page is the order of work. The rules are in the files it names; read them, because this page does not repeat them:
 
@@ -80,7 +80,7 @@ bun test scripts/new
 bun run scripts/generateNew.ts
 ```
 
-Open two or three of the new pages from `dist/new/` at phone width, about 412 px. Is each step possible to follow without scrolling back? Do 2× and grams read sensibly? Is anything shown as loose text? `bun run recipes misfits` shows what writers could not say cleanly.
+Open two or three of the new pages from `dist/` at phone width, about 412 px. Is each step possible to follow without scrolling back? Do 2× and grams read sensibly? Is anything shown as loose text? `bun run recipes misfits` shows what writers could not say cleanly.
 
 For a batch of 10 or more, also have a fresh agent audit three finished recipes, chosen at random, with the Auditor brief. A wrong amount, temperature or time, a lost warning, or the same mistake twice means: stop, fix the rule or the checker, and go over the files it affects.
 
@@ -92,7 +92,7 @@ Commit the recipe files together with `config/foods.json`, `held.json`, `reread.
 git pull --rebase origin main && git push origin main
 ```
 
-If a check failed, do not commit until it passes. The push builds the site; confirm the build succeeded, and that `https://joshuamandel.com/basted-pocket/new/index.json` has `"stepIngredients": true` for the new ids.
+If a check failed, do not commit until it passes. The push builds the site; confirm the build succeeded, and that `https://joshuamandel.com/basted-pocket/index.json` has `"stepIngredients": true` for the new ids.
 
 Add a line to the table in `recipes/PLAN.md` for a batch of 10 or more, and a line under its decisions for any choice someone may want to revisit. A single recipe needs neither.
 

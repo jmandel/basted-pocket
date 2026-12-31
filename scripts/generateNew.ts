@@ -1,5 +1,5 @@
 #!/usr/bin/env bun
-/** Builds the redesigned site into dist/new. */
+/** Builds the site into dist. The old one is in dist/old, see generateSite.ts. */
 import { createHash } from 'crypto';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'fs';
 import sharp from 'sharp';
@@ -12,9 +12,10 @@ import { countPeople, eachBought, loadEntries, shoppingList, type Entry, type Fi
 import { writeExports } from './new/export.ts';
 import { findFood, FOODS, foodsIn, lineage } from './new/foods.ts';
 import { view } from './new/lines.ts';
+import { keepOldAddresses } from './new/moved.ts';
 import { learnTags } from './new/tagModel.ts';
 
-const OUT = 'dist/new';
+const OUT = 'dist';
 const REPO = 'https://github.com/jmandel/basted-pocket';
 const FONT = 'atkinson-hyperlegible-next-latin-wght-normal.woff2';
 
@@ -41,7 +42,8 @@ function page(a: Assets, o: { title: string; className: string; head?: string; d
 <style>${a.css}</style>
 <link rel="modulepreload" href="${a.client}" fetchpriority="high">
 <script>/2g|3g/.test(navigator.connection?.effectiveType)||document.head.append(Object.assign(document.createElement('link'),{rel:'preload',as:'font',type:'font/woff2',crossOrigin:'',href:'${a.font}'}))</script>
-${o.head ?? ''}<script type="speculationrules">{"prefetch":[{"where":{"selector_matches":".card h2 a, .top a"},"eagerness":"moderate"}]}</script>
+${o.head ?? ''}<script>try{localStorage.getItem('old-site-note')&&document.documentElement.classList.add('noted')}catch{}</script>
+<script type="speculationrules">{"prefetch":[{"where":{"selector_matches":".card h2 a, .top a"},"eagerness":"moderate"}]}</script>
 </head>
 <body class="${o.className}">
 <div id="app" data-library="${a.library}" data-lines="${a.lines}">${draw(o.data)}</div>
@@ -190,4 +192,5 @@ for (const e of pages) {
 writeExports(entries, OUT);
 // The phone app offers tags for a new recipe with this.
 writeFileSync(`${OUT}/tag-model.json`, JSON.stringify(learned.model));
+keepOldAddresses(OUT, entries, [...tagCounts.keys()]);
 console.log(`Built ${OUT}: ${entries.length} links, ${pages.length} pages, ${pages.filter(e => e.structured).length} with step-by-step ingredients`);

@@ -23,7 +23,7 @@ If the page cannot be read, the link is saved alone, and the site build tries to
 
 ## Suggested tags
 
-The site build learns from the tags in `links.md` and publishes `new/tag-model.json`. When the app has read a recipe, it offers the likely tags and ticks those that would be right about nine times in ten. It does not tick any for a link that already has tags. `scripts/shared/suggest.js` does the guessing, in the build and in the app.
+The site build learns from the tags in `links.md` and publishes `tag-model.json`. When the app has read a recipe, it offers the likely tags and ticks those that would be right about nine times in ten. It does not tick any for a link that already has tags. `scripts/shared/suggest.js` does the guessing, in the build and in the app.
 
 ## Set up
 

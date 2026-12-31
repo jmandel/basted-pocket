@@ -131,7 +131,7 @@ class PageReader(private val context: Context, private val scope: CoroutineScope
     /** Without a connection to the site there are simply no suggestions. */
     private suspend fun suggestTags(page: CapturedPage): List<Suggestion> {
         val model = withContext(Dispatchers.IO) {
-            runCatching { http.newCall(Request.Builder().url("${BuildConfig.SITE}/new/tag-model.json").build()).execute().use { r -> r.body?.string()?.takeIf { r.isSuccessful && JsonParser.parseString(it).isJsonObject } } }.getOrNull()
+            runCatching { http.newCall(Request.Builder().url("${BuildConfig.SITE}/tag-model.json").build()).execute().use { r -> r.body?.string()?.takeIf { r.isSuccessful && JsonParser.parseString(it).isJsonObject } } }.getOrNull()
         } ?: return emptyList()
         val recipe = Gson().toJson(mapOf("title" to page.recipeName, "ingredients" to page.ingredientLines, "host" to Uri.parse(page.at).host))
         val answer = evaluate("(() => { $suggest; return suggestTags($model, $recipe); })()") ?: return emptyList()

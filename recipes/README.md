@@ -18,7 +18,7 @@ bun run recipes add-foods <file>     # put new foods into config/foods.json
 bun run recipes compared <id...>     # record that a second agent has compared these files
 bun run recipes progress --left      # links that still need a file
 bun run recipes misfits              # what the format could not say cleanly, from every file
-bun run generate                     # build the site; recipe pages are in dist/new
+bun run generate                     # build the site; recipe pages are in dist
 ```
 
 ## Format

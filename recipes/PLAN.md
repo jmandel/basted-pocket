@@ -23,7 +23,7 @@ Finished means it passes `check`, and an agent that did not write it has compare
 
 ## Decisions, for later review
 
-- **Existing site untouched.** `/new` is separate; replacing the site at `/` is left to Josh.
+- **The new site is the default** since 2026-12-31. The old one is at `/old`, and addresses under `/new` and `/articles` lead to the new pages (`scripts/new/moved.ts`).
 - **Damaged pages** are written with `incomplete`, which is shown before everything else, when there is still something useful to cook from. Otherwise they are held.
 - **Page paragraph numbers are frozen,** because recipe files cite them.
 - **Weights:** densities and piece weights come from USDA first, then published tables and labels, named in `weighed`. A weight in the recipe always wins.
@@ -39,4 +39,4 @@ Finished means it passes `check`, and an agent that did not write it has compare
 - **15 links are held,** with the reason in `held.json` and on their pages: two are articles about something else, five describe dishes or list links without a recipe of their own, three are videos with nothing written, and five could not be read at all.
 - **Four recipes stay marked incomplete,** because their pages never gave the amounts or the saved copy lost them and the site refuses to be read again. One of them links to the whole recipe, which is also saved.
 - **Ticked reader changes that clash:** the later one is left out whole, and the page says so.
-- **Not done, because nobody asked:** replacing the old site at `/`, and a timeline view of the steps.
+- **Not done, because nobody asked:** a timeline view of the steps.
