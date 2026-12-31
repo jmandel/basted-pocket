@@ -251,6 +251,8 @@ export function writeSqlite(entries: Entry[], file: string, site: string): void 
     });
   })();
   db.run(INDEXES);
+  // A word in the title counts most, then the ingredients, so ORDER BY rank puts tofu dishes before dishes that mention tofu.
+  db.run("INSERT INTO search(search, rank) VALUES ('rank', 'bm25(0, 40, 2, 1, 1)')");
   db.run("INSERT INTO search(search) VALUES ('optimize')");
   db.run('ANALYZE');
   db.run('VACUUM');

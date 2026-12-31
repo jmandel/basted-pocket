@@ -26,6 +26,11 @@ test('every link, recipe and step is in the database, and every reference leads 
   expect(one('SELECT count(*) FROM step_ingredients i JOIN steps s USING (step) WHERE i.made_in_n >= s.n')).toBe(0);
 });
 
+test('search puts dishes named for the words first', () => {
+  const first = db.query("SELECT title FROM search WHERE search MATCH 'crispy AND tofu' ORDER BY rank LIMIT 2").all() as Array<{ title: string }>;
+  for (const { title } of first) expect(title).toMatch(/crispy.*tofu/i);
+});
+
 test('the reference tables hold the whole catalog', () => {
   expect(one('SELECT count(*) FROM foods')).toBe(Object.keys(FOODS).length);
   expect(one('SELECT count(DISTINCT food) FROM food_density')).toBe(Object.values(FOODS).filter(f => f.density).length);
