@@ -15,6 +15,13 @@ Basted Pocket is an AI-enhanced recipe collection system - a GitOps-powered read
 - `bun run serve` - Serve site locally on port 8000-8002
 - `bun run add <url> [options]` - Add new link to collection
 
+### Recipes on /new
+- New links need a recipe file written by an agent: follow `.claude/skills/write-recipes/SKILL.md`
+- `bun run recipes progress --left` - What still needs one
+- `bun run recipes check` - Compare recipe files with their sources
+- `bun test scripts/new` - Tests for the /new site
+- Never replace `archive/<id>/data.json` of a link that has a file in `recipes/`; the file cites its paragraphs by number
+
 ### Data Management
 - `bun run import` - Convert Pocket CSV to links.md format
 - `bun run scrape:refresh YYYY-MM-DD` - Force re-scrape articles older than specified date
@@ -64,7 +71,7 @@ Basted Pocket is an AI-enhanced recipe collection system - a GitOps-powered read
 - Notes format: `@note:text` (spaces become underscores)
 
 ### Testing & Deployment
-- No explicit test framework found - manually verify with `bun run serve`
+- `bun test scripts/new` covers /new; check the older site by hand with `bun run serve`
 - GitHub Actions workflow handles automated deployment to GitHub Pages
 - Site builds are atomic and preserve data integrity
 

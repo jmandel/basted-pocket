@@ -48,6 +48,11 @@ export function loadFoods(foods: Record<string, Food>): void {
   }
 }
 
+/** Forgets the catalog, so a changed one can be checked from the start. */
+export function resetFoods(): void {
+  byName.clear();
+}
+
 /** The key of the food an ingredient's `item` names, or undefined if the catalog does not have it. */
 export function findFood(item: string): string | undefined {
   const name = plain(item);

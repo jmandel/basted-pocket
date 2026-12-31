@@ -13,6 +13,10 @@ bun run recipes source <id> --live   # also reads the page now, and keeps it in 
 bun run recipes check [id...]        # compare recipe files with their source
 bun run recipes foods                # saved ingredient lines that name no food in the catalog
 bun run recipes weights              # which amounts can be turned into grams
+bun run recipes findings <id>        # each reader finding beside the comments it cites
+bun run recipes add-foods <file>     # put new foods into config/foods.json
+bun run recipes compared <id...>     # record that a second agent has compared these files
+bun run recipes progress --left      # links that still need a file
 bun run recipes misfits              # what the format could not say cleanly, from every file
 bun run generate                     # build the site; recipe pages are in dist/new
 ```
@@ -168,6 +172,8 @@ A weight the recipe itself gives always wins over the tables. Every food needs i
 It makes sure every source sentence belongs to a step, ties each source ingredient to its own food and amount, and compares every measured amount, temperature and time in both directions, so it catches most things lost, changed or made up. It lists foods the catalog lacks without failing the file. It cannot see an ingredient in the wrong step, a wrong heat level, a "do not" that became a "do", a sentence that is listed but whose warning did not make it into our words, a dropped option, a missing `fixed`, a wrong `minutes`, or a step that is hard to follow. When given ids it also prints questions for whoever rereads the file, such as a count that may need to scale. If it is wrong about a file, leave the file true to its source and report it. Never bend a recipe to pass.
 
 ## Writing many
+
+To catch up on new links, follow the [write-recipes skill](../.claude/skills/write-recipes/SKILL.md), which gives the order of work.
 
 **While the format is still changing,** each round is a small sample chosen to differ: dish type, source site, length, number of steps and ingredients, one recipe or several on a page, US or metric, with and without reader notes, and pages with no recipe data. After each round, read the results and `recipes misfits`, change the format or the rules, and revise what was already written.
 

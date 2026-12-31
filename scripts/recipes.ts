@@ -7,7 +7,9 @@
  *   bun run recipes findings <id>     each reader finding beside the comments it cites, in full, and the comments skipped (--by-comment: each comment above the findings that use it)
  *   bun run recipes foods [--all]     saved ingredient lines that name no food in config/foods.json; --all shows every match
  *   bun run recipes weights           which recipe amounts can be turned into grams, and how the food table compares
- *   bun run recipes progress          every link: finished, held with a reason, or still to do
+ *   bun run recipes add-foods <file>  put new foods, or more about known ones, into config/foods.json
+ *   bun run recipes compared <id...>  record that a second agent has compared these files with their source
+ *   bun run recipes progress          every link: finished, held with a reason, or still to do (--left lists those to do, --unread those not compared)
  *   bun run recipes misfits           what the format could not say cleanly, from every file
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs';
@@ -16,7 +18,7 @@ import {
   type Bought, type LivePage, type Made, type Overlay, type Recipe,
 } from './new/data.ts';
 import './new/catalog.ts';
-import { catalogErrors, findFood, FOODS, foodsIn, lineage } from './new/foods.ts';
+import { catalogErrors, findFood, FOODS, foodsIn, lineage, loadFoods, resetFoods } from './new/foods.ts';
 import { findUnit, readAll, readAmount, readNumber } from './new/amount.ts';
 import { CUP, grams, unclearForms } from './new/weights.ts';
 import { plain, plainSentence, sentence } from './new/lines.ts';
@@ -678,6 +680,42 @@ if (command === 'source' && args[0]) {
   if (unknown.size) console.log(`Foods to add to config/foods.json:\n  ${[...unknown].map(([food, at]) => `${food} (${at.join(', ')})`).join('\n  ')}`);
   console.log(`${ids.length - failed} of ${ids.length} recipe files pass`);
   process.exit(failed || catalogErrors.length ? 1 : 0);
+} else if (command === 'add-foods' && args[0]) {
+  const file = 'config/foods.json';
+  const foods: Record<string, any> = JSON.parse(readFileSync(file, 'utf8'));
+  const added: Record<string, any> = JSON.parse(readFileSync(args[0], 'utf8'));
+  for (const [key, food] of Object.entries(added)) {
+    const known = foods[key] ??= {};
+    for (const [k, v] of Object.entries<any>(food)) {
+      // What is there stays, and stays first: the first weight is the one used when a recipe names no size.
+      if (Array.isArray(known[k])) known[k] = [...new Set([...known[k], ...v])];
+      else if (typeof known[k] === 'object' && typeof v === 'object') known[k] = { ...known[k], ...Object.fromEntries(Object.entries(v).filter(([x]) => !(x in known[k]))) };
+      else known[k] ??= v;
+    }
+    // The plain name has to list each of its forms.
+    const plainFood = foods[foods[key].of];
+    if (foods[key].form && plainFood?.choose && !plainFood.choose.includes(key)) plainFood.choose.push(key);
+  }
+  const before = catalogErrors.length;
+  for (const key of Object.keys(FOODS)) delete FOODS[key];
+  resetFoods();
+  loadFoods(foods);
+  if (catalogErrors.length > before) {
+    console.log(`Nothing was written:\n  ${catalogErrors.slice(before).join('\n  ')}`);
+    process.exit(1);
+  }
+  const oneLine = (v: any): string => Array.isArray(v) ? `[${v.map(oneLine).join(', ')}]` : v && typeof v === 'object' ? `{${Object.entries(v).map(([k, x]) => `${JSON.stringify(k)}: ${oneLine(x)}`).join(', ')}}` : JSON.stringify(v);
+  writeFileSync(file, `{\n${Object.keys(foods).sort().map(k => `  ${JSON.stringify(k)}: ${oneLine(foods[k])}`).join(',\n')}\n}\n`);
+  console.log(`${Object.keys(added).length} foods added or filled in, ${Object.keys(foods).length} in all`);
+} else if (command === 'compared' && args.length) {
+  const failing = args.filter(id => { const overlay = loadOverlay(id); return !overlay || check(overlay, id).errors.length; });
+  if (failing.length) {
+    console.log(`Nothing was recorded, because these do not pass check: ${failing.join(' ')}`);
+    process.exit(1);
+  }
+  const before: string[] = JSON.parse(readFileSync('recipes/reread.json', 'utf8'));
+  writeFileSync('recipes/reread.json', JSON.stringify([...new Set([...before, ...args])]).replace(/,/g, ', ') + '\n');
+  console.log(`${args.length} recorded as compared by a second agent`);
 } else if (command === 'findings') {
   for (const id of args.filter(a => !a.startsWith('--'))) {
     const overlay = loadOverlay(id);
@@ -748,6 +786,8 @@ if (command === 'source' && args[0]) {
   console.log(`${done.length - unread.length} finished, ${unread.length} written but not compared by a second agent, ${Object.keys(held).length} held, ${left.length} to do, ${ids.length} links in all`);
   if (args.includes('--unread')) console.log(unread.join(' '));
   for (const id of both) console.log(`${id} is both finished and held`);
+  // The phone app, or a later scrape, may have got a page that could not be read before.
+  for (const id of Object.keys(held)) if (ids.includes(id) && !done.includes(id) && savedRecipes(id).length) console.log(`${id} is held, but its recipe has been saved since: "${held[id]}"`);
   for (const id of Object.keys(held)) if (!ids.includes(id)) console.log(`held.json has ${id}, which is not a link`);
 } else if (command === 'misfits') {
   let count = 0;
@@ -766,5 +806,5 @@ if (command === 'source' && args[0]) {
   console.log(`\n${rows.length - open.length} links have a recipe file. ${open.filter(r => r.found.length).length} of the other ${open.length} have missing or odd data.`);
   if (args.includes('--all')) console.log(open.filter(r => !r.found.length).map(r => `${r.l.id}  ${r.entry.title}`).join('\n'));
 } else {
-  console.log('Usage: bun run recipes todo | source <id> [--live] | check [id...] | progress [--left] | misfits | foods | weights');
+  console.log('Usage: bun run recipes todo | source <id> [--live] | check [id...] | findings <id> [--by-comment] | add-foods <file> | compared <id...> | progress [--left] [--unread] | misfits | foods | weights');
 }
