@@ -1,230 +1,97 @@
 package com.snarked.bastedpocket.data
 
-import android.util.Base64
-import android.util.Log
-import com.snarked.bastedpocket.BuildConfig
+import com.google.gson.Gson
+import com.google.gson.JsonObject
+import com.google.gson.JsonParser
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.withContext
+import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
-import okhttp3.logging.HttpLoggingInterceptor
-import retrofit2.Response
-import retrofit2.Retrofit
-import retrofit2.converter.gson.GsonConverterFactory
+import okhttp3.Request
+import okhttp3.RequestBody.Companion.toRequestBody
 import java.io.IOException
-import java.nio.charset.StandardCharsets
+import java.util.Base64
+import java.util.concurrent.TimeUnit
 
-/**
- * Result wrapper for API operations
- */
-sealed class ApiResult<T> {
-    data class Success<T>(val data: T) : ApiResult<T>()
-    data class Error<T>(val message: String, val throwable: Throwable? = null) : ApiResult<T>()
-    data class Conflict<T>(val message: String) : ApiResult<T>() // For 409 conflicts
-}
+class GitHubException(val code: Int, message: String) : IOException(message)
 
-/**
- * Data class representing a GitHub file with its content and metadata
- */
-data class GitHubFileData(
-    val content: String,
-    val sha: String,
-    val decodedContent: String
+/** Reads links.md and commits a link together with its saved page. */
+class GitHubClient(
+    private val token: String,
+    private val repo: String,
+    private val linksPath: String = "links.md",
+    private val branch: String = "main",
+    private val baseUrl: String = "https://api.github.com",
+    private val retryDelayMs: Long = 1000
 ) {
-    companion object {
-        fun fromGitHubFile(gitHubFile: GitHubFile): GitHubFileData {
-            val decodedContent = try {
-                // GitHub returns content as base64 encoded
-                val cleanedContent = gitHubFile.content.replace("\n", "").replace("\r", "")
-                val decodedBytes = Base64.decode(cleanedContent, Base64.DEFAULT)
-                String(decodedBytes, StandardCharsets.UTF_8)
-            } catch (e: Exception) {
-                Log.e("GitHubFileData", "Failed to decode content", e)
-                ""
-            }
-            
-            return GitHubFileData(
-                content = gitHubFile.content,
-                sha = gitHubFile.sha,
-                decodedContent = decodedContent
-            )
-        }
-    }
-}
+    private val http = OkHttpClient.Builder().callTimeout(90, TimeUnit.SECONDS).writeTimeout(60, TimeUnit.SECONDS).readTimeout(60, TimeUnit.SECONDS).build()
+    private val gson = Gson()
 
-/**
- * Client for interacting with GitHub API
- */
-class GitHubClient {
-    
-    companion object {
-        private const val TAG = "GitHubClient"
-        private const val BASE_URL = "https://api.github.com/"
-        private const val MAX_RETRIES = 3
-        private const val INITIAL_RETRY_DELAY_MS = 1000L
-    }
-    
-    private val api: GitHubApi
-    
-    init {
-        val loggingInterceptor = HttpLoggingInterceptor { message ->
-            Log.d(TAG, message)
-        }.apply {
-            level = if (BuildConfig.DEBUG) {
-                HttpLoggingInterceptor.Level.BODY
-            } else {
-                HttpLoggingInterceptor.Level.NONE
-            }
-        }
-        
-        val okHttpClient = OkHttpClient.Builder()
-            .addInterceptor(loggingInterceptor)
-            .build()
-        
-        val retrofit = Retrofit.Builder()
-            .baseUrl(BASE_URL)
-            .client(okHttpClient)
-            .addConverterFactory(GsonConverterFactory.create())
-            .build()
-        
-        api = retrofit.create(GitHubApi::class.java)
-    }
-    
+    suspend fun readLinks(): String = withContext(Dispatchers.IO) { linksAt(branch) }
+
     /**
-     * Get a file from the repository
+     * The files that may be added without replacing a page saved before. Recipe files cite its paragraphs by number,
+     * so it stays as it is and only gains a full copy if it has none.
      */
-    suspend fun getFile(token: String): ApiResult<GitHubFileData> {
-        return try {
-            val response = api.getFile(
-                owner = BuildConfig.BASTED_REPO_OWNER,
-                repo = BuildConfig.BASTED_REPO_NAME,
-                path = BuildConfig.LINK_PATH,
-                authorization = "Bearer $token"
-            )
-            
-            when {
-                response.isSuccessful -> {
-                    val gitHubFile = response.body()
-                    if (gitHubFile != null) {
-                        val fileData = GitHubFileData.fromGitHubFile(gitHubFile)
-                        ApiResult.Success(fileData)
-                    } else {
-                        ApiResult.Error("Response body is null")
-                    }
-                }
-                response.code() == 404 -> {
-                    ApiResult.Error("File not found: ${BuildConfig.LINK_PATH}")
-                }
-                response.code() == 401 -> {
-                    ApiResult.Error("Unauthorized: Check your GitHub token")
-                }
-                else -> {
-                    ApiResult.Error("HTTP ${response.code()}: ${response.message()}")
-                }
-            }
-        } catch (e: IOException) {
-            ApiResult.Error("Network error: ${e.message}", e)
-        } catch (e: Exception) {
-            ApiResult.Error("Unexpected error: ${e.message}", e)
+    suspend fun withoutSaved(files: Map<String, ByteArray>): Map<String, ByteArray> = withContext(Dispatchers.IO) {
+        val data = files.keys.find { it.endsWith("/data.json") } ?: return@withContext files
+        val folder = data.removeSuffix("/data.json")
+        val there = try {
+            get("contents/$folder?ref=$branch", "application/vnd.github.object+json").getAsJsonArray("entries").map { it.asJsonObject["path"].asString }
+        } catch (e: GitHubException) {
+            if (e.code == 404) return@withContext files else throw e
         }
+        val saved = data in there && JsonParser.parseString(raw("contents/$data?ref=$branch")).asJsonObject["scraping_status"]?.asString == "scraped"
+        if (saved) files.filterKeys { it.endsWith("/snapshot.mht") && it !in there } else files
     }
-    
+
     /**
-     * Update a file in the repository with retry logic for conflicts
+     * One commit, so the site is built once and never sees a link without its page.
+     * [editLinks] is given the newest links.md each time, so a link added elsewhere in the meantime is kept.
      */
-    suspend fun putFile(
-        token: String,
-        content: String,
-        sha: String,
-        commitMessage: String
-    ): ApiResult<GitHubFileUpdateResponse> {
-        
-        return retry(MAX_RETRIES) { attempt ->
+    suspend fun commit(message: String, files: Map<String, ByteArray>, editLinks: (String) -> String) = withContext(Dispatchers.IO) {
+        val blobs = files.mapValues { (_, bytes) -> post("git/blobs", mapOf("content" to Base64.getEncoder().encodeToString(bytes), "encoding" to "base64"))["sha"].asString }
+        for (attempt in 0 until ATTEMPTS) {
+            val head = get("git/ref/heads/$branch").getAsJsonObject("object")["sha"].asString
+            val baseTree = get("git/commits/$head").getAsJsonObject("tree")["sha"].asString
+            val entries = blobs.map { (path, sha) -> mapOf("path" to path, "mode" to "100644", "type" to "blob", "sha" to sha) } +
+                mapOf("path" to linksPath, "mode" to "100644", "type" to "blob", "content" to editLinks(linksAt(head)))
+            val tree = post("git/trees", mapOf("base_tree" to baseTree, "tree" to entries))["sha"].asString
+            val commit = post("git/commits", mapOf("message" to message, "tree" to tree, "parents" to listOf(head)))["sha"].asString
             try {
-                // If this is a retry (attempt > 1), we need to get the latest SHA
-                val currentSha = if (attempt > 1) {
-                    when (val getResult = getFile(token)) {
-                        is ApiResult.Success -> getResult.data.sha
-                        is ApiResult.Error -> return@retry ApiResult.Error(getResult.message, getResult.throwable)
-                        is ApiResult.Conflict -> return@retry ApiResult.Error("Unexpected conflict in getFile")
-                    }
-                } else {
-                    sha
-                }
-                
-                // Encode content to base64
-                val encodedContent = Base64.encodeToString(
-                    content.toByteArray(StandardCharsets.UTF_8),
-                    Base64.NO_WRAP
-                )
-                
-                val request = GitHubFileUpdateRequest(
-                    message = commitMessage,
-                    content = encodedContent,
-                    sha = currentSha
-                )
-                
-                val response = api.putFile(
-                    owner = BuildConfig.BASTED_REPO_OWNER,
-                    repo = BuildConfig.BASTED_REPO_NAME,
-                    path = BuildConfig.LINK_PATH,
-                    authorization = "Bearer $token",
-                    request = request
-                )
-                
-                when {
-                    response.isSuccessful -> {
-                        val updateResponse = response.body()
-                        if (updateResponse != null) {
-                            ApiResult.Success(updateResponse)
-                        } else {
-                            ApiResult.Error("Response body is null")
-                        }
-                    }
-                    response.code() == 409 -> {
-                        Log.w(TAG, "Conflict detected (409), will retry if attempts remaining")
-                        ApiResult.Conflict("File was modified by another process")
-                    }
-                    response.code() == 401 -> {
-                        ApiResult.Error("Unauthorized: Check your GitHub token")
-                    }
-                    response.code() == 422 -> {
-                        ApiResult.Error("Invalid SHA or file content")
-                    }
-                    else -> {
-                        ApiResult.Error("HTTP ${response.code()}: ${response.message()}")
-                    }
-                }
-            } catch (e: IOException) {
-                ApiResult.Error("Network error: ${e.message}", e)
-            } catch (e: Exception) {
-                ApiResult.Error("Unexpected error: ${e.message}", e)
+                call("PATCH", "git/refs/heads/$branch", mapOf("sha" to commit, "force" to false))
+                return@withContext
+            } catch (e: GitHubException) {
+                // Someone else pushed first. Start again from their commit.
+                if (e.code != 422 && e.code != 409 || attempt == ATTEMPTS - 1) throw e
+                delay(retryDelayMs shl attempt)
             }
         }
     }
-    
-    /**
-     * Retry helper with exponential backoff
-     */
-    private suspend fun <T> retry(
-        maxRetries: Int,
-        block: suspend (attempt: Int) -> ApiResult<T>
-    ): ApiResult<T> {
-        repeat(maxRetries) { attempt ->
-            val result = block(attempt + 1)
-            
-            when (result) {
-                is ApiResult.Success -> return result
-                is ApiResult.Conflict -> {
-                    if (attempt < maxRetries - 1) {
-                        val delayMs = INITIAL_RETRY_DELAY_MS * (1L shl attempt) // Exponential backoff
-                        Log.i(TAG, "Retrying in ${delayMs}ms (attempt ${attempt + 1}/$maxRetries)")
-                        delay(delayMs)
-                    } else {
-                        return ApiResult.Error("Max retries exceeded due to conflicts")
-                    }
-                }
-                is ApiResult.Error -> return result
-            }
+
+    private fun linksAt(ref: String): String =
+        String(Base64.getMimeDecoder().decode(get("contents/$linksPath?ref=$ref")["content"].asString), Charsets.UTF_8)
+
+    private fun get(path: String, accept: String = JSON) = JsonParser.parseString(send("GET", path, null, accept)).asJsonObject
+    private fun raw(path: String) = send("GET", path, null, "application/vnd.github.raw+json")
+    private fun post(path: String, body: Any) = call("POST", path, body)
+    private fun call(method: String, path: String, body: Any) = JsonParser.parseString(send(method, path, body, JSON)).asJsonObject
+
+    private fun send(method: String, path: String, body: Any?, accept: String): String {
+        val request = Request.Builder().url("$baseUrl/repos/$repo/$path")
+            .header("Authorization", "Bearer $token").header("Accept", accept)
+            .method(method, body?.let { gson.toJson(it).toRequestBody("application/json".toMediaType()) }).build()
+        http.newCall(request).execute().use { response ->
+            val text = response.body?.string().orEmpty()
+            if (!response.isSuccessful) throw GitHubException(response.code, when (response.code) {
+                401 -> "GitHub did not accept the token."
+                403, 404 -> "The token cannot write to $repo."
+                else -> "GitHub answered with error ${response.code}."
+            })
+            return text
         }
-        return ApiResult.Error("Unexpected end of retry loop")
     }
-} 
+
+    private companion object { const val ATTEMPTS = 4; const val JSON = "application/vnd.github+json" }
+}

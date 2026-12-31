@@ -14,8 +14,8 @@ android {
         applicationId = "com.snarked.bastedpocket"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "2.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         
@@ -26,12 +26,10 @@ android {
             localPropertiesFile.inputStream().use { localProperties.load(it) }
         }
         
-        val ghPat = localProperties.getProperty("ghPat") ?: ""
-        val ghOwner = localProperties.getProperty("ghOwner") ?: ""
-        val ghRepo = localProperties.getProperty("ghRepo") ?: ""
+        val ghOwner = localProperties.getProperty("ghOwner") ?: "jmandel"
+        val ghRepo = localProperties.getProperty("ghRepo") ?: "basted-pocket"
         val ghPath = localProperties.getProperty("ghPath") ?: "links.md"
         
-        buildConfigField("String", "GITHUB_PAT", "\"${ghPat}\"")
         buildConfigField("String", "BASTED_REPO_OWNER", "\"${ghOwner}\"")
         buildConfigField("String", "BASTED_REPO_NAME", "\"${ghRepo}\"")
         buildConfigField("String", "LINK_PATH", "\"${ghPath}\"")
@@ -75,10 +73,8 @@ dependencies {
     implementation(libs.androidx.lifecycle.viewmodel.compose)
     
     // Networking
-    implementation(libs.retrofit)
-    implementation(libs.retrofit.converter.gson)
+    implementation(libs.gson)
     implementation(libs.okhttp)
-    implementation(libs.okhttp.logging.interceptor)
     
     // WorkManager
     implementation(libs.androidx.work.runtime.ktx)

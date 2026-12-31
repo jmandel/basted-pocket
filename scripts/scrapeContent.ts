@@ -905,6 +905,8 @@ class ContentScraper {
       
       // Now atomically move the temporary directory to the final location
       if (existsSync(articleDir)) {
+        // The full copy the phone saved is not something a scrape can make again
+        if (existsSync(`${articleDir}/snapshot.mht`)) require('fs').renameSync(`${articleDir}/snapshot.mht`, `${tempDir}/snapshot.mht`);
         // Remove existing directory first
         require('fs').rmSync(articleDir, { recursive: true, force: true });
       }

@@ -123,7 +123,8 @@ class TagParserTest {
             existingContent,
             "https://new.com",
             "New Link", // Title ignored
-            selectedTags
+            selectedTags,
+            year = 2025
         )
         
         // Should insert at top of 2025 section
@@ -212,7 +213,8 @@ class TagParserTest {
             existingContent,
             "https://example.com/test", // Same URL as existing
             null,
-            selectedTags
+            selectedTags,
+            year = 2025
         )
         
         val lines = result.lines()
@@ -234,7 +236,7 @@ class TagParserTest {
         assertFalse(lines[newBookmarkIndex].contains("#tags"))
         
         // Should match simple format
-        assertEquals("- https://example.com/test #new #updated", lines[newBookmarkIndex].trim())
+        assertEquals("- https://example.com/test #new #updated @note:Added_to_Pocket_on_2025-01-01", lines[newBookmarkIndex].trim())
     }
     
     @Test
@@ -254,5 +256,20 @@ class TagParserTest {
         // Verify URL doesn't contain @note suffix
         assertFalse(existingBookmark.url.contains("@note"))
         assertFalse(existingBookmark.url.contains("2025-05-23"))
+    }
+    
+    @Test
+    fun `a hash inside a web address is not a tag`() {
+        val links = "- https://example.com/pie?a=1#notes_section #cake #dessert"
+        assertEquals(listOf("cake", "dessert"), tagParser.extractTags(links).map { it.name })
+        assertEquals(listOf("cake", "dessert"), tagParser.findExistingBookmark(links, "https://example.com/pie?a=1#notes_section")!!.tags)
+    }
+    
+    @Test
+    fun `an older link with a title is found, and keeps its title and note`() {
+        val links = "# Links\n\n## 2024\n\n- [Pie #1 (easy)](https://example.com/pie) #cake #old @note:Added_to_Pocket_on_2024-01-28"
+        assertEquals(listOf("cake", "old"), tagParser.findExistingBookmark(links, "https://example.com/pie")!!.tags)
+        val result = tagParser.appendBookmark(links, "https://example.com/pie", null, listOf(Tag("cake", true)), year = 2024)
+        assertEquals(listOf("- [Pie #1 (easy)](https://example.com/pie) #cake @note:Added_to_Pocket_on_2024-01-28"), result.lines().filter { it.startsWith("- ") })
     }
 }

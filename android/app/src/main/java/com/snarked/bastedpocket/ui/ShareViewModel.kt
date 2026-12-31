@@ -1,38 +1,41 @@
 package com.snarked.bastedpocket.ui
 
+import android.app.Application
+import android.content.Context
 import android.util.Log
-import androidx.lifecycle.ViewModel
+import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.snarked.bastedpocket.BuildConfig
-import com.snarked.bastedpocket.data.ApiResult
 import com.snarked.bastedpocket.data.GitHubClient
+import com.snarked.bastedpocket.data.GitHubException
 import com.snarked.bastedpocket.data.TagParser
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import java.io.IOException
 
-class ShareViewModel : ViewModel() {
+class ShareViewModel(app: Application) : AndroidViewModel(app) {
     
     companion object {
         private const val TAG = "ShareViewModel"
     }
     
-    private val gitHubClient = GitHubClient()
     private val tagParser = TagParser()
     
-    private val _uiState = MutableStateFlow(ShareUiState())
-    val uiState: StateFlow<ShareUiState> = _uiState.asStateFlow()
+    // Kept on the phone only: never in the app file, the log or a backup
+    private val prefs = app.getSharedPreferences("github", Context.MODE_PRIVATE)
+    private var token = prefs.getString("token", "").orEmpty()
     
-    private var originalFileContent = ""
-    private var fileSha = ""
+    private val _uiState = MutableStateFlow(ShareUiState(needsToken = token.isBlank()))
+    val uiState: StateFlow<ShareUiState> = _uiState.asStateFlow()
     
     /**
      * Initialize the ViewModel with a URL from the share intent
      */
     fun initializeWithUrl(url: String) {
         Log.d(TAG, "Initializing with URL: $url")
-        _uiState.value = _uiState.value.copy(url = url)
+        _uiState.value = ShareUiState(url = url, needsToken = token.isBlank())
         loadTags()
     }
     
@@ -44,7 +47,7 @@ class ShareViewModel : ViewModel() {
             is ShareUiEvent.UpdateSearchQuery -> updateSearchQuery(event.query)
             is ShareUiEvent.ToggleTag -> toggleTag(event.tagName)
             is ShareUiEvent.AddNewTag -> addNewTag(event.tagName)
-            ShareUiEvent.SaveBookmark -> saveBookmark()
+            is ShareUiEvent.SetToken -> setToken(event.token)
             ShareUiEvent.DismissError -> dismissError()
             ShareUiEvent.DismissSuccess -> dismissSuccess()
             ShareUiEvent.LoadTags -> loadTags()
@@ -78,143 +81,58 @@ class ShareViewModel : ViewModel() {
         _uiState.value = _uiState.value.copy(filteredTags = filteredTags)
     }
     
+    private fun client() = GitHubClient(token, "${BuildConfig.BASTED_REPO_OWNER}/${BuildConfig.BASTED_REPO_NAME}", BuildConfig.LINK_PATH)
+    
+    private fun setToken(value: String) {
+        token = value.trim()
+        prefs.edit().putString("token", token).apply()
+        _uiState.value = _uiState.value.copy(needsToken = token.isBlank())
+        if (token.isNotBlank()) loadTags()
+    }
+    
     private fun loadTags() {
+        if (token.isBlank()) return
         viewModelScope.launch {
             _uiState.value = _uiState.value.copy(isLoading = true, errorMessage = null)
-            
-            val token = BuildConfig.GITHUB_PAT
-            if (token.isBlank()) {
-                _uiState.value = _uiState.value.copy(
-                    isLoading = false,
-                    errorMessage = "GitHub token not configured. Please set ghPat in local.properties"
-                )
-                return@launch
-            }
-            
-            when (val result = gitHubClient.getFile(token)) {
-                is ApiResult.Success -> {
-                    originalFileContent = result.data.decodedContent
-                    fileSha = result.data.sha
-                    
-                    val extractedTags = tagParser.extractTags(originalFileContent)
-                    
-                    // Check if this URL already exists and pre-populate its tags
-                    val currentUrl = _uiState.value.url
-                    val existingBookmark = tagParser.findExistingBookmark(originalFileContent, currentUrl)
-                    
-                    val tagsWithSelection = if (existingBookmark != null) {
-                        Log.d(TAG, "Found existing bookmark for $currentUrl with tags: ${existingBookmark.tags}")
-                        // Pre-select tags that were previously used for this URL
-                        extractedTags.map { tag ->
-                            tag.copy(isSelected = existingBookmark.tags.contains(tag.name))
-                        }
-                    } else {
-                        extractedTags
-                    }
-                    
-                    _uiState.value = _uiState.value.copy(
-                        isLoading = false,
-                        allTags = tagsWithSelection,
-                        filteredTags = tagsWithSelection
-                    )
-                    
-                    Log.d(TAG, "Loaded ${extractedTags.size} tags from GitHub")
-                    if (existingBookmark != null) {
-                        Log.d(TAG, "Pre-populated ${existingBookmark.tags.size} tags for existing URL")
-                    }
-                }
-                is ApiResult.Error -> {
-                    Log.e(TAG, "Failed to load tags: ${result.message}", result.throwable)
-                    _uiState.value = _uiState.value.copy(
-                        isLoading = false,
-                        errorMessage = "Failed to load tags: ${result.message}"
-                    )
-                }
-                is ApiResult.Conflict -> {
-                    Log.e(TAG, "Unexpected conflict when loading tags: ${result.message}")
-                    _uiState.value = _uiState.value.copy(
-                        isLoading = false,
-                        errorMessage = "Unexpected error loading tags"
-                    )
-                }
+            try {
+                val links = client().readLinks()
+                // A link saved before starts with the tags it has
+                val existing = tagParser.findExistingBookmark(links, _uiState.value.url)
+                val tags = tagParser.extractTags(links).map { it.copy(isSelected = existing?.tags?.contains(it.name) == true) }
+                _uiState.value = _uiState.value.copy(isLoading = false, allTags = tags, filteredTags = tags)
+            } catch (e: IOException) {
+                failed(e)
             }
         }
     }
     
-    private fun saveBookmark() {
-        val currentState = _uiState.value
-        val selectedTags = tagParser.getSelectedTags(currentState.allTags)
-        
-        if (selectedTags.isEmpty()) {
-            _uiState.value = currentState.copy(errorMessage = "Please select at least one tag")
-            return
-        }
+    /**
+     * Commit the link, with whatever could be read from its page
+     */
+    fun save(files: suspend () -> Map<String, ByteArray>, leftOut: () -> String?) {
+        val state = _uiState.value
+        val tags = tagParser.getSelectedTags(state.allTags)
+        if (tags.isEmpty() || state.isSaving) return
         
         viewModelScope.launch {
-            _uiState.value = currentState.copy(isSaving = true, errorMessage = null)
-            
-            val token = BuildConfig.GITHUB_PAT
-            if (token.isBlank()) {
-                _uiState.value = _uiState.value.copy(
-                    isSaving = false,
-                    errorMessage = "GitHub token not configured"
-                )
-                return@launch
-            }
-            
+            _uiState.value = state.copy(isSaving = true, errorMessage = null)
             try {
-                // Check if this is updating an existing bookmark
-                val existingBookmark = tagParser.findExistingBookmark(originalFileContent, currentState.url)
-                
-                // Create the updated file content
-                val updatedContent = tagParser.appendBookmark(
-                    existingContent = originalFileContent,
-                    url = currentState.url,
-                    title = null, // Let TagParser extract from URL
-                    selectedTags = selectedTags
-                )
-                
-                val commitMessage = if (existingBookmark != null) {
-                    "Update ${currentState.url} via Basted Pocket"
-                } else {
-                    "Add ${currentState.url} via Basted Pocket"
+                val saved = files()
+                client().commit("Add ${state.url} via Basted Pocket", client().withoutSaved(saved)) { links ->
+                    tagParser.appendBookmark(existingContent = links, url = state.url, title = null, selectedTags = tags)
                 }
-                
-                when (val result = gitHubClient.putFile(token, updatedContent, fileSha, commitMessage)) {
-                    is ApiResult.Success -> {
-                        Log.d(TAG, "Successfully saved bookmark")
-                        _uiState.value = _uiState.value.copy(
-                            isSaving = false,
-                            successMessage = "Saved to Basted Pocket"
-                        )
-                        
-                        // Update our local state
-                        originalFileContent = updatedContent
-                        fileSha = result.data.content.sha
-                    }
-                    is ApiResult.Error -> {
-                        Log.e(TAG, "Failed to save bookmark: ${result.message}", result.throwable)
-                        _uiState.value = _uiState.value.copy(
-                            isSaving = false,
-                            errorMessage = "Failed to save: ${result.message}"
-                        )
-                    }
-                    is ApiResult.Conflict -> {
-                        Log.e(TAG, "Conflict when saving bookmark: ${result.message}")
-                        _uiState.value = _uiState.value.copy(
-                            isSaving = false,
-                            errorMessage = "Save failed due to conflict. Please try again."
-                        )
-                    }
-                }
-            } catch (e: Exception) {
-                Log.e(TAG, "Unexpected error saving bookmark", e)
-                _uiState.value = _uiState.value.copy(
-                    isSaving = false,
-                    errorMessage = "Unexpected error: ${e.message}"
-                )
+                val message = if (saved.isEmpty()) "Saved the link, but not its page" else "Saved to Basted Pocket"
+                _uiState.value = _uiState.value.copy(isSaving = false, successMessage = listOfNotNull(message, leftOut()).joinToString(". "))
+            } catch (e: IOException) {
+                failed(e)
             }
         }
+    }
+    
+    private fun failed(e: IOException) {
+        Log.e(TAG, "GitHub request failed", e)
+        val message = if (e is GitHubException) e.message else "GitHub could not be reached. Check the connection and try again."
+        _uiState.value = _uiState.value.copy(isLoading = false, isSaving = false, errorMessage = message, needsToken = e is GitHubException && e.code in setOf(401, 403, 404))
     }
     
     private fun dismissError() {

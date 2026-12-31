@@ -10,6 +10,7 @@ data class ShareUiState(
     val allTags: List<Tag> = emptyList(),
     val filteredTags: List<Tag> = emptyList(),
     val searchQuery: String = "",
+    val needsToken: Boolean = false,
     val isLoading: Boolean = false,
     val isSaving: Boolean = false,
     val errorMessage: String? = null,
@@ -35,7 +36,7 @@ sealed class ShareUiEvent {
     data class UpdateSearchQuery(val query: String) : ShareUiEvent()
     data class ToggleTag(val tagName: String) : ShareUiEvent()
     data class AddNewTag(val tagName: String) : ShareUiEvent()
-    object SaveBookmark : ShareUiEvent()
+    data class SetToken(val token: String) : ShareUiEvent()
     object DismissError : ShareUiEvent()
     object DismissSuccess : ShareUiEvent()
     object LoadTags : ShareUiEvent()

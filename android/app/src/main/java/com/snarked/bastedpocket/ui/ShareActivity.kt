@@ -5,15 +5,22 @@ import android.os.Bundle
 import android.util.Log
 import android.widget.Toast
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.viewModels
-import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.viewinterop.AndroidView
+import androidx.lifecycle.lifecycleScope
 import com.snarked.bastedpocket.ui.theme.BastedPocketTheme
 
 class ShareActivity : ComponentActivity() {
@@ -23,6 +30,7 @@ class ShareActivity : ComponentActivity() {
     }
     
     private val viewModel: ShareViewModel by viewModels()
+    private lateinit var page: PageReader
     
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -41,6 +49,8 @@ class ShareActivity : ComponentActivity() {
         
         // Initialize ViewModel with the URL
         viewModel.initializeWithUrl(sharedUrl)
+        page = PageReader(this, lifecycleScope)
+        page.open(sharedUrl)
         
         setContent {
             BastedPocketTheme {
@@ -53,18 +63,37 @@ class ShareActivity : ComponentActivity() {
                     // Handle success - show toast and close activity
                     uiState.successMessage?.let { message ->
                         LaunchedEffect(message) {
-                            Toast.makeText(this@ShareActivity, message, Toast.LENGTH_SHORT).show()
+                            Toast.makeText(this@ShareActivity, message, Toast.LENGTH_LONG).show()
                             // Small delay to ensure toast is visible before closing
                             kotlinx.coroutines.delay(500)
                             finish()
                         }
                     }
                     
-                    ShareScreen(
-                        uiState = uiState,
-                        onEvent = viewModel::onEvent,
-                        modifier = Modifier.fillMaxSize()
-                    )
+                    BackHandler(enabled = page.showing) { if (page.webView.canGoBack()) page.webView.goBack() else page.hide() }
+                    
+                    // The page stays in place under the tags, because it only loads and draws while it is on the screen.
+                    Box(modifier = Modifier.fillMaxSize().safeDrawingPadding()) {
+                        Column {
+                            Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)) {
+                                Text(if (page.status == PageReader.Status.Recipe) "Found the recipe" else "No recipe found yet", modifier = Modifier.weight(1f))
+                                Button(onClick = page::hide) { Text("Back to tags") }
+                            }
+                            AndroidView(factory = { page.webView }, modifier = Modifier.weight(1f).fillMaxWidth().imePadding())
+                        }
+                        if (!page.showing) {
+                            Surface(modifier = Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+                                ShareScreen(
+                                    uiState = uiState,
+                                    page = page,
+                                    onOpenPage = page::show,
+                                    onSave = { viewModel.save(page::files) { page.leftOut } },
+                                    onEvent = viewModel::onEvent,
+                                    modifier = Modifier.fillMaxSize()
+                                )
+                            }
+                        }
+                    }
                 }
             }
         }
@@ -79,7 +108,13 @@ class ShareActivity : ComponentActivity() {
         if (!sharedUrl.isNullOrBlank()) {
             Log.d(TAG, "Received new shared URL: $sharedUrl")
             viewModel.initializeWithUrl(sharedUrl)
+            page.open(sharedUrl)
         }
+    }
+    
+    override fun onDestroy() {
+        if (::page.isInitialized) page.close()
+        super.onDestroy()
     }
     
     /**

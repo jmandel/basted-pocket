@@ -18,82 +18,96 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.snarked.bastedpocket.BuildConfig
 import com.snarked.bastedpocket.data.Tag
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ShareScreen(
     uiState: ShareUiState,
+    page: PageReader,
+    onOpenPage: () -> Unit,
+    onSave: () -> Unit,
     onEvent: (ShareUiEvent) -> Unit,
     modifier: Modifier = Modifier
 ) {
     val keyboardController = LocalSoftwareKeyboardController.current
     val scrollState = rememberScrollState()
     
-    Column(
-        modifier = modifier
-            .fillMaxSize()
-            .imePadding()
-            .verticalScroll(scrollState)
-            .padding(16.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp)
-    ) {
-        // URL Header
-        UrlHeader(url = uiState.url)
+    Column(modifier = modifier.fillMaxSize().imePadding()) {
+        Column(
+            modifier = Modifier
+                .weight(1f)
+                .verticalScroll(scrollState)
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            // URL Header
+            UrlHeader(url = uiState.url)
         
-        // Search/Add Field
-        SearchAddField(
-            searchQuery = uiState.searchQuery,
-            onSearchQueryChange = { onEvent(ShareUiEvent.UpdateSearchQuery(it)) },
-            onAddTag = { tagName ->
-                onEvent(ShareUiEvent.AddNewTag(tagName))
-                keyboardController?.hide()
+            if (uiState.needsToken) {
+                TokenField(onSetToken = { onEvent(ShareUiEvent.SetToken(it)) })
             }
-        )
         
-        // Tag List
-        when {
-            uiState.isLoading -> {
-                Box(
-                    modifier = Modifier.fillMaxWidth().height(200.dp),
-                    contentAlignment = Alignment.Center
-                ) {
-                    Column(
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.spacedBy(8.dp)
+            PageStatus(page = page, onOpenPage = onOpenPage)
+        
+            // Search/Add Field
+            SearchAddField(
+                searchQuery = uiState.searchQuery,
+                onSearchQueryChange = { onEvent(ShareUiEvent.UpdateSearchQuery(it)) },
+                onAddTag = { tagName ->
+                    onEvent(ShareUiEvent.AddNewTag(tagName))
+                    keyboardController?.hide()
+                }
+            )
+        
+            // Tag List
+            when {
+                uiState.isLoading -> {
+                    Box(
+                        modifier = Modifier.fillMaxWidth().height(200.dp),
+                        contentAlignment = Alignment.Center
                     ) {
-                        CircularProgressIndicator()
-                        Text("Loading tags...")
+                        Column(
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            CircularProgressIndicator()
+                            Text("Loading tags...")
+                        }
                     }
                 }
-            }
-            uiState.filteredTags.isEmpty() && uiState.searchQuery.isNotBlank() -> {
-                EmptySearchResults(
-                    searchQuery = uiState.searchQuery,
-                    onAddTag = { onEvent(ShareUiEvent.AddNewTag(uiState.searchQuery)) }
-                )
-            }
-            uiState.filteredTags.isEmpty() -> {
-                EmptyTagsList()
-            }
-            else -> {
-                TagList(
-                    tags = uiState.filteredTags,
-                    onTagToggle = { onEvent(ShareUiEvent.ToggleTag(it)) }
-                )
+                uiState.filteredTags.isEmpty() && uiState.searchQuery.isNotBlank() -> {
+                    EmptySearchResults(
+                        searchQuery = uiState.searchQuery,
+                        onAddTag = { onEvent(ShareUiEvent.AddNewTag(uiState.searchQuery)) }
+                    )
+                }
+                uiState.filteredTags.isEmpty() -> {
+                    EmptyTagsList()
+                }
+                else -> {
+                    TagList(
+                        tags = uiState.filteredTags,
+                        onTagToggle = { onEvent(ShareUiEvent.ToggleTag(it)) }
+                    )
+                }
             }
         }
-        
-        // Save Button
+        // Always in reach, below the list
         SaveButton(
             enabled = uiState.canSave,
             isLoading = uiState.isSaving,
             selectedTagCount = uiState.selectedTags.size,
-            onClick = { onEvent(ShareUiEvent.SaveBookmark) }
+            onClick = onSave,
+            modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
         )
     }
     
@@ -112,6 +126,64 @@ fun ShareScreen(
                 }
             }
         )
+    }
+}
+
+/** What was read from the page, and the way in when it needs you. */
+@Composable
+private fun PageStatus(page: PageReader, onOpenPage: () -> Unit) {
+    Column {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                text = when (page.status) {
+                    PageReader.Status.Reading -> "Reading the page"
+                    PageReader.Status.Recipe -> "Found the recipe: ${page.page?.recipeName}, ${page.page?.ingredients} ingredients"
+                    PageReader.Status.Text -> "Found the page, but no separate list of ingredients"
+                    PageReader.Status.Nothing -> "The page could not be read. Open it to see if it wants you to sign in."
+                },
+                modifier = Modifier.weight(1f)
+            )
+            Spacer(modifier = Modifier.width(12.dp))
+            OutlinedButton(onClick = onOpenPage) { Text("Open page") }
+        }
+        if (page.status == PageReader.Status.Recipe || page.status == PageReader.Status.Text) {
+            Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(top = 8.dp)) {
+                Column(modifier = Modifier.weight(1f)) {
+                    Text("Save a full copy of the page too")
+                    if (page.mayBeSignedIn) {
+                        Text(
+                            text = "You may be signed in here, and the copy would be public.",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+                Spacer(modifier = Modifier.width(12.dp))
+                Switch(checked = page.fullCopy, onCheckedChange = { page.fullCopy = it })
+            }
+        }
+    }
+}
+
+@Composable
+private fun TokenField(onSetToken: (String) -> Unit) {
+    var token by remember { mutableStateOf("") }
+    val browser = LocalUriHandler.current
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text("Basted Pocket needs a GitHub token that can write to ${BuildConfig.BASTED_REPO_OWNER}/${BuildConfig.BASTED_REPO_NAME}. It stays on this phone.")
+        OutlinedTextField(
+            value = token,
+            onValueChange = { token = it },
+            modifier = Modifier.fillMaxWidth(),
+            label = { Text("GitHub token") },
+            visualTransformation = PasswordVisualTransformation(),
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password),
+            singleLine = true
+        )
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Button(onClick = { onSetToken(token) }, enabled = token.isNotBlank()) { Text("Use this token") }
+            TextButton(onClick = { browser.openUri("https://github.com/settings/personal-access-tokens/new?name=Basted+Pocket+phone&target_name=${BuildConfig.BASTED_REPO_OWNER}&contents=write") }) { Text("Make one on GitHub") }
+        }
     }
 }
 

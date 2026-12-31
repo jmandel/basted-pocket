@@ -35,8 +35,14 @@ class TagParser {
         private const val TAG = "TagParser"
         
         // Regex pattern to match hashtags: #[A-Za-z0-9_-]+
-        // This matches the pattern specified in the requirements
-        private val HASHTAG_PATTERN = Regex("#[A-Za-z0-9_-]+")
+        // Only after a space, because a web address can hold a # too
+        private val HASHTAG_PATTERN = Regex("(?<=\\s)#[A-Za-z0-9_-]+")
+        
+        private val TITLED_LINK = Regex("^- \\[.*?]\\((https?://\\S+)\\)(?=\\s|$)")
+        
+        /** The part of a line after its link, where the tags and note are. A title can hold a # too. */
+        private fun afterLink(line: String): String = LINK.replaceFirst(line.trim(), "")
+        private val LINK = Regex("^- (\\[.*?]\\(https?://\\S+\\)(?=\\s|$)|\\S+)")
         
         private fun safeLog(priority: Int, tag: String, message: String) {
             try {
@@ -59,7 +65,7 @@ class TagParser {
     fun extractTags(content: String): List<Tag> {
         safeLog(Log.DEBUG, TAG, "Extracting tags from content (${content.length} chars)")
         
-        val hashtags = HASHTAG_PATTERN.findAll(content)
+        val hashtags = content.lineSequence().flatMap { HASHTAG_PATTERN.findAll(afterLink(it)) }
             .map { it.value }
             .toSet() // Remove duplicates
             .sorted() // Sort alphabetically
@@ -91,15 +97,13 @@ class TagParser {
         lines.forEachIndexed { index, line ->
             val trimmedLine = line.trim()
             if (trimmedLine.startsWith("- ") && trimmedLine.contains("http")) {
-                // Split the line to separate URL from tags and notes
-                val parts = trimmedLine.removePrefix("- ").split(" ")
-                
-                // Find the URL part (should be first and start with http)
-                val urlPart = parts.firstOrNull { it.startsWith("http") }
+                // Links are written "- https://..." or "- [Title](https://...)"
+                val urlPart = TITLED_LINK.find(trimmedLine)?.groupValues?.get(1)
+                    ?: trimmedLine.removePrefix("- ").split(" ").firstOrNull { it.startsWith("http") }
                 
                 if (urlPart != null) {
                     // Extract hashtags from this line
-                    val hashtags = HASHTAG_PATTERN.findAll(trimmedLine)
+                    val hashtags = HASHTAG_PATTERN.findAll(afterLink(trimmedLine))
                         .map { it.value.removePrefix("#") }
                         .toList()
                     
@@ -229,16 +233,27 @@ class TagParser {
      * @param url The URL to add
      * @param title The title for the link (not used in simple format)
      * @param selectedTags The tags to include
+     * @param year The year to file it under
      * @return Updated markdown content
      */
     fun appendBookmark(
         existingContent: String,
         url: String,
         title: String?,
-        selectedTags: List<Tag>
+        selectedTags: List<Tag>,
+        year: Int = Calendar.getInstance().get(Calendar.YEAR)
     ): String {
-        val newLine = createMarkdownLine(url, title, selectedTags)
-        val currentYear = Calendar.getInstance().get(Calendar.YEAR).toString()
+        // Check for existing bookmark with same URL
+        val existingBookmark = findExistingBookmark(existingContent, url)
+        // A link saved before keeps its title and note, and gets the new tags
+        val newLine = if (existingBookmark != null) {
+            val line = existingBookmark.fullLine.trim()
+            val after = afterLink(line)
+            (listOf(line.removeSuffix(after)) + selectedTags.map { it.toHashtag() } + after.split(" ").filter { it.isNotBlank() && !it.startsWith("#") }).joinToString(" ")
+        } else {
+            createMarkdownLine(url, title, selectedTags)
+        }
+        val currentYear = year.toString()
         
         if (existingContent.isBlank()) {
             // Create a completely new file with proper structure
@@ -251,8 +266,6 @@ class TagParser {
             }
         }
         
-        // Check for existing bookmark with same URL
-        val existingBookmark = findExistingBookmark(existingContent, url)
         val lines = existingContent.lines().toMutableList()
         
         // Remove existing bookmark line if found
