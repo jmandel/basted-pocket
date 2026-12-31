@@ -11,6 +11,8 @@ export interface AisleData { name: string; rows: Array<FoodRow & { count: number
 export interface IngredientsData { aisles: AisleData[]; total: number }
 
 const SHOWN = 12;
+/** Other ingredients offered above the recipes. */
+const OTHERS = 14;
 
 /** Every food by aisle with the number of recipes that use it. Choosing some shows those recipes. */
 export function Ingredients({ data }: { data: IngredientsData }) {
@@ -18,6 +20,7 @@ export function Ingredients({ data }: { data: IngredientsData }) {
   const { all, load } = useLibrary();
   const [q, setQ] = useState('');
   const [open, setOpen] = useState<string[]>([]);
+  const [everything, setEverything] = useState(false);
   const [room, end] = useMoreRoom(chosen);
   useBeforePaint(() => { set(filtersFromUrl(location.search)); }, []);
   useEffect(() => { void load(); }, []);
@@ -33,6 +36,13 @@ export function Ingredients({ data }: { data: IngredientsData }) {
     const listed = findFoods(all.foods, q).filter(f => !chosen.includes(f.key) && (q || !f.under));
     return byAisle(listed, counts, a => (q || open.includes(a) ? Infinity : SHOWN));
   }, [all, recipes, chosen, q, open]);
+  // The most used first. What is in every kitchen narrows little, so it is left to the full list.
+  const others = useMemo(() => {
+    if (!all || !recipes || !chosen.length || recipes.length < 2) return [];
+    return all.foods.filter(f => !f.under && !f.staple && !chosen.includes(f.key))
+      .map(f => ({ ...f, count: recipes.filter(c => c.foods.includes(f.key)).length }))
+      .filter(f => f.count && f.count < recipes.length).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+  }, [all, recipes, chosen]);
   const kinds = useMemo(() => (all && recipes ? all.foods.filter(f => f.under && chosen.includes(f.under) && !chosen.includes(f.key))
     .map(f => ({ ...f, count: recipes.filter(c => c.foods.includes(f.key)).length })).filter(f => f.count).sort((a, b) => b.count - a.count) : []), [all, recipes, chosen]);
   const most = Math.max(1, ...aisles.flatMap(a => a.rows.map(r => r.count)));
@@ -40,6 +50,7 @@ export function Ingredients({ data }: { data: IngredientsData }) {
   const choose = (foods: string[]) => {
     set({ foods });
     setQ('');
+    setEverything(false);
     const query = new URLSearchParams(foods.map(f => ['food', f])).toString();
     scrollTo(0, 0);
     history.replaceState(null, '', query ? `?${query}` : location.pathname);
@@ -68,9 +79,12 @@ export function Ingredients({ data }: { data: IngredientsData }) {
             {kinds.length > 0 && <p>Only {kinds.map((k, n) => <span key={k.key}>{n > 0 && ', '}<button className="plain" type="button" onClick={() => choose([...chosen.filter(c => c !== k.under), k.key])}>{k.name}</button> ({k.count})</span>)}</p>}
           </div>
         ) : <p className="intro">Choose what you have or want to use. The number is how many recipes use it.</p>}
-        {!chosen.length || q ? list : recipes && recipes.length > 1 && aisles.length > 0 && (
-          // Closed again by each choice, so the recipes it leaves are in view.
-          <details key={chosen.join()}><summary>Narrow down by another ingredient</summary>{list}</details>
+        {(!chosen.length || q || everything) && list}
+        {chosen.length > 0 && !q && !everything && others.length > 0 && (
+          <div className="tags" role="group" aria-label="Narrow down by another ingredient">
+            {others.slice(0, OTHERS).map(f => <button key={f.key} className="chip" type="button" onClick={() => choose([...chosen, f.key])}>{f.name} <span>{f.count}</span></button>)}
+            {others.length > OTHERS && <button className="plain" type="button" onClick={() => setEverything(true)}>All {others.length}</button>}
+          </div>
         )}
         {all && !aisles.length && (q || !chosen.length) && <p className="none">No ingredient matches.</p>}
         {chosen.length > 0 && !q && recipes && <ul className="grid">{recipes.slice(0, room).map(c => (
