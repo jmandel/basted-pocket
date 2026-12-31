@@ -1,8 +1,9 @@
 /** Plain JSON and Markdown copies of the collection, for agents and scripts. */
-import { writeFileSync } from 'fs';
+import { statSync, writeFileSync } from 'fs';
 import { eachBought, formatMinutes, isChoice, isMade, madeBy, shoppingList, type Bought, type Choice, type Entry, type Recipe } from './data.ts';
 import { findFood, FOODS, lineage } from './foods.ts';
 import { plain, plainSentence } from './lines.ts';
+import { writeSqlite } from './sqlite.ts';
 
 const SITE = 'https://joshuamandel.com/basted-pocket/new/';
 
@@ -107,7 +108,30 @@ function markdown(e: Entry): string {
   ].filter(Boolean).join('\n');
 }
 
-function llmsTxt(entries: Entry[]): string {
+/** Shown in llms.txt, and run by export.test.ts. */
+export const EXAMPLES: Array<[string, string]> = [
+  ['Words anywhere, best match first', `SELECT l.title, l.total_minutes, l.page
+FROM search JOIN links l USING (link)
+WHERE search MATCH 'crispy AND tofu' ORDER BY rank LIMIT 10;`],
+  ['Dinners with any kind of mushroom, up to 45 minutes, without dairy', `SELECT l.title, l.total_minutes, l.page
+FROM links l JOIN tags t ON t.link = l.link AND t.tag = 'dinner'
+WHERE l.total_minutes <= 45
+  AND EXISTS (SELECT 1 FROM recipes r JOIN shopping_list i USING (recipe) JOIN food_groups g USING (food)
+              WHERE r.link = l.link AND g.in_group = 'mushroom')
+  AND NOT EXISTS (SELECT 1 FROM recipes r JOIN shopping_list i USING (recipe) JOIN allergens a USING (food)
+                  WHERE r.link = l.link AND a.allergen = 'dairy' AND i.optional = 0)
+ORDER BY l.total_minutes;`],
+  ['What uses the most of what is in the kitchen', `WITH have(food) AS (VALUES ('egg'), ('scallion'), ('tofu'))
+SELECT l.title, count(DISTINCT have.food) AS uses, l.page
+FROM have JOIN food_groups g ON g.in_group = have.food JOIN shopping_list i ON i.food = g.food
+JOIN recipes r USING (recipe) JOIN links l USING (link)
+GROUP BY l.link ORDER BY uses DESC, l.total_minutes LIMIT 10;`],
+  ['What a cup of something weighs, however it is cut, and who says so', `SELECT f.name, d.cut, d.grams_per_cup, f.weighed
+FROM food_names n JOIN foods f USING (food) JOIN food_density d USING (food)
+WHERE n.name = 'green onion';`],
+];
+
+function llmsTxt(entries: Entry[], databaseSize: number): string {
   const count = (test: (e: Entry) => boolean) => entries.filter(test).length;
   const tags = new Map<string, number>();
   for (const e of entries) for (const t of e.tags) tags.set(t, (tags.get(t) ?? 0) + 1);
@@ -116,12 +140,13 @@ function llmsTxt(entries: Entry[]): string {
 
 > Josh Mandel's personal collection of ${entries.length} saved recipe links, with ingredients, steps, times, tags and photos. Use it to choose what to cook, scale a recipe, or make a shopping list.
 
-Everything is a static file, read with a plain GET. There is no API key and no server-side search: download the index and filter it yourself.
+Everything is a static file, read with a plain GET. There is no API key and no server-side search: download the index and filter it yourself, or download the SQLite database and query it.
 
 ## Data
 
 - [index.json](${SITE}index.json): start here. One entry per link with its title, tags, total minutes, yield, source and the addresses of its other files.
 - [all.json](${SITE}all.json): every recipe in full, in one file. Use it to search ingredients across the whole collection.
+- [llms.sqlite](${SITE}llms.sqlite): the whole collection as one SQLite database (about ${Math.round(databaseSize / 1e6)} MB). Best when you can run SQL: see below.
 - [index.md](${SITE}index.md): the index as a Markdown list.
 - One recipe as JSON: ${SITE}{id}.json, for example [${example.title}](${SITE}${example.id}.json)
 - One recipe as Markdown: ${SITE}{id}.md, for example [${example.title}](${SITE}${example.id}.md)
@@ -134,8 +159,22 @@ Everything is a static file, read with a plain GET. There is no API key and no s
 - \`stepIngredients: true\` (${count(e => e.structured)} links so far) means the recipe was rewritten so that each step lists its own \`ingredients\`, with an amount or \`from\` an earlier step. \`during\` names a step it can be done alongside, and \`minutes\` separates hands-on time from waiting, but only for times the source states, so it does not add up to a total: \`atLeast\` marks a minimum, \`per\` a time for one side or batch, and a wait of \"until ready\" has no stated time. \`equipment\` lists tools, and \`before\` is advice to read first. \`incomplete\` says what a damaged copy is missing; do not cook from it alone, and \`wholeRecipe\` is the id of a saved link that has all of it. \`noRecipe\` says why a link has no recipe. A row with \`or\` is a choice: every option is complete, and an option that is a list is used together.
 - Those recipes also give each ingredient a \`food\` key, defined in [foods.json](${SITE}foods.json) with its aisle, allergens (\`contains\`), broader \`kind\` and whether it is a pantry \`staple\`. A food without \`contains\` has no allergen recorded, which does not mean it has none. Two lines with the same \`food\` are the same thing to buy. foods.json also lists the recipes that use each food.
 - \`tags\` were chosen by hand. \`tried-and-true\` marks recipes cooked and liked. \`veg\` is vegetarian and \`gf\` is gluten free, but check the ingredients before relying on either for an allergy.
+- In a recipe's \`instruction\` and other text, \`{8} wedges\` is a number that grows with the recipe and \`{=8} wedges\` one that does not. The Markdown and SQLite copies leave the braces out.
 - \`totalMinutes\` includes waiting, such as marinating and chilling. If it is missing, the time is unknown.
 - \`readerNotes\` are comments from the original site, and are other people's opinions.
+
+## Asking with SQL
+
+\`\`\`bash
+curl -sO ${SITE}llms.sqlite
+sqlite3 llms.sqlite .schema     # every table and column, with comments saying what it holds
+\`\`\`
+
+It holds everything in the JSON files, with the ingredients of each step and the shopping list as rows, and their weights in grams where known. The tables you will use most: \`links\`, \`tags\`, \`recipes\`, \`shopping_list\`, \`steps\`, \`step_ingredients\`, \`food_groups\`, \`allergens\`, \`reader_findings\` and \`search\` (full text). The reference tables used for the weights are there too, with where each figure comes from: \`foods\`, \`food_density\`, \`food_weights\` and \`units\`.
+
+${EXAMPLES.map(([what, sql]) => `${what}:\n\n\`\`\`sql\n${sql}\n\`\`\``).join('\n\n')}
+
+Rows of \`shopping_list\` that share a \`choice\` are alternatives, so the second query also drops a recipe where dairy is only one of the options. A food with no row in \`allergens\` has none recorded, which does not mean it has none.
 
 ## Tags
 
@@ -168,7 +207,8 @@ export function writeExports(entries: Entry[], out: string): void {
     json(`${e.id}.json`, full(e));
     writeFileSync(`${out}/${e.id}.md`, markdown(e));
   }
-  const guide = llmsTxt(entries);
+  writeSqlite(entries, `${out}/llms.sqlite`, SITE);
+  const guide = llmsTxt(entries, statSync(`${out}/llms.sqlite`).size);
   writeFileSync(`${out}/llms.txt`, guide);
   // Agents look for llms.txt at the top of a site, so the same file is there too.
   writeFileSync(`${out}/../llms.txt`, guide);

@@ -206,6 +206,11 @@ export interface Change {
 }
 
 /** Every comment a finding rests on. */
+/** How many tried it, mentioned it and disagree. Counts people, not comments, since some comment more than once. */
+export function countPeople(f: Finding, notes: Note[]): [number, number, number] {
+  const count = (list: Finding['tried']) => new Set((list ?? []).map(c => [c].flat()[0]!).map(n => (typeof n === 'number' ? notes[n - 1]?.author ?? n : n))).size;
+  return [count(f.tried), count(f.said), count(f.against)];
+}
 export const citedNotes = (f: Finding) => [...(f.tried ?? []), ...(f.said ?? []), ...(f.against ?? [])].flat();
 
 /** Only what a change adds to a list and takes away from it, so two ticked changes can each swap a pan or a lemon. */

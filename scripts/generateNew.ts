@@ -8,7 +8,7 @@ import { byAisle } from './new/app/Ingredients.tsx';
 import type { RecipeData } from './new/app/Recipe.tsx';
 import type { Card, FoodRow } from './new/app/search.ts';
 import { draw } from './new/app/server.tsx';
-import { eachBought, loadEntries, shoppingList, type Entry, type Finding, type Note, type Recipe } from './new/data.ts';
+import { countPeople, eachBought, loadEntries, shoppingList, type Entry, type Finding, type Note, type Recipe } from './new/data.ts';
 import { writeExports } from './new/export.ts';
 import { findFood, FOODS, foodsIn, lineage } from './new/foods.ts';
 import { view } from './new/lines.ts';
@@ -74,10 +74,8 @@ const card = (e: Entry): Card => ({
   image: widthsOf.get(e.id), saved: e.saved, about: e.held ?? (e.description.slice(0, 180) || undefined), lines: e.recipes.flatMap(searchLines), foods: foodsOf(e),
 });
 
-/** Counts people, not comments, since some comment more than once. */
 function people(f: Finding, notes: Note[]): string {
-  const count = (list: Finding['tried']) => new Set((list ?? []).map(c => [c].flat()[0]!).map(n => (typeof n === 'number' ? notes[n - 1]?.author ?? n : n))).size;
-  const [tried, said, against] = [count(f.tried), count(f.said), count(f.against)];
+  const [tried, said, against] = countPeople(f, notes);
   return [tried && `${tried} tried it`, said && `${said} ${tried ? 'more ' : ''}mentioned it`, against && `${against} ${against === 1 ? 'disagrees' : 'disagree'}`].filter(Boolean).join(', ');
 }
 
