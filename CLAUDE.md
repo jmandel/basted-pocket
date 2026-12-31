@@ -16,7 +16,7 @@ Basted Pocket is an AI-enhanced recipe collection system - a GitOps-powered read
 - `bun run add <url> [options]` - Add new link to collection
 
 ### Recipes on /new
-- New links need a recipe file written by an agent: follow `.claude/skills/write-recipes/SKILL.md`
+- New links need a recipe file written by an agent: follow `.agents/skills/write-recipes/SKILL.md`
 - `bun run recipes progress --left` - What still needs one
 - `bun run recipes check` - Compare recipe files with their sources
 - `bun test scripts/new` - Tests for the /new site

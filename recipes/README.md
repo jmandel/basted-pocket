@@ -173,7 +173,7 @@ It makes sure every source sentence belongs to a step, ties each source ingredie
 
 ## Writing many
 
-To catch up on new links, follow the [write-recipes skill](../.claude/skills/write-recipes/SKILL.md), which gives the order of work.
+To catch up on new links, follow the [write-recipes skill](../.agents/skills/write-recipes/SKILL.md), which gives the order of work.
 
 **While the format is still changing,** each round is a small sample chosen to differ: dish type, source site, length, number of steps and ingredients, one recipe or several on a page, US or metric, with and without reader notes, and pages with no recipe data. After each round, read the results and `recipes misfits`, change the format or the rules, and revise what was already written.
 
