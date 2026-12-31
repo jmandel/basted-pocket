@@ -1,9 +1,6 @@
 {
   "id": "c494c427c2458597",
   "sourceHash": "d071e2beb454",
-  "corrections": [
-    "The recipe points to tips about the tapioca starch, rice flour and pandan paste that were not saved. The original page has them."
-  ],
   "recipes": [
     {
       "name": "Bánh Bò Nướng (Honeycomb Cake)",
@@ -17,6 +14,11 @@
         {"item": "cooling rack"}
       ],
       "before": [
+        {
+          "title": "Starch and flour",
+          "text": "Tapioca starch is commonly used in Asian desserts, and the Erawan brand works especially well here. Other brands available outside Asian groceries will not result in a successful cake. Rice flour comes in many different grinds and varieties, and you want very finely ground white rice flour, ideally Erawan in the packaging with the red print. Do not use brands of rice flour available outside Asian groceries, or glutinous rice flour, sticky rice flour or mochiko.",
+          "source": ["live.1", "live.2"]
+        },
         {
           "title": "For a foolproof cake",
           "text": "Hannah Pham, whose recipe this is, uses double-acting baking powder, avoids overwhisking the eggs and passes the batter through a sieve.",
@@ -37,12 +39,12 @@
           "title": "Sift the dry ingredients",
           "instruction": "Set a sieve over a large bowl. Add the tapioca starch, rice flour and baking powder to the sieve, and whisk until they are all sifted through.",
           "ingredients": [
-            {"qty": "2 cups", "also": "254 g", "item": "tapioca starch"},
-            {"qty": "1/4 cup", "also": "38 g", "item": "rice flour"},
+            {"qty": "2 cups", "also": "254 g", "item": "tapioca starch", "note": "from an Asian grocery, ideally Erawan brand"},
+            {"qty": "1/4 cup", "also": "38 g", "item": "rice flour", "note": "white, very finely ground, from an Asian grocery, ideally Erawan brand; not glutinous"},
             {"qty": "1 1/2 teaspoons", "item": "baking powder", "note": "double-acting"}
           ],
           "makes": "dry ingredients",
-          "source": ["2.1", "2.2"]
+          "source": ["2.1", "2.2", "live.1", "live.2"]
         },
         {
           "id": "mix-wet",
@@ -120,8 +122,8 @@
         },
         {
           "title": "Pandan paste",
-          "text": "The paste is extracted from glossy green pandan leaves. It tints the cake jade and flavors the coconut milk batter, with a scent that hovers like jasmine and vanilla over a grounding of soft herbs and toasted rice.",
-          "source": ["intro.1", "intro.2"]
+          "text": "The paste is extracted from glossy green pandan leaves, which have a floral flavor similar to vanilla and a heady aroma like jasmine. It is a concentrated version of that flavoring. It tints the cake an intense jade green and flavors the coconut milk batter, with a scent that hovers like jasmine and vanilla over a grounding of soft herbs and toasted rice.",
+          "source": ["intro.1", "intro.2", "live.3"]
         },
         {
           "title": "Storing",

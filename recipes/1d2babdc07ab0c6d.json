@@ -1,0 +1,257 @@
+{
+  "id": "1d2babdc07ab0c6d",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "youtube.com, read on 2026-12-31",
+  "description": "Xidoufen, a split pea breakfast porridge from Yunnan, in a Kunming style, made from dried split peas or from pea flour.",
+  "incomplete": "For the pea flour version, the written description does not say how thick the porridge should be when it is done, or how long that takes. It says only to wait for the consistency shown in the video. It also does not say how many people either version serves.",
+  "corrections": [
+    "This is a video. The recipe was written from its written description, and the video itself was not watched.",
+    "The description leaves out how thick the pea flour version should be, and points to the video for it.",
+    "The description mentions a third version, made from whole peas, but gives no recipe for it. It points to a video by Dianxi Xiaoge instead."
+  ],
+  "recipes": [
+    {
+      "name": "Xidoufen from Dried Split Peas",
+      "equipment": [
+        {"item": "kitchen scale"},
+        {"item": "blender"},
+        {"item": "cheesecloth"}
+      ],
+      "before": [
+        {
+          "title": "Start ahead",
+          "text": "The split peas soak overnight, or for at least 8 hours, in the fridge.",
+          "source": ["17.2"]
+        },
+        {
+          "title": "Which version",
+          "text": "This is the version made in the video. “Xidoufen from Pea Flour” is another way to make it.",
+          "source": ["13.1", "14.1", "22.1"]
+        },
+        {
+          "title": "Toppings",
+          "text": "The salt and other seasonings go on each bowl at the end. They are in “Toppings for One Bowl of Xidoufen”, and the chile oil, ginger water and garlic oil for them are in a recipe of their own.",
+          "source": ["29.1", "33.1"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soak-peas",
+          "title": "Wash the split peas and soak overnight",
+          "instruction": "Wash the split peas thoroughly until the water runs clear. Pour in enough water to cover the peas by an inch, then soak them in the fridge overnight, or for at least 8 hours.",
+          "minutes": {"wait": "overnight"},
+          "ingredients": [
+            {"qty": "100 g", "item": "split peas", "note": "dried, skinned (去皮豌豆)"},
+            {"item": "water", "note": "for washing and soaking"}
+          ],
+          "makes": "soaked split peas",
+          "source": ["15.1", "17.1", "17.2"]
+        },
+        {
+          "id": "blend-peas",
+          "title": "Weigh the peas, add water and blend about 4 minutes",
+          "instruction": "Strain the peas and weigh them to see how much water they have taken on. Your {100 g} of peas should have swelled to about {200 g}. Pour in enough water to bring the peas and water to {400 g} in total. Blend until smooth, about 4 minutes.",
+          "minutes": {"active": 4},
+          "ingredients": [
+            {"from": "soaked split peas"},
+            {"item": "water", "note": "enough to bring the peas and water to the total weight"}
+          ],
+          "makes": "blended peas",
+          "source": ["16.1", "18.1", "18.2", "18.3", "18.4"]
+        },
+        {
+          "id": "strain-peas",
+          "title": "Strain through cheesecloth",
+          "instruction": "Pass the blended peas through a cheesecloth to strain them. Set the milky strained liquid aside, and keep the solids in the cheesecloth. The strained liquid is the thicker of the two liquids you will cook with.",
+          "ingredients": [{"from": "blended peas"}],
+          "makes": ["thicker pea liquid", "pea solids in cheesecloth"],
+          "source": ["19.1", "19.2", "21.2"]
+        },
+        {
+          "id": "wash-solids",
+          "title": "Wash the pea solids twice",
+          "instruction": "Tie up the cheesecloth with the solids inside into a ball. In a separate bowl, “wash” the ball in half of the water, {200 g}, as if you were washing clothes. After a couple of minutes the water should be milky, so set it aside. Repeat with the other {200 g} of water, then combine the two washed liquids. You will start the cooking with these thinner liquids.",
+          "ingredients": [
+            {"from": "pea solids in cheesecloth"},
+            {"qty": "400 g", "item": "water", "note": "used in two halves"}
+          ],
+          "makes": "thinner pea liquid",
+          "source": ["16.2", "20.1", "20.2", "20.3", "20.4", "20.5"]
+        },
+        {
+          "id": "cook-thin-liquid",
+          "title": "Cook the thinner liquid about 5 minutes",
+          "instruction": "Put the thinner pea liquid over medium-high heat and cook, stirring constantly, until it begins to look a bit opaque, about 5 minutes.",
+          "minutes": {"active": 5},
+          "ingredients": [{"from": "thinner pea liquid"}],
+          "makes": "hot thin pea liquid",
+          "source": ["21.1", "21.2"]
+        },
+        {
+          "id": "add-thick-liquid",
+          "title": "Drizzle in the thicker liquid and cook about 10 minutes more",
+          "instruction": "Stir the thicker pea liquid well, because it will likely have settled. Drizzle it into the hot thin liquid bit by bit, stirring constantly and making sure your stirring reaches the bottom. Once it is all in, continue to cook over medium heat for about 10 minutes, or until the xidoufen can “lay on top of itself” as you drizzle it in.",
+          "ingredients": [{"from": "hot thin pea liquid"}, {"from": "thicker pea liquid"}],
+          "source": ["21.2", "21.3", "21.4", "21.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What it is",
+          "text": "Xidoufen (稀豆粉) is a split pea breakfast porridge from Yunnan. There are a million variants of it, and this one is in a Kunming style.",
+          "source": ["1.1", "1.2"]
+        },
+        {
+          "title": "Buying split peas",
+          "text": "The authors believe dried split peas should be available at a Western supermarket, but they are not certain. The page links to Goya yellow split peas as an example of what the authors use.",
+          "source": ["8.1", "8.2", "9.1"]
+        },
+        {
+          "title": "Whole pea version",
+          "text": "Xidoufen can also be made from whole peas. For that version, the page refers to a video by Dianxi Xiaoge.",
+          "source": ["26.1", "27.1"]
+        }
+      ]
+    },
+    {
+      "name": "Xidoufen from Pea Flour",
+      "before": [
+        {
+          "title": "Toppings",
+          "text": "The salt and other seasonings go on each bowl at the end. They are in “Toppings for One Bowl of Xidoufen”, and the chile oil, ginger water and garlic oil for them are in a recipe of their own.",
+          "source": ["29.1", "33.1"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "mix-flour",
+          "title": "Mix the flour and water and rest 30 minutes",
+          "instruction": "Mix the pea flour with the water until there is no dry flour flying around. You will see many small clumps floating around, but don’t worry. Let the mixture sit for 30 minutes so the flour absorbs the liquid.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "100 g", "item": "pea flour", "note": "the page gives this amount as an example"},
+            {"qty": "300 g", "item": "water"}
+          ],
+          "makes": "rested pea flour mixture",
+          "source": ["23.1", "23.2", "23.3", "23.4"]
+        },
+        {
+          "id": "stir-smooth",
+          "title": "Stir out the last clumps",
+          "instruction": "After half an hour, you’ll see that most of the clumps are gone. Give the mixture a nice stir to make sure nothing is clumping.",
+          "ingredients": [{"from": "rested pea flour mixture"}],
+          "makes": "smooth pea flour mixture",
+          "source": ["23.5"]
+        },
+        {
+          "id": "cook-flour",
+          "title": "Boil the water, stir in the mixture and cook",
+          "instruction": "Bring the water to a boil, then turn the heat to medium. Stir the pea flour mixture right before you add it, so that nothing has settled at the bottom. Keep stirring the water as you add the mixture, and keep stirring after it is all in, until it reaches the consistency shown in the video. Then it is ready to serve.",
+          "ingredients": [
+            {"qty": "400 g", "item": "water"},
+            {"from": "smooth pea flour mixture"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page does not describe the consistency in words here, or give a time. For the version made from dried split peas, it says to cook until the xidoufen can “lay on top of itself” as you drizzle it in."}
+          ],
+          "source": ["24.1", "25.1", "25.2", "21.5"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Buying pea flour",
+          "text": "The authors tested this with the flour from Myanmar that the page links to, and it worked great. They say the package might actually be gram flour, but they don’t know any Burmese.",
+          "source": ["10.1"]
+        }
+      ]
+    },
+    {
+      "name": "Chile Oil, Ginger Water and Garlic Oil for Xidoufen",
+      "steps": [
+        {
+          "id": "fry-chile-oil",
+          "part": "Chile oil",
+          "title": "Fry the chile oil about 2 minutes",
+          "instruction": "Mix the Lao Gan Ma chile crisp or fried chile with the oil and fry over medium heat until red and fragrant, about 2 minutes.",
+          "minutes": {"active": 2},
+          "ingredients": [
+            {"or": [
+              {"qty": "2 tablespoons", "item": "chile crisp", "note": "Lao Gan Ma (香辣脆油辣子), which the authors recommend"},
+              {"qty": "2 tablespoons", "item": "fried chile in oil", "note": "Lao Gan Ma (油辣子), which they used in the video"}
+            ]},
+            {"qty": "2 tablespoons", "item": "oil"}
+          ],
+          "source": ["12.1", "30.1"]
+        },
+        {
+          "id": "make-ginger-water",
+          "part": "Ginger water",
+          "title": "Pound the ginger and mix with hot water",
+          "instruction": "Pound the ginger together with the salt. Add the hot, boiled water and mix.",
+          "ingredients": [
+            {"qty": "1 inch", "item": "fresh ginger"},
+            {"qty": "1/8 teaspoon", "item": "salt"},
+            {"qty": "about 2 tablespoons", "item": "water", "note": "boiled, hot"}
+          ],
+          "source": ["31.1", "31.2"]
+        },
+        {
+          "id": "fry-garlic-oil",
+          "part": "Garlic oil",
+          "title": "Fry the garlic in oil about 5 minutes",
+          "instruction": "Fry the garlic in the peanut oil over medium-low heat until it is lightly golden brown, about 5 minutes or so. Take the garlic and the oil out of the pan.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"qty": "about 3 large cloves", "item": "garlic", "note": "minced"},
+            {"qty": "about 1/4 cup", "item": "peanut oil"}
+          ],
+          "source": ["32.1", "32.2", "32.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Buying Lao Gan Ma",
+          "text": "Lao Gan Ma is the one topping ingredient you may not find at a Western supermarket, but it is available enough online.",
+          "source": ["12.1"]
+        }
+      ]
+    },
+    {
+      "name": "Toppings for One Bowl of Xidoufen",
+      "yield": "Serves 1",
+      "steps": [
+        {
+          "id": "top-bowl",
+          "title": "Top the bowl",
+          "instruction": "Top a serving of xidoufen with the salt, MSG, chile oil, soy sauce, sesame oil, garlic oil, ginger water, peanuts and sesame seeds, and a sprinkle each of scallion and cilantro.",
+          "ingredients": [
+            {"qty": "1/8 teaspoon", "item": "salt"},
+            {"qty": "1/8 teaspoon", "item": "MSG", "note": "味精"},
+            {"qty": "1 tablespoon", "item": "chile oil", "note": "from “Chile Oil, Ginger Water and Garlic Oil for Xidoufen”"},
+            {"qty": "1/2 teaspoon", "item": "light soy sauce", "note": "生抽"},
+            {"qty": "1/2 teaspoon", "item": "toasted sesame oil", "note": "麻油"},
+            {"qty": "1/2 tablespoon", "item": "garlic oil", "note": "from “Chile Oil, Ginger Water and Garlic Oil for Xidoufen”"},
+            {"qty": "1/2 tablespoon", "item": "ginger water", "note": "from “Chile Oil, Ginger Water and Garlic Oil for Xidoufen”"},
+            {"qty": "about 1/2 teaspoon", "item": "peanuts", "note": "toasted or roasted, crushed"},
+            {"qty": "about 1/2 teaspoon", "item": "toasted sesame seeds", "note": "熟芝麻"},
+            {"item": "scallion", "note": "a sprinkle"},
+            {"item": "cilantro", "note": "a sprinkle"}
+          ],
+          "source": ["5.1", "33.1", "34.1", "35.1", "36.1", "37.1", "38.1", "39.1", "40.1", "41.1", "42.1", "43.1"]
+        }
+      ]
+    }
+  ],
+  "misfits": [
+    {
+      "source": "For each serving: ... Chili oil from above, 1 tbsp ... Garlic oil from above, 1/2 tbsp ... Ginger water from above, 1/2 tbsp",
+      "problem": "Two alternative versions share one set of toppings, made in batches but listed per serving, and a row cannot use what another recipe in the same file makes.",
+      "did": "Made the batches and the topped bowl recipes of their own, and named the oils and ginger water in the bowl as foods with a note saying which recipe they come from."
+    },
+    {
+      "source": "add enough water to reach 400g total peas+water",
+      "problem": "A row cannot hold an amount that is the rest of a total weight.",
+      "did": "Left the amount out of the row and put the total in the instruction."
+    }
+  ]
+}

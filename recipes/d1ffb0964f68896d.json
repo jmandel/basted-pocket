@@ -1,12 +1,16 @@
 {
   "id": "d1ffb0964f68896d",
   "sourceHash": "a975de6853df",
-  "corrections": ["The introduction and the ingredient list point to a tip about the fava beans that was not saved. The original page has it."],
   "misfits": [
     {
       "source": "3 to 4 large eggs … If poaching whole eggs, use 4 eggs … Add 3 eggs, then run a spoon through each egg",
       "problem": "The amount depends on which of two ways the step is done, and a row cannot say that.",
       "did": "Kept \"3 to 4 large\" on the row, and put each count beside its method in the instruction and the aside."
+    },
+    {
+      "source": "Use 3 pounds fresh fava beans in their pods … easily pop the skin off by giving the bean a squeeze",
+      "problem": "Only one of the choices for the beans needs a step of its own before the others. A choice cannot be a row in one step and prepared in another without being bought twice.",
+      "did": "Kept the 3 pounds in the choice of beans, where they are added, and named the amount in the words of an optional step for peeling them."
     }
   ],
   "recipes": [
@@ -14,15 +18,27 @@
       "name": "Baghali Ghatogh (Fava Bean Stew)",
       "yield": "Serves 4 to 6",
       "totalMinutes": 40,
-      "equipment": [{"item": "medium pot with a lid", "qty": "1", "grows": true}],
+      "equipment": [{"item": "medium pot with a lid", "qty": "1", "grows": true}, {"item": "small pot", "note": "only if you use fresh favas"}],
       "before": [
         {
           "title": "Which beans",
-          "text": "Shelling and peeling fresh favas is a rite of passage, but it takes a lot of time, given the amount needed here. If you have the time, go for it. Frozen fava beans are a worthy substitute. If you can’t get those, use canned butter beans or frozen lima beans. The recipe points to a tip about this, which was not saved; the original page has it.",
-          "source": ["intro.3", "intro.4"]
+          "text": "Shelling and peeling fresh favas is a rite of passage, but it takes a lot of time, given the amount needed here. If you have the time, go for it. Frozen fava beans are a worthy substitute. They are sold double-peeled at Iranian and Middle Eastern markets, and online. If you can’t get those, use canned butter beans or frozen lima beans.",
+          "source": ["intro.3", "intro.4", "live.1.1"]
         }
       ],
       "steps": [
+        {
+          "id": "peel-favas",
+          "optional": true,
+          "title": "Shell and peel the favas, if you are using fresh",
+          "instruction": "Take the {3 pounds} of fresh favas out of their pods, the first thick layer, as you would to shell fresh green peas. Bring a small pot of water to a boil and prepare an ice bath. Put the shelled beans in the boiling water for a quick minute or two, then drain them and dunk them in the ice bath. Drain them again. Give each bean a squeeze, and it will pop easily out of its skin.",
+          "ingredients": [
+            {"item": "water", "note": "for the pot and the ice bath", "optional": true},
+            {"item": "ice", "note": "for the ice bath", "optional": true}
+          ],
+          "makes": "peeled fresh favas",
+          "source": ["live.2"]
+        },
         {
           "id": "cook-garlic",
           "title": "Cook the garlic and turmeric",
@@ -48,9 +64,10 @@
               {"qty": "2 (15-ounce) cans", "item": "canned butter beans", "note": "rinsed"},
               {"qty": "2 (15-ounce) cans", "item": "canned lima beans", "note": "rinsed"},
               {"qty": "2 (15-ounce) cans", "item": "canned cannellini beans", "note": "rinsed"},
-              {"item": "fresh fava beans", "note": "shelled and peeled, amount not given"},
-              {"item": "frozen lima beans", "note": "amount not given"}
+              {"qty": "3 pounds", "item": "fresh fava beans", "note": "weighed in their pods, then shelled and peeled"},
+              {"qty": "14 ounces", "item": "frozen lima beans"}
             ]},
+            {"from": "peeled fresh favas", "note": "if you are using fresh", "optional": true},
             {"or": [
               {"qty": "2 large bunches", "also": "about 8.5 ounces", "item": "fresh dill", "note": "stems trimmed, finely chopped"},
               {"qty": "1/4 cup", "item": "dried dill"}
@@ -59,7 +76,7 @@
             {"qty": "1/4 teaspoon", "item": "black pepper"}
           ],
           "makes": "beans with dill",
-          "source": ["1.4", "1.5"]
+          "source": ["1.4", "1.5", "live.1.2", "live.2.2"]
         },
         {
           "id": "simmer-stew",
@@ -227,7 +244,11 @@
         },
         {
           "says": "To get fresh favas out of their pods and skins, one reader scores the whole pod with a razor blade, deep enough to nick the beans inside. The beans come out of the pod very easily, and after parboiling they squirt out of their skins at the nick. Otherwise you nick each one with a thumbnail, which gets sore after a pound. Another did this with a box cutter, and calls it brilliant.",
-          "tried": [14, 17]
+          "tried": [14, 17],
+          "change": [
+            {"step": "peel-favas", "replace": ["Take the {3 pounds} of fresh favas out of their pods, the first thick layer, as you would to shell fresh green peas.", "Take the {3 pounds} of fresh favas and score each whole pod with the edge of a razor blade, going deep enough to nick the beans inside. Take the beans out of the pods, the first thick layer, as you would to shell fresh green peas."]},
+            {"step": "peel-favas", "replace": ["Give each bean a squeeze, and it will pop easily out of its skin.", "Give each bean a squeeze, and it will squirt out of its skin at the nick."]}
+          ]
         },
         {
           "says": "If you grow your own favas and pick them young, one reader says, there is no need to take the skins off. Just pop them out of the pod.",

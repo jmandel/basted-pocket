@@ -1,7 +1,6 @@
 {
   "id": "c128b410f4bf6400",
   "sourceHash": "8fb95b974ca3",
-  "corrections": ["The ingredient list points to notes about the vanilla and the black cardamom that were not saved. The original page has them."],
   "recipes": [
     {
       "name": "Sholeh Zard (Persian Rice Pudding)",
@@ -30,15 +29,15 @@
             {"qty": "3 cups", "item": "whole milk"},
             {"qty": "1 cup", "item": "heavy cream"},
             {"qty": "1/2 cup", "item": "granulated sugar"},
-            {"or": [{"qty": "1 tablespoon", "item": "pure vanilla extract"}, {"qty": "1", "item": "vanilla bean"}]},
+            {"or": [{"qty": "1 tablespoon", "item": "pure vanilla extract"}, {"qty": "1", "item": "vanilla bean", "note": "split and scraped, both seeds and pod used"}]},
             {"qty": "1", "item": "cinnamon stick"},
             {"qty": "1", "item": "black cardamom pod"},
             {"qty": "1 tablespoon", "item": "ground turmeric"},
             {"qty": "1/8 teaspoon", "item": "kosher salt"}
           ],
-          "asides": [{"kind": "know", "text": "The page has notes about the vanilla and the black cardamom, but they were not saved."}],
+          "asides": [{"kind": "know", "text": "If you are using a vanilla bean, split the pod lengthwise with the tip of a sharp paring knife. Then run the dull back side of the blade along the open sides of the pod to scrape out the seeds. Add both the seeds and the pod to the pot."}],
           "makes": "spiced milk",
-          "source": ["line.9", "2.1", "2.2", "2.3", "2.4"]
+          "source": ["line.9", "2.1", "2.2", "2.3", "2.4", "live.1"]
         },
         {
           "id": "simmer-pudding",
@@ -73,11 +72,16 @@
             {"qty": "1/2 cup", "item": "pistachios", "note": "roasted and salted, coarsely chopped"},
             {"item": "flaky sea salt", "note": "for sprinkling"}
           ],
-          "asides": [{"kind": "know", "text": "The page does not say when to take out the cinnamon stick and the cardamom pod."}],
+          "asides": [{"kind": "know", "text": "The page does not say when to take out the cinnamon stick and the cardamom pod, or the vanilla pod if you used one."}],
           "source": ["5.1", "5.2", "5.3"]
         }
       ],
       "notes": [
+        {
+          "title": "Black cardamom",
+          "text": "Black cardamom pods are assertively smoky in their aroma and taste. You can find them online through spice retailers, and at most South Asian, East Asian and Persian grocery stores.",
+          "source": ["live.2"]
+        },
         {
           "title": "What to expect",
           "text": "This cozy pudding is warm and smoky with black cardamom and saffron, and velvety from the egg yolks and butter, with a savory finish. The arborio rice, in place of the usual basmati, adds a slight chew. The strawberry powder, in place of rosewater, gives similar floral notes with a punch of acid.",
@@ -143,14 +147,13 @@
           "tried": [24],
           "change": [
             {"step": "infuse-milk", "item": "black cardamom pod", "remove": true},
-            {"step": "infuse-milk", "replace": ["The page has notes about the vanilla and the black cardamom, but they were not saved.", "The page has a note about the vanilla, but it was not saved."]},
             {"step": "infuse-milk", "item": "ground turmeric", "remove": true},
             {"step": "infuse-milk", "add": {"qty": "1 knob", "item": "fresh turmeric", "note": "trimmed"}},
             {"step": "infuse-milk", "replace": ["cinnamon stick, cardamom, turmeric,", "cinnamon stick, turmeric,"]},
             {"step": "serve", "item": "freeze-dried strawberries", "set": {"item": "freeze-dried raspberries"}},
             {"step": "serve", "replace": ["then the strawberry powder, then", "then the raspberry powder, then"]},
             {"step": "serve", "replace": ["The strawberry powder should be", "The raspberry powder should be"]},
-            {"step": "serve", "replace": ["the cinnamon stick and the cardamom pod.", "the cinnamon stick."]}
+            {"step": "serve", "replace": ["the cinnamon stick and the cardamom pod, or", "the cinnamon stick, or"]}
           ]
         },
         {

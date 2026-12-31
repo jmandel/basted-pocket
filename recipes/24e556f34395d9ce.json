@@ -1,7 +1,6 @@
 {
   "id": "24e556f34395d9ce",
   "sourceHash": "9ac350b69426",
-  "corrections": ["The ingredient list points to tips about the black cocoa powder, the orange blossom water and the tahini that were not saved. The original page has them."],
   "recipes": [
     {
       "name": "Chocolate Tahini Mousse Cake",
@@ -18,6 +17,11 @@
           "title": "Plan ahead",
           "text": "The cake has to chill with its mousse for at least 6 hours, or overnight, before you glaze it, and then for at least 30 minutes more before you slice it.",
           "source": ["5.6", "9.1"]
+        },
+        {
+          "title": "Tahini",
+          "text": "Brands of tahini differ in thickness. A thicker brand, such as Haddar, will give you a slightly sturdier mousse, but any tahini made with pure sesame should work.",
+          "source": ["live.3", "live.3.2"]
         }
       ],
       "steps": [
@@ -36,12 +40,15 @@
           "ingredients": [
             {"qty": "1 cup", "also": "126 g", "item": "all-purpose flour"},
             {"qty": "2/3 cup", "also": "135 g", "item": "light brown sugar", "note": "packed"},
-            {"qty": "1/3 cup", "also": "35 g", "item": "black cocoa powder"},
+            {"or": [
+              {"qty": "1/3 cup", "also": "35 g", "item": "black cocoa powder"},
+              {"item": "Dutch-process cocoa powder", "note": "if you can’t find black cocoa powder; the flavor will be slightly different; amount not given"}
+            ]},
             {"qty": "1/2 teaspoon", "item": "baking soda"},
             {"qty": "1/4 teaspoon", "item": "fine salt"}
           ],
           "makes": "dry mix",
-          "source": ["2.1", "2.2"]
+          "source": ["2.1", "2.2", "live.2", "live.2.2"]
         },
         {
           "id": "make-batter",
@@ -54,12 +61,12 @@
             {"qty": "1/4 cup", "also": "55 g", "item": "whole milk"},
             {"qty": "1 teaspoon", "item": "distilled white vinegar"},
             {"qty": "1 teaspoon", "item": "vanilla extract"},
-            {"qty": "1 teaspoon", "item": "orange blossom water"},
+            {"qty": "1 teaspoon", "item": "orange blossom water", "note": "if you can’t find it, simply leave it out"},
             {"qty": "1/2 cup", "also": "112 g", "item": "brewed coffee", "note": "hot"},
             {"from": "dry mix"}
           ],
           "makes": "batter",
-          "source": ["2.3", "2.4"]
+          "source": ["2.3", "2.4", "live.1"]
         },
         {
           "id": "bake-cake",
@@ -92,12 +99,12 @@
             {"qty": "1/2 cup", "also": "115 g", "item": "mascarpone"},
             {"qty": "1/2 cup", "also": "160 g", "item": "maple syrup"},
             {"qty": "1 teaspoon", "item": "vanilla extract"},
-            {"qty": "1 teaspoon", "item": "orange blossom water"},
+            {"qty": "1 teaspoon", "item": "orange blossom water", "note": "if you can’t find it, simply leave it out"},
             {"qty": "1 teaspoon", "item": "toasted sesame oil"},
             {"qty": "1/4 teaspoon", "item": "fine salt"}
           ],
           "makes": "tahini base",
-          "source": ["4.1", "4.2", "4.3"]
+          "source": ["4.1", "4.2", "4.3", "live.1"]
         },
         {
           "id": "fold-mousse",
@@ -188,7 +195,7 @@
         {
           "says": "One reader used cacao powder in place of the black cocoa.",
           "tried": [1],
-          "change": [{"step": "mix-dry", "item": "black cocoa powder", "set": {"item": "cacao powder", "also": null}}]
+          "change": [{"step": "mix-dry", "item": "black cocoa powder", "remove": true}, {"step": "mix-dry", "add": {"qty": "1/3 cup", "item": "cacao powder"}}]
         },
         {
           "says": "One reader skipped the ganache, afraid of it going awry, and served the cake out of its springform pan. They thought ganache would have looked snazzier, but the cake was delicious.",

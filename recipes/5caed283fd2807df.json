@@ -2,7 +2,7 @@
   "id": "5caed283fd2807df",
   "sourceHash": "e315e365f0b6",
   "corrections": [
-    "The recipe points to a tip about making thinner noodles that was not saved. The original page has it."
+    "The tip about thinner noodles says to cut each piece of dough into strips 1/8 inch thick and that this gives 8 to 12 strips. The ovals are about 12 by 4 inches and 1/16 inch thick, so the 1/8 inch can only be the width of a strip, and strips that narrow would give many more, whichever way the oval is cut. The step keeps both numbers and says so."
   ],
   "recipes": [
     {
@@ -68,11 +68,10 @@
             {"or": [{"item": "canola oil"}, {"item": "vegetable oil"}], "note": "for brushing"}
           ],
           "asides": [
-            {"kind": "repeat", "text": "Unwrap the other half of the dough and divide it into two pieces. Roll each one into an oval of the same size, brush it with a little oil, and transfer it to the baking sheet, oiled side down. Lightly brush the tops with oil and cover them with plastic wrap. You will have {4} ovals in all."},
-            {"kind": "know", "text": "The page has a tip for making thinner noodles, but it was not saved."}
+            {"kind": "repeat", "text": "Unwrap the other half of the dough and divide it into two pieces. Roll each one into an oval of the same size, brush it with a little oil, and transfer it to the baking sheet, oiled side down. Lightly brush the tops with oil and cover them with plastic wrap. You will have {4} ovals in all."}
           ],
           "makes": "ovals of dough",
-          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6", "3.7", "3.8", "3.9"]
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.6", "3.7", "3.8", "3.9"]
         },
         {
           "id": "rest-ovals",
@@ -102,8 +101,11 @@
             {"from": "relaxed ovals"},
             {"or": [{"item": "canola oil"}, {"item": "vegetable oil"}], "note": "for greasing"}
           ],
+          "asides": [
+            {"kind": "or", "text": "For thinner noodles, cut the oval into strips 1/8 inch thick instead. The page says that each oval gives {=8 to 12} of them, though strips that narrow would give many more. Pick up the end of one strip, leaving the other end on the work surface, and gently pull it in segments, about every inch of the dough. Take care not to pull too hard, so that it does not rip. Just like the wider noodles, each strand should be 2 to 2 1/2 feet long. Lay the strands on the greased baking sheet, folding them if necessary."}
+          ],
           "makes": "pulled noodles",
-          "source": ["4.2", "4.3", "4.4", "4.5", "4.6", "4.7", "4.8"]
+          "source": ["3.5", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7", "4.8", "live.2.1", "live.2.2", "live.2.3", "live.2.4", "live.2.5", "live.2.6"]
         },
         {
           "id": "cook-noodles",
@@ -116,10 +118,12 @@
             {"or": [{"item": "canola oil"}, {"item": "vegetable oil"}], "note": "for drizzling"}
           ],
           "asides": [
-            {"kind": "repeat", "text": "There are {4} ovals, and each one is a batch. Cut the next oval into strips, pull them, and cook, rinse and oil the noodles, until all of the ovals are used. Between batches, reduce the heat to low, so that you do not have to refill the pot with water. Just make sure that the water is boiling once the noodles are added."}
+            {"kind": "repeat", "text": "There are {4} ovals, and each one is a batch. Cut the next oval into strips, pull them, and cook, rinse and oil the noodles, until all of the ovals are used. Between batches, reduce the heat to low, so that you do not have to refill the pot with water. Just make sure that the water is boiling once the noodles are added."},
+            {"kind": "or", "text": "Thinner noodles need to simmer for only 30 seconds to 1 minute. Once they are out of the pot, rinse them immediately under cold water and drain off the excess liquid."},
+            {"kind": "or", "text": "To make the noodles up to 1 day ahead, cook them in the boiling water until they are separated into individual strands and begin to float, about 1 minute. Take them out of the pot, run them under cold water and drain off the excess liquid. Toss all of the noodles in {2 teaspoons} of oil, transfer them to a bowl, cover and refrigerate."}
           ],
           "makes": "cooked noodles",
-          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6", "5.7", "5.8", "5.9"]
+          "source": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6", "5.7", "5.8", "5.9", "live.1", "live.2.7", "live.2.8"]
         },
         {
           "id": "serve",
@@ -230,6 +234,8 @@
             {"step": "pull-noodles", "replace": ["Cut and pull the noodles from one oval", "Pull one oval into a biang biang noodle"]},
             {"step": "pull-noodles", "replace": ["On a clean work surface, cut one oval of dough crosswise into {=6} strips. If the oval stretches out a bit because it is very relaxed, that is fine. Pick up the end of one strip, leaving the other end on the work surface, and gently pull until the strip is 2 to 2 1/2 feet long and about 1 inch wide. Do not worry if the noodles look very thin, because they will expand once cooked.", "Do not cut the oval. If it stretches out a bit because it is very relaxed, that is fine. On a clean work surface, pull it into one noodle about 7 feet long, then rip it lengthwise down the middle to form a loop about 14 feet around. Do not worry if the noodle looks very thin, because it will expand once cooked."]},
             {"step": "pull-noodles", "replace": ["folding it in half as necessary to fit. Pull the rest of the strips.", "folding it as necessary to fit."]},
+            {"step": "pull-noodles", "replace": ["For thinner noodles, cut the oval into strips 1/8 inch thick instead. The page says that each oval gives {=8 to 12} of them, though strips that narrow would give many more. Pick up the end of one strip, leaving the other end on the work surface, and gently pull it in segments, about every inch of the dough. Take care not to pull too hard, so that it does not rip. Just like the wider noodles, each strand should be 2 to 2 1/2 feet long. Lay the strands on the greased baking sheet, folding them if necessary.", ""]},
+            {"step": "cook-noodles", "replace": ["Thinner noodles need to simmer for only 30 seconds to 1 minute. Once they are out of the pot, rinse them immediately under cold water and drain off the excess liquid.", ""]},
             {"step": "cook-noodles", "replace": ["Cut the next oval into strips, pull them, and cook, rinse and oil the noodles", "Pull and rip the next oval, and cook, rinse and oil the noodle"]}
           ]
         },

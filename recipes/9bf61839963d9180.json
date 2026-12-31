@@ -1,0 +1,275 @@
+{
+  "id": "9bf61839963d9180",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "web.archive.org, saved on 2024-02-28",
+  "description": "Crisp, flaky mini croissants turned earthy green by matcha in the dough. Half of the dough can be rolled around chocolate chips instead.",
+  "corrections": [
+    "The page was saved without its recipe, so the recipe was read from an archived copy of the page.",
+    "The page lists semisweet chocolate chips without an amount, and says only to place “some” in each chocolate croissant."
+  ],
+  "misfits": [
+    {
+      "source": "Makes 32 plain or 16 plain & 12 chocolate.",
+      "problem": "A yield can hold only one count. When the recipe is doubled, the site changes only the first number, giving “64 plain, or 16 plain and 12 chocolate”.",
+      "did": "Gave the yield for all plain croissants, and put the plain and chocolate split in a “before” note."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Matcha Croissants",
+      "yield": "Makes 32 mini croissants",
+      "equipment": [
+        {"item": "stand mixer", "note": "with a large bowl, and dough and paddle attachments"},
+        {"item": "large work surface"},
+        {"item": "large plastic zip bag", "qty": "1", "grows": true},
+        {"item": "rolling pin"},
+        {"item": "pastry brush"},
+        {"item": "18-inch ruler"},
+        {"item": "large baking sheets", "qty": "2", "grows": true, "note": "lined with parchment paper"}
+      ],
+      "before": [
+        {
+          "title": "What it takes",
+          "text": "Croissants require time, patience and a gentle touch. The author learned in pastry school, and says the process is really hard to learn from text and even harder to explain. Cold weather makes it much easier. The matcha goes into the flour part of the dough, called the détrempe, and not into the butter block, or beurrage.",
+          "source": ["1.4", "1.5", "2.1", "2.3", "3.2"]
+        },
+        {
+          "title": "Plain, or plain and chocolate",
+          "text": "The dough is divided into {4} pieces. Each one makes {=8} plain croissants or {=6} chocolate ones, which are a bit larger. Use all of the dough for {32} plain croissants, or half for {16} plain and half for {12} chocolate.",
+          "source": ["4.1", "4.2", "7.1", "46.2", "47.4", "51.4"]
+        },
+        {
+          "title": "Freezing",
+          "text": "To enjoy every croissant fresh out of the oven, freeze them after shaping. Freeze them on the baking sheet until they have hardened, then keep them in airtight bags in the freezer and bake them whenever you need a tea break. The page does not say how to thaw, proof or bake them from frozen.",
+          "source": ["4.3", "4.4", "4.5"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "activate-yeast",
+          "part": "Dough",
+          "title": "Activate the yeast",
+          "instruction": "In a small bowl, combine the yeast with the warm water. Set it aside for a few moments to activate.",
+          "ingredients": [
+            {"qty": "1 tablespoon", "item": "active dry yeast"},
+            {"qty": "1/2 cup", "item": "water", "note": "warm"}
+          ],
+          "makes": "yeast mixture",
+          "source": ["10.1", "11.1", "36.2", "36.3"]
+        },
+        {
+          "id": "mix-dough",
+          "part": "Dough",
+          "title": "Mix the dough",
+          "instruction": "Put the yeast mixture and milk in the bowl of a stand mixer fitted with the dough attachment. With the mixer on low, gradually add {3 1/2 cups} of the flour, the matcha, sugar and salt. Mix for 1 to 2 minutes, until a soft dough forms. If the dough looks too moist and sticks to the bottom of the bowl, add more flour, {=1 tablespoon} at a time, until it no longer sticks. You may need up to {4 cups} in total.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "yeast mixture"},
+            {"qty": "1 cup", "item": "whole milk", "note": "at room temperature"},
+            {"qty": "3 1/2 to 4 cups", "item": "all-purpose flour"},
+            {"qty": "3 tablespoons", "item": "matcha", "note": "good quality; the author used Mizuba Matcha"},
+            {"qty": "1/3 cup", "item": "sugar"},
+            {"qty": "1 tablespoon", "item": "salt"}
+          ],
+          "makes": "soft dough",
+          "source": ["3.1", "12.1", "13.1", "14.1", "15.1", "16.1", "36.4", "36.5", "36.6", "36.7", "36.8"]
+        },
+        {
+          "id": "knead-dough",
+          "part": "Dough",
+          "title": "Knead on high about 4 minutes",
+          "instruction": "Set the mixer to high and mix until the dough is smooth, elastic and no longer sticky, about 4 minutes. It should be the consistency of soft butter.",
+          "minutes": {"active": 4},
+          "ingredients": [{"from": "soft dough"}],
+          "makes": "croissant dough",
+          "source": ["36.9", "36.10", "36.11"]
+        },
+        {
+          "id": "rest-dough",
+          "part": "Dough",
+          "title": "Rest the dough 30 minutes",
+          "instruction": "Cover the dough completely with plastic wrap, then put it in a large plastic zip bag and seal it tightly. Leave it at room temperature for 30 minutes to let the gluten relax.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "croissant dough"}],
+          "makes": "rested dough",
+          "source": ["37.2", "37.3"]
+        },
+        {
+          "id": "beat-butter",
+          "part": "Butter block",
+          "during": "rest-dough",
+          "title": "Beat the butter and flour",
+          "instruction": "Clean the empty mixing bowl and attach the paddle to the stand mixer. Beat the butter and flour on high speed until smooth, with a consistency similar to the croissant dough you just made. Make sure there aren’t any lumps. If there are, smash them out with your fingers.",
+          "ingredients": [
+            {"qty": "12 ounces", "item": "butter", "note": "slightly colder than room temperature, stiff but not hard to the touch"},
+            {"qty": "2 tablespoons", "item": "all-purpose flour"}
+          ],
+          "makes": "butter mixture",
+          "source": ["20.1", "21.1", "38.2", "38.3", "38.4", "38.5"]
+        },
+        {
+          "id": "shape-butter",
+          "part": "Butter block",
+          "during": "rest-dough",
+          "title": "Shape and chill the butter block",
+          "instruction": "Place the butter mixture on a large piece of plastic wrap and cover it completely. With your hands, mold the covered butter into a rectangle 5 by 6 inches and about 1 inch thick. Try to slap out any air. Chill it in the fridge until needed.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [{"from": "butter mixture"}],
+          "makes": "butter block",
+          "source": ["38.6", "39.2", "39.3", "39.4"]
+        },
+        {
+          "id": "enclose-butter",
+          "part": "Folding",
+          "title": "Fold the dough around the butter",
+          "instruction": "On a lightly floured work surface, roll the dough into a rectangle 10 by 16 inches. Brush off any excess flour with a pastry brush. Place the butter block in the center, with the short side of the butter facing the long side of the dough. Fold the left side of the dough over the butter, like a brochure, and brush off any excess flour again. Fold the right side over the center to finish the brochure, and brush off any excess flour once more.",
+          "ingredients": [
+            {"from": "rested dough"},
+            {"from": "butter block"},
+            {"item": "all-purpose flour", "note": "for the work surface"}
+          ],
+          "makes": "dough package",
+          "source": ["17.1", "40.2", "40.3", "40.4", "41.2", "41.3", "42.2", "42.3"]
+        },
+        {
+          "id": "first-turn",
+          "part": "Folding",
+          "title": "Make the first turn and chill 30 minutes",
+          "instruction": "Rotate the dough package 90 degrees to the right. Use the rolling pin to lightly press it into a 10 by 16 inch rectangle again. Press the pin down to make impressions, rather than using a strong rolling motion, and be gentle, patient and kind to the dough. Fold the left and right sides in toward the center to make a brochure of 3 layers again. This is your first turn, so you can press one finger into the dough to mark it. The author does this in the upper right. Cover the dough with plastic wrap and chill it in the fridge for 30 minutes.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "dough package"}],
+          "asides": [{"kind": "careful", "text": "Try not to roll over the edges, as that may cause the butter to leak out."}],
+          "makes": "once-turned dough",
+          "source": ["43.2", "43.3", "43.4", "43.5", "43.6", "44.2", "44.3", "44.4"]
+        },
+        {
+          "id": "more-turns",
+          "part": "Folding",
+          "title": "Make 3 more turns, chilling 30 minutes after each",
+          "instruction": "Rotate the dough 90 degrees to the right. Lightly press it into a 10 by 16 inch rectangle with the rolling pin, gently and patiently, making impressions rather than using a strong rolling motion. Try not to roll over the edges, as that may cause the butter to leak out. Fold the left and right sides in toward the center to make 3 layers. Cover with plastic wrap and chill in the fridge for 30 minutes.",
+          "minutes": {"wait": 30, "per": "turn"},
+          "ingredients": [{"from": "once-turned dough"}],
+          "asides": [{"kind": "repeat", "text": "Do this 3 times, for a total of 4 turns with the first. Chill the dough for 30 minutes between turns, and make sure to chill it for 30 minutes again after the last one."}],
+          "makes": "laminated dough",
+          "source": ["43.2", "43.3", "43.4", "43.5", "43.6", "44.2", "44.4", "44.5", "45.2"]
+        },
+        {
+          "id": "divide-dough",
+          "part": "Folding",
+          "title": "Divide the dough into {4} pieces",
+          "instruction": "Divide the dough into {4} pieces. You will work with one at a time, so refrigerate the others until you are ready for them.",
+          "ingredients": [{"from": "laminated dough"}],
+          "makes": "dough pieces",
+          "source": ["46.2", "46.4"]
+        },
+        {
+          "id": "cut-triangles",
+          "part": "Plain croissants",
+          "title": "Roll out one piece and cut triangles",
+          "instruction": "Roll one piece of dough into a rectangle 7 by 18 inches, trimming the sides with a sharp knife to make clean edges. Mark the dough every 2 inches with a ruler and knife. Cut lines connecting the marks to make {=8} full triangles, with half-triangle scraps at the ends.",
+          "ingredients": [{"from": "dough pieces", "note": "one at a time; use all of them for plain croissants only, or half to make chocolate ones too"}],
+          "asides": [{"kind": "know", "text": "The page does not say which edges to mark, or how the lines connect the marks. It says only that they leave {=8} full triangles, with half-triangle scraps at the ends."}],
+          "makes": "dough triangles",
+          "source": ["4.2", "46.3", "46.4", "47.2", "47.3", "47.4"]
+        },
+        {
+          "id": "shape-croissants",
+          "part": "Plain croissants",
+          "title": "Roll up the croissants",
+          "instruction": "Score the center of each triangle’s base about 3/4 inch in, so that it looks like the Eiffel Tower. Roll the base up toward the tip, then push the ends in to make a crescent. Make sure the tip is tucked under, so that it doesn’t puff up during baking. Place the croissants on a large baking sheet lined with parchment paper, {=8} to a pan.",
+          "ingredients": [{"from": "dough triangles"}],
+          "makes": "shaped croissants",
+          "source": ["48.2", "49.2", "49.3", "49.4", "50.2"]
+        },
+        {
+          "id": "proof-croissants",
+          "part": "Plain croissants",
+          "title": "Proof about 2 hours",
+          "instruction": "Leave the croissants uncovered at room temperature to proof for about 2 hours.",
+          "minutes": {"wait": 120},
+          "ingredients": [{"from": "shaped croissants"}],
+          "makes": "proofed croissants",
+          "source": ["50.3"]
+        },
+        {
+          "id": "make-egg-wash",
+          "part": "Plain croissants",
+          "during": "proof-croissants",
+          "title": "Heat the oven and make the egg wash",
+          "instruction": "Heat the oven to 350°F, so that it is hot when the croissants are ready to bake. Beat the egg with the water.",
+          "ingredients": [{"qty": "1", "item": "egg"}, {"qty": "1 teaspoon", "item": "water"}],
+          "makes": "egg wash",
+          "source": ["18.1", "50.4"]
+        },
+        {
+          "id": "bake-croissants",
+          "part": "Plain croissants",
+          "title": "Brush with egg wash and bake 12 to 15 minutes",
+          "instruction": "Brush the croissants with egg wash. Bake in the 350°F oven until puffed and golden brown, 12 to 15 minutes.",
+          "minutes": {"wait": 12, "per": "pan"},
+          "ingredients": [{"from": "proofed croissants"}, {"from": "egg wash", "note": "keep some for the other pans"}],
+          "asides": [{"kind": "repeat", "text": "Make another set of {=8} the same way with another piece of dough, starting from “Roll out one piece and cut triangles.” If you are not making chocolate croissants, do the same with all of the pieces."}],
+          "source": ["4.1", "47.4", "50.4", "50.5"]
+        },
+        {
+          "id": "cut-rectangles",
+          "part": "Chocolate croissants",
+          "optional": true,
+          "title": "Roll out one piece and cut rectangles",
+          "instruction": "Roll one piece of dough into a rectangle 7 by 18 inches, trimming the sides with a sharp knife to make clean edges. Along the top and bottom long sides, mark the dough every 3 inches with a ruler and knife. Cut lines connecting the marks to make {=6} long rectangles.",
+          "ingredients": [{"from": "dough pieces", "qty": "half", "note": "one at a time", "optional": true}],
+          "makes": "dough rectangles",
+          "source": ["46.4", "51.2", "51.3", "51.4"]
+        },
+        {
+          "id": "roll-chocolate",
+          "part": "Chocolate croissants",
+          "optional": true,
+          "title": "Roll up the chocolate chips",
+          "instruction": "Place some chocolate chips at the bottom of a rectangle. Roll it up like sushi and seal the top edge with a brush of egg wash. Do the same with the other rectangles. Place the rolls seam side down on a large baking sheet lined with parchment paper, {=6} to a pan. Use the palm of your hand to smash each roll down slightly, so that it lies like a pillow.",
+          "ingredients": [
+            {"from": "dough rectangles", "optional": true},
+            {"item": "semisweet chocolate chips", "note": "some for each croissant; amount not given", "optional": true},
+            {"from": "egg wash", "optional": true}
+          ],
+          "makes": "chocolate rolls",
+          "source": ["23.1", "52.2", "52.3", "53.2", "53.3"]
+        },
+        {
+          "id": "proof-chocolate",
+          "part": "Chocolate croissants",
+          "optional": true,
+          "title": "Proof about 2 hours",
+          "instruction": "Leave the rolls uncovered at room temperature to proof for about 2 hours. Have the oven heated to 350°F by the time they are ready.",
+          "minutes": {"wait": 120},
+          "ingredients": [{"from": "chocolate rolls", "optional": true}],
+          "makes": "proofed chocolate rolls",
+          "source": ["53.4", "53.5"]
+        },
+        {
+          "id": "bake-chocolate",
+          "part": "Chocolate croissants",
+          "optional": true,
+          "title": "Brush with egg wash and bake 12 to 15 minutes",
+          "instruction": "Brush the rolls with egg wash. Bake in the 350°F oven until puffed and golden brown, 12 to 15 minutes.",
+          "minutes": {"wait": 12, "per": "pan"},
+          "ingredients": [{"from": "proofed chocolate rolls", "optional": true}, {"from": "egg wash", "optional": true}],
+          "asides": [{"kind": "repeat", "text": "Make another set of {=6} the same way with another piece of dough, starting from “Roll out one piece and cut rectangles.”"}],
+          "source": ["51.4", "53.5", "53.6"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "Crispy, flaky mini croissants. The matcha turns them from pale butter yellow to earthy leaf green, and makes them taste more savory.",
+          "source": ["3.1", "4.1", "5.1"]
+        },
+        {
+          "title": "What to serve with them",
+          "text": "Because they are more savory, these are ideal for tea sandwiches such as smoked salmon or turkey tarragon. The author’s favorite way is plain and simple, with a dab of sour raspberry jam and a cup of light, frothy matcha on the side. They also suit a New Year’s brunch, as a delicate and decadent way to finish the holiday season.",
+          "source": ["5.1", "5.2", "5.3"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,6 @@
 {
   "id": "fef97d89c3838089",
   "sourceHash": "ae8ca906f858",
-  "corrections": ["The ingredient list points to a tip about the red-pepper flakes that was not saved. The original page has it."],
   "recipes": [
     {
       "name": "Ramen With Charred Scallions, Green Beans and Chile Oil",
@@ -20,6 +19,8 @@
           "minutes": {"active": 2},
           "ingredients": [
             {"qty": "2 tablespoons", "item": "red-pepper flakes"},
+            {"qty": "1 tablespoon", "item": "Sichuan peppercorns", "note": "for a tingly heat", "optional": true},
+            {"qty": "1 tablespoon", "item": "gochugaru", "note": "Korean red-pepper flakes, for a tingly heat", "optional": true},
             {"qty": "1 1/2 teaspoons", "item": "kosher salt"},
             {"qty": "1/2 cup", "item": "neutral oil", "note": "such as grapeseed, vegetable or canola"},
             {"qty": "1 (1-inch) piece", "item": "fresh ginger", "note": "peeled and finely chopped"},
@@ -28,7 +29,11 @@
             {"qty": "1 teaspoon", "item": "sesame oil"}
           ],
           "makes": "chile oil",
-          "source": ["1.1", "1.2", "1.3", "1.4", "1.5"]
+          "asides": [
+            {"kind": "know", "text": "For a tingly heat, add the Sichuan peppercorns, the gochugaru or both to the bowl with the red-pepper flakes."},
+            {"kind": "or", "text": "To save time, skip making your own chile oil and use store-bought Sichuan chile oil."}
+          ],
+          "source": ["1.1", "1.2", "1.3", "1.4", "1.5", "live.1"]
         },
         {
           "id": "cook-noodles",

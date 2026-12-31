@@ -2,8 +2,7 @@
   "id": "68c5081a2faf4afb",
   "sourceHash": "d40542f7d646",
   "corrections": [
-    "The page gives a total of 2 hours 10 minutes, but the chilling, baking and cooling alone take at least 3 hours.",
-    "The recipe points to a tip about slicing the apples that was not saved. The original page has it."
+    "The page gives a total of 2 hours 10 minutes, but the chilling, baking and cooling alone take at least 3 hours."
   ],
   "misfits": [
     {
@@ -96,8 +95,14 @@
             {"qty": "3 tablespoons", "item": "sugar"},
             {"qty": "1 teaspoon", "item": "ground cardamom"}
           ],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "One efficient way to prepare the apples is to take off the peels with a vegetable peeler first, starting from the stem end and working your way down to the root end. Then stand the apples upright and, with a chef’s knife, cut each one around its core into {=3} pieces, cutting straight down and rotating the apple slightly between cuts. Slice each piece into thin half-moons."
+            }
+          ],
           "makes": "apple filling",
-          "source": ["6.1", "6.2", "6.3"]
+          "source": ["6.1", "6.2", "6.3", "live.1"]
         },
         {
           "id": "fill-tart",
@@ -302,6 +307,11 @@
         },
         {"says": "One reader sliced the apples about 1/8 inch thick, and would go thinner next time to make them easier to arrange. Another used a mandoline.", "tried": [30, 2]},
         {
+          "says": "The page’s advice on peeling mentions the “root end” of the apple. One reader points out that only the tree has roots, and that this is the blossom end, or calyx, with the dry remains of the flower.",
+          "said": [18],
+          "change": [{"step": "make-filling", "replace": ["down to the root end", "down to the blossom end"]}]
+        },
+        {
           "says": "One reader packed the slices in a tight spiral, almost standing them up in the sticky spread. Another says there is no need to form a rose, because it does not change how delicious the tart is.",
           "tried": [16, 2]
         },
@@ -315,5 +325,5 @@
       ]
     }
   ],
-  "readersSkipped": [9, 11, 12, 18, 26]
+  "readersSkipped": [9, 11, 12, 26]
 }

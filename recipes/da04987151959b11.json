@@ -1,7 +1,6 @@
 {
   "id": "da04987151959b11",
   "sourceHash": "19ce0fb68e61",
-  "corrections": ["The recipe points to a tip about freezing the wontons that was not saved. The original page has it."],
   "recipes": [
     {
       "name": "Chile Oil Wontons",
@@ -57,9 +56,9 @@
           "title": "Chill the wontons while you make the sauce",
           "instruction": "Cover the wontons with plastic wrap and put them in the fridge while you prepare the sauce.",
           "ingredients": [{"from": "raw wontons"}],
-          "asides": [{"kind": "know", "text": "The page points to a tip about freezing the wontons here, but the tip was not saved."}],
+          "asides": [{"kind": "or", "text": "If you are not ready to boil the wontons right away, wrap them tightly in plastic wrap and freeze them for up to 3 months."}],
           "makes": "chilled wontons",
-          "source": ["4.1", "4.2"]
+          "source": ["4.1", "4.2", "live.1.1"]
         },
         {
           "id": "make-sauce",
@@ -105,9 +104,12 @@
           "instruction": "Bring a large pot of water to a boil. Gently drop a batch of wontons into the boiling water, as many as suits the size of your pot. Cook over medium heat until they float to the top, 5 to 6 minutes. Lift them out with a slotted spoon or a spider, making sure to shake out the water each time, and transfer them to a serving bowl right away.",
           "minutes": {"active": 5, "per": "batch"},
           "ingredients": [{"item": "water", "note": "for boiling"}, {"from": "chilled wontons"}],
-          "asides": [{"kind": "repeat", "text": "Cook the rest of the wontons the same way, a batch at a time."}],
+          "asides": [
+            {"kind": "repeat", "text": "Cook the rest of the wontons the same way, a batch at a time."},
+            {"kind": "or", "text": "To boil the wontons from frozen, cook them the same way until they float to the top, 6 to 7 minutes."}
+          ],
           "makes": "boiled wontons",
-          "source": ["7.1", "7.2", "7.3", "7.4"]
+          "source": ["7.1", "7.2", "7.3", "7.4", "live.1.2"]
         },
         {
           "id": "serve",

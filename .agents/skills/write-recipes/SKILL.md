@@ -39,6 +39,13 @@ Nothing listed means you are done. Say so.
 | No recipe on the page: an article, a list of links, a video | Hold it, with the reason. |
 | A main amount or step is missing | Write what there is and set `incomplete`. |
 
+Before holding a link or calling a recipe incomplete, look further than the page:
+
+- **The Wayback Machine** often has a whole copy. Put its text in `recipes/sources/<id>.json` as `source --live` would, with the archive address as `url`. Ask it for one page every few seconds, and stop when it answers 429.
+- **A video's description** often has the recipe written out.
+- **New York Times tips** are not in the recipe data the build reads. They are on the page, and in the `tips` of its embedded data.
+- **The page may never have had it.** An older copy, or a comment asking for the missing amount, tells you. Then say that the page leaves it out, not that the copy lost it.
+
 To hold a link, add it to `recipes/held.json` with one plain sentence. The page shows that sentence to the reader.
 
 Do not get around a site that refuses, and do not fill a gap from memory, from another recipe, or from what is usual.

@@ -1,0 +1,293 @@
+{
+  "id": "1096a2b9108d9993",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "web.archive.org, saved on 2025-09-20",
+  "corrections": ["The page was saved without its recipe, so the recipe was read from an archived copy of the page."],
+  "misfits": [
+    {
+      "source": "To make cabbage-wrapped cornbread: Follow steps 1 to 4 above.",
+      "problem": "A variation that shares its first steps and then differs in filling, baking and serving has no form of its own.",
+      "did": "Wrote it as a second recipe with the shared steps repeated in full, so the ingredients appear in both."
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Yann Nury’s Classic Cornbread",
+      "yield": "Makes one 8- to 10-inch round loaf",
+      "equipment": [{"item": "8- to 10-inch cast-iron pan", "qty": "1", "grows": true}],
+      "before": [
+        {
+          "title": "The cornmeal",
+          "text": "Nury favors stone-ground cornmeal, “the coarser the better.” Coarsely ground cornmeal delivers the best texture. The batter has no wheat flour or sugar, and it rests for an hour so that the cornmeal can hydrate and soften in the buttermilk.",
+          "source": ["2.1", "2.2", "5.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "mix-dry",
+          "title": "Mix the dry ingredients",
+          "instruction": "In a large bowl, mix together the cornmeal, baking powder, baking soda and salt.",
+          "ingredients": [
+            {"qty": "1 1/2 cups", "also": "300 g", "item": "cornmeal", "note": "coarse, preferably stone-ground"},
+            {"qty": "1 teaspoon", "also": "5 g", "item": "baking powder"},
+            {"qty": "1 teaspoon", "also": "5 g", "item": "baking soda"},
+            {"qty": "1 1/2 teaspoons", "also": "10 g", "item": "fine sea salt"}
+          ],
+          "makes": "dry mixture",
+          "source": ["2.2", "9.1", "13.1", "14.1", "15.1", "17.2"]
+        },
+        {
+          "id": "whisk-wet",
+          "title": "Whisk the egg and buttermilk",
+          "instruction": "In a small bowl, whisk the egg and buttermilk to combine.",
+          "ingredients": [
+            {"qty": "1 large", "item": "egg", "note": "beaten"},
+            {"qty": "1 1/4 cups", "also": "325 g", "item": "buttermilk"}
+          ],
+          "makes": "buttermilk mixture",
+          "source": ["10.1", "11.1", "18.2"]
+        },
+        {
+          "id": "make-batter",
+          "title": "Combine the batter",
+          "instruction": "Make a well in the dry mixture and pour in the buttermilk mixture. With a spoon or spatula, gradually draw the dry ingredients into the wet until the batter is well incorporated and free of any large lumps.",
+          "ingredients": [{"from": "dry mixture"}, {"from": "buttermilk mixture"}],
+          "makes": "batter",
+          "source": ["19.2", "19.3"]
+        },
+        {
+          "id": "rest-batter",
+          "title": "Rest the batter 1 hour",
+          "instruction": "Cover the bowl with a clean dish towel or plastic wrap and let the batter rest for 1 hour. The cornmeal hydrates and softens in the buttermilk, which banishes any grittiness.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "batter"}],
+          "makes": "rested batter",
+          "source": ["2.2", "20.2"]
+        },
+        {
+          "id": "heat-oven",
+          "during": "rest-batter",
+          "title": "Heat the oven and melt the butter",
+          "instruction": "Set a rack in the middle of the oven and heat the oven to 475°F. Melt the butter.",
+          "ingredients": [{"qty": "7 tablespoons", "also": "100 g", "item": "salted butter"}],
+          "makes": "melted butter",
+          "source": ["12.1", "20.3"]
+        },
+        {
+          "id": "heat-pan",
+          "title": "Heat the pan 10 minutes",
+          "instruction": "Put an 8- to 10-inch cast-iron pan in the hot oven and heat it for 10 minutes.",
+          "minutes": {"wait": 10},
+          "source": ["21.2"]
+        },
+        {
+          "id": "add-butter",
+          "during": "heat-pan",
+          "title": "Mix most of the butter into the batter",
+          "instruction": "Mix about three quarters of the melted butter into the rested batter. Keep the rest for the pan.",
+          "ingredients": [{"from": "rested batter"}, {"from": "melted butter", "qty": "three-quarters"}],
+          "makes": "buttered batter",
+          "source": ["21.3"]
+        },
+        {
+          "id": "fill-pan",
+          "title": "Butter the hot pan and add the batter",
+          "instruction": "Take the hot pan out of the oven and pour in the remaining butter, swirling to coat the bottom and sides. Spoon the batter into the pan, smoothing the top with an offset spatula or butter knife.",
+          "ingredients": [{"from": "melted butter", "qty": "the rest"}, {"from": "buttered batter"}],
+          "makes": "filled pan",
+          "source": ["21.3", "22.2"]
+        },
+        {
+          "id": "bake",
+          "title": "Bake 15 to 20 minutes",
+          "instruction": "Bake in the oven until the top is a deep golden brown, 15 to 20 minutes.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "filled pan"}],
+          "makes": "cornbread",
+          "source": ["23.2"]
+        },
+        {
+          "id": "serve",
+          "title": "Serve warm",
+          "instruction": "Serve the cornbread warm with butter, flaky salt and a drizzle of maple syrup. Nury also recommends a dollop of caviar.",
+          "ingredients": [
+            {"from": "cornbread"},
+            {"item": "salted butter", "note": "more, for serving"},
+            {"item": "flaky sea salt", "note": "for serving"},
+            {"item": "maple syrup", "note": "for drizzling"},
+            {"item": "caviar", "note": "Golden Kaluga, a dollop", "optional": true}
+          ],
+          "source": ["12.1", "24.2", "24.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This is Nury’s own spin on Southern cornbread, which has an all-cornmeal base and is hearty and savory. He finds the Northern version, with wheat flour and sugar in the batter, too “bready and sweet.” What won him over in his first bite of cornbread was its “dense texture and pure corn flavor.” The hour’s rest gives this one “texture, but without any sandy bites that crack under your teeth.”",
+          "source": ["1.2", "2.1", "2.2", "2.3"]
+        },
+        {
+          "title": "What to serve with it",
+          "text": "For years Nury’s ideal was this cornbread eaten warm with butter, caviar and a drizzle of maple syrup. He often served it alongside grilled meats with a light, chilled red wine. This plain version is the one he still makes for his kids.",
+          "source": ["3.1", "3.3"]
+        }
+      ]
+    },
+    {
+      "name": "Cabbage-Wrapped Cornbread",
+      "yield": "Makes one 8- to 10-inch round loaf",
+      "equipment": [
+        {"item": "8- to 10-inch cast-iron pan", "qty": "1", "grows": true},
+        {"item": "rolling pin", "note": "for thick cabbage stems, or cut the stems out with a knife"}
+      ],
+      "before": [
+        {
+          "title": "Choosing the cabbage and cornmeal",
+          "text": "Nury prefers a cabbage with soft, frilly leaves and tender stems, like napa or savoy. He favors stone-ground cornmeal, “the coarser the better.” Coarsely ground cornmeal delivers the best texture.",
+          "source": ["2.2", "5.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "mix-dry-wrapped",
+          "title": "Mix the dry ingredients",
+          "instruction": "In a large bowl, mix together the cornmeal, baking powder, baking soda and salt.",
+          "ingredients": [
+            {"qty": "1 1/2 cups", "also": "300 g", "item": "cornmeal", "note": "coarse, preferably stone-ground"},
+            {"qty": "1 teaspoon", "also": "5 g", "item": "baking powder"},
+            {"qty": "1 teaspoon", "also": "5 g", "item": "baking soda"},
+            {"qty": "1 1/2 teaspoons", "also": "10 g", "item": "fine sea salt"}
+          ],
+          "makes": "dry mixture",
+          "source": ["2.2", "9.1", "13.1", "14.1", "15.1", "17.2", "26.2"]
+        },
+        {
+          "id": "whisk-wet-wrapped",
+          "title": "Whisk the egg and buttermilk",
+          "instruction": "In a small bowl, whisk the egg and buttermilk to combine.",
+          "ingredients": [
+            {"qty": "1 large", "item": "egg", "note": "beaten"},
+            {"qty": "1 1/4 cups", "also": "325 g", "item": "buttermilk"}
+          ],
+          "makes": "buttermilk mixture",
+          "source": ["10.1", "11.1", "18.2", "26.2"]
+        },
+        {
+          "id": "make-batter-wrapped",
+          "title": "Combine the batter",
+          "instruction": "Make a well in the dry mixture and pour in the buttermilk mixture. With a spoon or spatula, gradually draw the dry ingredients into the wet until the batter is well incorporated and free of any large lumps.",
+          "ingredients": [{"from": "dry mixture"}, {"from": "buttermilk mixture"}],
+          "makes": "batter",
+          "source": ["19.2", "19.3", "26.2"]
+        },
+        {
+          "id": "rest-batter-wrapped",
+          "title": "Rest the batter 1 hour",
+          "instruction": "Cover the bowl with a clean dish towel or plastic wrap and let the batter rest for 1 hour. The cornmeal hydrates and softens in the buttermilk, which banishes any grittiness.",
+          "minutes": {"wait": 60},
+          "ingredients": [{"from": "batter"}],
+          "makes": "rested batter",
+          "source": ["2.2", "20.2", "26.2"]
+        },
+        {
+          "id": "heat-oven-wrapped",
+          "during": "rest-batter-wrapped",
+          "title": "Heat the oven and melt the butter",
+          "instruction": "Set a rack in the middle of the oven and heat the oven to 475°F. Melt the butter.",
+          "ingredients": [{"qty": "7 tablespoons", "also": "100 g", "item": "salted butter"}],
+          "makes": "melted butter",
+          "source": ["12.1", "20.3", "26.2"]
+        },
+        {
+          "id": "heat-pan-wrapped",
+          "title": "Heat the pan 10 minutes",
+          "instruction": "Put an 8- to 10-inch cast-iron pan in the hot oven to heat up for 10 minutes.",
+          "minutes": {"wait": 10},
+          "source": ["27.2"]
+        },
+        {
+          "id": "add-butter-wrapped",
+          "during": "heat-pan-wrapped",
+          "title": "Mix most of the butter into the batter",
+          "instruction": "Mix about three quarters of the melted butter into the rested batter. Keep the rest to coat the pan and brush on top.",
+          "ingredients": [{"from": "rested batter"}, {"from": "melted butter", "qty": "three-quarters"}],
+          "makes": "buttered batter",
+          "source": ["27.3"]
+        },
+        {
+          "id": "blanch-cabbage",
+          "during": "heat-pan-wrapped",
+          "title": "Blanch and dry the cabbage leaves",
+          "instruction": "Separate the leaves from the head of cabbage. Blanch them in generously salted boiling water for 15 to 20 seconds, then plunge them into a bowl of ice water until cool. Drain the leaves, pat them dry and lay them flat on paper towels or clean dish towels to absorb excess moisture. If any have particularly thick stems, roll them with a rolling pin to tenderize them, or remove the stems with a knife.",
+          "ingredients": [
+            {"or": [{"qty": "1 head", "item": "savoy cabbage"}, {"qty": "1 head", "item": "napa cabbage"}]},
+            {"item": "water", "note": "for blanching"},
+            {"item": "salt", "note": "for the blanching water, generously"},
+            {"item": "ice water", "note": "for cooling the leaves"}
+          ],
+          "makes": "blanched cabbage leaves",
+          "source": ["16.1", "28.2", "28.3", "28.4"]
+        },
+        {
+          "id": "line-pan",
+          "title": "Butter the hot pan and line it with leaves",
+          "instruction": "Take the hot pan out of the oven and pour in most of the remaining butter, swirling to coat the bottom and sides. Keep a little to brush on top. Carefully place cabbage leaves along the bottom of the hot pan in a single layer with no gaps, leaving 2 to 3 inches of overhang around the edges. Save enough leaves for another layer on top.",
+          "ingredients": [
+            {"from": "melted butter", "qty": "some", "note": "most of what is left"},
+            {"from": "blanched cabbage leaves", "qty": "some"}
+          ],
+          "makes": "lined pan",
+          "source": ["29.2", "30.2", "30.3", "30.4"]
+        },
+        {
+          "id": "wrap-batter",
+          "title": "Fill and cover with leaves",
+          "instruction": "Spoon in the batter and fold the ends of the leaves over the top. Cover with another layer of leaves, overlapping them by about an inch so the bread has room to rise. Brush with the rest of the melted butter.",
+          "ingredients": [
+            {"from": "lined pan"},
+            {"from": "buttered batter"},
+            {"from": "blanched cabbage leaves", "qty": "the rest"},
+            {"from": "melted butter", "qty": "the rest"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Don’t worry if the leafy quilt that covers your cornbread isn’t perfect. “The top will never look as good as the bottom,” says Nury. That is why the bread is flipped after baking, and “that’s where the magic happens.”"}
+          ],
+          "makes": "wrapped cornbread",
+          "source": ["30.3", "30.4", "32.1", "32.2", "32.3"]
+        },
+        {
+          "id": "bake-wrapped",
+          "title": "Bake 15 to 17 minutes",
+          "instruction": "Bake in the oven for 15 to 17 minutes. The smell of the cabbage caramelizing is “intoxicating,” Nury says.",
+          "minutes": {"wait": 15},
+          "ingredients": [{"from": "wrapped cornbread"}],
+          "makes": "baked cornbread",
+          "source": ["3.4", "30.4"]
+        },
+        {
+          "id": "flip-serve",
+          "title": "Flip and serve warm",
+          "instruction": "Let the bread cool just slightly, then flip it onto a plate. Serve it warm with butter and flaky salt.",
+          "ingredients": [
+            {"from": "baked cornbread"},
+            {"item": "salted butter", "note": "more, for serving"},
+            {"item": "flaky sea salt", "note": "for serving"}
+          ],
+          "source": ["12.1", "31.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Why wrap it",
+          "text": "Nury tried this after his wife and frequent collaborator, Grace Douglas, showed him a photo of bread baked in cabbage leaves. He found it to be “an amazing way to encase flavor,” and points to the traditional French choux farci, or meat-stuffed cabbage, as another example of the technique. Apart from the plain version he makes for his kids, he now wraps his cornbread this way.",
+          "source": ["3.2", "3.3"]
+        },
+        {
+          "title": "What to expect",
+          "text": "Inside is the same hearty, savory, all-cornmeal bread as the classic version. The hour’s rest gives it “texture, but without any sandy bites that crack under your teeth.”",
+          "source": ["2.1", "2.2", "2.3"]
+        }
+      ]
+    }
+  ]
+}

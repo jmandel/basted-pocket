@@ -1,7 +1,6 @@
 {
   "id": "b2235ffbc2c9f7b8",
   "sourceHash": "5e16d89120e9",
-  "corrections": ["The ingredient list points to a tip about the curry powder that was not saved. The original page has it."],
   "recipes": [
     {
       "name": "Curry Tomatoes and Chickpeas With Cucumber Yogurt",
@@ -45,18 +44,26 @@
         {
           "id": "add-chickpeas",
           "part": "Curry tomatoes and chickpeas",
-          "title": "Add the chickpeas and curry powder",
-          "instruction": "Add the chickpeas and curry powder to the tomatoes, and season with salt and pepper. Cook, stirring occasionally, until fragrant and most of the tomatoes have burst, 2 to 4 minutes. Turn off the heat, and season to taste with more salt and pepper.",
+          "title": "Add the chickpeas and curry powder or ground spices",
+          "instruction": "Add the chickpeas and curry powder or ground spices to the tomatoes, and season with salt and pepper. Cook, stirring occasionally, until fragrant and most of the tomatoes have burst, 2 to 4 minutes. Turn off the heat, and season to taste with more salt and pepper.",
           "minutes": {"active": 2},
           "ingredients": [
             {"from": "cooked tomatoes"},
             {"qty": "1 (15-ounce) can", "item": "canned chickpeas", "note": "drained, rinsed and shaken dry"},
-            {"qty": "1 1/2 teaspoons", "item": "curry powder"},
+            {"or": [
+              {"qty": "1 1/2 teaspoons", "item": "curry powder"},
+              [
+                {"qty": "1/2 teaspoon", "item": "ground turmeric"},
+                {"qty": "1/2 teaspoon", "item": "ground cumin"},
+                {"qty": "1/2 teaspoon", "item": "ground coriander"},
+                {"qty": "1 pinch", "item": "cayenne"}
+              ]
+            ]},
             {"item": "salt", "note": "to taste"},
             {"item": "black pepper", "note": "to taste"}
           ],
           "makes": "tomato and chickpea mixture",
-          "source": ["2.3", "2.4", "2.5"]
+          "source": ["2.3", "2.4", "2.5", "live.1"]
         },
         {
           "id": "serve",
@@ -90,7 +97,11 @@
         {
           "says": "Two readers doubled the curry powder, and loved the dish.",
           "tried": [11, 14],
-          "change": [{"step": "add-chickpeas", "item": "curry powder", "set": {"qty": "3 teaspoons"}}]
+          "change": [
+            {"step": "add-chickpeas", "item": "curry powder", "remove": true},
+            {"step": "add-chickpeas", "add": {"qty": "3 teaspoons", "item": "curry powder"}},
+            {"step": "add-chickpeas", "replace": ["curry powder or ground spices", "curry powder"]}
+          ]
         },
         {"says": "One reader will use more curry powder next time, to give the dish more kick.", "said": [23]},
         {
@@ -99,16 +110,16 @@
           "change": [
             {"step": "add-chickpeas", "item": "curry powder", "set": {"note": "plus a smidge more"}},
             {"step": "add-chickpeas", "add": {"qty": "1 teaspoon", "item": "dry harissa"}},
-            {"step": "add-chickpeas", "replace": ["Add the chickpeas and curry powder to the tomatoes", "Add the chickpeas, curry powder and harissa to the tomatoes"]}
+            {"step": "add-chickpeas", "replace": ["Add the chickpeas and", "Add the chickpeas, harissa and"]}
           ]
         },
         {
           "says": "With a shake more turmeric and cumin, one reader calls it heaven.",
           "tried": [15],
           "change": [
-            {"step": "add-chickpeas", "add": {"item": "ground turmeric", "note": "a shake"}},
-            {"step": "add-chickpeas", "add": {"item": "ground cumin", "note": "a shake"}},
-            {"step": "add-chickpeas", "replace": ["Add the chickpeas and curry powder to the tomatoes", "Add the chickpeas, curry powder, turmeric and cumin to the tomatoes"]}
+            {"step": "add-chickpeas", "add": {"item": "ground turmeric", "note": "a shake more"}},
+            {"step": "add-chickpeas", "add": {"item": "ground cumin", "note": "a shake more"}},
+            {"step": "add-chickpeas", "replace": ["Add the chickpeas and", "Add the chickpeas, turmeric, cumin and"]}
           ]
         },
         {
@@ -116,7 +127,7 @@
           "said": [25],
           "change": [
             {"step": "add-chickpeas", "item": "curry powder", "remove": true},
-            {"step": "add-chickpeas", "replace": ["Add the chickpeas and curry powder", "Add the chickpeas"]},
+            {"step": "add-chickpeas", "replace": ["Add the chickpeas and curry powder or ground spices", "Add the chickpeas"]},
             {"step": "cook-tomatoes", "add": {"qty": "1 1/2 teaspoons", "item": "curry powder"}},
             {"step": "cook-tomatoes", "replace": ["until it shimmers. Add the tomatoes", "until it shimmers. Add the curry powder and let it bloom in the oil. Add the tomatoes"]}
           ]

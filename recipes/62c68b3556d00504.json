@@ -1,14 +1,13 @@
 {
   "id": "62c68b3556d00504",
   "sourceHash": "8b15fa3b9df6",
-  "incomplete": "The saved copy has no amounts for the hot pepper flakes, sesame oil, black pepper, vegetable oil or garlic. Its directions stop once the seafood is cooked, so they never say when to add the eggs, the green part of the green onion or the other half of the hot pepper mixture.",
+  "basis": "maangchi.com, read on 2026-12-31",
   "corrections": [
-    "The saved copy lost the amounts for the hot pepper flakes, sesame oil, black pepper, vegetable oil and garlic, which only its directions mention. The original page has them.",
-    "The saved copy also lost the end of the directions, where the eggs, the green part of the green onion and the other half of the hot pepper mixture are used. The original page has it."
+    "The saved copy lost the amounts for the hot pepper flakes, sesame oil, black pepper, vegetable oil and garlic, the end of the directions, and most of the introduction. They were read again from the original page."
   ],
   "misfits": [
     {
-      "source": "Reader notes about beef, dried anchovies, green chile pepper, earthenware and frying the pepper",
+      "source": "Reader notes about beef, dried anchovies, green chile pepper and frying the pepper",
       "problem": "Many comments are about an older version of this recipe. Their changes name ingredients and steps that this version does not have, and a finding has no way to say which version it is about.",
       "did": "Said so in the finding where it matters, and gave a change only where it fits this version."
     },
@@ -24,7 +23,25 @@
       "yield": "Serves 2",
       "totalMinutes": 30,
       "equipment": [
-        {"item": "large saucepan with a lid", "qty": "1"}
+        {
+          "item": "large saucepan with a lid",
+          "qty": "1"
+        },
+        {
+          "item": "Korean earthenware bowls (ttukbaegi)",
+          "qty": "2",
+          "grows": true,
+          "note": "2 1/2-cup ones work best; or use ordinary soup bowls"
+        }
+      ],
+      "before": [
+        {
+          "title": "Set the table first",
+          "text": "Put out the side dishes and everything else before the stew is done, so you can bring it straight from the stove to the table while it bubbles. If it keeps boiling while you set the table, the seafood gets tough and the stew boils down, which you really don’t want.",
+          "source": [
+            "live.5"
+          ]
+        }
       ],
       "steps": [
         {
@@ -32,221 +49,665 @@
           "title": "Mix the hot pepper flakes with sesame oil",
           "instruction": "Combine the hot pepper flakes, sesame oil and black pepper in a small bowl. Mix well with a spoon until the flakes absorb all the oil. Set aside.",
           "ingredients": [
-            {"item": "gochugaru", "note": "Korean hot pepper flakes; amount not saved"},
-            {"item": "sesame oil", "note": "amount not saved"},
-            {"item": "black pepper", "note": "amount not saved"}
+            {
+              "qty": "1/4 cup",
+              "item": "gochugaru",
+              "note": "Korean hot pepper flakes"
+            },
+            {
+              "qty": "2 teaspoons",
+              "item": "sesame oil",
+              "note": "toasted"
+            },
+            {
+              "qty": "1/4 teaspoon",
+              "item": "black pepper",
+              "note": "ground"
+            }
           ],
           "makes": "hot pepper mixture",
-          "source": ["1.1", "1.2", "1.3"]
+          "source": [
+            "live.7",
+            "live.27",
+            "live.28",
+            "1.1",
+            "1.2",
+            "1.3"
+          ]
         },
         {
           "id": "brown-vegetables",
           "title": "Brown the onion, garlic and mushroom",
           "instruction": "Heat the vegetable oil in a large saucepan over medium-high heat. Add the onion, garlic, the white part of the green onion and the mushroom. Stir with a wooden spoon until the onion and garlic are slightly brown and crispy, 2 to 3 minutes. Set the green part of the green onion aside.",
-          "minutes": {"active": 2},
+          "minutes": {
+            "active": 2
+          },
           "ingredients": [
-            {"item": "vegetable oil", "note": "amount not saved"},
-            {"qty": "1/4 cup", "also": "about 1 ounce", "item": "onion", "note": "chopped"},
-            {"item": "garlic", "note": "amount not saved"},
-            {"or": [{"qty": "1", "item": "large green onion (dae-pa)"}, {"qty": "2", "item": "green onions"}], "note": "white and green parts separated and chopped"},
-            {"or": [{"qty": "1 large", "item": "king oyster mushroom", "note": "chopped"}, {"qty": "1/2 cup", "item": "fresh mushrooms", "note": "any kind, chopped"}]}
+            {
+              "qty": "1 tablespoon",
+              "item": "vegetable oil"
+            },
+            {
+              "qty": "1/4 cup",
+              "also": "about 1 ounce",
+              "item": "onion",
+              "note": "chopped"
+            },
+            {
+              "qty": "2 cloves",
+              "item": "garlic",
+              "note": "minced"
+            },
+            {
+              "or": [
+                {
+                  "qty": "1",
+                  "item": "large green onion (dae-pa)"
+                },
+                {
+                  "qty": "2",
+                  "item": "green onions"
+                }
+              ],
+              "note": "white and green parts separated and chopped"
+            },
+            {
+              "or": [
+                {
+                  "qty": "1 large",
+                  "item": "king oyster mushroom",
+                  "note": "chopped"
+                },
+                {
+                  "qty": "1/2 cup",
+                  "item": "fresh mushrooms",
+                  "note": "any kind, chopped"
+                }
+              ]
+            }
           ],
-          "makes": ["browned vegetables", "green part of the green onion"],
-          "source": ["2.1", "2.2", "2.3"]
+          "makes": [
+            "browned vegetables",
+            "green part of the green onion"
+          ],
+          "source": [
+            "live.29",
+            "live.31",
+            "live.30",
+            "live.9",
+            "live.8",
+            "2.1",
+            "2.2",
+            "2.3"
+          ]
         },
         {
           "id": "boil-stock",
           "title": "Bring the stock to a vigorous boil",
           "instruction": "Add the stock to the saucepan. Cover and cook until it is boiling vigorously, 5 to 6 minutes.",
-          "minutes": {"wait": 5},
+          "minutes": {
+            "wait": 5
+          },
           "ingredients": [
-            {"from": "browned vegetables"},
-            {"or": [
-              {"qty": "2 1/2 cups", "item": "anchovy-kelp stock"},
-              {"qty": "2 1/2 cups", "item": "vegetable stock"},
-              {"qty": "2 1/2 cups", "item": "beef stock"},
-              {"qty": "2 1/2 cups", "item": "chicken stock"}
-            ]}
+            {
+              "from": "browned vegetables"
+            },
+            {
+              "or": [
+                {
+                  "qty": "2 1/2 cups",
+                  "item": "anchovy-kelp stock"
+                },
+                {
+                  "qty": "2 1/2 cups",
+                  "item": "vegetable stock"
+                },
+                {
+                  "qty": "2 1/2 cups",
+                  "item": "beef stock"
+                },
+                {
+                  "qty": "2 1/2 cups",
+                  "item": "chicken stock"
+                }
+              ]
+            }
           ],
           "makes": "boiling stew",
-          "source": ["2.4", "2.5"]
+          "source": [
+            "live.10",
+            "2.4",
+            "2.5"
+          ]
         },
         {
           "id": "add-seafood",
           "title": "Add the seafood and tofu",
           "instruction": "Add the shrimp, oysters and mussels to the boiling stew. Cut the tubes of tofu in half and squeeze the tofu into the stew. If you are using silken tofu, scoop it or squeeze it in from the box. Break up the tofu a bit with a wooden spoon.",
           "ingredients": [
-            {"from": "boiling stew"},
-            {"qty": "2 to 3 large", "item": "shrimp", "note": "deveined, in the shell, rinsed"},
-            {"qty": "6", "item": "oysters", "note": "shucked, fresh or frozen, rinsed"},
-            {"qty": "4 to 6", "item": "mussels", "note": "fresh, cleaned and rinsed"},
-            {"or": [{"qty": "2 tubes", "item": "soft tofu"}, {"qty": "22 ounces", "item": "silken tofu"}]}
+            {
+              "from": "boiling stew"
+            },
+            {
+              "qty": "2 to 3 large",
+              "item": "shrimp",
+              "note": "deveined, in the shell, rinsed"
+            },
+            {
+              "qty": "6",
+              "item": "oysters",
+              "note": "shucked, fresh or frozen, rinsed"
+            },
+            {
+              "qty": "4 to 6",
+              "item": "mussels",
+              "note": "fresh, cleaned and rinsed"
+            },
+            {
+              "or": [
+                {
+                  "qty": "2 tubes",
+                  "item": "soft tofu"
+                },
+                {
+                  "qty": "22 ounces",
+                  "item": "silken tofu"
+                }
+              ]
+            }
           ],
           "makes": "unseasoned stew",
-          "source": ["3.1", "3.2", "3.3"]
+          "source": [
+            "live.4",
+            "live.13",
+            "live.14",
+            "live.32",
+            "live.12",
+            "3.1",
+            "3.2",
+            "3.3"
+          ],
+          "asides": [
+            {
+              "kind": "know",
+              "text": "The shrimp don’t have to be that big. With smaller shrimp, or even cocktail shrimp, the broth will still be delicious."
+            }
+          ]
         },
         {
           "id": "season-stew",
           "title": "Season the stew",
           "instruction": "Add the fish sauce, or salt to your taste, and half of the hot pepper mixture. Stir a few times.",
           "ingredients": [
-            {"from": "unseasoned stew"},
-            {"or": [{"qty": "2 tablespoons", "item": "fish sauce"}, {"item": "salt", "note": "to your taste"}]},
-            {"from": "hot pepper mixture", "qty": "half"}
+            {
+              "from": "unseasoned stew"
+            },
+            {
+              "or": [
+                {
+                  "qty": "2 tablespoons",
+                  "item": "fish sauce"
+                },
+                {
+                  "item": "salt",
+                  "note": "to your taste"
+                }
+              ]
+            },
+            {
+              "from": "hot pepper mixture",
+              "qty": "half"
+            }
           ],
           "makes": "seasoned stew",
-          "source": ["4.1"]
+          "source": [
+            "live.11",
+            "4.1"
+          ]
         },
         {
           "id": "cook-seafood",
           "title": "Cook the seafood through",
           "instruction": "Cover and cook until the seafood is fully cooked and the broth is infused with its savory flavor, 5 to 6 minutes.",
-          "minutes": {"wait": 5},
-          "ingredients": [{"from": "seasoned stew"}],
+          "minutes": {
+            "wait": 5
+          },
+          "ingredients": [
+            {
+              "from": "seasoned stew"
+            }
+          ],
           "makes": "cooked stew",
-          "source": ["5.1"]
+          "source": [
+            "5.1"
+          ]
         },
         {
           "id": "finish-stew",
-          "title": "Finish and serve (directions not saved)",
-          "instruction": "The saved directions end before this point. The eggs, the green part of the green onion and the other half of the hot pepper mixture are still to be used. See the original page for how to finish the stew with them. It is served bubbling hot at the table, traditionally in an earthenware bowl.",
+          "title": "Finish with the eggs, and serve bubbling",
+          "instruction": "Ladle the stew into {2} Korean earthenware bowls and place them on the stove top. Heat them over high heat. Add the rest of the hot pepper mixture on top of the stew in each bowl. When the stew starts bubbling, crack an egg into each bowl. Cook for another minute, until boiling vigorously. Remove from the heat and sprinkle the green part of the green onion over the top. Serve right away while it’s bubbling, with rice, kimchi and more side dishes.",
           "ingredients": [
-            {"from": "cooked stew"},
-            {"qty": "2", "item": "eggs"},
-            {"from": "green part of the green onion"},
-            {"from": "hot pepper mixture", "qty": "the rest"}
+            {
+              "from": "cooked stew"
+            },
+            {
+              "qty": "2",
+              "item": "eggs"
+            },
+            {
+              "from": "green part of the green onion"
+            },
+            {
+              "from": "hot pepper mixture",
+              "qty": "the rest"
+            },
+            {
+              "item": "rice",
+              "note": "for serving"
+            },
+            {
+              "item": "kimchi",
+              "note": "for serving"
+            }
           ],
-          "source": ["intro.2"]
+          "source": [
+            "intro.2",
+            "live.33",
+            "live.34",
+            "live.20",
+            "live.21",
+            "live.22",
+            "live.35",
+            "live.23",
+            "live.24",
+            "live.25"
+          ],
+          "asides": [
+            {
+              "kind": "or",
+              "text": "Finish it in the pot, to serve in ordinary soup bowls. Add the rest of the hot pepper mixture to the boiling stew and mix it in a bit. Carefully crack the eggs into the bubbling stew and cook for 1 or 2 minutes, until they are slightly or half cooked. Remove from the heat. Gently ladle the stew into {2} soup bowls without disturbing the eggs, then scoop up each egg and place one in each bowl. Sprinkle the green part of the green onion over the top, and serve right away with rice, kimchi and more side dishes."
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "title": "Earthenware bowls",
+          "text": "You can buy Korean earthenware bowls (ttukbaegi) at a Korean grocery store. They are heavy.",
+          "source": [
+            "live.1",
+            "live.2",
+            "live.3"
+          ]
         }
       ],
       "readers": [
         {
           "says": "Several people asked how many this serves. Maangchi says it is for 2, and to halve everything for one.",
-          "said": [45, 46, 53, 54, 6]
+          "said": [
+            45,
+            46,
+            53,
+            54,
+            6
+          ]
         },
         {
           "says": "Readers asked whether the stock needs kelp and dried anchovies. Maangchi says a delicious stock is what makes this stew delicious. If you have no kelp, make the stock with dried anchovies alone. You don’t need anchovies either: any delicious stock will do, such as chicken (canned or homemade) or beef.",
-          "said": [27, 28, 36, 37]
+          "said": [
+            27,
+            28,
+            36,
+            37
+          ]
         },
         {
           "says": "One reader was put off by having to gut dried anchovies, and asked whether they come out before serving. Maangchi always takes out the heads and guts first, and removes the cooked anchovies before serving, though she says some people eat them. If you can’t clean them, she recommends a small package of anchovy powder. To another reader, who might not find Korean ones, she says to use another kind of large dried anchovy.",
-          "said": [22, 23, 45, 46]
+          "said": [
+            22,
+            23,
+            45,
+            46
+          ]
         },
         {
           "says": "One reader avoided cleaning anchovies by using tiny ones, about 1/2 inch long, from the freezer section of a Korean supermarket. They used dried shiitake in the stock too.",
-          "tried": [12]
+          "tried": [
+            12
+          ]
         },
         {
           "says": "One reader who has made this several times took a shortcut and made the broth with dashi powder.",
-          "tried": [4]
+          "tried": [
+            4
+          ]
         },
         {
           "says": "One reader’s stew turned out so badly that they posted to keep anyone else with a disaster company. They were sure it was their own fault, and doubted that the dried dashi anchovies they had used were the reason. Another reader suggested that anchovies and kelp past their best make it bland, and that the pepper flakes have to be Korean.",
-          "tried": [25],
-          "said": [26]
+          "tried": [
+            25
+          ],
+          "said": [
+            26
+          ]
         },
         {
           "says": "One reader could not tell whether the coarse pepper flakes they had bought were the right kind, after a first try that failed. Another asked whether flakes and powder are the same. Maangchi says that Korean hot pepper flakes and powder are made from the same kinds of dried peppers and are both called gochugaru. The flakes are coarsely ground, and they are what she uses in most of her cooking. The powder is for making gochujang.",
-          "tried": [29],
-          "said": [51, 52]
+          "tried": [
+            29
+          ],
+          "said": [
+            51,
+            52
+          ]
         },
         {
           "says": "One reader could not find pepper flakes and chopped dried peppers instead. It was still delicious.",
-          "tried": [51],
+          "tried": [
+            51
+          ],
           "change": [
-            {"step": "mix-pepper", "item": "gochugaru", "set": {"item": "dried chiles", "note": "chopped; amount not saved"}},
-            {"step": "mix-pepper", "replace": ["Combine the hot pepper flakes, sesame oil", "Combine the chopped dried chiles, sesame oil"]},
-            {"step": "mix-pepper", "replace": ["until the flakes absorb", "until the chiles absorb"]},
-            {"step": "mix-pepper", "replace": ["Mix the hot pepper flakes with sesame oil", "Mix the dried chiles with sesame oil"]}
+            {
+              "step": "mix-pepper",
+              "item": "gochugaru",
+              "set": {
+                "item": "dried chiles",
+                "note": "chopped"
+              }
+            },
+            {
+              "step": "mix-pepper",
+              "replace": [
+                "Combine the hot pepper flakes, sesame oil",
+                "Combine the chopped dried chiles, sesame oil"
+              ]
+            },
+            {
+              "step": "mix-pepper",
+              "replace": [
+                "until the flakes absorb",
+                "until the chiles absorb"
+              ]
+            },
+            {
+              "step": "mix-pepper",
+              "replace": [
+                "Mix the hot pepper flakes with sesame oil",
+                "Mix the dried chiles with sesame oil"
+              ]
+            }
           ]
         },
         {
           "says": "For cooks in Indonesia, one reader says the pepper flakes are easy to find in Jakarta, at the Mu Gung Hwa market in Dharmawangsa or Blok S (Jalan Senayan).",
-          "said": [30]
+          "said": [
+            30
+          ]
         },
         {
           "says": "One reader’s flakes were not very spicy. In another pot they cooked some more mushrooms with hot pepper paste and some of the boiling soup, then poured it all into the stew. It tasted good.",
-          "tried": [50]
+          "tried": [
+            50
+          ]
         },
         {
           "says": "Asked how to make this for children who can’t eat spicy food, one reader suggests green bell pepper with mild red bell pepper powder, or with paste or fresh red pepper if you can’t get the powder. Don’t forget to fry the peppers. Grilled ones from a jar should work too.",
-          "said": [17, 18]
+          "said": [
+            17,
+            18
+          ]
         },
         {
           "says": "One reader’s soup looked watery, with the pepper flakes floating in it, and they wondered whether the flakes should melt. No answer was saved with the page.",
-          "tried": [9]
+          "tried": [
+            9
+          ]
         },
         {
           "says": "One reader found it not salty enough, and Maangchi says to add more fish sauce or salt to your taste. Another, who made it without beef, seafood or egg, thought it could take less fish sauce.",
-          "tried": [19],
-          "said": [20],
-          "against": [5]
+          "tried": [
+            19
+          ],
+          "said": [
+            20
+          ],
+          "against": [
+            5
+          ]
         },
         {
           "says": "One reader who has made this several times seasoned a single serving with 1 teaspoon each of fish sauce, soup soy sauce and oyster sauce, which made it a little sweet, and a sprinkle of salt. It was the best they had ever had. For this recipe, which serves 2, that is 2 teaspoons of each sauce.",
-          "tried": [16],
+          "tried": [
+            16
+          ],
           "change": [
-            {"step": "season-stew", "item": "fish sauce", "remove": true},
-            {"step": "season-stew", "add": {"qty": "2 teaspoons", "item": "fish sauce"}},
-            {"step": "season-stew", "add": {"qty": "2 teaspoons", "item": "soup soy sauce"}},
-            {"step": "season-stew", "add": {"qty": "2 teaspoons", "item": "oyster sauce"}},
-            {"step": "season-stew", "add": {"item": "salt", "note": "a sprinkle"}},
-            {"step": "season-stew", "replace": ["the fish sauce, or salt to your taste,", "the fish sauce, soup soy sauce, oyster sauce, a sprinkle of salt"]}
+            {
+              "step": "season-stew",
+              "item": "fish sauce",
+              "remove": true
+            },
+            {
+              "step": "season-stew",
+              "add": {
+                "qty": "2 teaspoons",
+                "item": "fish sauce"
+              }
+            },
+            {
+              "step": "season-stew",
+              "add": {
+                "qty": "2 teaspoons",
+                "item": "soup soy sauce"
+              }
+            },
+            {
+              "step": "season-stew",
+              "add": {
+                "qty": "2 teaspoons",
+                "item": "oyster sauce"
+              }
+            },
+            {
+              "step": "season-stew",
+              "add": {
+                "item": "salt",
+                "note": "a sprinkle"
+              }
+            },
+            {
+              "step": "season-stew",
+              "replace": [
+                "the fish sauce, or salt to your taste,",
+                "the fish sauce, soup soy sauce, oyster sauce, a sprinkle of salt"
+              ]
+            }
           ]
         },
         {
           "says": "One reader added about 2 teaspoons of dashida for the flavor they knew. They thought of trying brined shrimp instead, but had not done so.",
-          "tried": [3],
+          "tried": [
+            3
+          ],
           "change": [
-            {"step": "season-stew", "add": {"qty": "about 2 teaspoons", "item": "dashida"}},
-            {"step": "season-stew", "replace": ["Stir a few times.", "Add the dashida and stir a few times."]}
+            {
+              "step": "season-stew",
+              "add": {
+                "qty": "about 2 teaspoons",
+                "item": "dashida"
+              }
+            },
+            {
+              "step": "season-stew",
+              "replace": [
+                "Stir a few times.",
+                "Add the dashida and stir a few times."
+              ]
+            }
           ]
         },
         {
           "says": "One reader used salted mini shrimp from a jar in place of the regular shrimp, in a stew that came out delicious.",
-          "tried": [12]
+          "tried": [
+            12
+          ]
         },
         {
           "says": "One reader left out the seafood and egg, and it was excellent. They used mushrooms in place of the beef that an earlier version of this recipe called for.",
-          "tried": [5],
+          "tried": [
+            5
+          ],
           "change": [
-            {"step": "add-seafood", "item": "shrimp", "remove": true},
-            {"step": "add-seafood", "item": "oysters", "remove": true},
-            {"step": "add-seafood", "item": "mussels", "remove": true},
-            {"step": "add-seafood", "replace": ["Add the shrimp, oysters and mussels to the boiling stew. Cut", "Cut"]},
-            {"step": "add-seafood", "replace": ["squeeze the tofu into the stew", "squeeze the tofu into the boiling stew"]},
-            {"step": "add-seafood", "replace": ["Add the seafood and tofu", "Add the tofu"]},
-            {"step": "cook-seafood", "replace": ["until the seafood is fully cooked and the broth is infused with its savory flavor, 5 to 6 minutes", "for 5 to 6 minutes, until the broth is infused with a savory flavor"]},
-            {"step": "cook-seafood", "replace": ["Cook the seafood through", "Cook the stew"]},
-            {"step": "finish-stew", "item": "eggs", "remove": true},
-            {"step": "finish-stew", "replace": ["The eggs, the green part of the green onion", "The green part of the green onion"]}
+            {
+              "step": "add-seafood",
+              "item": "shrimp",
+              "remove": true
+            },
+            {
+              "step": "add-seafood",
+              "item": "oysters",
+              "remove": true
+            },
+            {
+              "step": "add-seafood",
+              "item": "mussels",
+              "remove": true
+            },
+            {
+              "step": "add-seafood",
+              "replace": [
+                "Add the shrimp, oysters and mussels to the boiling stew. Cut",
+                "Cut"
+              ]
+            },
+            {
+              "step": "add-seafood",
+              "replace": [
+                "squeeze the tofu into the stew",
+                "squeeze the tofu into the boiling stew"
+              ]
+            },
+            {
+              "step": "add-seafood",
+              "replace": [
+                "Add the seafood and tofu",
+                "Add the tofu"
+              ]
+            },
+            {
+              "step": "cook-seafood",
+              "replace": [
+                "until the seafood is fully cooked and the broth is infused with its savory flavor, 5 to 6 minutes",
+                "for 5 to 6 minutes, until the broth is infused with a savory flavor"
+              ]
+            },
+            {
+              "step": "cook-seafood",
+              "replace": [
+                "Cook the seafood through",
+                "Cook the stew"
+              ]
+            },
+            {
+              "step": "finish-stew",
+              "item": "eggs",
+              "remove": true
+            },
+            {
+              "step": "finish-stew",
+              "replace": [
+                "When the stew starts bubbling, crack an egg into each bowl. Cook for another minute, until boiling vigorously.",
+                "Cook until boiling vigorously."
+              ]
+            },
+            {
+              "step": "finish-stew",
+              "replace": [
+                "Finish with the eggs, and serve bubbling",
+                "Finish and serve bubbling"
+              ]
+            },
+            {
+              "step": "finish-stew",
+              "replace": [
+                "Carefully crack the eggs into the bubbling stew and cook for 1 or 2 minutes, until they are slightly or half cooked. Remove from the heat. Gently ladle the stew into {2} soup bowls without disturbing the eggs, then scoop up each egg and place one in each bowl.",
+                "Remove from the heat and ladle the stew into {2} soup bowls."
+              ]
+            },
+            {
+              "step": "add-seafood",
+              "replace": [
+                "The shrimp don’t have to be that big. With smaller shrimp, or even cocktail shrimp, the broth will still be delicious.",
+                ""
+              ]
+            }
           ]
         },
         {
           "says": "Some readers put meat in it. One used shrimp with thin slices of wagyu beef, and another ground beef, which an earlier version of this recipe called for. Asked about pork in place of beef, Maangchi says it will work well too.",
-          "tried": [4, 12],
-          "said": [14, 15]
+          "tried": [
+            4,
+            12
+          ],
+          "said": [
+            14,
+            15
+          ]
         },
         {
           "says": "One reader put squid in it, added watercress near the end for extra green, and used a jalapeño in place of the green chile that an earlier version called for. It was delicious and perfectly seasoned, just like at Korean restaurants. They planned to serve it with noodles next time.",
-          "tried": [12]
+          "tried": [
+            12
+          ]
         },
         {
           "says": "One reader turned it into a kimchi stew with seafood. Maangchi has a separate recipe for sundubu-jjigae with kimchi.",
-          "tried": [2],
-          "said": [20]
+          "tried": [
+            2
+          ],
+          "said": [
+            20
+          ]
         },
         {
           "says": "One reader made this in an ordinary pot, and it was still good. Another used a cast iron Dutch oven in place of the earthenware bowl, and the stew was delicious. Asked about an unglazed clay pot with a round bottom, Maangchi thinks it works well.",
-          "tried": [48, 12],
-          "said": [43, 44]
+          "tried": [
+            48,
+            12
+          ],
+          "said": [
+            43,
+            44
+          ]
         },
         {
           "says": "One reader planned to serve it with rice, an Asian chive side dish and bok choy flavored with bean paste.",
-          "said": [6]
+          "said": [
+            6
+          ]
         }
       ]
     }
   ],
-  "readersSkipped": [1, 7, 8, 10, 11, 13, 21, 24, 31, 32, 33, 34, 35, 38, 39, 40, 41, 42, 47, 49]
+  "readersSkipped": [
+    1,
+    7,
+    8,
+    10,
+    11,
+    13,
+    21,
+    24,
+    31,
+    32,
+    33,
+    34,
+    35,
+    38,
+    39,
+    40,
+    41,
+    42,
+    47,
+    49
+  ]
 }

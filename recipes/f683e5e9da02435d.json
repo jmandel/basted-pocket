@@ -1,12 +1,17 @@
 {
   "id": "f683e5e9da02435d",
   "sourceHash": "cafa85292772",
-  "corrections": ["The ingredient list points to tips about the super-firm tofu, a gluten-free substitute for the black vinegar, and the gochugaru. They were not saved. The original page has them."],
+  "corrections": ["The tip about replacing the gochugaru says “1 to 11/2 teaspoons.” This was read as 1 to 1 1/2 teaspoons."],
   "misfits": [
     {
       "source": "1 to 1 1/2 cups/190 to 285 grams uncooked white or brown rice (or 3 to 4 1/2 cups/425 to 650 grams cooked white or brown rice)",
       "problem": "The cooked rice is the same food in another state with a different amount. A note cannot hold an amount, \"also\" cannot say \"cooked\", and \"or\" does not allow the same food twice.",
       "did": "Listed the uncooked rice, and put the cooked amount in an aside."
+    },
+    {
+      "source": "Substitute 2 parts rice vinegar to 1 part aged balsamic vinegar.",
+      "problem": "A swap given only as a ratio has no field. Worked out for the 1 tablespoon it replaces, as 2 teaspoons and 1 teaspoon, check says the amounts are not in the source.",
+      "did": "Put the parts in the notes of the two vinegars. The reader finding that quotes the same tip has a change with the teaspoons."
     }
   ],
   "recipes": [
@@ -16,7 +21,8 @@
       "totalMinutes": 30,
       "equipment": [{"item": "box grater"}, {"item": "large nonstick skillet", "qty": "1", "grows": true}, {"item": "silicone spatula"}],
       "before": [
-        {"title": "Make ahead", "text": "You can grate the tofu and prep the scallions, chiles and garlic the night before.", "source": ["intro.8"]}
+        {"title": "Make ahead", "text": "You can grate the tofu and prep the scallions, chiles and garlic the night before.", "source": ["intro.8"]},
+        {"title": "Black vinegar", "text": "Most Chinese black vinegar is fermented with grains. For a gluten-free substitute, use {=2} parts rice vinegar to {=1} part aged balsamic vinegar.", "source": ["line.9", "live.2", "live.2.2"]}
       ],
       "steps": [
         {
@@ -38,10 +44,18 @@
           "during": "cook-rice",
           "title": "Grate the tofu",
           "instruction": "Wrap the tofu in a thin dish towel and gently squeeze it with your palms to remove some of the water, but don’t squish it. Grate it on the large holes of a box grater. If small pieces break off, slice them very thinly.",
-          "ingredients": [{"qty": "1 (10- to 12-ounce) package", "also": "280 to 340 g", "item": "super-firm tofu"}],
-          "asides": [{"kind": "know", "text": "Grating makes super-firm tofu quicker to prepare, with no pressing required, and deceptively meaty."}],
+          "ingredients": [
+            {"or": [
+              {"qty": "1 (10- to 12-ounce) package", "also": "280 to 340 g", "item": "super-firm tofu", "note": "or “high-protein” tofu"},
+              {"item": "extra-firm tofu", "note": "if you don’t have super-firm; amount not given"}
+            ]}
+          ],
+          "asides": [
+            {"kind": "know", "text": "Grating makes super-firm tofu quicker to prepare, with no pressing required, and deceptively meaty."},
+            {"kind": "or", "text": "Super-firm or “high-protein” tofu makes a very convincing meat substitute, but if you don’t have it, use extra-firm tofu and press it for 10 minutes. Grate the tofu, then dab it with towels to remove water."}
+          ],
           "makes": "grated tofu",
-          "source": ["2.1", "2.2", "2.3", "intro.1", "intro.2"]
+          "source": ["2.1", "2.2", "2.3", "intro.1", "intro.2", "live.1"]
         },
         {
           "id": "cook-aromatics",
@@ -80,17 +94,24 @@
           "instruction": "In a small bowl, whisk everything together until well combined.",
           "ingredients": [
             {"or": [{"qty": "3 tablespoons", "also": "52 g", "item": "tamari"}, {"qty": "3 tablespoons", "also": "52 g", "item": "soy sauce"}]},
-            {"qty": "1 tablespoon", "item": "Chinese black vinegar"},
+            {"or": [
+              {"qty": "1 tablespoon", "item": "Chinese black vinegar"},
+              [{"item": "rice vinegar", "note": "2 parts, for a gluten-free substitute"}, {"item": "balsamic vinegar", "note": "aged, 1 part"}]
+            ]},
             {"or": [
               {"qty": "1 teaspoon", "item": "cane sugar", "note": "organic"},
               {"qty": "1 teaspoon", "item": "maple syrup", "note": "pure"},
               {"qty": "1 teaspoon", "item": "agave nectar"}
             ]},
-            {"qty": "1 tablespoon", "item": "gochugaru", "note": "Korean chile flakes"},
+            {"or": [
+              {"qty": "1 tablespoon", "item": "gochugaru", "note": "Korean chile flakes"},
+              {"qty": "1 to 1 1/2 teaspoons", "item": "Sichuan chile flakes", "note": "if you don’t have gochugaru"},
+              {"qty": "1 to 1 1/2 teaspoons", "item": "sriracha", "note": "if you don’t have gochugaru"}
+            ]},
             {"qty": "1 tablespoon", "item": "toasted sesame oil"}
           ],
           "makes": "sauce",
-          "source": ["5.1"]
+          "source": ["5.1", "live.1.2", "live.1.3", "live.2", "live.2.2"]
         },
         {
           "id": "add-sauce",
@@ -229,7 +250,7 @@
         {
           "says": "One reader used gochujang in place of the gochugaru, only half the amount, and it was still quite spicy. They had also made double the sauce for a 200 g block of tofu.",
           "tried": [8],
-          "change": [{"step": "make-sauce", "item": "gochugaru", "set": {"item": "gochujang", "qty": "1 1/2 teaspoons", "note": null}}]
+          "change": [{"step": "make-sauce", "item": "gochugaru", "remove": true}, {"step": "make-sauce", "add": {"qty": "1 1/2 teaspoons", "item": "gochujang"}}]
         },
         {"says": "One reader explains the difference: gochugaru is more like red pepper flakes, and relatively mild, while gochujang is a spicy, sweet paste. They think that would be tasty too.", "said": [21]},
         {
@@ -248,6 +269,8 @@
             {"step": "make-sauce", "item": "maple syrup", "set": {"qty": "2 teaspoons"}},
             {"step": "make-sauce", "item": "agave nectar", "set": {"qty": "2 teaspoons"}},
             {"step": "make-sauce", "item": "gochugaru", "set": {"qty": "2 tablespoons"}},
+            {"step": "make-sauce", "item": "Sichuan chile flakes", "set": {"qty": "2 to 3 teaspoons"}},
+            {"step": "make-sauce", "item": "sriracha", "set": {"qty": "2 to 3 teaspoons"}},
             {"step": "make-sauce", "item": "toasted sesame oil", "set": {"qty": "2 tablespoons"}}
           ]
         },
@@ -275,13 +298,14 @@
         {
           "says": "One reader used apple cider vinegar in place of the black vinegar. With that, leek for the scallions and some added chile oil, the dish was still fabulous.",
           "tried": [4],
-          "change": [{"step": "make-sauce", "item": "Chinese black vinegar", "set": {"item": "apple cider vinegar"}}]
+          "change": [{"step": "make-sauce", "item": "Chinese black vinegar", "remove": true}, {"step": "make-sauce", "add": {"qty": "1 tablespoon", "item": "apple cider vinegar"}}]
         },
         {
           "says": "One reader quotes a source that says most Chinese black vinegar is fermented with grains, and to substitute 2 parts rice vinegar to 1 part aged balsamic vinegar.",
           "said": [20],
           "change": [
-            {"step": "make-sauce", "item": "Chinese black vinegar", "set": {"item": "rice vinegar", "qty": "2 teaspoons"}},
+            {"step": "make-sauce", "item": "Chinese black vinegar", "remove": true},
+            {"step": "make-sauce", "add": {"qty": "2 teaspoons", "item": "rice vinegar"}},
             {"step": "make-sauce", "add": {"qty": "1 teaspoon", "item": "balsamic vinegar", "note": "aged"}}
           ]
         },

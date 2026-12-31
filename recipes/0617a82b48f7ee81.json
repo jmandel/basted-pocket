@@ -3,7 +3,6 @@
   "sourceHash": "4275ac7f299f",
   "corrections": [
     "The page gives a total time of 2 hours 15 minutes, but the dough has to rest for at least 4 hours. The total is given as written, so it probably leaves the rest out.",
-    "The recipe points to a tip about using store-bought wrappers in place of the dough. The tip was not saved; the original page has it.",
     "The introduction mentions steamed dumplings and cooking them from frozen, but the steps only boil or fry them and say nothing about frozen ones. Nothing was added."
   ],
   "misfits": [
@@ -30,7 +29,7 @@
       "before": [
         {"title": "Rest the dough", "text": "The dough needs at least 4 hours in the refrigerator, or overnight. The longer it rests, the easier it is to work with.", "source": ["1.6", "1.7"]},
         {"title": "Make ahead", "text": "Making dumplings from scratch is a project, but they freeze well. With a supply in the freezer you can have steamed or fried dumplings on a weeknight with little effort.", "source": ["intro.4"]},
-        {"title": "Store-bought wrappers", "text": "You can use store-bought wrappers in place of the dough. The recipe points to a tip about this, which was not saved; the original page has it.", "source": ["1.1"]}
+        {"title": "Store-bought wrappers", "text": "You can use store-bought wrappers in place of the dough. They might be on the smaller side, so use slightly less filling in them.", "source": ["1.1", "live.1"]}
       ],
       "steps": [
         {
@@ -151,10 +150,11 @@
             {"item": "all-purpose flour", "note": "for the plate or tray"}
           ],
           "asides": [
+            {"kind": "know", "text": "Store-bought wrappers might be on the smaller side. If you are using them, put slightly less filling in each."},
             {"kind": "repeat", "text": "Do the same with the rest of the wrappers and filling, going back to “Roll out the wrappers, a few at a time” whenever you run out of wrappers."}
           ],
           "makes": "dumplings",
-          "source": ["9.1", "9.2", "9.3", "9.4", "9.5", "9.6", "9.7", "8.7"]
+          "source": ["9.1", "9.2", "9.3", "9.4", "9.5", "9.6", "9.7", "8.7", "live.1"]
         },
         {
           "id": "cook-dumplings",

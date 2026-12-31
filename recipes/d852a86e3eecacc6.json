@@ -1,0 +1,191 @@
+{
+  "id": "d852a86e3eecacc6",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "web.archive.org, saved on 2025-05-19",
+  "title": "Persian-Style Rice with Golden Crust (Chelow)",
+  "description": "Basmati rice steamed over a base of yogurt, oil and cumin that turns into a crisp golden crust. The Bitten Word made it from Cook’s Illustrated, March 2016.",
+  "corrections": [
+    "The page was saved without its recipe, so the recipe was read from an archived copy of the page.",
+    "The page says the rice takes about 45 to 50 minutes from start to finish, but the times it gives for soaking, parboiling, steaming and standing come to more than an hour."
+  ],
+  "recipes": [
+    {
+      "name": "Persian-Style Rice with Golden Crust (Chelow)",
+      "yield": "Serves 6",
+      "totalMinutes": 45,
+      "equipment": [
+        {"item": "Dutch oven", "qty": "1", "grows": true, "note": "for the best results, with a bottom between 8 1/2 and 10 inches across"},
+        {"item": "large fine-mesh strainer"},
+        {"item": "clean dish towels", "qty": "2", "note": "one for the lid, and one, damp, to set the pot on"},
+        {"item": "rimmed baking sheet"},
+        {"item": "thin metal spatula"}
+      ],
+      "before": [
+        {
+          "title": "Don’t burn it",
+          "text": "The point of this dish is to burn the rice a little, but the first time these authors made it, they opened the lid about 30 minutes before dinner to find most of the rice blackened and charred to a crisp, and threw it out. They had cooked it over too high a heat, made it too far in advance and left it to warm on the stove.",
+          "source": ["2.1", "2.2", "7.2", "7.3", "7.4"]
+        },
+        {
+          "title": "How long it takes",
+          "text": "The authors say about 45 to 50 minutes from start to finish. The times in the steps for soaking, parboiling, steaming and standing come to more than an hour.",
+          "source": ["8.1", "32.3", "33.3", "37.2", "38.1", "38.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soak-rice",
+          "title": "Rinse the rice and soak 15 minutes",
+          "instruction": "Place the rice in a fine-mesh strainer and rinse it under cold running water until the water runs clear. Put the rinsed rice and salt in a medium bowl and cover with the hot tap water. Stir gently to dissolve the salt, then let the rice stand for 15 minutes. Drain it in the strainer.",
+          "minutes": {"wait": 15},
+          "ingredients": [
+            {"or": [
+              {"qty": "2 cups", "item": "basmati rice", "note": "preferred, for its nutty flavor and texture"},
+              {"item": "Texmati rice", "note": "amount not given"},
+              {"item": "long-grain rice", "note": "another kind; amount not given"}
+            ]},
+            {"qty": "1 tablespoon", "item": "salt"},
+            {"qty": "4 cups", "item": "water", "note": "hot, from the tap"}
+          ],
+          "makes": "soaked rice",
+          "source": ["23.1", "31.1", "32.1", "32.2", "32.3", "32.4"]
+        },
+        {
+          "id": "boil-water",
+          "during": "soak-rice",
+          "title": "Boil the water",
+          "instruction": "Bring the water to a boil in a Dutch oven over high heat. For the best results, use one with a bottom between 8 1/2 and 10 inches across.",
+          "ingredients": [{"qty": "8 cups", "item": "water"}],
+          "makes": "boiling water",
+          "source": ["31.2", "33.1"]
+        },
+        {
+          "id": "parboil-rice",
+          "title": "Parboil the rice 3 to 5 minutes",
+          "instruction": "Add the drained rice and salt to the boiling water. Boil briskly, stirring frequently, until the rice is mostly tender with a slight bite in the center and the grains are floating toward the top of the pot, 3 to 5 minutes. Start timing when the rice goes into the pot, and begin checking at 3 minutes.",
+          "minutes": {"active": 3},
+          "ingredients": [
+            {"from": "boiling water"},
+            {"from": "soaked rice"},
+            {"qty": "2 tablespoons", "item": "salt"}
+          ],
+          "asides": [{"kind": "careful", "text": "It is important not to overcook the rice now, as it will keep cooking while it steams."}],
+          "makes": "parboiled rice",
+          "source": ["31.3", "31.4", "33.2", "33.3"]
+        },
+        {
+          "id": "cool-rice",
+          "title": "Drain and rinse the rice",
+          "instruction": "Drain the rice in a large fine-mesh strainer and rinse it with cold water to stop the cooking, about 30 seconds.",
+          "ingredients": [{"from": "parboiled rice"}],
+          "makes": "cooled rice",
+          "source": ["34.1"]
+        },
+        {
+          "id": "oil-pot",
+          "title": "Clean and oil the pot",
+          "instruction": "Rinse and dry the pot well to remove any starch left in it. Brush the bottom, and 1 inch up the sides, with {1 tablespoon} of the oil.",
+          "ingredients": [{"qty": "1 tablespoon", "item": "vegetable oil"}],
+          "makes": "oiled pot",
+          "source": ["25.1", "34.2", "34.3"]
+        },
+        {
+          "id": "make-base",
+          "title": "Pack the yogurt rice into the pot",
+          "instruction": "In a medium bowl, whisk together the rest of the oil, the yogurt, {1 teaspoon} of the cumin seeds and the salt. Add {2 cups} of the parboiled rice and stir until combined. Spread the mixture evenly over the bottom of the oiled pot, packing it down well.",
+          "ingredients": [
+            {"qty": "1/4 cup", "item": "vegetable oil"},
+            {"qty": "1/4 cup", "item": "Greek yogurt", "note": "plain"},
+            {"qty": "1 teaspoon", "item": "cumin seeds"},
+            {"qty": "1/4 teaspoon", "item": "salt"},
+            {"from": "cooled rice", "qty": "2 cups"},
+            {"from": "oiled pot"}
+          ],
+          "makes": "yogurt-rice base",
+          "source": ["25.1", "26.1", "27.1", "35.1", "35.2", "35.3"]
+        },
+        {
+          "id": "mound-rice",
+          "title": "Mound the rest of the rice on top",
+          "instruction": "Stir the rest of the cumin seeds into the remaining rice. Mound it in the center of the pot on top of the yogurt-rice base, so that it looks like a small hill. Poke {8} equally spaced holes through the mound, but not into the base. Place a cube of butter in each hole, then drizzle the water over the mound.",
+          "ingredients": [
+            {"from": "yogurt-rice base"},
+            {"from": "cooled rice", "qty": "the rest"},
+            {"qty": "1/2 teaspoon", "item": "cumin seeds"},
+            {"qty": "2 tablespoons", "item": "unsalted butter", "note": "cut into {8} cubes"},
+            {"qty": "1/3 cup", "item": "water"}
+          ],
+          "makes": "filled pot",
+          "source": ["27.1", "28.1", "36.1", "36.2", "36.3", "36.4", "36.5"]
+        },
+        {
+          "id": "start-crust",
+          "title": "Cover and cook about 10 minutes",
+          "instruction": "Wrap the pot lid with a clean dish towel and cover the pot tightly, making sure the towel is secure on top of the lid and away from the heat. Cook over medium-high heat until the rice on the bottom is crackling and steam is coming from the sides of the pot, about 10 minutes. Rotate the pot halfway through so it cooks evenly.",
+          "minutes": {"active": 10},
+          "ingredients": [{"from": "filled pot"}],
+          "makes": "crackling rice",
+          "source": ["37.1", "37.2"]
+        },
+        {
+          "id": "steam-rice",
+          "title": "Turn down and cook 30 to 35 minutes",
+          "instruction": "Reduce the heat to medium-low and keep cooking until the rice is tender and fluffy and the crust is golden brown around the edges, 30 to 35 minutes longer.",
+          "minutes": {"wait": 30},
+          "ingredients": [{"from": "crackling rice"}],
+          "makes": "steamed rice",
+          "source": ["38.1"]
+        },
+        {
+          "id": "loosen-crust",
+          "title": "Stand the pot on a damp towel 5 minutes",
+          "instruction": "Set a damp dish towel in a rimmed baking sheet. Take the covered pot off the heat, place it on the towel and let it stand for 5 minutes. Do not skip this, because it helps free the crust from the pot.",
+          "minutes": {"wait": 5},
+          "ingredients": [{"from": "steamed rice"}],
+          "makes": "rested rice",
+          "source": ["31.5", "38.2"]
+        },
+        {
+          "id": "spoon-rice",
+          "title": "Season the rice and spoon it out",
+          "instruction": "Stir half of the parsley into the rice, making sure not to disturb the crust on the bottom of the pot. Season with salt to taste. Gently spoon the rice onto a serving platter, leaving the crust in the pot.",
+          "ingredients": [
+            {"from": "rested rice"},
+            {"qty": "2 tablespoons", "item": "fresh parsley", "note": "minced"},
+            {"item": "salt", "note": "to taste"}
+          ],
+          "makes": ["rice on the platter", "crust"],
+          "source": ["24.1", "29.1", "39.1", "39.2"]
+        },
+        {
+          "id": "serve-crust",
+          "title": "Break up the crust and serve",
+          "instruction": "Using a thin metal spatula, loosen the edges of the crust from the pot, then break the crust into large pieces. Arrange the pieces evenly around the rice on the platter. Sprinkle with the rest of the parsley and serve.",
+          "ingredients": [
+            {"from": "crust"},
+            {"from": "rice on the platter"},
+            {"qty": "2 tablespoons", "item": "fresh parsley", "note": "minced"}
+          ],
+          "source": ["29.1", "40.1", "40.2", "40.3"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "This dish is all about the texture: lots of golden, crispy, chewy rice. The authors compare it to the rice at the bottom of a hot stone bowl of Korean bibimbap, “only multiplied by 10.” The flavor is great, although subtle. The Greek yogurt and cumin give it just enough to be exciting without overwhelming, and the parsley is a bright addition. They call it addictive, something you will pick and nibble at in the kitchen long after your guests have gone home.",
+          "source": ["11.1", "12.1", "13.1", "13.2", "13.3", "14.1", "14.2", "14.3", "15.1", "15.2"]
+        },
+        {
+          "title": "What to serve with it",
+          "text": "Serve it alongside stews or kebabs. The authors had it with a coconut chicken curry with turmeric and lemongrass, and found it an excellent side dish even though one is Middle Eastern and the other more South Asian. They can’t imagine anything that wouldn’t be improved by having this rice next to it on the plate.",
+          "source": ["5.1", "15.3", "16.1", "31.6"]
+        },
+        {
+          "title": "The towels",
+          "text": "The preparation is a bit wacky but pretty easy. Two dish towels help turn a Dutch oven into a rice cooker, in place of buying a new piece of equipment.",
+          "source": ["6.2", "6.3", "7.1"]
+        }
+      ]
+    }
+  ]
+}

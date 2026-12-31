@@ -36,7 +36,8 @@ Finished means it passes `check`, and an agent that did not write it has compare
 - **A page revised since it was saved:** the saved recipe is kept whole, and an entry called "The page has changed" says what the page now does differently.
 - **A site that refuses is left alone.** Maangchi's seafood soft tofu stew was refused twice, and Food52 and The Kitchn answered with refusals, so those rest on the saved copies.
 - **When an audit finds only shades of a reader's comment missing,** the files it looked at are fixed and the writing goes on. A wrong fact, amount, time, warning or attribution still stops it. Set after round 7, when steps had been clean for four audits and each further pass over the comments found only smaller things.
-- **15 links are held,** with the reason in `held.json` and on their pages: two are articles about something else, five describe dishes or list links without a recipe of their own, three are videos with nothing written, and five could not be read at all.
-- **Four recipes stay marked incomplete,** because their pages never gave the amounts or the saved copy lost them and the site refuses to be read again. One of them links to the whole recipe, which is also saved.
+- **Seven links are held,** with the reason in `held.json` and on their pages. They are articles, or lists that link to recipes elsewhere.
+- **Five recipes stay marked incomplete,** because their pages never gave the amounts or the method. One links to the whole recipe, which is also saved, and two are videos whose descriptions leave part of it out.
+- **Rescued on 2026-12-31:** six held links, a stew whose saved copy had lost amounts, and 28 New York Times tips, from the Wayback Machine, video descriptions and pages saved by hand.
 - **Ticked reader changes that clash:** the later one is left out whole, and the page says so.
 - **Not done, because nobody asked:** a timeline view of the steps.

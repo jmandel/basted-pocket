@@ -1,0 +1,91 @@
+{
+  "id": "fb2fb96f448184ec",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "youtube.com, read on 2026-12-31",
+  "description": "A 6-inch mousse cake in graduated shades of green, with matcha mousse in four strengths and a matcha chiffon cake.",
+  "incomplete": "The written description gives the ingredients and how much matcha goes into each shade of mousse, but no method. It does not say how to mix or bake the chiffon cake, at what temperature or for how long, how to make the mousse paste, or how to put the cake together. For these you will need the video.",
+  "corrections": [
+    "This is a video. The recipe was written from its written description, in Chinese and English, and the video itself was not watched.",
+    "The description leaves out the method for the chiffon cake, the mousse paste and the assembly. Nothing was filled in here.",
+    "The mousse ingredients list 1 tablespoon of matcha, and the amounts for the four shades are given separately. The description does not say whether the tablespoon is meant for the shades or goes into the paste first."
+  ],
+  "recipes": [
+    {
+      "name": "Matcha Mousse Cake",
+      "yield": "Makes one 6-inch cake",
+      "equipment": [
+        {"item": "20 x 30 cm cake pan", "note": "for the chiffon cake"}
+      ],
+      "steps": [
+        {
+          "id": "chiffon-ingredients",
+          "part": "Chiffon cake",
+          "title": "Make the chiffon cake, following the video",
+          "instruction": "These are the ingredients for a chiffon cake in a 20 x 30 cm pan. The page does not say how to mix or bake it, so follow the video.",
+          "ingredients": [
+            {"qty": "3", "item": "eggs"},
+            {"qty": "25 g", "item": "vegetable oil"},
+            {"qty": "60 g", "item": "sugar", "note": "the Chinese list says fine granulated sugar (细砂糖)"},
+            {"qty": "1 tablespoon", "item": "matcha"},
+            {"qty": "1 pinch", "item": "salt"},
+            {"qty": "60 g", "item": "milk"},
+            {"qty": "60 g", "item": "cake flour"}
+          ],
+          "source": ["4.1", "5.1", "6.1", "7.1", "8.1", "9.1", "10.1", "11.1", "14.1"]
+        },
+        {
+          "id": "mousse-ingredients",
+          "part": "Matcha mousse",
+          "title": "Make the mousse paste, following the video",
+          "instruction": "These are the ingredients for the mousse paste. The page does not say how to combine them, so follow the video.",
+          "ingredients": [
+            {"qty": "2 sheets", "also": "12 g", "item": "leaf gelatin"},
+            {"qty": "1 tablespoon", "item": "matcha"},
+            {"qty": "125 g", "item": "milk"},
+            {"qty": "70 g", "item": "sugar"},
+            {"qty": "175 g", "item": "cream"},
+            {"or": [
+              {"qty": "100 g", "item": "mascarpone"},
+              {"qty": "100 g", "item": "cream cheese"}
+            ]}
+          ],
+          "asides": [
+            {"kind": "know", "text": "The page lists {1 tablespoon} of matcha here, and gives the matcha for each shade of mousse separately. It does not say whether the tablespoon is meant for the shades or goes into the paste first."}
+          ],
+          "makes": "mousse paste",
+          "source": ["19.1", "20.1", "21.1", "22.1", "23.1", "24.1", "25.1"]
+        },
+        {
+          "id": "color-mousse",
+          "part": "Matcha mousse",
+          "title": "Divide the mousse paste and color it with matcha",
+          "instruction": "Divide the mousse paste into five portions and add matcha to four of them. From deepest to palest, they are: {1 teaspoon} of matcha with {60 g} of mousse paste; {3/4 teaspoon} with {80 g}; {1/2 teaspoon} with {100 g}; {1/4 teaspoon} with {100 g}; and {120 g} of mousse paste with no added matcha.",
+          "ingredients": [{"from": "mousse paste"}],
+          "asides": [
+            {"kind": "know", "text": "The page gives these amounts for 4:13 in the video. It does not say how to mix in the matcha, or how to put the mousse and the chiffon cake together, so follow the video from there."}
+          ],
+          "source": ["32.1", "33.1", "34.1", "35.1", "36.1", "37.1", "38.1"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What to expect",
+          "text": "The author says this cake is, in a word, beautiful, and that its taste will fully satisfy matcha lovers too. One cake has mellow, fragrant matcha mousse in four strengths. The mousse is as light and smooth as ice cream, and never feels too rich however much you eat. She can finish this small 6-inch cake all by herself.",
+          "source": ["2.1", "19.1"]
+        }
+      ]
+    }
+  ],
+  "misfits": [
+    {
+      "source": "1 tsp matcha powder + 60g mousse paste; 3/4 tsp matcha powder + 80g mousse paste; ...",
+      "problem": "The matcha for the shades may or may not be the tablespoon already listed, and rows for both would count it twice in the shopping list.",
+      "did": "Kept the tablespoon as the only row, and put the amounts for each shade in the instruction."
+    },
+    {
+      "source": "[Chiffon cake] and [mousse paste] ingredient lists with no method",
+      "problem": "Ingredients can only be listed in a step, and there is no step to list them in.",
+      "did": "Wrote a step for each that lists the ingredients and sends the reader to the video for the method."
+    }
+  ]
+}

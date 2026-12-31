@@ -1,9 +1,6 @@
 {
   "id": "38b7a72f9a554139",
   "sourceHash": "f75766945c63",
-  "corrections": [
-    "The recipe points to tips about the chicken and the barley that were not saved. The original page has them."
-  ],
   "recipes": [
     {
       "name": "Chicken, Vegetable and Barley Soup",
@@ -48,10 +45,23 @@
           "ingredients": [
             {"from": "boiling water"},
             {"from": "smashed ginger"},
-            {"qty": "4", "also": "1 1/2 pounds", "item": "chicken drumsticks"}
+            {"qty": "4", "also": "1 1/2 pounds", "item": "chicken drumsticks"},
+            {
+              "or": [
+                {"qty": "up to 1 pound", "item": "chicken wings"},
+                {"qty": "up to 1 pound", "item": "chicken backs"},
+                {"qty": "up to 1 pound", "item": "chicken feet"}
+              ],
+              "note": "for an even richer soup",
+              "optional": true
+            },
+            {"qty": "1 cup", "item": "water", "note": "more, if needed to cover the wings, backs or feet", "optional": true}
+          ],
+          "asides": [
+            {"kind": "know", "text": "For an even richer soup, you can add chicken wings, backs or feet as well. You may need to add more water to cover the solids."}
           ],
           "makes": "pot of chicken and ginger",
-          "source": ["2.1"]
+          "source": ["2.1", "live.1", "live.1.2"]
         },
         {
           "id": "cut-cabbage",
@@ -77,16 +87,20 @@
         },
         {
           "id": "simmer-barley",
-          "title": "Simmer the cabbage and barley",
-          "instruction": "Stir in the cabbage and barley and adjust the heat to keep a steady simmer. Cook until the barley and vegetables are tender, 10 to 15 minutes more. Skim off the foam and discard it.",
+          "title": "Simmer the cabbage and grain",
+          "instruction": "Stir in the cabbage and the barley, rice or farro, and adjust the heat to keep a steady simmer. Cook until the grain and vegetables are tender, 10 to 15 minutes more. Skim off the foam and discard it.",
           "minutes": {"active": 10},
           "ingredients": [
             {"from": "pot of chicken and vegetables"},
             {"from": "cabbage ribbons"},
-            {"qty": "1/2 cup", "item": "pearled barley"}
+            {"or": [
+              {"qty": "1/2 cup", "item": "pearled barley", "note": "also labeled Italian barley"},
+              {"item": "rice", "note": "cooks in the same time; amount not given"},
+              {"item": "pearled farro", "note": "cooks in the same time; amount not given"}
+            ]}
           ],
           "makes": "simmering soup",
-          "source": ["4.1", "4.2"]
+          "source": ["4.1", "4.2", "live.2", "live.2.2"]
         },
         {
           "id": "shred-chicken",
@@ -94,10 +108,11 @@
           "instruction": "Transfer the drumsticks to a shallow dish, and keep the soup simmering. Use tongs or 2 forks to remove and discard the skin, then pull off the meat in large chunks. Return the meat to the soup.",
           "ingredients": [{"from": "simmering soup"}],
           "asides": [
-            {"kind": "know", "text": "If you are not serving all the soup right away, return the bones to it too, so that they keep enriching the broth. Discard them before serving."}
+            {"kind": "know", "text": "If you are not serving all the soup right away, return the bones to it too, so that they keep enriching the broth. Discard them before serving."},
+            {"kind": "know", "text": "If you added chicken wings, backs or feet, you can eat the meat and cartilage from them or discard them."}
           ],
           "makes": "finished soup",
-          "source": ["5.1", "5.2", "5.3", "5.4"]
+          "source": ["5.1", "5.2", "5.3", "5.4", "live.1.3"]
         },
         {
           "id": "serve",
@@ -118,6 +133,11 @@
         }
       ],
       "notes": [
+        {
+          "title": "Pearled barley",
+          "text": "Pearled barley is also labeled Italian barley. Its outer fibrous husk has been removed, so it cooks quickly and tastes mild and sweet. You can use rice or pearled farro in its place, and it will cook in the same time.",
+          "source": ["live.2", "live.2.2"]
+        },
         {
           "title": "Storing",
           "text": "The soup keeps in an airtight container for up to 4 days in the refrigerator, or up to 1 month in the freezer. The barley will swell and soften over time.",
@@ -197,9 +217,9 @@
           "said": [3, 27],
           "change": [
             {"step": "simmer-barley", "item": "pearled barley", "remove": true},
-            {"step": "simmer-barley", "replace": ["Simmer the cabbage and barley", "Simmer the cabbage"]},
-            {"step": "simmer-barley", "replace": ["Stir in the cabbage and barley and adjust", "Stir in the cabbage and adjust"]},
-            {"step": "simmer-barley", "replace": ["until the barley and vegetables are tender", "until the vegetables are tender"]},
+            {"step": "simmer-barley", "replace": ["Simmer the cabbage and grain", "Simmer the cabbage"]},
+            {"step": "simmer-barley", "replace": ["Stir in the cabbage and the barley, rice or farro, and adjust", "Stir in the cabbage and adjust"]},
+            {"step": "simmer-barley", "replace": ["until the grain and vegetables are tender", "until the vegetables are tender"]},
             {
               "step": "simmer-barley",
               "addStep": {
@@ -221,10 +241,11 @@
           "says": "One reader used farro in place of the barley, because that is what they had. It was an excellent soup.",
           "tried": [6],
           "change": [
-            {"step": "simmer-barley", "item": "pearled barley", "set": {"item": "farro"}},
-            {"step": "simmer-barley", "replace": ["Simmer the cabbage and barley", "Simmer the cabbage and farro"]},
-            {"step": "simmer-barley", "replace": ["Stir in the cabbage and barley", "Stir in the cabbage and farro"]},
-            {"step": "simmer-barley", "replace": ["until the barley and vegetables", "until the farro and vegetables"]}
+            {"step": "simmer-barley", "item": "pearled barley", "remove": true},
+            {"step": "simmer-barley", "add": {"qty": "1/2 cup", "item": "farro"}},
+            {"step": "simmer-barley", "replace": ["Simmer the cabbage and grain", "Simmer the cabbage and farro"]},
+            {"step": "simmer-barley", "replace": ["Stir in the cabbage and the barley, rice or farro, and adjust", "Stir in the cabbage and farro and adjust"]},
+            {"step": "simmer-barley", "replace": ["until the grain and vegetables", "until the farro and vegetables"]}
           ]
         },
         {

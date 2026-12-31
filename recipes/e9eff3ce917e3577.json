@@ -1,9 +1,6 @@
 {
   "id": "e9eff3ce917e3577",
   "sourceHash": "8c1b7be8eec2",
-  "corrections": [
-    "The recipe points to a tip about steaming the dumplings instead of frying them. The tip was not saved. The original page has it."
-  ],
   "misfits": [
     {
       "source": "working in batches … Immediately add about ¼ cup of water to the pan, just enough to cover the base of the dumplings",
@@ -16,7 +13,7 @@
       "name": "Dumpling Tomato Salad With Chile Crisp Vinaigrette",
       "yield": "Serves 4",
       "totalMinutes": 20,
-      "equipment": [{"item": "large (12-inch) nonstick or well-seasoned cast-iron skillet with a lid", "qty": "1"}],
+      "equipment": [{"item": "large (12-inch) nonstick or well-seasoned cast-iron skillet with a lid", "qty": "1"}, {"item": "steaming basket", "note": "only if you steam the dumplings instead"}],
       "steps": [
         {
           "id": "season-tomatoes",
@@ -66,10 +63,10 @@
           ],
           "asides": [
             {"kind": "repeat", "text": "Cook the remaining dumplings in batches: brown them flat side down, add water, then cover the pan and cook until it evaporates. If they contain meat, give them the extra 1 to 2 minutes too."},
-            {"kind": "know", "text": "You can steam the dumplings if you prefer. The page has a tip about that, but it was not saved."}
+            {"kind": "or", "text": "Steam the dumplings instead, if you prefer. Line a steaming basket with parchment paper or cabbage leaves and arrange the dumplings in it. Place it over a pan of boiling water and steam for 10 to 15 minutes."}
           ],
           "makes": "cooked dumplings",
-          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6"]
+          "source": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6", "live.1"]
         },
         {
           "id": "serve",

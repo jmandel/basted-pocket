@@ -1,0 +1,201 @@
+{
+  "id": "93f54037d99d5f71",
+  "sourceHash": "4f53cda18c2b",
+  "basis": "youtube.com, read on 2026-12-31",
+  "description": "Bingjiang, an iced sticky rice shake from Guizhou, in two versions: cucumber and milk, and mango.",
+  "corrections": [
+    "This is a video. The recipe was written from its written description, and the video itself was not watched."
+  ],
+  "recipes": [
+    {
+      "name": "Sticky Rice and Syrup for Bingjiang",
+      "yield": "Makes enough rice for about 3 bingjiang",
+      "equipment": [
+        {"item": "rice cooker"}
+      ],
+      "before": [
+        {
+          "title": "The rice",
+          "text": "You need long-grain glutinous rice (长糯米). The page links to Thai sticky rice. The amount here is good for about {3} bingjiang, so feel free to scale it up to the number you are making.",
+          "source": ["10.1", "20.1", "20.2"]
+        }
+      ],
+      "steps": [
+        {
+          "id": "soak-rice",
+          "part": "Sticky rice",
+          "title": "Soak the rice a half hour",
+          "instruction": "Soak the rice in water for a half hour.",
+          "minutes": {"wait": 30},
+          "ingredients": [
+            {"qty": "100 g", "item": "glutinous rice", "note": "long-grain"},
+            {"item": "water", "note": "for soaking"}
+          ],
+          "asides": [
+            {"kind": "or", "text": "If your rice cooker has a sticky rice function, feel free to use that instead of soaking the rice and cooking it with extra water."}
+          ],
+          "makes": "soaked rice",
+          "source": ["18.1", "18.2", "20.1"]
+        },
+        {
+          "id": "cook-rice",
+          "part": "Sticky rice",
+          "title": "Cook the rice in a rice cooker",
+          "instruction": "Put the soaked rice in the rice cooker with about 10 percent more water than your rice cooker calls for, and cook it.",
+          "minutes": {"wait": "until ready"},
+          "ingredients": [
+            {"from": "soaked rice"},
+            {"item": "water", "note": "about 10 percent more than your rice cooker calls for"}
+          ],
+          "asides": [
+            {"kind": "know", "text": "This is not a general technique for cooking sticky rice. Because the rice is all blended up here, its texture doesn’t matter as much as it would for a dish such as lo mai gai."}
+          ],
+          "source": ["18.2", "19.1"]
+        },
+        {
+          "id": "cook-syrup",
+          "part": "Syrup",
+          "title": "Melt the sugar and cook it down about 10 minutes",
+          "instruction": "Melt the sugar into the water over medium heat, and cook it down for about 10 minutes.",
+          "minutes": {"active": 10},
+          "ingredients": [
+            {"or": [
+              {"qty": "120 g", "item": "jaggery"},
+              {"qty": "120 g", "item": "slab sugar", "note": "片糖"},
+              {"qty": "120 g", "item": "dark brown sugar"}
+            ]},
+            {"qty": "240 g", "item": "water"}
+          ],
+          "makes": "sugar syrup",
+          "source": ["22.1", "23.1", "25.1"]
+        },
+        {
+          "id": "finish-syrup",
+          "part": "Syrup",
+          "title": "Add the rose buds and cook about 5 minutes more",
+          "instruction": "Add the rose buds, if you are using them, and cook the syrup down until it is syrupy, about 5 minutes more.",
+          "minutes": {"active": 5},
+          "ingredients": [
+            {"from": "sugar syrup"},
+            {"qty": "about 5", "item": "dried rose buds", "note": "玫瑰花茶", "optional": true}
+          ],
+          "source": ["13.1", "24.1", "25.2"]
+        }
+      ],
+      "notes": [
+        {
+          "title": "What it is",
+          "text": "Is bingjiang a Guizhou rice milkshake, or an Anshun horchata? Either way, this modern classic, only 25 years old, is a fantastic way to top off a spicy meal, and pretty easy to make.",
+          "source": ["1.3", "1.4", "1.5", "46.2"]
+        }
+      ]
+    },
+    {
+      "name": "Cucumber and Milk Bingjiang",
+      "yield": "Makes 1",
+      "equipment": [
+        {"item": "blender"},
+        {"item": "kitchen scale", "note": "for portioning the cooked rice"}
+      ],
+      "steps": [
+        {
+          "id": "blend-base",
+          "title": "Blend everything except the rice about 1 minute",
+          "instruction": "Put the milk, milk powder, cucumber, ice and sugar in a blender, and blend for about 1 minute.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "60 g", "item": "milk"},
+            {"qty": "1 tablespoon", "item": "milk powder", "note": "奶粉"},
+            {"qty": "60 g", "item": "cucumber", "note": "peeled and chopped"},
+            {"qty": "240 g", "item": "ice"},
+            {"qty": "1 1/2 tablespoons", "item": "sugar"}
+          ],
+          "makes": "cucumber milk base",
+          "source": ["29.1", "30.1", "31.1", "31.2", "32.1", "33.1", "34.1"]
+        },
+        {
+          "id": "blend-rice",
+          "title": "Add the rice and blend about 30 seconds more",
+          "instruction": "Weigh out the cooked sticky rice. The amount is for rice that is already cooked, so weigh a portion for each shake once the rice is done. Add it to the blender and blend for about 30 seconds more.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "cucumber milk base"},
+            {"qty": "60 g", "item": "cooked sticky rice", "note": "from “Sticky Rice and Syrup for Bingjiang”; weighed after cooking"}
+          ],
+          "makes": "cucumber shake",
+          "source": ["28.1", "28.2", "28.3", "34.2"]
+        },
+        {
+          "id": "top",
+          "title": "Top the shake",
+          "instruction": "Top the shake with the peanuts, sesame seeds and syrup.",
+          "ingredients": [
+            {"from": "cucumber shake"},
+            {"qty": "about 1/2 tablespoon", "item": "peanuts", "note": "toasted or roasted, chopped"},
+            {"qty": "about 1/2 tablespoon", "item": "toasted sesame seeds"},
+            {"qty": "about 1 to 2 teaspoons", "item": "brown sugar syrup", "note": "from “Sticky Rice and Syrup for Bingjiang”"}
+          ],
+          "source": ["34.3", "35.1", "36.1", "37.1"]
+        }
+      ]
+    },
+    {
+      "name": "Mango Bingjiang",
+      "yield": "Makes 1",
+      "equipment": [
+        {"item": "blender"},
+        {"item": "kitchen scale", "note": "for portioning the cooked rice"}
+      ],
+      "before": [
+        {"title": "The mango", "text": "Choose a very ripe mango.", "source": ["16.1"]}
+      ],
+      "steps": [
+        {
+          "id": "blend-base",
+          "title": "Blend everything except the rice about 1 minute",
+          "instruction": "Put the mango, ice and sugar in a blender, and blend for about 1 minute.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"qty": "120 g", "item": "mango", "note": "very ripe, chopped"},
+            {"qty": "240 g", "item": "ice"},
+            {"qty": "1 1/2 tablespoons", "item": "sugar"}
+          ],
+          "makes": "mango base",
+          "source": ["16.1", "40.1", "40.2", "41.1", "42.1", "43.1"]
+        },
+        {
+          "id": "blend-rice",
+          "title": "Add the rice and blend about 30 seconds more",
+          "instruction": "Weigh out the cooked sticky rice. The amount is for rice that is already cooked, so weigh a portion for each shake once the rice is done. Add it to the blender and blend for about 30 seconds more.",
+          "minutes": {"active": 1},
+          "ingredients": [
+            {"from": "mango base"},
+            {"qty": "60 g", "item": "cooked sticky rice", "note": "from “Sticky Rice and Syrup for Bingjiang”; weighed after cooking"}
+          ],
+          "makes": "mango shake",
+          "source": ["39.1", "39.2", "39.3", "43.2"]
+        },
+        {
+          "id": "top",
+          "title": "Top the shake",
+          "instruction": "Top the shake with the peanuts and sesame seeds. You can add the syrup too if you like, though the authors prefer the mango version with just nuts. For an inauthentic twist, you could also try drizzling over a bit of coconut cream.",
+          "ingredients": [
+            {"from": "mango shake"},
+            {"qty": "about 1/2 tablespoon", "item": "peanuts", "note": "toasted or roasted, chopped"},
+            {"qty": "about 1/2 tablespoon", "item": "toasted sesame seeds"},
+            {"item": "brown sugar syrup", "note": "from “Sticky Rice and Syrup for Bingjiang”; amount not given", "optional": true},
+            {"item": "coconut cream", "note": "a bit, for drizzling", "optional": true}
+          ],
+          "source": ["43.3", "44.1", "45.1", "46.1", "46.2"]
+        }
+      ]
+    }
+  ],
+  "misfits": [
+    {
+      "source": "Per Bingjiang: COOKED sticky rice, 60g ... In the video, we cooked 100g of sticky rice - good for about three bingjiang.",
+      "problem": "One batch of rice and syrup feeds two alternative recipes that are written per serving, and a row cannot use what another recipe in the same file makes.",
+      "did": "Made the rice and syrup a recipe of their own, and named them in the shakes as foods with a note saying which recipe they come from."
+    }
+  ]
+}

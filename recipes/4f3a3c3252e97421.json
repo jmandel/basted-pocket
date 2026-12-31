@@ -2,7 +2,6 @@
   "id": "4f3a3c3252e97421",
   "sourceHash": "237c417112cc",
   "corrections": [
-    "The recipe points to a tip about soaking the beans and about the kashk that was not saved. The original page has it.",
     "The page gives a total of 1 hour 30 minutes, which does not count soaking the chickpeas and beans overnight."
   ],
   "misfits": [
@@ -32,8 +31,9 @@
             {"qty": "1/2 cup", "item": "dried chickpeas"},
             {"or": [{"qty": "1/2 cup", "item": "dried cranberry beans"}, {"qty": "1/2 cup", "item": "dried navy beans"}]}
           ],
+          "asides": [{"kind": "or", "text": "If you forgot to soak the chickpeas and beans, just boil them in water for 10 minutes to cut down on the cooking time. Drain them before adding them to the soup."}],
           "makes": "soaked chickpeas and beans",
-          "source": ["line.6", "line.7"]
+          "source": ["line.6", "line.7", "live.1"]
         },
         {
           "id": "brown-onions",
@@ -120,18 +120,18 @@
           "id": "serve",
           "part": "To serve",
           "title": "Top the soup and serve",
-          "instruction": "If you are using sour cream or yogurt in place of the kashk, mix it with the lemon juice. Divide the soup among bowls. Top each one with some of the kashk or the sour cream or yogurt mixture, a drizzle of mint oil and a handful of the crispy onions.",
+          "instruction": "If you are using sour cream or yogurt in place of the kashk, mix it with the lemon juice and season it with a big pinch of salt. It should be slightly thicker than heavy cream. Divide the soup among bowls. Top each one with some of the kashk or the sour cream or yogurt mixture, a drizzle of mint oil and a handful of the crispy onions.",
           "ingredients": [
             {"from": "soup"},
             {"or": [
               {"qty": "1/2 cup", "item": "kashk"},
-              [{"qty": "1/2 cup", "item": "sour cream"}, {"qty": "2 tablespoons", "item": "lemon juice", "note": "fresh"}],
-              [{"qty": "1/2 cup", "item": "Greek yogurt"}, {"qty": "2 tablespoons", "item": "lemon juice", "note": "fresh"}]
+              [{"qty": "1/2 cup", "item": "sour cream"}, {"qty": "2 tablespoons", "item": "lemon juice", "note": "fresh"}, {"qty": "1 big pinch", "item": "salt"}],
+              [{"qty": "1/2 cup", "item": "Greek yogurt"}, {"qty": "2 tablespoons", "item": "lemon juice", "note": "fresh"}, {"qty": "1 big pinch", "item": "salt"}]
             ]},
             {"from": "mint oil"},
             {"from": "crispy onions"}
           ],
-          "source": ["7.1", "line.14"]
+          "source": ["7.1", "line.14", "live.2"]
         }
       ],
       "buy": [
@@ -159,7 +159,7 @@
           "says": "If you use canned beans, one reader says, you will probably want to add them at the same time as the pasta, so that they do not overcook and fall apart too much. That reader used canned beans and red lentils, and both cut down on the cooking time.",
           "said": [8]
         },
-        {"says": "One reader cooked the soup in an Instant Pot. They soaked the beans for 8 hours instead of overnight. After adding them to the browned onion and garlic, they put in only 6 cups of water, pressure cooked for 11 minutes and let the pressure release naturally for 10. The beans and lentils were perfectly tender but still intact.", "tried": [5], "change": [{"step": "soak-beans", "replace": ["Soak the chickpeas and beans overnight, then drain them.", "Soak the chickpeas and beans for 8 hours, then drain them."]}, {"step": "soak-beans", "replace": ["Soak the chickpeas and beans overnight", "Soak the chickpeas and beans for 8 hours"]}, {"step": "soak-beans", "minutes": {"wait": 480}}, {"step": "brown-onions", "replace": ["Heat the oil in a large pot over medium heat.", "Heat the oil in an Instant Pot."]}, {"step": "simmer-beans", "replace": ["Simmer the lentils and beans for 35 to 45 minutes", "Pressure cook the lentils and beans"]}, {"step": "simmer-beans", "item": "water", "set": {"qty": "6 cups"}}, {"step": "simmer-beans", "replace": ["and bring to a boil over high heat. Reduce the heat to medium-low and simmer gently, skimming off any foam that rises to the top, until the beans and chickpeas are almost cooked through but still have a bite to them, 35 to 45 minutes. This may take longer, depending on how old your beans are and how long they were soaked.", "and pressure cook for 11 minutes. Let the pressure release naturally for 10 minutes. The beans and lentils should be tender but still intact."]}, {"step": "simmer-beans", "minutes": {"active": 1, "wait": 21}}, {"step": "simmer-beans", "replace": ["while the beans simmer", "while the beans cook"]}, {"recipe": {"equipment": [{"item": "Instant Pot", "qty": "1", "grows": true}, {"item": "medium skillet", "qty": "1", "grows": true}]}}]},
+        {"says": "One reader cooked the soup in an Instant Pot. They soaked the beans for 8 hours instead of overnight. After adding them to the browned onion and garlic, they put in only 6 cups of water, pressure cooked for 11 minutes and let the pressure release naturally for 10. The beans and lentils were perfectly tender but still intact.", "tried": [5], "change": [{"step": "soak-beans", "replace": ["Soak the chickpeas and beans overnight, then drain them.", "Soak the chickpeas and beans for 8 hours, then drain them."]}, {"step": "soak-beans", "replace": ["Soak the chickpeas and beans overnight", "Soak the chickpeas and beans for 8 hours"]}, {"step": "soak-beans", "minutes": {"wait": 480}}, {"step": "soak-beans", "replace": ["If you forgot to soak the chickpeas and beans, just boil them in water for 10 minutes to cut down on the cooking time. Drain them before adding them to the soup.", ""]}, {"step": "brown-onions", "replace": ["Heat the oil in a large pot over medium heat.", "Heat the oil in an Instant Pot."]}, {"step": "simmer-beans", "replace": ["Simmer the lentils and beans for 35 to 45 minutes", "Pressure cook the lentils and beans"]}, {"step": "simmer-beans", "item": "water", "set": {"qty": "6 cups"}}, {"step": "simmer-beans", "replace": ["and bring to a boil over high heat. Reduce the heat to medium-low and simmer gently, skimming off any foam that rises to the top, until the beans and chickpeas are almost cooked through but still have a bite to them, 35 to 45 minutes. This may take longer, depending on how old your beans are and how long they were soaked.", "and pressure cook for 11 minutes. Let the pressure release naturally for 10 minutes. The beans and lentils should be tender but still intact."]}, {"step": "simmer-beans", "minutes": {"active": 1, "wait": 21}}, {"step": "simmer-beans", "replace": ["while the beans simmer", "while the beans cook"]}, {"recipe": {"equipment": [{"item": "Instant Pot", "qty": "1", "grows": true}, {"item": "medium skillet", "qty": "1", "grows": true}]}}]},
         {
           "says": "One reader found the soup bland, and a lot of work for that. They say the broth really needs chicken broth or miso to push it.",
           "tried": [3]

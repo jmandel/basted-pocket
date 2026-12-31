@@ -2,8 +2,7 @@
   "id": "bca1c1639b589751",
   "sourceHash": "5a1de0f20134",
   "corrections": [
-    "The page gives a total of 45 minutes, but the dough has to chill for at least 1 1/2 hours.",
-    "The ingredient list points to a tip about the roasted black sesame seeds that was not saved. The original page has it."
+    "The page gives a total of 45 minutes, but the dough has to chill for at least 1 1/2 hours."
   ],
   "recipes": [
     {
@@ -20,6 +19,11 @@
           "title": "Plan for chilling",
           "text": "The dough has to chill for at least 1 1/2 hours before you slice and bake it. You can leave it in the refrigerator, wrapped as a log, for a few days.",
           "source": ["2.3", "intro.3"]
+        },
+        {
+          "title": "Black sesame seeds",
+          "text": "Black sesame seeds, particularly ones from Japanese brands, are often sold toasted. If you can find only raw ones, you will need to toast them and let them cool completely before you grind them.",
+          "source": ["live.1", "live.1.2", "live.1.3"]
         }
       ],
       "steps": [
@@ -36,8 +40,12 @@
               {"qty": "3/4 teaspoon", "item": "table salt"}
             ]}
           ],
+          "asides": [
+            {"kind": "or", "text": "If you can find only raw black sesame seeds, toast them first. Stir them in a skillet over medium heat until fragrant and popping, 2 to 3 minutes. Cool them completely before grinding."},
+            {"kind": "careful", "text": "Taste the black sesame seeds before baking to make sure they’re not rancid. They should be nutty and delicious."}
+          ],
           "makes": "ground sesame mixture",
-          "source": ["1.1", "1.2"]
+          "source": ["live.1.2", "live.1.3", "live.1.4", "1.1", "1.2"]
         },
         {
           "id": "mix-dough",
@@ -182,6 +190,8 @@
             {"step": "grind-seeds", "add": {"qty": "about 6 tablespoons", "item": "black sesame paste"}},
             {"step": "grind-seeds", "replace": ["Grind the sesame seeds", "Mix the sesame paste"]},
             {"step": "grind-seeds", "replace": ["In a food processor, process the black sesame seeds, sugar and salt until the mixture forms a mass around the blade, about 3 minutes. The seeds should release their fat, and the mixture should go from the texture of wet sand to the verge of becoming pasty.", "In a food processor, process the black sesame paste, sugar and salt."]},
+            {"step": "grind-seeds", "replace": ["If you can find only raw black sesame seeds, toast them first. Stir them in a skillet over medium heat until fragrant and popping, 2 to 3 minutes. Cool them completely before grinding.", ""]},
+            {"step": "grind-seeds", "replace": ["Taste the black sesame seeds before baking to make sure they’re not rancid. They should be nutty and delicious.", ""]},
             {"step": "grind-seeds", "minutes": null},
             {"step": "mix-dough", "replace": ["evenly mixed with the seeds", "evenly mixed with the paste"]},
             {"step": "mix-dough", "add": {"qty": "3 tablespoons", "item": "all-purpose flour", "note": "extra, because the paste is oily"}}

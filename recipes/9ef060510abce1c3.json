@@ -1,7 +1,6 @@
 {
   "id": "9ef060510abce1c3",
   "sourceHash": "23141a7bf1a7",
-  "corrections": ["The ingredient list points to a tip about the pita chips that was not saved. The original page has it."],
   "recipes": [
     {
       "name": "Spiced Chickpea Salad With Tahini and Pita Chips",
@@ -9,7 +8,7 @@
       "totalMinutes": 60,
       "equipment": [
         {"item": "small baking dish", "qty": "1", "grows": true, "note": "about 6 by 8 inches"},
-        {"item": "large frying pan", "qty": "1"}
+        {"item": "large frying pan", "qty": "1", "note": "for the greens, and for the pita chips if you make them"}
       ],
       "before": [
         {
@@ -80,6 +79,20 @@
           "source": ["4.1", "4.2", "4.3", "intro.4"]
         },
         {
+          "id": "make-pita-chips",
+          "part": "Pita chips",
+          "optional": true,
+          "during": "bake-chickpeas",
+          "title": "Make pita chips, if you have stale pita",
+          "instruction": "It is easy to make pita chips from stale pita bread. Cut each round into triangles, like a pie, and separate the top and bottom layers. Heat the olive oil in a large frying pan over medium-high heat. When it ripples, add the pita triangles and cook, stirring often, until golden brown. Reduce the heat as needed to keep them from scorching.",
+          "ingredients": [
+            {"item": "pita", "note": "stale, amount not given", "optional": true},
+            {"qty": "2 tablespoons", "item": "olive oil", "optional": true}
+          ],
+          "makes": "homemade pita chips",
+          "source": ["live.1"]
+        },
+        {
           "id": "assemble",
           "part": "To serve",
           "title": "Put the salad together",
@@ -89,12 +102,12 @@
             {"from": "cooked greens"},
             {"from": "tahini sauce"},
             {"qty": "3 cups", "item": "pita chips", "note": "store-bought or homemade"},
+            {"from": "homemade pita chips", "note": "if you made them", "optional": true},
             {"qty": "1 handful", "item": "flat-leaf parsley", "note": "roughly chopped"},
             {"qty": "1 handful", "item": "fresh mint", "note": "roughly chopped"},
             {"qty": "1 large", "also": "2 small", "item": "cucumber", "note": "peeled and thinly sliced"},
             {"item": "lemon", "note": "cut into wedges"}
           ],
-          "asides": [{"kind": "know", "text": "The page has a tip about the pita chips, but it was not saved."}],
           "source": ["5.1", "5.2", "5.3", "5.4", "5.5"]
         }
       ],
@@ -155,7 +168,7 @@
           "tried": [5],
           "change": [
             {"step": "bake-chickpeas", "replace": ["a small baking dish, about 6 by 8 inches", "a loaf pan"]},
-            {"recipe": {"equipment": [{"item": "loaf pan", "qty": "1", "grows": true}, {"item": "large frying pan", "qty": "1"}]}}
+            {"recipe": {"equipment": [{"item": "loaf pan", "qty": "1", "grows": true}, {"item": "large frying pan", "qty": "1", "note": "for the greens, and for the pita chips if you make them"}]}}
           ]
         },
         {
@@ -216,7 +229,7 @@
             {"step": "assemble", "item": "chickpeas in spiced oil", "remove": true},
             {"step": "assemble", "add": {"from": "chickpeas and spinach in spiced oil"}},
             {"step": "assemble", "replace": ["gently mix the chickpeas and their cooking oil in a large bowl with the cooked greens, half of the pita chips,", "gently mix the chickpeas, spinach and cooking oil in a large bowl with half of the pita chips,"]},
-            {"recipe": {"equipment": [{"item": "small baking dish", "qty": "1", "grows": true, "note": "about 6 by 8 inches"}]}}
+            {"recipe": {"equipment": [{"item": "small baking dish", "qty": "1", "grows": true, "note": "about 6 by 8 inches"}, {"item": "large frying pan", "qty": "1", "note": "only if you make the pita chips"}]}}
           ]
         },
         {
@@ -240,7 +253,7 @@
             {"step": "assemble", "item": "cooked greens", "remove": true},
             {"step": "assemble", "add": {"qty": "about 10 ounces", "item": "lacinato kale", "note": "well washed, thick stems removed"}},
             {"step": "assemble", "replace": ["with the cooked greens,", "with the raw kale,"]},
-            {"recipe": {"equipment": [{"item": "small baking dish", "qty": "1", "grows": true, "note": "about 6 by 8 inches"}]}}
+            {"recipe": {"equipment": [{"item": "small baking dish", "qty": "1", "grows": true, "note": "about 6 by 8 inches"}, {"item": "large frying pan", "qty": "1", "note": "only if you make the pita chips"}]}}
           ]
         },
         {
@@ -251,7 +264,7 @@
             {"step": "assemble", "item": "cooked greens", "remove": true},
             {"step": "assemble", "add": {"qty": "about 10 ounces", "item": "cabbage", "note": "thinly sliced"}},
             {"step": "assemble", "replace": ["with the cooked greens,", "with the raw cabbage,"]},
-            {"recipe": {"equipment": [{"item": "small baking dish", "qty": "1", "grows": true, "note": "about 6 by 8 inches"}]}}
+            {"recipe": {"equipment": [{"item": "small baking dish", "qty": "1", "grows": true, "note": "about 6 by 8 inches"}, {"item": "large frying pan", "qty": "1", "note": "only if you make the pita chips"}]}}
           ]
         },
         {
