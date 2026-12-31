@@ -364,10 +364,10 @@ Here's a step-by-step development plan for "LinkHarbor" using this stack:
             *   (Optional) Saves individual article JSONs to `build_output/articles/{id}.json`.
     *   **Deliverable:** A master script that processes `links.md` and produces consolidated JSON data.
 
-**Step 7: Static Site Generator Script (`scripts/generateSite.ts`)**
+**Step 7: Static Site Generator Script (`scripts/generateOldSite.ts`)**
     *   **Goal:** Create HTML files for GitHub Pages from the processed JSON data.
     *   **Tasks:**
-        1.  Create `scripts/generateSite.ts`.
+        1.  Create `scripts/generateOldSite.ts`.
         2.  Choose a templating engine compatible with Bun/Node.js (e.g., `nunjucks`, `handlebars`, or simple string replacement). Install if needed: `bun add nunjucks @types/nunjucks`.
         3.  Create basic HTML templates in `site_template/`:
             *   `base.html` (common layout)
@@ -393,7 +393,7 @@ Here's a step-by-step development plan for "LinkHarbor" using this stack:
             *   Install dependencies: `run: bun install`
             *   Run main processor: `run: bun run scripts/mainProcessor.ts`
                 *   Pass `GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}` as an environment variable.
-            *   Run site generator: `run: bun run scripts/generateSite.ts`
+            *   Run site generator: `run: bun run scripts/generateOldSite.ts`
             *   **Temporary:** Upload `docs/` and `build_output/` as artifacts for inspection: `actions/upload-artifact@v3`.
         4.  Add `GEMINI_API_KEY` as a repository secret in GitHub settings.
     *   **Deliverable:** A GitHub Action that runs the processing pipeline and produces artifacts. Test by pushing changes to `links.md`.
@@ -434,7 +434,7 @@ Here's a step-by-step development plan for "LinkHarbor" using this stack:
         *   **Archiving/Deletion Logic:**
             *   Define a convention in `links.md` (e.g., `## Archived` section, or `#archive` tag).
             *   Update `parseMarkdown.ts` to identify these.
-            *   Update `generateSite.ts` to exclude archived items or move them to a separate page.
+            *   Update `generateOldSite.ts` to exclude archived items or move them to a separate page.
         *   **Prompt Engineering:** Refine Gemini prompts for better summaries, tags, and keyword quality.
         *   **Rate Limiting (LLM):** Implement basic delays between LLM calls if processing many articles in one run.
     *   **Deliverable:** A more stable, efficient, and feature-complete system.

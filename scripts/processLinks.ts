@@ -169,7 +169,7 @@ class LinkHarbor {
     return groups;
   }
 
-  async generateSite(data: ProcessedData): Promise<void> {
+  async generateOldSite(data: ProcessedData): Promise<void> {
     console.log('🏗️  Generating static site...');
     
     // Create output directory
@@ -737,7 +737,7 @@ if (import.meta.main) {
   
   try {
     const data = await harbor.processLinksFile(linksFile);
-    await harbor.generateSite(data);
+    await harbor.generateOldSite(data);
     
     console.log(`\n🎉 LinkHarbor site generated successfully!`);
     console.log(`📁 Output directory: ${outputDir}/`);

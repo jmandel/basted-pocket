@@ -16,12 +16,12 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import {
   applyChanges, buildEntry, citedNotes, eachBought, findRecipes, hashRecipes, isChoice, isMade, loadLive, loadOverlay, loadScraped, madeBy, plainText, readableText, savedRecipes, shoppingList, sourceSentences,
   type Bought, type LivePage, type Made, type Overlay, type Recipe,
-} from './new/data.ts';
-import './new/catalog.ts';
-import { catalogErrors, findFood, FOODS, foodsIn, lineage, loadFoods, resetFoods } from './new/foods.ts';
-import { findUnit, readAll, readAmount, readNumber } from './new/amount.ts';
-import { CUP, grams, unclearForms } from './new/weights.ts';
-import { plain, plainSentence, sentence } from './new/lines.ts';
+} from './site/data.ts';
+import './site/catalog.ts';
+import { catalogErrors, findFood, FOODS, foodsIn, lineage, loadFoods, resetFoods } from './site/foods.ts';
+import { findUnit, readAll, readAmount, readNumber } from './site/amount.ts';
+import { CUP, grams, unclearForms } from './site/weights.ts';
+import { plain, plainSentence, sentence } from './site/lines.ts';
 import { parseLinksMarkdown } from './parseLinks.ts';
 
 const links = (() => {

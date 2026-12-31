@@ -93,7 +93,7 @@ basted-pocket/
 ├── scripts/
 │   ├── importPocket.ts      # Convert Pocket CSV to links.md
 │   ├── scrapeContent.ts     # Scrape content from URLs
-│   ├── generateSite.ts      # Generate static site
+│   ├── generateOldSite.ts      # Generate static site
 │   └── addLink.ts           # Add new links to links.md
 ├── config/
 │   └── tags.json           # Tag definitions
@@ -237,7 +237,7 @@ bun install
 
 # Run individual scripts for development
 bun run scripts/scrapeContent.ts
-bun run scripts/generateSite.ts
+bun run scripts/generateOldSite.ts
 
 # Serve locally with auto-reload
 bun run serve

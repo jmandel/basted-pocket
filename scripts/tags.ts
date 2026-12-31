@@ -4,9 +4,9 @@
  *   bun run tags                 how often each tag is guessed right, for recipes the model has not seen
  *   bun run tags missing         recipes where a tag may have been forgotten
  */
-import './new/catalog.ts';
-import { loadEntries } from './new/data.ts';
-import { learnTags } from './new/tagModel.ts';
+import './site/catalog.ts';
+import { loadEntries } from './site/data.ts';
+import { learnTags } from './site/tagModel.ts';
 
 const { scores } = learnTags(loadEntries());
 if (process.argv[2] === 'missing') {

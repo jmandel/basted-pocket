@@ -8,7 +8,7 @@
     "build": "bun run scrape && bun run generate",
     "scrape": "bun run scripts/scrapeContent.ts",
     "scrape:refresh": "bun run scripts/scrapeContent.ts --refresh-older-than",
-    "generate": "bun run scripts/generateSite.ts && bun run scripts/generateNew.ts",
+    "generate": "bun run scripts/generateOldSite.ts && bun run scripts/generateSite.ts",
     "add": "bun run scripts/addLink.ts",
     "restore": "tar -xzf data-backup.tar.gz",
     "serve": "cd dist && python3 -m http.server 8000",

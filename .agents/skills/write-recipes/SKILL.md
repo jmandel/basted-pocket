@@ -76,8 +76,8 @@ bun run recipes compared <id...>   # refuses files that do not pass
 
 ```bash
 bun run recipes check              # every file, not only the new ones
-bun test scripts/new
-bun run scripts/generateNew.ts
+bun test scripts/site
+bun run scripts/generateSite.ts
 ```
 
 Open two or three of the new pages from `dist/` at phone width, about 412 px. Is each step possible to follow without scrolling back? Do 2× and grams read sensibly? Is anything shown as loose text? `bun run recipes misfits` shows what writers could not say cleanly.
