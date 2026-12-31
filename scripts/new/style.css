@@ -186,7 +186,10 @@ summary { padding: .5rem 0; color: var(--orange-dark); font-weight: 650; }
   .home .top a:focus-visible { outline-color: #fff; }
 .top .wrap { flex-wrap: wrap; gap: .375rem; }
   .home .search { flex-basis: 100%; }
-  .tags { flex-wrap: nowrap; overflow-x: auto; margin-inline: -1rem; padding-inline: 1rem; scrollbar-width: none; }
+  /* Every tag shows at once, so the chips are smaller here. */
+  .tags { gap: .375rem; padding-block: .75rem .5rem; }
+  .chip { gap: .25rem; min-height: 2.125rem; padding: .125rem .5625rem; border-width: 1.5px; font-size: .9375rem; }
+  .chip span { font-size: .8125rem; }
   .bar { gap: .375rem .75rem; }
   .bar .count { flex-basis: 100%; justify-content: space-between; }
   .card .photo { aspect-ratio: 16 / 9; }
