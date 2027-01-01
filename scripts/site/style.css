@@ -230,3 +230,6 @@ summary { padding: .5rem 0; color: var(--orange-dark); font-weight: 650; }
 }
 @media print { .top, .scale, .copy, .edit, .old-site-note, .awake, .notes, .origin { display: none; } .need { position: static; max-height: none; } }
 @media (prefers-reduced-motion: reduce) { .photo .full { transition: none; } }
+/* The three places to go fit beside the cook on one line. */
+@media (max-width: 30rem) { .brand span { display: none; } .brand { font-size: 1.5rem; line-height: 1; } .top nav { flex: 1; flex-wrap: wrap; } .top .search { flex-basis: 100%; } }
+@media (max-width: 22rem) { .top { position: static; } .top nav { gap: 0; } .top nav a { padding-inline: .3rem; } }
