@@ -9,6 +9,7 @@ import type { RecipeData } from './site/app/Recipe.tsx';
 import type { Card, FoodRow } from './site/app/search.ts';
 import { draw } from './site/app/server.tsx';
 import { countPeople, eachBought, loadEntries, shoppingList, type Entry, type Finding, type Note, type Recipe } from './site/data.ts';
+import { writeExplore } from './site/explore/build.ts';
 import { writeExports } from './site/export.ts';
 import { findFood, FOODS, foodsIn, lineage } from './site/foods.ts';
 import { view } from './site/lines.ts';
@@ -190,6 +191,7 @@ for (const e of pages) {
   }));
 }
 writeExports(entries, OUT);
+await writeExplore(entries, OUT, assets.css);
 // The phone app offers tags for a new recipe with this.
 writeFileSync(`${OUT}/tag-model.json`, JSON.stringify(learned.model));
 keepOldAddresses(OUT, entries, [...tagCounts.keys()]);
