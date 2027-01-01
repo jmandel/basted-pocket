@@ -6,22 +6,19 @@
 .explore section > p { max-width: 42rem; margin-top: .25rem; color: var(--soft); }
 
 /* The map */
-.frame { position: relative; overflow: hidden; border-radius: .75rem; }
-.sheet { --t: calc(min(100vw - 2rem, 46rem) / var(--columns)); position: relative; width: calc(var(--t) * var(--columns)); height: calc(var(--t) * var(--rows)); }
-.frame.near { overflow: auto; height: min(70vh, 40rem); overscroll-behavior: contain; }
-.near .sheet { --t: 7rem; }
-.tile { position: absolute; left: calc(var(--x) * var(--t)); top: calc(var(--y) * var(--t)); width: calc(var(--t) - 1px); height: calc(var(--t) - 1px); padding: 0; border: 0; background: var(--map) calc(var(--i) * -1 * var(--t)) calc(var(--j) * -1 * var(--t)) / calc(var(--side) * var(--t)); }
-.near .tile.sharp { background: var(--photo) center / cover; }
-.near .tile { width: calc(var(--t) - 3px); height: calc(var(--t) - 3px); border-radius: .375rem; }
-.tile.picked { outline: 4px solid var(--orange-dark); outline-offset: -4px; }
+.sheet { --t: calc(min(100vw - 2rem, 44rem) / var(--columns)); position: relative; width: calc(var(--t) * var(--columns)); height: calc(var(--t) * var(--rows)); cursor: pointer; touch-action: pan-y; user-select: none; -webkit-tap-highlight-color: transparent; }
+.tile { position: absolute; left: calc(var(--x) * var(--t)); top: calc(var(--y) * var(--t)); width: calc(var(--t) - 1px); height: calc(var(--t) - 1px); background: var(--map) calc(var(--i) * -1 * var(--t)) calc(var(--j) * -1 * var(--t)) / calc(var(--side) * var(--t)); }
 .dimmed .tile:not(.lit) { opacity: .16; }
-.place { position: absolute; left: calc((var(--x) + .5) * var(--t)); top: calc((var(--y) + .5) * var(--t)); transform: translate(-50%, -50%); padding: .125rem .5rem; border-radius: 1rem; background: rgb(17 24 39 / .82); color: #fff; font-size: .875rem; font-weight: 650; white-space: nowrap; pointer-events: none; }
-.near .place, .dimmed .place { display: none; }
-.back { display: none; margin-bottom: .5rem; padding: .375rem .75rem; border: 2px solid var(--line); border-radius: .5rem; background: var(--paper); }
-.back:has(+ .near) { display: block; }
-.found { display: flex; flex-wrap: wrap; gap: 0 .75rem; min-height: 1.75rem; margin-top: .5rem; }
-.found a { font-weight: 650; }
-.found span { color: var(--soft); }
+.place { position: absolute; left: calc((var(--x) + .5) * var(--t)); top: calc((var(--y) + .5) * var(--t)); transform: translate(-50%, -50%); padding: .125rem .5rem; border-radius: 1rem; background: rgb(17 24 39 / .82); color: #fff; font-size: .875rem; font-weight: 650; white-space: nowrap; }
+.dimmed .place { display: none; }
+.square { position: absolute; left: calc(var(--x) * var(--t)); top: calc(var(--y) * var(--t)); width: calc(3 * var(--t) - 1px); height: calc(var(--tall) * var(--t) - 1px); border-radius: .25rem; outline: 3px solid var(--orange-dark); box-shadow: 0 0 0 5px #fff; }
+.close-up { position: sticky; bottom: 0; z-index: 1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; max-width: 44rem; margin-top: .5rem; padding-block: .5rem; background: var(--paper); }
+.close-up a { color: inherit; text-decoration: none; }
+.close-up a:hover span { text-decoration: underline; }
+.close-up img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .5rem; background: #e5e7eb; }
+.close-up a span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; height: 2.5em; margin-top: .1875rem; font-size: .875rem; line-height: 1.25; }
+
+@media (min-width: 70rem) { .map-and-close-up { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2rem; align-items: start; } .close-up { top: 1rem; bottom: auto; max-width: none; margin-top: 0; padding-block: 0; } }
 
 /* How a dish comes together */
 #flow form { display: flex; align-items: center; gap: 1rem; margin-top: .75rem; }
@@ -63,4 +60,4 @@
 .mix .share span:last-child { border-radius: 0 .25rem .25rem 0; }
 .tip { position: fixed; z-index: 3; display: grid; padding: .5rem .75rem; border-radius: .5rem; background: var(--paper); box-shadow: 0 2px 12px rgb(0 0 0 / .25); font-size: .9375rem; pointer-events: none; }
 .tip[hidden] { display: none; }
-@media (max-width: 48rem) { .mix { grid-template-columns: 1fr; padding: .375rem 0; } .near .sheet { --t: 6rem; } }
+@media (max-width: 48rem) { .mix { grid-template-columns: 1fr; padding: .375rem 0; } }

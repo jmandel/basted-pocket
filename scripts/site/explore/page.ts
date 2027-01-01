@@ -9,49 +9,53 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // The map
 {
-  const frame = $('#map .frame');
   const sheet = $('#map .sheet');
-  const found = $('#map .found');
+  const close = $('#map .close-up');
   const side = Number(getComputedStyle(sheet).getPropertyValue('--side'));
   const { columns, rows, tiles, places } = data.map;
-  let near = false;
-  let picked: HTMLElement | undefined;
-  const move = (x: number, y: number) => {
-    const tile = sheet.offsetWidth / columns;
-    frame.scrollTo({ left: (x + 0.5) * tile - frame.clientWidth / 2, top: (y + 0.5) * tile - frame.clientHeight / 2 });
-  };
-  const show = (on: boolean, x = columns / 2, y = rows / 2) => {
-    near = on;
-    frame.classList.toggle('near', on);
-    move(x, y);
-  };
-  // Sharper photos for the ones in view, once moved in.
-  const sharpen = new IntersectionObserver(seen => {
-    for (const s of seen) if (s.isIntersecting && near) { (s.target as HTMLElement).style.setProperty('--photo', `url(img/${(s.target as HTMLElement).dataset.id}-small.avif)`); s.target.classList.add('sharp'); sharpen.unobserve(s.target); }
-  }, { root: frame });
+  const at = new Map(tiles.map(t => [`${t.x},${t.y}`, t]));
   const all = tiles.map(t => {
-    const b = make('button', 'tile');
-    b.type = 'button';
-    b.ariaLabel = t.title;
-    b.dataset.id = t.id;
-    b.style.cssText = `--x:${t.x};--y:${t.y};--i:${t.n % side};--j:${Math.floor(t.n / side)}`;
-    b.onclick = () => {
-      if (!near) return show(true, t.x, t.y);
-      picked?.classList.remove('picked');
-      picked = b;
-      b.classList.add('picked');
-      const link = make('a', '', t.title);
-      link.href = `${t.id}.html`;
-      found.replaceChildren(link, make('span', '', t.tags.join(', ')));
-    };
-    sharpen.observe(b);
-    return b;
+    const s = make('span', 'tile');
+    s.style.cssText = `--x:${t.x};--y:${t.y};--i:${t.n % side};--j:${Math.floor(t.n / side)}`;
+    return s;
   });
-  sheet.append(...all, ...places.map(p => { const s = make('span', 'place', p.name); s.style.cssText = `--x:${Math.min(Math.max(p.x, 1.2), columns - 2.2)};--y:${p.y}`; return s; }));
-  const back = make('button', 'back', 'Show everything');
-  back.type = 'button';
-  back.onclick = () => { show(false); found.replaceChildren(); picked?.classList.remove('picked'); };
-  frame.before(back);
+  const square = make('span', 'square');
+  sheet.append(...all, ...places.map(p => { const s = make('span', 'place', p.name); s.style.cssText = `--x:${Math.min(Math.max(p.x, 1.2), columns - 2.2)};--y:${p.y}`; return s; }), square);
+
+  let [x, y] = [-1, -1];
+  // Nine neighbors where there is room beside the map, and three on a phone, where they stay at the bottom of the screen.
+  const roomy = matchMedia('(min-width: 70rem)');
+  const reach = () => (roomy.matches ? 1 : 0);
+  /** Marks some neighbors and shows them large, placed as they are on the map. */
+  const show = (nx: number, ny: number) => {
+    nx = Math.min(Math.max(nx, 1), columns - 2);
+    ny = Math.min(Math.max(ny, reach()), rows - 1 - reach());
+    if (nx === x && ny === y) return;
+    [x, y] = [nx, ny];
+    square.style.cssText = `--x:${x - 1};--y:${y - reach()};--tall:${1 + 2 * reach()}`;
+    close.replaceChildren(...[-1, 0, 1].filter(dy => Math.abs(dy) <= reach()).flatMap(dy => [-1, 0, 1].map(dx => {
+      const t = at.get(`${x + dx},${y + dy}`);
+      if (!t) return make('span');
+      const a = make('a');
+      a.href = `${t.id}.html`;
+      const photo = make('img');
+      photo.alt = '';
+      photo.src = `img/${t.id}-small.avif`;
+      a.append(photo, make('span', '', t.title));
+      return a;
+    })));
+  };
+  const point = (e: PointerEvent) => { const r = sheet.getBoundingClientRect(); show(Math.floor(((e.clientX - r.left) / r.width) * columns), Math.floor(((e.clientY - r.top) / r.height) * rows)); };
+  sheet.onclick = e => point(e as PointerEvent);
+  // Sliding sideways moves the square. Up and down still scrolls the page.
+  sheet.onpointermove = e => { if (e.pointerType === 'mouse' ? e.buttons : true) point(e); };
+  sheet.onkeydown = e => {
+    const step = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+    if (step) { e.preventDefault(); show(x + step[0]!, y + step[1]!); }
+  };
+  const start = places.find(p => p.name === 'Noodles') ?? places[0] ?? { x: 8, y: 8 };
+  show(start.x, start.y);
+  roomy.onchange = () => { const [a, b] = [x, y]; [x, y] = [-1, -1]; show(a, b); };
 
   const chips = $('#map .tags');
   let lit = '';
