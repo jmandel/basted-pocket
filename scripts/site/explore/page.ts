@@ -126,12 +126,48 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!calm) svg.animate([{ clipPath: 'inset(0 0 100% 0)' }, { clipPath: 'inset(0 0 0 0)' }], { duration: 700, easing: 'ease-out' });
   };
   const input = $<HTMLInputElement>('#flow input');
-  const names = new Map(data.flows.map(f => [f.title, f]));
-  $('#dishes').append(...[...names.keys()].sort().map(t => { const o = make('option'); o.value = t; return o; }));
-  const pick = (f: Flow) => { input.value = f.title; draw(f); const a = make('a', 'open-recipe', 'Open the recipe'); a.href = `${f.id}.html`; $('#flow .lines').append(a); };
-  input.onchange = () => { const f = names.get(input.value); if (f) pick(f); };
-  input.onfocus = () => input.select();
-  $('#flow form').onsubmit = e => { e.preventDefault(); input.onchange!(e); };
+  const list = $('#dishes');
+  const fold = (t: string) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const names = data.flows.map(f => fold(f.title));
+  const pick = (f: Flow) => {
+    input.value = '';
+    close();
+    draw(f);
+    const head = make('h3', '', f.title);
+    const a = make('a', '', 'Open the recipe');
+    a.href = `${f.id}.html`;
+    $('#flow .dish').replaceChildren(head, a);
+  };
+  const close = () => { list.replaceChildren(); list.hidden = true; input.ariaExpanded = 'false'; };
+  const marked = () => list.querySelector<HTMLElement>('[aria-selected=true]');
+  const mark = (row?: Element | null) => { marked()?.setAttribute('aria-selected', 'false'); row?.setAttribute('aria-selected', 'true'); row?.scrollIntoView({ block: 'nearest' }); input.setAttribute('aria-activedescendant', row?.id ?? ''); };
+  input.oninput = () => {
+    const words = fold(input.value).split(/\s+/).filter(Boolean);
+    if (!words.length) return close();
+    // Names where a word begins with what was typed come before names that only contain it.
+    const found = data.flows.flatMap((f, n) => (words.every(w => names[n]!.includes(w)) ? [{ f, starts: words.every(w => new RegExp(`(^|[^\\p{L}])${w.replace(/[^\p{L}\p{N}]/gu, '\\$&')}`, 'u').test(names[n]!)) }] : []))
+      .sort((x, y) => Number(y.starts) - Number(x.starts)).slice(0, 8);
+    list.replaceChildren(...(found.length ? found.map(({ f }, n) => {
+      const row = make('li', '', f.title);
+      row.role = 'option';
+      row.id = `dish-${n}`;
+      row.ariaSelected = 'false';
+      // Before the box loses focus, which closes the list.
+      row.onpointerdown = e => e.preventDefault();
+      row.onclick = () => { pick(f); input.blur(); };
+      return row;
+    }) : [make('li', 'none-found', 'No recipe has that in its name.')]));
+    list.hidden = false;
+    input.ariaExpanded = 'true';
+    if (found.length) mark(list.firstElementChild);
+  };
+  input.onkeydown = e => {
+    if (list.hidden || !marked()) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); mark((e.key === 'ArrowDown' ? marked()!.nextElementSibling : marked()!.previousElementSibling) ?? marked()); }
+    if (e.key === 'Escape') close();
+  };
+  input.onblur = close;
+  $('#flow form').onsubmit = e => { e.preventDefault(); marked()?.click(); };
   // Ones with something going on.
   const rich = data.flows.filter(f => f.steps.length >= 7 && f.steps.length <= 14 && f.steps.filter(s => s.from.length > 1).length >= 2);
   $('#flow .plain').onclick = () => pick(rich[Math.floor(Math.random() * rich.length)]!);

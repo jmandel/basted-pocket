@@ -25,8 +25,16 @@
 
 /* How a dish comes together */
 #flow form { display: flex; align-items: center; gap: 1rem; margin-top: .75rem; }
-#flow input { flex: 1; min-width: 0; max-width: 28rem; min-height: 2.75rem; padding: .5rem .875rem; border: 2px solid var(--line); border-radius: .5rem; background: var(--paper); }
+#flow .find { position: relative; flex: 1; max-width: 28rem; }
+#flow input { width: 100%; min-height: 2.75rem; padding: .5rem .875rem; border: 2px solid var(--line); border-radius: .5rem; background: var(--paper); }
 #flow .plain { flex: none; }
+#dishes { position: absolute; z-index: 2; inset: calc(100% + .25rem) 0 auto; max-height: 60vh; overflow-y: auto; border: 1px solid var(--line); border-radius: .5rem; background: var(--paper); box-shadow: 0 4px 16px rgb(0 0 0 / .18); }
+#dishes li { padding: .625rem .875rem; cursor: pointer; }
+#dishes li + li { border-top: 1px solid #e5e7eb; }
+#dishes [aria-selected=true] { background: #ecfdf5; }
+#dishes .none-found { color: var(--soft); cursor: default; }
+.dish { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1rem; margin-top: 1rem; }
+.dish h3 { font-size: 1.1875rem; }
 .key { display: flex; align-items: center; gap: .375rem; font-size: .9375rem; }
 .dot { width: .8125rem; height: .8125rem; border: 3px solid var(--green); border-radius: 50%; background: var(--green); }
 .dot.open { margin-left: .75rem; background: var(--paper); }
